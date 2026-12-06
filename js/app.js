@@ -10,27 +10,27 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=bff5ba5';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=bff5ba5';
+import { imageDimensions } from './modules/image-dimensions.js?v=a910a9c';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=a910a9c';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=bff5ba5';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=bff5ba5';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=bff5ba5';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=bff5ba5';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=bff5ba5';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=a910a9c';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=a910a9c';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=a910a9c';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=a910a9c';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=a910a9c';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=bff5ba5';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=bff5ba5';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=bff5ba5';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=bff5ba5';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=bff5ba5';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=bff5ba5';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=bff5ba5';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=bff5ba5';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=bff5ba5';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=bff5ba5';
-import { renderGlossaryModal } from './modules/glossary.js?v=bff5ba5';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=bff5ba5';
+import { switchView } from './modules/navigation.js?v=a910a9c';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=a910a9c';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=a910a9c';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=a910a9c';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=a910a9c';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=a910a9c';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=a910a9c';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=a910a9c';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=a910a9c';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=a910a9c';
+import { renderGlossaryModal } from './modules/glossary.js?v=a910a9c';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=a910a9c';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -79,7 +79,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=bff5ba5');
+  const { archiveData: staticData } = await import('../database.js?v=a910a9c');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -1910,7 +1910,9 @@ function renderHero(archiveData) {
     const bgImg = (candidate.images || []).find(im => !im.content_note);
     if (bgEl && bgImg) {
       bgEl.classList.remove('loaded');
-      const src = resolveImgSrc(bgImg);
+      // WebP sibling (written for every archive image by resize-images.mjs):
+      // ~40% smaller than the JPEG, and this is the home page's largest paint.
+      const src = webpSrc(resolveImgSrc(bgImg));
       bgEl.style.backgroundImage = `url(${src})`;
       const img = new Image();
       img.onload = () => bgEl.classList.add('loaded');
@@ -1993,7 +1995,7 @@ function renderEntryOfWeek(archiveData) {
   // Never use a look with a content note as a background nobody chose to see.
   const bgImg = (pick.images || []).find(im => !im.content_note);
   if (bgEl && bgImg) {
-    bgEl.style.backgroundImage = `url(${resolveImgSrc(bgImg)})`;
+    bgEl.style.backgroundImage = `url(${webpSrc(resolveImgSrc(bgImg))})`;
   }
   card.onclick = () => openDetail(pick.id, 0, archiveData, callbacks);
 }
