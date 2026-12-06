@@ -2,14 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller } from './core-utils.js?v=d58e597';
-import { AppState, updateHash } from './core-state.js?v=d58e597';
-import { getFilteredEntries } from './search-engine.js?v=d58e597';
-import { getTranslation } from './translations.js?v=d58e597';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=d58e597';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=d58e597';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=d58e597';
-import { safeCover } from './categories.js?v=d58e597';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller } from './core-utils.js?v=d7d4743';
+import { AppState, updateHash } from './core-state.js?v=d7d4743';
+import { getFilteredEntries } from './search-engine.js?v=d7d4743';
+import { getTranslation } from './translations.js?v=d7d4743';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=d7d4743';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=d7d4743';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=d7d4743';
+import { safeCover } from './categories.js?v=d7d4743';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=d7d4743';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -90,6 +91,23 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
     renderHotspots(entry, $('detail-image-wrapper'));
     setupSwipeGestures(archiveData, callbacks);
   });
+
+  // The title, summary and photo are drawn from database.js straight away;
+  // the notes, sources and hotspot text arrive in the show's own file (a
+  // few KB) and are drawn as soon as it lands, if the reader is still here.
+  if (!isFullEntry(entry)) {
+    $('sticky-note-container')?.setAttribute('aria-busy', 'true');
+    loadFullEntry(entry).then(() => {
+      $('sticky-note-container')?.removeAttribute('aria-busy');
+      if (AppState.selectedEntryId !== entry.id || !isFullEntry(entry)) return;
+      renderBrutalistNodes(entry);
+      renderStickyOverlay(entry);
+      renderSources(entry);
+      // Hotspot buttons need no redraw: their text is read from the same
+      // objects when shown, and loadFullEntry filled it in.
+      document.dispatchEvent(new CustomEvent('lexicon-detail-text-loaded', { detail: { id: entry.id } }));
+    });
+  }
 
   // Setup control panel listeners
   setupDetailControls();

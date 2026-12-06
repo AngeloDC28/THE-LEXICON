@@ -13,7 +13,10 @@
  *   4. The menu opens on the first tap, in Grid and in Timeline.
  *   5. Grid / Timeline / Index never show two views at once.
  *   6. Theme switch: no text left in the old theme's colour.
- *   7. In both themes no text blends into its background (home, a show,
+ *   7. The split data: a show's notes, sources and hotspot text arrive when
+ *      it opens; search still finds words that are only in the notes;
+ *      database.js stays light.
+ *   8. In both themes no text blends into its background (home, a show,
  *      the Provenance / Critique / Strategy panel, the Nexus tabs and the
  *      sign-in box).
  *
@@ -249,6 +252,64 @@ async function main() {
           await page.waitForTimeout(300);
         }
       }
+    });
+
+    await flow('show text loads on open: notes, sources and hotspot text', browser, async (page) => {
+      await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      const r = await page.evaluate(() => ({
+        notes: [...document.querySelectorAll('#sticky-note-container .brutalist-node .node-body')].map(n => n.textContent.trim().length),
+        sources: document.querySelectorAll('#sources-list li').length,
+        busy: document.getElementById('sticky-note-container')?.getAttribute('aria-busy'),
+      }));
+      expect(r.notes.length === 3 && r.notes.every(n => n > 100), `expected three notes with text, got lengths [${r.notes}]`);
+      expect(r.sources > 0, 'the sources list is empty');
+      expect(r.busy === null, 'the notes are still marked as loading');
+      // Tap a hotspot: its sheet must have the note text, not an empty body.
+      await page.evaluate(() => { const b = [...document.querySelectorAll('.hotspot-btn')].find(x => x.offsetParent) || document.querySelector('.hotspot-btn'); b?.click(); });
+      await page.waitForTimeout(500);
+      const sheet = await page.evaluate(() => (document.getElementById('mobile-hotspot-sheet-body')?.textContent || '').trim().length);
+      expect(sheet > 40, `the hotspot sheet shows ${sheet} characters of text`);
+    });
+
+    await flow('search finds a word that is only inside the notes', browser, async (page) => {
+      // Pick, from the data itself, a word that appears in some show's notes
+      // or hotspot text but nowhere in database.js, so the match can only
+      // come from data/search.json.
+      const pick = await page.evaluate(async () => {
+        const { archiveData } = await import('/database.js');
+        const light = JSON.stringify(archiveData).toLowerCase();
+        const text = await (await fetch('/data/search.json')).json();
+        for (const [id, t] of Object.entries(text)) {
+          for (const w of t.toLowerCase().match(/[a-z]{9,}/g) || []) {
+            if (light.includes(w)) continue;
+            const ids = Object.keys(text).filter(k => text[k].toLowerCase().includes(w));
+            if (ids.length >= 1 && ids.length <= 5) return { w, n: ids.length };
+          }
+        }
+        return null;
+      });
+      expect(pick, 'could not find a notes-only word to search for');
+      await page.goto(BASE + '/#?q=' + pick.w, { waitUntil: 'networkidle' });
+      await page.waitForTimeout(1500);
+      const n = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
+      expect(n === pick.n, `searching "${pick.w}" (only in the notes) showed ${n} shows, expected ${pick.n}`);
+      // And typed into the search box on a fresh page (focus fetches the text).
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      await page.evaluate((w) => { const i = document.getElementById('search-input'); i.focus(); i.value = w; i.dispatchEvent(new Event('input', { bubbles: true })); }, pick.w);
+      await page.waitForTimeout(1500);
+      const typed = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
+      expect(typed === pick.n, `typing "${pick.w}" showed ${typed} shows, expected ${pick.n}`);
+    });
+
+    await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
+      const r = await page.evaluate(async () => {
+        const txt = await (await fetch('/database.js')).text();
+        return { kb: Math.round(txt.length / 1024), notes: /"notes":/.test(txt), descriptions: /"description":/.test(txt) };
+      });
+      expect(!r.notes && !r.descriptions, 'database.js contains notes or hotspot descriptions again');
+      expect(r.kb < 300, `database.js is ${r.kb}KB`);
     });
 
     await flow('both themes: Nexus (graph, timeline, list) and sign-in box are readable', browser, async (page) => {

@@ -3,10 +3,11 @@
  * Logic for filtering entries and interacting with the taxonomy system.
  */
 
-import { $ } from './core-utils.js?v=d58e597';
-import { AppState, taxonomyData } from './core-state.js?v=d58e597';
-import { getTranslation } from './translations.js?v=d58e597';
-import { getTagCategory } from './render-index-view.js?v=d58e597';
+import { $ } from './core-utils.js?v=d7d4743';
+import { AppState, taxonomyData } from './core-state.js?v=d7d4743';
+import { getTranslation } from './translations.js?v=d7d4743';
+import { getTagCategory } from './render-index-view.js?v=d7d4743';
+import { searchTextFor, searchTextLoaded } from './entry-data.js?v=d7d4743';
 
 let searchCache = new Map();
 
@@ -20,21 +21,22 @@ export function invalidateSearchCache() {
 // ── Free-text search ────────────────────────────────────────────────────
 // Everything a reader might remember about a show: names, season, the
 // plain summary, the three notes, every hotspot note, tags and vibes. Built
-// once per entry (the archive doesn't change while the page is open) rather
-// than on every keystroke.
+// once per entry rather than on every keystroke, and once more when
+// data/search.json (the notes and hotspot text, which database.js leaves
+// out) has arrived.
 const _haystacks = new WeakMap();
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 function haystack(entry) {
   let h = _haystacks.get(entry);
-  if (h) return h;
+  if (h && (h.full || !searchTextLoaded())) return h;
   const hotspots = (entry.images || []).flatMap(im => (im?.hotspots || []).map(s => `${s.label || ''} ${s.description || ''}`));
   const text = fold([
     entry.id, entry.title, entry.subtitle, entry.summary_plain,
     entry.year != null ? String(entry.year) : '', entry.season,
     ...Object.values(entry.tags || {}), ...Object.values(entry.notes || {}),
-    ...(entry.vibes || []), ...hotspots,
+    ...(entry.vibes || []), ...hotspots, searchTextFor(entry.id),
   ].filter(Boolean).join(' ').toLowerCase());
-  h = { text, compact: text.replace(/[^a-z0-9]/g, '') };
+  h = { text, compact: text.replace(/[^a-z0-9]/g, ''), full: searchTextLoaded() };
   _haystacks.set(entry, h);
   return h;
 }

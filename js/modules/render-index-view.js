@@ -10,14 +10,14 @@
  * Keyboard-navigable (j/k for rows, Enter to open, /, ?, V, I).
  * Toggle persists in localStorage as 'lexicon.view-mode' (visual | index).
  */
-import { $, pad, withViewTransition, escapeHtml, excerpt } from './core-utils.js?v=d58e597';
-import { AppState } from './core-state.js?v=d58e597';
-import { getFilteredEntries } from './search-engine.js?v=d58e597';
-import { getTranslation } from './translations.js?v=d58e597';
+import { $, pad, withViewTransition, escapeHtml, excerpt } from './core-utils.js?v=d7d4743';
+import { AppState } from './core-state.js?v=d7d4743';
+import { getFilteredEntries } from './search-engine.js?v=d7d4743';
+import { getTranslation } from './translations.js?v=d7d4743';
 
 // Axis mapping and names live in categories.js (shared with the build
 // scripts); re-exported here so existing imports keep working.
-import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=d58e597';
+import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=d7d4743';
 export { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName };
 
 // Extract a short label from a long politics tag.
@@ -114,14 +114,15 @@ function csvEscape(val) {
 }
 
 function exportCsv(entries, lang) {
-  const headers = ['ID', 'BRAND', 'YEAR', 'SEASON', 'ANALYTICAL_TAG', 'PROVENANCE'];
+  const headers = ['ID', 'BRAND', 'YEAR', 'SEASON', 'ANALYTICAL_TAG', 'SUMMARY'];
   const rows = entries.map(e => [
     `N-${e.id.slice(0, 6).toUpperCase()}`,
     e.tags?.brand || '',
     e.year || '',
     e.season || '',
     e.tags?.politics || '',
-    (e.notes?.provenance || '').slice(0, 120),
+    // The notes are not in database.js; the plain summary is, and reads better in a sheet.
+    e.summary_plain || '',
   ].map(csvEscape).join(','));
   const blob = new Blob([headers.join(',') + '\n' + rows.join('\n')], { type: 'text/csv' });
   const url = URL.createObjectURL(blob);
@@ -197,7 +198,7 @@ export function renderIndexView(archiveData, resetPage = false) {
 
     // STATUS: hotspot count + note completeness
     const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots?.length || 0), 0);
-    const noteCount = ['provenance', 'critique', 'strategy'].filter(k => entry.notes?.[k]).length;
+    const noteCount = (entry.note_keys || ['provenance', 'critique', 'strategy'].filter(k => entry.notes?.[k])).length;
     const statusParts = [];
     if (hotspotCount > 0) statusParts.push(`◉ ${hotspotCount} notes`);
     // Every entry has all three notes, so "✦ FULL" on every row said nothing.

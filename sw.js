@@ -6,11 +6,13 @@
  *   App shell static (CSS/manifest/favicon): stale-while-revalidate
  *   Entry images (/public/THE-LEXICON-ASSETS/**): stale-while-revalidate
  *   database.js: network-first, stale-while-revalidate fallback
+ *   Show text (/data/entries/*.json, /data/search.json): stale-while-revalidate,
+ *     so every show already opened can be read offline
  *   JS modules (/js/**): stale-while-revalidate
  *   External (Google APIs, Firebase, fonts): passthrough (no cache)
  */
 
-const CACHE_VERSION = 2;
+const CACHE_VERSION = 3; // 3: database.js split into database.js + data/
 const CACHE_NAME   = `lexicon-v${CACHE_VERSION}`;
 const IMAGES_CACHE = `lexicon-images-v${CACHE_VERSION}`;
 
@@ -61,6 +63,13 @@ self.addEventListener('fetch', (e) => {
   // Entry images: stale-while-revalidate
   if (url.pathname.startsWith('/public/THE-LEXICON-ASSETS/')) {
     e.respondWith(staleWhileRevalidate(request, IMAGES_CACHE));
+    return;
+  }
+
+  // Show text, fetched when a show opens: versioned by ?v=, so a cached
+  // copy is always the right one for that build.
+  if (url.pathname.startsWith('/data/')) {
+    e.respondWith(staleWhileRevalidate(request, CACHE_NAME));
     return;
   }
 

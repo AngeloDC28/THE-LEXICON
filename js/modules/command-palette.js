@@ -3,9 +3,10 @@
  * Logic for the CMD+K command palette.
  */
 
-import { $ } from './core-utils.js?v=d58e597';
-import { AppState } from './core-state.js?v=d58e597';
-import { getTranslation } from './translations.js?v=d58e597';
+import { $ } from './core-utils.js?v=d7d4743';
+import { AppState } from './core-state.js?v=d7d4743';
+import { getTranslation } from './translations.js?v=d7d4743';
+import { searchTextFor, loadSearchText } from './entry-data.js?v=d7d4743';
 
 let cmdSelectedIndex = -1;
 let cmdResults = [];
@@ -16,6 +17,8 @@ export function toggleCmdPalette(archiveData, callbacks) {
   if (!modal) return;
   if (modal.classList.contains('hidden')) {
     modal.classList.remove('hidden');
+    // Results include matches inside notes once data/search.json is in.
+    loadSearchText().then(() => { if (!modal.classList.contains('hidden')) renderCmdResults($('cmd-input')?.value || '', archiveData, callbacks); });
     cmdScope = 'all';
     updateScopePills();
     const input = $('cmd-input');
@@ -77,7 +80,8 @@ function matchesEntry(entry, ops, freeText) {
       entry.season || '',
       String(entry.year || ''),
       ...Object.values(t || {}),
-      ...Object.values(entry.notes || {})
+      ...Object.values(entry.notes || {}),
+      searchTextFor(entry.id) // notes + hotspot text, once data/search.json has loaded
     ].join(' ').toLowerCase();
     if (!searchable.includes(freeText)) return false;
   }

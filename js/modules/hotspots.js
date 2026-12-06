@@ -5,9 +5,10 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=d58e597';
-import { AppState } from './core-state.js?v=d58e597';
-import { getTranslation } from './translations.js?v=d58e597';
+import { $, escapeHtml } from './core-utils.js?v=d7d4743';
+import { AppState } from './core-state.js?v=d7d4743';
+import { getTranslation } from './translations.js?v=d7d4743';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=d7d4743';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -58,6 +59,14 @@ function showHotspot(index) {
   const hotspots = imgs[AppState.currentImageIndex]?.hotspots || entry.hotspots || [];
   const spot = hotspots[index];
   if (!spot) return;
+
+  // Tapped before the show's text arrived: show it once it does (the fetch
+  // was started when the show opened, so this is a short wait).
+  if (!isFullEntry(entry)) {
+    loadFullEntry(entry).then(() => {
+      if (isFullEntry(entry) && AppState.activeHotspot === index && AppState.selectedEntryId === entry.id) showHotspot(index);
+    });
+  }
 
   let text = spot.description || '';
   text = text.replace(/\[cite:\s*\d+\]/g, '').replace(/—/g, ' —').replace(/--/g, ' —').trim();

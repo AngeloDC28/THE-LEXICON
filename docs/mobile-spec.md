@@ -157,7 +157,7 @@ connection.
 
 | Item | Now | Change to |
 |---|---|---|
-| Show data | One ~1,034KB database.js on every page | Build step writes index.json (id, title, year, season, idea, summary, cover; aim < 60KB) + one entries/<id>.json per show, fetched when opened |
+| Show data | ~~One ~1,034KB database.js on every page~~ **Done:** database.js is 159KB (25KB compressed) without notes, sources or hotspot text; data/entries/<id>.json (6–9KB compressed) is fetched when a show opens and preloaded on /entry/ pages; data/search.json only when the search box is used | — |
 | JS modules | 22 modules loaded up front | Load only grid + detail + navigation first. Lazy-load connection-matrix, command-palette, render-index-view, auth, glossary, translations on first use with `import()` |
 | Grid images | `*.t480.webp` (good) | Keep; add `loading="lazy"` below the first 4 cards and `fetchpriority="high"` on the first 2 |
 | Show images | Original 1920×2880 file on phones | Generate 640 / 960 / 1440px widths. `srcset` + `sizes="100vw"` on mobile. Preload only look 1 |
