@@ -303,6 +303,29 @@ async function main() {
       expect(typed === pick.n, `typing "${pick.w}" showed ${typed} shows, expected ${pick.n}`);
     });
 
+    await flow('languages: English downloads no language file; French loads its strings', browser, async (page) => {
+      const i18n = [];
+      page.on('request', r => { if (r.url().includes('/js/i18n/')) i18n.push(r.url()); });
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(500);
+      expect(i18n.length === 0, 'an English visit downloaded ' + i18n.join(', '));
+      await page.evaluate(() => localStorage.setItem('lexicon-lang', 'fr'));
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      // Fetched by the app itself (before this test touches anything)...
+      expect(i18n.some(u => u.includes('/fr.json')), 'the app did not fetch the French file');
+      // ...and loaded into the app's own translations module. (The page's
+      // machine translation would turn "ABOUT" French on its own, so the
+      // button text alone proves nothing.)
+      const r = await page.evaluate(async () => {
+        const url = performance.getEntriesByType('resource').map(e => e.name).find(n => n.includes('/js/modules/translations.js'));
+        const m = await import(url);
+        return { loaded: !!m.translations.fr, about: m.getTranslation('nav_about', 'fr') };
+      });
+      expect(r.loaded, 'French strings are not in the app');
+      expect(r.about && r.about !== 'About', 'nav_about in French is "' + r.about + '"');
+    });
+
     await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
       const r = await page.evaluate(async () => {
         const txt = await (await fetch('/database.js')).text();

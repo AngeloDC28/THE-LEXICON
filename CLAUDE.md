@@ -27,7 +27,7 @@ generate are committed alongside them but **NEVER hand-edit**:
 | Source (edit this)                     | Built artifact (DO NOT edit)           |
 |---|---|
 | `content/entries/*.json`               | `database.js` (light: no notes, sources or hotspot text) + `data/entries/<id>.json` and `data/search.json` (not committed; rebuilt on deploy) |
-| `content/translations/<lang>.json`     | `js/modules/translations.js`           |
+| `content/translations/<lang>.json`     | `js/modules/translations.js` (English) + `js/i18n/<lang>.json` (fetched by `loadLanguage`) |
 | (image headers via measure-images)     | `js/modules/image-dimensions.js`       |
 | `content/order.json`                   | (controls grid display order)          |
 

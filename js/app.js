@@ -10,27 +10,27 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=d7d4743';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=d7d4743';
+import { imageDimensions } from './modules/image-dimensions.js?v=bff5ba5';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=bff5ba5';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=d7d4743';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=d7d4743';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=d7d4743';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=d7d4743';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=d7d4743';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=bff5ba5';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=bff5ba5';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=bff5ba5';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=bff5ba5';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=bff5ba5';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=d7d4743';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=d7d4743';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=d7d4743';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=d7d4743';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=d7d4743';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=d7d4743';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=d7d4743';
-import { getTranslation, supportedLanguages } from './modules/translations.js?v=d7d4743';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=d7d4743';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=d7d4743';
-import { renderGlossaryModal } from './modules/glossary.js?v=d7d4743';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=d7d4743';
+import { switchView } from './modules/navigation.js?v=bff5ba5';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=bff5ba5';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=bff5ba5';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=bff5ba5';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=bff5ba5';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=bff5ba5';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=bff5ba5';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=bff5ba5';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=bff5ba5';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=bff5ba5';
+import { renderGlossaryModal } from './modules/glossary.js?v=bff5ba5';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=bff5ba5';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -79,7 +79,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=d7d4743');
+  const { archiveData: staticData } = await import('../database.js?v=bff5ba5');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -119,7 +119,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   setupEventListeners();
   try {
   // Resolve archive data before any rendering (static database.js)
-  await loadArchiveData();
+  // The chosen language's strings (js/i18n/<lang>.json) load alongside the
+  // data, so the first render is already in that language.
+  await Promise.all([loadArchiveData(), loadLanguage(AppState.language)]);
   if (!archiveData || archiveData.length === 0) return;
 
   // Initial State — folders are populated by auth hydration; start empty (not a Promise)
@@ -2518,6 +2520,7 @@ const LANG_DISPLAY = {
  * 3. Fires DOM-level translation via Google's unofficial API.
  */
 async function applyLanguage(code) {
+  await loadLanguage(code); // its strings, before anything re-renders
   // Restore DOM so the translator always works from English source
   domRestore();
   refreshUI();

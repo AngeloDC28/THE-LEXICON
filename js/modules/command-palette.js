@@ -3,10 +3,10 @@
  * Logic for the CMD+K command palette.
  */
 
-import { $ } from './core-utils.js?v=d7d4743';
-import { AppState } from './core-state.js?v=d7d4743';
-import { getTranslation } from './translations.js?v=d7d4743';
-import { searchTextFor, loadSearchText } from './entry-data.js?v=d7d4743';
+import { $ } from './core-utils.js?v=bff5ba5';
+import { AppState } from './core-state.js?v=bff5ba5';
+import { getTranslation } from './translations.js?v=bff5ba5';
+import { searchTextFor, loadSearchText } from './entry-data.js?v=bff5ba5';
 
 let cmdSelectedIndex = -1;
 let cmdResults = [];

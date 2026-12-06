@@ -1,6 +1,6 @@
-import { $, withViewTransition } from './core-utils.js?v=d7d4743';
-import { AppState } from './core-state.js?v=d7d4743';
-import { getTranslation } from './translations.js?v=d7d4743';
+import { $, withViewTransition } from './core-utils.js?v=bff5ba5';
+import { AppState } from './core-state.js?v=bff5ba5';
+import { getTranslation } from './translations.js?v=bff5ba5';
 
 const _scrollPositions = {};
 

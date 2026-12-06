@@ -163,7 +163,7 @@ connection.
 | Show images | Original 1920×2880 file on phones | Generate 640 / 960 / 1440px widths. `srcset` + `sizes="100vw"` on mobile. Preload only look 1 |
 | Next look | Loaded when swiped | Preload the next look after the current one finishes |
 | Fonts | Google Fonts (EB Garamond + mono) | Self-host, subset to Latin, `font-display: swap`, preload the one used above the fold |
-| Translations | All languages shipped to everyone | Load the chosen language file only |
+| Translations | ~~All languages shipped to everyone~~ **Done:** translations.js holds English only; js/i18n/<lang>.json is fetched for the chosen language (saves ~25KB compressed for English readers) | — |
 | Offline | Service worker caches images | Also cache the last 10 shows opened, so they read on the Tube |
 
 Loading states: grid gets a blurred placeholder per card, never a blank grey

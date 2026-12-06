@@ -31,13 +31,14 @@ jobs:
         run: node .github/scripts/check-assets.mjs
       - name: Validate translations
         run: node .github/scripts/validate-translations.mjs
-      - name: Regenerate translations.js from content/translations/*.json
+      - name: Regenerate translations.js + js/i18n/ from content/translations/*.json
         run: node .github/scripts/build-translations.mjs
-      - name: Fail if translations.js is out of sync with translation JSONs
+      - name: Fail if translations.js or js/i18n/ is out of sync with translation JSONs
         run: |
-          if ! git diff --quiet js/modules/translations.js; then
-            echo "::error::translations.js is stale. Run \`npm run build-translations\` and commit the result."
-            git --no-pager diff js/modules/translations.js | head -40
+          if ! git diff --quiet js/modules/translations.js js/i18n || [ -n "$(git status --porcelain js/i18n)" ]; then
+            echo "::error::translations are stale. Run \`npm run build-translations\` and commit js/modules/translations.js and js/i18n/."
+            git --no-pager diff --stat js/modules/translations.js js/i18n
+            git status --porcelain js/i18n
             exit 1
           fi
       - name: Punctuation — fail on semicolons doing a comma's job
