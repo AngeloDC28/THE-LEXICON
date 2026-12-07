@@ -3,7 +3,7 @@
   "id": "mcqueen-ss99",
   "title": "Alexander McQueen SS 1999",
   "subtitle": "No. 13",
-  "summary_plain": "McQueen sent a Paralympic athlete down the runway on carved wooden legs, then had robots spray-paint a dress live. It made people ask what a 'perfect' body is.",
+  "summary_plain": "McQueen opened the show with Paralympic athlete Aimee Mullins on hand-carved wooden legs and ended it with two factory robots spray-painting a white dress live. It made people ask what a 'perfect' body is.",
   "year": 1999,
   "season": "SS",
   "published": "2026-05-12",
@@ -15,14 +15,14 @@
         {
           "x": 48,
           "y": 44,
-          "label": "Low Rise Trouser Waist",
-          "description": "The waistband is cut extremely low to reveal the pelvic bone and navel region. This anatomical displacement engages with Body Politics by challenging traditional sites of modesty and tailoring restraint. The structural tension between the heavy wool plaid and the exposed skin highlights a visceral corporeal presence. It refuses the coverage of conventional suiting to emphasize the raw geometry of the torso."
+          "label": "Low-Slung Check Trousers",
+          "description": "Cropped trousers in the same grey-green check as the coat sit low on the hips, below the navel, and the coat is held open over a bare torso. The tailoring is conventional. What it exposes is not, so the suit frames the body instead of covering it."
         },
         {
-          "x": 37,
-          "y": 20,
-          "label": "Open Standing Collar",
-          "description": "The high funnel collar is integrated into the lapel and remains unfastened to frame the neck and sternum. Through Deconstructionist Logic the garment is stripped of its utilitarian closure to reveal the interiority of the silhouette. The sharp vertical lines of the plaid print accentuate the architectural rigidity of the coat. It asserts the jacket as a sculptural frame rather than a protective outer layer."
+          "x": 47,
+          "y": 12,
+          "label": "High Stand Collar",
+          "description": "The long check coat has a high stand collar and no fastening at the front, so it falls open from the throat. Raised collars recur through the show, most severely in the moulded leather bodices that held models' heads upright."
         }
       ]
     },
@@ -32,14 +32,14 @@
         {
           "x": 51,
           "y": 30,
-          "label": "Mirror Mosaic Halter",
-          "description": "The bodice is constructed from a grid of individual mirrored tiles that create a fragmented reflective surface. This material choice engages with The Simulacrum by reflecting and distorting the environment into a pixelated image. The sharp, geometric edges of the tiles contrast with the organic curves of the human form beneath. It completes the collection's theme of the body as an object of industrial assembly."
+          "label": "Mirrored Halter Top",
+          "description": "A high-necked halter made of small square mirror tiles set edge to edge in a grid. Under the runway lights it breaks the torso into a grid of reflections, the hardest surface in a collection otherwise made from wood, leather, lace and raffia."
         },
         {
           "x": 45,
           "y": 70,
-          "label": "Grey Flared Trousers",
-          "description": "The trousers are tailored with a wide flare from the knee down to create a dramatic architectural base. This extension of the leg engages with Post-Humanism by exaggerating the human proportion into a non-biological silhouette. The heavy fabric provides a grounding weight to the light-reflecting bodice. It asserts a powerful, rooted stance that balances the fragility of the mirrored top."
+          "label": "Wide-Leg Trousers",
+          "description": "Grey, finely striped trousers cut straight and wide from hip to floor. Their plainness keeps the attention on the mirrored top."
         }
       ]
     },
@@ -49,14 +49,14 @@
         {
           "x": 50,
           "y": 25,
-          "label": "Silver Metallic Lapel",
-          "description": "The lustrous silver fabric is folded into sharp, precise lapels that capture and diffuse runway lighting. This synthetic sheen engages with Cyborg Manifestos by suggesting a skin composed of liquid metal or futuristic alloys. The clean finish of the tailoring emphasizes a machine-like perfection in the construction. It asserts the garment as a technological skin that mediates the body and the environment."
+          "label": "Silver Frock Coat",
+          "description": "A long frock coat in a lustrous silver-grey fabric, with a stand collar and sharply cut fronts, worn open over the bare chest. The cut is nineteenth-century and the sheen is industrial, the collection's pairing of craft and machine held in a single garment."
         },
         {
           "x": 44,
           "y": 75,
-          "label": "Tapered Silver Trousers",
-          "description": "The trousers feature a slim, tapered cut that follows the natural line of the leg while maintaining a rigid, metallic surface. Through the lens of Post-Humanism the uniform materiality of the suit erases the distinction between garment and anatomy. The visible crease down the center of the leg provides a structural spine to the lower half. It completes the vision of a unified, metallicized human subject."
+          "label": "Matching Trousers",
+          "description": "Straight trousers in the same fabric, pressed with a centre crease, make the suit one column of sheen from collar to ankle. The grey strapped sandals, worn in many of the looks, have the plain, orthopaedic shape that runs through the show's footwear."
         }
       ]
     },
@@ -66,14 +66,14 @@
         {
           "x": 47,
           "y": 13,
-          "label": "White Bound Neckline",
-          "description": "The high collar is defined by a thick white border that creates a graphic break against the grey leather. This constriction engages with Body Politics by echoing orthopedic or medical restraints. The visible lacing detail at the throat suggests a surgical or fetishistic tension. It asserts a mood of restricted elegance that defines the upper silhouette."
+          "label": "Laced High Collar",
+          "description": "A grey bolero with long sleeves and a high collar, laced shut over the sternum with thick white cord. Lacing in No. 13 was made to look like crude surgical stitching. Beneath it a flesh-toned panel binds the midriff."
         },
         {
           "x": 38,
           "y": 55,
-          "label": "Layered Mesh Overskirt",
-          "description": "The skirt is composed of translucent grey mesh panels that create a sense of ethereal, layered volume. This material transparency engages with The Grotesque and Abject by partially revealing the skeletal or limb structure beneath. The lightness of the mesh contrasts with the heavy, bound leather of the torso. It refuses the solidity of traditional skirts in favor of a spectral, atmospheric movement."
+          "label": "Flared Overskirt",
+          "description": "A grey skirt whose stiff outer layer flares out in deep folds over a sheer, gauzy underskirt, so the silhouette widens at the hip and softens towards the hem."
         }
       ]
     },
@@ -83,14 +83,14 @@
         {
           "x": 45,
           "y": 40,
-          "label": "Pinstripe Long Coat",
-          "description": "The coat features an elongated pinstripe pattern that stretches the verticality of the model. This structural manipulation engages with Deconstructionist Logic by extending the proportions of a standard blazer into a gown-like form. The high side-slits reveal the trousers beneath and allow for a fluid, mobile gait. It asserts a new hybrid between formal menswear and feminine silhouette."
+          "label": "Pinstripe Frock Coat",
+          "description": "A long white frock coat with pale blue pinstripes, lined in pale blue and cut away at one side of the waist. Its length and close-fitting body take a menswear coat most of the way to a dress."
         },
         {
           "x": 31,
           "y": 85,
-          "label": "Flared Trouser Cuff",
-          "description": "The trousers end in a wide, bell-bottom flare that obscures the shoes and creates a solid foundation. Through the lens of Post-Humanism the flare alters the human center of gravity into a wider, more stable geometric shape. The clean white textile emphasizes the purity and precision of the cut. It completes the architectural sweep of the entire striped ensemble."
+          "label": "Flared Trousers",
+          "description": "Matching striped trousers flare from the knee over heavy brown shoes. The coat and trousers together make a long, unbroken vertical of stripe."
         }
       ]
     },
@@ -100,14 +100,14 @@
         {
           "x": 52,
           "y": 33,
-          "label": "Ruffled Lace Collar",
-          "description": "The top features intricate blue lace ruffles that cascade down the chest and frame the face. This texture engages with The Grotesque and Abject by mimicry of internal biological membranes or fungal growth. The open center reveals the vulnerability of the skin against the ornate fabric. It refuses the buttoned-up tradition of lace to create an aggressive, romantic exposure."
+          "label": "Ruffled Lace Blouse",
+          "description": "A fitted blouse of pale blue lace, ruffled along the open front and at the cuffs and worn over bare skin. Tiered, ruffled lace, which the V&A likens to a flamenco dancer's skirt, softens the hard leather and wood elsewhere in the collection."
         },
         {
           "x": 48,
           "y": 75,
           "label": "Asymmetric Striped Skirt",
-          "description": "The skirt is cut with a sharp diagonal hemline that reveals the legs at varying heights. This irregular geometry engages with Deconstructionist Logic by breaking the symmetry of the human form. The vertical stripes contrast with the chaotic texture of the lace top above. It asserts a sense of structural imbalance and modern instability."
+          "description": "A very short skirt in grey-blue stripes, cut on a steep diagonal so that one side drops lower than the other. The stripes repeat those of the coats and trousers earlier in the show."
         }
       ]
     },
@@ -117,14 +117,14 @@
         {
           "x": 58,
           "y": 25,
-          "label": "High Neck Lace",
-          "description": "The dress starts with a tightly fitted lace collar that extends to the chin to elongate the neck. This material choice engages with Body Politics by utilizing a feminine, decorative fabric to enforce a rigid, sculptural posture. The floral patterns are visible against the skin to create a secondary, organic texture. It asserts a sense of aristocratic restraint through delicate textile intervention."
+          "label": "High-Neck Lace Dress",
+          "description": "A sleeveless dress of grey-green lace over a pale ground, closed high at the throat and cut close through the body."
         },
         {
           "x": 25,
           "y": 70,
-          "label": "Circular Lace Hem",
-          "description": "The skirt flares out into a full, circular shape that catches the air and creates a floating volume. Through the lens of The Simulacrum the movement of the lace mimics a natural, biological organism or sea creature. The transparency of the fabric at the edge softens the boundary between the garment and the runway space. It completes the vision of the dress as a kinetic, living sculpture."
+          "label": "Swinging Hem",
+          "description": "The skirt flares from the hip and is cut longer on one side, so it swings out as the model walks and shows the white lining beneath."
         }
       ]
     },
@@ -134,14 +134,14 @@
         {
           "x": 48,
           "y": 28,
-          "label": "Pleated Balsa Bodice",
-          "description": "The bodice is constructed from rigid, pleated wooden fans that extend outward from the shoulders. This structural element engages with Deconstructionist Logic by replacing textile with architectural, non-pliable materials. The geometric precision of the pleats creates a dramatic, inhuman silhouette. It refuses the soft drape of traditional fashion to assert a hard-edged, industrial beauty."
+          "label": "Balsa-Wood Winged Bodice",
+          "description": "A bodice of pale balsa wood, cut into strips and punched with holes, rising into two great wings around the head. The V&A reads these winged bodices as joining the collection's natural materials to the celestial. On the body they are also a rigid, high-necked shell."
         },
         {
           "x": 43,
           "y": 75,
-          "label": "Beige Flared Trousers",
-          "description": "The trousers are tailored in a neutral beige fabric with a clean, pressed crease and a wide flare at the ankle. This grounding garment engages with Body Politics by providing a stable, masculine foundation to the avant-garde bodice. The color palette harmonizes with the natural wood tones of the upper half. It completes the look as a study in organic, architectural hybridity."
+          "label": "Low-Rise Trousers",
+          "description": "Beige trousers with a pressed crease and a slight flare, worn low enough to leave the stomach bare between the wood and the cloth. Hard, sculpted wood meets soft tailoring at the hip."
         }
       ]
     },
@@ -151,14 +151,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Strapless Mesh Bodice",
-          "description": "The top of the dress is held by a semi-transparent mesh panel that reveals the structure of the torso. Through the lens of Body Politics the exposure of the skin under lace subverts the modesty of the evening gown. The contrast between the sheer mesh and the opaque ruffles highlights the fragility of the human form. It refuses a total covering to maintain a dialogue between concealment and revelation."
+          "label": "Strapless Ruffled Dress",
+          "description": "A black strapless dress made entirely of small ruffles, with a sheer band crossing the body on the diagonal. Behind the model, at left, stands one of the two white industrial robots that painted the finale dress."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Tiered Lace Ruffles",
-          "description": "The black dress is composed of multiple horizontal layers of lace that create a dense, tiered texture. This repetition engages with The Grotesque and Abject through its resemblance to dark, organic decay or excessive biological layering. The weight of the lace creates a subtle movement as the model walks. It asserts a somber, gothic romanticism that dominates the runway presence."
+          "label": "Tiered Ruffles",
+          "description": "The ruffles run in close horizontal tiers to below the knee and end in an uneven hem. It is one of the few black looks in a collection of mostly natural tones: tan, beige and ivory."
         }
       ]
     },
@@ -168,14 +168,14 @@
         {
           "x": 53,
           "y": 50,
-          "label": "Woven Metallic Column",
-          "description": "The garment is woven from a stiff, metallic textile that creates a shimmering, rigid tube around the body. This material engages with Cyborg Manifestos by presenting a body encased in a protective, shimmering exoskeleton. The absence of traditional seams emphasizes the monolithic nature of the piece. It asserts the subject as a static, statuesque presence that defies the fluidity of fabric."
+          "label": "Woven Two-Piece",
+          "description": "An off-the-shoulder top and straight skirt in a stiff woven fabric with a dull metallic sheen. The top's neckline folds back into a deep standing cuff that sits across the shoulders like a yoke."
         },
         {
           "x": 72,
           "y": 60,
-          "label": "Extended Back Hem",
-          "description": "The fabric extends into a long, trailing panel at the back to create a sense of processional weight. Through Deconstructionist Logic the garment functions as both a sheath and a train to disrupt standard dress categories. The light reflects off the woven texture to create a liquid, shimmering effect during movement. It completes the transformation of the model into a metallicized, non-human entity."
+          "label": "Falling Side Panel",
+          "description": "A loose panel drops from the side of the skirt to a long point, so the hem swings out of line as the model walks."
         }
       ]
     },
@@ -185,14 +185,14 @@
         {
           "x": 55,
           "y": 30,
-          "label": "Halter Leather Top",
-          "description": "The bodice is a simple, tan leather halter that fastens at the neck and leaves the back entirely exposed. Through the lens of Body Politics the leather suggests a raw, animalistic contrast to the mechanical fan skirt. The smooth surface of the hide highlights the organic curves of the model's back. It asserts a primal, biological anchor for the architectural intervention below."
+          "label": "Halter Top on a Plinth",
+          "description": "A pale top with a high halter neck, lit by a single spotlight. The model stands on one of the circular plinths set into the stage floor, on which models turned like figures in a music box."
         },
         {
           "x": 58,
           "y": 50,
-          "label": "Laser Cut Fan Skirt",
-          "description": "The skirt is composed of a rigid, laser-cut fan that opens out from the waist in a perfect semi-circle. This element engages with Deconstructionist Logic by utilizing the mechanics of a handheld object to construct a wearable garment. The delicate perforations in the material allow light to pass through and create shadows on the floor. It refuses the traditional wrap of a skirt to assert a purely geometric, rotating volume."
+          "label": "Balsa-Wood Fan Skirt",
+          "description": "A rigid skirt of balsa wood, cut into strips, punched and splayed around the hips like the ribs of an open fan. Beneath it she wears brown cut-work shorts."
         }
       ]
     },
@@ -202,14 +202,14 @@
         {
           "x": 52,
           "y": 35,
-          "label": "Embroidered Floral Vine",
-          "description": "A dark, embroidered vine with large floral blossoms is applied across the torso and skirt. Through Post-Humanism the embroidery acts as a biological parasite that appears to be growing directly out of the garment. The three-dimensional quality of the flowers adds a sculptural layer to the flat fabric. It completes the vision of a body reclaiming itself through a fusion with botanical nature."
+          "label": "Flowering Vine",
+          "description": "A dark, raised vine with large pale flowers climbs diagonally across a sand-coloured dress with a soft funnel neck. The climbing plant recalls the designs of the Arts and Crafts movement that the collection drew on."
         },
         {
           "x": 50,
           "y": 71,
-          "label": "Distressed Burlap Hem",
-          "description": "The dress features a raw, frayed hemline that reveals the coarse fibers of the burlap-like textile. This material choice engages with The Grotesque and Abject by elevating a low, industrial fabric to the level of high fashion. The visible threads create a halo of decay around the model's knees. It refuses the finished edge to emphasize the material's humble, organic origins."
+          "label": "Fringed Hem",
+          "description": "The coarse fabric ends in a loose fringe instead of a finished hem. Behind, another model walks away in a laced leather harness and a long tiered lace skirt."
         }
       ]
     },
@@ -219,14 +219,14 @@
         {
           "x": 56,
           "y": 42,
-          "label": "Brown Leather Girdle",
-          "description": "A wide brown leather girdle with multiple buckles cinches the waist and hips with aggressive force. This element engages with Body Politics by referencing orthopedic corsetry and medical correction as high-fashion fetish. The rigid leather contrasts sharply with the delicate lace undergarment. It asserts a mood of prosthetic constraint that defines the central silhouette."
+          "label": "Moulded Leather Pants",
+          "description": "Brown leather pants moulded to the hips and fastened with two buckled tan straps, worn over a lace camisole. The V&A traces these moulded, buckled pieces to the prosthetics workshops of Queen Mary's Hospital, Roehampton, after the First World War."
         },
         {
           "x": 67,
           "y": 72,
-          "label": "Ruffled Lace Train",
-          "description": "A long train of tiered lace ruffles extends from the back of the leather girdle to trail on the floor. Through the lens of Deconstructionist Logic the train is detached from a full dress to become a secondary, decorative appendage. The frothiness of the lace creates a romantic shadow against the hard leather above. It refuses a singular garment identity to present a hybrid of armor and lingerie."
+          "label": "Lace Side Train",
+          "description": "Tiers of cream lace fall from one hip to the floor as a single train, leaving the other leg bare."
         }
       ]
     },
@@ -236,14 +236,14 @@
         {
           "x": 48,
           "y": 30,
-          "label": "Molded Leather Cuirass",
-          "description": "The bodice is a rigid, brown leather shell that is anatomically molded to follow the contours of the chest. This piece engages with Cyborg Manifestos by replacing the soft skin with a protective, inanimate hide. The lacing details along the sides suggest a process of enclosure and permanent fixation. It completes the collection's obsession with the hard shell versus the soft interiority of the body."
+          "label": "Leather Corset",
+          "description": "Aimee Mullins in a corset of moulded brown leather with a high neck, a seam laced like crude stitching running diagonally from neck to hip, and its waist strapped with a tan belt, over a skirt of cream silk lace. She later recalled that the high neck held her head up like a brace, so she could not look down to find the turning plinths in the floor."
         },
         {
           "x": 33,
           "y": 90,
-          "label": "Textured Lace-Up Ankle Boots",
-          "description": "A pair of dark, embossed leather ankle boots closes with fine lacing that climbs toward the calf. This detail engages with Body Politics by echoing the diagonal lacing of the cuirass above. The boots ground the ensemble in a utilitarian, almost orthopaedic register rather than a conventional evening shoe. The matte texture absorbs light in contrast to the frothy ivory lace tiers falling around them. It refuses a delicate finish to complete the look's tension between armour and softness."
+          "label": "Carved Wooden Legs",
+          "description": "What look like knee-high wooden boots are Mullins's prosthetic legs: solid ash, made by Bob Watts of Dorset Orthopaedic in the shape of Victorian boots with a Louis heel and pointed toe, with vines and leaves carved by Paul Ferguson in place of laces. Mullins said that nobody in the audience knew they were prosthetic."
         }
       ]
     },
@@ -253,14 +253,14 @@
         {
           "x": 48,
           "y": 15,
-          "label": "Shimmering Mesh Face Mask",
-          "description": "A hood of glittering mesh completely obscures the model's face to erase individual identity. This erasure engages with The Grotesque and Abject by transforming the human head into a faceless, monolithic object. The sparkle of the mesh creates a digital, static effect that disrupts the viewer's gaze. It refuses the traditional fashion portrait in favor of a totalizing, decorative objectification."
+          "label": "Glittering Hood",
+          "description": "A close hood of glittering mesh covers the whole head and face and joins a matching short-sleeved top. Lit by a single spotlight against the dark stage, the model becomes a shimmering, faceless figure."
         },
         {
           "x": 45,
           "y": 75,
-          "label": "Embellished White Skirt",
-          "description": "The long white skirt is decorated with intricate silver floral motifs that echo the texture of the mask above. Through Deconstructionist Logic the embellishment is dispersed across the fabric like a digital glitch or organic sprawl. The weightless quality of the fabric provides a soft contrast to the rigid mask. It completes the look of a spectral, shimmering figure that moves between the material and the digital."
+          "label": "Embroidered Sheer Skirt",
+          "description": "A long, sheer ivory skirt embroidered with silver flowers and leaves, close over the hips and falling straight to the ankle."
         }
       ]
     },
@@ -270,14 +270,14 @@
         {
           "x": 50,
           "y": 33,
-          "label": "Belted Empire Waist",
-          "description": "A simple leather belt cinches the white cotton fabric high on the chest to create a voluminous flare below. Through the lens of Body Politics the belt acts as a point of structural restraint that directs the flow of the garment. The purity of the white fabric serves as a necessary contrast to the chaotic paint spray. It completes the silhouette as a victim of a high-tech, performative assault."
+          "label": "Belted Trapeze Dress",
+          "description": "Shalom Harlow in the finale dress: white cotton muslin cut as a strapless trapeze, belted high under the bust, over an underskirt of white tulle. She stood on a turning disc between two industrial robots."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Robotic Pigment Spray",
-          "description": "The dress surface is marked by erratic splashes of acidic yellow and black paint delivered by industrial machines. This visible trauma engages with Cyborg Manifestos to record a violent encounter between technology and craft. The drips and splatters represent the loss of human control in the creative process. It asserts the body as a passive canvas for mechanical intervention."
+          "label": "Robot-Sprayed Paint",
+          "description": "Black and acid-yellow paint sprayed by the robots as the disc turned, with spatter across Harlow's arms and chest. McQueen credited Rebecca Horn's installation High Moon (1991) and said the robots took a week to program."
         }
       ]
     }
@@ -288,33 +288,49 @@
     "politics": "Body Politics & Corporeal Interventions",
     "theories": "Post-Humanism",
     "gender": "Womenswear",
-    "materials": "Biological Ephemera",
-    "geography": "London (BFC)",
-    "anatomy": "Prosthetic Extension",
+    "materials": "Plant-Based Cellulose | Molded Leather | Heavyweight Lace | Woven Materials | Reflective & Refractive Media",
+    "geography": "London (BFC) | Industrial / Warehouse Site",
+    "anatomy": "Prosthetic Extension | Sartorial Restriction",
     "format": "Theatrical Stage Performance"
   },
   "notes": {
-    "provenance": "Alexander McQueen presented his thirteenth runway show, simply titled No. 13, during London Fashion Week in September 1998 as a Spring/Summer 1999 Ready-to-Wear collection. The show opened with Paralympic athlete and double amputee Aimee Mullins wearing a bespoke pair of wooden prosthetic legs carved from solid ash by Bob Watts of the Dorset Orthopaedic Centre, with intricate decorative carving executed by woodcarver and gilder Paul Ferguson. The prosthetic design was inspired by Louis XIV-style furniture and the period woodcarving tradition of Grinling Gibbons. The show culminated in the now-iconic finale in which model Shalom Harlow, positioned on a rotating platform, had her white strapless gown spray-painted by two industrial robotic arms. The presentation was staged within a warehouse space, its format functioning as a live theatrical and performance art event rather than a conventional runway.",
-    "strategy": "McQueen's structural logic treated the prosthetic not as a medical necessity to be concealed but as a site of highly visible, customised architectural construction. Watts faced the technical challenge of engineering a solid one-block wooden leg with internally carved sockets accommodating Mullins's residual limbs, eliminating the need for external straps while allowing a graceful gait. The external geometry was resolved as a Victorian knee-length boot form, with a Louis heel, slim ankle, and pointed toe. Kinetic movement was solved through clog mechanics, with the sole curved upward at the toe to enable forward roll. In place of lacing, Ferguson carved intricate vines and foliage directly into the surface of the wood. The finale deployed industrial robotics as an agent of aesthetic violence, structuring the destruction of the garment as a live event witnessed in real time by the front row, ensuring immediate editorial dominance and foreclosing any conventional press-release narrative.",
-    "critique": "No. 13 constitutes a foundational document of Post-Humanism in fashion, systematically dismantling the boundary between the biological body and its technological supplement. By placing Mullins on the runway in hand-carved ash prosthetics, McQueen transformed a clinical medical device into a symbolic object of radical self-authorship, directly challenging ableist beauty standards that demand the unmarked, normative physique. The intervention drew an explicit historical parallel between the corset -- an orthopaedic device aestheticised into a fashion object -- and the prosthetic, proposing both as architectures of corporeal negotiation. The wooden legs, coded simultaneously as grotesque and beautiful, enacted The Subverted Gaze, forcing the audience into an unstable position between desire and uncanny dread. The finale extended this logic into its most violent register: Harlow, stripped of agency on the rotating platform, became the passive subject of a panoptic, non-consensual mechanical assault, her garment destroyed by algorithmic precision. The total sequence positions the human body as a site of perpetual negotiation between biological fragility and technological overwriting."
+    "provenance": "No. 13, Alexander McQueen's thirteenth show, was staged for Spring/Summer 1999 on 27 September 1998 at the Gatliff Road Warehouse, a disused bus depot in Victoria, London. The production designer Joseph Bennett laid a bare runway of unvarnished boards under a low, lit ceiling, with circular plinths set into the floor on which models turned like figures in a music box. The soundtrack was the Beastie Boys. The collection looked to the Arts and Crafts movement: balsa wood cut into strips and punched to make fan skirts and winged bodices, raffia, tiered lace, and moulded leather bodices and pants buckled like medical corsetry, modelled on the prosthetics workshops of Queen Mary's Hospital, Roehampton, after the First World War. The Paralympic athlete Aimee Mullins opened the show, and walked twice, on prosthetic legs commissioned for her. Bob Watts of Dorset Orthopaedic made them as solid blocks of ash, shaped after a Louis XIV-style table, and the woodcarver and gilder Paul Ferguson carved vines and leaves up them in the manner of Grinling Gibbons. (Some catalogues, including the Met's, give the wood as elm. Watts's own account and Mullins's give ash.) Mullins received the legs on the day of the show and had seven hours to learn to walk in them. For the finale the former ballet dancer Shalom Harlow stood on a turning disc between two industrial robots hired from a car plant, which sprayed her white cotton muslin trapeze dress with black and acid-yellow paint. McQueen said the sequence was inspired by Rebecca Horn's installation High Moon (1991). A lace dress from the collection with a moulded brown leather collar, chosen by Susannah Frankel, was named Dress of the Year.",
+    "strategy": "No. 13 set handwork against machinery and made both part of the performance. The prosthetic legs were engineered before they were decorated. Bob Watts carved the sockets out from inside a single block of ash, so that they held Mullins's residual limbs without straps. He curved the sole up at the toe like a clog so that she could roll forward onto it, and gave the outside the form of a Victorian knee-length boot with a Louis heel, a slim ankle and a pointed toe. Paul Ferguson's carving took the place of the boot's laces. McQueen chose not to put Mullins in her running legs. He said the point was for her to blend in with the other models, and in the show she wore what they wore, a moulded leather corset over a lace skirt. The rest of the collection was built the same way, by hand and from natural materials: leather bodices with high, rigid necks that held the head upright, balsa wood cut and punched into fans and wings, and ruffled lace that softened them. Against all of this the finale was exactly programmed. McQueen said the robots took a week to program, and the sequence was choreographed as a dance that turns to attack, the machines seeming to wake and inspect Harlow before spraying her as the disc turned. Harlow has said that she and McQueen never discussed the moment beforehand, which left her reaction on the night unrehearsed.",
+    "critique": "No. 13 asks who decides what a body is for. Aimee Mullins's legs were not hidden or apologised for. They were the most elaborately made objects on the runway, and, as she later said, nobody in the audience knew they were prosthetic. That inverts the usual logic of disability on display: the corrective device becomes the luxury object, and the question is no longer whether her body is normal but whether anyone could tell. The leather corsetry makes the same argument from the other side. Taking its forms from the Roehampton workshops that fitted soldiers who had lost limbs in the First World War, it points to fashion's own long history of reshaping bodies, with collars that held models' heads up as firmly as any brace. Here the body politics are worked out in materials rather than slogans. The finale then sets a collection built on Arts and Crafts handwork against industrial production. The V&A reads it as a counterpoint to William Morris's distrust of the machine. Harlow's own account is less tidy. She describes the robots growing 'aggressive and frenetic' and herself losing control of the moment, ending in something close to surrender before the audience. That ambivalence is the show's real subject: at the turn of the century, a body still made by hand and increasingly made by machines, and the uncanny pleasure of watching the two meet. It is a post-human question, asked in carved wood and lace."
   },
   "sources": [
     {
-      "title": "Dress, No. 13, spring/summer 1999",
-      "publication": "The Metropolitan Museum of Art — Alexander McQueen: Savage Beauty",
-      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-no-13",
+      "author": "Kate Bethune",
+      "title": "Encyclopedia of Collections: No. 13",
+      "publication": "V&A, The Museum of Savage Beauty (from Alexander McQueen, ed. Claire Wilcox, V&A Publishing)",
+      "date": "2015",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-no-13/",
       "type": "catalogue"
     },
     {
-      "title": "The Magnificent Impact of Alexander McQueen SS99",
-      "publication": "AnOther Magazine",
-      "url": "https://www.anothermag.com/fashion-beauty/9225/the-magnificent-impact-of-alexander-mcqueen-ss99",
-      "type": "article"
+      "title": "Prosthetic legs, No. 13, Spring/Summer 1999",
+      "publication": "V&A, The Museum of Savage Beauty",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/mcq/prosthetic-legs/",
+      "type": "catalogue"
     },
     {
-      "title": "Remembering the Potent Performance Art of Alexander McQueen's Collection No. 13—20 Years Later",
-      "publication": "Vogue (via Yahoo Lifestyle)",
-      "url": "https://www.yahoo.com/lifestyle/remembering-potent-performance-art-alexander-040000934.html",
+      "title": "Ensemble, No. 13, spring/summer 1999",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/ensemble-no-13/",
+      "type": "catalogue"
+    },
+    {
+      "title": "Dress, No. 13, spring/summer 1999",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-no-13/",
+      "type": "catalogue"
+    },
+    {
+      "author": "Susannah Frankel",
+      "title": "The Magnificent Impact of Alexander McQueen SS99",
+      "publication": "AnOther Magazine",
+      "date": "2016-10-31",
+      "url": "https://www.anothermag.com/fashion-beauty/9225/the-magnificent-impact-of-alexander-mcqueen-ss99",
       "type": "article"
     }
   ],
@@ -324,9 +340,9 @@
     "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/alexander-mcqueen"
   },
   "vibes": [
-    "cyborg body",
-    "post-human spectacle",
-    "dark theatrics",
+    "carved wood",
+    "arts and crafts",
+    "man versus machine",
     "armour as skin",
     "body as sculpture"
   ]
