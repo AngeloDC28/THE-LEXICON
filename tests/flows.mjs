@@ -326,6 +326,66 @@ async function main() {
       expect(r.about && r.about !== 'About', 'nav_about in French is "' + r.about + '"');
     });
 
+    await flow('phone Back closes a sheet before leaving the show', browser, async (page) => {
+      // Open the show from the archive, as a reader would, so Back has somewhere to go.
+      await page.evaluate(() => document.dispatchEvent(new CustomEvent('lexicon:navigate', { detail: { id: 'gaultier-ss94' } })));
+      await page.waitForTimeout(1200);
+      const state = () => page.evaluate(() => ({
+        show: document.getElementById('app-root').classList.contains('detail-mode-active'),
+        notes: !document.getElementById('mobile-notes-sheet').classList.contains('hidden'),
+        menu: document.getElementById('index-panel').classList.contains('translate-x-0'),
+        path: location.pathname,
+      }));
+      // 1. Back closes the notes sheet, and the show stays open.
+      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      await page.waitForTimeout(400);
+      expect((await state()).notes, 'the notes sheet did not open');
+      await page.goBack(); await page.waitForTimeout(600);
+      let st = await state();
+      expect(!st.notes, 'Back did not close the notes sheet');
+      expect(st.show && st.path.startsWith('/entry/'), 'Back from the notes sheet left the show (' + st.path + ')');
+      // 2. Closing with the ✕ leaves no extra history step: Back now leaves the show.
+      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      await page.waitForTimeout(400);
+      await page.evaluate(() => document.getElementById('btn-close-mobile-notes').click());
+      await page.waitForTimeout(600);
+      await page.goBack(); await page.waitForTimeout(800);
+      st = await state();
+      expect(!st.show, 'after closing the sheet with its X, Back still did not leave the show');
+      // 3. Back closes the menu drawer.
+      await page.evaluate(() => document.getElementById('btn-hamburger').click());
+      await page.waitForTimeout(700);
+      expect((await state()).menu, 'the menu did not open');
+      await page.goBack(); await page.waitForTimeout(600);
+      expect(!(await state()).menu, 'Back did not close the menu');
+    });
+
+    await flow('phone: swipe down closes the hotspot sheet; text fields are 16px', browser, async (page) => {
+      await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      await page.evaluate(() => [...document.querySelectorAll('.hotspot-btn')][0]?.click());
+      await page.waitForTimeout(500);
+      const open = () => page.evaluate(() => document.getElementById('mobile-hotspot-sheet').classList.contains('open'));
+      expect(await open(), 'the hotspot sheet did not open');
+      await page.evaluate(async () => {
+        const el = document.getElementById('mobile-hotspot-sheet');
+        const r = el.getBoundingClientRect();
+        const x = r.left + r.width / 2, y = r.top + 20;
+        const touch = (yy) => new Touch({ identifier: 1, target: el, clientX: x, clientY: yy });
+        el.dispatchEvent(new TouchEvent('touchstart', { touches: [touch(y)], bubbles: true }));
+        for (let d = 20; d <= 200; d += 30) {
+          el.dispatchEvent(new TouchEvent('touchmove', { touches: [touch(y + d)], bubbles: true }));
+          await new Promise(res => setTimeout(res, 16));
+        }
+        el.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [touch(y + 200)], bubbles: true }));
+      });
+      await page.waitForTimeout(500);
+      expect(!(await open()), 'swiping down did not close the hotspot sheet');
+      const small = await page.evaluate(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select, textarea')]
+        .filter(i => parseFloat(getComputedStyle(i).fontSize) < 16).map(i => i.id || i.name || i.type));
+      expect(small.length === 0, 'text fields under 16px (iOS zooms on focus): ' + small.join(', '));
+    });
+
     await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
       const r = await page.evaluate(async () => {
         const txt = await (await fetch('/database.js')).text();
