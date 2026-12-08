@@ -2,14 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller } from './core-utils.js?v=a1a9c0f';
-import { AppState, updateHash } from './core-state.js?v=a1a9c0f';
-import { getFilteredEntries } from './search-engine.js?v=a1a9c0f';
-import { getTranslation } from './translations.js?v=a1a9c0f';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=a1a9c0f';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=a1a9c0f';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=a1a9c0f';
-import { safeCover } from './categories.js?v=a1a9c0f';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller } from './core-utils.js?v=a066100';
+import { AppState, updateHash } from './core-state.js?v=a066100';
+import { getFilteredEntries } from './search-engine.js?v=a066100';
+import { getTranslation } from './translations.js?v=a066100';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=a066100';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=a066100';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=a066100';
+import { safeCover } from './categories.js?v=a066100';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=a066100';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -90,6 +91,23 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
     renderHotspots(entry, $('detail-image-wrapper'));
     setupSwipeGestures(archiveData, callbacks);
   });
+
+  // The title, summary and photo are drawn from database.js straight away;
+  // the notes, sources and hotspot text arrive in the show's own file (a
+  // few KB) and are drawn as soon as it lands, if the reader is still here.
+  if (!isFullEntry(entry)) {
+    $('sticky-note-container')?.setAttribute('aria-busy', 'true');
+    loadFullEntry(entry).then(() => {
+      $('sticky-note-container')?.removeAttribute('aria-busy');
+      if (AppState.selectedEntryId !== entry.id || !isFullEntry(entry)) return;
+      renderBrutalistNodes(entry);
+      renderStickyOverlay(entry);
+      renderSources(entry);
+      // Hotspot buttons need no redraw: their text is read from the same
+      // objects when shown, and loadFullEntry filled it in.
+      document.dispatchEvent(new CustomEvent('lexicon-detail-text-loaded', { detail: { id: entry.id } }));
+    });
+  }
 
   // Setup control panel listeners
   setupDetailControls();
@@ -447,7 +465,6 @@ function renderImage(entry, callbacks) {
   const creditEl = $('detail-image-credit');
   if (creditEl) {
     const slug  = entry.id || '';
-    const contactHref = `mailto:info@thelexicon.xyz?subject=Image%20credit%3A%20${encodeURIComponent(slug)}`;
     // The fallback used to read "Source: <Brand> press archive", which was
     // an invented attribution. If the credit isn't confirmed yet, say so.
     const credit = entry.photo_credit
@@ -458,7 +475,7 @@ function renderImage(entry, callbacks) {
       ? ` · via <a href="${escapeHtml(src.url)}" class="underline hover:text-acid focus:text-acid transition-colors" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)}</a>`
       : '';
     const mistakeHref = `mailto:info@thelexicon.xyz?subject=${encodeURIComponent(`Problem with ${entry.title || slug}`)}`;
-    creditEl.innerHTML = `<span>${credit}</span>${via} · <a href="${contactHref}" class="underline hover:text-acid focus:text-acid transition-colors">Rights holder?</a> · <a href="${mistakeHref}" class="underline hover:text-acid focus:text-acid transition-colors">Spotted a mistake?</a>`;
+    creditEl.innerHTML = `<span>${credit}</span>${via} · <a href="${mistakeHref}" class="underline hover:text-acid focus:text-acid transition-colors">Spotted a mistake?</a>`;
   }
 
   // Image counter dots

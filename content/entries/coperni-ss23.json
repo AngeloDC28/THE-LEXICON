@@ -3,7 +3,7 @@
   "id": "coperni-ss23",
   "title": "Coperni SS 2023",
   "subtitle": "",
-  "summary_plain": "Bella Hadid walked on stage almost bare and a liquid dress was sprayed onto her body in front of the audience. It went viral because it was made to be filmed, not photographed.",
+  "summary_plain": "Bella Hadid walked out in nude underwear and stood still while a dress was sprayed onto her body from a liquid, in front of the audience. It was made to be filmed: the clip spread around the world within hours.",
   "year": 2023,
   "season": "SS",
   "published": "2026-05-21",
@@ -14,8 +14,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Asymmetrical Cut-Out Dress",
-          "description": "The asymmetrical cut-out dress drapes softly over the body in a dark fluid fabric. It features a massive diagonal void across the chest that completely exposes the right breast and torso. This structural logic utilizes corporeal objectification to frame the bare skin as a central visual element. The dark material falls cleanly to the knee with an uneven hem. A subtle knot sits at the right hip. The garment asserts a highly provocative and unsettling take on cinematic eveningwear."
+          "label": "Diagonal Cut-Out Dress",
+          "description": "A fluid black one-shoulder dress cut open in a long diagonal from the shoulder to the waist, baring the side of the chest and torso, and gathered into a twist at the hip. The skirt falls to an uneven hem with a high slit and a loose panel at the side."
         }
       ]
     },
@@ -25,14 +25,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Spliced Satin Minidress",
-          "description": "The spliced satin minidress tightly binds the torso and hips in a smooth highly reflective black textile. It features an asymmetrical neckline and a deep diagonal cut revealing a sheer lace underlayer across the chest. This tailoring choice engages with the mechanics of virality by creating a hyper-sexualized and highly recognizable \"It-girl\" silhouette designed specifically for digital consumption. The shiny fabric catches the clinical lighting fiercely. The skirt drops sharply to expose the right leg entirely. The garment asserts an aggressive commercialized glamour that rejects subtlety."
+          "label": "One-Shoulder Satin Dress",
+          "description": "A short black satin dress with a single strap and a diagonal opening across the bust that shows black lace beneath. A long draped panel falls from the hip, and the skirt is slit high on one side."
         },
         {
           "x": 35,
           "y": 60,
-          "label": "Solid Glass Swipe Bag",
-          "description": "The solid glass Swipe bag is gripped tightly in the right hand. It utilizes actual thick transparent glass to recreate the brand's signature accessory. This object engages with tech-integrated hardware by elevating a functional item into a fragile heavy and structurally uncompromising piece of industrial design. The smooth surface reflects light like a distorted mirror. It features a subtle metallic clasp. The accessory completes the look by asserting the brand's obsession with pushing material boundaries."
+          "label": "Glass-Like Bag",
+          "description": "A small teardrop-shaped bag in a dark, iridescent material with the sheen of blown glass, decorated with a silver flower and carried by its top in one hand."
         }
       ]
     },
@@ -42,14 +42,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Structured Floral Leather Top",
-          "description": "The structured floral leather top frames the upper body in a rigid highly reflective black hide printed heavily with bright pink flowers. It features a deep unfastened V-neckline. This outerwear choice applies the concept of techno-sartorial synthesis by rendering a traditional romantic motif in a slick fetishistic material. The stiff fabric holds a sharp boxy shape over the torso. The short sleeves end bluntly above the elbow. The garment asserts an imposing and slightly toxic posthuman posture."
+          "label": "Floral Cropped Jacket",
+          "description": "A short-sleeved, cropped jacket in a glossy black fabric printed with large magenta flowers, worn open over bare skin, with padded square shoulders and notched lapels."
         },
         {
           "x": 50,
           "y": 55,
-          "label": "Matching Floral Hotpants",
-          "description": "The matching floral hotpants tightly encase the hips in the exact same glossy printed leather. They truncate sharply to leave the legs entirely exposed. This styling choice engages with the female body as canvas by minimizing the physical fabric to maximize corporeal exposure. The dark material absorbs light heavily outside of the bright floral prints. They sit high on the natural waist. The piece completes the look by forcing an incredibly abbreviated and aggressive lower silhouette."
+          "label": "Matching Floral Shorts",
+          "description": "High-waisted shorts in the same glossy floral print, cut very short. A long, narrow bag in the print is carried at her side."
         }
       ]
     },
@@ -59,14 +59,14 @@
         {
           "x": 50,
           "y": 25,
-          "label": "Floral Neoprene Crop Top",
-          "description": "The floral neoprene crop top clings tightly to the upper body in a thick spongy synthetic textile. It features a bright pink floral print on a stark black background. This material strategy utilizes the mechanics of virality by creating a highly graphic and easily readable garment for the digital algorithm. The high neckline hugs the throat securely. The hem is violently truncated to expose the entire midriff. The top asserts a sporty but highly stylized silhouette."
+          "label": "Floral Mock-Neck Top",
+          "description": "A close-fitting black top with a mock neck and short sleeves, cropped above the waist and printed with the same magenta flowers. Yellow-tinted visor glasses wrap the eyes."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Low-Rise Tailored Trousers",
-          "description": "The low-rise tailored trousers drop cleanly from the hip in a dark matte fabric. They feature a subtle contrasting waistband. This tailoring approach applies a relaxed formal baseline to anchor the bright sporty top. The fabric falls cleanly over dark open-toed footwear. The fit is relatively loose through the thigh. The trousers complete the ensemble by grounding the highly saturated upper volume."
+          "label": "Wide Black Trousers",
+          "description": "Plain black trousers cut straight and full from the hip to the floor. The simplest shape in the look keeps the attention on the print above."
         }
       ]
     },
@@ -76,14 +76,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Exaggerated Shoulder Bomber",
-          "description": "The exaggerated shoulder bomber structures the upper body in a smooth pale blue synthetic fabric. It pushes the shoulder line drastically upward and outward into harsh geometric points. This structural extreme applies monolithic massing by transforming a classic casual jacket into an imposing architectural carapace. The shiny material catches light softly. The front is zipped cleanly down the center. The outerwear asserts an unyielding and intimidating physical presence."
+          "label": "Pointed-Shoulder Bomber",
+          "description": "A pale blue satin bomber jacket, zipped to the chest, with the shoulders built up into sharp points and a zipped pocket on the sleeve."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "High-Cut Satin Bodysuit",
-          "description": "The high-cut satin bodysuit tightly encases the hips and groin in a matching pale blue textile. It leaves the legs entirely exposed to the top of the thigh. This sartorial choice engages with corporeal objectification by applying the aesthetics of vintage swimwear to a modern runway look. The smooth fabric clings tightly to the body. A subtle waistband detail mirrors the jacket above. The piece completes the silhouette by creating a massive contrast in volume between the heavy top and bare legs."
+          "label": "High-Cut Briefs",
+          "description": "Matching pale blue satin briefs cut high on the hip leave the legs bare beneath the cropped, wide-shouldered jacket, putting all the volume at the top of the body."
         }
       ]
     },
@@ -93,8 +93,8 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Deconstructed Bustier Dress",
-          "description": "The deconstructed bustier dress wraps the torso in a stark black and white textile. It features deep angular cutouts at the waist and a prominent structural bra cup. This structural logic engages with the mechanics of virality by engineering a hyper-exposed \"Y2K revival\" silhouette. The sheer white fabric is heavily textured with subtle shimmering dots. The black detailing outlines the sharp geometric cuts. The garment asserts a highly calculated approach to bodily exposure."
+          "label": "Moulded-Cup Minidress",
+          "description": "A short white dress in a lightly glittering fabric, with moulded black bra cups at the bust, cut-outs at the sides of the waist and a flared, uneven skirt."
         }
       ]
     },
@@ -104,8 +104,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Asymmetrical Jersey Maxi Dress",
-          "description": "The asymmetrical jersey maxi dress drapes heavily across the body in a dense black fabric. It features aggressive diagonal cutouts exposing the chest and a massive slit up the left thigh. This tailoring extreme applies corporeal objectification to frame the bare skin within severe architectural voids. The soft fabric pools heavily at the floor on the right side. The neckline wraps tightly around the throat. The dress asserts an imposing and slightly sinister monolithic presence."
+          "label": "Cut-Out Jersey Gown",
+          "description": "A long black jersey dress with short sleeves, a crossing cut-out over the chest and a metal ring at the hip, slit to the top of the thigh and falling to a trailing hem."
         }
       ]
     },
@@ -115,8 +115,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed Hardware Dress",
-          "description": "The deconstructed hardware dress splices white fluid fabric together using massive continuous rows of industrial hook-and-eye closures. It drapes erratically over the body. This material application utilizes tech-integrated hardware to build a garment that appears barely held together by metal teeth. The sheer fabric falls in chaotic asymmetrical panels over the hips. The right shoulder is entirely exposed. The garment asserts a fragile and slightly ruined aesthetic."
+          "label": "Metal-Trimmed White Dress",
+          "description": "A fluid white dress with one shoulder dropped, its seams traced in chunky silver metal trim like oversized zip teeth, ending in a long, uneven handkerchief hem."
         }
       ]
     },
@@ -126,8 +126,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Asymmetrical Zipper Dress",
-          "description": "The asymmetrical zipper dress tightly encases the torso and hips in a smooth black fabric. It features two continuous metal zippers coiling chaotically around the entire body. This structural logic engages with the mechanics of virality by turning functional hardware into a massive spiral graphic motif. The dark material absorbs light heavily. The hem is uneven and features a long trailing strip of fabric. The piece completes the silhouette by asserting a highly engineered and slightly fetishistic approach to eveningwear."
+          "label": "Spiralling Metal Trim",
+          "description": "A black dress with one sleeve slipping off the shoulder, wrapped in two lines of the same chunky silver trim that spiral down around the body, with a long panel falling from one side of the hem."
         }
       ]
     },
@@ -137,14 +137,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Solidified Fabrican Dress",
-          "description": "The solidified Fabrican dress tightly encases the torso and hips in a stark white non-woven textile. It represents the exact culmination of the live performative fabrication. This material extreme applies real-time chemical assembly by transforming a liquid polymer suspension into a wearable garment directly upon the flesh. The bright white material hugs every contour of the natural anatomy perfectly. The neckline is folded down awkwardly off the shoulders. The garment asserts a purely scientific approach to sculptural conformity."
+          "label": "Sprayed Fabrican Dress",
+          "description": "Bella Hadid in the dress sprayed onto her minutes earlier: a fitted white slip formed from Fabrican, a liquid of fibres in a polymer solution that dries into fabric as it lands. Dezeen compared its texture to suede."
         },
         {
           "x": 55,
           "y": 65,
-          "label": "Manually Altered Slit",
-          "description": "The manually altered slit cuts violently up the left thigh to expose the bare leg entirely. It features a raw jagged edge where the solidified material was hacked with scissors. This structural intervention engages with the performative material genesis by revealing the hasty on-stage finishing process. The stiff fabric lacks fluid drape. The high cut allows the model to walk off the platform. The detail completes the dress by injecting a necessary functional mobility into the restrictive chemical shell."
+          "label": "Hand-Cut Slit and Straps",
+          "description": "After the spraying the dress was finished by hand on stage, shortened, cut to a high slit up the leg and eased off the shoulders. FashionUnited names the person who did it as Coperni's head of design, Charlotte Raymond."
         }
       ]
     }
@@ -153,17 +153,17 @@
     "brand": "Coperni",
     "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
     "politics": "Techno-Politics & Digital Identities | Body Politics & Corporeal Interventions",
-    "theories": "Post-Humanism | Surrealism | Aesthetic Philosophy | Object-Oriented Ontology",
+    "theories": "Post-Humanism | Techno-Couture",
     "gender": "Womenswear",
-    "materials": "Biospray Polymer | Acetate | Structural Resin | Metallic Mesh | Technical Jersey",
+    "materials": "Biospray Polymer | Technical Jersey | Shiny Synthetic Fabrics | Assembled Non-Textile Hardware",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Anatomical Interaction | Prosthetic Extension | Displaced Anatomy and Padding",
-    "format": "Theatrical Stage Performance"
+    "anatomy": "Anatomical Interaction | Displaced Anatomy and Padding",
+    "format": "Traditional Runway | Performance Art / Live Action"
   },
   "notes": {
-    "provenance": "Sébastien Meyer and Arnaud Vaillant presented Coperni's Spring/Summer 2023 collection in September 2022 at the Palais de Chaillot in Paris, closing the show with one of the most widely documented moments in twenty-first century fashion history. In the finale, model Bella Hadid appeared on the runway in only underwear and heels; two technicians from the Barcelona-based biotechnology company Fabrican then spent approximately ten minutes applying a spray of biodegradable polymer fibres directly onto her body using pressurised canisters. The material — a non-woven fabric developed by Dr. Manel Torres at the Royal College of Art — dried in real time to form a fitted off-white dress that was simultaneously couture in its precision and industrial in its manufacture. The event was filmed, photographed, and shared across global media within hours, generating a scale of cultural attention that no fashion show had achieved since the era of Alexander McQueen's most theatrical presentations.",
-    "strategy": "The show's structural strategy positioned technology not as a finish applied to an otherwise conventional garment system but as the primary manufacturing process: the dress that closed the show had no pattern, no seam, no cutter, and no atelier — it was assembled directly on the body in public view. The broader collection reinforced this logic through its treatment of hardware: bag straps were engineered from architectural resin; closures were replaced with magnetic systems; garments were structured using technical mesh derived from aerospace materials. Meyer and Vaillant consistently position Coperni within a tradition of applied science rather than applied craft, sourcing collaborators from research institutions rather than textile mills.",
-    "critique": "The Coperni SS 2023 spray-dress finale is the defining fashion spectacle of the post-Instagram era: an event designed for the moving image rather than the still photograph, for sharing rather than for looking, for the immediate emotional hit rather than the sustained critical engagement. Its cultural significance is not diminished by this observation — the capacity to generate a universally legible image of fashion's capacity for transformation is itself a form of power. The dress raises the question that all genuinely technological fashion objects raise: at what point does the technology become the garment, and at what point does it remain a performance conducted on a garment? The Fabrican material produces a textile, and the textile produces a dress — but the process of production is the cultural content, not the object it generates."
+    "provenance": "Coperni, the Paris label of Sébastien Meyer and Arnaud Vaillant, showed its Spring/Summer 2023 collection on 30 September 2022 in the Salle des Textiles of the Musée des Arts et Métiers, Paris's museum of science and technology. The finale was Bella Hadid. She walked out in nude underwear, one arm across her chest, and stood on a lit platform while a team from Fabrican sprayed her with a liquid of fibres suspended in a polymer solution, which dried into a white fabric as it landed. The spraying took about fifteen minutes. A member of the Coperni team, named by FashionUnited as the head of design Charlotte Raymond, then finished it by hand, shortening it, cutting a slit up the leg and easing the straps off the shoulders. Fabrican was invented by the Spanish scientist and designer Manel Torres during doctoral research at the Royal College of Art and Imperial College London. He founded the company in 2003, and it works from the London Bioscience Innovation Centre. The fibres can be natural or synthetic, and the fabric can be re-dissolved and sprayed again. Hadid wrote afterwards that there had been no rehearsal. In the 48 hours after the show, the event's media impact value was measured at $26.3 million.",
+    "strategy": "The show's notes described a fusion of science and fashion, and the finale took that further than any garment on the runway could: a dress with no pattern, no seams and no sewing, made on the body in front of the audience. Staging it in a museum of science and technology, on a lit platform with the sprayers working around her, turned production itself into the spectacle. The rest of the collection set it up in a more familiar register. Black and white dresses were cut on the diagonal, with slashes and cut-outs across the chest and long uneven hems, and two were trimmed with chunky silver hardware that wraps and spirals around the body. A pale blue satin bomber had its shoulders pushed up into points, and a black print of magenta flowers ran across a cropped jacket, shorts and a top. Against all of this the finale dress is the plainest thing in the show, a white slip with a slit. Its whole interest lies in how it was made, which is why the minutes of spraying, rather than the finished dress, were what travelled.",
+    "critique": "The spray-on dress is the clearest case yet of a fashion show made for the moving image. A still photograph of the finished dress shows a plain white slip. The film of it being made, a nearly naked model slowly clothed by a team with spray guns, is what went around the world. That is a real achievement: few images have made the idea of fashion as transformation so immediately legible to so many people. It also raises the question every piece of technological fashion raises. Is the technology the garment, or a performance staged around one? FashionUnited asked at the time whether it was innovation or gimmick. Fabrican's case for itself, a fabric that can be dissolved and sprayed again, sits uneasily with an event whose success was counted in media impact rather than in clothes anyone went on to wear. And the most-watched moment of the season depended on one of the world's most photographed women standing almost naked while it was done to her. What Coperni produced live was a dress. What it actually made was the clip."
   },
   "sources": [
     {
@@ -174,18 +174,11 @@
       "date": "2022-10-04"
     },
     {
-      "title": "Bella Hadid Closed Coperni With a Spray-On Dress",
-      "publication": "Fashionista",
-      "url": "https://fashionista.com/2022/09/coperni-spring-2023-bella-hadid-spray-on-dress",
-      "type": "article",
-      "date": "2022-09"
-    },
-    {
       "title": "Innovation or gimmick: Coperni showcases spray-on fabric live at PFW",
       "publication": "FashionUnited",
       "url": "https://fashionunited.uk/news/fashion/innovation-or-gimmick-coperni-showcases-spray-on-fabric-live-at-pfw/2022100365482",
       "type": "article",
-      "date": "2022-10"
+      "date": "2022-10-03"
     }
   ],
   "photo_credit": "Courtesy of Coperni",

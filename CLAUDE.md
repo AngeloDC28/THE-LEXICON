@@ -26,8 +26,8 @@ generate are committed alongside them but **NEVER hand-edit**:
 
 | Source (edit this)                     | Built artifact (DO NOT edit)           |
 |---|---|
-| `content/entries/*.json`               | `database.js`                          |
-| `content/translations/<lang>.json`     | `js/modules/translations.js`           |
+| `content/entries/*.json`               | `database.js` (light: no notes, sources or hotspot text) + `data/entries/<id>.json` and `data/search.json` (not committed; rebuilt on deploy) |
+| `content/translations/<lang>.json`     | `js/modules/translations.js` (English) + `js/i18n/<lang>.json` (fetched by `loadLanguage`) |
 | (image headers via measure-images)     | `js/modules/image-dimensions.js`       |
 | `content/order.json`                   | (controls grid display order)          |
 
@@ -45,7 +45,7 @@ which runs them all in order.
 | `npm run sync-content-keys`   | Walk entries → add new English strings as keys in en.json       |
 | `npm run translate-content`   | Fill missing keys in <lang>.json via Anthropic or Gemini API    |
 | `npm run optimize-images`     | Resize >2400px + write WebP siblings + re-measure dimensions    |
-| `npm run build-data`          | Regenerate database.js from content/entries/                    |
+| `npm run build-data`          | Regenerate database.js + data/ from content/entries/            |
 | `npm run build-translations`  | Regenerate translations.js from content/translations/           |
 | `npm run measure-images`      | Refresh image dimensions cache (header-parse, zero-dep)         |
 | `npm run dev`                 | Vite dev server (hot reload — preferred over python http.server) |
@@ -178,3 +178,15 @@ THE LEXICON is undergoing a major redesign to position it as a **research termin
   comment explaining its purpose.
 - **thelexicon-code-review-v2.md** — full redesign specification with phase roadmap
 - **01–08 mockups** — visual reference for each major view and feature
+
+## Show data loading
+
+`database.js` carries every show without its long text, so the grid can draw
+from ~25KB (compressed) instead of ~190KB. A show's notes, sources and hotspot
+descriptions come from `data/entries/<id>.json`, fetched when it opens
+(`js/modules/entry-data.js` → `loadFullEntry`, which merges them into the same
+entry object). Code that reads `entry.notes`, `entry.sources` or a hotspot's
+`description` must run after `loadFullEntry(entry)` resolves, or use
+`entry.note_keys` if it only needs to know which notes exist. Free-text search
+over the notes uses `data/search.json`, fetched when the search box is focused.
+`npm run test:flows` checks all three.

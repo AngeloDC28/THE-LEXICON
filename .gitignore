@@ -46,6 +46,10 @@ yarn-error.log*
 /privacy/
 /terms/
 
+# Per-show text and the search text, written by build-data.mjs next to
+# database.js; rebuilt on every deploy.
+/data/
+
 # Deploy output — staged by stage-output.mjs at the end of preflight.
 /out/
 

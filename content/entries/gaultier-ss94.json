@@ -12,16 +12,22 @@
       "src": "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-01.jpg",
       "hotspots": [
         {
-          "x": 50,
-          "y": 40,
-          "label": "Trompe L'Oeil Bodice",
-          "description": "The trompe l'oeil bodice utilizes a printed mesh underlayer to simulate a heavily tattooed torso beneath a structured corset. It blurs the line between garment and bare skin. This material application engages with body politics by bringing marginalized subcultural body modification onto the Parisian runway. The corset features an 18th-century brocade pattern overlaid with heavy black lacing. It flattens rather than enhances the bust. The garment asserts a postmodern sensibility by layering historical restriction over simulated subcultural rebellion."
+          "x": 45,
+          "y": 55,
+          "label": "Tattoo-Print Mesh Top",
+          "description": "A long-sleeved top in a sheer stretch fabric printed with dense tattoo designs, fitted so closely that it reads as tattooed skin. Stacked beaded collars and strings of pearls sit over it."
+        },
+        {
+          "x": 47,
+          "y": 74,
+          "label": "Painted Tattoo",
+          "description": "A tribal design painted directly onto the bare stomach, between the printed top and the printed leggings, so that real skin and printed skin can barely be told apart."
         },
         {
           "x": 50,
-          "y": 65,
-          "label": "Draped Wool Culottes",
-          "description": "The draped wool culottes gather heavily at the waist and drop into a wide unstructured volume. They mimic the silhouette of a sarong or traditional dhoti. This structural logic relies on historical pastiche to introduce a fluid non-Western drape into the tailored ensemble. The dark brown fabric features an oversized knot sitting prominently below the corset. The wide legs hang loosely around the calves. The piece completes the \"Global Village Chic\" aesthetic by fusing an 18th-century jacket with a relaxed globalized lower half."
+          "y": 24,
+          "label": "Face Chains",
+          "description": "Fine chains hang across the face and join a nose ring to the hair, one of the real and fake body modifications worn throughout the show."
         }
       ]
     },
@@ -31,14 +37,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Classic Pinstripe Shirting",
-          "description": "The classic pinstripe shirting is tailored with severe traditional precision. It provides a crisp white foundation beneath the dark waistcoat. This garment choice engages with gender fluidity by placing a staple of masculine corporate wear directly onto a female body without altering its strict proportions. The collar is buttoned tightly to the throat. The cuffs extend bluntly past the wrists. The piece asserts a rigid formality that deliberately contrasts with the heavy facial jewelry and subcultural styling."
+          "label": "Knotted Pinstripe Tabard",
+          "description": "A long brown pinstripe panel, knotted over the chest and falling open to the shins, worn over tattoo-printed sleeves and a bare midriff."
         },
         {
           "x": 50,
-          "y": 65,
-          "label": "Voluminous Wide-Leg Trousers",
-          "description": "The voluminous wide-leg trousers drop from the waist in a massive dark bell shape. They obscure the legs entirely beneath heavy flowing fabric. This structural extreme applies historical pastiche by mimicking the sweeping volume of a 19th-century skirt while maintaining a bifurcated trouser format. The dark textile absorbs light completely to create a flat monumental base. The hem sweeps dangerously close to the runway floor. The garment completes the androgynous silhouette by blurring the visual boundaries between a skirt and a suit pant."
+          "y": 80,
+          "label": "Printed Leggings and Boots",
+          "description": "Leggings printed with tattoo designs end in laced black combat boots, a punk note under the tailoring fabric."
         }
       ]
     },
@@ -48,14 +54,20 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Layered Tailored Outerwear",
-          "description": "The layered tailored outerwear stacks a severe dark pinstripe blazer over a cropped denim waistcoat and a classic button-down shirt. It constructs a dense architectural upper body. This material strategy engages with postmodern pastiche by forcing contradictory masculine archetypes—the corporate banker, the blue-collar worker, and the formal gentleman—to occupy the same physical space. The blazer hangs open to reveal the intricate layering. The denim vest sits tightly against the torso. The ensemble asserts a complex and highly constructed approach to gender fluidity."
+          "label": "Tattoo-Print Crop Top",
+          "description": "A cropped, long-sleeved top printed with tattoo designs, layered with beaded collars and worn with fingerless gloves."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Painted Sun Motif",
+          "description": "A sun design painted on the bare stomach, a tattoo that is neither printed nor real."
         },
         {
           "x": 50,
-          "y": 65,
-          "label": "Deconstructed Denim Kilt",
-          "description": "The deconstructed denim kilt wraps the lower body in a heavily pleated blue jean fabric. It features raw violently frayed edges running vertically down the thigh. This structural intervention utilizes subcultural systems to subvert traditional menswear by putting a male model in a skirt format associated with punk rebellion. The thick denim holds rigid knife pleats. A massive oversized safety pin dangles functionally from the frayed opening. The garment refuses orthodox beauty standards to assert a rugged and aggressive androgyny."
+          "y": 68,
+          "label": "Printed Scarf Skirt",
+          "description": "A full skirt pieced from printed scarves, including panels printed like banknotes, with portrait medallions and lettered borders, an instance of the tattoo-currency motif that runs through the collection."
         }
       ]
     },
@@ -65,14 +77,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Draped Jersey Tunic",
-          "description": "The draped jersey tunic hangs loosely over the torso in a solid black stretch fabric. It obscures the bust and waistline behind a soft unstructured volume. This simple format provides a quiet baseline that highlights the extreme facial styling and heavy metallic jewelry. The neckline drops softly over the collarbone. The long sleeves are pushed up roughly above the elbows. The garment asserts a relaxed almost monastic simplicity amidst the dense globalized pastiche of the collection."
+          "label": "Tattoo-Print Top on a Man",
+          "description": "A male model in the same sheer tattoo-print top as the women, under stacked gold necklaces and with a hoop through the ear."
         },
         {
-          "x": 50,
-          "y": 65,
-          "label": "Asymmetrical Knotted Overskirt",
-          "description": "The asymmetrical knotted overskirt wraps tightly around the hips and ties into a massive heavy lump at the center axis. It creates a chaotic disruption of the lower silhouette. This material application relies on the illusion of a hastily tied sarong to introduce a fluid non-Western drape into the dark ensemble. The black fabric bunches heavily beneath the knot. The hem drops unevenly over opaque black tights. The piece completes the \"Global Village Chic\" aesthetic by prioritizing informal draping over severe tailoring."
+          "x": 48,
+          "y": 52,
+          "label": "Knotted Sarong",
+          "description": "An orange printed sarong tied over printed trousers, one of several looks that put men in wrapped skirts."
         }
       ]
     },
@@ -81,16 +93,22 @@
       "content_note": "Nudity (sheer top)",
       "hotspots": [
         {
-          "x": 50,
-          "y": 35,
-          "label": "Flattened Pearl-Trimmed Corset",
-          "description": "The flattened pearl-trimmed corset binds the midriff tightly with exposed boning and delicate pearl embellishments. It restricts the natural curve of the waist while deliberately flattening the bust. This sartorial restriction applies gender deconstruction by utilizing a historically hyper-feminine undergarment to create a more androgynous tubular torso. The vertical stripes of pearls follow the rigid internal framework. It sits over the draped fabric of the skirt rather than beneath it. The garment refuses soft contouring to assert a severe structural boundary."
+          "x": 45,
+          "y": 30,
+          "label": "Tattoo-Print Bodysuit",
+          "description": "A sheer printed layer covers the torso so closely that it reads as tattooed skin, under brass neck rings and a pendant."
         },
         {
-          "x": 50,
-          "y": 65,
-          "label": "Liquid Satin Sarong Skirt",
-          "description": "The liquid satin sarong skirt gathers into a massive reflective knot just below the corset. It drapes heavily over the legs in a highly lustrous bronze textile. This structural logic utilizes historical pastiche to mimic traditional Southeast Asian draping techniques using high-end Parisian luxury fabrics. The high-shine material highlights the deep fluid folds radiating from the central knot. The asymmetrical hem exposes the lower calves. The piece completes the globalized collage by anchoring the rigid corset with a chaotic and fluid lower volume."
+          "x": 70,
+          "y": 30,
+          "label": "Iridescent Coat",
+          "description": "A long coat in a shimmering green fabric, worn open over the printed layer."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Scarf-Print Skirt",
+          "description": "A long skirt patched together from printed scarves, falling over tattoo-print leggings and boots trimmed with metal."
         }
       ]
     },
@@ -100,14 +118,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Open-Front Corseted Blouse",
-          "description": "The open-front corseted blouse clings tightly to the upper body in crisp white cotton before splitting open across the stomach. It features subtle corsetry hook-and-eye closures running down the center. This material manipulation engages with the subversion of orthodox beauty by exposing the simulated tattooed skin beneath. The high collar and long sleeves mimic a traditional button-down. The tight fit emphasizes the bust before violently cutting away. The garment asserts a rigid formal shell deliberately fractured to reveal a subcultural underlayer."
+          "label": "Check Pinafore Dress",
+          "description": "A long rust-red check dress cut like a pinafore, worn over a long-sleeved top printed with tattoo designs."
         },
         {
-          "x": 50,
-          "y": 65,
-          "label": "Reconstructed Dual-Wash Denim Trousers",
-          "description": "The reconstructed dual-wash denim trousers fuse two completely different washes of blue jeans into a single wide-leg garment. They drop heavily from a low unfastened waistband. This tectonic craft utilizes deconstruction to visually slice the lower body in half. The front panel features a classic faded blue denim completely unbuttoned to reveal white undergarments. The back and side panels transition into a stark white textile. The piece refuses cohesive tailoring to complete a silhouette defined by extreme collage."
+          "x": 57,
+          "y": 55,
+          "label": "Hip Knot",
+          "description": "The dress is gathered into a knot at the hip and falls to a long, uneven hem over boots."
         }
       ]
     },
@@ -117,14 +135,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Rigid 18th-Century Frock Coat",
-          "description": "The rigid 18th-century frock coat structures the upper body with a long flared silhouette and a high collar. It features an excessive row of large self-fabric buttons running down the center seam. This garment engages with historical pastiche by translating the formal menswear of the French court into a stark modern textile. The stiff lavender fabric stands away from the hips. The sleeves end in massive folded red cuffs that swallow the hands. The coat asserts a theatrical and heavily structured armor that dominates the upper silhouette."
+          "label": "Waistcoat and Wide Shirt",
+          "description": "A black waistcoat over a loose cream shirt with wide sleeves, hung with a long chain and a small metal case, menswear borrowed for a woman."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Printed Trompe L'Oeil Leggings",
-          "description": "The printed trompe l'oeil leggings tightly encase the legs in a light fabric covered in chaotic red and blue graphic motifs. They create the deliberate illusion of heavily tattooed skin. This material strategy utilizes body politics to merge the garment entirely with the biological form. The tight fit highlights the musculature of the legs beneath the long stiff coat. The graphics mimic urban graffiti and traditional ink. The garment completes the postmodern collage by pairing rigid historical tailoring with simulated subcultural body modification."
+          "label": "Flared Black Trousers",
+          "description": "Black trousers flare out so widely from the hip that they move like a long skirt."
         }
       ]
     },
@@ -134,14 +152,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Minimalist White Tailoring",
-          "description": "The minimalist white tailoring structures the upper body with a clean unadorned jacket. It hangs open to expose the bare midriff entirely. This simple format engages with the subversion of orthodox beauty by providing a stark clinical frame around the heavy subcultural styling and facial piercings. The crisp white fabric features a simple single-button closure left undone. The sleeves end cleanly at the wrist without cuffs. The garment refuses complex detailing to assert a quiet backdrop for the chaotic lower volume."
+          "label": "Layered Tailoring",
+          "description": "A long black pinstripe jacket over a denim waistcoat and a striped shirt, worn by a male model with a chain from the nose to the ear."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Patchwork Denim Crinoline Skirt",
-          "description": "The patchwork denim crinoline skirt explodes outward from the waist in a massive structured dome. It stitches together dozens of different denim scraps into a highly textured volume. This structural extreme applies historical pastiche by taking the monumental bell shape of a 19th-century ballgown and rendering it in heavy blue-collar fabric. The visible seams between the patches highlight the complex internal scaffolding required to hold the shape. The model lifts the heavy hem to walk. The piece completes the globalized collage by fusing royal proportions with worker's textiles."
+          "label": "Denim Kilt",
+          "description": "A frayed denim kilt worn over black trousers, menswear tailoring above and a skirt below."
         }
       ]
     },
@@ -150,15 +168,15 @@
       "hotspots": [
         {
           "x": 50,
-          "y": 35,
-          "label": "Satin Frock Coat Vest",
-          "description": "The satin frock coat vest drops heavily to the knee in a highly reflective mauve textile. It features an excessive row of buttons and stiff tailored pockets. This garment choice engages with historical pastiche by referencing the formal menswear of the 18th-century court while removing the sleeves entirely. The shiny fabric catches the runway light across its long vertical panels. It hangs open to reveal a heavily printed underlayer. The vest asserts a luxurious but rigid historical frame around the soft draping beneath."
+          "y": 36,
+          "label": "Open Shirt",
+          "description": "A fitted white shirt fastened at the top and open over the stomach, with a printed layer showing beneath."
         },
         {
           "x": 50,
-          "y": 55,
-          "label": "Printed Silk Sarong",
-          "description": "The printed silk sarong gathers loosely at the waist and drops into fluid sheer layers over the legs. It features delicate floral motifs in muted pastel tones. This material application relies on the illusion of a hastily tied wrap to introduce a non-Western drape into the tailored ensemble. The sheer fabric reveals the opaque metallic leggings beneath. The massive knot sits prominently below the waistline. The piece completes the \"Global Village Chic\" aesthetic by fusing rigid European outerwear with relaxed globalized draping."
+          "y": 60,
+          "label": "Spliced Jeans",
+          "description": "Faded jeans spliced down the side with a white panel, as if two pairs of trousers had been joined, worn with the waistband rolled."
         }
       ]
     },
@@ -168,14 +186,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Trompe L'Oeil Bodice",
-          "description": "The trompe l'oeil bodice utilizes a printed second-skin mesh to simulate a heavily tattooed torso beneath a structured white coat. It completely blurs the line between garment and bare skin. This material application engages with body politics by bringing marginalized subcultural body modification onto the Parisian runway. The mesh features dense brown and red motifs mimicking bloody or scarred skin. It clings tightly to the bust without any structural support. The garment asserts a postmodern sensibility by forcing the viewer to question what is flesh and what is fabric."
+          "label": "White Jacket and Pearls",
+          "description": "A white tailored jacket worn open over a bare midriff, with ropes of large pearls and beads stacked at the neck."
         },
         {
-          "x": 55,
-          "y": 80,
-          "label": "Metallic Knee Armor",
-          "description": "The metallic knee armor clamps over the left leg in a rigid segmented metal shell. It introduces literal protective hardware into the fluid ensemble. This structural intervention utilizes scaffolding and internal frameworks to reference the armored figure of Joan of Arc. The shiny silver metal is strapped tightly around the thigh and calf. It features articulated joints to allow movement. The accessory refuses delicate feminine styling to complete a silhouette defined by heavy militant aggression."
+          "x": 50,
+          "y": 65,
+          "label": "Patchwork Denim Crinoline",
+          "description": "A full skirt pieced from patches of denim in different washes and held out wide like an eighteenth-century crinoline, the NGV's '18th-century silhouettes in denim'."
         }
       ]
     },
@@ -185,14 +203,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Trompe L'Oeil Crop Top",
-          "description": "The trompe l'oeil crop top utilizes a sheer stretch mesh printed with dense blue and red motifs to simulate a heavily tattooed chest and arms. It clings tightly to the body like a synthetic second skin. This material strategy engages directly with body politics by forcing the high-fashion consumer to confront subcultural body modification. The tight fit highlights the natural anatomy beneath the print. The hem truncates sharply above the navel to expose a matching tattoo on the stomach. The garment asserts a radical subversion of traditional polished beauty standards."
+          "label": "Lavender Frock Coat",
+          "description": "A long lavender frock coat with a stand collar and a long row of covered buttons, cut in the eighteenth-century line that recurs through the collection."
         },
         {
-          "x": 50,
-          "y": 65,
-          "label": "Printed Low-Slung Trousers",
-          "description": "The printed low-slung trousers drop dangerously far below the hip bones to expose the abdomen entirely. They feature a chaotic mix of denim textures and heavy graphic prints. This structural logic relies on subcultural systems to mimic the sagging oversized silhouettes of 1990s streetwear. The fabric bunches heavily around the waist with a makeshift tied belt. The wide legs drag over the footwear. The piece completes the ensemble by grounding the simulated tattoos in an aggressive and highly relaxed urban silhouette."
+          "x": 44,
+          "y": 82,
+          "label": "Printed Trouser Panels",
+          "description": "Lavender trousers set with printed panels down both legs, covered in graffiti-like designs, so the print runs from hip to boot."
         }
       ]
     },
@@ -202,14 +220,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Pinstripe Draped Tunic",
-          "description": "The pinstripe draped tunic wraps the torso in a dark tailored fabric that falls open beneath the bust. It twists a classic corporate textile into a fluid unstructured shape. This material manipulation engages with gender deconstruction by warping a symbol of masculine power dressing into a soft draped garment. The thin white stripes curve chaotically over the chest. The massive knot at the sternum drops into long trailing panels. The piece asserts a postmodern pastiche by entirely destroying the intended function of the suiting fabric."
+          "label": "Draped Black Tunic",
+          "description": "A loose black tunic, cut long and gathered at the waist, under a pendant on a long cord and heavy metal cuffs."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Trompe L'Oeil Patchwork Leggings",
-          "description": "The trompe l'oeil patchwork leggings tightly encase the legs in a mesh printed with snippets of international currency and chaotic motifs. They create the deliberate illusion of a heavily tattooed lower body. This material application utilizes the concept of \"Global Village Chic\" to literally wrap the body in globalized financial iconography. The tight fit highlights the musculature of the legs beneath the dark tunic. The colors clash violently with the pinstripe fabric above. The garment completes the silhouette by merging flesh and graphic design completely."
+          "label": "Knotted Black Skirt",
+          "description": "A black wrap skirt knotted at the front and falling to mid-calf, a sarong shape in a plain fabric."
         }
       ]
     },
@@ -219,14 +237,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Trompe L'Oeil Currency Bodice",
-          "description": "The trompe l'oeil currency bodice utilizes a sheer second-skin mesh printed with oversized snippets of international banknotes. It simulates a torso completely covered in financial iconography. This material strategy engages with the commodification of pluralism by literally transforming global currency into a wearable tattoo illusion. The dark brown and beige prints stretch tightly over the bust. The long sleeves extend the tattoo effect down to the wrists. The garment asserts a highly cynical postmodern irony regarding the commercialization of subcultural aesthetics."
+          "label": "Gold Frock Coat",
+          "description": "A long golden coat with a long row of covered buttons, worn open over a printed top, with printed scarves trailing from the cuffs."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Patchwork Graphic Culottes",
-          "description": "The patchwork graphic culottes gather heavily at the waist and drop into wide unstructured legs. They stitch together dozens of contrasting graphic prints and denim scraps. This structural extreme applies historical pastiche by mimicking the volume of a traditional dhoti using heavy Western workwear fabrics. The dense collage of patterns includes flags crests and geometric shapes. The thick material hangs heavily around the calves. The piece completes the silhouette by enforcing an aesthetic of extreme globalized clutter."
+          "label": "Brown Wrap Skirt",
+          "description": "A long brown wrap skirt gathered into a knot at the waist."
         }
       ]
     },
@@ -236,14 +254,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Trompe L'Oeil Bodice",
-          "description": "The trompe l'oeil bodice utilizes a printed mesh underlayer to simulate a heavily tattooed torso beneath a dark velvet cropped jacket. It blurs the line between garment and bare skin. This material application engages with body politics by bringing marginalized subcultural body modification onto the Parisian runway. The dense red and brown motifs mimic bruised or bloody skin. The jacket hangs open to ensure the illusion is fully visible. The garment asserts a postmodern sensibility by layering rich historical textiles over simulated subcultural rebellion."
+          "label": "Pearl-Trimmed Corset",
+          "description": "A boned corset worn as outerwear, its seams outlined with rows of small pearls, under a long grey coat."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Printed Sarong Skirt",
-          "description": "The printed sarong skirt wraps the hips in a fluid fabric covered in a chaotic mix of checkered grids and classical motifs. It drops heavily into an asymmetrical hem. This structural logic utilizes historical pastiche to introduce a non-Western drape into the tailored ensemble. The massive knot sits prominently below the waistline. The fabric features an intricate collage of dark blue white and gold patterns. The piece completes the globalized collage by anchoring the rigid jacket with a chaotic and fluid lower volume."
+          "label": "Bronze Satin Sarong",
+          "description": "A lustrous bronze satin skirt tied into a large knot below the corset and falling in a long, uneven drape."
         }
       ]
     },
@@ -253,14 +271,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Trompe L'Oeil Mesh Sleeves",
-          "description": "The trompe l'oeil mesh sleeves emerge from beneath the heavy red tunic to cover the arms in simulated dark tattoos. They cling tightly to the skin to complete the body illusion. This material strategy engages directly with body politics by forcing the high-fashion consumer to confront subcultural body modification. The sheer fabric stretches over the biceps and forearms. The dark blue and black motifs mimic traditional ink. The detail asserts a radical subversion of traditional polished beauty standards by suggesting the model is heavily modified underneath the formal wear."
+          "label": "Satin Frock Coat",
+          "description": "A sleeveless frock coat in shining mauve satin, with a long row of buttons, worn over sleeves printed with flowers."
         },
         {
           "x": 50,
           "y": 55,
-          "label": "Draped Asymmetrical Tunic",
-          "description": "The draped asymmetrical tunic wraps the torso and legs in a heavy dark red fabric. It features a massive knot sitting prominently on the left thigh. This structural intervention utilizes historical pastiche to mimic the silhouette of a tied sarong using thick tailored cloth. The fabric pulls tightly across the hips before falling into a long dragging panel. The subtle grid pattern on the fabric adds a layer of formal suiting texture. The piece completes the \"Global Village Chic\" aesthetic by fusing rigid European textiles with relaxed globalized draping."
+          "label": "Sheer Floral Layers",
+          "description": "Layers of sheer, printed fabric hang beneath the coat over close-fitting satin leggings."
         }
       ]
     },
@@ -268,10 +286,22 @@
       "src": "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-16.jpg",
       "hotspots": [
         {
+          "x": 40,
+          "y": 30,
+          "label": "Pale Frock Coat",
+          "description": "A long pale pink frock coat with oversized buttons and hung with long cords, worn open over a glittering bodysuit."
+        },
+        {
           "x": 50,
           "y": 45,
-          "label": "Trompe-L'oeil Tattoo Mesh Bodysuit",
-          "description": "The trompe-l'oeil tattoo mesh bodysuit pulls a flesh-toned synthetic textile across the body in a second-skin layer printed with full-coverage tribal and Polynesian-derived tattoo motifs. It simulates permanent body modification through removable garment. This material strategy is the foundational structural device of Gaultier's Les Tatouages collection — the deliberate confusion of garment with skin, decoration with mutilation, fashion with subcultural identity. The stretch mesh contours to the musculature without visible seam or hardware. The printed ink reads as physical pigment from runway distance. The piece asserts Gaultier's sustained interrogation of the boundary between clothed and naked bodies, and the politics of who is granted permission to wear which cultural code."
+          "label": "Sequinned Bodysuit",
+          "description": "A close-fitting bodysuit and leggings covered in silver sequins, under stacked metal neck rings."
+        },
+        {
+          "x": 55,
+          "y": 82,
+          "label": "Knee Armour",
+          "description": "A piece of plate armour strapped over one leg from knee to shin, one of the Joan of Arc-style armour pieces the NGV lists for this collection, worn with the sequins and the frock coat."
         }
       ]
     }
@@ -282,28 +312,59 @@
     "politics": "Globalization & Cultural Hybridity | Queer Theory & Subcultural Systems | Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity",
     "theories": "Postmodernism | Cultural Appropriation vs. Pluralism (Global Village Chic) | Identity and Subjectivity",
     "gender": "Womenswear | Menswear",
-    "materials": "Second-Skin Mesh / Sheer Tulle | Denim | 18th-Century Brocade | Chainmail & Metal | Found Objects (Piercings, Heavy Jewelry)",
+    "materials": "Second-Skin Mesh / Sheer Tulle | Denim | Silk & Satin (Gowns) | Chainmail & Metal | Found Objects (Piercings, Heavy Jewelry)",
     "geography": "Paris (Chambre Syndicale)",
     "anatomy": "Trompe l'Oeil (Body Illusion) | Historical Pastiche | Sartorial Restriction (Flattened Corsets) | Scaffolding and Internal Frameworks (Armor)",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "This entry refers to Jean Paul Gaultier's seminal Spring/Summer 1994 ready-to-wear show, officially titled \"Les Tatouages\" (Tattoos). The collection was heavily inspired by Gaultier's fascination with body art and his attendance at tattoo conventions, as well as his discovery of the transgressive Los Angeles performance artist Ron Athey. Gaultier was also inspired after seeing an older woman wearing a sheer blouse over what he thought was a bra, only to realize her \"bra\" and pierced nipples were actually a trompe l'oeil tattoo. The fashion press widely celebrated the show as a \"startling vision of cross-cultural harmony,\" with Vogue famously dubbing it \"Global Village Chic.\"",
-    "strategy": "Trompe L'Oeil & Body Illusion: The core structural strategy of \"Les Tatouages\" relied on garments constructed from signature second-skin mesh and sheer stretch tulle. These pieces were printed with dense, layered motifs—ranging from tribal tattoos and intricate Indian henna patterns to snippets of international banknotes and Eastern European currency—creating the deliberate illusion of tattooed skin. Historical Pastiche & Collage: Reflecting the globalized collage of the Parisian streets, Gaultier melded 18th-century court silhouettes (like brocade frock coats and waistcoats) with heavy, patchworked denim, printed kilts, sarongs, and fetishwear. Armor & Chainmail: Fusing the masculine and the feminine, the show's finale heavily referenced the armored figure of Joan of Arc. Gaultier utilized slices of chainmail recreated in silver sequins, metallic knitwear, and actual physical panels taken from suits of armor, which were layered over deconstructed medieval gowns and flattened corsets.",
-    "critique": "The Postmodern Sensibility: The collection serves as a perfect example of postmodern fashion, playfully asserting the idea that \"nothing is original\" by dismantling and rebuilding how men and women dress. By surrendering cognitive command of the past, Gaultier seamlessly wove together elements of Eastern mysticism, punk rebellion, and classical French history. Commodification of Pluralism vs. Cultural Appropriation: While praised at the time for its multiculturalism, critical theory notes that the collection exemplifies the \"commodification of pluralism\". By uprooting deeply meaningful, regionally specific cultural products (such as traditional African tribal prints and Indian bridal henna) and transforming them into mere markers of Western \"exoticism,\" the collection allowed luxury consumers to play with ethnic identity without engaging with the complex realities of structural inequality or marginalization. Subverting Orthodox Beauty: Before this 1994 show, tattoos and body piercings were rarely seen in high fashion. By bringing subcultural body modification to the Parisian catwalk, Gaultier radically subverted traditional, polished beauty standards. Democratization of the Runway: Gaultier further challenged industry norms through his casting. He actively utilized street casting to create a radically diverse lineup that defied easy categorization regarding gender, race, and body shape, utilizing muses like the unconventionally beautiful Rossy de Palma, androgynous model Jenny Shimizu, and his long-time male muse Tanel Bedrossiantz alongside traditional supermodels."
+    "provenance": "Jean Paul Gaultier's Spring/Summer 1994 women's collection was titled Les Tatouages. Gaultier has said it was inspired by a tattoo convention he attended in the UK. Its signature pieces were close-fitting tops, leggings and bodysuits in a sheer stretch fabric printed with tattoo designs, so that from a few feet away the models appeared tattooed from neck to ankle. Some had designs painted straight onto the skin, and the cast wore body modifications both real and fake, from pierced nipples to nose rings joined by chains. Around the tattoo prints Gaultier sampled from everywhere. The National Gallery of Victoria lists eighteenth-century silhouettes cut in denim, corsetry, Joan of Arc-style armour, punkish graffiti prints and a tattoo-currency motif, with Indian and African references throughout. Tim Blanks remembers a cast that mixed supermodels with street-cast 'crusties'. Vogue is quoted as calling the show 'a startling vision of cross-cultural harmony', and the look was nicknamed 'global village chic'. The trompe l'oeil tattoo top was not new: Martin Margiela, a former protégé of Gaultier's, had shown one in 1989. But Les Tatouages made it Gaultier's own, and the tattoo pieces have been reissued since.",
+    "strategy": "The collection worked by making it impossible to tell what was real. The printed tattoo tops and leggings were sheer and stretched tight, so at runway distance they read as skin. Gaultier then put real adornment on top of them: stacked beaded collars, brass neck rings, chains running from nose to ear, and designs painted on bare midriffs, so that printed tattoos, painted tattoos and real piercings sat side by side. Around this core he mixed wardrobes rather than designing one. Tailoring appears as eighteenth-century frock coats with long rows of covered buttons, waistcoats and pinstripes. Denim is cut into a patchwork crinoline skirt, a kilt worn over trousers and jeans spliced with a white panel. Sarongs and printed scarves are knotted at the hip, and pieces of armour are strapped to the body. Men walked in sarongs and denim kilts, and women in frock coats and waistcoats. In January 1994 Gaultier told Interview that he tries to translate what he senses from the street, and the collection reads as exactly that: a city's worth of clothes, borrowed, layered and worn at once.",
+    "critique": "Les Tatouages is one of the clearest examples of the postmodern sampling that defined 1990s fashion: references from many centuries and continents layered on one body, with none allowed to dominate. Its most lasting idea is the tattoo print itself. By making body art something you could put on and take off, Gaultier separated the look of transgression from its permanence, and in doing so made tattoos and piercings, then still coded as subcultural, legible as high fashion. The same move is where the collection is most open to criticism. Indian, African and South-East Asian references sit beside punk and the French eighteenth century as equal, interchangeable surfaces, a celebration of mixture that never asks what any of these sources meant to the people who made them. 'Global village chic' names the appeal and the problem in the same phrase. What complicates a simple charge of appropriation is the casting. Gaultier put street-cast models, men in skirts and women in men's tailoring on the runway beside supermodels, so that the diversity he borrowed from was also, at least in part, present on the catwalk."
   },
   "sources": [
     {
-      "title": "Woman's jacket, Spring/Summer 1994 (Jean Paul Gaultier)",
+      "title": "Top and kilt (about the Spring/Summer 1994 collection)",
+      "publication": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/154923/",
+      "type": "catalogue"
+    },
+    {
+      "author": "Jack Moss",
+      "title": "Tattoos, illusions, and men in skirts: Jean Paul Gaultier's fashion legacy",
+      "publication": "Dazed",
+      "date": "2020-01-24",
+      "url": "https://www.dazeddigital.com/fashion/article/47634/1/jean-paul-gaultier-paris-fashion-haute-couture-final-show-trends-ss20-show",
+      "type": "article"
+    },
+    {
+      "author": "Tim Blanks",
+      "title": "Tim Blanks: Jean-Paul Gaultier S/S 94",
+      "publication": "SHOWstudio, The Narrated Catwalk",
+      "date": "2020-04-24",
+      "url": "https://www.showstudio.com/projects/the-narrated-catwalk/tim-blanks-jean-paul-gaultier-ss-94",
+      "type": "video"
+    },
+    {
+      "author": "Richard Pandiscio",
+      "title": "Jean Paul Gaultier (interview, January 1994 issue, republished)",
+      "publication": "Interview",
+      "url": "https://www.interviewmagazine.com/fashion/jean-paul-gaultier-final-runway-show",
+      "type": "interview"
+    },
+    {
+      "author": "Lorenzo Salamone",
+      "title": "5 fashion collections about tattoos",
+      "publication": "NSS Magazine",
+      "date": "2021-05-21",
+      "url": "https://www.nssmag.com/en/fashion/26429/5-fashion-collections-tattoos",
+      "type": "article"
+    },
+    {
+      "title": "Woman's jacket, Spring/Summer 1994",
       "publication": "LACMA",
       "url": "https://collections.lacma.org/object/137795",
       "type": "archive"
-    },
-    {
-      "title": "5 fashion collections about tattoos",
-      "publication": "NSS Magazine",
-      "url": "https://www.nssmag.com/en/fashion/26429/5-fashion-collections-tattoos",
-      "type": "article"
     }
   ],
   "photo_credit": "Condé Nast Archive",

@@ -10,26 +10,29 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=a1a9c0f';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=a1a9c0f';
+import { imageDimensions } from './modules/image-dimensions.js?v=a066100';
+// Must load before the popstate listener below: phone Back closes an open sheet first.
+import './modules/sheet-history.js?v=b082dfc';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=a066100';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=a1a9c0f';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=a1a9c0f';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=a1a9c0f';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=a1a9c0f';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=a1a9c0f';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=a066100';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=a066100';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=a066100';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=a066100';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=a066100';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=a1a9c0f';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=a1a9c0f';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=a1a9c0f';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=a1a9c0f';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=a1a9c0f';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=a1a9c0f';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=a1a9c0f';
-import { getTranslation, supportedLanguages } from './modules/translations.js?v=a1a9c0f';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=a1a9c0f';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=a1a9c0f';
-import { renderGlossaryModal } from './modules/glossary.js?v=a1a9c0f';
+import { switchView } from './modules/navigation.js?v=a066100';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=a066100';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=a066100';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=a066100';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=a066100';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=a066100';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=a066100';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=a066100';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=a066100';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=a066100';
+import { renderGlossaryModal } from './modules/glossary.js?v=a066100';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=a066100';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -78,7 +81,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=a1a9c0f');
+  const { archiveData: staticData } = await import('../database.js?v=a066100');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -118,7 +121,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   setupEventListeners();
   try {
   // Resolve archive data before any rendering (static database.js)
-  await loadArchiveData();
+  // The chosen language's strings (js/i18n/<lang>.json) load alongside the
+  // data, so the first render is already in that language.
+  await Promise.all([loadArchiveData(), loadLanguage(AppState.language)]);
   if (!archiveData || archiveData.length === 0) return;
 
   // Initial State — folders are populated by auth hydration; start empty (not a Promise)
@@ -225,6 +230,12 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (!dismissed) renderHero(archiveData);
     });
   }
+
+  // Search inside notes needs data/search.json (~150KB compressed). Fetch it
+  // only for readers who search: as soon as the search box gets focus (it
+  // usually lands before the first word is typed). A search in the URL is
+  // handled in applyStateFromQuery.
+  $('search-input')?.addEventListener('focus', ensureSearchText, { once: true });
     } catch(e) { console.error('LEXICON_BOOT_ERROR:', e); }
 });
 
@@ -691,6 +702,9 @@ const SORT_MODES = ['year-desc', 'year-asc', 'brand-az', 'default'];
 function applyStateFromQuery(params) {
   if (params.has('sort') && SORT_MODES.includes(params.get('sort'))) AppState.sortMode = params.get('sort');
   AppState.searchQuery = params.get('q') || '';
+  // A search arriving in the URL (e.g. the 404 page's links) also needs
+  // the notes text to match against.
+  if (AppState.searchQuery) ensureSearchText();
   const si = $('search-input');
   if (si && si.value !== AppState.searchQuery) si.value = AppState.searchQuery;
   for (const key of FILTER_KEYS) {
@@ -1117,6 +1131,7 @@ function setupEventListeners() {
   $('search-input')?.addEventListener('input', debounce((e) => {
     AppState.searchQuery = e.target.value;
     refreshContent();
+    ensureSearchText();
   }, 300));
 
   const clearAllFilters = () => {
@@ -1237,10 +1252,11 @@ function setupEventListeners() {
         if (link) link.classList.toggle('toc-active', ent.isIntersecting);
       });
     }, { root: sidebar, threshold: 0.3 });
-    // Re-observe whenever detail opens (nodes are re-rendered per entry)
-    document.addEventListener('lexicon-detail-opened', () => {
-      document.querySelectorAll('[id^="note-"]').forEach(el => tocObs.observe(el));
-    });
+    // Re-observe whenever the notes are (re)drawn: on open, and again when
+    // the show's text arrives from data/entries/<id>.json.
+    const observeNotes = () => document.querySelectorAll('[id^="note-"]').forEach(el => tocObs.observe(el));
+    document.addEventListener('lexicon-detail-opened', observeNotes);
+    document.addEventListener('lexicon-detail-text-loaded', observeNotes);
   }
 
   // --- Entry list hover preview (desktop only) ---
@@ -1810,12 +1826,13 @@ function renderHero(archiveData) {
   // Pick one entry per category (most recent), up to 4 candidates
   const HERO_CATS = ['corporeal', 'critique', 'subculture', 'semiotic'];
   const sorted = [...archiveData].sort((a, b) => (b.year || 0) - (a.year || 0));
+  const hasNotes = (e) => (e.note_keys || []).some(k => k === 'critique' || k === 'provenance');
   const picks = HERO_CATS.map(cat =>
-    sorted.find(e => getTagCategory(e.tags?.politics || '') === cat && (e.notes?.critique || e.notes?.provenance))
+    sorted.find(e => getTagCategory(e.tags?.politics || '') === cat && hasNotes(e))
   ).filter(Boolean);
   // Fallback: use most recent entries with any notes
   if (picks.length < 2) {
-    sorted.filter(e => (e.notes?.critique || e.notes?.provenance)).slice(0, 4).forEach(e => {
+    sorted.filter(hasNotes).slice(0, 4).forEach(e => {
       if (!picks.includes(e)) picks.push(e);
     });
   }
@@ -1895,7 +1912,9 @@ function renderHero(archiveData) {
     const bgImg = (candidate.images || []).find(im => !im.content_note);
     if (bgEl && bgImg) {
       bgEl.classList.remove('loaded');
-      const src = resolveImgSrc(bgImg);
+      // WebP sibling (written for every archive image by resize-images.mjs):
+      // ~40% smaller than the JPEG, and this is the home page's largest paint.
+      const src = webpSrc(resolveImgSrc(bgImg));
       bgEl.style.backgroundImage = `url(${src})`;
       const img = new Image();
       img.onload = () => bgEl.classList.add('loaded');
@@ -1978,7 +1997,7 @@ function renderEntryOfWeek(archiveData) {
   // Never use a look with a content note as a background nobody chose to see.
   const bgImg = (pick.images || []).find(im => !im.content_note);
   if (bgEl && bgImg) {
-    bgEl.style.backgroundImage = `url(${resolveImgSrc(bgImg)})`;
+    bgEl.style.backgroundImage = `url(${webpSrc(resolveImgSrc(bgImg))})`;
   }
   card.onclick = () => openDetail(pick.id, 0, archiveData, callbacks);
 }
@@ -2361,6 +2380,19 @@ function toggleLightboxZoom(e) {
   }
 }
 
+/**
+ * Free-text search also looks inside the notes and hotspot text, which are
+ * not in database.js. Fetch them once (data/search.json); when they land,
+ * re-run any search already on screen so it gains those matches.
+ */
+function ensureSearchText() {
+  if (searchTextLoaded()) return;
+  loadSearchText().then(() => {
+    invalidateSearchCache();
+    if (AppState.searchQuery) refreshContent();
+  });
+}
+
 function openMobileNotes() {
   const sheet = $('mobile-notes-sheet');
   if (!sheet) return;
@@ -2372,7 +2404,18 @@ function openMobileNotes() {
 
 function showMobileNote(type) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
-  if (!entry || !entry.notes) return;
+  if (!entry) return;
+  if (!isFullEntry(entry)) {
+    const body = $('mobile-notes-body');
+    if (body) { body.textContent = 'Loading…'; body.setAttribute('aria-busy', 'true'); }
+    loadFullEntry(entry).then(() => {
+      body?.removeAttribute('aria-busy');
+      const open = !$('mobile-notes-sheet')?.classList.contains('hidden');
+      if (isFullEntry(entry) && open && AppState.selectedEntryId === entry.id) showMobileNote(type);
+    });
+    return;
+  }
+  if (!entry.notes) return;
   const lang = AppState.language;
   const labels = {
     provenance: getTranslation('note_provenance', lang),
@@ -2481,6 +2524,7 @@ const LANG_DISPLAY = {
  * 3. Fires DOM-level translation via Google's unofficial API.
  */
 async function applyLanguage(code) {
+  await loadLanguage(code); // its strings, before anything re-renders
   // Restore DOM so the translator always works from English source
   domRestore();
   refreshUI();

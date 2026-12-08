@@ -173,6 +173,14 @@ for (const slug of slugs) {
 
   let html = template;
 
+  // Start fetching this show's notes and sources with the page, instead of
+  // after the app's JavaScript has loaded (data/entries/<id>.json, see
+  // build-data.mjs). Same ?v= as the app, so entry-data.js's fetch reuses it.
+  const appVersion = (template.match(/\/js\/app\.js\?v=([\w-]+)/) || [])[1];
+  if (appVersion) {
+    html = html.replace('</head>', `  <link rel="preload" href="/data/entries/${encodeURIComponent(slug)}.json?v=${appVersion}" as="fetch" crossorigin="anonymous">\n</head>`);
+  }
+
   // <title>
   html = html.replace(
     /<title>THE LEXICON[^<]*<\/title>/,

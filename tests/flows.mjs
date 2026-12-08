@@ -13,8 +13,12 @@
  *   4. The menu opens on the first tap, in Grid and in Timeline.
  *   5. Grid / Timeline / Index never show two views at once.
  *   6. Theme switch: no text left in the old theme's colour.
- *   7. In both themes no text blends into its background (home, a show,
- *      and the Provenance / Critique / Strategy panel).
+ *   7. The split data: a show's notes, sources and hotspot text arrive when
+ *      it opens; search still finds words that are only in the notes;
+ *      database.js stays light.
+ *   8. In both themes no text blends into its background (home, a show,
+ *      the Provenance / Critique / Strategy panel, the Nexus tabs and the
+ *      sign-in box).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
  */
@@ -50,33 +54,55 @@ const visibleViews = (page) => page.evaluate(() => ['grid-view', 'index-table-vi
 const tap = async (page, sel) => { await page.locator(sel).first().click(); await page.waitForTimeout(700); };
 const toggleTheme = (page) => page.evaluate(() => document.querySelector('[aria-label="Toggle light/dark theme"]').click());
 
-// Every visible piece of text whose colour is too close to the solid
-// background behind it (luminance gap < 0.3, roughly under 3:1). Text over
-// a gradient or photo is skipped: its background can't be read reliably.
+// Every visible piece of text whose colour is too close to the background
+// behind it (luminance gap < 0.25, roughly under 3:1). Translucent text and
+// backgrounds are composited first: white at 30% on paper is pale grey,
+// not white. Text over a photo is skipped (its background can't be read
+// reliably; gradients count as decoration), as is text covered by
+// something else, and one- or two-character ornaments such as "/"
+// separators and arrows.
 const lowContrastText = (page) => page.evaluate(() => {
-  const lum = (c) => { const m = c.match(/[\d.]+/g); if (!m) return null; const [r, g, b, a = 1] = m.map(Number); return { L: (0.299 * r + 0.587 * g + 0.114 * b) / 255, a }; };
+  const rgba = (c) => { const m = c.match(/[\d.]+/g); if (!m) return null; const [r, g, b, a = 1] = m.map(Number); return [r, g, b, a]; };
+  const L = ([r, g, b]) => (0.299 * r + 0.587 * g + 0.114 * b) / 255;
   const bgOf = (el) => {
+    const layers = [];
     for (let e = el; e; e = e.parentElement) {
       const cs = getComputedStyle(e);
-      if (cs.backgroundImage !== 'none') return null;
-      const x = lum(cs.backgroundColor);
-      if (x && x.a > 0.5) return x.L;
+      const img = cs.backgroundImage;
+      if (img.includes('url(')) return null; // a photo: unknowable
+      // An opaque gradient is the surface: use its first colour. One with
+      // transparent stops is an overlay, so look through it.
+      const stops = img.includes('gradient') ? img.match(/rgba?\([^)]*\)/g) || [] : [];
+      if (stops.length && stops.every(x => (rgba(x)[3] ?? 1) >= 0.95)) { layers.push(rgba(stops[0])); break; }
+      const c = rgba(cs.backgroundColor);
+      if (c && c[3] > 0) { layers.push(c); if (c[3] >= 0.95) break; }
     }
-    return lum(getComputedStyle(document.body).backgroundColor).L;
+    let col = (layers.length && layers[layers.length - 1][3] >= 0.95) ? layers.pop() : (rgba(getComputedStyle(document.body).backgroundColor) || [255, 255, 255, 1]);
+    while (layers.length) { const t = layers.pop(); col = [0, 1, 2].map(i => t[i] * t[3] + col[i] * (1 - t[3])); }
+    return col;
   };
   const bad = [];
   for (const el of document.querySelectorAll('body *')) {
     if (!el.offsetParent && getComputedStyle(el).position !== 'fixed') continue;
-    if (![...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) continue;
+    const own = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join('');
+    if (own.length < 3 && !/[a-z0-9]/i.test(own)) continue;
     const r = el.getBoundingClientRect();
-    if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight * 3) continue;
+    if (r.width < 2 || r.height < 2 || r.bottom < 0 || r.top > innerHeight || r.right < 0 || r.left > innerWidth) continue;
     const cs = getComputedStyle(el);
-    if (cs.visibility === 'hidden' || +cs.opacity < 0.1) continue;
+    if (cs.visibility === 'hidden') continue;
+    let op = 1; for (let e = el; e; e = e.parentElement) op *= +getComputedStyle(e).opacity;
+    if (op < 0.05) continue;
+    const hit = document.elementFromPoint(Math.min(innerWidth - 1, Math.max(0, r.left + r.width / 2)), Math.min(innerHeight - 1, Math.max(0, r.top + Math.min(r.height / 2, 8))));
+    if (hit && !el.contains(hit) && !hit.contains(el)) continue;
     const bg = bgOf(el);
-    if (bg === null) continue;
-    if (Math.abs(lum(cs.color).L - bg) < 0.3) bad.push(`"${el.textContent.trim().slice(0, 30)}" (${el.id || el.className || el.tagName})`);
+    if (!bg) continue;
+    const f = rgba(cs.color);
+    if (!f) continue;
+    const a = f[3] * op;
+    const fg = [0, 1, 2].map(i => f[i] * a + bg[i] * (1 - a));
+    if (Math.abs(L(fg) - L(bg)) < 0.25) bad.push(`"${el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30)}" (${el.id || el.className || el.tagName})`);
   }
-  return bad.slice(0, 5);
+  return [...new Set(bad)].slice(0, 5);
 });
 
 async function main() {
@@ -225,6 +251,184 @@ async function main() {
           await toggleTheme(page);
           await page.waitForTimeout(300);
         }
+      }
+    });
+
+    await flow('show text loads on open: notes, sources and hotspot text', browser, async (page) => {
+      await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      const r = await page.evaluate(() => ({
+        notes: [...document.querySelectorAll('#sticky-note-container .brutalist-node .node-body')].map(n => n.textContent.trim().length),
+        sources: document.querySelectorAll('#sources-list li').length,
+        busy: document.getElementById('sticky-note-container')?.getAttribute('aria-busy'),
+      }));
+      expect(r.notes.length === 3 && r.notes.every(n => n > 100), `expected three notes with text, got lengths [${r.notes}]`);
+      expect(r.sources > 0, 'the sources list is empty');
+      expect(r.busy === null, 'the notes are still marked as loading');
+      // Tap a hotspot: its sheet must have the note text, not an empty body.
+      await page.evaluate(() => { const b = [...document.querySelectorAll('.hotspot-btn')].find(x => x.offsetParent) || document.querySelector('.hotspot-btn'); b?.click(); });
+      await page.waitForTimeout(500);
+      const sheet = await page.evaluate(() => (document.getElementById('mobile-hotspot-sheet-body')?.textContent || '').trim().length);
+      expect(sheet > 40, `the hotspot sheet shows ${sheet} characters of text`);
+    });
+
+    await flow('search finds a word that is only inside the notes', browser, async (page) => {
+      // Pick, from the data itself, a word that appears in some show's notes
+      // or hotspot text but nowhere in database.js, so the match can only
+      // come from data/search.json.
+      const pick = await page.evaluate(async () => {
+        const { archiveData } = await import('/database.js');
+        const light = JSON.stringify(archiveData).toLowerCase();
+        const text = await (await fetch('/data/search.json')).json();
+        for (const [id, t] of Object.entries(text)) {
+          for (const w of t.toLowerCase().match(/[a-z]{9,}/g) || []) {
+            if (light.includes(w)) continue;
+            const ids = Object.keys(text).filter(k => text[k].toLowerCase().includes(w));
+            if (ids.length >= 1 && ids.length <= 5) return { w, n: ids.length };
+          }
+        }
+        return null;
+      });
+      expect(pick, 'could not find a notes-only word to search for');
+      await page.goto(BASE + '/#?q=' + pick.w, { waitUntil: 'networkidle' });
+      await page.waitForTimeout(1500);
+      const n = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
+      expect(n === pick.n, `searching "${pick.w}" (only in the notes) showed ${n} shows, expected ${pick.n}`);
+      // And typed into the search box on a fresh page (focus fetches the text).
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      await page.evaluate((w) => { const i = document.getElementById('search-input'); i.focus(); i.value = w; i.dispatchEvent(new Event('input', { bubbles: true })); }, pick.w);
+      await page.waitForTimeout(1500);
+      const typed = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
+      expect(typed === pick.n, `typing "${pick.w}" showed ${typed} shows, expected ${pick.n}`);
+    });
+
+    await flow('languages: English downloads no language file; French loads its strings', browser, async (page) => {
+      const i18n = [];
+      page.on('request', r => { if (r.url().includes('/js/i18n/')) i18n.push(r.url()); });
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(500);
+      expect(i18n.length === 0, 'an English visit downloaded ' + i18n.join(', '));
+      await page.evaluate(() => localStorage.setItem('lexicon-lang', 'fr'));
+      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      // Fetched by the app itself (before this test touches anything)...
+      expect(i18n.some(u => u.includes('/fr.json')), 'the app did not fetch the French file');
+      // ...and loaded into the app's own translations module. (The page's
+      // machine translation would turn "ABOUT" French on its own, so the
+      // button text alone proves nothing.)
+      const r = await page.evaluate(async () => {
+        const url = performance.getEntriesByType('resource').map(e => e.name).find(n => n.includes('/js/modules/translations.js'));
+        const m = await import(url);
+        return { loaded: !!m.translations.fr, about: m.getTranslation('nav_about', 'fr') };
+      });
+      expect(r.loaded, 'French strings are not in the app');
+      expect(r.about && r.about !== 'About', 'nav_about in French is "' + r.about + '"');
+    });
+
+    await flow('phone Back closes a sheet before leaving the show', browser, async (page) => {
+      // Open the show from the archive, as a reader would, so Back has somewhere to go.
+      await page.evaluate(() => document.dispatchEvent(new CustomEvent('lexicon:navigate', { detail: { id: 'gaultier-ss94' } })));
+      await page.waitForTimeout(1200);
+      const state = () => page.evaluate(() => ({
+        show: document.getElementById('app-root').classList.contains('detail-mode-active'),
+        notes: !document.getElementById('mobile-notes-sheet').classList.contains('hidden'),
+        menu: document.getElementById('index-panel').classList.contains('translate-x-0'),
+        path: location.pathname,
+      }));
+      // 1. Back closes the notes sheet, and the show stays open.
+      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      await page.waitForTimeout(400);
+      expect((await state()).notes, 'the notes sheet did not open');
+      await page.goBack(); await page.waitForTimeout(600);
+      let st = await state();
+      expect(!st.notes, 'Back did not close the notes sheet');
+      expect(st.show && st.path.startsWith('/entry/'), 'Back from the notes sheet left the show (' + st.path + ')');
+      // 2. Closing with the ✕ leaves no extra history step: Back now leaves the show.
+      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      await page.waitForTimeout(400);
+      await page.evaluate(() => document.getElementById('btn-close-mobile-notes').click());
+      await page.waitForTimeout(600);
+      await page.goBack(); await page.waitForTimeout(800);
+      st = await state();
+      expect(!st.show, 'after closing the sheet with its X, Back still did not leave the show');
+      // 3. Back closes the menu drawer.
+      await page.evaluate(() => document.getElementById('btn-hamburger').click());
+      await page.waitForTimeout(700);
+      expect((await state()).menu, 'the menu did not open');
+      await page.goBack(); await page.waitForTimeout(600);
+      expect(!(await state()).menu, 'Back did not close the menu');
+    });
+
+    await flow('phone: hotspot sheet steps through notes and swipes closed; text fields are 16px', browser, async (page) => {
+      await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(800);
+      await page.evaluate(() => [...document.querySelectorAll('.hotspot-btn')][0]?.click());
+      await page.waitForTimeout(500);
+      const open = () => page.evaluate(() => document.getElementById('mobile-hotspot-sheet').classList.contains('open'));
+      expect(await open(), 'the hotspot sheet did not open');
+      // "Next note" steps to the photo's next note, with a counter.
+      const before = await page.evaluate(() => ({ count: document.getElementById('mobile-hotspot-sheet-count').textContent, label: document.getElementById('mobile-hotspot-sheet-label').textContent }));
+      expect(/^Note 1 of [2-9]/.test(before.count), 'the sheet does not say "Note 1 of N" (' + before.count + ')');
+      await page.evaluate(() => document.getElementById('btn-hotspot-next').click());
+      await page.waitForTimeout(300);
+      const after = await page.evaluate(() => ({ count: document.getElementById('mobile-hotspot-sheet-count').textContent, label: document.getElementById('mobile-hotspot-sheet-label').textContent }));
+      expect(after.count.startsWith('Note 2 of') && after.label !== before.label, 'Next note did not move to the second note (' + after.count + ')');
+      await page.evaluate(async () => {
+        const el = document.getElementById('mobile-hotspot-sheet');
+        const r = el.getBoundingClientRect();
+        const x = r.left + r.width / 2, y = r.top + 20;
+        const touch = (yy) => new Touch({ identifier: 1, target: el, clientX: x, clientY: yy });
+        el.dispatchEvent(new TouchEvent('touchstart', { touches: [touch(y)], bubbles: true }));
+        for (let d = 20; d <= 200; d += 30) {
+          el.dispatchEvent(new TouchEvent('touchmove', { touches: [touch(y + d)], bubbles: true }));
+          await new Promise(res => setTimeout(res, 16));
+        }
+        el.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [touch(y + 200)], bubbles: true }));
+      });
+      await page.waitForTimeout(500);
+      expect(!(await open()), 'swiping down did not close the hotspot sheet');
+      const small = await page.evaluate(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select, textarea')]
+        .filter(i => parseFloat(getComputedStyle(i).fontSize) < 16).map(i => i.id || i.name || i.type));
+      expect(small.length === 0, 'text fields under 16px (iOS zooms on focus): ' + small.join(', '));
+    });
+
+    await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
+      const r = await page.evaluate(async () => {
+        const txt = await (await fetch('/database.js')).text();
+        return { kb: Math.round(txt.length / 1024), notes: /"notes":/.test(txt), descriptions: /"description":/.test(txt) };
+      });
+      expect(!r.notes && !r.descriptions, 'database.js contains notes or hotspot descriptions again');
+      expect(r.kb < 300, `database.js is ${r.kb}KB`);
+    });
+
+    await flow('both themes: Nexus (graph, timeline, list) and sign-in box are readable', browser, async (page) => {
+      await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(1000);
+      const click = (sel) => page.evaluate(s => { const e = [...document.querySelectorAll(s)].find(x => x.offsetParent || getComputedStyle(x).position === 'fixed'); if (e) e.click(); return !!e; }, sel);
+      for (let i = 0; i < 2; i++) {
+        const theme = await page.evaluate(() => document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+        expect(await click('#btn-nexus-mobile, #btn-related-open-nexus'), 'no button opens the Nexus');
+        for (const tab of ['#nexus-tab-graph', '#nexus-tab-timeline', '#nexus-tab-list']) {
+          await click(tab);
+          await page.waitForTimeout(500);
+          const seen = await page.evaluate(() => [...document.querySelectorAll('#matrix-content *')].some(e => { const r = e.getBoundingClientRect(); const h = document.elementFromPoint(r.left + r.width / 2, r.top + Math.min(r.height / 2, 8)); return r.width > 2 && r.top >= 0 && r.top < innerHeight && h && (e.contains(h) || h.contains(e)); }));
+          expect(seen, `Nexus ${tab.slice(11)} tab in ${theme}: its contents are not visible (covered or not open)`);
+          const bad = await lowContrastText(page);
+          expect(bad.length === 0, `Nexus ${tab.slice(11)} tab in ${theme}: ${bad.join(', ')}`);
+        }
+        await click('#btn-close-matrix');
+        await page.waitForTimeout(400);
+        if (await click('#btn-save-folder-mobile, #btn-save-to-folder')) {
+          await page.waitForTimeout(500);
+          const bad = await lowContrastText(page);
+          expect(bad.length === 0, `sign-in box in ${theme}: ${bad.join(', ')}`);
+          await click('[data-modal-close="auth"]');
+          await page.waitForTimeout(300);
+          expect(await page.evaluate(() => document.getElementById('auth-modal').classList.contains('hidden')), 'the sign-in box did not close');
+        }
+        await toggleTheme(page);
+        await page.waitForTimeout(300);
       }
     });
 

@@ -60,10 +60,48 @@ for (const v of collected) {
   if (!(v in en)) { en[v] = v; added++; }
 }
 
-if (added === 0) {
-  console.log(`LEXICON_SYNC_CONTENT_KEYS ok (no new keys; en.json already covers ${collected.size} editorial strings)`);
+// ── Prune editorial keys nothing uses any more ─────────────────────────
+// Rewriting a note leaves its old text behind as a key (and its old
+// translations in every language). A key is removed only when all hold:
+//   - it is an editorial identity key (key === English value; UI keys like
+//     "nav_about" never are),
+//   - no entry uses it, counting vibes and content notes too,
+//   - its text appears nowhere in the app code, index.html or build scripts
+//     (some UI strings use the same key-is-the-text pattern).
+const inUse = new Set(collected);
+for (const f of files) {
+  const e = JSON.parse(readFileSync(join(ENTRIES, f), 'utf8'));
+  for (const v of e.vibes || []) inUse.add(String(v).trim());
+  for (const img of e.images || []) if (img.content_note) inUse.add(img.content_note.trim());
+}
+const codeFiles = [
+  join(ROOT, 'index.html'),
+  ...readdirSync(join(ROOT, 'js')).filter(f => f.endsWith('.js')).map(f => join(ROOT, 'js', f)),
+  ...readdirSync(join(ROOT, 'js', 'modules')).filter(f => f.endsWith('.js') && f !== 'translations.js').map(f => join(ROOT, 'js', 'modules', f)),
+  ...readdirSync(join(ROOT, '.github', 'scripts')).filter(f => f.endsWith('.mjs')).map(f => join(ROOT, '.github', 'scripts', f)),
+];
+const code = codeFiles.map(p => readFileSync(p, 'utf8')).join('\n');
+const stale = Object.keys(en).filter(k => en[k] === k && !inUse.has(k) && !code.includes(k));
+for (const k of stale) delete en[k];
+
+// The same keys in the other languages are translations of text that no
+// longer exists.
+const TR_DIR = join(ROOT, 'content', 'translations');
+let prunedElsewhere = 0;
+if (stale.length) {
+  for (const f of readdirSync(TR_DIR).filter(f => f.endsWith('.json') && !f.startsWith('_') && f !== 'en.json')) {
+    const p = join(TR_DIR, f);
+    const map = JSON.parse(readFileSync(p, 'utf8'));
+    let n = 0;
+    for (const k of stale) if (k in map) { delete map[k]; n++; }
+    if (n) { writeFileSync(p, JSON.stringify(map, null, 2) + '\n', 'utf8'); prunedElsewhere += n; }
+  }
+}
+
+if (added === 0 && stale.length === 0) {
+  console.log(`LEXICON_SYNC_CONTENT_KEYS ok (no changes; en.json covers ${collected.size} editorial strings)`);
   process.exit(0);
 }
 
 writeFileSync(EN, JSON.stringify(en, null, 2) + '\n', 'utf8');
-console.log(`LEXICON_SYNC_CONTENT_KEYS ok (added ${added} new keys; en.json now ${Object.keys(en).length} keys total)`);
+console.log(`LEXICON_SYNC_CONTENT_KEYS ok (added ${added}, pruned ${stale.length} unused (+${prunedElsewhere} in other languages); en.json now ${Object.keys(en).length} keys)`);

@@ -33,11 +33,11 @@ const FILES = [
 ];
 // Only the archive's own images from public/: public/data (unreferenced
 // source images, ~90MB) and stray files there are not part of the site.
-const DIRS = ['js', 'public/THE-LEXICON-ASSETS', 'entry', 'about', 'glossary', 'privacy', 'terms', '.well-known'];
+const DIRS = ['js', 'data', 'public/THE-LEXICON-ASSETS', 'entry', 'about', 'glossary', 'privacy', 'terms', '.well-known'];
 
 // Required for the site to work at all — fail the build rather than ship a
 // deploy that is missing one.
-const REQUIRED = ['index.html', '404.html', 'index.css', 'database.js', 'js', 'public/tailwind.css', 'public/THE-LEXICON-ASSETS', 'entry', 'about', 'glossary', 'privacy', 'terms'];
+const REQUIRED = ['index.html', '404.html', 'index.css', 'database.js', 'data', 'js', 'public/tailwind.css', 'public/THE-LEXICON-ASSETS', 'entry', 'about', 'glossary', 'privacy', 'terms'];
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
