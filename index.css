@@ -5272,3 +5272,34 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
     background: rgba(128,128,128,0.6);
   }
 }
+
+/* Hotspot sheet: step through the photo's notes. */
+.hotspot-sheet-nav {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 4px 8px; padding-bottom: max(4px, env(safe-area-inset-bottom));
+  border-top: 1px solid rgba(255,255,255,0.15); flex-shrink: 0;
+}
+.hotspot-sheet-nav[hidden] { display: none; }
+.hotspot-sheet-step {
+  min-height: 44px; min-width: 88px; padding: 0 12px;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #CCFF00; background: transparent; border: 1px solid rgba(204,255,0,0.4);
+}
+.hotspot-sheet-count { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; color: rgba(255,255,255,0.75); }
+
+/* Touch screens: every tap shows a pressed state at once (mobile spec §5,
+   Feedback). Hover styles never fire on a phone, so without this a tap had
+   no visible response until whatever it opened appeared. */
+@media (hover: none) {
+  button:active, a:active, [role="button"]:active, .grid-cell:active, .hotspot-btn:active {
+    opacity: 0.6;
+    transition: none;
+  }
+}
+
+/* Reduced motion: sheets and the menu appear without sliding (mobile spec §7). */
+@media (prefers-reduced-motion: reduce) {
+  #mobile-hotspot-sheet, #mobile-notes-sheet, #index-panel, #mobile-filter-sheet, #connection-matrix .matrix-panel {
+    transition: none !important;
+  }
+}

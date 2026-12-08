@@ -360,13 +360,20 @@ async function main() {
       expect(!(await state()).menu, 'Back did not close the menu');
     });
 
-    await flow('phone: swipe down closes the hotspot sheet; text fields are 16px', browser, async (page) => {
+    await flow('phone: hotspot sheet steps through notes and swipes closed; text fields are 16px', browser, async (page) => {
       await page.goto(BASE + '/entry/gaultier-ss94', { waitUntil: 'networkidle' });
       await page.waitForTimeout(800);
       await page.evaluate(() => [...document.querySelectorAll('.hotspot-btn')][0]?.click());
       await page.waitForTimeout(500);
       const open = () => page.evaluate(() => document.getElementById('mobile-hotspot-sheet').classList.contains('open'));
       expect(await open(), 'the hotspot sheet did not open');
+      // "Next note" steps to the photo's next note, with a counter.
+      const before = await page.evaluate(() => ({ count: document.getElementById('mobile-hotspot-sheet-count').textContent, label: document.getElementById('mobile-hotspot-sheet-label').textContent }));
+      expect(/^Note 1 of [2-9]/.test(before.count), 'the sheet does not say "Note 1 of N" (' + before.count + ')');
+      await page.evaluate(() => document.getElementById('btn-hotspot-next').click());
+      await page.waitForTimeout(300);
+      const after = await page.evaluate(() => ({ count: document.getElementById('mobile-hotspot-sheet-count').textContent, label: document.getElementById('mobile-hotspot-sheet-label').textContent }));
+      expect(after.count.startsWith('Note 2 of') && after.label !== before.label, 'Next note did not move to the second note (' + after.count + ')');
       await page.evaluate(async () => {
         const el = document.getElementById('mobile-hotspot-sheet');
         const r = el.getBoundingClientRect();

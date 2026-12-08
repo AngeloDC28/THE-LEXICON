@@ -5,10 +5,10 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=58cf0d0';
-import { AppState } from './core-state.js?v=58cf0d0';
-import { getTranslation } from './translations.js?v=58cf0d0';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=58cf0d0';
+import { $, escapeHtml } from './core-utils.js?v=a066100';
+import { AppState } from './core-state.js?v=a066100';
+import { getTranslation } from './translations.js?v=a066100';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=a066100';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -28,6 +28,17 @@ export function initHotspotInteractions(archiveData) {
       toggleHotspot(idx);
     }
   });
+
+  // Step through the current photo's notes from inside the sheet.
+  const step = (dir) => {
+    const entry = _archiveData.find(e => e.id === AppState.selectedEntryId);
+    const n = entry?.images?.[AppState.currentImageIndex]?.hotspots?.length || 0;
+    if (n < 2 || AppState.activeHotspot === null) return;
+    _triggerBtn = document.querySelector(`.hotspot-btn[data-index="${(AppState.activeHotspot + dir + n) % n}"]`) || _triggerBtn;
+    showHotspot((AppState.activeHotspot + dir + n) % n);
+  };
+  $('btn-hotspot-prev')?.addEventListener('click', () => step(-1));
+  $('btn-hotspot-next')?.addEventListener('click', () => step(1));
 
   const closeSheetBtn = $('btn-close-hotspot-sheet');
   if (closeSheetBtn) {
@@ -68,7 +79,8 @@ function showHotspot(index) {
     });
   }
 
-  let text = spot.description || '';
+  // Translation keys are the raw English text, so look up before cleaning.
+  let text = getTranslation(spot.description || '', AppState.language);
   text = text.replace(/\[cite:\s*\d+\]/g, '').replace(/—/g, ' —').replace(/--/g, ' —').trim();
 
   if (window.innerWidth < 1024) {
@@ -77,13 +89,22 @@ function showHotspot(index) {
     const labelEl = $('mobile-hotspot-sheet-label');
     const bodyEl = $('mobile-hotspot-sheet-body');
     if (sheet && labelEl && bodyEl) {
-      labelEl.textContent = String(spot.label || '').toUpperCase();
+      const lang = AppState.language;
+      labelEl.textContent = String(getTranslation(spot.label || '', lang) || '').toUpperCase();
       bodyEl.textContent = text;
+      bodyEl.scrollTop = 0;
+      // "Note 2 of 3" with Prev / Next, when the photo has more than one note.
+      const nav = $('mobile-hotspot-sheet-nav');
+      const count = $('mobile-hotspot-sheet-count');
+      if (nav) nav.hidden = hotspots.length < 2;
+      if (count) count.textContent = `Note ${index + 1} of ${hotspots.length}`;
+      const wasOpen = sheet.classList.contains('open');
       sheet.setAttribute('aria-hidden', 'false');
       sheet.classList.add('open');
-      // Move focus to close button so keyboard users can dismiss the sheet
+      // On first open, move focus to the close button so keyboard users can
+      // dismiss the sheet; when stepping, leave it on the Prev/Next button.
       const closeBtn = $('btn-close-hotspot-sheet');
-      if (closeBtn) requestAnimationFrame(() => closeBtn.focus());
+      if (closeBtn && !wasOpen) requestAnimationFrame(() => closeBtn.focus());
     }
   } else {
     // Desktop: permanent floating payload
