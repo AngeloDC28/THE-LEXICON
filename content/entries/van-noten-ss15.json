@@ -6,7 +6,7 @@
   "year": 2015,
   "season": "SS",
   "published": "2026-05-21",
-  "summary_plain": "For his 100th show, Dries Van Noten layered rich prints, painted silks and velvet, after a dinner for the people who had worked with him for years. It celebrated slow, long-term craft in a fast industry.",
+  "summary_plain": "Dries Van Noten sent his models across a hand-made carpet of moss and grass in layered prints, stripes and shimmering silks, inspired by A Midsummer Night's Dream and Glastonbury. At the end they sat down on it, like a festival crowd.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-01.jpg",
@@ -14,14 +14,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Horizontally Striped Silk Tunic",
-          "description": "The horizontally striped silk tunic engulfs the upper body in a relaxed oversized volume. It features broad bands of dark purple, gold, and black. This material strategy engages with unrestrictive spatial volume by dropping the shoulder line completely and allowing the fabric to billow away from the torso. The lightweight silk catches the dim golden lighting softly. The sleeves fall loosely past the elbow without structured cuffs. The garment asserts a languid nomadic aesthetic that prioritizes comfort and fluid kinetic motion."
+          "label": "Striped Silk Tunic",
+          "description": "A loose, short-sleeved tunic dress in a lustrous silk banded in broad horizontal stripes of plum, gold, black and magenta, worn with round sunglasses and chunky white wedge sandals."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Asymmetrical Color-Blocked Hem",
-          "description": "The asymmetrical color-blocked hem drops unevenly to the knee. It violently interrupts the horizontal stripes with thick geometric blocks of bright blue and yellow. This structural logic utilizes sartorial collage to break up the expected rhythm of the pattern. The bright colors contrast sharply with the muted tones above. The raw un-pleated fabric hangs limply. The detail completes the tunic by enforcing an aesthetic of deliberate imperfection and neo-bohemian subcultural appropriation."
+          "label": "Blue Hem Band",
+          "description": "The stripes end in a band of electric blue at the hem, the strongest colour in the look, one of the stripes 'blocked in strong colours' the reviews describe."
         }
       ]
     },
@@ -31,8 +31,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Sheer Printed Chiffon Dress",
-          "description": "The sheer printed chiffon dress wraps the entire body in multiple fragile translucent layers. It features an intricate chaotic pattern of tribal and geometric motifs. This material application engages with Pre-Raphaelite eroticism by exposing the silhouette of the body through delicate gossamer textiles rather than tight tailoring. The soft fabric falls into a series of tiered ruffled skirts that drag slightly near the ankle. The cold-shoulder neckline exposes the collarbone entirely. The garment asserts a tragic romanticism that mimics the appearance of ancient decaying tapestries."
+          "label": "Layered Print Dress",
+          "description": "A long, sheer slip dress on narrow straps, printed with a pink and terracotta block print, worn over a printed top whose loose sleeves fall from the shoulders. Behind, the moss carpet stretches the length of the runway."
         }
       ]
     },
@@ -42,14 +42,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Gilded Jacquard High-Neck Top",
-          "description": "The gilded jacquard high-neck top structures the upper body in a stiff opulent textile. It features an aggressive geometric pattern woven with metallic gold and dark brown threads. This outerwear choice applies the monolithic massing of heritage materials to create a dense architectural shell. The stiff fabric sits rigidly against the throat. It drops flatly over the waist without any tailored darts or gathering. The top asserts a ceremonial and highly tactile upper silhouette."
+          "label": "Medallion-Print Blouse",
+          "description": "A long-sleeved, high-necked blouse in a fluid silk printed with gold medallions on dark brown."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Asymmetrical Striped Trousers",
-          "description": "The asymmetrical striped trousers fall fluidly from the waist into a relaxed slouching volume. They feature thick vertical and horizontal stripes in dark blue, purple, and green. This structural intervention utilizes sartorial collage by pairing a heavy rigid jacquard top with extremely casual pajama-like bottoms. The fabric pools slightly over the footwear. An extra panel of striped fabric wraps randomly around the hip like a discarded sash. The trousers complete the look by anchoring the opulent top in a deeply bohemian subcultural drape."
+          "label": "Sarong over Striped Trousers",
+          "description": "A striped sarong skirt tied at the hip over navy trousers with bands of colour at the knee, three patterns layered in one look, worn with tan wedges."
         }
       ]
     },
@@ -59,14 +59,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Layered Asymmetrical Silk Dress",
-          "description": "The layered asymmetrical silk dress drops over the body in a smooth dark brown textile heavily printed with ornate golden motifs. It features a deep V-neckline and a chaotic tiered skirt. This material strategy engages with organic decay by utilizing a fabric that resembles a rich but fading historical artifact. The soft silk clings slightly to the torso before expanding into loose unstructured panels. The hemline is violently uneven, dragging low on the right side. The garment asserts a posture of languid un-tailored elegance."
+          "label": "Medallion-Print Dress",
+          "description": "A sleeveless V-neck dress in the same gold-on-brown medallion print, cut straight and loose."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Striped Chiffon Under-Panel",
-          "description": "The striped chiffon under-panel peeks out from beneath the heavy asymmetrical hem of the silk dress. It introduces a completely different textile and pattern into the lower silhouette. This styling detail utilizes sartorial collage to emphasize the illusion of scavenged layered clothing. The sheer blue and grey stripes contrast sharply with the solid golden print above. It falls softly to the mid-calf. The piece completes the silhouette by enforcing an aesthetic of chaotic nomadic accumulation."
+          "label": "Striped Underskirt",
+          "description": "A navy skirt in fine diagonal stripes shows beneath the dress, falling longer at one side, print against stripe."
         }
       ]
     },
@@ -76,14 +76,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Metallic Lurex Duster Coat",
-          "description": "The metallic lurex duster coat drops cleanly to the knee in a highly reflective dark blue textile. It features a simple open collar and completely lacks lapels or hardware. This outerwear choice applies the subversion of the \"natural\" by taking a relaxed pajama-like silhouette and rendering it in a flashy synthetic disco fabric. The material catches the dim runway lighting fiercely. It hangs open to reveal a deeply complex layered outfit beneath. The coat asserts a quiet but highly visible urban armor."
+          "label": "Shimmering Blue Jacket",
+          "description": "A long, collarless jacket in a shimmering metallic blue, worn open over a printed tunic."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Slouching Jacquard Trousers",
-          "description": "The slouching jacquard trousers fall heavily from the waist in a dark patterned fabric. They provide a relaxed wide-leg base for the metallic coat. This structural logic engages with unrestrictive spatial volume by avoiding slim tailoring entirely. The thick fabric pools slightly around the ankles. The dark muted colors anchor the bright blue topcoat. The trousers complete the ensemble by asserting a highly comfortable and fluid kinetic motion."
+          "label": "Printed Pyjama Trousers",
+          "description": "Loose trousers in a dark printed silk, the reviews' 'silk pyjama pants', gathered at the ankle over wedge sandals."
         }
       ]
     },
@@ -93,14 +93,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Sheer Beaded Chiffon Blouse",
-          "description": "The sheer beaded chiffon blouse envelopes the torso in a dark fragile mesh. It is completely covered in chaotic patches of green, gold, and black beadwork. This material application utilizes Pre-Raphaelite eroticism by exposing the bare skin entirely beneath a heavily adorned but structurally useless textile. The thin fabric holds deep wrinkles and soft folds. The dark floral embellishments mimic creeping moss or organic decay spreading across the body. The top asserts a deeply vulnerable and tragic romanticism."
+          "label": "Embellished Sheer Blouse",
+          "description": "A sheer black blouse worked with clusters of dark green and gold embellishment across the chest and sleeves, an evening piece over everyday trousers."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Printed Silk Slouch Trousers",
-          "description": "The printed silk slouch trousers drop from the waist in a dark heavily patterned fabric. They feature a stark vertical stripe of contrasting print running down the right leg. This tailoring approach applies sartorial collage to disrupt a simple relaxed silhouette. The lightweight silk falls cleanly over dark sandals. The chaotic white and grey print provides a dense visual texture that mirrors the beaded top. The trousers complete the look by enforcing a strictly non-tailored bohemian uniform."
+          "label": "Printed Trousers",
+          "description": "Wide printed trousers with a contrasting panel running down one leg, worn with white wedge sandals."
         }
       ]
     }
@@ -108,37 +108,45 @@
   "tags": {
     "brand": "Dries Van Noten",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "Body Politics & Corporeal Interventions | Labour Politics & Industrial Production",
+    "politics": "Globalization & Cultural Hybridity",
     "theories": "Aesthetic Philosophy | Postmodernism | Identity and Subjectivity",
     "gender": "Womenswear",
-    "materials": "Hand-Painted Silk | Embroidered Silk Organza | Velvet | Metallic Brocade | Printed Cotton Muslin",
+    "materials": "Silk | Metallic Jacquard | Denim | Sheer Layers",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Suspended Drape | Displaced Anatomy and Padding | Modular Componentry",
-    "format": "Theatrical Stage Performance"
+    "anatomy": "Suspended Drape | Maximalist Layering",
+    "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Dries Van Noten presented his Spring/Summer 2015 collection in October 2014 at the Palais de Justice in Paris, staging it as a celebration of his 100th runway show — a milestone that marked over three decades of continuous presentation in the fashion system without the support of a conglomerate owner, private equity backing, or the commercial infrastructure typically required to sustain a major fashion label. To mark the occasion, Van Noten hosted a dinner for 500 guests — collaborators, craftspeople, muses, and editors who had accompanied the house across its history — at the Hôtel de Ville in Paris the night before the show. The dinner itself was widely documented and considered a statement about the value of long-term creative relationships in an industry increasingly structured around short-term financial cycles. The collection presented the following day extended this theme: it was built from a lifetime of accumulated references, material relationships, and print archives, assembled with a density that could only be achieved over the timescale Van Noten had devoted to it.",
-    "strategy": "The collection was structurally organised as a layered archive — each look built from multiple textile traditions, print techniques, and construction methodologies placed in productive dialogue. Hand-painted silk organza was worn over velvet; metallic brocade was cut into utilitarian field-jacket silhouettes; embroidered panels were applied to raw-cotton bases. The colour combinations were characteristically Van Noten: unexpected adjacencies that should conflict but instead resolve into a logic accessible only after sustained looking. The accumulation was not maximalist in the sense of excess but archival in the sense of depth — each layer legible as a specific reference to a specific tradition of making.",
-    "critique": "Van Noten's 100th show is the most explicit statement in the contemporary fashion archive of what an independent, craft-centred, long-term practice looks like when held against the conglomerate model that dominates the luxury industry. The collection's meaning is inseparable from its context: 100 shows produced by a single designer, without outside capital, without a fragrance or accessories category to subsidise the runway, without a succession plan dictated by investor return. In this context, the density of the clothes — the accumulation of hand processes, the layers of reference, the weight of material history — reads not as decoration but as argument: evidence that the slow accumulation of knowledge and relationship produces a different kind of object than the fast cycle of conglomerate fashion."
+    "provenance": "Dries Van Noten showed his Spring/Summer 2015 women's collection in Paris in autumn 2014, at the Grand Palais, on a runway laid with a forest floor. The Buenos Aires artist Alexandra Kehayoglou, commissioned through the production company Villa Eugenie a month before the show, hand-tufted a moss-coloured wool carpet more than a hundred metres long, its clumps of grass, moss and earth cut and shaped by hand, and the show played to a soundtrack of birdsong and crickets. Van Noten said the setting was inspired by A Midsummer Night's Dream, and Wallpaper* added the Glastonbury festival to the mix. The clothes were a festival bohemia: silk pyjama trousers, sarong skirts, tailored Bermudas, zip-up patterned bombers, asymmetrically tied sundresses, a patchwork of jacquards, stripes blocked in strong colours, Balinese block prints encrusted for evening and metallic batik prints, worn with chunky wedges. At the finale the models sat down on the carpet. The show came in the same year as his retrospective at the Musée des Arts Décoratifs, and Wallpaper* read it as a greatest-hits collection. It was not his 100th show, which came in March 2017, nor the show with the dinner for five hundred guests on one long table, which was his 50th, for Spring/Summer 2005.",
+    "strategy": "The collection is built by layering rather than by cutting. A medallion-print blouse goes over a striped sarong over striped trousers. A sheer dress goes over a printed slip, and a shimmering jacket over a printed tunic and printed pyjama trousers. No two neighbouring layers share a print, but each look holds to one family of colours, deep plums, golds, browns and blues, so the clash resolves into a single surface. The shapes are loose and easy: wide trousers, straight tunics, tied skirts and flat or wedge shoes that a person could actually walk across grass in. The set carried the same idea. A runway of real-looking moss, made by hand from wool, turned the show into a landscape the clothes belonged to, and when the models sat down at the end the presentation became a scene from the festival it borrowed from. Kehayoglou called her carpets 'art to be used', and Van Noten kept it for later events.",
+    "critique": "Spring/Summer 2015 shows what Van Noten does better than almost anyone: making a crowd of prints, stripes and metallics look calm. The forest-floor carpet framed the collection as a fantasy of escape, a summer's night in the woods by way of a music festival. The borrowing deserves the same scrutiny as any designer's. Balinese block prints and batiks sit beside English festival dressing as interchangeable sources of colour and texture, and the mood is a well-off traveller's idea of bohemia. The idea of a greatest-hits collection also cuts both ways. It confirms a signature built over decades, and it shows a designer looking back at his own archive in a year spent in a museum retrospective. What keeps it from nostalgia is the ease of the clothes: fantasy prints on pyjama trousers and wedges, made for wearing, not for display."
   },
   "sources": [
     {
+      "author": "Katrina Israel",
       "title": "Dries Van Noten S/S 2015",
       "publication": "Wallpaper*",
       "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-ss-2015/paris/dries-van-noten-ss-2015",
       "type": "review"
     },
     {
+      "author": "Mariana Rapoport",
       "title": "Catwalk carpet: Alexandra Kehayoglou weaves together art and fashion for Dries Van Noten's S/S 2015 showscape",
       "publication": "Wallpaper*",
       "url": "https://wallpaper.com/fashion/catwalk-carpet-alexandra-kehayoglou-weaves-together-art-and-fashion-for-dries-van-notens-ss-2015-showscape",
       "type": "article"
     },
     {
-      "title": "Dries Van Noten Paris Womenswear S/S 2015 — Show Report",
-      "publication": "SHOWstudio",
-      "url": "https://showstudio.com/collections/spring-summer-2015/dries_van_noten_paris_womenswear_s_s_2015/show-report",
-      "type": "review"
+      "title": "Dries Van Noten celebrates his 100th show with an iconic model reunion (AW17)",
+      "publication": "Dazed",
+      "url": "https://www.dazeddigital.com/fashion/article/34968/1/dries-van-noten-celebrates-his-100th-show-with-an-iconic-model-reunion-aw17",
+      "type": "article"
+    },
+    {
+      "title": "Biography",
+      "publication": "Dries Van Noten",
+      "url": "https://driesvannoten.com/pages/biography",
+      "type": "archive"
     }
   ],
   "photo_credit": "Yannis Vlamos / Indigitalimages.com",
