@@ -6,7 +6,7 @@
   "year": 2015,
   "season": "AW",
   "published": "2026-05-18",
-  "summary_plain": "Junya Watanabe built clothes from folded pyramid shapes, like paper lanterns or origami, using careful maths to plan each fold. It showed how geometry can turn flat fabric into sculpture.",
+  "summary_plain": "Junya Watanabe folded and cut fabric into pyramids, spikes and stretchy honeycomb nets, some patterned with the golden section, and topped them with felt hats like lampshades. Equations were scrawled on the models' skin. It turned geometry into clothes.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-01.jpg",
@@ -14,8 +14,14 @@
         {
           "x": 50,
           "y": 55,
-          "label": "Concertina-Pleat Trapezoid Skirt",
-          "description": "The concertina-pleat trapezoid skirt drops from a high waist into a rigid expanding A-line. It carries the collection's mathematical origami language into the lower half of the body in a single uninterrupted geometric volume. This structural intervention applies the same offset-seam logic that produced the show's honeycomb capes, scaled and reoriented for skirt geometry — the pleats hold their three-dimensional shape entirely through the precision of the cut. The stiff fabric refuses any soft drape between vertical creases. The hem terminates bluntly at the knee. The garment asserts the collection's central thesis that flat textiles can be made to perform as architectural volumes via pure mathematical precision."
+          "label": "Folded Pyramid Skirt",
+          "description": "A black skirt folded into rows of small pyramids that flare out as it falls, worn with a plain white shirt."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Drawings on the Legs",
+          "description": "The model's legs are covered in drawn patterns and writing, part of the equations scrawled on the skin."
         }
       ]
     },
@@ -25,14 +31,14 @@
         {
           "x": 50,
           "y": 32,
-          "label": "Cropped Stand-Collar Bell-Sleeve Jacket",
-          "description": "The cropped stand-collar jacket frames the upper body in a stark black shell. It truncates sharply at the waist to emphasize the sculptural drape below. This tailoring choice utilizes a relatively simple silhouette to balance the extreme complexity of the garment beneath. The stiff material holds a wide flared shape at the cuffs and a tall standing collar at the throat. The front is fastened with a tight row of round buttons. The piece completes the ensemble by providing a smooth, dark anchor against the chaotic marbled drape below."
+          "label": "Stand-Collar Jacket",
+          "description": "A cropped black jacket with a high stand collar and wide, short sleeves."
         },
         {
           "x": 50,
           "y": 68,
-          "label": "Marbled Origami-Folded Trapeze Skirt",
-          "description": "The marbled origami-folded skirt drops from the waist in deep overlapping diagonal folds. It entirely obscures the legs within a massive ridged, asymmetric column that trails past the ankle. This structural extreme applies the collection's folding logic at floor-sweeping scale, using a smoky black-and-grey marbled print that reads as geological strata compressed into fabric. The dense pleats catch the runway light unevenly across their fractured surface. A raw, notched hem trails loosely at one side. The garment refuses traditional tailoring to assert a highly calculated and immersive sculptural volume."
+          "label": "Curved Pleated Skirt",
+          "description": "A long skirt in shiny black fabric built from repeating curved profiles that step out from the body."
         }
       ]
     },
@@ -42,14 +48,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Elongated 3D Origami Scarf",
-          "description": "The elongated 3D origami scarf drapes heavily around the neck and trails down the front of the body in a thick column of sharp black pyramids. It functions as a rigid wearable sculpture. This accessory engages directly with the thesis of exploring dimensionality by taking a flat length of fabric and mathematically folding it into a dense, spiked mass. The dark material absorbs light completely to create a heavy visual void over the crisp white shirt. The peaks point aggressively outward. The piece asserts an intimidating architectural presence disguised as a winter accessory."
+          "label": "Spiked Scarf",
+          "description": "A long black scarf made of pyramid spikes, based on the folds of a paper fortune-teller, worn over a white shirt."
         },
         {
           "x": 30,
           "y": 55,
-          "label": "Algebraic Skin Doodles",
-          "description": "The algebraic skin doodles cover the exposed hands in chaotic black ink equations. They make the collection's \"technology attack\" literal. This styling intervention engages with anti-consumerism by treating the human body as a chalkboard for hardcore scientific calculation. The messy, handwritten graphics contrast sharply with the pristine white cuffs and absolute precision of the garments. The detail completes the look by solidifying the narrative of fashion as an intellectual, mathematical pursuit."
+          "label": "Equations on the Hands",
+          "description": "Algebraic equations scrawled across the model's hands."
         }
       ]
     },
@@ -59,14 +65,14 @@
         {
           "x": 50,
           "y": 20,
-          "label": "Angular Origami Collar",
-          "description": "The angular origami collar frames the neck in a tight ring of crisp white folded peaks. It physically isolates the head from the rest of the body. This structural logic utilizes mathematical pattern-making to elevate a banal shirt collar into a 3D geometric sculpture. The sharp white fabric stands rigidly without drooping. It mimics the spiked texture of the collection's heavier outerwear. The detail asserts a clinical and deeply formal precision that restricts the movement of the neck entirely."
+          "label": "Spiky White Collar",
+          "description": "A collar of folded white fabric points standing out around the neck of a white shirt."
         },
         {
           "x": 50,
           "y": 38,
-          "label": "Stud-Embellished White Shirting",
-          "description": "The stud-embellished white shirting provides a clean tailored base layer for the extreme collar. It is punctured by small silver studs running down the arms. This material choice engages with the strategy of grounding the avant-garde by utilizing a highly wearable, everyday garment. The crisp cotton fits smoothly across the torso. It is tucked sharply into black trousers. The garment completes the top half of the silhouette by adding subtle hardware to an otherwise austere staple."
+          "label": "Studded Shirt Sleeves",
+          "description": "Small studs dotted down the sleeves of the crisp white shirt."
         }
       ]
     },
@@ -76,14 +82,14 @@
         {
           "x": 50,
           "y": 50,
-          "label": "Laser-Cut Mesh Tunic",
-          "description": "The laser-cut mesh tunic drops to the knee in a deep navy blue. It features an unbroken grid of interconnected hexagonal slits that pull open under the garment's own weight. This material application relies on kinetic concertina expansion. The flat textile becomes a massive three-dimensional net entirely through the precision of the offset cuts. The sheer structure completely exposes the white shirt and dark sequined trousers beneath. The sleeves fall loosely past the hands. The piece asserts an incredibly complex \"technology attack\" masquerading as a simple tunic."
+          "label": "Pyramid-Folded Jacket",
+          "description": "A black jacket made entirely of raised pyramid folds, worn over a pleated skirt."
         },
         {
           "x": 50,
           "y": 10,
-          "label": "Spherical Fin Helmet",
-          "description": "The spherical fin helmet encases the top of the head in a rounded dome constructed of radial black panels. It creates a stark silhouette reminiscent of an open paper lantern. This styling choice utilizes bodily obfuscation to obscure the hair and alter the skull's proportions. The stiff vertical planes are repeated 360 degrees around the crown. It casts a harsh horizontal shadow across the model's forehead. The accessory completes the look by echoing the geometric precision of the laser-cut dress below."
+          "label": "Finned Felt Hat",
+          "description": "A wide, flat hat of black felt fins radiating all the way round, like a lampshade."
         }
       ]
     },
@@ -93,20 +99,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Pyramidal Folded Capelet",
-          "description": "The pyramidal folded capelet erupts from the shoulders in a massive dense shell of rigid black geometric peaks. It completely dwarfs the natural shoulder line. This structural logic engages with monolithic massing by utilizing mathematical origami to build an aggressive protective carapace. The stark black fabric holds perfectly straight crease lines. It drops sharply above the waist to reveal the pleated skirt beneath. The garment asserts a purely architectural approach to shielding the upper body."
+          "label": "Laser-Cut Leather Jacket",
+          "description": "A black leather jacket cut with rows of slits that open like the trellis of packaging cardboard."
         },
         {
           "x": 50,
-          "y": 60,
-          "label": "Accordion-Pleated Satin Skirt",
-          "description": "The accordion-pleated satin skirt drops in a rigid A-line from the natural waist. It provides a severe linear contrast to the three-dimensional spikes above. This material choice introduces a shiny synthetic finish that reflects the runway lights vertically along every sharp fold. The deep black fabric mimics the rigid structure of a paper fan. The hem ends bluntly at the knee. The skirt completes the silhouette by carrying the collection's obsession with folding down to the lower half of the body."
+          "y": 65,
+          "label": "Studded Trousers",
+          "description": "Black trousers covered in a grid of small square studs."
         },
         {
           "x": 50,
           "y": 10,
-          "label": "Wide-Brimmed Baffle Hat",
-          "description": "The wide-brimmed baffle hat expands laterally in a massive disk of vertical black fins. It drastically widens the upper silhouette into a colossal shadow-casting structure. This accessory applies the concept of 2D to 3D incarnation by turning flat planes into a commanding curved volume. The rigid material holds its shape perfectly without drooping. It completely dominates the visual space around the head. The headwear asserts a theatrical and slightly menacing presence."
+          "label": "Short Black Hair",
+          "description": "A short black bob framing the face."
         }
       ]
     },
@@ -115,15 +121,15 @@
       "hotspots": [
         {
           "x": 50,
-          "y": 35,
-          "label": "Laser-Cut Synthetic Cape",
-          "description": "The laser-cut synthetic cape envelopes the upper body in a stiff black hide. It features long horizontal bands separated by precise vertical slits that pull open over the chest and arms. This structural intervention engages with kinetic expansion by allowing the rigid fabric to bow outwards, creating deep negative spaces that expose the white shirting beneath. The dark material possesses a dull synthetic sheen. The shape flattens the bust entirely. The outerwear asserts a hybridized aesthetic that fuses industrial technology with a traditional cape silhouette."
+          "y": 40,
+          "label": "Python Petal Dress",
+          "description": "A bulbous black dress made of overlapping shiny petals, which Wallpaper* called the best in show."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Studded Straight-Leg Trousers",
-          "description": "The studded straight-leg trousers cover the legs in a tight grid of reflective silver squares. They introduce a jarring punk-inspired hardware element to the lower body. This material application provides a hyper-tactile, aggressive baseline that contrasts with the mathematical precision above. The stiff black fabric is heavily weighed down by the dense metal hardware. The hem breaks cleanly over studded black brogues. The garment completes the look by anchoring the intellectual upper layer with relatable, albeit aggressive, urban grit."
+          "label": "Black Trousers",
+          "description": "Slim black trousers and studded shoes under the dress."
         }
       ]
     },
@@ -132,15 +138,15 @@
       "hotspots": [
         {
           "x": 50,
-          "y": 20,
-          "label": "Angular Origami Collar",
-          "description": "The angular origami collar frames the neck in a tight ring of crisp white folded peaks. It physically isolates the head from the rest of the body. This structural logic utilizes mathematical pattern-making to elevate a banal shirt collar into a 3D geometric sculpture. The sharp white fabric stands rigidly without drooping. It mimics the spiked texture of the collection's heavier outerwear. The detail asserts a clinical and deeply formal precision that restricts the movement of the neck entirely."
+          "y": 25,
+          "label": "Grey Collared Layer",
+          "description": "A grey layer with a wide collar beneath the net."
         },
         {
           "x": 50,
-          "y": 35,
-          "label": "Stud-Embellished White Shirting",
-          "description": "The stud-embellished white shirting provides a clean tailored base layer for the extreme collar. It is punctured by small silver studs running down the arms. This material choice engages with the strategy of grounding the avant-garde by utilizing a highly wearable, everyday garment. The crisp cotton fits smoothly across the torso. It is tucked sharply into black trousers. The garment completes the top half of the silhouette by adding subtle hardware to an otherwise austere staple."
+          "y": 40,
+          "label": "Black Honeycomb Poncho",
+          "description": "A black poncho made from stacked bands joined at intervals, opening into honeycomb holes as it hangs."
         }
       ]
     },
@@ -149,15 +155,15 @@
       "hotspots": [
         {
           "x": 50,
-          "y": 65,
-          "label": "Concertina Pleat Trousers",
-          "description": "The concertina pleat trousers drop from the waist in an unbroken sequence of deep overlapping horizontal folds. They entirely obscure the legs within a massive ridged column. This structural extreme applies the golden ratio to create a complex paper-lantern effect using stiff dark fabric. The fabric expands and contracts wildly as the model walks, throwing off the natural rhythm of the stride. The shiny synthetic material catches light across every horizontal edge. The garment refuses traditional tailoring to assert a highly calculated and immersive 3D volume."
+          "y": 60,
+          "label": "Cream Trousers",
+          "description": "Wide cream trousers showing through the open net."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Cropped Bell-Sleeve Jacket",
-          "description": "The cropped bell-sleeve jacket frames the upper body in a stark black shell. It truncates sharply at the waist to emphasize the massive pleated trousers below. This tailoring choice utilizes a relatively simple silhouette to balance the extreme complexity of the lower half. The stiff material holds a wide flared shape at the cuffs. The front is fastened with a tight row of traditional buttons. The piece completes the ensemble by providing a smooth, dark anchor against the chaotic accordion pleats."
+          "label": "Camel Honeycomb Cape",
+          "description": "A camel cape in a tighter honeycomb net, with a high, rolled collar."
         }
       ]
     },
@@ -167,14 +173,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Elongated 3D Origami Scarf",
-          "description": "The elongated 3D origami scarf drapes heavily around the neck and trails down the front of the body in a thick column of sharp black pyramids. It functions as a rigid wearable sculpture. This accessory engages directly with the thesis of exploring dimensionality by taking a flat length of fabric and mathematically folding it into a dense, spiked mass. The dark material absorbs light completely to create a heavy visual void over the crisp white shirt. The peaks point aggressively outward. The piece asserts an intimidating architectural presence disguised as a winter accessory."
+          "label": "Red Honeycomb Poncho",
+          "description": "A red poncho in tight honeycomb mesh worn over a white shirt and black trousers."
         },
         {
           "x": 30,
           "y": 55,
-          "label": "Algebraic Skin Doodles",
-          "description": "The algebraic skin doodles cover the exposed hands in chaotic black ink equations. They make the collection's \"technology attack\" literal. This styling intervention engages with anti-consumerism by treating the human body as a chalkboard for hardcore scientific calculation. The messy, handwritten graphics contrast sharply with the pristine white cuffs and absolute precision of the garments. The detail completes the look by solidifying the narrative of fashion as an intellectual, mathematical pursuit."
+          "label": "Red Fabric Tail",
+          "description": "The net gathers into a solid red panel at the side."
         }
       ]
     },
@@ -184,8 +190,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Concertina-Pleat Trapezoid Skirt",
-          "description": "The concertina-pleat trapezoid skirt drops from a high waist into a rigid expanding A-line. It carries the collection's mathematical origami language into the lower half of the body in a single uninterrupted geometric volume. This structural intervention applies the same offset-seam logic that produced the show's honeycomb capes, scaled and reoriented for skirt geometry — the pleats hold their three-dimensional shape entirely through the precision of the cut. The stiff fabric refuses any soft drape between vertical creases. The hem terminates bluntly at the knee. The garment asserts the collection's central thesis that flat textiles can be made to perform as architectural volumes via pure mathematical precision."
+          "label": "Navy Honeycomb Dress",
+          "description": "A navy dress in honeycomb mesh hanging in fringes at the hem, under a domed felt hat."
         }
       ]
     },
@@ -195,8 +201,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Spherical Black Helmet",
-          "description": "The spherical black helmet completely encloses the model's head within a rigid radial dome constructed of vertical fin panels. It continues the collaboration with hair artist Tomihiro Kono that produced the show's defining accessory series. This styling choice utilizes bodily obfuscation to substitute the human head with a 360-degree geometric sculpture, isolating the body within an architectural object rather than presenting it as expressive subject. The matte black surface absorbs the runway lighting completely. The radial fins repeat at precise intervals around the crown. The accessory asserts the collection's broader argument that the body is itself one structural variable among several within the system."
+          "label": "Magenta Dress with Honeycomb Collar",
+          "description": "A plain magenta dress with a huge red honeycomb collar, like a paper lantern, under a lampshade hat."
         }
       ]
     },
@@ -206,8 +212,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Laser-Cut Geometric Cape",
-          "description": "The laser-cut geometric cape encases the upper body in a stiff black hide perforated by an unbroken grid of precise vertical slits. It pulls open under the garment's own weight to expose the white shirting beneath in negative-space windows. This material application is the purest expression of the collection's 'technology attack' methodology — flat textile rendered three-dimensional entirely through the precision of the offset cuts, with no internal scaffolding or armature. The synthetic material catches light along every cut edge. The cape stands rigidly away from the natural shoulder line. The outerwear asserts the foundational Watanabe AW15 proposition: that mathematical pattern-making alone can produce architectural volume."
+          "label": "Grey Jersey Dress and Honeycomb Hood",
+          "description": "A long, plain grey jersey dress, its simplicity set against a giant black honeycomb sphere around the head."
         }
       ]
     }
@@ -215,39 +221,42 @@
   "tags": {
     "brand": "Junya Watanabe",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "Anti-Consumerism & Institutional Critique (Fashion as Science/Mathematical Art)",
-    "theories": "Dimensionality | Techno-Couture | Mathematical Precision (The Golden Ratio) | Op-Art (Victor Vasarely)",
+    "politics": "Anti-Consumerism & Institutional Critique",
+    "theories": "Dimensionality | Techno-Couture | Mathematical Precision (The Golden Ratio)",
     "gender": "Womenswear",
-    "materials": "Stiffened Mesh | Laser & Hand-Cut Textiles | Shiny Synthetic Fabrics",
+    "materials": "Felt and Felt-Like Fabrics | Shiny Pleated Fabric | Laser-Cut Leather",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Structural Construction | 1.1 Monolithic Massing (3D Pyramids/Honeycombs); 3.3 Architectural Shielding / Bodily Obfuscation (Spherical Helmets); Kinetic/Concertina Expansion",
+    "anatomy": "Structural Construction | Monolithic Massing | Kinetic/Concertina Expansion",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "This entry refers to Junya Watanabe’s Autumn/Winter 2015 Womenswear collection, presented at the Palais de Tokyo during Paris Fashion Week The presentation was a masterclass in his signature \"techno couture,\" synthesizing cutting-edge construction methods with highly conceptual artistry Watanabe explicitly stated that the core thesis of the collection was \"exploring dimensionality through clothing\"",
-    "strategy": "Mathematical Origami & The Golden Section: The structural foundation of the collection relied on rigorous, mathematical pattern-making, utilizing folds and three-dimensional forms akin to complex paper lanterns. Watanabe engineered interconnected pyramids, honeycombs, and waffles that blossomed over the body, even employing the golden section (a mathematical sequence found in nature) to form rigid diamond-shaped patterns Kinetic Concertina Expansion: To create the bouncy, honeycomb-shaped holes, horizontal bands of fabric mesh were stacked and attached at offset intervals. The length of the slits and the spacing between seams were strictly controlled so that when gravity took hold, the \"concertina\" latticed garments bounced and expanded dynamically as the models walked Bodily Obfuscation (The Spherical Helmets): The clothing was paired with extreme, sculptural headgear crafted by hair artist Tomihiro Kono. These domed, lampshade-like pieces were constructed from vertical fins of material repeated in a radial pattern around 360 degrees. In some looks, the models' heads were completely obscured by spherical helmets of pleats and folds, creating a sense of being entirely cocooned away from reality Grounding the Avant-Garde: To contrast these wild, exoskeleton-like structures, Watanabe anchored the base layers with highly wearable, everyday clothing. The 3D origami structures were worn over simple, crisp white shirts, loose tailored trousers, and studded brogues, ensuring the garments remained grounded",
-    "critique": "Fashion as Hardcore Science: Watanabe aggressively merged science with fashion, proving that clothing can be a feat of hardcore numerical calculation. This \"technology attack\" was made literal by makeup artist Isamaya Ffrench, who doodled complex algebraic equations across the models' hands, legs, chests, and necks 2D to 3D Incarnations: Critics noted that Watanabe's structures functioned as 3D incarnations of Victor Vasarely's Op-Art paintings. By taking flat, 2D planes and manipulating them to explode into 3D reality, Watanabe broadened the general vision of how the human body can be represented and framed by clothing The Parisian Precision: Unlike the \"undone and hedonistic\" styling often seen in London, Watanabe’s AW15 presentation was lauded for its absolute Parisian precision. It stood as a powerful reminder that while much of modern fashion relies on simple design-by-numbers, true avant-garde fashion can push physical dimensions and technique to the absolute limit"
+    "provenance": "Junya Watanabe showed his Autumn/Winter 2015-16 women's collection at the Palais de Tokyo in Paris in March 2015. It was built from folds and mathematical patterns. Connected pyramid shapes made black dresses, tops and scarves, then grew into longer spikes across the chest and shoulders, some based on the paper fortune-teller of origami. Diamond patterns were formed with the golden section, and repeating curved profiles in a shiny pleated fabric built sculptural coats and skirts. The most striking pieces were nets: horizontal bands of material stacked and joined at offset intervals, so that they opened into honeycomb holes when pulled, first in black and grey, then tighter in red, blue and camel. Laser-cut capes and jackets reproduced the trellis of packaging cardboard. Hats in domed, spherical and lampshade shapes, cut from stiff black wool felt with fins repeated all the way round, topped the looks, and the models' hands, legs and chests were scrawled with algebraic equations.",
+    "strategy": "Watanabe treated the collection as an exercise in geometry, turning flat material into three dimensions by folding, cutting and stretching. Each technique changes how the cloth behaves. The pyramid folds make a stiff, spiky surface that stands off the body. The honeycomb nets are elastic, so a poncho or a dress expands and moves as the model walks. The laser-cut leather opens into slits like a cardboard trellis. To keep the experiments wearable, they sit over the plainest of foundations: crisp white shirts, loose black trousers and simple jersey, with studded lace-up shoes on every model. The felt hats echo the same construction at a larger scale, the fins radiating like the cells of a paper lantern, and the equations drawn on the skin make the method behind the clothes visible.",
+    "critique": "The collection shows Watanabe's particular gift, the ability to make technical construction look both rigorous and playful. Irenebrination saw in it ideas close to fractals and computational design, and Wallpaper* praised a bulbous dress cut from black python petals as the best in show, suggesting the headgear belonged at Milan's furniture fair. What stands out now is how directly the clothes explain themselves. The folds, nets and cuts are not hidden structure but the whole surface of the garment, and the equations on the skin make a joke of the calculation behind them. This was fashion as pattern-making, and it remains one of the clearest examples of Watanabe using technique as his subject."
   },
   "sources": [
     {
+      "author": "Dan Howarth",
       "title": "Junya Watanabe folds textiles into mathematical patterns for Autumn Winter 2015",
       "publication": "Dezeen",
+      "date": "2015-03-10",
       "url": "https://www.dezeen.com/2015/03/10/junya-watanabe-aw15-paris-fashion-week-pleats-folds-mathematical-patterns/",
-      "type": "article",
-      "date": "2015-03-10"
+      "type": "article"
     },
     {
+      "author": "JJ Martin",
       "title": "Junya Watanabe A/W 2015",
       "publication": "Wallpaper*",
       "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2015/paris/junya-watanabe-aw-2015",
       "type": "review"
     },
     {
+      "author": "Anna Battista",
       "title": "Explorations in Dynamic Geometries: Honeycombs & Other Three Dimensional Structures in Fashion",
       "publication": "Irenebrination",
+      "date": "2015-04-22",
       "url": "https://www.irenebrination.com/2015/04/22/honeycombs-geometries-aw15-collections/",
-      "type": "article",
-      "date": "2015-04-22"
+      "type": "article"
     }
   ],
   "photo_credit": "Yannis Vlamos / Indigitalimages.com",
@@ -256,10 +265,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/junya-watanabe"
   },
   "vibes": [
-    "mathematical fashion",
-    "geometric precision",
-    "op art dressing",
-    "techno couture",
-    "structure over drape"
+    "mathematical folds",
+    "honeycomb nets",
+    "lampshade hats",
+    "equations on skin",
+    "white shirt grounding"
   ]
 }
