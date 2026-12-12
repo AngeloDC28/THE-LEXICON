@@ -2,11 +2,11 @@
   "$schema": "../entry.schema.json",
   "id": "miu-miu-ss22",
   "title": "Miu Miu SS 2022",
-  "subtitle": "",
+  "subtitle": "Basic Instincts",
   "year": 2022,
   "season": "SS",
   "published": "2026-05-21",
-  "summary_plain": "Miuccia Prada showed tiny low-rise skirts with cropped tops cut to bare the stomach. The look was copied across the world, and it is one of the clearest examples of a runway outfit going viral.",
+  "summary_plain": "Miuccia Prada cut school and office basics, shirts, jumpers, chinos and suiting, so short and low that they bared the stomach, with pocket linings hanging below tiny skirts. The skirt set was copied around the world and became one of the most viral runway looks of its time.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-01.jpg",
@@ -14,14 +14,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed Cable-Knit Crop",
-          "description": "The deconstructed cable-knit crop violently truncates the traditional navy sweater just below the bust. It entirely exposes the midriff and the blue shirting beneath. This structural intervention engages with horizontal truncation by applying a raw hacked edge to a classic preppy staple. The thick wool features classic braided patterning. The sleeves hang aggressively long past the hands. The top asserts a deliberate tension between cozy modesty and aggressive corporeal exposure."
+          "label": "Cropped Cable-Knit Jumper",
+          "description": "A navy cable-knit jumper cut short at the ribs over a blue shirt cropped to match, leaving the stomach bare."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Low-Rise Chino Trousers",
-          "description": "The low-rise chino trousers drop the waistline to the extreme limit of the hip bones. They reveal the branded elastic band of the undergarment beneath. This tailoring choice utilizes the Y2K semiotic revival to subvert traditional conservative office wear. The beige gabardine fabric falls loosely to the floor with a subtle center crease. A black leather belt anchors the low waist. The trousers complete the look by forcing the torso to act as the primary visual focus of the silhouette."
+          "label": "Low-Slung Chinos",
+          "description": "Wide khaki chinos belted low on the hips with a black belt, school trousers worn like hipsters."
         }
       ]
     },
@@ -31,20 +31,20 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Cropped Oxford Button-Down",
-          "description": "The cropped Oxford button-down structures the upper body in a crisp bright blue cotton. It features a sharp collar and the brand's logo embroidered on the chest. This material application engages with the semiotic sabotage of the corporate uniform by slicing a formal shirt exactly at the waistline. The fabric lacks a finished hem, displaying slight fraying. It is tucked loosely into the belt rather than the skirt. The garment asserts a posture of hasty disheveled professionalism."
+          "label": "Cropped Blue Shirt",
+          "description": "A bright blue Oxford shirt with a small Miu Miu logo on the pocket, cropped short so the midriff shows."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Raw-Edge Micro-Mini Skirt",
-          "description": "The raw-edge micro-mini skirt anchors the lower silhouette in an incredibly brief pleated beige gabardine. It barely covers the upper thighs. This structural extreme applies the \"Miu Miu set\" logic by exposing the white cotton pocket linings beneath the violently hacked hem. The stiff fabric holds sharp geometric pleats. A thick black belt emphasizes the ultra-low rise. The skirt asserts a radical and highly controversial reclamation of the Y2K schoolgirl trope."
+          "label": "Micro-Skirt with Pocket Linings",
+          "description": "A khaki micro-skirt belted low on the hips, so short that its white pocket linings hang below the hem, the season's signature."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "Grey Socks and Loafers",
-          "description": "The grey socks and loafers ground the ensemble in deeply traditional mundane footwear. They feature knee-high ribbed grey knit pulled over polished black leather shoes. This accessory choice utilizes deconstructed prep componentry to contrast the extreme bodily exposure of the torso and legs. The shoes are adorned with subtle metallic hardware. The socks bunch slightly at the ankle. The detail completes the look by refusing high-glamour footwear in favor of intellectualized banality."
+          "label": "Grey Socks and Pointed Shoes",
+          "description": "Grey socks pulled up the calf with pointed black shoes, a school uniform detail that recurs through the show."
         }
       ]
     },
@@ -54,14 +54,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Distressed Leather Biker Jacket",
-          "description": "The distressed leather biker jacket frames the torso in a heavily aged brown hide. It features a dark mottled finish mimicking years of wear. This outerwear choice introduces a rugged subcultural texture into the otherwise preppy collection. The stiff material holds a boxy cropped silhouette that drops just above the natural waist. It hangs open to reveal a layered knit and shirt combination. The jacket asserts a slightly rebellious posture against the pleated skirt."
+          "label": "Washed Leather Jacket",
+          "description": "A cropped, zipped leather jacket in a washed, mottled brown, worn over a cropped knit."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Distressed Leather Pleated Skirt",
-          "description": "The distressed leather pleated skirt drops to the mid-calf in the exact same aged brown hide as the jacket. It functions as a heavy rigid column. This material strategy utilizes monolithic massing by transforming a classic schoolgirl silhouette into an imposing leather armor. The deep knife pleats create harsh vertical shadows across the mottled surface. The hem is uneven and raw. The skirt completes the ensemble by grounding the cropped upper layers in a dense tactile foundation."
+          "label": "Pleated Leather Skirt",
+          "description": "A knee-length pleated skirt in the same washed leather, belted low, a school pleat in a biker's material."
         }
       ]
     },
@@ -69,22 +69,22 @@
       "src": "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-04.jpg",
       "hotspots": [
         {
-          "x": 50,
+          "x": 28,
           "y": 45,
-          "label": "Camel Hair Topcoat",
-          "description": "The camel hair topcoat engulfs the figure in a massive soft beige volume. It features a classic wide lapel and heavily dropped shoulders. This tailoring choice utilizes the subversion of the corporate uniform by throwing a highly formal conservative coat over extreme microscopic garments. The thick fabric hangs open completely to frame the exposed torso. The sleeves are pushed up. The outerwear asserts an imposing architectural shield that dramatically contrasts with the bare skin."
+          "label": "Camel Coat",
+          "description": "A long camel coat worn open over the barest look in the collection."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Micro-Bandeau Suiting Top",
-          "description": "The micro-bandeau suiting top violently truncates a formal grey wool textile into a tiny horizontal strip across the bust. It is anchored by a functional black leather belt. This structural intervention engages with horizontal truncation by reducing a tailored garment to its absolute minimum structural requirement. The raw frayed edges and exposed white lining point to the aggressive deconstruction process. It exposes the entire midriff. The piece asserts an absurd and highly intellectualized approach to corporeal exposure."
+          "label": "Suiting Bandeau",
+          "description": "A narrow bandeau top in grey suiting, one of the skirts 'even shorter' that the reviews describe becoming tops."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Micro-Mini Suiting Skirt",
-          "description": "The micro-mini suiting skirt mirrors the exact fabric and raw detailing of the bandeau top. It features sharp pleats and a matching black leather belt. This material application relies on the \"Miu Miu set\" architecture to generate viral cultural friction. The exposed white pocket bags drop below the violently cut hemline. It sits dangerously low on the hips. The garment completes the silhouette by enforcing the collection's signature proportion play."
+          "label": "Grey Suiting Micro-Skirt",
+          "description": "A tiny grey suiting skirt belted low with a logo belt, its white pocket linings showing beneath the hem."
         }
       ]
     },
@@ -94,14 +94,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Embellished Black Midi Dress",
-          "description": "The embellished black midi dress drops from a high sleeveless neckline into a heavy straight column. It is entirely covered in dense three-dimensional black floral appliques and reflective sequins. This material extreme engages with textural topography by transforming a simple silhouette into a rich tactical surface. The stiff fabric lacks any fluid drape. The hem falls below the knee with subtle frayed white edges peeking through. The garment asserts a dark ceremonial volume that provides a stark contrast to the highly exposed looks."
+          "label": "Embroidered Black Sheath",
+          "description": "A sleeveless black sheath dress covered in raised black embroidery and beading, one of the 'embroideries on classic dresses' in the reviews."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Oversized Pearl Choker",
-          "description": "The oversized pearl choker binds the throat tightly in a massive cluster of enormous golden and white beads. It introduces a highly traditional luxury motif pushed to an absurd scale. This styling detail utilizes deconstructed prep componentry by mutating a conservative bourgeois accessory into a heavy theatrical collar. The bright spheres reflect the runway light fiercely against the dark dress. They frame the sharp black sunglasses perfectly. The accessory completes the look with a flash of imposing hardware."
+          "label": "Chunky Gold Necklace",
+          "description": "A heavy gold necklace and dark sunglasses add a grown-up, almost gaudy finish to the plain shape."
         }
       ]
     },
@@ -111,14 +111,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Suede Utility Shirt",
-          "description": "The suede utility shirt frames the upper body in a rich smooth brown hide. It features a classic point collar and a clean button placket. This tailoring approach applies the semiotic sabotage of office wear by rendering a formal shirt in a soft tactile outerwear material. The fabric lacks rigid interfacing. It is tucked seamlessly into the matching skirt. The garment asserts a quiet monochromatic uniformity."
+          "label": "Suede Shirt",
+          "description": "A long-sleeved shirt in tan suede, buttoned to the neck, carried with a slouchy tan bag."
         },
         {
           "x": 50,
           "y": 60,
           "label": "Suede Midi Skirt",
-          "description": "The suede midi skirt drops from the natural waist to the mid-calf in an identical smooth brown leather. It provides a continuous unbroken line of color and texture. This structural logic utilizes essentialist modesty to contrast the hyper-abbreviated silhouettes seen elsewhere. The heavy material falls straight without pleating. A classic brown leather belt sits at the waist. The skirt completes the look by providing a deeply traditional and elegant formal base."
+          "description": "A straight tan suede skirt falling below the knee, belted at the waist, the collection at its most covered."
         }
       ]
     },
@@ -126,22 +126,22 @@
       "src": "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-07.jpg",
       "hotspots": [
         {
-          "x": 50,
+          "x": 30,
           "y": 35,
-          "label": "Suede Tailored Blazer",
-          "description": "The suede tailored blazer structures the torso in a soft brown leather. It features classic notch lapels and large patch pockets. This outerwear choice utilizes the subversion of the corporate uniform by applying a casual rugged material to formal suiting architecture. The jacket hangs open to reveal a complex layered interior. The sleeves drop cleanly to the wrist. The piece asserts a relaxed but highly considered approach to bourgeois dressing."
+          "label": "Suede Blazer",
+          "description": "A tan suede blazer worn open, the office jacket in a soft material."
         },
         {
           "x": 50,
           "y": 35,
-          "label": "Layered Zip-Up Knitwear",
-          "description": "The layered zip-up knitwear introduces a grey ribbed cardigan worn over a beige poplin shirt. It functions as a deeply banal domestic layer beneath the blazer. This styling strategy engages with deconstructed prep componentry by stacking multiple unassuming office staples. The metallic zipper runs cleanly down the center. The knit fabric clings to the torso tightly. The detail completes the top half of the silhouette by enforcing an aesthetic of chaotic but formal layering."
+          "label": "Layered Zip Cardigan",
+          "description": "A grey ribbed zip cardigan over a striped shirt, layered under the blazer like school uniform."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Suede Tailored Trousers",
-          "description": "The suede tailored trousers fall fluidly from the waist to the floor. They complete the monochromatic brown suit. This material application provides a soft continuous texture that absorbs the runway lighting smoothly. The wide legs lack sharp formal creasing. They break cleanly over white sneakers. The trousers complete the look by grounding the complex layering in a highly comfortable but luxurious base."
+          "label": "Suede Trousers",
+          "description": "Matching tan suede trousers, worn with white trainers rather than office shoes."
         }
       ]
     },
@@ -152,13 +152,13 @@
           "x": 50,
           "y": 30,
           "label": "Cropped Ribbed Zip-Up",
-          "description": "The cropped ribbed zip-up violently truncates a thick dark grey sweater just below the bust. It entirely exposes the midriff and the blue shirting beneath. This structural intervention engages with horizontal truncation by applying a raw hacked edge to a classic functional staple. The thick wool features deep vertical ribbing. The sleeves are pushed up the forearms. The top asserts a deliberate tension between cozy modesty and aggressive corporeal exposure."
+          "description": "A grey ribbed zip-up cut short at the ribs over a cropped blue shirt."
         },
         {
           "x": 50,
           "y": 55,
-          "label": "Low-Rise Pleated Midi Skirt",
-          "description": "The low-rise pleated midi skirt anchors the lower silhouette far below the natural waistline. It drops heavily past the knee in a dark navy wool. This tailoring choice utilizes the Y2K semiotic revival by forcing a modest skirt length to sit dangerously low on the hips. The stiff fabric holds sharp geometric pleats. A thick black belt emphasizes the exposed branded undergarment. The skirt completes the look by providing a severe formal contrast to the massive exposed torso."
+          "label": "Low-Slung Navy Skirt",
+          "description": "A navy midi skirt belted so low that the hip bones show above it, with black Mary Janes."
         }
       ]
     },
@@ -168,14 +168,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Cropped Navy Track Jacket",
-          "description": "The cropped navy track jacket structures the upper body in a dark athletic fabric. It is sliced sharply above the navel to expose the abdomen. This material strategy engages with the semiotic sabotage of office wear by treating a casual sportswear item with the same violent abbreviation as the formal shirting. The soft fabric features a high collar and subtle logo detailing. The layered blue shirt peeks out from the hem and cuffs. The garment asserts a highly engineered and sporty approach to corporeal exposure."
+          "label": "Cropped Navy Jacket",
+          "description": "A short navy zipped jacket with a stand collar over a cropped shirt, cut to end just below the bust."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Micro-Mini Track Skirt",
-          "description": "The micro-mini track skirt wraps the hips in a tiny panel of soft navy cotton-jersey matching the cropped track jacket above. It features a raw frayed hem that barely covers the upper thigh. This structural extreme applies the \"Miu Miu set\" logic to a classic athletic textile. The soft fabric drapes loosely rather than holding a rigid shape. A heavy brown leather belt emphasizes the ultra-low rise. The piece completes the silhouette by grounding the layered top half in a deeply nostalgic Y2K foundation."
+          "label": "Navy Micro-Skirt",
+          "description": "A tiny navy skirt belted low with a brown belt, worn with grey socks and loafers."
         }
       ]
     },
@@ -185,14 +185,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Faded Dip-Dye Knit Sweater",
-          "description": "The faded dip-dye knit sweater hangs heavily over the torso in a dark blue ribbed wool that transitions to a pale faded edge at the hem and cuffs. It completely obscures the upper anatomy. This material application utilizes an aesthetic of decay and wear to disrupt the pristine corporate uniform. The thick yarn drops loosely to the mid-thigh. A layered white poplin shirt flashes sharply from beneath the hem. The garment asserts a relaxed and slouched posture."
+          "label": "Faded Oversized Jumper",
+          "description": "An oversized navy jumper in a washed, faded finish, with a white shirt collar showing at the neck and hem."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Faded Cable-Knit Skirt",
-          "description": "The faded cable-knit skirt drops to the knee in the exact same dip-dye blue wool as the sweater. It creates a continuous highly textured column. This structural logic engages with monolithic massing by ensuring the upper and lower volumes blend seamlessly. The deep cable pattern runs vertically down the fabric. The hem is uneven and heavily faded. The skirt completes the ensemble by providing a soft tactile base that echoes the domesticity of the sweater."
+          "label": "Faded Knit Skirt",
+          "description": "A knitted skirt in the same faded navy, cut straight below the knee, worn with grey socks and gold heels."
         }
       ]
     },
@@ -202,14 +202,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Faded Cable-Knit Sweater",
-          "description": "The faded cable-knit sweater structures the upper body in a soft dark green wool that transitions to a pale faded edge. It features a high crew neckline. This material choice applies the subversion of the corporate uniform by introducing a heavily worn domestic textile into a tailored look. The thick yarn drops loosely to the hip. A layered beige poplin shirt flashes sharply from beneath the hem. The garment asserts a quiet relaxed uniformity."
+          "label": "Faded Cable-Knit Jumper",
+          "description": "An oversized green cable-knit jumper, faded as if washed many times, under a chunky gold necklace."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Faded Cable-Knit Skirt",
-          "description": "The faded cable-knit skirt drops to the knee in the exact same dip-dye green wool as the sweater. It creates a continuous highly textured column. This structural logic engages with monolithic massing by ensuring the upper and lower volumes blend seamlessly. The deep cable pattern runs vertically down the fabric. The hem is uneven and heavily faded. The skirt completes the ensemble by providing a soft tactile base that echoes the domesticity of the sweater."
+          "label": "Cable-Knit Skirt",
+          "description": "A straight skirt in the same faded green cable knit, the school jumper extended into a whole outfit."
         }
       ]
     },
@@ -219,14 +219,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Bleached Floral Sweatshirt",
-          "description": "The bleached floral sweatshirt envelopes the torso in a dark grey jersey heavily distressed with white bleach splatters and adorned with massive 3D black floral appliques. This material extreme engages with the semiotic sabotage of office wear by completely destroying a casual garment and covering it in gothic eveningwear embellishment. The soft fabric holds a bulky relaxed fit. A crisp white collared shirt sits rigidly beneath the neckline. The top asserts a highly chaotic and visually noisy presence."
+          "label": "Embroidered Sweatshirt",
+          "description": "A charcoal sweatshirt faded to grey and embroidered with large black flowers, the 'embroideries on oversized sweaters' in the reviews, over a shirt with its tails out."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Fitted Navy Midi Skirt",
-          "description": "The fitted navy midi skirt drops cleanly to the knee in a smooth dark fabric. It features a subtle asymmetrical slit at the hem. This tailoring choice utilizes quiet minimalism to anchor the chaotic heavily decorated sweatshirt above. The stiff material lacks heavy pleating or draping. It exposes layered white poplin details at the waist. The skirt completes the look by providing a strict formal baseline."
+          "label": "Navy Pencil Skirt",
+          "description": "A fitted navy skirt falling below the knee, with grey socks and two-tone shoes."
         }
       ]
     }
@@ -234,21 +234,22 @@
   "tags": {
     "brand": "Miu Miu",
     "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
-    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity | Queer Theory & Subcultural Systems",
+    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity",
     "theories": "Feminist Theory | Identity and Subjectivity | Postmodernism | Bodily Autonomy and Transgression",
     "gender": "Womenswear",
-    "materials": "Crystal-Embellished Wool | Micro-Knit | Raw-Hemmed Tweed | Vintage-Washed Linen | Eyelet Lace",
+    "materials": "Micro-Knit | Suede | Grey Flannel | Structural Cotton Twill",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Displaced Anatomy and Padding | Bodily Obfuscation | Anatomical Interaction",
+    "anatomy": "Displaced Anatomy | Deconstructed Assembly",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Miuccia Prada presented Miu Miu's Spring/Summer 2022 collection at the Palais d'Iéna in Paris in October 2021, staging it as a return to a pre-pandemic Miu Miu world — intimate, conspiratorial, and irreducibly feminine in the idiosyncratic Prada sense of that word. The collection became one of the most widely discussed and culturally influential fashion presentations of the 2020s, generating a level of discourse disproportionate to the house's commercial scale. The central silhouette — a hip-skimming micro-skirt or tailored low-rise trouser worn with a cropped jacket and a visible underskirt that fell to the knee — became a defining fashion image of 2022, saturating editorial and social media in a way that few single runway looks had managed in the preceding decade. The low-rise waist, specifically, re-entered public consciousness as a contested site of intergenerational and political debate.",
-    "strategy": "The collection's structural logic operated through deliberate anachronism: the combination of garments from structurally incompatible fashion histories. The micro-skirt referenced early 1960s Courrèges futurism and late 1990s Y2K minimalism simultaneously; the underskirt introduced a Victorian or Edwardian petticoat logic; the low-rise waist invoked the controversial hip-hugger silhouette of early 2000s club culture. The result was a garment system that refused linear fashion time — it was legible as historical quotation, ironic revival, and original design proposition simultaneously. Crystal embellishments were applied with deliberate incongruity: heavy jewellery on utilitarian fabrics, raw edges on couture-weight materials.",
-    "critique": "The Miu Miu SS 2022 collection is the most significant recent case study in fashion's capacity to generate cultural discourse entirely through silhouette. The low-rise waist produced a torrent of online commentary that extended far beyond fashion's usual audience: discussions of body image, generational trauma, 2000s nostalgia, the politics of the female midriff, and the question of who is granted permission to occupy public space with an exposed body. Prada has consistently maintained that Miu Miu is a space for exploring the ambivalences of femininity rather than resolving them — the collection's deliberately uncomfortable silhouette is in this reading a forensic instrument, producing discomfort as a means of making the politics of the female body visible."
+    "provenance": "Miuccia Prada showed Miu Miu's Spring/Summer 2022 collection in Paris in October 2021. The Impression gives its title as Basic Instincts, describing the idea as how we would dress for school or work if there were no dress code, a response to the months of the pandemic. The audience sat on Eames office chairs below a runway raised about a foot above them, and the show was accompanied by video work by Meriem Bennani. The clothes were preppy basics, shirts, trousers, jumpers, blazers and sheath dresses, taken apart and put back in new proportions. Shirts, blazers and sweaters were cropped to just below the bust. Skirts were cut so short that their pocket linings showed beneath the hem, and even shorter versions became bandeau tops. Trousers and skirts hung low on the hips from belts, suiting jackets were left unfinished at the hems, and some looks were topped with only a bra. The cropped shirt, belted micro-skirt and exposed linings became the season's most copied look. Within months the skirt set had been on the covers of Vanity Fair and i-D, worn by Nicole Kidman among others, and given its own Instagram account.",
+    "strategy": "The collection works by subtraction from the most familiar uniforms there are, the school shirt and jumper, the office chino and grey suit. Instead of inventing new garments it cuts the expected ones short or lets them slip. A cable-knit jumper stops at the ribs over a shirt cropped to match. Chinos and skirts are belted so low that the hip bones show. A micro-skirt is left with its white pocket linings hanging below the hem, so that its construction becomes the detail. Raw edges and unfinished hems make the clothes look altered by the wearer rather than finished by the house. The styling holds the look together: grey socks with pointed loafers or Mary Janes, leather belts with the Miu Miu name, chunky gold jewellery, office-ready shoulder bags. Later looks lengthen into suede shirt-dresses, embroidered sheaths and faded, washed knits, so the cropped pieces read as one extreme of a single wardrobe rather than a gimmick.",
+    "critique": "Basic Instincts is a clear case of a single silhouette carrying a whole argument. By cutting the clothes of school and the office so short and so low, Prada exposed how much of their meaning is about covering: the dress code's job is to make the body disappear, and here the body comes back into view at the waist, the place those uniforms most carefully hide. That makes the collection easy to read as liberation, women dressing for themselves once the dress code is gone. It was also, very quickly, something else. The micro-skirt set spread online and onto magazine covers precisely because it photographed well on a narrow range of very young, very slim bodies, and the low-rise waist brought back arguments about who the silhouette is for that had followed it since the early 2000s. Miu Miu has always been where Prada explores the ambivalences of femininity rather than resolving them, and this collection held both readings at once: a joke about uniforms, and a uniform of its own."
   },
   "sources": [
     {
+      "author": "Dao Tran",
       "title": "Miu Miu Spring 2022 Fashion Show Review",
       "publication": "The Impression",
       "url": "https://theimpression.com/miu-miu-spring-2022-fashion-show-review/",
@@ -257,13 +258,16 @@
     {
       "title": "Review of Miu Miu Spring/Summer 2022",
       "publication": "Harper's Bazaar Singapore",
+      "date": "2021-10-11",
       "url": "https://www.harpersbazaar.com.sg/gallery/review-miu-miu-spring-summer-2022/",
       "type": "review"
     },
     {
-      "title": "Miu Miu Runway Show Marks the Return of the Low-Rise, Ultra-Mini Skirt",
-      "publication": "FASHION Magazine",
-      "url": "https://fashionmagazine.com/style/miu-miu-low-rise-mini-skirt/",
+      "author": "Natalie Salmon",
+      "title": "The Miu Miu skirt set is the hardest working outfit in fashion",
+      "publication": "Hello!",
+      "date": "2022-02-23",
+      "url": "https://www.hellomagazine.com/hfm/384649/miu-miu-skirt-instagram-account/",
       "type": "article"
     }
   ],
@@ -273,10 +277,10 @@
     "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/miu-miu"
   },
   "vibes": [
-    "bimbo aesthetic",
     "micro skirt",
-    "underdressed luxury",
-    "subversive femininity",
-    "sexy minimalism"
+    "cropped preppy",
+    "undone uniform",
+    "low-rise",
+    "raw edges"
   ]
 }
