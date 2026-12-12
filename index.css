@@ -5303,3 +5303,23 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
     transition: none !important;
   }
 }
+
+/* Reduced motion: no smooth scrolling anywhere (WCAG 2.3.3). The scripts
+   ask core-utils scrollMotion() for the same answer. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}
+/* Phones: the header is sticky, so anything focused or jumped to by a link
+   stops below it instead of underneath it (WCAG 2.4.11 Focus Not Obscured). */
+@media (max-width: 767px) {
+  html { scroll-padding-top: 76px; }
+}
+/* Headings and regions that take focus programmatically (show title, the
+   archive) show the focus ring only for keyboard users. */
+[tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+/* Scrolling to the end of a sheet's text no longer carries on and scrolls
+   the page behind it (scroll chaining), which lost the reader's place. */
+#mobile-notes-body, #mobile-hotspot-sheet-body, #mobile-filter-sheet, #matrix-content,
+#connection-matrix .matrix-panel, #index-panel, #cmd-results, .modal-body, #about-modal-body {
+  overscroll-behavior: contain;
+}

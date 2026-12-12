@@ -2,15 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller } from './core-utils.js?v=a066100';
-import { AppState, updateHash } from './core-state.js?v=a066100';
-import { getFilteredEntries } from './search-engine.js?v=a066100';
-import { getTranslation } from './translations.js?v=a066100';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=a066100';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=a066100';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=a066100';
-import { safeCover } from './categories.js?v=a066100';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=a066100';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion } from './core-utils.js?v=8c5e43b';
+import { AppState, updateHash } from './core-state.js?v=8c5e43b';
+import { getFilteredEntries } from './search-engine.js?v=8c5e43b';
+import { getTranslation } from './translations.js?v=8c5e43b';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=8c5e43b';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=8c5e43b';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=8c5e43b';
+import { safeCover } from './categories.js?v=8c5e43b';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=8c5e43b';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -66,7 +66,7 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
   AppState.currentImageIndex = (typeof imgIdx === 'number') ? Math.min(imgIdx, imgs.length - 1) : 0;
 
   withViewTransition(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: scrollMotion() });
     const detailView = $('detail-image-view');
     if (detailView) {
       detailView.classList.remove('hidden');
@@ -124,6 +124,20 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
   updateEntryMetaTags(entry);
   updateStatusBar(archiveData);
   document.dispatchEvent(new CustomEvent('lexicon-detail-opened'));
+  // Keyboard and screen-reader users land on the show's title, not on
+  // whatever they clicked (which is now hidden). Not when paging looks.
+  if (!isSameEntry) focusShowTitle();
+}
+
+function focusShowTitle() {
+  let tries = 0;
+  const go = () => {
+    const h1 = [...document.querySelectorAll('#detail-image-view h1, #detail-metadata-sidebar h1')]
+      .find(h => h.offsetParent && h.getBoundingClientRect().height > 0);
+    if (h1) focusRegion(h1);
+    else if (++tries < 30) requestAnimationFrame(go);
+  };
+  requestAnimationFrame(go);
 }
 
 function updateEntryMetaTags(entry) {
@@ -216,6 +230,7 @@ function setArchiveInert(on) {
 }
 
 export function closeDetail(callbacks, archiveData) {
+  const closedId = AppState.selectedEntryId;
   withViewTransition(() => {
     AppState.selectedEntryId = null;
     updateHash(null);
@@ -230,6 +245,15 @@ export function closeDetail(callbacks, archiveData) {
     updateStatusBar(archiveData);
     restoreScroll(_savedGridScrollTop);
   });
+  // Give focus back to the show's card in the archive (or the archive
+  // itself), so keyboard users continue from where they were.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    // Prefer the grid card, then any other card for the show (timeline, index).
+    const esc = closedId && CSS.escape(closedId);
+    const card = closedId && ['#image-grid [data-entry-id="' + esc + '"]', '[data-entry-id="' + esc + '"]', '[data-id="' + esc + '"]']
+      .map(sel => [...document.querySelectorAll(sel)].find(el => el.offsetParent)).find(Boolean);
+    if (!(card && focusRegion(card))) focusRegion(document.getElementById('image-panel'));
+  }));
 }
 
 // Put the archive back where the reader left it (page on phones, panel on

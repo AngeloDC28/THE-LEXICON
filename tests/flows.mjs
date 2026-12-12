@@ -31,8 +31,8 @@ const PHONE = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isM
 
 const results = [];
 const DESKTOP = { viewport: { width: 1440, height: 900 } };
-async function flow(name, browser, fn, { desktop = false } = {}) {
-  const ctx = await browser.newContext(desktop ? DESKTOP : PHONE);
+async function flow(name, browser, fn, { desktop = false, reducedMotion = false } = {}) {
+  const ctx = await browser.newContext({ ...(desktop ? DESKTOP : PHONE), ...(reducedMotion ? { reducedMotion: 'reduce' } : {}) });
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(String(e.message || e)));
@@ -391,6 +391,31 @@ async function main() {
       const small = await page.evaluate(() => [...document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=hidden]), select, textarea')]
         .filter(i => parseFloat(getComputedStyle(i).fontSize) < 16).map(i => i.id || i.name || i.type));
       expect(small.length === 0, 'text fields under 16px (iOS zooms on focus): ' + small.join(', '));
+    });
+
+    await flow('keyboard: skip link, show title gets focus, focus returns to the card', browser, async (page) => {
+      const focused = () => page.evaluate(() => { const a = document.activeElement; return a ? (a.tagName.toLowerCase() + (a.id ? '#' + a.id : '') + '|' + (a.dataset?.entryId || '')) : ''; });
+      await page.keyboard.press('Tab'); await page.keyboard.press('Enter'); await page.waitForTimeout(300);
+      expect((await focused()).startsWith('main#image-panel'), 'Skip to Archive left focus on ' + await focused());
+      const id = await page.evaluate(() => { const c = document.querySelector('#image-grid .grid-cell'); c.focus(); return c.dataset.entryId; });
+      await page.keyboard.press('Enter'); await page.waitForTimeout(1200);
+      expect((await focused()).startsWith('h1'), 'opening a show by keyboard left focus on ' + await focused());
+      await page.keyboard.press('Escape'); await page.waitForTimeout(1200);
+      expect((await focused()).endsWith('|' + id), 'closing the show did not return focus to its card (' + await focused() + ')');
+      expect(await page.evaluate(() => getComputedStyle(document.documentElement).scrollBehavior) === 'auto', 'smooth scrolling is on despite reduced motion');
+    }, { desktop: true, reducedMotion: true });
+
+    await flow('phone menu: focus moves in, page behind is inert, Escape closes it', browser, async (page) => {
+      await page.evaluate(() => document.getElementById('btn-hamburger').focus());
+      await page.keyboard.press('Enter'); await page.waitForTimeout(800);
+      const st = await page.evaluate(() => ({ inMenu: !!document.activeElement.closest('#index-panel'), inert: document.getElementById('image-panel').inert }));
+      expect(st.inMenu, 'focus did not move into the menu');
+      expect(st.inert, 'the page behind the open menu is still reachable');
+      await page.keyboard.press('Escape'); await page.waitForTimeout(600);
+      const after = await page.evaluate(() => ({ open: document.getElementById('index-panel').classList.contains('translate-x-0'), focus: document.activeElement.id, inert: document.getElementById('image-panel').inert }));
+      expect(!after.open, 'Escape did not close the menu');
+      expect(after.focus === 'btn-hamburger', 'focus did not return to the menu button (' + after.focus + ')');
+      expect(!after.inert, 'the page stayed inert after the menu closed');
     });
 
     await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {

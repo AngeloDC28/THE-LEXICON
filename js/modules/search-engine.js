@@ -3,11 +3,11 @@
  * Logic for filtering entries and interacting with the taxonomy system.
  */
 
-import { $ } from './core-utils.js?v=a066100';
-import { AppState, taxonomyData } from './core-state.js?v=a066100';
-import { getTranslation } from './translations.js?v=a066100';
-import { getTagCategory } from './render-index-view.js?v=a066100';
-import { searchTextFor, searchTextLoaded } from './entry-data.js?v=a066100';
+import { $, scrollMotion } from './core-utils.js?v=8c5e43b';
+import { AppState, taxonomyData } from './core-state.js?v=8c5e43b';
+import { getTranslation } from './translations.js?v=8c5e43b';
+import { getTagCategory } from './render-index-view.js?v=8c5e43b';
+import { searchTextFor, searchTextLoaded } from './entry-data.js?v=8c5e43b';
 
 let searchCache = new Map();
 
@@ -232,7 +232,7 @@ export function renderTaxonomySub(callbacks, archiveData) {
   container.classList.remove('hidden');
   // Scroll into view so the sub-panel is visible even on short sidebars where
   // users are looking at the category cells below.
-  requestAnimationFrame(() => container.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+  requestAnimationFrame(() => container.scrollIntoView({ behavior: scrollMotion(), block: 'nearest' }));
 
   const values = taxonomyData[type];
   const lang = AppState.language;
