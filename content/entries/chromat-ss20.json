@@ -6,22 +6,22 @@
   "year": 2020,
   "season": "SS",
   "published": "2026-05-21",
-  "summary_plain": "Chromat put people of every size, age, ability and gender on the runway in sporty swimwear and stretch clothes. It pushed fashion shows to include all kinds of bodies, not just the usual model sizes.",
+  "summary_plain": "For its tenth-anniversary show, Chromat put people of every size, age, body type and gender, a pregnant model and a small child among them, on the runway in cut-out swimwear and caged structures. It showed that a fashion show could include everyone.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-01.jpg",
       "hotspots": [
         {
           "x": 50,
-          "y": 45,
-          "label": "Saturated Blue Velvet Swimsuit",
-          "description": "The saturated blue velvet swimsuit tightly binds the torso and groin in a highly tactile plush fabric. It features subtle paneled construction that contours the body precisely. This material application engages with active corporeal exposure by presenting a heavily textured luxury fabric within the context of a utilitarian bathing suit. The bright blue absorbs the runway lighting smoothly. It exposes the thighs and shoulders entirely. The garment asserts a confident and unapologetic approach to plus-size swimwear."
+          "y": 40,
+          "label": "Velvety Blue Swimsuit",
+          "description": "A sweetheart swimsuit in a shiny, velvety electric blue, one of the show's signature swim pieces."
         },
         {
-          "x": 50,
+          "x": 55,
           "y": 60,
-          "label": "Rigid Red Architectural Caging",
-          "description": "The rigid red architectural caging spirals over the blue swimsuit in an aggressive geometric grid. It flares widely away from the hips into a stiff bell shape. This structural extreme applies the concept of tension structures by using external scaffolding to create a massive spatial volume completely independent of the wearer's anatomy. The bright red material clashes violently with the blue velvet beneath. It casts sharp shadows over the stomach. The accessory completes the look by transforming the model into an imposing architectural monument."
+          "label": "Red Cage",
+          "description": "A red cage of thin curved lines wraps the torso and hips, standing away from the body, the label's best-known structure."
         }
       ]
     },
@@ -31,14 +31,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Pink Velvet Cut-Out Swimsuit",
-          "description": "The pink velvet cut-out swimsuit wraps the torso and hips in an incredibly complex network of thin plush straps. It features massive geometric voids that expose the pregnant abdomen entirely. This structural logic utilizes active corporeal exposure to celebrate the reality of the changing female anatomy rather than attempting to conceal it. The bright pink fabric contrasts sharply with the pale skin. The straps crisscross tightly over the bust. The garment asserts a deeply vulnerable but fiercely proud and unyielding presence."
+          "label": "Pink Cut-Out Swimsuit",
+          "description": "A pastel pink strappy swimsuit cut away into a web of straps, worn by a pregnant model."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "Utilitarian White Combat Boots",
-          "description": "The utilitarian white combat boots anchor the delicate swimwear in a heavy functional base. They feature stark white leather and thick aggressive soles. This footwear choice applies semiotic sabotage by pairing a fragile swimsuit with heavy militant footwear. The bright white material reflects the lights fiercely. They rise tightly over the ankle. The boots complete the look by enforcing a strict survivalist and highly mobile posture."
+          "label": "White High-Top Sneakers",
+          "description": "White high-top sneakers, keeping the swimwear sporty."
         }
       ]
     },
@@ -48,14 +48,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Color-Blocked Cut-Out Bodysuit",
-          "description": "The color-blocked cut-out bodysuit binds the torso and groin tightly in contrasting panels of bright blue and striped synthetic fabric. It features massive angular voids exposing the stomach and lower ribs. This material application engages with radical corporeal democratization by highlighting diverse anatomies with sharp geometric frames. The dark stripes compress the upper chest into a strict athletic shape. The solid blue groin panel sits high on the hips. The top asserts a sleek highly functional but incredibly revealing silhouette."
+          "label": "High-Cut Navy Swimsuit",
+          "description": "A navy swimsuit cut high on the leg and away at the waist."
         },
         {
           "x": 50,
-          "y": 15,
-          "label": "Bright Blue Lipstick",
-          "description": "The bright blue lipstick covers the mouth entirely in a highly saturated synthetic pigment. It matches the solid panels of the bodysuit precisely. This styling detail utilizes subcultural theatricality to introduce a jarring unnatural element into the otherwise minimal aesthetic. The bright blue pigment clashes softly with the model's skin tone. It acts as a bold aggressive facial focal point. The accessory completes the look by asserting the collection's obsession with high-voltage synthetic color."
+          "y": 25,
+          "label": "Mesh Crop Top",
+          "description": "A long-sleeved crop top in grey mesh with an electric blue panel at the neck."
         }
       ]
     },
@@ -65,14 +65,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Graphic Mesh Paneled Top",
-          "description": "The graphic mesh paneled top structures the upper chest in a finely textured black mesh. A deep V cutout reveals a solid bright blue triangular underlayer beneath. This material choice engages with tension structures by treating the blue panel as a structural focal vector against the dark, technical mesh. The long fitted sleeves hold close to the arm in the same patterned mesh. The high neckline hugs the throat before the chest opens into the cutout. The garment asserts a highly engineered and tactical approach to swimwear."
+          "label": "Mesh-Panelled Bikini Top",
+          "description": "A blue printed bikini top under a sheer black mesh layer."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "High-Cut Navy Swimsuit Bottom",
-          "description": "The high-cut navy swimsuit bottom anchors the graphic mesh top in a solid, opaque cobalt fabric. It rises sharply at the hip to fully expose the thigh and leaves the legs entirely bare. This structural pairing engages with active corporeal exposure by contrasting the textured, patterned upper half against a stark solid-color lower half. The smooth fabric holds a clean geometric line against the skin. The high-cut leg opening elongates the silhouette. The piece completes the look by grounding the technical mesh top in a minimal, second-skin foundation."
+          "label": "Sheer Mesh Shorts",
+          "description": "Sheer black mesh shorts worn over a high-waisted blue bikini bottom, showing and covering at once."
         }
       ]
     },
@@ -82,14 +82,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Oversized Graphic Logo T-Shirt",
-          "description": "The oversized graphic logo t-shirt drapes loosely over the torso in a navy jersey printed with bold white \"SS20\" text and crossing technical grid-lines. It reads as an enlarged, deconstructed piece of branded athletic merchandise. This material strategy engages with post-digital reality by treating the garment itself as a wearable graphic interface, cluttered with typographic and linear information like a technical schematic. The heavyweight cotton hangs away from the body in soft loose folds. The crew neckline and dropped shoulder seams retain the silhouette of a basic tee. The garment asserts a casual, mass-market baseline that the corset above then radically reworks."
+          "label": "Logo T-Shirt",
+          "description": "An oversized electric blue T-shirt covered in graphic lettering, the show's play on sports logos."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Neon Lime Underbust Corset with Utility Pouches",
-          "description": "The neon lime underbust corset cinches over the graphic tee in a bright stiff synthetic textile. It rises to a sharp V at the sternum and is anchored by two small zippered utility pouches that hang from drawstring cords at the hip. This structural logic engages with architectural scaffolding by forcing a soft printed tee into a rigid, corseted silhouette using hardware borrowed from technical outerwear. The acid-green color provides a massive chromatic contrast to the navy print beneath. The pouches swing loosely with the model's stride. The piece completes the look by injecting functional, sport-utility hardware into an otherwise soft ensemble."
+          "label": "Lime Corset",
+          "description": "A neon lime corset worn over the T-shirt, the label's 'high-tech corsetry' in sportswear colours."
         }
       ]
     },
@@ -99,14 +99,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Classic Red Swimming Trunks",
-          "description": "The classic red swimming trunks bind the groin in a tight smooth synthetic fabric. They feature a slightly higher retro cut exposing the upper thigh. This material application engages with active corporeal exposure by providing the absolute minimum level of coverage necessary. The bright red color absorbs the runway light completely. The tight fit emphasizes the muscular anatomy of the model. The garment asserts a proud highly confident and unyielding physical presence."
+          "label": "Red Swim Trunks",
+          "description": "Red swim trunks with darker red side panels on a male model."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "White Graphic Athletic Sneakers",
-          "description": "The white graphic athletic sneakers ground the bare silhouette in heavy utilitarian footwear. They feature complex blue and red lacing systems. This accessory choice applies semiotic sabotage by pairing a beach-ready swimsuit with heavy urban sportswear. The stark white material reflects the lights fiercely. The thick soles provide a stable base. The boots complete the look by enforcing a strict highly mobile and slightly combative posture."
+          "label": "Sneakers",
+          "description": "Chunky white and blue sneakers. The show gave the first look at a Reebok x Chromat sneaker capsule."
         }
       ]
     },
@@ -116,20 +116,20 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Red Strappy Bikini Top",
-          "description": "The red strappy bikini top binds the chest tightly in a bright saturated textile. It features an aggressive network of thick straps that crisscross the torso and back. This structural logic utilizes tension structures to transform a simple bikini into a complex piece of wearable scaffolding. The bright red material holds a rigid shape against the skin. The straps hang loosely with heavy metallic adjusters. The garment asserts a highly engineered and tactical approach to swimwear."
+          "label": "Red Strappy Bikini",
+          "description": "A red bikini wrapped in criss-crossing straps, the cut-out swimwear in bright red."
         },
         {
-          "x": 50,
-          "y": 50,
-          "label": "High-Cut Red Bikini Bottom",
-          "description": "The high-cut red bikini bottom anchors the lower silhouette in an incredibly brief bright red fabric. It features sharp asymmetrical cutouts across the hips. This material strategy engages with active corporeal exposure by maximizing the visibility of the legs and abdomen. The thick fabric holds its shape firmly. The high cut elongates the leg visually. The piece completes the ensemble by forcing the body to act as the primary visual focus."
+          "x": 22,
+          "y": 70,
+          "label": "Matching Child",
+          "description": "A small child in a matching red bikini walks hand in hand with the model, one of the show's widest age ranges."
         },
         {
           "x": 50,
           "y": 10,
-          "label": "Voluminous Gathered Hairstyle",
-          "description": "The voluminous gathered hairstyle features massive chaotic puffs of dark hair clustered tightly over the head and ears. It creates an unbalanced cartoonish silhouette. This styling detail applies subcultural theatricality by inflating the hair into an absurd geometric mass. The dark color contrasts softly with the bright red swimwear. The messy finish rejects pristine elegance. The accessory completes the look with an imposing and slightly aggressive anonymity."
+          "label": "Double Buns",
+          "description": "Hair pulled up into two loose buns."
         }
       ]
     },
@@ -139,14 +139,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Color-Blocked Lime Panel Top",
-          "description": "The color-blocked mock-neck top structures the upper body in a deep navy stretch fabric interrupted by two lime-green panels curving up the ribcage toward the bust. It fits close to the torso with long fitted sleeves and a high, banded collar. This chromatic strategy engages with tension structures by using the acid-green inserts to visually map the body's underlying musculature onto the garment's surface. The smooth synthetic fabric holds its color-blocking with sharp, clean edges. The high neckline contrasts with the exposed waist below. The top asserts a sleek, technical baseline for the architectural cage layered over it."
+          "label": "Colour-Blocked Top",
+          "description": "A navy long-sleeved top with lime panels at the chest."
         },
         {
           "x": 50,
-          "y": 55,
-          "label": "Rigid White Spiderweb Waist Cage",
-          "description": "The rigid white spiderweb waist cage encircles the hip in a radiating lattice of stiff white strapping fixed with metal rivets. It flares outward from the natural waistline into a wide, birdcage-like basket. This structural extreme applies architectural scaffolding by suspending an entirely independent geometric framework around the body, unconnected to any garment beneath it. The white strapping casts a graphic linear shadow over the navy mesh skirt underneath. The cage holds its shape regardless of the wearer's stride. The accessory completes the silhouette by asserting the primacy of engineered structure over soft drape."
+          "y": 50,
+          "label": "White Hoop Cage",
+          "description": "A white cage hoop around the waist, holding out over a sheer navy skirt like a stripped-back crinoline."
         }
       ]
     },
@@ -156,20 +156,20 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Spliced Graphic Logo Hoodie",
-          "description": "The spliced graphic logo hoodie wraps the upper body in a complex block of white and dark blue jersey. It is violently chopped in half to expose the entire lower abdomen. This structural logic utilizes deconstructed assembly to force a heavy winter garment into a revealing swimwear cover-up. The thick fabric features prominent bright blue corporate branding. The hood hangs loosely behind the neck. The top asserts a chaotic and highly commodified posture."
+          "label": "Split Logo Hoodie",
+          "description": "A cropped hoodie split down the middle in white and navy, printed with the Chromat logo."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Red High-Waisted Bikini Bottom",
-          "description": "The red high-waisted bikini bottom tightly binds the groin and hips in a bright opaque textile. It is anchored by heavy hanging suspender straps. This material choice engages with radical corporeal democratization by celebrating a full-figured anatomy with bright aggressive color. The soft fabric provides a solid block of color beneath the chaotic hoodie. The blue straps pull tightly downwards. The garment completes the silhouette by injecting heavy tactical hardware into the ensemble."
+          "label": "Coral Bikini Bottom",
+          "description": "A coral bikini bottom showing through a cut-out under the hoodie."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Draped Blue Trousers",
-          "description": "The draped blue trousers fall heavily from the suspender straps to pool around the ankles. They appear to be standard track pants dropped entirely off the hips. This sartorial choice applies active corporeal exposure by removing the functional purpose of the trousers entirely. The bright blue fabric drags loosely against the runway. The hem rests over the white sneakers. The piece completes the look by asserting an aesthetic of hasty unfastened undress."
+          "label": "Blue Skirt Panels",
+          "description": "Long electric blue panels hanging from straps at the hips like an open skirt."
         }
       ]
     },
@@ -179,14 +179,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Graphic Seamed White Slip Dress",
-          "description": "The graphic seamed white slip dress hugs the torso and hips in a sleek synthetic fabric. It features aggressive black stitch lines mapping the garment's construction directly onto the exterior. This structural intervention engages with tension structures by treating the seams as visible architectural vectors. The crisp white textile drops cleanly to the ankle with a dramatic asymmetrical slit over the right thigh. It is suspended by thin delicate straps. The garment asserts a highly engineered and provocative approach to swimwear cover-ups."
+          "label": "White Slip Dress",
+          "description": "A white slip dress with logo straps, its seams marked with dashed black lines."
         },
         {
           "x": 48,
           "y": 70,
-          "label": "Rigid Branded Crinoline Cage",
-          "description": "The rigid branded crinoline cage spirals around the lower legs in a wide bell shape. It is constructed entirely from stiff white ribbons printed with the brand's typography. This accessory utilizes architectural scaffolding to enforce a massive geometric boundary around the model's stride. The empty voids between the ribbons completely expose the leg. It drags heavily across the runway. The piece completes the silhouette by injecting a bizarre historical reference into the hyper-modern collection."
+          "label": "One-Sided Hoop Skirt",
+          "description": "A white cage hoop skirt standing out on one side, one of the 'curved, structural hoop skirts' in the reviews."
         }
       ]
     }
@@ -195,36 +195,40 @@
     "brand": "Chromat",
     "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
     "politics": "Body Politics & Corporeal Interventions | Activism & Crisis Response (Inclusivity) | Queer Theory & Subcultural Systems | Gender Deconstruction & Fluidity",
-    "theories": "Feminist Theory | Intersectionality | Bodily Autonomy and Transgression | Identity and Subjectivity",
+    "theories": "Feminist Theory | Intersectionality | Identity and Subjectivity",
     "gender": "Womenswear | Non-Binary",
-    "materials": "Engineered Power Mesh | Neoprene | Metallic Lycra | Technical Supplex | Reflective Ripstop",
+    "materials": "Engineered Power Mesh | Stretch Swimwear Fabric",
     "geography": "New York (CFDA/NYFW)",
-    "anatomy": "Architectural Shielding and Armour | Bodily Obfuscation | Anatomical Interaction | Displaced Anatomy and Padding",
+    "anatomy": "Architectural Shielding and Armour | Anatomical Interaction",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Becca McCharen-Tran presented Chromat's Spring/Summer 2020 collection in September 2019 during New York Fashion Week, staging the show in a format that had become the house's signature: an inclusive casting extending across a full size range — from XS to 5XL — and encompassing models of diverse ages, ethnicities, abilities, and gender identities. The show was presented under the CFDA's official schedule, a position that McCharen-Tran had occupied with increasing consistency since the brand's founding in 2010. McCharen-Tran, trained as an architect rather than a fashion designer, had built Chromat from a swimwear and activewear proposition into a fully articulated critical fashion practice: a label whose primary formal concern is the relationship between engineered performance textiles, structural precision, and the full spectrum of human body morphology. The SS 2020 collection extended the house's exploration of body-positive activewear into its most architecturally ambitious territory to date.",
-    "strategy": "McCharen-Tran's structural strategy is consistently defined by her architectural training: garments are designed from the inside out, with the structural armature — the scaffolding of elastic, power mesh, and boning — functioning as both the construction system and the visible aesthetic surface. Technical performance fabrics derived from athletic wear are cut and assembled with the precision of couture construction, producing garments that perform under the physical stress of actual movement while retaining their visual identity. The collection's recurring device was the structural frame: garments that used visible strapping, cutout geometry, and engineered mesh to define the body's volume while simultaneously making that engineering visible.",
-    "critique": "Chromat is the most significant contemporary fashion practice to have made size inclusivity the foundational structural premise of its design work rather than an afterthought applied to an existing garment system. McCharen-Tran does not design for a normative body and then grade out — she designs for the full range of human bodies simultaneously, which requires different construction logics, different structural assumptions, and different material choices. The SS 2020 collection demonstrates what this approach produces at its most resolved: garments that look and function differently on different body types not because they have been compromised in the scaling process but because they have been designed to accommodate multiple bodies from the outset. This constitutes a genuine formal innovation, not merely a political position."
+    "provenance": "Chromat's Spring/Summer 2020 show, in September 2019 during New York Fashion Week, marked ten years since Becca McCharen-Tran founded the label in 2010. McCharen-Tran trained in architecture at the University of Virginia rather than in fashion, and her caged, scaffold-like garments show it. For the anniversary she brought back the label's signatures and pushed them further across 53 looks: cut-out swimsuits, the popular cages and curved, structural hoop skirts, high-tech corsetry, tops cropped severely high in mesh or sheer fabric, and bold logos, including the label's name repeated on a bustier and the words 'sample size' on a look worn by a plus-size model. Sets came in bright red, white, pastel pink and electric blue. The casting reached across ages, body types, genders and race, and included disabled models. Models wore the first look at a Reebok x Chromat sneaker capsule.",
+    "strategy": "McCharen-Tran designs swimwear and activewear like a structure. Straps, seams and cut-outs map the body, and in the most dramatic looks a cage stands off the body in its own right, a frame of lines that outlines a hip, wraps a waist or holds a skirt out on one side. The cage looks the same on every body it is put on, which is the point: a structure that does not depend on one ideal shape. Colour is used in clean, sporty blocks, mesh is layered over solid fabric to show and hide at once, and sports logos and slogans are turned on fashion itself, most pointedly 'sample size', the industry term for the single small size in which runway clothes are made, printed on a plus-size model's look. Ordinary sneakers, here a new Reebok design, keep everything grounded in movement.",
+    "critique": "Chromat was one of the earliest and most vocal supporters of diversity on the New York runway, and by its tenth year inclusive casting had become the label's signature rather than a gesture. In this show a pregnant model, a model walking hand in hand with a small child, men in swim trunks and models of many sizes all wore the same design language, and the effect was less a statement than a normal state of things. The harder question, which McCharen-Tran herself raised the following year when she said inclusivity means nothing if it is only surface level, is whether the industry around her would follow, in sizing, in production and in who gets hired. As a runway, the collection showed what an alternative could look like: the clothes are designed for the people wearing them, the people were not chosen to fit the clothes."
   },
   "sources": [
     {
-      "title": "Chromat Spring 2020 Show",
-      "publication": "Paper",
+      "author": "Mario Abad",
+      "title": "Chromat Lit Up the Runway With 10th Anniversary Show",
+      "publication": "PAPER",
+      "date": "2019-09-09",
       "url": "https://www.papermag.com/chromat-spring-2020-show",
       "type": "review"
     },
     {
+      "author": "Robin Chantree",
       "title": "Review: Diversity Now! 2020 with Becca McCharen-Tran, CHROMAT",
       "publication": "Fashion Studies",
+      "date": "2021",
       "url": "https://fashionstudies.ca/diversity-now-with-becca-mccharen-tran-chromat",
-      "type": "article",
-      "author": "Robin Chantree",
-      "date": "2021"
+      "type": "article"
     },
     {
+      "author": "Chantal Fernandez",
       "title": "Inclusivity Put Chromat on the Map, but a Decade In, Its Founder Shoots for More",
       "publication": "The Business of Fashion",
+      "date": "2019-09-07",
       "url": "https://www.businessoffashion.com/articles/news-analysis/inclusivity-put-chromat-on-the-map-but-a-decade-in-its-founder-shoots-for-more/",
       "type": "article"
     }
