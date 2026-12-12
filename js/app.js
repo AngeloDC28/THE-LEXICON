@@ -10,29 +10,29 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=a066100';
+import { imageDimensions } from './modules/image-dimensions.js?v=8c5e43b';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller } from './modules/core-utils.js?v=a066100';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=8c5e43b';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=a066100';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=a066100';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=a066100';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=a066100';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=a066100';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=8c5e43b';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=8c5e43b';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=8c5e43b';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=8c5e43b';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=8c5e43b';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=a066100';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=a066100';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=a066100';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=a066100';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=a066100';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=a066100';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=a066100';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=a066100';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=a066100';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=a066100';
-import { renderGlossaryModal } from './modules/glossary.js?v=a066100';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=a066100';
+import { switchView } from './modules/navigation.js?v=8c5e43b';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=8c5e43b';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=8c5e43b';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=8c5e43b';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=8c5e43b';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=8c5e43b';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=8c5e43b';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=8c5e43b';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=8c5e43b';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=8c5e43b';
+import { renderGlossaryModal } from './modules/glossary.js?v=8c5e43b';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=8c5e43b';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -81,7 +81,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=a066100');
+  const { archiveData: staticData } = await import('../database.js?v=8c5e43b');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -119,6 +119,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // FIX-5: Bind UI events immediately so buttons work even if init throws
   setupEventListeners();
+  setupAccessibleNavigation();
   try {
   // Resolve archive data before any rendering (static database.js)
   // The chosen language's strings (js/i18n/<lang>.json) load alongside the
@@ -854,7 +855,7 @@ function setupEventListeners() {
       // the user into the filtered grid so they see results immediately.
       if (catFilter.classList.contains('axis-card') && !$('orientation-panel')?.classList.contains('hidden')) {
         dismissOrientation();
-        $('image-grid')?.scrollIntoView({ behavior: 'smooth' });
+        $('image-grid')?.scrollIntoView({ behavior: scrollMotion() });
       }
       return;
     }
@@ -877,7 +878,7 @@ function setupEventListeners() {
       invalidateSearchCache();
       refreshContent();
       syncHashFromState();
-      $('image-grid')?.scrollIntoView({ behavior: 'smooth' });
+      $('image-grid')?.scrollIntoView({ behavior: scrollMotion() });
       return;
     }
 
@@ -1218,7 +1219,7 @@ function setupEventListeners() {
   // "VIEW ALL ENTRIES →" collapses the landing sections and scrolls to grid
   $('btn-hide-featured')?.addEventListener('click', () => {
     dismissOrientation();
-    $('image-grid')?.scrollIntoView({ behavior: 'smooth' });
+    $('image-grid')?.scrollIntoView({ behavior: scrollMotion() });
   });
 
   // Reading mode toggle + TOC scroll spy
@@ -2454,7 +2455,7 @@ function showMobileNote(type) {
 }
 
 let _lastHamburgerToggle = 0;
-function toggleHamburger() {
+function toggleHamburger(force = false) {
   const panel    = $('index-panel');
   const backdrop = $('drawer-backdrop');
   const btn      = $('btn-hamburger');
@@ -2463,7 +2464,7 @@ function toggleHamburger() {
   // impatient re-tap while the drawer animates). It used to close the
   // drawer the moment it opened, which read as "the menu doesn't work".
   const now = performance.now();
-  if (now - _lastHamburgerToggle < 450) return;
+  if (!force && now - _lastHamburgerToggle < 450) return;
   _lastHamburgerToggle = now;
   const isOpen = panel.classList.contains('translate-x-0');
   if (isOpen) {
@@ -2472,6 +2473,9 @@ function toggleHamburger() {
     backdrop.classList.add('hidden');
     btn.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = '';
+    // Give the page back to assistive tech and return focus to the button.
+    ['image-panel', 'site-footer'].forEach(id => $(id)?.removeAttribute('inert'));
+    if (panel.contains(document.activeElement)) btn.focus();
   } else {
     panel.classList.add('translate-x-0');
     panel.classList.remove('-translate-x-full');
@@ -2479,7 +2483,16 @@ function toggleHamburger() {
     btn.setAttribute('aria-expanded', 'true');
     // Prevent body scroll behind the mobile drawer; desktop is unaffected
     // because the drawer transform is a no-op at lg breakpoint.
-    if (window.innerWidth < 1024) document.body.style.overflow = 'hidden';
+    if (window.innerWidth < 1024) {
+      document.body.style.overflow = 'hidden';
+      // While the drawer covers the page, the page behind it is out of
+      // reach for keyboard and screen-reader users, and focus moves in.
+      ['image-panel', 'site-footer'].forEach(id => $(id)?.setAttribute('inert', ''));
+      requestAnimationFrame(() => {
+        const first = [...panel.querySelectorAll('a[href], button, input, select, [tabindex="0"]')].find(el => el.offsetParent);
+        if (first) first.focus({ preventScroll: true });
+      });
+    }
     // Drawer was just opened on mobile: fill in the show list it skipped
     // while hidden (see render-grid.js renderEntryList guard). Only that
     // list: this used to fire a full refresh (grid, featured strip, index
@@ -2804,4 +2817,29 @@ function initMobileGestures() {
       }
     }, { passive: true });
   }
+}
+
+// ── Keyboard and screen-reader navigation ────────────────────────────────
+function setupAccessibleNavigation() {
+  // Skip links move focus, not just the scroll position. A target that is
+  // hidden right now (the footer, the grid while a show is open) falls back
+  // to the main content.
+  document.querySelectorAll('.skip-link').forEach(link => link.addEventListener('click', (e) => {
+    const target = document.querySelector(link.getAttribute('href'));
+    e.preventDefault();
+    const visible = target && target.offsetParent !== null;
+    const dest = visible ? target : document.getElementById('image-panel');
+    focusRegion(dest);
+    dest?.scrollIntoView({ block: 'start', behavior: scrollMotion() });
+  }));
+  // Escape closes the phone menu and returns focus to its button.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const panel = $('index-panel');
+    if (window.innerWidth < 1024 && panel?.classList.contains('translate-x-0')) {
+      e.preventDefault();
+      toggleHamburger(true);
+      $('btn-hamburger')?.focus();
+    }
+  });
 }

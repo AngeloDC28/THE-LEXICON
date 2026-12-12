@@ -10,14 +10,14 @@
  * Keyboard-navigable (j/k for rows, Enter to open, /, ?, V, I).
  * Toggle persists in localStorage as 'lexicon.view-mode' (visual | index).
  */
-import { $, pad, withViewTransition, escapeHtml, excerpt } from './core-utils.js?v=a066100';
-import { AppState } from './core-state.js?v=a066100';
-import { getFilteredEntries } from './search-engine.js?v=a066100';
-import { getTranslation } from './translations.js?v=a066100';
+import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=8c5e43b';
+import { AppState } from './core-state.js?v=8c5e43b';
+import { getFilteredEntries } from './search-engine.js?v=8c5e43b';
+import { getTranslation } from './translations.js?v=8c5e43b';
 
 // Axis mapping and names live in categories.js (shared with the build
 // scripts); re-exported here so existing imports keep working.
-import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=a066100';
+import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=8c5e43b';
 export { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName };
 
 // Extract a short label from a long politics tag.
@@ -314,7 +314,7 @@ export function renderIndexView(archiveData, resetPage = false) {
         _currentPage = p;
         _focusedRowIndex = 0;
         renderIndexView(_lastArchiveData);
-        container.scrollTo({ top: 0, behavior: 'smooth' });
+        container.scrollTo({ top: 0, behavior: scrollMotion() });
       }
     });
   });
@@ -354,7 +354,7 @@ export function indexNavigateRow(direction) {
     tr.classList.toggle('focused', idx === _focusedRowIndex);
     if (idx === _focusedRowIndex) {
       tr.focus();
-      tr.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      tr.scrollIntoView({ block: 'nearest', behavior: scrollMotion() });
     }
   });
 }

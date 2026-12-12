@@ -3,10 +3,10 @@
  * Logic for the CMD+K command palette.
  */
 
-import { $ } from './core-utils.js?v=a066100';
-import { AppState } from './core-state.js?v=a066100';
-import { getTranslation } from './translations.js?v=a066100';
-import { searchTextFor, loadSearchText } from './entry-data.js?v=a066100';
+import { $, scrollMotion } from './core-utils.js?v=8c5e43b';
+import { AppState } from './core-state.js?v=8c5e43b';
+import { getTranslation } from './translations.js?v=8c5e43b';
+import { searchTextFor, loadSearchText } from './entry-data.js?v=8c5e43b';
 
 let cmdSelectedIndex = -1;
 let cmdResults = [];
@@ -304,7 +304,7 @@ function updateCmdSelection() {
         input.setAttribute('aria-activedescendant', el.id);
       }
       // Scroll selected item into view.
-      el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      el.scrollIntoView({ block: 'nearest', behavior: scrollMotion() });
     }
   });
   if (cmdSelectedIndex < 0) {

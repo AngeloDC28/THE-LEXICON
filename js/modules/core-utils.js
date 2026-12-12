@@ -240,6 +240,19 @@ export function entrySummary(entry, translate = (s) => s, max = 200) {
   return excerpt(splitSentences(translate(raw))[0] || '', max);
 }
 
+/** 'smooth' unless the reader asked for reduced motion (WCAG 2.3.3, mobile spec §7). */
+export const scrollMotion = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+
+/** Move keyboard / screen-reader focus to a heading or region without
+ *  scrolling it (the caller owns scrolling). Non-interactive targets get
+ *  tabindex="-1" so they can take focus. */
+export function focusRegion(el) {
+  if (!el) return false;
+  if (!el.matches('a[href], button, input, select, textarea, [tabindex]')) el.setAttribute('tabindex', '-1');
+  el.focus({ preventScroll: true });
+  return document.activeElement === el;
+}
+
 export function debounce(func, wait) {
   let timeout;
   return function executedFunction(...args) {
