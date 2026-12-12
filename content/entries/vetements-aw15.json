@@ -2,11 +2,11 @@
   "$schema": "../entry.schema.json",
   "id": "vetements-aw15",
   "title": "Vetements AW 2015",
-  "subtitle": "The Breakout Era (FW15 / SS16)",
+  "subtitle": "The Breakout Era",
   "year": 2015,
   "season": "AW",
   "published": "2026-05-18",
-  "summary_plain": "Vetements took everyday things like a DHL delivery-company T-shirt and sold them as high fashion. It made people laugh, argue and ask whether copying the ordinary can be clever design.",
+  "summary_plain": "In a basement gay club in Paris, Vetements showed huge trench coats, shearlings, puffers and firefighters' jumpers on people found in the street. It made ordinary, everyday clothes look like the most exciting thing in fashion.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Utilitarian Firefighter Sweater",
-          "description": "The utilitarian firefighter sweater mimics a genuine public service uniform in bright red knit. It features highly visible reflective banding across the chest. This material strategy engages directly with downmarket irony by treating a functional working-class garment as a coveted high-fashion commodity. The thick yarn stretches tightly over the torso. The word \"INCENDIE\" is printed prominently on the black stripe. The top asserts a profound statement on capitalist kitsch by stripping the uniform of its heroic context."
+          "label": "Firefighter's Jumper",
+          "description": "A red knitted jumper with navy shoulder panels and 'INCENDIE' lettered across the chest, the uniform of a French fire brigade worn as fashion."
         },
         {
           "x": 45,
           "y": 42,
-          "label": "Oversized Utility Belt",
-          "description": "The oversized utility belt cinches the natural waist with heavy black leather and industrial hardware. It features a prominent blue identification card holder. This accessory utilizes the simulacrum to introduce hyper-realistic functional details into the runway styling. The thick strap interrupts the bright red sweater violently. The plastic cardholder dangles uselessly over the hip. The detail completes the \"hacked\" aesthetic by forcing practical gear into a purely decorative role."
+          "label": "Belt with a Pouch",
+          "description": "A black belt at the waist carrying a bright blue pouch, a piece of work equipment kept as an accessory."
         },
         {
           "x": 50,
           "y": 65,
           "label": "Navy Cargo Trousers",
-          "description": "The navy cargo trousers drop from beneath the heavy belt in a stiff utilitarian fabric. They feature massive patch pockets on the thighs. This structural choice provides a banal working-class base that perfectly matches the firefighter aesthetic above. The dark textile lacks any formal creasing. The straight legs tuck roughly into black footwear. The trousers complete the ensemble by fully committing to the romanticized service uniform."
+          "description": "Loose navy trousers with large cargo pockets, completing the uniform."
         }
       ]
     },
@@ -37,14 +37,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Military Trench",
-          "description": "The oversized military trench swallows the body in a massive volume of drab olive wool. It features drastically dropped shoulders and sleeves that hide the hands completely. This structural extreme applies the brand's signature silhouette distortion to a classic piece of outerwear. The stiff fabric holds deep heavy folds. The shiny inner lining is exposed as the coat hangs wide open. The garment asserts a defensive and slouched posture typical of the collective's anti-fashion ethos."
+          "label": "Floor-Length Khaki Coat",
+          "description": "A khaki coat cut so long that it trails on the floor, one of the 'storm-trooper coats' in the reviews, worn open over a green roll-neck."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Standard Straight-Leg Denim",
-          "description": "The standard straight-leg denim introduces a mundane pale blue wash beneath the dramatic outerwear. It functions as a highly relatable everyday anchor. This material choice engages with the romanticization of the ordinary by avoiding specialized runway textiles. The fabric features slight distressing at the knee. The hem breaks cleanly over brown leather boots. The piece completes the look by fusing extreme architectural volume with aggressively normal casual wear."
+          "label": "Light-Wash Jeans",
+          "description": "High-waisted, pale acid-wash jeans with brown boots, an everyday pair under the oversized coat."
         }
       ]
     },
@@ -54,20 +54,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Beige Trench Coat",
-          "description": "The oversized beige trench coat engulfs the figure in a classic gabardine textile. It features immense drop shoulders and sleeves that entirely consume the arms. This outerwear choice engages with sartorial recontextualization by taking the most ubiquitous transitional coat and blowing it up to absurd proportions. The stiff fabric holds wide open to reveal the layered garments inside. The traditional storm flaps and epaulettes remain intact despite the scale distortion. The jacket asserts a protective but highly impractical urban shield."
+          "label": "Trailing Beige Trench",
+          "description": "A beige trench coat far too big for its wearer, falling off the shoulders and dragging on the floor behind."
         },
         {
           "x": 50,
           "y": 35,
-          "label": "Striped Oversized Button-Down",
-          "description": "The striped oversized button-down is layered haphazardly beneath the trench. It introduces a secondary volume of crisp cotton shirting. This structural logic utilizes a \"hacked\" layering technique that mimics hasty morning dressing rather than meticulous couture. The thin blue stripes contrast softly with the beige outerwear. The collar stands stiffly against the neck. The garment completes the top half of the silhouette by adding chaotic untucked length."
+          "label": "Striped Shirt",
+          "description": "A blue and white striped shirt worn loose and untucked."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Graphic Red Sweatshirt Skirt",
-          "description": "The graphic red sweatshirt skirt wraps the hips in a bright fleece fabric. It appears to be a repurposed hoodie tied or draped to function as a skirt. This material manipulation relies on post-postmodernism by treating casual streetwear as a mutable raw material for high fashion. The vibrant red color features prominent white typography cut off by the drape. The hem falls bluntly above the knee. The piece completes the ensemble by violently disrupting the classic outerwear above."
+          "label": "Lettered Red Skirt",
+          "description": "A short red skirt printed with white lettering, worn with chunky black platform boots."
         }
       ]
     },
@@ -77,14 +77,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Oversized Shearling Aviator Jacket",
-          "description": "The oversized shearling aviator jacket drops from massive structural shoulders into a deeply textured brown leather exterior. It features thick beige fleece lining bursting from the collar and hem. This material strategy engages with downmarket irony by inflating a classic vintage thrift-store staple into a dominating runway monolith. The dark hide catches the light with a rugged sheen. A heavy silver zipper splits the front precisely down the middle. The outerwear asserts an aggressive warmth and an imposing unyielding silhouette."
+          "label": "Giant Shearling Aviator",
+          "description": "A brown shearling flying jacket stretched into a coat that reaches the floor, its sleeves swallowing the hands."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Bright Blue Tailored Trousers",
-          "description": "The bright blue tailored trousers peek out from the front slit of the massive jacket. They introduce a shocking jolt of saturated color against the dark leather. This styling choice utilizes the fashion meme aesthetic by contrasting aggressive earth tones with hyper-digital brights. The fabric drops cleanly without significant creasing. The straight leg breaks over shiny black footwear. The trousers complete the look by anchoring the heavy upper volume with a sudden flash of unexpected synthetic color."
+          "label": "Bright Blue Trousers",
+          "description": "Royal blue trousers showing beneath the shearling."
         }
       ]
     },
@@ -94,14 +94,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Hybridized Two-Tone Puffer Coat",
-          "description": "The hybridized two-tone puffer coat stitches together stark black and bright blue quilted panels into a massive floor-length volume. It functions as an extreme sleeping-bag silhouette. This structural intervention engages with sartorial defacement by splicing two distinct athletic garments into a single overwhelming piece. The synthetic nylon reflects the runway lighting sharply. The bright blue sleeves hang uselessly at the sides. The outerwear asserts a survivalist aesthetic pushed to the level of luxury absurdity."
+          "label": "Two-Tone Puffer",
+          "description": "A long black puffer coat open to show bright blue and orange panels inside, worn slipping off the shoulders."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Graphic Black Hoodie",
-          "description": "The graphic black hoodie provides a dark foundational layer beneath the massive puffer. It features small flashes of neon yellow and red typography on the shoulders. This material choice utilizes the collective's signature streetwear integration by grounding the high-fashion coat with a banal skater staple. The soft jersey fabric sits tightly across the chest. The hood is worn up to obscure the hairline. The piece completes the ensemble by reinforcing an aggressive and highly insulated urban posture."
+          "label": "Black Hoodie",
+          "description": "A plain black hoodie pulled up over the head, the most ordinary garment in the look."
         }
       ]
     },
@@ -111,20 +111,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Black Puffer Coat",
-          "description": "The oversized black puffer coat drapes over the shoulders like a massive heavy cape. It trails aggressively down to the runway floor. This outerwear choice applies monolithic massing to a standard winter staple by extending its volume well beyond human proportions. The matte black fabric absorbs light to create a heavy visual void. The quilted horizontal lines provide subtle structural texture. The garment asserts a protective architectural barrier that swallows the wearer entirely."
+          "label": "Long Black Puffer",
+          "description": "A floor-length black puffer worn hanging off the shoulders like a robe."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Graphic Moto-Cross Trousers",
-          "description": "The graphic moto-cross trousers encase the legs in rigid black red and white synthetic panels. They feature aggressive racing typography and heavy protective padding. This material application engages directly with the simulacrum by placing authentic extreme-sports gear onto the luxury runway without irony. The stiff fabric holds a sharp angular shape over the knees. The bright colors clash violently with the grey hoodie above. The piece completes the silhouette by injecting high-octane subcultural graphics into the somber layering."
+          "label": "Motocross Trousers",
+          "description": "Racing trousers in white, black and red with motocross graphics, the 'motocross leathers' of the reviews."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Grey Fleece Hoodie",
-          "description": "The grey fleece hoodie is worn tightly over the head to frame the face. It provides a quiet banal anchor amidst the chaotic racing gear and massive coat. This styling detail utilizes the romanticization of the mundane to ground the avant-garde silhouette. The soft cotton fabric hangs loosely over the chest. The drawstrings dangle uselessly. The garment completes the look by asserting the casual indifference central to the brand's aesthetic."
+          "label": "Grey Hoodie",
+          "description": "A grey hoodie worn hood up beneath the puffer."
         }
       ]
     },
@@ -134,20 +134,20 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Oversized Flannel Shirt",
-          "description": "The oversized flannel shirt hangs heavily over the torso in a stark black and white checkerboard pattern. It functions as a lightweight dress rather than a traditional top. This material strategy engages with subcultural systems by blowing up a staple of 1990s grunge into a primary runway garment. The soft fabric drops to the mid-thigh. The sleeves push out through the armholes of the bomber jacket above. The shirt asserts an aesthetic of extreme casual slowness and youthful apathy."
+          "label": "Gingham Shirt",
+          "description": "A black and white gingham shirt hanging long beneath the jacket."
         },
         {
           "x": 50,
           "y": 35,
-          "label": "Deconstructed Black Bomber",
-          "description": "The deconstructed black bomber jacket wraps the shoulders in shiny black nylon. It features bright orange lining exposed at the front opening. This structural logic utilizes sartorial recontextualization by letting the jacket slide precariously off the torso. The metallic zippers and arm pockets remain intact despite the chaotic styling. The massive sleeves swallow the arms completely. The outerwear completes the silhouette by trapping the relaxed flannel within a heavy industrial shell."
+          "label": "Black Bomber",
+          "description": "A black flight bomber jacket with an orange lining, worn open and oversized."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "Star-Print Platform Boots",
-          "description": "The star-print platform boots elevate the model significantly on heavy block heels. They feature bright white stars scattered across a dark blue leather base. This footwear choice applies post-postmodernism by injecting a sudden flash of kitsch into the dark grunge ensemble. The shiny leather reflects the runway lights. The high cut tightly encases the ankle. The accessory completes the look by contrasting the slouchy upper volume with a sharp theatrical foundation."
+          "label": "Star-Print Boots",
+          "description": "Navy boots printed with large white stars."
         }
       ]
     },
@@ -157,14 +157,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Oversized Leather Shirting",
-          "description": "The oversized leather shirting drapes heavily over the torso in a dense matte black hide. It mimics the cut of a traditional button-down but utilizes extreme outerwear materials. This structural intervention engages with downmarket irony by treating an aggressive fetishistic fabric as a casual everyday top. The stiff material holds deep rigid creases across the stomach. The sleeves completely obscure the hands. The garment asserts an imposing and slightly sinister monolithic volume."
+          "label": "Oversized Leather Shirt",
+          "description": "A black leather shirt cut wide and long, worn with plain black trousers."
         },
         {
           "x": 65,
           "y": 70,
-          "label": "Trailing Leather Fringes",
-          "description": "The trailing leather fringes drop from the sleeves and shoulders entirely down to the runway floor. They create a massive chaotic cage of black strips around the model. This styling detail utilizes architectural shielding to isolate the wearer within a dense kinetic barrier. The thin hides drag heavily against the ground. They flash rapidly with every step. The piece completes the silhouette by extending the dark weight of the leather into the physical space surrounding the body."
+          "label": "Trailing Strands",
+          "description": "Long black strands trail from the shoulders to the floor, blurring the line between fringe and the model's long hair."
         }
       ]
     },
@@ -174,20 +174,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Plaid Blazer",
-          "description": "The oversized plaid blazer structures the upper body in a massive boxy frame. It features heavily dropped shoulders and an extremely long hem that drops below the shorts. This tailoring extreme applies the brand's signature silhouette distortion to a classic piece of corporate menswear. The muted brown and grey grid absorbs light softly. The sleeves completely swallow the arms. The outerwear asserts an awkward \"borrowed-from-dad\" aesthetic that mocks traditional suit proportions."
+          "label": "Oversized Check Blazer",
+          "description": "A grey check blazer cut far too big, its shoulders dropping down the arms."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Matching Plaid Bermuda Shorts",
-          "description": "The matching plaid Bermuda shorts drop from beneath the heavy blazer to truncate sharply above the knee. They complete the disjointed suit. This structural choice utilizes sartorial defacement by substituting formal trousers with an awkward mid-length short. The crisp fabric holds a slight crease down the center leg. The dark underlayer peeks out from the slit. The garment completes the ensemble by emphasizing the exposed leg against the heavy upper volume."
+          "label": "Matching Check Shorts",
+          "description": "Long shorts in the same grey check, so the suit becomes a pair of Bermuda shorts."
         },
         {
           "x": 50,
           "y": 88,
-          "label": "Snakeskin Print Ankle Boots",
-          "description": "The snakeskin print ankle boots rise tightly over the calf in a highly textured synthetic hide. They feature a heavy structural platform heel. This accessory choice engages with post-postmodernism by injecting a sudden flash of animalistic kitsch into the drab corporate suit. The pale beige and black print contrasts sharply with the smooth plaid fabric above. The tight fit emphasizes the ankle. The boots complete the look by grounding the oversized suit with aggressive theatrical footwear."
+          "label": "Snakeskin Boots",
+          "description": "Snakeskin-effect boots, a flash of the showy under the office check."
         }
       ]
     },
@@ -197,20 +197,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Corduroy Blazer",
-          "description": "The oversized corduroy blazer engulfs the torso in a massive heavy-textured yellow-beige textile. It features an immense drop shoulder and lapels that scale down to the mid-thigh. This material strategy engages with the romanticization of the mundane by elevating a notoriously unglamorous fabric (associated with academics or thrift stores) into a runway centerpiece. The thick ridges of the corduroy catch the light vertically. The sleeves swallow the hands entirely. The garment asserts a posture of extreme slouch and intellectual apathy."
+          "label": "Corduroy Suit Jacket",
+          "description": "A pale yellow corduroy jacket in an enormous cut, its sleeves covering the hands, the 'corduroy tailoring' of the reviews."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Saturated Blue Turtleneck",
-          "description": "The saturated blue turtleneck provides a stark vibrant focal point beneath the heavy beige lapels. It sits high against the throat. This styling choice utilizes the fashion meme aesthetic by injecting a highly saturated digital color block into a muted vintage ensemble. The soft knit fabric clings tightly to the neck and chest. It lacks any visible texture or ribbing. The top completes the upper silhouette by providing a necessary visual anchor against the massive coat."
+          "label": "Blue Roll-Neck",
+          "description": "A bright royal blue roll-neck beneath the corduroy."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Matching Corduroy Trousers",
-          "description": "The matching corduroy trousers drop heavily from the waist into a wide slouched volume. They feature the exact same yellow-beige ribbed texture as the blazer. This structural logic applies monolithic massing to complete a full suit of oppressive vintage fabric. The heavy textile pools thickly around the ankles. The hem drags slightly over dark platform footwear. The trousers assert a relaxed and highly un-tailored conclusion to the retro silhouette."
+          "label": "Corduroy Trousers",
+          "description": "Matching yellow corduroy trousers, wide and slouching to the floor."
         }
       ]
     },
@@ -220,14 +220,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Red Velvet Suit",
-          "description": "The oversized red velvet suit engulfs the model in a massive slouching volume. It features immensely dropped shoulders that swallow the hands entirely. This structural intervention engages with downmarket irony by treating a luxurious eveningwear textile as a casual unkempt uniform. The jacket hangs open loosely. The trousers bunch heavily over the dark footwear. The garment asserts a deliberate \"vetementization\" of formalwear through radical proportion distortion."
+          "label": "Red Corduroy Suit",
+          "description": "An oversized suit in red corduroy, the jacket wide and long, worn with matching trousers bunched over brown boots."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Tonal Red Turtleneck",
-          "description": "The tonal red turtleneck provides a continuous monochromatic base beneath the heavy velvet jacket. It sits high against the throat. This styling choice utilizes post-postmodernism by creating a saturated block of color that mimics digital flat-design aesthetics. The soft knit fabric clings to the neck. It lacks any visible branding or contrast details. The piece completes the ensemble by forcing an overwhelming visual consistency upon the exaggerated silhouette."
+          "label": "Red Shirt",
+          "description": "A red shirt buttoned to the neck under the jacket, one colour from collar to hem."
         }
       ]
     },
@@ -237,14 +237,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Green Striped Turtleneck",
-          "description": "The green striped turtleneck features high-contrast horizontal bands in a deliberately mundane textile. It stretches tightly across the chest before loosening at the waist. This material application engages with the concept of the fashion meme by elevating a banal everyday sweater into a runway centerpiece. The high collar pushes awkwardly against the chin. The sleeves extend significantly past the wrists. The garment asserts a romanticization of the mundane that rejects traditional luxury aesthetics."
+          "label": "Striped Roll-Neck Knit",
+          "description": "A close-fitting knit in green and black stripes with a high roll neck."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Reconstructed Leather Trousers",
-          "description": "The reconstructed leather trousers feature a stark central zipper fly and prominent red side panels. They split open at the ankle via thick metal hardware. This structural logic utilizes sartorial defacement to disrupt the sleekness of traditional leather pants. The dark material wrinkles sharply at the crotch and knees. The red racing stripes introduce a jarring sportswear element. The piece completes the look by grounding the casual sweater in heavy utilitarian hardware."
+          "label": "Panelled Leather Trousers",
+          "description": "Black leather trousers with a red stripe down the side, cut long to bunch at the ankle."
         }
       ]
     }
@@ -255,36 +255,44 @@
     "politics": "Anti-Consumerism & Institutional Critique | Class Dynamics (Romanticising the Mundane)",
     "theories": "Post-postmodernism | Downmarket Irony & Counterfeit Chic | The Simulacrum (Fashion Memes) | Hacking & Anti-Fashion",
     "gender": "Womenswear",
-    "materials": "Everyday/Utilitarian Textiles (Cotton T-shirts) | Repurposed/Hacked Garments",
+    "materials": "Everyday/Utilitarian Textiles (Cotton T-shirts) | Repurposed/Hacked Garments | Denim",
     "geography": "Paris (Chambre Syndicale)",
     "anatomy": "Oversized Silhouettes | Sartorial Defacement / Recontextualization",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "This entry covers the breakout early collections of Vetements (French for ‘clothing’) across the 2015–2016 seasons. Although it is filed under Autumn/Winter 2015, this era of the brand is most often remembered through the Spring/Summer 2016 runway presentation that followed, which featured the DHL T-shirt. The brand began as a creative collective of seven anonymous designers before Georgian creative director Demna Gvasalia became its public face. Its rapid rise was closely tied to an adroit understanding of digital media culture and social media.",
-    "strategy": "Hacking & Defacement: Vetements’ core structural logic relied on \"hacking\" the existing fashion system. The strategy involved taking iconic, everyday products that other labels were known for (such as Hanes T-shirts or Manolo Blahnik heels) and reworking them through creative defacement—a process that birthed the phrase \"to Vetementize\" Downmarket Irony (The DHL Shirt): The most famous sartorial intervention of this era was the exact reproduction of a standard DHL courier T-shirt. Vetements paraded this mundane uniform down the SS2016 runway, subverting it by attaching a luxury price tag of £185 Engineering the \"Fashion Meme\": Gvasalia designed garments specifically to be \"viral.\" The clothing was engineered like internet memes—intended to be copied, modified, shared, and commented upon across digital platforms, giving the garments as much life online as they had offline",
-    "critique": "Post-Postmodernism & Capitalist Kitsch: The 2015/2016 Vetements collections are definitive examples of post-postmodernism. By turning a working-class delivery uniform into a highly expensive, coveted item, Vetements delivered a calculated disruption and assault on the fashion status quo, making profound statements on \"capitalist kitsch\" and bringing anti-fashion back to the luxury runway Romanticising the Mundane: Gvasalia actively romanticised the ordinary, bringing visibility to everyday communities and transforming mundane utility wear into fetishised high-fashion commodities. This signaled a massive shift in consumer culture: unlike the 2000s, where traditional logos (like Louis Vuitton or Chanel) represented ostentatious wealth, Vetements proved that non-fashion logos and \"downmarket irony\" plugged much more effectively into the millennial generation's vibe Subverting Intellectual Property: By actively creating fashion memes and inviting parody, satire, and pastiche, Vetements subverted the traditional, reverential rights-based fashion system that typically frowned upon copying and imitation. As critics noted, being transformed into a meme was no longer a mark of derision, but the ultimate signifier of cultural relevance"
+    "provenance": "Vetements, French for 'clothes', showed its Autumn/Winter 2015 collection in Paris in the basement of Le Depot, one of the city's largest gay sex clubs, under red lights on hose-down concrete floors. The label was run by a collective of friends, eight people according to its head designer Demna Gvasalia, who had studied at the Royal Academy of Fine Arts in Antwerp and worked at Maison Margiela and Louis Vuitton. They did not set out to be anonymous, he said, but most of them disliked being photographed. The cast were not professional models but people scouted on the streets of Paris, London and Russia. The clothes were everyday garments blown up and cut loose: khaki storm-trooper coats, parachute trenches, high-waisted acid-wash jeans, motocross leathers, stretched mohair knits, corduroy tailoring and shearlings, with sleeves around thirty centimetres too long and hems left raw to drag on the floor. Puffers were cut away from the shoulders, and floral tea dresses were split up the back and filled with T-shirt jersey. The next season, Spring/Summer 2016, opened with a model in a yellow DHL courier's T-shirt, the piece that made the label famous.",
+    "strategy": "Gvasalia described the approach as purely garment-oriented, with real life as the source of inspiration: the street, friends, youth cultures and subcultures, social uniforms and stereotypes. Each look starts from a garment everyone recognises, a trench coat, a bomber, a hoodie, a firefighter's jumper, cargo trousers, a men's suit, and changes it mainly through proportion. Shoulders drop, sleeves cover the hands, coats and shearlings trail along the floor, and suits are cut so large that they hang off the body. Combinations come from the way people actually dress rather than from styling convention: a striped shirt with a lettered red skirt, a gingham shirt under a bomber, motocross trousers under a long puffer, a corduroy suit with a bright roll-neck. Casting people from the street completed the point. These were clothes that looked as if they belonged to their wearers already, made new by being made bigger.",
+    "critique": "Vetements' early collections turned the ordinary into the most desired thing in fashion. Taking the uniforms of work and everyday life, firefighters' knits, couriers' T-shirts, cheap puffers and bombers, and presenting them in a sex club on street-cast models was a deliberate move against the polish of luxury fashion, and it caught a generation that trusted subculture more than heritage. The paradox arrived quickly. Clothes that celebrated the everyday sold at luxury prices, and the DHL T-shirt became the emblem of the argument: was it a critique of branding or simply a new brand? Gvasalia insisted they just wanted to be real clothes makers, and the strength of this collection is that the clothes stand up on their own terms, in their proportions and their attitude. Its larger influence was on scale and sourcing. The oversized silhouette and the idea that fashion could be found in plain sight spread across the industry, Gvasalia went on to lead Balenciaga, and irony about ordinary things became one of fashion's dominant tones for the rest of the decade."
   },
   "sources": [
     {
+      "author": "Kate Hulme",
       "title": "Vetements A/W 2015",
       "publication": "Wallpaper*",
       "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2015/paris/vetements-aw-2015",
       "type": "review"
     },
     {
+      "author": "Daniele Balice",
       "title": "Vetements / Paris",
       "publication": "Flash Art",
+      "date": "2015-05-18",
       "url": "https://flash---art.com/2015/05/vetements-paris/",
-      "type": "article",
-      "date": "2015-05"
+      "type": "interview"
     },
     {
+      "author": "David Valinskiy",
       "title": "Vetements: The Attitude of Cool",
       "publication": "METAL Magazine",
       "url": "https://metalmagazine.eu/post/vetements-the-attitude-of-cool-david-valinskiy",
-      "type": "article",
-      "author": "David Valinskiy"
+      "type": "interview"
+    },
+    {
+      "title": "Fashion's most surprising partnership",
+      "publication": "DHL",
+      "url": "https://www.dhl.com/discover/en-in/small-business-advice/sme-partnerships/fashions-most-surprising-partnership",
+      "type": "article"
     }
   ],
   "photo_credit": "Marcus Tondo / Indigitalimages.com",
