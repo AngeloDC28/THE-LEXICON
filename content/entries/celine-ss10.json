@@ -6,7 +6,7 @@
   "year": 2010,
   "season": "SS",
   "published": "2026-05-21",
-  "summary_plain": "After five years away, Phoebe Philo returned with plain, beautifully cut clothes and no decoration at all. It was a quiet show that changed what grown-up, modern fashion looked like for the next ten years.",
+  "summary_plain": "After almost four years away, Phoebe Philo returned with plain, beautifully cut clothes and almost no decoration. It was a quiet show that changed what grown-up, modern fashion looked like for the next ten years.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-01.jpg",
@@ -14,14 +14,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Leather Short-Sleeve T-Shirt",
-          "description": "The leather short-sleeve t-shirt envelopes the upper body in a sleek black hide. It precisely mimics the cut of a banal cotton tee. This outerwear choice is the definitive example of the designer's core structural logic: isolating a basic everyday component and reconstructing it in hyper-luxurious buttery leather. The stiff material absorbs the runway lighting completely. The sleeves end bluntly at the elbow. The garment asserts a profound statement on essentialism and quiet luxury."
+          "label": "Leather Yoke and Sleeves",
+          "description": "A short black dress whose top half, the yoke and short sleeves, is cut in glossy black leather like a T-shirt, above a matte black body."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Cut-Out Jersey Miniskirt",
-          "description": "The cut-out jersey miniskirt drops from beneath the leather top in a dark unadorned fabric. It features subtle asymmetrical cut-outs at the hip. This tailoring approach applies pragmatic feminism by allowing brief moments of skin exposure without relying on overt traditional sexuality. The soft fabric provides a kinetic moving base beneath the rigid leather. The hem breaks cleanly at the mid-thigh. The piece completes the silhouette by neutralizing the heavy top half with a relaxed athletic-inspired drape."
+          "label": "Plain Black Skirt",
+          "description": "The dress falls straight to mid-thigh with no visible decoration, worn with tan wooden-soled platform sandals and a small black bag."
         }
       ]
     },
@@ -31,8 +31,8 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Laced Canvas Tunic Dress",
-          "description": "The laced canvas tunic dress structures the body in a stiff pale beige textile. It features an aggressive thick leather lacing system running entirely down the center front. This material strategy engages with utilitarian geometry by treating a heavy raw fabric with the reverence of haute couture. The boxy fit completely obscures the natural waistline and bust. The black laces provide a sharp graphic contrast against the muted canvas. The garment asserts an unyielding architectural armor that functions as a highly protective everyday uniform."
+          "label": "Laced Linen Tunic",
+          "description": "A loose beige tunic dress in linen canvas with wide short sleeves, laced down the front with black leather cord and edged in black at the sleeves, its lace the only decoration."
         }
       ]
     },
@@ -42,14 +42,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Leather Short-Sleeve T-Shirt",
-          "description": "The leather short-sleeve t-shirt tightly encases the torso in a pale olive-brown hide. It flawlessly replicates the silhouette of a casual cotton tee. This material elevation utilizes quiet luxury by taking the most mundane garment format and rendering it in incredibly premium buttery leather. The smooth surface catches the light subtly across the bust. It is tucked sharply into the high-waisted trousers. The top asserts the collection's obsession with perfecting the ultimate wardrobe essential."
+          "label": "Olive Leather T-Shirt",
+          "description": "A close-fitting T-shirt in olive leather, tucked in and belted at the waist, a basic shape made in a luxury material."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "High-Waisted Canvas Trousers",
-          "description": "The high-waisted canvas trousers drop cleanly from the waist to the floor in a muted beige fabric. They feature prominent utilitarian patch pockets across the thighs. This structural logic engages with pragmatic feminism by providing wide unrestrictive spatial volumes that liberate the female form rather than constraining it. The thick fabric holds a sharp vertical crease down the center leg. A minimal unbranded belt anchors the look. The trousers complete the ensemble by asserting a highly disciplined but deeply comfortable urban uniform."
+          "label": "Wide High-Waisted Trousers",
+          "description": "Beige trousers cut high in the waist and wide to the floor, with seamed patch pockets on the thighs, the 'wide, high-waisted trousers' the reviews noted."
         }
       ]
     },
@@ -59,8 +59,8 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Laced Canvas Tunic Dress",
-          "description": "The laced canvas tunic dress structures the body in a stiff dark beige textile. It features an aggressive thick black leather lacing system running entirely down the center front. This material strategy engages with utilitarian geometry by treating a heavy raw fabric with the reverence of haute couture. The boxy short-sleeve fit completely obscures the natural waistline and bust. The deep V-neck provides a subtle relief from the rigid fabric. The garment asserts an unyielding architectural armor that functions as a highly protective everyday uniform."
+          "label": "Lace-Up Tan Tunic",
+          "description": "A tan tunic dress with wide short sleeves and a lace-up opening at the neck, carried with a cream bag and worn with black-strapped platforms."
         }
       ]
     },
@@ -70,14 +70,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Quilted Leather Moto Jacket",
-          "description": "The quilted leather moto jacket frames the upper body in a highly textured black hide. It features an asymmetrical peplum flare that disrupts the rigid tailoring. This outerwear choice applies the subversion of the sex symbol by taking an aggressive fetishistic fabric and mutating it into an intellectual architectural shape. The dark material absorbs light completely. The front zipper is hidden to maintain a clean clinical line. The jacket asserts an imposing and highly defensive posture."
+          "label": "Quilted Leather Peplum Jacket",
+          "description": "A black leather jacket quilted in fine vertical lines, with a stand collar and a flared peplum at the hip."
         },
         {
           "x": 50,
           "y": 55,
-          "label": "Asymmetrical Poplin Shirtdress",
-          "description": "The asymmetrical poplin shirtdress drops beneath the heavy leather jacket in a crisp white cotton. It introduces a soft unrestrictive volume to the lower silhouette. This structural intervention utilizes essentialism by deploying the most basic shirting fabric as a foundational layer. The bright white textile flashes cleanly against the dark leather. The hem trails unevenly over the thighs. The garment completes the look by grounding the severe upper carapace in a relaxed pragmatic drape."
+          "label": "White Shirt Dress",
+          "description": "A loose white shirt dress falls below the jacket in an uneven hem, soft cotton against the stiff leather."
         }
       ]
     },
@@ -87,8 +87,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Draped Asymmetrical Silk Dress",
-          "description": "The draped asymmetrical silk dress wraps the torso and hips in a smooth pale brown textile. It features a complex folded overlay across the chest that completely disguises the natural bustline. This tailoring approach applies the concept of the female gaze by prioritizing the intellectual architecture of the drape over overt traditional sensuality. The soft fabric falls cleanly without heavy gathering. The short sleeves and high neckline maintain a modest profile. The garment asserts a highly polished and quietly powerful everyday uniform."
+          "label": "Draped Camel Dress",
+          "description": "A camel dress with epaulettes on the shoulders, a trench detail, and fabric folded in overlapping panels across the front, one of the draped pieces from the middle of the show."
         }
       ]
     },
@@ -98,14 +98,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Fitted Long-Sleeve Bodysuit",
-          "description": "The fitted long-sleeve bodysuit clings tightly to the upper body in a smooth beige stretch fabric. It provides a severe and unadorned baseline. This styling choice engages with quiet luxury by stripping away all non-essential detailing in favor of a clean clinical silhouette. The pale textile blends seamlessly with the skin tone. It tucks sharply into the high waist of the skirt. The top asserts a rigid formal minimalism that functions as an intellectual canvas for the look."
+          "label": "Belted Long-Sleeved Top",
+          "description": "A close-fitting camel top with long sleeves, tucked into the skirt and cinched with a thin belt and a flat metal buckle."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Paneled Pleated Midi Skirt",
-          "description": "The paneled pleated midi skirt drops heavily from the waist in alternating blocks of beige and cream fabric. It features deep sharp pleats that split open over the thigh. This structural logic utilizes utilitarian geometry to introduce kinetic movement to an otherwise static uniform. The thick material holds a rigid shape while walking. A minimal unbranded belt anchors the waist. The skirt completes the ensemble by asserting an aesthetic of in-the-know austerity."
+          "label": "Two-Tone Pleated Skirt",
+          "description": "An A-line skirt with deep pleats, cream at the front and camel at the sides, falling just below the knee."
         }
       ]
     },
@@ -115,8 +115,8 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Draped Asymmetrical Silk Dress",
-          "description": "The draped asymmetrical silk dress wraps the torso and hips in a highly lustrous dark blue textile. It features a complex folded overlay that drops diagonally across the waist. This tailoring approach applies the concept of the female gaze by prioritizing the intellectual architecture of the drape over overt traditional sensuality. The shiny fabric catches the runway light softly. The sleeveless cut exposes the arms completely. The garment asserts a highly polished and quietly powerful eveningwear alternative."
+          "label": "Draped Navy Dress",
+          "description": "A sleeveless navy dress with a panel folded back over one side to show a cream lining, and an uneven, slit hem. Navy is the strongest colour among these looks."
         }
       ]
     },
@@ -126,14 +126,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Striped Sleeveless Poplin Shirt",
-          "description": "The striped sleeveless poplin shirt frames the upper body in crisp black and white vertical lines. It hangs loosely over the torso without darts or tailored contouring. This structural choice applies the concept of unrestrictive anatomy by prioritizing comfortable utilitarian geometry over the hyper-sexualized body-con silhouettes of the previous decade. The sharp collar and hidden button placket mimic traditional menswear shirting. The garment asserts a pragmatic minimalism designed for the working intellectual rather than for visual consumption."
+          "label": "Layered Striped Top",
+          "description": "A sleeveless top in bold black and white stripes, layered with a striped panel that hangs open from one shoulder."
         },
         {
           "x": 50,
           "y": 55,
-          "label": "Striped A-Line Midi Skirt",
-          "description": "The striped A-line midi skirt drops below the knee in the exact same crisp poplin as the shirt. It features contrasting panels of horizontal and vertical lines. This material application engages with essentialism by taking a mundane textile and elevating it through meticulous geometric pattern cutting. The stiff fabric holds a slight flare without clinging to the hips or thighs. The piece completes the uniform by subverting the traditional suit into a relaxed graphic ensemble."
+          "label": "Striped Skirt",
+          "description": "A skirt in the same stripes, cut with panels running in different directions, so the stripes shift across the body."
         }
       ]
     },
@@ -143,14 +143,14 @@
         {
           "x": 50,
           "y": 25,
-          "label": "Fluid White Silk Blouse",
-          "description": "The fluid white silk blouse drapes softly over the chest. It features a high rounded neckline and completely lacks sleeves. This material strategy utilizes quiet luxury to elevate a basic t-shirt silhouette into a highly refined runway piece. The delicate fabric catches the light smoothly without heavy structuring. It is tucked sharply into the rigid skirt below. The top asserts a posture of effortless and highly polished everyday elegance."
+          "label": "White Top and Cape Jacket",
+          "description": "A plain white sleeveless top under a white jacket worn over the shoulders like a cape, its sleeves left empty."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Leather A-Line Miniskirt",
-          "description": "The leather A-line miniskirt tightly binds the waist before flaring stiffly away from the thighs. It is constructed from a smooth matte black hide. This structural intervention engages with material elevation by applying an aggressive fetishistic textile to a conservative classic shape. The thick material holds a rigid unyielding volume that contrasts violently with the soft silk blouse above. A minimal unbranded belt cinches the waist. The skirt completes the look by grounding the delicate top in an imposing and structural base."
+          "label": "Black Leather Skirt",
+          "description": "A glossy black leather skirt, belted at a high waist and cut straight to above the knee, the reviews' black leather in a skirt."
         }
       ]
     }
@@ -158,36 +158,34 @@
   "tags": {
     "brand": "Celine",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity | Surveillance & Architectural Shielding",
+    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity",
     "theories": "Feminist Theory | Minimalism & Reduction | Identity and Subjectivity",
     "gender": "Womenswear",
-    "materials": "Unlined Cashmere | Washed Linen | Vegetable-Tanned Leather | Stone-Washed Silk",
+    "materials": "Linen | Treated Leather | Structured Cotton Canvas",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Suspended Drape | Bodily Obfuscation | Modular Componentry",
+    "anatomy": "Suspended Drape | Silhouette and Spatial Volume",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Phoebe Philo presented her debut Spring/Summer 2010 collection for Céline in October 2009 at the Palais de Tokyo in Paris — her first show following a five-year sabbatical from fashion taken after leaving Chloé in 2006. The show was treated as one of the most significant debuts in contemporary fashion history: Philo had left the industry at the height of her critical reputation, and her return to a dormant house previously associated with polished but commercially generic luxury was regarded as both a gamble and a statement. The collection introduced the aesthetic vocabulary — later described as 'quiet luxury' or 'stealth wealth' — that would define not only Céline's commercial transformation but the trajectory of luxury fashion for the following decade. The Luggage Tote, introduced for SS 2010, became one of the most commercially successful accessories of the 2010s.",
-    "strategy": "Philo's structural strategy was predicated on radical subtraction: the removal of every ornamental element that could not be justified by function, proportion, or material quality. Garments were cut with extreme precision but finished in ways that looked deliberately unresolved — raw edges, deliberately fallen hems, unlined jackets that moved with the body rather than directing it. The palette was restricted to tan, ecru, bone, and black, with the occasional intrusion of a muted colour that read as accidental rather than designed. Silhouettes were wide at the shoulder and loose at the hip, refusing the body-revealing cuts that had dominated women's fashion in the preceding decade.",
-    "critique": "Philo's debut at Céline is the founding document of what has been theorised as the 'anti-fashion fashion' of the 2010s: a design proposition in which the refusal of visibility — the deliberate un-shouting of a garment — becomes its primary form of luxury signalling. The Philo woman was positioned as post-decorative: too confident, too educated, too affluent to need her clothing to perform on her behalf. This was a politics of anti-spectacle that was simultaneously a new form of spectacle — conspicuous in its inconspicuousness, ostentatious in its restraint. The collection launched a decade of Céline that would influence virtually every luxury label, produce some of fashion's most fervent consumer loyalty, and generate enormous critical and commercial capital from the performance of not trying."
+    "provenance": "Phoebe Philo showed her first collection for Céline, Spring/Summer 2010, in Paris in October 2009, in what The Gentlewoman described as a disused office space, with Bernard Arnault, head of LVMH, which owns the house, sitting on a bench among the audience. It was her first collection since she stepped down as creative director of Chloé at the start of 2006. LVMH had announced her return in September 2008. She called the collection 'a wardrobe, a practical ABC of clothes', and its tailoring was made by the Caruso factory in Florence. Reviewers described crisp A-line skirts, plain tops, wide high-waisted trousers, neat leather jackets and glossy black leather tops, with a lace-up fastening or a self-coloured belt as almost the only detail, and trench and safari touches throughout. The palette was safari tan, khaki, camel and beige, with black, white and navy, and the models walked in wooden-soled platforms. The National called it fresh, confident and coherent, a worthy debut, while noting that one or two draped pieces in the middle of the show tried a touch too hard.",
+    "strategy": "Philo's stated aim was to simplify and pare down, and the collection works almost entirely through cut and material. Familiar shapes are made in unexpected fabrics: a T-shirt in black or olive leather, a short tunic in linen canvas closed with a leather lace, a sleeveless top under a white cape-like jacket. Decoration is limited to what a garment needs, a belt in the same colour, a lace at the neck, a calfskin edge on a hem. Proportion does the rest. Trousers are wide and high in the waist, skirts are A-line or pleated, tunics stop at mid-thigh, and the shoes are chunky wooden-soled platforms that make the clothes look grounded and practical rather than fragile. Philo told The Gentlewoman the clothes were made to last, 'as an investment', and that she designs 'for right now'. The first advertising campaign, shot by Juergen Teller, followed the same logic, choosing close-ups of the clothes over a celebrity face.",
+    "critique": "Philo's debut made usefulness itself the luxury. In a decade of logos and conspicuous embellishment, she proposed clothes whose value lay in their fabric, their cut and the confidence of the woman wearing them, and much of fashion's next decade followed. The look was later labelled quiet luxury. The idea that the clothes were simply practical deserves some scepticism. A leather T-shirt is not a practical object, and clothes this plain only read as luxury to people who can recognise the cost of the leather, the weight of the canvas and the quality of the cut. The restraint was itself a signal, legible to the right audience and invisible to everyone else. Still, the collection's real achievement is the point of view it fixed: a woman dressing women for their own lives rather than for display. The weaker moments, the asymmetric draped dresses The National thought tried too hard, are the ones where the clothes start to perform instead."
   },
   "sources": [
     {
+      "author": "Penny Martin",
       "title": "Phoebe Philo",
-      "publication": "The Gentlewoman",
+      "publication": "The Gentlewoman, issue 1",
+      "date": "2010",
       "url": "https://thegentlewoman.co.uk/library/phoebe-philo",
       "type": "interview"
     },
     {
-      "title": "Paris Fashion: Celine collection by Phoebe Philo",
-      "publication": "Gulf News",
-      "url": "https://gulfnews.com/amp/story/lifestyle%2Ffashion%2Fparis-fashion-celine-collection-by-phoebe-philo-1.593811",
-      "type": "review"
-    },
-    {
-      "title": "Clean and Lean at Celine",
-      "publication": "FashionNetwork",
-      "url": "https://uk.fashionnetwork.com/news/Clean-and-lean-at-Celine,505044.html",
+      "author": "Gemma Champ",
+      "title": "Wearable is where it's at",
+      "publication": "The National",
+      "date": "2009-10-07",
+      "url": "https://www.thenationalnews.com/lifestyle/wearable-is-where-it-s-at-1.537080",
       "type": "review"
     }
   ],
