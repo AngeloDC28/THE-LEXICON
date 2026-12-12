@@ -3,7 +3,7 @@
   "id": "simons-aw01",
   "title": "Raf Simons AW 2001",
   "subtitle": "Riot, Riot, Riot!",
-  "summary_plain": "Raf Simons's models marched in hoods and huge layered jackets covered in graphics, to loud techno music. It became the blueprint for the big, graphic streetwear that luxury brands still sell today.",
+  "summary_plain": "After a year away, Raf Simons sent boys out in huge layered coats, hoods and camouflage bombers covered in patches about the missing Manic Street Preachers guitarist Richey Edwards. Its big, graphic layering shaped the luxury streetwear that followed.",
   "year": 2001,
   "season": "AW",
   "published": "2026-05-18",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Fostex MA-1 Bomber",
-          "description": "The oversized Fostex MA-1 bomber swallows the upper body in a massive dark nylon shell. It drops below the hips to obscure the natural waistline completely. This structural choice engages with theories of monolithic massing by transforming standard-issue military surplus into an imposing architectural volume. The jacket is heavily padded to create a rigid defensive barrier against the cold. The zipper runs vertically down the center axis but remains unfastened. The outerwear asserts a utilitarian aesthetic that rejects the slim tailoring previously associated with the designer."
+          "label": "Patched Black Jacket",
+          "description": "A big black padded jacket with patches and badges, belted low over the layers beneath."
         },
         {
           "x": 50,
           "y": 25,
-          "label": "Graphic Wrapped Balaclava",
-          "description": "The graphic wrapped balaclava obscures the lower face and neck tightly behind a pale grey jersey scarf. It leaves only the eyes visible beneath the dark hood. This accessory utilizes architectural shielding to enforce a sense of militant anonymity and isolation. The soft fabric contrasts with the heavy nylon of the bomber jacket. A subtle dark graphic is visible across the bridge of the nose. The styling detail completes the controversial terrorist-chic aesthetic by masking the model's identity entirely."
+          "label": "Scarf over the Face",
+          "description": "A grey scarf wound up over the mouth and nose under a pulled-up hood, hiding the face."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Layered Wool Midi Skirt",
-          "description": "The layered wool midi skirt drops below the heavy bomber jacket in a stiff pale beige textile. It bifurcates over dark pinstripe trousers. This sartorial choice applies gender deconstruction by introducing a traditionally feminine silhouette into an aggressively masculine military ensemble. The thick fabric is cleanly tailored with a sharp front slit to allow kinetic mobility. The hem falls bluntly to the knee. The garment asserts a hybridized and deeply subversive approach to winter layering."
+          "label": "Wool Apron Layer",
+          "description": "A beige wool panel hangs like a skirt over grey trousers, one more layer in the pile."
         }
       ]
     },
@@ -37,14 +37,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Patch-Embellished Camouflage Bomber",
-          "description": "The patch-embellished camouflage bomber constructs a massive upper carapace using a cheap Fostex military jacket. It is heavily modified with raw printed fabric patches tacked onto the chest and sleeves. This material application engages with postmodern DIY collage by treating the military garment as a blank canvas for subcultural signifiers. The patches feature obscure band flyers and distressed graphics relating to youth alienation. The camouflage pattern blends the model into the dystopian warehouse setting. The jacket asserts the definitive blueprint for modern high-end streetwear."
+          "label": "Patched Camouflage Bomber",
+          "description": "A quilted camouflage bomber in grey and white, plastered with printed patches of news ephemera, the collection's most famous piece."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Black Hoodie Underlayer",
-          "description": "The black hoodie underlayer pulls tightly over the head beneath the heavy bomber jacket. It frames the face securely within a dark void. This layering strategy utilizes Eastern European street style influences where garments are simply stacked for warmth. The soft cotton jersey provides a quiet base beneath the noisy graphic exterior. The hood adds an extra layer of protective anonymity. The piece completes the silhouette by reinforcing the sullen isolated energy of the youth subculture theme."
+          "label": "Black Hood",
+          "description": "A black hood pulled up over the head, half hiding the face."
         }
       ]
     },
@@ -54,14 +54,14 @@
         {
           "x": 50,
           "y": 55,
-          "label": "Monolithic Nylon Trench Coat",
-          "description": "The monolithic nylon trench coat drops heavily from the shoulders to the mid-calf in a slick dark textile. It hangs open to reveal the bright layers beneath. This outerwear utilizes monolithic massing to create a long unbroken column of dark fabric that swallows the natural human silhouette. The wide lapels and double-breasted button format mimic formal menswear. The synthetic material introduces a slightly cheap industrial sheen. The coat asserts a protective utilitarian barrier against the damp environment."
+          "label": "Long Black Coat",
+          "description": "A long, loose black coat, the 'classic trench' cut far larger than Simons's earlier tailoring."
         },
         {
           "x": 55,
           "y": 35,
-          "label": "Striped Funnel-Neck Knit",
-          "description": "The striped funnel-neck knit hugs the torso tightly beneath the massive trench coat. It features aggressive horizontal bands of red and black. This material choice engages with subcultural systems by referencing the grunge aesthetics of 1990s alternative rock such as Kurt Cobain's iconic sweaters. The high collar pulls up tightly over the throat to obscure the neck. The bright red stripes provide a jarring visual contrast to the muted outerwear. The garment completes the look by injecting a flash of rebellious youth culture into the somber layering."
+          "label": "Striped Knit Collar",
+          "description": "A red and black striped knit worn high around the neck."
         }
       ]
     },
@@ -71,14 +71,14 @@
         {
           "x": 50,
           "y": 50,
-          "label": "Oversized Synthetic Parka",
-          "description": "The oversized synthetic parka engulfs the upper body in a massive dark blue shell. It features a heavy protective collar standing rigidly against the neck. This structural intervention utilizes architectural shielding to isolate the wearer within a thick insulated volume. The dark fabric falls past the knees to cover the layered leather skirt beneath. The sleeves are pushed up roughly to expose the hands. The outerwear asserts a nomadic and highly practical aesthetic inspired by Eastern European flea markets."
+          "label": "Oversized Padded Coat",
+          "description": "A dark padded coat reaching past the knee, with a huge stand-up collar framing the face."
         },
         {
           "x": 50,
           "y": 35,
-          "label": "Layered White Turtleneck",
-          "description": "The layered white turtleneck provides a stark bright focal point beneath the dark collar of the parka. It isolates the head within a crisp white frame. This simple styling choice applies sequential layering to emphasize the model's pale features against the harsh industrial lighting. The soft cotton fabric fits snugly against the throat. A dark crewneck is layered directly over it. The detail completes the Russian-doll stacking effect essential to the collection's survivalist theme."
+          "label": "Layer upon Layer",
+          "description": "A further long, shiny layer shows beneath the coat, piled over wide trousers."
         }
       ]
     },
@@ -88,14 +88,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Graphic Hoodie",
-          "description": "The oversized graphic hoodie completely consumes the upper torso and drops heavily below the crotch. It features extremely long sleeves that entirely swallow the model's hands. This material strategy engages with monolithic massing by transforming a basic casual garment into a dominating spatial volume. The dark fabric is punctuated by a stark white circular graphic featuring gothic typography referencing Antwerp. The hood rests thickly against the nape of the neck. The garment asserts a deeply isolated and slouched posture indicative of teenage angst."
+          "label": "Antwerp Hoodie",
+          "description": "A black hoodie printed with a winged emblem and 'Antwerp Belgium', the designer's home city."
         },
         {
           "x": 45,
           "y": 75,
-          "label": "Slim Tapered Trousers",
-          "description": "The slim tapered trousers drop in a fluid black fabric with a faint waxed sheen. They taper cleanly and break just above polished black derby shoes. This structural choice preserves a vestige of the designer's abandoned narrow tailoring beneath the aggressively bulked-out hoodie above, letting the leg read as a sharp counterpoint to the oversized graphic volume. The dark fabric holds a subtle vertical crease. It lacks any pocket detailing or hardware to distract from its lean line. The trousers complete the look by grounding the hauntological pull between the designer's former slim silhouette and his new hyper-oversized language."
+          "label": "Slim Dark Trousers",
+          "description": "Slim dark trousers, a reminder of the narrow silhouette Simons was leaving behind."
         }
       ]
     },
@@ -105,14 +105,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Fitted Plaid Button-Down",
-          "description": "The fitted plaid button-down hugs the torso tightly with a classic dark grid pattern. It is tucked sharply into the matching trousers to emphasize a rare moment of slim tailoring within the collection. This material application engages with subcultural systems by subverting a traditional working-class flannel into a sleek high-fashion top. The dark blue and green squares absorb the runway lighting. The sleeves end cleanly at the wrist. The garment asserts a disciplined base layer that contrasts with the oversized outerwear seen elsewhere in the show."
+          "label": "Fitted Check Shirt",
+          "description": "A close-fitting navy check shirt buttoned up, one of the few slim looks in the show."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Popped Contrast Collar",
-          "description": "The popped contrast collar stands rigidly against the neck in a bright white fabric. It is worn aggressively flipped up to shield the throat. This styling detail utilizes architectural shielding on a micro-scale to provide a slight defensive barrier around the face. The stark white fabric contrasts sharply with the dark plaid pattern below. It frames the model's gaunt features perfectly. The element completes the look by injecting a sense of tense uptight formality into the casual flannel."
+          "label": "Pale Collar",
+          "description": "A pale shirt collar shows at the neck above the check."
         }
       ]
     },
@@ -122,14 +122,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Sleeveless Hooded Waistcoat",
-          "description": "The sleeveless hooded waistcoat hangs open over the striped sweater in a muted olive-green textile. It introduces an extra layer of unstructured insulation without restricting the arms. This structural choice engages with the DIY-collage aesthetic by randomly stacking disjointed garments to create new protective volumes. The stiff fabric droops heavily over the shoulders. The oversized hood acts as a massive framing device for the head. The piece asserts a scavenged survivalist quality."
+          "label": "Hooded Olive Coat",
+          "description": "An olive hooded coat with the hood pulled up, worn over a long black coat."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Elongated Striped Turtleneck",
-          "description": "The elongated striped turtleneck drops well below the waistline in alternating bands of pale brown and dark brown. It functions as a long tubular tunic rather than a standard sweater. This material strategy utilizes sequential layering to elongate the torso unnaturally beneath the cropped waistcoat. The soft knit fabric clings to the ribs before falling straight down. The sleeves are pushed up past the wrists. The garment completes the silhouette by injecting a subtle grunge motif into the heavy military layering."
+          "label": "Striped Knit",
+          "description": "A brown and cream striped knit, its neck pulled up to the chin under the hood."
         }
       ]
     },
@@ -139,14 +139,14 @@
         {
           "x": 45,
           "y": 40,
-          "label": "Oversized Camouflage Parka",
-          "description": "The oversized camouflage parka swallows the upper body in a massive patterned shell. It features a thick dark collar standing rigidly against the neck. This outerwear choice engages directly with subcultural appropriation by elevating cheap military surplus into an imposing runway centerpiece. The green and brown print effectively camouflages the body against the industrial scaffolding of the warehouse setting. The heavy fabric is unfastened to reveal the black layers beneath. The jacket asserts the definitive silhouette of high-end youth streetwear."
+          "label": "Green Camouflage Bomber",
+          "description": "A green camouflage bomber with a patch on the sleeve, worn over a long black coat."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Layered Nylon Tunic Skirt",
-          "description": "The layered nylon tunic skirt drops from beneath the camo parka to the mid-calf in a slick black synthetic textile. It bifurcates slightly to reveal the trousers beneath. This structural intervention utilizes gender deconstruction by introducing a dress-like volume into a harsh masculine uniform. The shiny fabric catches the runway lights sharply. It adds a liquid kinetic movement to the otherwise rigid ensemble. The garment completes the Riot aesthetic by stacking multiple disjointed layers into a cohesive protective shell."
+          "label": "Long Black Coat Underneath",
+          "description": "A long black coat hangs below the bomber to the calves, two outer layers worn at once."
         }
       ]
     }
@@ -154,37 +154,43 @@
   "tags": {
     "brand": "Raf Simons",
     "era": "2000 to 2009; The Global Conglomerate Era",
-    "politics": "Activism & Crisis Response | Queer Theory & Subcultural Systems | Globalisation & Cultural Hybridity",
-    "theories": "Subcultural Resistance Theory | Hauntology (Fisher) | Camp and Kitsch Subversion | Institutional Critique",
+    "politics": "Queer Theory & Subcultural Systems | Activism & Crisis Response",
+    "theories": "Subcultural Resistance Theory | Hauntology (Fisher)",
     "gender": "Menswear",
-    "materials": "High-Performance Textiles | Petroleum-Based Polymers | Animal Protein Fibres | Plant-Based Cellulose",
+    "materials": "Nylon and Technical Fabrics | Wool | Jersey",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Monolithic Massing | Scaffolding and Internal Frameworks | Architectural Shielding and Armour",
-    "format": "Theatrical Stage Performance"
+    "anatomy": "Monolithic Massing | Architectural Shielding and Armour",
+    "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Raf Simons's monumental Autumn/Winter 2001 menswear collection, officially titled 'Riot! Riot! Riot!', marked a highly anticipated return after Simons took a one-year sabbatical from the fashion industry to teach at a design school in Vienna and consult on an art collection. The presentation was staged in a damp, eerie warehouse filled with scaffolding, fog, and flashing lights, accompanied by a harsh industrial techno and electro soundtrack.",
-    "strategy": "Prior to this collection, Simons was celebrated for inventing the emphatically narrow tailored menswear silhouette that defined late-1990s fashion. With Riot! Riot! Riot! he completely abandoned these gangly slim shapes in favor of aggressive hyper-oversized bulky volumes. The structural strategy was heavily inspired by the everyday dress code of Eastern European youth — Simons noted observing young people from Ukraine and Romania at Viennese flea markets who would simply lay layer by layer to create their own volumes against the cold. Models were wrapped in distressed sweatshirts, thick cable knits, long black coats, and sleeveless hoodies. The collection's most iconic structural intervention involved taking standard-issue inexpensive Fostex MA-1 camouflage bomber jackets and elevating them via DIY customization — Simons tacked on patches featuring Joy Division and Sonic Youth concert flyers, Christiane F. movie posters, Bauhaus artwork, and news clippings detailing the disappearance of Manic Street Preachers guitarist Richey Edwards. He utilized heavy layering and balaclavas to obscure the models' faces, creating an environment of unfamiliarity, mystery, and physical shielding.",
-    "critique": "This collection is historically credited as the definitive moment that shaped the relationship between youth streetwear and high-end luxury fashion. By introducing a baggier menacing look plastered with postmodern graphic mishmash, Simons laid the exact blueprint for the heavy graphics and oversized layering used decades later by designers like Virgil Abloh at Off-White and Demna Gvasalia at Vetements and Balenciaga. At the time of release the collection's aggressively dark dystopian aesthetic was highly controversial — because models marched down the runway completely hooded and wrapped in bulky garments, the press dubbed the look 'fashionable terrorists' or 'terrorist chic', a moniker that took on a heavier criticized resonance when the September 11 attacks occurred just months later. The collection served as a profound psychological reflection of teenage rebellion, angst, and isolation — by heavily referencing tragic isolated musicians like Ian Curtis and Richey Edwards, Simons connected his garments directly to the raw emotional reality of youth subcultures feeling detached from mainstream society. The patched camo bomber has transcended its status as mere clothing to become a cornerstone cultural artifact, worn by Kanye West, Rihanna, and Drake, with the Riot jacket now fetching upwards of $47,000 USD on the secondary market — single-handedly helping transform the niche hobby of collecting vintage fashion into a lucrative high-stakes archive business model."
+    "provenance": "Raf Simons's Autumn/Winter 2001-02 menswear collection, 'Riot, Riot, Riot!', came after a year's sabbatical from the fashion scene. Like many of his shows it was staged in an industrial warehouse clad in scaffolding. Its reference point was the unresolved disappearance of Richey Edwards, the Manic Street Preachers guitarist. Simons used the band's patches and set lists, the notorious image of Edwards with '4 REAL' cut into his arm, and printed news ephemera, plastering them as patches onto quilted camouflage bomber jackets. One bomber carried on its back the line 'Have you seen Richey?', from a South Wales Police appeal. Alongside the bombers came patched hooded sweatshirts and wool jumpers, distressed hoodies, classic trench coats and wide-legged trousers, layered into huge silhouettes. Some looks were finished with a cigarette.",
+    "strategy": "The collection broke with the slim, narrow tailoring that Simons had become known for. Instead of fitting the body, the clothes pile up around it: a bomber over a long coat, a hooded coat over another coat, a knitted scarf wound up to the eyes, hoods pulled over heads. The proportions are those of teenagers wearing everything they own at once, and the effect is protective and anonymous, the face half hidden, the body lost under layers. The graphic work is the other half. Patches, prints and slogans are applied the way fans customise their own jackets, turning military surplus into a bedroom wall of obsessions, and the subject chosen, a young musician who disappeared, gives the look its undercurrent of loss rather than simple rebellion. A few slim pieces, a fitted check shirt, a narrow hoodie, remind the viewer of where Simons had come from.",
+    "critique": "Riot, Riot, Riot! is one of the collections that brought the codes of youth subculture fully into luxury menswear. Its patched bombers and oversized layering paved the way for designers including Demna Gvasalia, and pieces were later worn often by Kanye West. What separates it from the streetwear that followed is its seriousness. The references are not logos but a fan's grief and devotion, and the silhouette speaks of shelter and isolation as much as of style. The show also marks a turn in Simons's own work, from the slim tailoring of his first collections to the heavier, darker sense of youth that would shape his next seasons. It showed that a menswear collection could be built from the emotional world of a teenager and still be read as high fashion."
   },
   "sources": [
     {
-      "title": "Raf Simons Retrospective: 1995–2015",
-      "publication": "032c",
-      "url": "https://magazine.032c.com/magazine/raf-simons-retrospective-1995-2015",
-      "type": "article"
-    },
-    {
+      "author": "Brooke McCord",
       "title": "Tracing Raf Simons' Love for Teenage Riot and Rock and Roll",
       "publication": "Dazed",
+      "date": "2016-01-27",
       "url": "https://www.dazeddigital.com/fashion/article/29467/1/tracing-raf-simons-love-for-teenage-riot-and-rock-and-roll",
       "type": "article"
     },
     {
+      "author": "Jessica Heron-Langton and Emma Elizabeth Davidson",
       "title": "Watch Previously Unseen Footage of Raf Simons AW01 \"Riot Riot Riot\"",
       "publication": "Dazed",
+      "date": "2020-04-17",
       "url": "https://www.dazeddigital.com/fashion/article/48799/1/watch-previously-unseen-iconic-raf-simons-show-youtube-aw01-riot-riot-riot",
       "type": "video"
+    },
+    {
+      "author": "Pierre Alexandre de Looz",
+      "title": "Raf Simons Retrospective: 1995–2015",
+      "publication": "032c",
+      "date": "2019-03-19",
+      "url": "https://www.032c.com/blogs/fashion/raf-simons-retrospective-1995-2015",
+      "type": "article"
     }
   ],
   "photo_credit": "Courtesy of Raf Simons",
@@ -193,10 +199,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2001-menswear/raf-simons"
   },
   "vibes": [
-    "rave culture",
-    "teen rebellion",
-    "hauntology fashion",
-    "subculture elevated",
-    "nineties nostalgia"
+    "teenage riot",
+    "have you seen Richey?",
+    "patched camouflage",
+    "hoods and layers",
+    "scaffolding and warehouses"
   ]
 }
