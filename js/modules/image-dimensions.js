@@ -4941,14 +4941,6 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1489
   },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.04.webp": {
-    "w": 980,
-    "h": 653
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.05.webp": {
-    "w": 640,
-    "h": 641
-  },
   "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.06.webp": {
     "w": 1000,
     "h": 1500
