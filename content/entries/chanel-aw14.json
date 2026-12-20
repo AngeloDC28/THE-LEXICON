@@ -2,11 +2,11 @@
   "$schema": "../entry.schema.json",
   "id": "chanel-aw14",
   "title": "Chanel AW 2014",
-  "subtitle": "Chanel No. 5 Féminisme",
+  "subtitle": "Chanel Shopping Center",
   "year": 2014,
   "season": "AW",
   "published": "2026-05-21",
-  "summary_plain": "Karl Lagerfeld turned a Paris exhibition hall into a giant supermarket filled with Chanel-branded groceries. It was a joke about shopping and about how luxury brands sell their name on everything.",
+  "summary_plain": "Karl Lagerfeld turned the Grand Palais into a supermarket stocked with more than 100,000 Chanel-branded groceries. Models in tweed, knits and trainers pushed trolleys down the aisles, and guests raided the shelves at the end. 'The supermarket is the pop art of today,' he said.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-01.jpg",
@@ -14,14 +14,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Metallic Sequined Waist Corset",
-          "description": "The metallic sequined waist corset cinches the midriff tightly over the textured tweed bodice. It isolates the upper and lower volumes into distinct geometric blocks. This material intervention engages with postmodern pastiche by applying aggressive disco-era embellishments to conservative bourgeois tailoring. The reflective silver scales catch the harsh supermarket lighting brightly against the dark grey bouclé. The wide belt forces a rigid hourglass silhouette. The accessory asserts a hyper-capitalist opulence that refuses subtle elegance."
+          "label": "Pink Knit Top and Chain Belt",
+          "description": "A cropped pink knit with a roll neck, worn with a chain belt at the waist."
         },
         {
           "x": 75,
           "y": 75,
-          "label": "Quilted Leather Shopping Trolley",
-          "description": "The quilted leather shopping trolley functions as a literal piece of mobile luggage dragged alongside the model. It completely replaces the traditional luxury handbag. This object utilizes the semiotic sabotage of mass commodities by transforming a banal grocery cart into an elite status symbol. The black padded exterior mimics the brand's classic flap bags with signature diamond stitching. It rolls on small functional wheels with an extended telescopic handle. The accessory completes the look by equating high-fashion consumption with everyday supermarket errands."
+          "label": "Shredded Pink Leggings",
+          "description": "Pink leggings shredded with holes and worn with trainers under a long tweed coat."
         }
       ]
     },
@@ -31,14 +31,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Vacuum-Packed Metallic Leather Coat",
-          "description": "The vacuum-packed metallic leather coat drops to the ankles in a stiff highly reflective bronze hide. It structures the body within a rigid protective shell. This outerwear choice applies the concept of hyper-capitalist pop art by rendering a classic trench silhouette in a material resembling cheap candy wrappers. The shiny surface folds sharply without soft drape. The short sleeves and open front reveal the chaotic textures beneath. The garment asserts a highly commodified armor designed to outshine its commercial environment."
+          "label": "Cream Tweed Coat",
+          "description": "A cream tweed coat with a cropped jacket layered over the shoulders."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Multi-Color Sequined Midi Dress",
-          "description": "The multi-color sequined midi dress envelopes the torso and thighs in a dense mosaic of reflective pastel embellishments. It introduces intense visual noise beneath the metallic coat. This material strategy engages with logo fetishism and visual overload by mimicking the hyper-saturated packaging of supermarket junk food. The tight arrangement of pinks and greens and blues reflects light aggressively. A delicate black lace trim borders the hemline. The piece completes the ensemble by forcing an overwhelming and slightly dizzying textural clash."
+          "label": "Plaid Trousers and Trainers",
+          "description": "Pastel plaid trousers and bright pink trainers below the coat."
         }
       ]
     },
@@ -48,14 +48,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "3D Woven Ruffled Tunic",
-          "description": "The 3D woven ruffled tunic envelopes the upper body in a chaotic explosion of multi-colored textured loops. It creates a massive disorganized volume over the chest and shoulders. This structural logic utilizes sartorial collage by shredding and reweaving traditional textiles into a hyper-tactile synthetic mass. The dense fabric features erratic strands of pink and blue and yellow jutting outwards. The short sleeves fan widely away from the arms. The garment refuses traditional flat tailoring to assert a bizarre and organic-looking growth."
+          "label": "Orange Knit Jogging Suit",
+          "description": "An orange knitted jogging suit, one of the sporty looks of the show, worn with layers of pearls."
         },
         {
           "x": 50,
           "y": 75,
-          "label": "Quilted Leather Knee-High Boots",
-          "description": "The quilted leather knee-high boots encase the legs entirely in a thick black hide. They feature a prominent diamond-stitched pattern over the kneecaps. This footwear application applies the simulacrum by translating the house's iconic handbag texture directly onto utilitarian footwear. The dark material rises smoothly over the calves before ending in a rounded protective cap. A subtle front lacing system runs down the shin. The accessory completes the silhouette by grounding the chaotic upper volume in severe recognizable luxury hardware."
+          "label": "Printed Tote and Trainers",
+          "description": "A printed tote bag and trainers in orange and red."
         }
       ]
     },
@@ -65,14 +65,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Tufted Floral Textile Dress",
-          "description": "The tufted floral textile dress wraps the body in a dense accumulation of bright red and orange fabric shreds. It entirely obscures the natural silhouette beneath a heavy artificial texture. This material extreme engages with postmodern pastiche by mimicking the appearance of raw ground meat or cheap synthetic carnations found in a grocery aisle. The vibrant coloring creates a stark visual block against the pale floor. The off-the-shoulder neckline exposes the collarbone sharply. The garment asserts an absurd and highly tactile interpretation of consumer packaging."
+          "label": "Black and White Tweed Coat",
+          "description": "A long coat in a bold black and white tweed, trimmed at the edges."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "Patterned Lace-Up Knee Boots",
-          "description": "The patterned lace-up knee boots rise tightly over the calves in a chaotic multi-colored geometric print. They provide a rigid athletic foundation for the heavy dress. This footwear choice utilizes athleisure integration by blending the structure of a boxing boot with hyper-detailed pop-art graphics. The bright neon laces crisscross tightly over the shin. The dark printed textile contrasts violently with the bright orange dress above. The boots complete the look by enforcing an aesthetic of maximalist sensory overload."
+          "label": "Knit Trousers and Trainers",
+          "description": "Grey knit trousers and trainers worn under the coat."
         }
       ]
     },
@@ -82,14 +82,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Fringed Pink Feathered Tunic",
-          "description": "The fringed pink feathered tunic drops heavily over the torso in a dense arrangement of pale pink and white fabric strips. It builds a soft but overwhelming kinetic volume. This material strategy engages with hyper-capitalist pop art by resembling the fluffy synthetic texture of cheap cleaning dusters or novelty toys. The soft fringes flutter dynamically with the model's stride. The short puffed sleeves dwarf the arms completely. The outerwear asserts a playful yet deeply artificial vision of elevated banality."
+          "label": "Grey Tweed Coat",
+          "description": "A grey tweed coat with a short white bouclé jacket layered on top."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Pink Chainmail Mesh Underlayer",
-          "description": "The pink chainmail mesh underlayer clings tightly to the chest beneath the feathered tunic. It provides a severe geometric grid against the soft outer volume. This structural intervention utilizes the semiotic sabotage of mass commodities by placing an aggressive industrial texture within a hyper-feminine pink palette. The thick netting reveals the bare skin underneath. The rigid grid contrasts sharply with the chaotic fringes. The piece completes the silhouette by injecting a subtle edge of hardware into the pastel ensemble."
+          "label": "Chain-Trimmed Wire Basket",
+          "description": "A wire shopping basket trimmed with leather and chain, like the handle of a classic Chanel bag."
         }
       ]
     },
@@ -99,14 +99,14 @@
         {
           "x": 50,
           "y": 50,
-          "label": "Distressed Pink Athleisure Knitwear",
-          "description": "The distressed pink athleisure knitwear binds the torso and legs in a bright matching set heavily punctured by irregular torn holes. It features a cropped top that completely exposes the midriff. This sartorial choice applies the concept of elevated banality by taking comfortable gym clothing and subjecting it to deliberate high-fashion decay. The vibrant pink fabric clings tightly to the musculature. The raw cutouts reveal flashes of bare skin across the abdomen and thighs. The garment asserts a relaxed but slightly ruined posture that mocks pristine luxury."
+          "label": "Yellow Check Tweed Suit",
+          "description": "A pale yellow check tweed jacket and skirt, cinched with a wide panel at the waist."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Elongated Bouclé Tweed Topcoat",
-          "description": "The elongated bouclé tweed topcoat drapes open over the distressed athletic wear in a heavy multicolored plaid textile. It drops cleanly to the ankles. This structural logic utilizes sartorial collage by forcing a highly conservative and traditional outerwear piece to frame an aggressive streetwear base. The thick wool holds a rigid oversized shape. The classic metallic buttons line the open front panels. The coat completes the ensemble by asserting the house's heritage against the chaotic modern styling beneath."
+          "label": "White Lace-Up Boots",
+          "description": "Tall white lace-up boots with pearls at the neck."
         }
       ]
     },
@@ -116,14 +116,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Pastel Bouclé Tweed Coat",
-          "description": "The pastel bouclé tweed coat structures the upper body in a classic textured white and pink wool. It features an exaggerated cropped overlay that drastically broadens the shoulders. This tailoring approach engages with postmodern pastiche by warping the house's signature demure suit jacket into an imposing architectural carapace. The stiff fabric is tightly zipped across the waist to emphasize the flared hem. The sleeves fall bluntly to the mid-forearm. The garment asserts a highly disciplined and formal volume amidst the supermarket setting."
+          "label": "Purple Bobble Knit Dress",
+          "description": "A purple knit dress with raised bobbles, one of the Lurex-shot bouclé knits."
         },
         {
           "x": 70,
           "y": 60,
-          "label": "Chainmail Supermarket Basket Accessory",
-          "description": "The chainmail supermarket basket accessory dangles from the left hand in a literal replication of a grocery shopping basket. It is constructed entirely from the brand's iconic leather-woven chains. This object utilizes the semiotic sabotage of mass commodities by rendering a banal utilitarian tool in elite luxury hardware. The heavy metallic structure houses a smaller quilted silver handbag inside. The thick chain handles grip the model's leather glove. The accessory completes the look by perfectly synthesizing everyday consumer errands with extreme wealth."
+          "label": "Sparkly Leggings and Trainers",
+          "description": "Glittering purple leggings and trainers."
         }
       ]
     },
@@ -133,14 +133,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Ribbed Knit Waist Corset",
-          "description": "The ribbed knit waist corset tightly binds the midsection in a pale yellow textured band. It features multiple vertical zippers that physically structure the torso. This sartorial restriction engages with athleisure integration by utilizing a stretchy athletic-style material to mimic historical shapewear. The thick fabric cinches the soft white top above it. The rigid zipper tracks create harsh vertical lines across the stomach. The garment asserts a hybridized athletic formality that controls the overall silhouette."
+          "label": "Embellished Sheer Dress",
+          "description": "A sheer grey dress scattered with coloured shapes, with a printed scarf at the neck."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "White Lace-Up Knee Boots",
-          "description": "The white lace-up knee boots rise tightly over the calves in a clean bright textile. They provide a sharp athletic foundation for the pastel ensemble. This footwear choice applies the concept of elevated banality by transforming a sporting boot into a sleek runway focal point. The bright white material matches the skirt exactly. The intricate lacing snakes entirely up the shin. The boots complete the look by grounding the delicate tweed and knitwear in aggressive sportswear."
+          "label": "Lace-Up Boots and Long Gloves",
+          "description": "Black lace-up boots and long black gloves."
         }
       ]
     },
@@ -150,14 +150,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Textured Purple Knit Co-ord",
-          "description": "The textured purple knit co-ord drapes over the torso and hips in a dark metallic yarn. It is entirely covered in small raised bobbles that create a dense 3D surface. This material strategy engages with hyper-capitalist pop art by mimicking the synthetic uniformity of mass-produced domestic textiles or bathmats. The heavy sweater features an exaggerated cowl neck. The matching skirt flares slightly above the knee. The garment asserts a deeply tactile and slightly absurd approach to luxury loungewear."
+          "label": "Printed Coat Dress",
+          "description": "A coat dress in a print of coloured circles and shapes, split at the front."
         },
         {
           "x": 50,
           "y": 75,
-          "label": "Lurex Metallic Knit Leggings",
-          "description": "The lurex metallic knit leggings tightly encase the legs in a highly reflective dark purple textile. They provide a sleek gleaming base beneath the heavy bobbled skirt. This structural intervention utilizes logo fetishism and flash by introducing a disco-era sheen to an otherwise muted silhouette. The shiny fabric wrinkles slightly over the knees and ankles. It catches the clinical runway lighting constantly. The piece completes the ensemble by forcing an aggressive synthetic texture onto the lower body."
+          "label": "Grey Lace-Up Boots",
+          "description": "Pale grey lace-up boots under the printed dress."
         }
       ]
     },
@@ -167,14 +167,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Geometric Pop-Art Silk Dress",
-          "description": "The geometric pop-art silk dress falls loosely over the body in a sheer grey fabric heavily printed with bright primary-colored shapes. It features short sleeves and an asymmetrical pleated hem. This graphic application engages with the critique of luxury consumption by mimicking the chaotic overlapping branding found in a busy grocery aisle. The translucent textile reveals the dark undergarments beneath. Tiny embellished bees and logos are scattered across the print. The garment asserts a frantic visual overload that rejects classical subtlety."
+          "label": "Pink Tweed Skirt Suit",
+          "description": "A pink tweed skirt suit with a matching hat, pearls and white gloves."
         },
         {
           "x": 50,
           "y": 85,
-          "label": "Black Lace-Up Knee Boots",
-          "description": "The black lace-up knee boots wrap the lower legs in a dark matte leather. They feature aggressive silver hardware and white laces. This footwear choice applies athleisure integration to anchor the floaty silk dress with heavy utilitarian styling. The tight fit emphasizes the calves. The stark black tone absorbs the light entirely against the bright floor. The accessory completes the look by asserting a tough defensive posture beneath the delicate printed fabric."
+          "label": "Chanel Shopping Bags",
+          "description": "White Chanel shopping bags carried down the aisle."
         }
       ]
     },
@@ -184,14 +184,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Geometric Pop-Art Silk Topcoat",
-          "description": "The geometric pop-art silk topcoat structures the body in a long flowing layer of bright chaotic graphic prints. It mirrors the exact busy motif of the garments layered underneath. This structural logic utilizes sartorial collage by piling identical loud patterns on top of one another to create visual fatigue. The lightweight fabric billows softly with the model's stride. The wide lapels reveal the matching corseted midriff inside. The outerwear asserts a totalizing commitment to hyper-capitalist pop art aesthetics."
+          "label": "Braid-Trimmed Leather Dress",
+          "description": "A black leather dress with full sleeves, trimmed in rows of coloured braid."
         },
         {
           "x": 30,
           "y": 65,
-          "label": "Geometric Printed Classic Flap",
-          "description": "The geometric printed classic flap bag swings from the right hand. It wraps the house's most iconic accessory in the same loud primary-colored graphics as the coat. This object applies the simulacrum by treating a revered luxury item as merely another piece of mass-market packaging. The signature chain strap is pushed aside. The bright red and blue circles camouflage the quilted leather entirely. The accessory completes the silhouette by ensuring the graphic noise extends to every possible surface."
+          "label": "Lace-Up Boots and Quilted Bag",
+          "description": "Black lace-up boots and a quilted Chanel bag on a chain."
         }
       ]
     },
@@ -201,14 +201,14 @@
         {
           "x": 25,
           "y": 45,
-          "label": "Classic Pink Bouclé Suit",
-          "description": "The classic pink bouclé suit rigidly frames the female figure in a highly traditional textured wool jacket and matching knee-length skirt. It provides a stark conservative anchor within the chaotic show. This tailoring choice engages with postmodern pastiche by deploying the ultimate symbol of elite bourgeois fashion into a mundane supermarket setting. The stiff pink and white fabric features perfectly aligned patch pockets and silver buttons. The silhouette remains completely un-deconstructed. The garment asserts a stubborn historical purity amidst the surrounding commercial irony."
+          "label": "Tweed Top and Metallic Waist",
+          "description": "A grey tweed top with a wide metallic band at the waist, over white shorts."
         },
         {
           "x": 75,
           "y": 65,
-          "label": "Branded Paper Shopping Bags",
-          "description": "The branded paper shopping bags are carried heavily by the male model. They are simple stark white retail bags emblazoned with the house logo. This prop intervention utilizes the semiotic sabotage of mass commodities by elevating the literal packaging of consumerism to runway status. The crisp white paper wrinkles naturally under the weight of the invisible purchases. The black typography stands out sharply. The detail completes the staging by explicitly highlighting the transactional nature of high fashion."
+          "label": "Quilted Trolley Bag",
+          "description": "A black quilted bag on wheels, pulled like a shopping trolley."
         }
       ]
     },
@@ -218,14 +218,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Vacuum-Packed Leather Dress",
-          "description": "The vacuum-packed leather dress encases the torso and hips in a highly reflective slick black hide. It features soft voluminous sleeves and a gathered skirt. This material extreme applies the concept of hyper-capitalist pop art by rendering a fluid silhouette in a material that resembles wet garbage bags or shrink-wrap. The glossy surface catches extreme white highlights from the runway lamps. The waist is cinched violently. The garment asserts a slightly fetishistic and highly artificial protective shell."
+          "label": "Gold Metallic Coat",
+          "description": "A long gold metallic coat worn open with long black gloves."
         },
         {
           "x": 50,
           "y": 60,
-          "label": "Contrast Zipper Corsetry Details",
-          "description": "The contrast zipper corsetry details violently bisect the black leather dress with thick tracks of bright red hardware. They mimic the visual effect of external boning. This structural logic engages with sartorial collage by utilizing heavy industrial closures as purely decorative geometric borders. The red zipper teeth run vertically down the entire front panel and outline the pockets. The metallic hardware adds a rough tactile edge. The detail completes the dress by injecting an aggressive subcultural motif into the sleek leather."
+          "label": "Sequinned Print Dress",
+          "description": "A dress covered in multicoloured sequins and prints, worn with trainers."
         }
       ]
     },
@@ -235,14 +235,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Ribbed Orange Athleisure Co-ord",
-          "description": "The ribbed orange athleisure co-ord tightly binds the entire body in a highly textured matching knit top and leggings. It features a thick wrapped collar that obscures the neck completely. This material choice utilizes athleisure integration by presenting a head-to-toe lounge look on a haute couture runway. The vibrant orange yarn is woven with subtle horizontal ripples. The tight fit emphasizes the natural anatomy entirely. The ensemble asserts a relaxed but hyper-visible comfort that mocks formal daywear."
+          "label": "Quilted Printed Dress",
+          "description": "A dress quilted in a dark floral print, with a ruffled cape of the same fabric."
         },
         {
           "x": 70,
           "y": 65,
-          "label": "Transparent Pop-Art Plastic Tote",
-          "description": "The transparent pop-art plastic tote hangs heavily from the left hand. It is a large clear vinyl shopping bag printed with chaotic geometric shapes. This accessory engages with the critique of luxury consumption by mimicking cheap reusable grocery bags distributed at mass-market chains. The shiny plastic reveals the empty void inside. The bright orange piping matches the knitwear perfectly. The piece completes the silhouette by explicitly connecting the athletic styling to the act of consumer hoarding."
+          "label": "Quilted Knee Boots",
+          "description": "Black quilted boots rising over the knee."
         }
       ]
     },
@@ -252,14 +252,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Checked Bouclé Tweed Topcoat",
-          "description": "The checked bouclé tweed topcoat drops heavily to the mid-thigh in a classic black and white grid pattern. It features a stiff structural collar and traditional patch pockets. This outerwear strategy applies postmodern pastiche by utilizing a revered heritage textile to cover a highly casual athleisure base. The thick wool fabric holds a sharp boxy shape. The front hangs open to reveal the bright silver layers beneath. The garment asserts a deeply conservative outer boundary that attempts to legitimize the streetwear elements."
+          "label": "Red Petal Dress",
+          "description": "A dress covered in red and coral petals, with a ruff of red at the neck."
         },
         {
           "x": 65,
           "y": 50,
-          "label": "Chainmail Supermarket Basket Accessory",
-          "description": "The chainmail supermarket basket accessory is carried casually in the left hand. It is constructed entirely from rigid metallic wire interlaced with signature black leather. This object utilizes the semiotic sabotage of mass commodities by rendering a banal grocery basket as a heavy elite status symbol. The stiff metallic frame encases a bright yellow handbag wrapped in clear plastic. The chain handle rests lightly over the model's wrist. The accessory completes the look by fully integrating the staging environment into the wearable wardrobe."
+          "label": "Patterned Lace-Up Boots",
+          "description": "Patterned lace-up boots below the petal dress."
         }
       ]
     },
@@ -269,14 +269,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Oversized Bouclé Tweed Jacket",
-          "description": "The oversized bouclé tweed jacket swallows the upper torso in a massive textured black and white shell. It features dramatically inflated shoulders and an abbreviated cropped hem. This tailoring extreme engages with the subversion of traditional proportions by transforming a polite feminine jacket into a bulky imposing top. The heavy wool fabric sits stiffly away from the waist. Large ornate buttons gleam down the center placket. The top asserts a hybridized aesthetic that merges classic luxury with cartoonish spatial volume."
+          "label": "Pink Feather Dress",
+          "description": "A pink dress with a mesh bodice and layers of pink and white feathers."
         },
         {
           "x": 50,
           "y": 75,
-          "label": "Geometric Pop-Art Knit Leggings",
-          "description": "The geometric pop-art knit leggings tightly encase the legs in a chaotic pattern of bright pink and blue interlocking grids. They provide a visually deafening contrast to the dark tweed above. This material application utilizes hyper-capitalist pop art to inject the loud saturated colors of candy packaging onto the lower body. The stretch fabric highlights the musculature precisely. The bright hues clash violently with the metallic silver sneakers. The piece completes the silhouette by ensuring the lower half of the body remains entirely enveloped in graphic noise."
+          "label": "Red Gloves and Lace-Up Boots",
+          "description": "Long red gloves and pale lace-up boots."
         }
       ]
     }
@@ -285,38 +285,47 @@
     "brand": "Chanel",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
     "politics": "Anti-Consumerism & Institutional Critique | Class Dynamics & Anti-Elitism",
-    "theories": "Postmodern Pastiche | The Simulacrum (Baudrillard) | Consumer Culture & Capitalism",
+    "theories": "Postmodern Pastiche | Consumer Culture & Capitalism",
     "gender": "Womenswear",
-    "materials": "Tweed | Silk Chiffon | Metallic Jacquard | Structured Wool Crepe",
+    "materials": "Tweed | Bouclé Knits | Lurex | Leather | Feathers",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Suspended Drape | Architectural Shielding and Armour | Modular Componentry",
-    "format": "Theatrical Stage Performance"
+    "anatomy": "Modular Componentry",
+    "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Karl Lagerfeld presented Chanel's Autumn/Winter 2014 ready-to-wear collection on 4 March 2014 at the Grand Palais in Paris, transforming the nave into a fully operational 'Chanel Shopping Center' — a 139,930-square-foot hyperreal supermarket stocked with more than 100,000 items across branded checkout aisles, register counters, and lane markings. Over 500 unique product labels were designed for the set, rebranding everyday goods with the house's codes: tweed-tinned energy drinks, 'Cambonay' cheese (a pun on the Rue Cambon flagship), bottled water labelled 'Eau de Chanel No. 0', Chanel-branded paint tins, and egg cartons shaped like the interlocking-C quilted bag. The casting included Cara Delevingne, Gisele Bündchen, and Kendall Jenner; after their initial pass down the runway, models returned to shop the aisles, filling quilted leather trolleys and chainmail baskets with branded goods, while guests including Rihanna browsed the shelves. The collection paired the house's signature bouclé tweed — cut into oversized coats and boxy jackets — with distressed athleisure knitwear, metallic and sequined embellishment, lace-up sport boots, and sneakers, collapsing haute couture's vocabulary into the visual grammar of fast-moving consumer goods.",
-    "strategy": "Lagerfeld's structural approach centred on literalizing the commodification of luxury by restaging the runway itself as a site of purchase. Vacuum-packed leather, quilted trolley bags standing in for the house's classic flap handbag, chainmail 'shopping baskets,' and sequin-scaled corsetry visually collapsed the distance between grocery packaging and couture ornamentation. Sportswear tailoring — distressed jersey, tracksuit knits, sneakers — was layered beneath and against traditional bouclé tweed to stage a collision between elite dress codes and mass-market retail aesthetics, while the set's exhaustive branding of banal goods (paint, cheese, energy drinks) turned the entire theatrical space into an extension of the collection's logic.",
-    "critique": "The Shopping Center show operates as a knowing, self-aware satire of luxury consumption: by rebranding the entire apparatus of the supermarket — its shelving, its checkout aisles, its throwaway packaging — with the house's interlocking Cs, Lagerfeld literalized Chanel's own status as a mass-desired commodity while insisting on the codes (tweed, quilting, pearls) that continue to mark it as elite. Read through Baudrillard's theory of the simulacrum, the set does not merely reference a supermarket but replaces it entirely with a hyperreal, more-branded-than-real version of one, collapsing the distinction between the sign of luxury and the luxury itself. It is a critique of consumerist spectacle staged via one of the most extravagant and expensive sets in runway history — an irony the show never fully resolves, and does not appear to want to."
+    "provenance": "Karl Lagerfeld showed Chanel's Autumn/Winter 2014-15 ready-to-wear collection on 4 March 2014 at the Grand Palais in Paris, which he had turned into the 'Chanel Shopping Center', a full-size supermarket. Lagerfeld said the house had designed more than 500 labels and put more than 100,000 items on display, some of which would later go to charity. The shelves held Chanel-branded pasta, cheese, sauces, detergent, olive oil, chocolate, cotton balls, stock cubes, door mats, power drills and hard hats, with names such as Coco beer, Château Gabrielle wine and 'Jambon Cambon' ham. Guests sat on cardboard boxes, pop music played, and the tannoy made shop announcements. Models walked the aisles with trolleys and baskets, as if shopping and gossiping. At the end the front row raided the shelves, and Marie Claire reported that guests were frisked on the way out. Rihanna and Keira Knightley were among the guests, and Cara Delevingne, Stella Tennant, Edie Campbell and Joan Smalls walked the show.",
+    "strategy": "The collection mixed Chanel's codes with sportswear. Tweed came as long, oversized coats and cropped jackets, worn over knit trousers, leggings and flashy trainers, which had already appeared at the couture show in January. There were orange knitted jogging suits, pink leggings shredded with holes, Lurex-shot bouclé knits, a brocade skirt suit, prints of circles and coloured shapes, a leather dress trimmed in braid, and dresses covered in feathers and petals. The accessories carried the joke. Quilted handbags came vacuum-packed in plastic, and wire shopping baskets were trimmed with leather and the chains of Chanel's handbags. Lace-up boots, pearls and long gloves kept the look recognisably Chanel.",
+    "critique": "It is not because you buy Chanel clothes that you should not be allowed into the supermarket, Lagerfeld said, and he called the supermarket the pop art of today. The show worked as pop art does, by taking the most ordinary things and giving them a famous name. Wallpaper* called it a total blockbuster and thought many of the clothes looked terrific. The set also raises the question Lagerfeld seemed happy to leave open. A spoof of everyday shopping, built at enormous expense and ending with guests grabbing free branded goods, celebrates the power of the Chanel logo as much as it mocks it. The lasting idea was the clothes' easy mix of tweed and trainers, an early sign of how far sportswear would move into luxury fashion."
   },
   "sources": [
     {
-      "title": "Chanel Autumn/Winter 2014",
-      "publication": "The Business of Fashion",
-      "url": "https://www.businessoffashion.com/articles/fashion-week/chanel-autumnwinter-2014",
+      "title": "Super (Model) Market: Chanel Transforms Runway to Grocery Aisle",
+      "publication": "NBC News (Reuters)",
+      "date": "2014-03-04",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/super-model-market-chanel-transforms-runway-grocery-aisle-n44146",
+      "type": "article"
+    },
+    {
+      "author": "Victoria Moss",
+      "title": "Chanel AW14: What You Need To Know About Karl Lagerfeld's Supermarket Sweep",
+      "publication": "Marie Claire UK",
+      "date": "2014-03-04",
+      "url": "https://www.marieclaire.co.uk/fashion/chanel-aw14-karl-s-supermarket-sweep-96380",
       "type": "review"
     },
     {
-      "title": "Super (Model) Market: Chanel Transforms Runway to Grocery Aisle",
-      "publication": "NBC News",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/super-model-market-chanel-transforms-runway-grocery-aisle-n44146",
-      "type": "article",
-      "date": "2014-03"
+      "author": "JJ Martin",
+      "title": "Chanel A/W 2014",
+      "publication": "Wallpaper*",
+      "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2014/paris/chanel-aw-2014",
+      "type": "review"
     },
     {
-      "title": "Fall-Winter 2014/15 Ready-to-Wear",
-      "publication": "Chanel",
-      "url": "https://www.chanel.com/us/fashion/news/2014/03/fall-winter-2014-15-ready-to-wear-by-francoise-claire-prodhon-.html",
-      "type": "archive",
-      "date": "2014-03"
+      "title": "Chanel goes supermarket chic",
+      "publication": "FashionUnited",
+      "date": "2014-03-04",
+      "url": "https://fashionunited.com/v1/trends/chanel-goes-supermarket-chic/201403042741",
+      "type": "article"
     }
   ],
   "photo_credit": "Yannis Vlamos / Indigitalimages.com",
@@ -325,10 +334,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/chanel"
   },
   "vibes": [
-    "supermarket satire",
-    "consumerist spectacle",
-    "logo maximalism",
-    "chanel irony",
-    "pop-art tweed"
+    "supermarket sweep",
+    "Chanel-branded groceries",
+    "tweed and trainers",
+    "chain-trimmed baskets",
+    "pop art shopping"
   ]
 }
