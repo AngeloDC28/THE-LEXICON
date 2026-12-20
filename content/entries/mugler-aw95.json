@@ -6,7 +6,7 @@
   "year": 1995,
   "season": "AW",
   "published": "2026-05-12",
-  "summary_plain": "Thierry Mugler threw a huge show in a Paris circus building with a hundred outfits and the most famous models of the day. Its robot suits, corsets and latex made it one of the most extreme shows ever staged.",
+  "summary_plain": "For his house's 20th anniversary, Thierry Mugler staged an hour-long couture show of around 300 looks in a Paris circus, with chrome robot suits, latex, feathers and a dress based on Botticelli's Venus, ending with James Brown.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 45,
           "y": 15,
-          "label": "Curved Bicolor Headpiece",
-          "description": "The black and white lacquered headpiece rises in a sharp, flame-like curve from the model's forehead. This accessory engages with Post-Humanism by extending the skull's geometry into an unnatural, non-biological peak. The high-gloss finish creates a seamless surface that mimics industrial plastics. It refuses the organic limits of the human head to assert a stylized, alien silhouette."
+          "label": "Black and White Headpiece",
+          "description": "A sculpted black and white headpiece with a mask over one eye."
         },
         {
           "x": 46,
           "y": 36,
-          "label": "High-Shine PVC Bustier",
-          "description": "The rigid black PVC bustier is molded to an extreme hourglass shape with articulated breast cups. This element engages with the Cyborg Manifesto by encasing the torso in a synthetic, impenetrable shell that mimics biological form. The light reflects off the deep black surface to emphasize the artificiality of the construction. It asserts the female body as a site of industrial, fetishistic empowerment."
+          "label": "Sheer Lace Bodice",
+          "description": "A sheer black bodice in lace and tulle."
         },
         {
           "x": 45,
           "y": 70,
-          "label": "Floral Lace Hosiery",
-          "description": "The sheer black hosiery is embroidered with oversized, opaque rose patterns that crawl up the legs. This textile choice engages with Camp and Kitsch Subversion by hyper-feminizing the limb through romantic, floral cliché. The contrast between the delicate lace and the rigid PVC above creates a tension between vulnerability and armor. It completes the look by grounding the futuristic torso in a traditional, decorative veneer."
+          "label": "Glossy Black Skirt",
+          "description": "A huge skirt in glossy black, like latex or PVC."
         }
       ]
     },
@@ -37,20 +37,20 @@
         {
           "x": 52,
           "y": 35,
-          "label": "Hyper-Contoured Peplum Jacket",
-          "description": "The vibrant purple wool jacket features a severely cinched waist and a flared peplum that exaggerates the hips. This tailoring engages with Architectural Shielding by creating a rigid, geometric silhouette that dictates the movement of the wearer. The structural volume at the hip is achieved through internal padding and stiffened interlining. It refuses the natural slump of the body to assert a permanent, statuesque poise."
+          "label": "Peplum Jacket",
+          "description": "A purple jacket with a tiny waist and a sharp, flared peplum."
         },
         {
           "x": 30,
           "y": 65,
-          "label": "Voluminous Fur Stole",
-          "description": "The oversized black fur stole is held at the waist to add massive tactile volume to the lower half of the outfit. This material choice engages with Camp and Kitsch Subversion by parodying the extreme luxury of mid-century Hollywood icons. The deep texture of the fur absorbs the light to create a dark, nebulous mass against the sharp purple tailoring. It asserts an unapologetic, theatrical decadence."
+          "label": "Black Fur Stole",
+          "description": "A long black fur stole held at the side."
         },
         {
           "x": 62,
           "y": 31,
-          "label": "Rosette Waist Embellishment",
-          "description": "A singular, oversized fabric rose is constructed directly into the jacket's waistline as a structural focal point. This decorative element engages with Gender Deconstruction & Fluidity by taking a symbol of soft femininity and rendering it in heavy, rigid wool. The spiral construction of the petals creates a sense of organic growth within the industrial tailoring. It completes the garment by emphasizing the artificiality of its construction."
+          "label": "Jewelled Neckline",
+          "description": "A sweetheart neckline edged in sparkling stones."
         }
       ]
     },
@@ -60,14 +60,14 @@
         {
           "x": 45,
           "y": 33,
-          "label": "Sculptural Pinstripe Lapel",
-          "description": "The wide lapels of the pinstripe blazer are engineered to stand away from the body in sharp, angular wings. This structural logic engages with Gender Deconstruction & Fluidity by subverting the traditional businessman's suit into a hyper-feminized, armored silhouette. The white pinstripes accentuate the geometric trajectory of the cut. It asserts a powerful, corporate-fetishist aesthetic."
+          "label": "Pinstripe Suit",
+          "description": "A navy pinstripe skirt suit worn with a shirt and tie."
         },
         {
           "x": 44,
           "y": 11,
-          "label": "Pointed High-Volume Coiffure",
-          "description": "The platinum hair is styled into a rigid, vertical cone that dramatically increases the model's height. This element engages with Post-Humanism by treating the hair as a non-biological, sculptural extension of the body. The lack of visible movement in the hair suggests the use of extreme fixatives to maintain a synthetic, architectural form. It asserts the head as the apex of a meticulously designed, inhuman system."
+          "label": "High Blonde Hair",
+          "description": "Blonde hair teased into a tall, smooth shape."
         }
       ]
     },
@@ -77,14 +77,14 @@
         {
           "x": 28,
           "y": 55,
-          "label": "Ostrich Feather Wristlets",
-          "description": "Large masses of black ostrich feathers are attached to the cuffs to create exploding spheres of kinetic volume. This material engages with Camp and Kitsch Subversion by utilizing biological ephemera to create a costume-like, theatrical effect. The light, airy movement of the feathers contrasts with the heavy, matte fabric of the suit jacket. It asserts a sense of avian, predatory elegance."
+          "label": "Feather Cuffs",
+          "description": "Black feathers bursting from the cuffs of a fitted jacket."
         },
         {
           "x": 58,
           "y": 9,
-          "label": "Jeweled Headpiece",
-          "description": "A silver-toned, crystal-encrusted ornament is perched atop a black velvet cap. This decorative element engages with Architectural Shielding by crowning the model with a hard, reflective crest. The sharp points of the crystals catch the stage lighting to create a radiant, defensive perimeter around the head. It completes the ensemble by providing a focal point of intense, artificial brilliance."
+          "label": "Tall Headpiece",
+          "description": "A tall black headpiece rising from the head."
         }
       ]
     },
@@ -94,14 +94,14 @@
         {
           "x": 50,
           "y": 50,
-          "label": "Purple Leopard Velvet",
-          "description": "The fitted tunic is constructed from a vibrant purple velvet featuring a black leopard print pattern. This material engages with Camp and Kitsch Subversion by taking a pop-culture motif and elevating it through Haute Couture fabrication. The low-pile velvet provides a tactile, shimmering surface that highlights the contours of the body. It refuses the subtlety of traditional tailoring to assert a loud, performative presence."
+          "label": "Purple Leopard Jacket",
+          "description": "A fitted jacket in a purple leopard print, belted at the waist."
         },
         {
           "x": 49,
           "y": 14,
-          "label": "Oversized Leopard Headdress",
-          "description": "The tall, cylindrical hat is wrapped in the same purple leopard print and features a burst of black hair at the crown. This headpiece engages with Architectural Shielding by elongating the vertical axis of the wearer to intimidating proportions. The combination of animal print and synthetic hair emphasizes the collection's theme of artifice. It asserts the model as a fantastic, hybrid creature."
+          "label": "Leopard Hat",
+          "description": "A tall hat in the same purple leopard print."
         }
       ]
     },
@@ -111,20 +111,20 @@
         {
           "x": 52,
           "y": 31,
-          "label": "Articulated Chrome Carapace",
-          "description": "The segmented chrome plating creates a rigid exoskeleton that follows the anatomical lines of the hips and torso. This structural choice literalizes the Cyborg Manifesto by merging industrial manufacturing with female biology. The reflective surface erases the softness of the skin to project an image of invulnerability. It asserts the body as a site of technological transcendence."
+          "label": "Chrome Robot Suit",
+          "description": "The head-to-toe chrome robot suit, part woman and part machine."
         },
         {
           "x": 45,
           "y": 52,
-          "label": "Clear Perspex Jointing",
-          "description": "Transparent perspex windows are set into the metallic frame at the midriff and joints to reveal the skin beneath. This design element engages with the Cyborg Manifesto by creating a visible interface between human biological tissue and industrial hardware. The literal visibility of the navel through the plastic emphasizes the hybridity of the construction. It asserts that the cyborg is not a replacement of the human but a forensic extension of it."
+          "label": "Clear Panels",
+          "description": "Clear panels in the chrome showing the body at the hip and waist."
         },
         {
           "x": 53,
           "y": 15,
-          "label": "Chrome Helmet Component",
-          "description": "The model's head is partially encased in a polished metal helmet that frames the face in a circular aperture. This element engages with Post-Humanism by integrating the skull into a larger, mechanical apparatus. The high shine of the metal creates a mirror-like finish that reflects the surrounding spectacle back at the audience. It completes the transformation of the subject into a sentient, manufactured object."
+          "label": "Chrome Head",
+          "description": "A chrome mask covering the whole head."
         }
       ]
     },
@@ -134,14 +134,14 @@
         {
           "x": 48,
           "y": 40,
-          "label": "Horizontal Ribbed Sheath",
-          "description": "The dress is composed of narrow, black elasticized bands that wrap horizontally around the body. This construction engages with Body Politics by mimicking medical or orthopedic binding while creating a seductive, revealing silhouette. The gaps between the ribs allow for flashes of skin during movement. It asserts a tension between the restriction of the body and the exhibition of the form."
+          "label": "Ribbed Black Dress",
+          "description": "A long black column dress with horizontal ribs and a pearl choker."
         },
         {
           "x": 63,
           "y": 55,
-          "label": "Contrasting Satin Lining",
-          "description": "The oversized black velvet coat is lined with luminous, pale gold duchess satin. This material choice engages with Camp and Kitsch Subversion by utilizing classical symbols of opulence to frame the futuristic sheath dress. The heavy shine of the satin contrasts with the light-absorbing properties of the velvet. It completes the theatrical gesture of the reveal as the model opens the coat."
+          "label": "Satin-Lined Coat",
+          "description": "A black coat opening to show a cream satin lining."
         }
       ]
     },
@@ -151,14 +151,14 @@
         {
           "x": 43,
           "y": 55,
-          "label": "Pink Duchess Satin Pouf",
-          "description": "The voluminous, bubble-shaped skirt is crafted from heavy pink duchess satin that maintains a rigid, inflated volume. This structural element engages with Camp and Kitsch Subversion by parodying the silhouette of the 18th-century court dress. The deep, irregular folds of the fabric create a dramatic play of light and shadow. It refuses the fluidity of traditional silk to assert a hard-edged, architectural femininity."
+          "label": "Pink Satin Pouf",
+          "description": "A short pouf skirt of pink duchess satin."
         },
         {
           "x": 48,
           "y": 33,
-          "label": "Sharp Velvet Bodice Points",
-          "description": "The black velvet bodice extends into sharp, vertical points at the shoulder and neckline. This tailoring engages with Architectural Shielding by creating a jagged, aggressive perimeter around the model's head and neck. The matte texture of the velvet makes the silhouette appear as a solid, ink-black void against the pink skirt. It asserts the wearer as a dangerous, cinematic villainess."
+          "label": "Pointed Velvet Bodice",
+          "description": "A black velvet bodice cut into sharp points at the neckline."
         }
       ]
     },
@@ -168,14 +168,14 @@
         {
           "x": 47,
           "y": 48,
-          "label": "Graphic Zebra Bodysuit",
-          "description": "The skin-tight bodysuit is printed with a bold, vertical zebra stripe that creates a hypnotic optical effect. This pattern engages with The Simulacrum by transforming the human body into a graphic, two-dimensional abstraction. The lines of the print follow the anatomical curves of the model to emphasize the extreme hourglass shape. It asserts the body as a canvas for high-contrast, visual manipulation."
+          "label": "Zebra Bodysuit",
+          "description": "A bodysuit in bold zebra stripes trimmed with jewels."
         },
         {
           "x": 25,
           "y": 55,
-          "label": "Expansive Velvet Cape",
-          "description": "The model wears a massive black velvet cape that fans out to the sides to dominate the stage. This element engages with Camp and Kitsch Subversion by utilizing the language of comic book superheroes and opera. The weight of the velvet creates a dramatic, sweeping movement as it trails across the floor. It completes the theatrical presence by providing an architectural backdrop for the zebra pattern."
+          "label": "Black Cape",
+          "description": "A huge black cape lined in purple."
         }
       ]
     },
@@ -185,14 +185,14 @@
         {
           "x": 52,
           "y": 45,
-          "label": "Leopard Jacquard Shell",
-          "description": "The structured coat is made from a dense leopard jacquard that provides a rigid, armored exterior. This textile choice engages with Gender Deconstruction & Fluidity by reinterpreting the feminine animal print as a powerful, militaristic garment. The sharp shoulder pads create a wide, defensive silhouette. It asserts a mood of aggressive, animalistic authority."
+          "label": "Leopard Coat",
+          "description": "A long coat in a dark leopard print."
         },
         {
           "x": 32,
           "y": 65,
-          "label": "Shocking Pink Facing",
-          "description": "The interior of the coat is lined with a high-saturation pink fabric that is revealed as the model moves. This color choice engages with Camp and Kitsch Subversion by contrasting the natural leopard exterior with a hyper-synthetic, artificial interior. The flash of pink disrupts the monochromatic palette of the leopard print. It refuses a singular, cohesive identity in favor of a dualistic, theatrical performance."
+          "label": "Pink Leopard Lining",
+          "description": "A lining in bright pink leopard print."
         }
       ]
     },
@@ -202,14 +202,14 @@
         {
           "x": 18,
           "y": 40,
-          "label": "Feathered Leopard Fan",
-          "description": "An enormous, radial fan of leopard-print feathers erupts from behind the model. This structure engages with Camp and Kitsch Subversion by literalizing the biological display behavior of a peacock through artificial materials. The sheer scale of the fan forces the model to maintain a rigid, front-facing posture. It asserts the runway as a site of extreme, competitive theatricality."
+          "label": "Feather Fan Cape",
+          "description": "A huge fan of black feathers and leopard print spreading behind the body."
         },
         {
           "x": 48,
           "y": 35,
-          "label": "Sequined Bodice Insert",
-          "description": "The center of the leopard-print bodysuit features a V-shaped insert of dense, silver-white sequins. This embellishment engages with Architectural Shielding by creating a radiant, focal point that draws the eye to the center of the torso. The metallic sheen of the sequins provides a hard contrast to the soft, printed textile. It completes the vision of the body as a decorated, ceremonial object."
+          "label": "Sequin Bodice",
+          "description": "A sheer bodysuit with a sparkling chevron at the chest."
         }
       ]
     },
@@ -219,14 +219,14 @@
         {
           "x": 40,
           "y": 45,
-          "label": "Sequined Radial Pattern",
-          "description": "The gown is covered in multicolored sequins arranged in an explosive, radial firework pattern. This surface treatment engages with The Simulacrum by mimicking a momentary, light-based phenomenon in a permanent, physical medium. The glittering surface refracts the stage lighting to create a blurring, kinetic effect during movement. It refuses a static form to assert a state of continuous, artificial brilliance."
+          "label": "Sequin Skirt",
+          "description": "A full skirt of multicoloured sequins swung open."
         },
         {
           "x": 51,
           "y": 30,
-          "label": "Deep V-Neckline",
-          "description": "The bodice features a sharp, plunging V-neckline that extends to the waist to expose the sternum. This cut engages with Body Politics by utilizing the vulnerability of the naked chest to contrast with the armored sparkle of the sequins. The geometric precision of the neckline emphasizes the engineered nature of the corset beneath. It asserts a provocative, calculated exposure."
+          "label": "Sequin Bra Top",
+          "description": "A small sequinned bra top above the bare waist."
         }
       ]
     },
@@ -236,20 +236,20 @@
         {
           "x": 63,
           "y": 46,
-          "label": "Scalloped Duchess Satin Petals",
-          "description": "The scalloped duchess satin panels are engineered to fan outward from the hips like an architectural shell. Through the lens of Camp and Kitsch Subversion this literalized metaphor parodies the historical pearl as a symbol of precious femininity. The rigid satin maintains a permanent, unnatural flare that resists the pull of gravity. It completes the theatrical transition from classical painting to physical sculpture."
+          "label": "Satin Shell",
+          "description": "The pink duchess satin shell opening around the body, from Botticelli's Venus."
         },
         {
           "x": 44,
           "y": 45,
-          "label": "Pearl-Trimmed Powernet Bodice",
-          "description": "A sheer, flesh-colored powernet bodysuit is intricately embroidered with rows of white pearls and clear paillettes. This garment engages with Post-Humanism by creating the illusion of gems growing directly from the model's skin. The translucency of the fabric creates a visual ambiguity between the biological body and the decorative object. It asserts a state of hyper-natural, biological opulence."
+          "label": "Pearl Bodysuit",
+          "description": "A pale powernet bodysuit with clear paillettes and pearls."
         },
         {
           "x": 42,
           "y": 27,
-          "label": "Multi-Tiered Pearl Choker",
-          "description": "Multiple strands of large pearls are tightly wound around the model's neck to form a solid, architectural collar. This accessory engages with Architectural Shielding by restricting the movement of the head and elongating the throat. The repetition of the pearls mimics the structure of an organic vertebrate. It refuses the soft, traditional drape of jewelry to assert a rigid, skeletal frame."
+          "label": "Pearl Choker",
+          "description": "Rows of pearls at the neck, with pearls also in the hair."
         }
       ]
     },
@@ -259,20 +259,20 @@
         {
           "x": 48,
           "y": 35,
-          "label": "Gilded Chrome Cuirass",
-          "description": "The torso is encased in a polished, gold-toned chrome plate that is molded to the anatomical contours of the breasts and waist. This piece engages with the Cyborg Manifesto by replacing the soft, fleshy front of the body with an impenetrable, industrial shield. The high-gloss finish erases any trace of the human texture. It asserts the female form as a weaponized, manufactured idol."
+          "label": "Metallic Corset Bodysuit",
+          "description": "A shiny metallic corseted bodysuit with a sharp shape."
         },
         {
           "x": 47,
           "y": 20,
-          "label": "Jeweled Chandelier Necklace",
-          "description": "An oversized necklace made of large, faceted crystals and gold metal drops hangs over the metallic bodice. This element engages with Camp and Kitsch Subversion by layering excessive, traditional luxury over futuristic, robotic armor. The movement of the crystals against the rigid chrome creates a rhythmic, metallic sound during the walk. It completes the image of a divine, techno-baroque entity."
+          "label": "Jewelled Necklace",
+          "description": "A large jewelled necklace at the throat."
         },
         {
           "x": 26,
           "y": 28,
-          "label": "Articulated Metallic Sleeves",
-          "description": "The arms are covered in segmented metallic sections that allow for movement at the elbow and wrist. This structural detail engages with Post-Humanism by mimicking the mechanics of medieval armor or modern robotics. The visible rivets and joints highlight the garment as an engineered system rather than a textile drape. It asserts a powerful, non-biological agency in the model's gestures."
+          "label": "Metallic Gauntlets",
+          "description": "Long metallic gloves reaching above the elbow."
         }
       ]
     },
@@ -282,14 +282,14 @@
         {
           "x": 45,
           "y": 35,
-          "label": "Coq Feather Oversized Mantle",
-          "description": "The model is engulfed in an enormous, saturated red mantle composed entirely of dense coq feathers. This structure engages with Camp and Kitsch Subversion by exaggerating the bird-of-paradise motif to an absurd, monumental scale. The feathers create a vibrating, kinetic perimeter that masks the human proportions beneath. It refuses the logic of ready-to-wear to assert a purely spectacular, biological fantasy."
+          "label": "Red Feather Coat",
+          "description": "A huge coat of red feathers framing the face."
         },
         {
           "x": 50,
           "y": 75,
-          "label": "Sequined Red Column",
-          "description": "A form-fitting skirt covered in blood-red sequins extends from the feathered mantle to the floor. This garment engages with Architectural Shielding by creating a monolithic, light-reflecting base for the organic chaos above. The tight fit of the sequins restricts the model's stride to a measured, rhythmic shuffle. It asserts a sense of ritualistic, ceremonial weight."
+          "label": "Red Sequin Column",
+          "description": "A long red column dress covered in sequins."
         }
       ]
     },
@@ -299,14 +299,14 @@
         {
           "x": 55,
           "y": 55,
-          "label": "Leopard Print Bodysuit",
-          "description": "The model wears a sheer bodysuit featuring a fragmented, gold and black leopard print. This pattern engages with The Simulacrum by presenting an artificial, digitized version of animal skin that appears to hover over the flesh. The strategic placement of the print emphasizes the muscular anatomy of the legs and hips. It asserts the body as a site of primal, yet hyper-stylized, performance."
+          "label": "Spotted Bodysuit",
+          "description": "A sheer bodysuit covered in spots like leopard."
         },
         {
           "x": 32,
           "y": 28,
-          "label": "Voluminous Ostrich Mantle",
-          "description": "A massive collar of black and purple ostrich feathers frames the model's shoulders and head. This material choice engages with Camp and Kitsch Subversion by utilizing biological matter to create a dark, cinematic aura. The height of the feathers creates a massive, dominating silhouette that commands the runway space. It completes the image of a majestic, predatory queen."
+          "label": "Dark Feather Stole",
+          "description": "A big dark feather stole over the shoulders."
         }
       ]
     }
@@ -315,36 +315,49 @@
     "brand": "Thierry Mugler",
     "era": "1990 to 1999; The Deconstructionist Decade",
     "politics": "Body Politics & Corporeal Interventions",
-    "theories": "Cyborg Manifestos (Haraway)",
+    "theories": "Camp | Cyborg Manifestos (Haraway)",
     "gender": "Womenswear",
-    "materials": "Industrial Coatings",
+    "materials": "Chrome and Plexiglas | Latex and PVC | Velvet | Duchess Satin | Feathers | Embroidered Powernet",
     "geography": "Paris (Chambre Syndicale / Haute Couture)",
-    "anatomy": "Prosthetic Extension",
+    "anatomy": "Prosthetic Extension | Architectural Shielding and Armour",
     "format": "Theatrical Stage Performance"
   },
   "notes": {
-    "provenance": "Thierry Mugler presented his Autumn and Winter 1995 Haute Couture collection Anniversaire at the Cirque d'Hiver in Paris, staging a one-hundred look retrospective spanning two decades of the house as a centennial anniversary celebration. The event is catalogued as the Woodstock of Fashion, a designation reflecting the unprecedented scale of its casting and the inclusion of a live performance by James Brown as its finale. The collection's signature piece is the Cyborg Suit worn by Nadja Auermann, constructed over six months in collaboration with corsetiere Mr. Pearl, sculptor Jean-Jacques Urcun, and aeronautical engineer Jean-Pierre Delcros. The Birth of Venus tableau worn by Simonetta Gianfelici staged a direct citation of Sandro Botticelli's 15th-century painting through a translucent powernet bodysuit embroidered with clear paillettes and pearls, paired with a navy velvet column skirt engineered to flare upward around the hips as a literal clamshell architecture.",
-    "strategy": "Mugler synthesises extreme materiality across registers, engineering garments from heavy black velvet, pink duchess satin, and antique lace alongside rigid chrome, metal, perspex, PVC, and fetishistic latex to construct a taxonomy of corporeal states ranging from the organic to the fully industrial. Extreme corsetry requiring up to six weeks of tight-lacing work reshapes the internal skeletal logic of each look, producing dramatic hourglass architectures that function as structures imposed upon biology rather than derived from it. The Cyborg Suit operates through segmented componentry, deploying cold opaque metal against clear perspex cutouts to simultaneously conceal and articulate the body's natural joints, enacting a strategy of strategic revelation and armoured concealment. Mugler transmits the show as a television broadcast special, deploying mainstream celebrity stunt-casting to generate unprecedented press disruption beyond the traditional fashion press ecosystem.",
-    "critique": "The collection directly materialises the arguments of Donna Haraway's A Cyborg Manifesto, blurring the boundary between the human organism and industrial machine through a body transformed into a literal hybrid vessel whose biological surface is simultaneously framed and replaced by metal and perspex apparatus. The Cyborg Suit's formal lineage is traceable to the Maschinenmensch of Fritz Lang's 1927 Metropolis and the erotic robotic iconography of Hajime Sorayama, situating Mugler within a post-human aesthetic lineage that renders femininity as technological infrastructure rather than passive ornament. In Susan Sontag's terms the presentation constitutes a complete embodiment of Camp, revelling in extreme theatricality, artifice, and a performative register in which Being-as-Playing-a-Role becomes the primary semiotic operation. Mugler democratises the catwalk by casting older Hollywood icons including Tippi Hedren alongside drag queens, adult performers, and individuals of varying age and body morphology, actively disrupting the industry's normative body conventions and reframing corporeal difference as a site of absolute power."
+    "provenance": "Thierry Mugler showed his Autumn/Winter 1995 couture collection on 26 March 1995 at the Cirque d'Hiver, a 150-year-old circus in Paris's 11th arrondissement, to celebrate the 20th anniversary of his house. It was a theatrical extravaganza that lasted about an hour and included around 300 looks, with supermodels including Naomi Campbell, Kate Moss and Linda Evangelista, and Mugler himself appearing. It ended with a surprise performance by James Brown turning the show into a dance party. Tim Blanks describes Mugler using the past of fashion and film to imagine a fierce science-fiction future, and the show has often been called the Woodstock of fashion.",
+    "strategy": "The show ran through every version of Mugler's woman. There were tailored jackets with tiny waists and sharp peplums over pencil skirts, pinstripe suits, and corsetry and padding that pushed the body into an exaggerated hourglass. There was fetish latex and PVC, leopard and zebra prints, coats with feather cuffs, giant capes and fans of feathers, and sequins. The most famous moments were two. In one, a model removed a long dress to reveal a head-to-toe chrome robot suit and moved stiffly like a machine. In the other, Simonetta Gianfelici appeared as Botticelli's Venus, in a pale bodysuit of embroidered powernet with clear paillettes and pearls, rising out of a navy velvet column skirt that opens into a shell lined with pink duchess satin, with pink satin gloves and a satin rose at the hip.",
+    "critique": "The show is now remembered as deliciously camp, though the FIT timeline notes that the popular trends of the 1990s left little room for Mugler's vision at the time. It treated couture as entertainment on a scale nobody else attempted, with costume, cabaret and a pop concert in one. The robot suit, part woman and part machine, has become a reference point for the idea of fashion as armour and the body as something built. Mugler's looks from this show are still borrowed and revived by stars such as Cardi B, who wore the Birth of Venus dress at the 2019 Grammys, and Zendaya."
   },
   "sources": [
     {
-      "title": "Tim Blanks' Top Fashion Shows of All Time: Thierry Mugler Autumn/Winter 1995",
-      "publication": "The Business of Fashion",
-      "url": "https://businessoffashion.com/opinions/fashion-week/tim-blanks-top-fashion-shows-of-all-time-thierry-mugler-autumnwinter-1995-march-26-1995/",
-      "type": "review",
-      "author": "Tim Blanks"
-    },
-    {
+      "author": "Ariel Pincus",
       "title": "1995 – Thierry Mugler, Birth of Venus Dress",
       "publication": "Fashion History Timeline (FIT)",
+      "date": "2022-02-04",
       "url": "https://fashionhistory.fitnyc.edu/1995-thierry-mugler-birth-of-venus-dress/",
       "type": "article"
     },
     {
-      "title": "Thierry Mugler Fall 1995 Couture Fashion Show",
+      "author": "Tim Blanks",
+      "title": "Tim Blanks' Top Fashion Shows of All Time: Thierry Mugler Autumn/Winter 1995",
+      "publication": "The Business of Fashion",
+      "date": "2020-12-10",
+      "url": "https://businessoffashion.com/opinions/fashion-week/tim-blanks-top-fashion-shows-of-all-time-thierry-mugler-autumnwinter-1995-march-26-1995/",
+      "type": "review"
+    },
+    {
+      "author": "Valentina Ruiz",
+      "title": "Thierry Mugler's Outrageously Cool Fall 1995 Couture Show",
       "publication": "L'Officiel USA",
+      "date": "2024-12-17",
       "url": "https://www.lofficielusa.com/fashion/thierry-mugler-fall-1995-couture-fashion-show",
+      "type": "article"
+    },
+    {
+      "author": "Molly Wilson",
+      "title": "Latex and Legends: A reflective look at Thierry Mugler Haute Couture F/W 1995",
+      "publication": "UAL Arts Blogs",
+      "date": "2022-01-24",
+      "url": "https://mollywilson.myblog.arts.ac.uk/?p=22",
       "type": "article"
     }
   ],
@@ -354,10 +367,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/mugler"
   },
   "vibes": [
-    "cyborg glamour",
-    "armour dressing",
-    "body modification fashion",
-    "sci-fi couture",
-    "power silhouette"
+    "circus spectacle",
+    "chrome robot",
+    "Birth of Venus",
+    "feathers and leopard",
+    "James Brown"
   ]
 }

@@ -6,7 +6,7 @@
   "year": 2019,
   "season": "AW",
   "published": "2026-05-21",
-  "summary_plain": "In his first show, Daniel Lee made the brand's woven leather huge and bold, with no logo in sight. His soft Pouch bag became one of the most copied accessories of the next two years.",
+  "summary_plain": "Daniel Lee's first Bottega Veneta show, for men and women, blew up the house's woven leather, padded the knees of leather trousers, quilted the shoes and boots, and brought new versions of the soft Pouch bag.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 42,
-          "label": "Sculptural Leather Dress",
-          "description": "The sculptural leather dress envelopes the torso and hips in a smooth continuous black hide. It features a stiff square neckline and complex folded draping that creates an asymmetrical hem. This material strategy engages with brutalist elegance by taking an aggressive fetishistic fabric and mutating it into an intellectual architectural shape. The dark surface catches the runway lighting softly. The stiff material holds a rigid shape that completely overrides natural anatomy. The garment asserts an unyielding and imposing physical presence."
+          "label": "Leather Shift Dress",
+          "description": "A sleeveless black leather dress with a square neck."
         },
         {
           "x": 35,
           "y": 68,
-          "label": "Woven Leather Handle Bag",
-          "description": "The woven leather handle bag is gripped tightly against the right hip. It features a classic intrecciato weave updated with a sharp triangular metallic handle. This accessory utilizes the semiotic sabotage of heritage by fusing delicate artisanal craft with cold modern hardware. The dark black leather blends into the dress above. The bright silver triangle provides the only point of contrast. The piece completes the silhouette by asserting a highly clinical and disciplined approach to luxury."
+          "label": "Soft Black Bag",
+          "description": "A small, soft black leather bag held in the hand."
         },
         {
           "x": 50,
           "y": 90,
-          "label": "Quilted Woven Pumps",
-          "description": "The quilted woven pumps encase the feet in a highly textured dark brown leather. They feature a rounded toe heavily constructed using the brand's signature weave. This footwear choice applies post-digital anonymity by prioritizing deep material texture over recognizable logos or sleek curves. The thick woven pattern mimics the appearance of domestic upholstery. The block heel grounds the look heavily. The accessory completes the look by ensuring the heritage techniques remain present in a mutated form."
+          "label": "Quilted Flats",
+          "description": "Flat shoes quilted into soft, padded shapes."
         }
       ]
     },
@@ -37,20 +37,20 @@
         {
           "x": 50,
           "y": 28,
-          "label": "Paneled Leather Moto Jacket",
-          "description": "The paneled leather moto jacket tightly binds the upper body in a deep brown hide. It features aggressive structural padding running vertically down the sleeves and across the chest. This outerwear choice applies brutalist geometry by turning a classic rebellious garment into a highly engineered piece of tactical armor. The smooth leather is interrupted by complex seams and heavy silver hardware. The front is zipped entirely to the throat. The jacket asserts a protective utilitarian posture designed for rapid movement."
+          "label": "Padded Leather Jacket",
+          "description": "A brown leather jacket padded in ribs across the chest."
         },
         {
           "x": 50,
           "y": 62,
-          "label": "Paneled Moto Trousers",
-          "description": "The paneled moto trousers drop straight to the ankle in the exact same dark brown leather as the jacket above. They feature thick ribbed padding across the knees and thighs. This structural logic engages with stealth wealth brutalism by elevating aggressive protective gear into a full runway suit. The stiff fabric holds sharp rigid creases. The trousers tuck seamlessly into heavy black combat boots. The garment completes the look by enforcing a strict survivalist uniform."
+          "label": "Padded Knee Trousers",
+          "description": "Leather trousers with pads above and below the knee."
         },
         {
           "x": 32,
           "y": 58,
-          "label": "Minimalist White Cylindrical Bag",
-          "description": "The minimalist white cylindrical bag is held casually in the right hand. It provides a stark bright focal point against the dark leather ensemble. This object utilizes post-digital anonymity by functioning as a pure geometric shape rather than a recognizable luxury handbag. The smooth bright white leather lacks any functional straps or logos. A heavy gold chain link acts as the single embellishment. The accessory completes the silhouette by introducing an entirely alien form into the militant look."
+          "label": "White Cylinder Bag",
+          "description": "A small white cylindrical bag carried in the hand."
         }
       ]
     },
@@ -60,20 +60,20 @@
         {
           "x": 50,
           "y": 42,
-          "label": "Elongated Orange Knit Tunic",
-          "description": "The elongated orange knit tunic drops heavily to the knee in a bright saturated wool. It features an integrated draped scarf that wraps the neck and falls past the hem. This material strategy engages with anonymous power dressing by utilizing an incredibly simple silhouette elevated by a blinding primary color. The soft fabric clings loosely to the torso without defining the waist. The long sleeves are pushed up slightly over the wrists. The garment asserts a relaxed but highly visible nomadic posture."
+          "label": "Orange Knit Tunic",
+          "description": "A long orange knit tunic tied at the waist."
         },
         {
           "x": 50,
           "y": 72,
-          "label": "Quilted Leather Pencil Skirt",
-          "description": "The quilted leather pencil skirt drops from beneath the bright orange tunic to truncate sharply above the knee. It is constructed from shiny black hide heavily stitched with a diamond pattern. This structural choice provides a dark rigid baseline that grounds the fluid knitwear above. The glossy surface catches the light sharply. The tight fit restricts the model's stride slightly. The skirt completes the look by anchoring the loud top layer in a severe industrial texture."
+          "label": "Black Leather Skirt",
+          "description": "A short black leather skirt under the tunic."
         },
         {
           "x": 68,
           "y": 72,
-          "label": "Intrecciato Leather Tote",
-          "description": "The intrecciato leather tote hangs heavily from the left hand. It is a structured bag featuring the brand's signature weave rendered in a compact clutch-like form. This accessory applies the semiotic sabotage of heritage by taking a delicate craft technique and mutating it into a hard-edged piece of urban hardware. The dark black leather absorbs the light completely. The thick woven strips create deep shadows. The piece completes the look by asserting the brand's new obsession with exaggerated texture over scale."
+          "label": "Woven Clutch",
+          "description": "A black clutch in woven leather."
         }
       ]
     },
@@ -83,14 +83,14 @@
         {
           "x": 48,
           "y": 35,
-          "label": "Deconstructed Ribbed Knit Layer",
-          "description": "The deconstructed ribbed knit layer wraps the upper torso in a dark navy wool. It features a massive asymmetrical cutout that completely exposes a grey sweater underneath. This material intervention engages with scale distortion by ripping open a traditional garment to reveal a chaotic layered interior. The thick ribbed fabric bunches heavily around the hips. The extremely elongated sleeves dangle past the hands. The top asserts a slouchy ruined silhouette that mocks pristine tailoring."
+          "label": "Asymmetric Knit",
+          "description": "A navy knit cut and layered asymmetrically over a grey one."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Paneled Leather Trousers",
-          "description": "The paneled leather trousers drop to the ankle in a sleek black hide. They feature aggressive horizontal seaming and padding across the thighs and knees. This structural logic applies brutalist geometry by incorporating the protective gear of motorcross into a casual runway ensemble. The stiff material reflects light sharply over every quilted ridge. The pants break cleanly over thick combat boots. The garment completes the look by grounding the messy knitwear in a highly engineered base."
+          "label": "Padded Leather Trousers",
+          "description": "Black leather trousers padded over the knees, tucked into boots."
         }
       ]
     },
@@ -100,14 +100,14 @@
         {
           "x": 50,
           "y": 32,
-          "label": "Monolithic Black Topcoat",
-          "description": "The monolithic black topcoat swallows the upper body in an immense structural void. It features severe squared shoulders and an extremely long hem that brushes the mid-calf. This outerwear choice applies anonymous power dressing by mutating a formal overcoat into an imposing almost alien architecture. The dense dark fabric lacks visible hardware or lapels. The wide sleeves hang rigidly away from the arms. The coat asserts an unyielding and intimidating physical presence."
+          "label": "Black Wool Coat",
+          "description": "A wide black coat with a small triangular pocket on the chest."
         },
         {
           "x": 48,
           "y": 72,
-          "label": "Padded Leather Moto Trousers",
-          "description": "The padded leather moto trousers drop heavily from beneath the coat in a dark brown hide. They feature thick ribbed padding across the knees and shins. This structural logic engages with stealth wealth brutalism by elevating aggressive protective gear into a full runway look. The stiff fabric holds sharp rigid creases over the knees. The trousers tuck seamlessly into heavy black combat boots. The garment completes the look by enforcing a strict survivalist uniform beneath the elegant coat."
+          "label": "Padded Knees",
+          "description": "Leather trousers with thick pads at the knee."
         }
       ]
     },
@@ -117,14 +117,14 @@
         {
           "x": 50,
           "y": 42,
-          "label": "Laser-Cut Leather Coat",
-          "description": "The laser-cut leather coat envelops the body in a stiff dark brown hide. It features an aggressive all-over pattern of small rectangular cutouts that reveal a dark underlayer. This material application utilizes scale distortion by transforming a solid sheet of leather into a highly complex porous net. The thick fabric hangs rigidly to the mid-calf. A subtle tied belt cinches the waist loosely. The outerwear asserts a hybridized aesthetic that fuses heavy industrial hardware with an almost delicate lattice."
+          "label": "Woven Leather Coat",
+          "description": "A long coat woven from wide strips of dark leather, the intrecciato at a large scale."
         },
         {
           "x": 50,
           "y": 72,
-          "label": "Fluid Nylon Skirt",
-          "description": "The fluid nylon skirt drops beneath the heavy leather coat to the knee. It provides a soft kinetic base for the massive structured outerwear. This structural choice introduces a dark relaxed volume that contrasts with the stiff lattice above. The lightweight fabric falls softly over heavy black combat boots. It lacks any formal pleating. The garment completes the ensemble by grounding the highly technical coat in a deeply utilitarian and comfortable drape."
+          "label": "Black Boots",
+          "description": "Heavy black boots under the coat."
         }
       ]
     },
@@ -134,14 +134,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Oversized Leather Trench Coat",
-          "description": "The oversized leather trench coat structures the body into a massive rigid rectangle. It is constructed from a pale yellow opaque hide. This material extreme applies the concept of anonymous power dressing by taking a classic piece of heritage outerwear and stripping away all traditional hardware or detailing. The smooth surface catches the runway lights softly. A massive triangular metallic buckle fastens the waist tightly. The garment asserts a highly commodified armor designed to project immense structural power."
+          "label": "Pale Yellow Leather Coat",
+          "description": "A long pale yellow leather coat with a black belt."
         },
         {
           "x": 32,
           "y": 70,
-          "label": "Textured Spaghetti Handbag",
-          "description": "The textured spaghetti handbag hangs heavily from the right hand. It is a chaotic cluster of glossy black synthetic strings mimicking a mop head or sea anemone. This accessory utilizes the semiotic sabotage of heritage by entirely discarding the brand's signature leather weaving in favor of a bizarre tactile mess. The dense black material absorbs light completely. It completely lacks functional straps or a clear opening. The piece completes the look by injecting an absurd organic element into the clinical leather coat."
+          "label": "Shaggy Bag",
+          "description": "A shaggy black bag carried in the hand."
         }
       ]
     },
@@ -151,20 +151,20 @@
         {
           "x": 50,
           "y": 32,
-          "label": "Oversized Leather Anorak",
-          "description": "The oversized leather anorak swallows the upper torso in a massive slouched volume of dark black hide. It features an oversized hood and thick drawstring ties pulling the waist inward. This outerwear choice engages with stealth wealth brutalism by mutating a basic casual windbreaker into an imposing luxury carapace. The dark material absorbs light heavily. The long sleeves gather thickly around the wrists. The jacket asserts a highly defensive and theatrical posture that functions as an urban shield."
+          "label": "Hooded Leather Anorak",
+          "description": "A black leather anorak with a hood and drawstring waist."
         },
         {
           "x": 50,
           "y": 68,
-          "label": "Laser-Cut Leather Midi Skirt",
-          "description": "The laser-cut leather midi skirt drops to the knee in a deep maroon hide. It features an all-over grid of rectangular cutouts that expose the bare legs beneath. This material application engages with scale distortion by transforming a solid leather skirt into a porous architectural net. The stiff fabric holds a slight flare over the knees. The dark maroon provides a subtle flash of color against the black top. The skirt completes the look by grounding the heavy anorak with an intricate lattice texture."
+          "label": "Woven Skirt",
+          "description": "A skirt in an open weave of leather."
         },
         {
           "x": 32,
           "y": 66,
-          "label": "Triangular Leather Clutch",
-          "description": "The triangular leather clutch is gripped tightly in the right hand. It is a bright turquoise geometric block outlined in gold hardware. This accessory applies post-digital anonymity by replacing a functional handbag with a pure unyielding shape. The bright color provides a jarring contrast to the dark ensemble. The sharp corners echo the brand's new obsession with blunt geometry. The piece completes the silhouette by introducing a stark synthetic object into the heavy leather look."
+          "label": "Turquoise Clutch",
+          "description": "A flat turquoise leather clutch."
         }
       ]
     },
@@ -174,14 +174,14 @@
         {
           "x": 50,
           "y": 42,
-          "label": "Voluminous Metallic Parka",
-          "description": "The voluminous metallic parka engulfs the figure in an immense heavy volume of reflective dark purple nylon. It drops aggressively down to the mid-calf. This outerwear choice applies brutalist massing to a standard winter staple by inflating its proportions into a massive shiny monolith. The glossy fabric features a thick central zipper tracking the entire length of the body. The massive gathered sleeves completely dwarf the arms. The garment asserts a highly protective architectural barrier that swallows the wearer entirely."
+          "label": "Shiny Hooded Parka",
+          "description": "A shiny burgundy parka with a hood and a smocked waist."
         },
         {
           "x": 50,
           "y": 88,
-          "label": "Chunky Platform Combat Boots",
-          "description": "The chunky platform combat boots encase the lower legs in thick black leather. They feature massive protruding soles and heavy strap detailing. This footwear choice engages with brutalist geometry by grounding the shiny purple coat in a harsh militant base. The matte black finish absorbs the light entirely. The boots rise tightly over the calf. The accessory completes the ensemble by asserting a protective and highly utilitarian posture."
+          "label": "Heavy Boots",
+          "description": "Heavy black boots with thick soles."
         }
       ]
     },
@@ -191,14 +191,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Tailored High-Neck Overcoat",
-          "description": "The tailored high-neck overcoat structures the upper body in a massive boxy frame of stark black wool. It features an extremely sharp shoulder line and an asymmetrical front panel that extends over the lapel. This tailoring extreme applies anonymous power dressing by erasing traditional suiting details to create a solid unreadable block of fabric. The dark material absorbs light completely. A subtle sheer mesh panel peeks out from the high neckline. The outerwear asserts an unyielding and imposing physical presence."
+          "label": "Black Suit Jacket",
+          "description": "A black suit jacket over a sheer turtleneck."
         },
         {
           "x": 50,
           "y": 68,
-          "label": "Voluminous Drop-Crotch Trousers",
-          "description": "The voluminous drop-crotch trousers fall heavily from the waist into a wide slouched volume. They gather thickly around the calves into a bulbous shape. This structural logic utilizes scale distortion to introduce a chaotic fluid drape beneath the rigid tailored coat. The black fabric matches the jacket perfectly to create a monolithic uniform. The hem breaks aggressively over heavy black boots. The trousers complete the look by forcing an awkward and highly exaggerated lower silhouette."
+          "label": "Full Trousers",
+          "description": "Full black trousers gathered into boots."
         }
       ]
     },
@@ -208,20 +208,20 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Asymmetrical Layered Knit Dress",
-          "description": "The asymmetrical layered knit dress drops across the body in stark contrasting panels of black and bright blue. It features a violent diagonal cut that completely overrides the natural waistline. This structural logic utilizes scale distortion by dropping a massive heavy-gauge panel off the left shoulder. The dense wool fabric holds deep rigid folds. A bright gold interlocking belt sharply divides the torso from the hips. The garment asserts a highly architectural approach to casual knitwear."
+          "label": "Asymmetric Knit Dress",
+          "description": "A navy and turquoise knit dress cut across the body."
         },
         {
           "x": 35,
           "y": 70,
-          "label": "Structured Clutch Handbag",
-          "description": "The structured clutch handbag is gripped tightly against the right thigh. It is a rigid dark rectangular block completely devoid of visible logos or straps. This accessory applies the concept of post-digital anonymity by transforming a functional item into a monolithic unreadable object. The smooth dark leather contrasts with the heavy ribbed texture of the dress. The subtle metallic frame provides a slight flash of hardware. The piece completes the silhouette by enforcing an aesthetic of severe stealth wealth."
+          "label": "Black Clutch",
+          "description": "A black leather clutch held at the side."
         },
         {
           "x": 50,
           "y": 90,
-          "label": "Squared-Toe Leather Footwear",
-          "description": "The squared-toe leather footwear provides a heavy brutalist anchor for the fluid dress above. They feature a sharp blunt geometry across the toe box. This footwear strategy engages with brutalist elegance by mutating a delicate feminine pump into an imposing architectural foundation. The black leather absorbs the runway light completely. The thick heel elevates the model significantly. The accessory completes the look by asserting the brand's new obsession with aggressive uncompromising shape."
+          "label": "Square-Toed Heels",
+          "description": "Black heels with a square toe."
         }
       ]
     },
@@ -231,20 +231,20 @@
         {
           "x": 48,
           "y": 40,
-          "label": "Colorblock Ribbed Knit Dress",
-          "description": "The colorblock ribbed knit dress splits the torso into stark ivory and jet-black panels divided by a sharp diagonal seam. It drops the black portion off one shoulder to expose a wide horizontal cutout at the collarbone. This structural logic utilizes scale distortion by isolating a single dropped-shoulder gesture within an otherwise rigorously symmetrical rib-knit column. The dense wool-blend fabric holds its shape without clinging to the torso. The ivory half continues in a fluid vertical line while the black half wraps diagonally toward the hip. The garment asserts the same architectural approach to casual knitwear seen elsewhere in the collection, translated here into a graphic two-tone study."
+          "label": "Two-Tone Knit Dress",
+          "description": "A ribbed knit dress split into black and cream halves."
         },
         {
           "x": 48,
           "y": 58,
-          "label": "Interlocking Gold Ring Belt",
-          "description": "The interlocking gold ring belt threads a dense chain of burnished gold hoops around a slim cord, cinching tightly across the diagonal seam at the waist. This hardware application utilizes the semiotic sabotage of heritage by replacing a conventional buckle with a modular, almost industrial coupling mechanism. The high-polish gold catches the light in a continuous band of small circular highlights. The belt sits low enough to bisect both the ivory and black panels simultaneously. The accessory completes the silhouette by asserting a single, unmissable point of hardware within an otherwise quiet knit composition."
+          "label": "Gold Belt",
+          "description": "A gold belt cinching the knit at the waist."
         },
         {
           "x": 35,
           "y": 68,
-          "label": "Structured Brown Leather Clutch",
-          "description": "The structured brown leather clutch is gripped tightly against the thigh. It is a rigid rectangular block finished with a thin contrasting edge of gold trim. This accessory applies the concept of post-digital anonymity by favoring a plain geometric silhouette over a recognizable logo or hardware clasp. The smooth dark brown leather holds its rectangular shape without collapsing. The narrow gold seam provides the only decorative flourish. The piece completes the look by reinforcing the collection's insistence on quality and shape over overt branding."
+          "label": "Brown Clutch",
+          "description": "A brown leather clutch held at the side."
         }
       ]
     },
@@ -254,20 +254,20 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Macro-Intrecciato Leather Coat",
-          "description": "The macro-intrecciato leather coat envelops the entire torso in a massive grid of padded white squares. It functions as a highly textured rigid carapace. This material extreme applies scale distortion by taking the brand's delicate heritage weave and magnifying it into a heavy architectural component. The thick leather strips are interwoven perfectly to create deep shadows across the surface. The collar stands stiffly against the neck. The outerwear asserts a protective and highly imposing urban armor."
+          "label": "White Woven Coat",
+          "description": "A long white coat woven in a grid of leather squares."
         },
         {
           "x": 32,
           "y": 62,
-          "label": "Padded Leather Cassette Bag",
-          "description": "The padded leather Cassette bag hangs casually from the right hand. It perfectly mimics the exact macro-weave texture of the coat above. This object utilizes the semiotic sabotage of heritage by turning the classic intrecciato into a chunky plush graphic. The bright white leather catches the light softly. The thick padded squares bulge outward to create a hyper-tactile surface. The accessory completes the look by ensuring the heavy grid pattern dominates the entire silhouette."
+          "label": "White Bag",
+          "description": "A small white bag carried at the side."
         },
         {
           "x": 50,
           "y": 88,
-          "label": "Chunky Platform Combat Boots",
-          "description": "The chunky platform combat boots encase the lower legs in thick black leather. They feature massive protruding soles and heavy strap detailing. This footwear choice engages with brutalist geometry by grounding the pristine white coat in a harsh militant base. The matte black finish absorbs the light entirely. The boots rise tightly over the calf. The accessory completes the ensemble by asserting a protective and highly utilitarian posture."
+          "label": "Tall Black Boots",
+          "description": "Tall black boots with chunky soles."
         }
       ]
     },
@@ -277,14 +277,14 @@
         {
           "x": 50,
           "y": 42,
-          "label": "Glossy Leather Drawstring Parka",
-          "description": "The glossy leather drawstring parka drops heavily to the knee in a deep reflective brown hide. It features soft gathered volume at the waist and hem. This outerwear choice engages with stealth wealth brutalism by applying an incredibly luxurious material to a mundane functional raincoat silhouette. The highly polished surface catches sharp horizontal highlights from the runway lamps. The long sleeves end abruptly to reveal bright blue cuffs beneath. The garment asserts a highly protective and slightly imposing urban shield."
+          "label": "Long Leather Parka",
+          "description": "A long dark brown leather parka with a drawstring waist."
         },
         {
           "x": 50,
           "y": 88,
-          "label": "Chunky Chelsea Boots",
-          "description": "The chunky Chelsea boots drop cleanly from the dark trousers. They feature a massive protruding sole and a thick rounded toe. This footwear strategy applies brutalist massing by taking a classic British boot and inflating its proportions into heavy architectural hardware. The smooth black leather contrasts slightly with the brown coat above. The thick rubber sole provides a heavy structural anchor. The boots complete the look by enforcing a strict utilitarian posture."
+          "label": "Black Boots",
+          "description": "Black boots with a turquoise turtleneck showing at the cuffs."
         }
       ]
     }
@@ -292,35 +292,39 @@
   "tags": {
     "brand": "Bottega Veneta",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "Surveillance & Architectural Shielding | Body Politics & Corporeal Interventions",
-    "theories": "Minimalism & Reduction | Identity and Subjectivity | Aesthetic Philosophy | Object-Oriented Ontology",
+    "politics": "Body Politics & Corporeal Interventions",
+    "theories": "Minimalism & Reduction",
     "gender": "Womenswear | Menswear",
-    "materials": "Intrecciato Leather | Brushed Cashmere | Heavy Wool Suiting | Soft Lambskin | Technical Nylon",
+    "materials": "Intrecciato Woven Leather | Padded and Quilted Leather | Knitwear | Sheer Jersey",
     "geography": "Milan (Camera Nazionale della Moda)",
-    "anatomy": "Architectural Shielding and Armour | Modular Componentry | Monolithic Massing",
+    "anatomy": "Architectural Shielding and Armour | Monolithic Massing",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "Daniel Lee presented his debut Autumn/Winter 2019 collection for Bottega Veneta in February 2019 at the Teatro Giorgio Gaber in Milan, his first full ready-to-wear show following his appointment as creative director in 2018. Lee arrived at Bottega Veneta from Céline, where he had served as director of ready-to-wear under Phoebe Philo — the most critically admired creative director of her generation — and his AW 2019 debut was understood by the fashion press as a direct continuation of the Philo project: rigorous material luxury, architectural minimalism, and a studied refusal of visible branding. The collection reintroduced the house's foundational craft — the intrecciato leather weave — as a central design element rather than a heritage footnote, and presented it in a palette of deep forest green, mustard, and burgundy that became instantly recognisable as a new visual identity. The Pouch bag, introduced for this collection, became one of the most commercially successful accessories of 2019 and 2020.",
-    "strategy": "Lee's structural strategy centred on the amplification of the house's existing material vocabulary: the intrecciato weave was scaled up to exaggerated proportions, applied to outerwear, accessories, and footwear simultaneously. Silhouettes were broadly cut — wide shoulders, generous trouser legs, oversized coats — but constructed from materials of such density and quality that the volume read as authority rather than excess. The deliberate absence of visible logos was itself a structural choice: in a fashion system saturated with logomania following the LVMH and Kering campaigns of the mid-2010s, the refusal of the logo was the most legible signal of luxury available.",
-    "critique": "Lee's AW 2019 debut represents the most commercially successful recent application of the 'quiet luxury' proposition first articulated by Philo at Céline in 2010. Its significance lies not in its formal originality — the collection's premises are largely continuous with Philo's — but in the specific moment of its arrival: a fashion culture in the grip of hypebeast maximalism, streetwear logomania, and Instagram performance that was beginning to produce its own internal critique. Lee's Bottega Veneta provided that critique in material form: clothing and accessories that communicated status through quality rather than recognition, legible only to those with sufficient cultural capital to read the code. This exclusivity was itself the luxury product."
+    "provenance": "Daniel Lee showed his first full collection for Bottega Veneta, Autumn/Winter 2019, in Milan on 22 February 2019, menswear and womenswear together. The venue was a huge temporary glass structure in Piazza Sempione, in view of the Arco della Pace, with a floor of brushed stone and benches cushioned in leather woven in an extra-large version of the house's intrecciato. Lee, a 32-year-old British graduate of Central Saint Martins, had worked at Maison Margiela, Balenciaga and Donna Karan, and was director of ready-to-wear at Céline under Phoebe Philo before taking charge of Bottega Veneta in June 2018. He followed Tomas Maier, who had led the house for seventeen years.",
+    "strategy": "Lee took Bottega's craft, the intrecciato weave of leather strips, and used it everywhere, in coats, skirts, suits and dresses, often at a much bigger scale. Leather was padded and quilted. Men's and women's leather trousers had pads above and below the knee, coats were chunky and quilted, and flat shoes and boots were puffed with pillowy volumes, alongside heavy black boots. Knitwear was layered and cut asymmetrically, sheer turtlenecks went under suit jackets, and men's jackets had triangular pockets. The colours were black, brown and berry leather with flashes of orange, white and aqua. The bags carried the most excitement: new versions of the Pouch, a clutch of turquoise leather loops, a padded shoulder bag like an ice pack, and a soft, cloud-like clutch.",
+    "critique": "The press greeted Lee as the designer to fill the gap Philo had left at Céline, and nss closed its review by insisting that this was not Céline but Daniel Lee for Bottega Veneta. PAPER called him one to watch, and Wallpaper* singled out the accessories as highly desirable. The collection was an injection of modernity into a quiet house. What made it work was the focus on touch, padded, woven, quilted, soft. The clothes look protective and serious, but the materials invite you to squeeze them, and that sensual craft, rather than any logo, became the new Bottega's signature."
   },
   "sources": [
     {
+      "author": "Laura Hawkins",
       "title": "Bottega Veneta A/W 2019, Milan Fashion Week Women's",
       "publication": "Wallpaper*",
       "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2019/milan/bottega-veneta-aw-2019-milan-fashion-week-womens",
       "type": "review"
     },
     {
+      "author": "Kristen Bateman",
       "title": "Bottega Veneta's Daniel Lee Is One to Watch",
-      "publication": "Paper",
+      "publication": "PAPER",
+      "date": "2019-02-22",
       "url": "https://www.papermag.com/bottega-veneta-fall-2019-mfw",
       "type": "review"
     },
     {
-      "title": "Review: Bottega Veneta FW19",
-      "publication": "NSS Magazine",
+      "title": "The review of the Bottega Veneta FW19 collection",
+      "publication": "nss magazine",
+      "date": "2019-02-22",
       "url": "https://www.nssmag.com/en/fashion/17801/review-bottega-veneta-fw19",
       "type": "review"
     }
@@ -331,10 +335,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/bottega-veneta"
   },
   "vibes": [
-    "quiet luxury",
-    "stealth wealth",
-    "armour dressing",
-    "old money minimalism",
-    "power dressing"
+    "woven leather",
+    "padded knees",
+    "quilted shoes",
+    "the Pouch",
+    "new Bottega"
   ]
 }
