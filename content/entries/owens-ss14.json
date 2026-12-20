@@ -6,7 +6,7 @@
   "year": 2014,
   "season": "SS",
   "published": "2026-05-12",
-  "summary_plain": "Instead of models, Rick Owens cast forty step dancers, from a dance style born in Black American colleges, who stomped down the runway pulling fierce faces. It challenged who gets to show clothes, and how.",
+  "summary_plain": "Instead of models, Rick Owens cast forty women from four American step teams, who stomped, chest-beat and scowled down the runway in his draped clothes. Owens said he was presenting them as tough and strong.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 8,
-          "label": "Sheer Mesh Veil Cap",
-          "description": "The sheer mesh veil cap binds the skull in a fitted black dome before releasing two long panels of sheer black fabric that fall past the shoulders. It frames the face within a severe architectural silhouette. This headpiece engages with theories of architectural shielding by constructing a portable barrier between the model and the audience's gaze. The stiff dome sits flush against the scalp while the sheer drapes shift loosely with every stride. The intense grimace remains fully visible beneath the mesh. The accessory completes the look by asserting a defensive, almost monastic anonymity within an otherwise exposed presentation."
+          "label": "Black Veil Hood",
+          "description": "A black hood falling over the head and shoulders like a nun's veil."
         },
         {
           "x": 50,
           "y": 35,
-          "label": "Center-Front Zip Tunic Dress",
-          "description": "The center-front zip tunic dress runs a single exposed zipper the full length of the black satin-finish fabric from collar to hem. It turns a structural closure into the garment's dominant graphic line. This detail engages with industrial brutalism by refusing hidden couture seaming in favor of a raw mechanical fastening. The bright silver teeth interrupt the flat matte black textile. The hem is finished with a stiff leather-bound band along the base. The dress asserts a utilitarian pragmatism that favors function over decorative embellishment."
+          "label": "Zip-Front Tunic",
+          "description": "A black tunic zipped down the front, with lacing at the sides."
         },
         {
           "x": 50,
           "y": 92,
-          "label": "Two-Tone Sneaker Boot",
-          "description": "The two-tone sneaker boot pairs a black suede upper with a stark white outsole and lacing details. It grounds the severe tunic in an aggressively sporting silhouette. This footwear strategy applies theories of monolithic massing to anchor the body in an exaggerated, heavily padded foundation. The thick geometric sole and reinforced ankle collar dwarf the natural proportions of the foot. The white trim cuts a sharp line against the black upper. This piece asserts a posture of combative readiness that prioritizes kinetic impact over delicate grace."
+          "label": "Chunky Trainers",
+          "description": "Black and white trainers with thick soles, worn by all the dancers."
         }
       ]
     },
@@ -37,20 +37,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Exposed Vertical Zipper",
-          "description": "The exposed vertical zipper runs the full length of the black leather mini dress from the throat to the hem. This functional hardware engages with the concept of industrial brutalism by highlighting a crude mechanical closure. The bright silver teeth stand out sharply against the glossy black hide. The detail refuses hidden couture seaming to assert a harsh utilitarian pragmatism."
+          "label": "Black Leather Jacket",
+          "description": "A fitted black leather jacket zipped up the front."
         },
         {
           "x": 29,
           "y": 55,
-          "label": "Gathered Drawstring Flank",
-          "description": "The gathered drawstring flank pulls the excess material of the dress tightly against the outer thigh using thick hanging cords. This manipulation invokes theories of modular adaptability meant for bodies in active crisis. The resulting horizontal wrinkles create a dense textural armor over the hip bone. The garment completes its form by allowing the wearer to physically alter its spatial massing."
+          "label": "Side Lacing",
+          "description": "Long laces hanging loose from the side of the tunic."
         },
         {
           "x": 50,
           "y": 12,
-          "label": "Bared-Teeth Facial Choreography",
-          "description": "The aggressive facial choreography is manifested through bared teeth and a fiercely wrinkled snout. This performative action applies intersectional activism by dismantling the polite submissive facade traditionally expected of black women in high fashion spaces. The raw kinetic energy of the face matches the forceful stomping of the feet. This display completes the presentation by turning the body itself into a weaponized political statement."
+          "label": "Grit Face",
+          "description": "The stern 'grit face' of competitive stepping, worn instead of a model's blank look."
         }
       ]
     },
@@ -60,14 +60,14 @@
         {
           "x": 50,
           "y": 15,
-          "label": "Sheer Monastic Veil",
-          "description": "The sheer monastic veil drapes over the head and shoulders in a dark translucent fabric. This headwear engages with queer theory by subverting traditional religious or mournful iconography into a powerful subcultural statement. The fine mesh partially obscures the face while allowing the aggressive expression to remain visible. The accessory asserts a ghostly but imposing architectural volume around the skull."
+          "label": "Black Veil",
+          "description": "A black veil covering the hair and falling to the shoulders."
         },
         {
           "x": 50,
           "y": 40,
-          "label": "Layered Leather Plastron",
-          "description": "The layered leather plastron protects the chest with overlapping panels of matte black hide. This construction utilizes theories of architectural shielding by mimicking tactical body armor. The stiff material forms a flat impenetrable plane across the torso. The garment completes the dark uniform by enforcing a rigid and highly defended core."
+          "label": "Leather Bib",
+          "description": "A black leather bib panel over a short black dress."
         }
       ]
     },
@@ -77,14 +77,14 @@
         {
           "x": 30,
           "y": 54,
-          "label": "Clustered Spherical Embellishments",
-          "description": "The clustered spherical embellishments hang heavily from the asymmetric hemline in dense black orbs. This decorative intervention engages with post-binary identity by appending absurd exaggerated volumes to an otherwise austere militaristic tunic. The plush balls bounce violently against the thighs with every aggressive step. The detail refuses severe minimalism to assert a playful yet chaotic subversion of the brutalist silhouette."
+          "label": "Black Pompoms",
+          "description": "Black pompoms hanging around the hem of the dress."
         },
         {
           "x": 50,
           "y": 30,
-          "label": "Washed Leather Shift Carapace",
-          "description": "The washed leather shift carapace coats the torso in a highly textured, battered black hide cut into a simple cap-sleeve shift silhouette. This material choice engages directly with subcultural origins by elevating punk and goth staple fabrics to the runway. The dull sheen of the treated skin catches the light unevenly across the bust. The boxy cut skims the body without darting or seaming. The dress asserts a tough, resilient shield later disrupted by the frivolity of its own pom-pom hem."
+          "label": "Leather Shift",
+          "description": "A sleeveless black leather shift dress."
         }
       ]
     },
@@ -94,14 +94,14 @@
         {
           "x": 67,
           "y": 22,
-          "label": "Contrast Structural Sash",
-          "description": "The contrast structural sash cuts across the collarbone in a muted coral tone before draping over the left shoulder. This geometric insertion engages with theories of suspended drape by anchoring the heavy beige fabric with a single distinct visual line. The flat strap pulls the excess volume of the tunic upward. The element asserts a rare moment of color within the collection to highlight the asymmetrical tension of the garment."
+          "label": "Coral Lining",
+          "description": "A flash of coral lining at the shoulder of a sand dress."
         },
         {
           "x": 50,
           "y": 40,
-          "label": "Asymmetrical Suspended Drape Tunic",
-          "description": "The asymmetrical suspended drape tunic falls heavily across the torso in a sweeping diagonal mass. This application of monolithic massing obscures the natural waistline completely. The dense cotton folds upon itself to create a thick protective barrier. The garment refuses traditional bodily contouring to complete a silhouette defined entirely by gravity and motion."
+          "label": "Draped Sand Dress",
+          "description": "A sand-coloured dress draped and wrapped across the body."
         }
       ]
     },
@@ -111,20 +111,20 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Wrapped Torso Carapace",
-          "description": "The wrapped torso carapace binds the upper body in tightly folded layers of muted khaki fabric. This structural logic utilizes architectural shielding to create a thick multi-dimensional defense over the vital organs. The diagonal seams pull the textile securely against the bust. The piece asserts a nomadic utilitarianism designed for immediate kinetic deployment."
+          "label": "Wrapped Top",
+          "description": "A sand top twisted and wrapped around the torso."
         },
         {
           "x": 50,
           "y": 50,
-          "label": "Layered Asymmetrical Overskirt",
-          "description": "The layered asymmetrical overskirt sits heavily on the hips with an exposed zipper pocket detail. This functional hardware engages with the concept of the body in crisis by suggesting modular utility and emergency storage. The thick fabric drops unevenly across the upper thighs. The garment completes the lower silhouette by providing a sturdy unrestrictive base for aggressive movement."
+          "label": "Wrapped Skirt",
+          "description": "A short wrapped skirt in the same sand colour."
         },
         {
           "x": 50,
           "y": 8,
-          "label": "Wrapped Fabric Headband",
-          "description": "The wrapped fabric headband binds the skull tightly in a folded cream textile that matches the tunic beneath it. This styling choice invokes subcultural systems by referencing athletic sweatbands and urban street uniform codes. The strict horizontal wrap flattens the hair against the forehead while leaving the model's flat, unreadable expression fully exposed. The accessory completes the silhouette by framing the face as a disciplined extension of the muted khaki uniform."
+          "label": "Fabric Headband",
+          "description": "A sand fabric headband wrapped over the hair."
         }
       ]
     },
@@ -134,14 +134,14 @@
         {
           "x": 49,
           "y": 4,
-          "label": "Kinetic Somatic Gesture",
-          "description": "The kinetic somatic gesture captures the model pulling her hands forcefully through her hair. This performative action engages with queer theory and subcultural systems by introducing raw emotional labor into the presentation of the garment. The raised elbows create sharp geometric angles that temporarily alter the upper silhouette of the body. This movement refuses static mannequinesque posing to assert a lived-in and deeply visceral physical presence."
+          "label": "Hands on Head",
+          "description": "Hands raised to the head, one of the moves of the step routine."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Monolithic Cotton Shift",
-          "description": "The monolithic cotton shift envelopes the torso in a flat beige field devoid of visible hardware or tailoring darts. This minimalist construction invokes the concept of the body in crisis by offering a completely unrestrictive and egalitarian covering. The hem is split at the sides to allow maximum mobility for the legs. The garment asserts a brutalist simplicity that prioritizes the kinetic action of the wearer over decorative complexity."
+          "label": "Sand Shift",
+          "description": "A simple sand shift dress with draped sides."
         }
       ]
     },
@@ -151,14 +151,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Structured Cap-Shoulder Vest",
-          "description": "The structured cap-shoulder vest squares off the torso in a stiff charcoal hide with a stand collar and a vertical center tab that echoes a necktie. This outerwear choice utilizes architectural shielding to build a rigid plane across the chest. The dropped shoulder seams sit slightly away from the arm. The leather holds its shape without clinging to the body beneath. The vest asserts a disciplined, uniformed severity consistent with the collection's monastic palette of dust and bone."
+          "label": "Grey Leather Vest",
+          "description": "A sleeveless grey vest over a dark leather top."
         },
         {
           "x": 50,
           "y": 52,
-          "label": "Wrapped Sash Belt",
-          "description": "The wrapped sash belt crosses the waist in two wide bands of matching charcoal fabric before trailing loose past the hip. This sartorial intervention applies theories of bodily discipline and restraint to an otherwise boxy silhouette. The flat straps compress the vest against the ribcage while one length hangs free as a kinetic counterweight. This detail refuses fluid drape to assert an aesthetic of martial readiness and engineered containment."
+          "label": "Dropped Shorts",
+          "description": "Loose dark shorts with a dropped crotch."
         }
       ]
     },
@@ -168,14 +168,14 @@
         {
           "x": 50,
           "y": 18,
-          "label": "Rabbit-Ear Hood with Contrast Piping",
-          "description": "The rabbit-ear hood drops two long panels of dark fabric past the shoulders, each bound in a crisp white piped edge that continues down the vest front in a vertical stripe. This accessory utilizes subcultural theatricality to transform the model into an unsettling monastic figure. The stiff white trim traces the hood's outline sharply against the charcoal ground. The hood dwarfs the face beneath it. The piece completes the silhouette by enforcing bodily obfuscation at the highest point of the body."
+          "label": "Hood with White Trim",
+          "description": "A grey hood edged with a white band, framing the face."
         },
         {
           "x": 50,
-          "y": 10,
-          "label": "Aggressive Facial Choreography",
-          "description": "The aggressive facial choreography wrinkles the nose and bares the lower teeth in a visible snarl. This kinetic performance engages directly with body politics by rejecting the passive heteronormative gaze historically demanded of runway models. The scrunched brow and flared nostrils project a visceral defensive energy outward toward the audience. This somatic display asserts an intersectional defiance that reclaims the runway space for active marginalized bodies."
+          "y": 30,
+          "label": "White-Banded Tunic",
+          "description": "A grey tunic crossed by white strapping."
         }
       ]
     },
@@ -185,14 +185,14 @@
         {
           "x": 45,
           "y": 30,
-          "label": "Geometric Contrast Paneling",
-          "description": "The geometric contrast paneling intersects the dark grey tunic with stark white architectural blocks. This visual strategy engages with brutalist aesthetics by treating the body as a flat structural facade. The thick intersecting lines mimic structural scaffolding or warning signage. The design refuses organic fluidity to assert a harsh and highly calculated planar geometry."
+          "label": "White Strapping",
+          "description": "Bands of white strapping across a dark tunic."
         },
         {
           "x": 45,
           "y": 40,
-          "label": "Rigid Fabric Obi Belt",
-          "description": "The rigid fabric obi belt binds the midsection with layered white bands and a thick hanging strap. This sartorial intervention applies subcultural systems by hybridizing martial arts uniforms with urban streetwear. The stiff structure compresses the tunic securely against the natural waist. The accessory completes the silhouette by locking the monumental volumes into a strictly disciplined core."
+          "label": "Wrapped Belt",
+          "description": "A wide white belt wrapped around the waist."
         }
       ]
     },
@@ -202,20 +202,20 @@
         {
           "x": 35,
           "y": 32,
-          "label": "Geometric Ventilated Leather Cutouts",
-          "description": "The geometric ventilated leather cutouts pierce the chest panels of the stark white vest to reveal the solid fabric beneath. This structural intervention engages with theories of architectural shielding by mimicking the brise-soleil of Brutalist concrete facades. The strict rectangular slots create a rigid grid against the natural curves of the torso. This element refuses traditional ornamental lacework to assert a highly militarized and functional approach to bodily ventilation."
+          "label": "Slashed White Vest",
+          "description": "A long white sleeveless vest with rows of slits cut into the front."
         },
         {
           "x": 50,
           "y": 5,
-          "label": "Utilitarian Fabric Headwrap",
-          "description": "The utilitarian fabric headwrap binds the skull tightly in a stark white textile. This styling choice invokes subcultural systems by referencing athletic sweatbands and urban street uniform codes. The strict horizontal band flattens the hair against the forehead while highlighting the model's intense facial expression. The accessory completes the silhouette by framing the face as an active site of resistance rather than a passive canvas for beauty."
+          "label": "White Headband",
+          "description": "A white fabric headband across the forehead."
         },
         {
           "x": 48,
           "y": 92,
-          "label": "Monolithic Leather Sneaker Boot",
-          "description": "The monolithic leather sneaker boot encases the foot and ankle in a heavily padded white shell. This footwear strategy applies theories of monolithic massing to ground the body in an aggressively exaggerated foundation. The thick geometric sole and oversized tongue dwarf the natural proportions of the lower leg. This piece asserts a posture of combative readiness that prioritizes kinetic impact over delicate grace."
+          "label": "White Trainers",
+          "description": "White trainers with thick soles."
         }
       ]
     },
@@ -225,14 +225,14 @@
         {
           "x": 50,
           "y": 22,
-          "label": "Sculptural Cowl Neckline",
-          "description": "The sculptural cowl neckline pools heavy white fabric erratically around the collarbone. This volume engages with theories of suspended drape by allowing gravity and kinetic motion to dictate the garment's final shape. The thick textile stands slightly away from the throat to provide a rigid protective barrier. The construction asserts a defensive posture while maintaining an unyielding brutalist aesthetic."
+          "label": "Cowl Neck",
+          "description": "A white top with a deep cowl falling over the chest."
         },
         {
           "x": 70,
           "y": 58,
-          "label": "Elongated Asymmetrical Tail",
-          "description": "The elongated asymmetrical tail drops sharply on one side of the tunic to brush against the calf. This uneven distribution of fabric invokes post-binary identity frameworks by dismantling symmetrical tailoring rules. The heavy white material swings outward violently with the model's step. The hemline completes the silhouette by introducing erratic spatial disruption to the lower half of the body."
+          "label": "Draped White Skirt",
+          "description": "A white skirt with a long draped panel at the side."
         }
       ]
     },
@@ -242,14 +242,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Asymmetrical Suspended Drape Tunic",
-          "description": "The asymmetrical suspended drape tunic falls from a rolled cowl neckline into an uneven cascading hem. This structural logic utilizes monolithic massing to obscure the specific anatomy of the torso. The stiff off-white fabric holds its shape rigidly away from the hips rather than clinging to the skin. A single triangular panel breaks free to trail past the knee on one side. The garment refuses classical tailoring to complete a silhouette resembling a nomadic protective shroud."
+          "label": "White Draped Tunic",
+          "description": "A white tunic draped wide over the arms."
         },
         {
           "x": 50,
           "y": 18,
-          "label": "Doubled Portrait Collar",
-          "description": "The doubled portrait collar gathers heavy off-white fabric into two stacked folds that stand away from the throat. This construction utilizes suspended drape by allowing gravity to dictate the collar's final shape rather than internal boning. The dolman sleeves extend directly from the collar's base without a set-in seam. A faint ochre mark stains the fabric just below the collarbone, left visible rather than concealed. The detail asserts an unfinished, lived-in quality consistent with the collection's ethos of visceral wearability."
+          "label": "High Collar",
+          "description": "A high, folded collar standing up around the neck."
         }
       ]
     },
@@ -259,14 +259,14 @@
         {
           "x": 49,
           "y": 6,
-          "label": "Raised-Elbow Hair Gesture",
-          "description": "The raised-elbow hair gesture captures the model dragging both hands back through her hair with visible force. This performative action engages with queer theory and subcultural systems by introducing raw emotional labor into the presentation of the garment. The sharply bent elbows momentarily widen the upper silhouette on either side of the head. The gesture reads as exhaustion or catharsis rather than posed elegance. This movement refuses static mannequinesque posing to assert a lived-in and deeply visceral physical presence."
+          "label": "Hands on Head",
+          "description": "Hands raised to the head in time with the stepping."
         },
         {
           "x": 50,
           "y": 48,
-          "label": "Side-Vented Cotton Shift",
-          "description": "The side-vented cotton shift covers the torso in a flat khaki field left free of visible hardware or tailoring darts. This minimalist construction invokes the concept of the body in crisis by offering a completely unrestrictive and egalitarian covering. Deep vents split the hem at both hips to allow maximum mobility for the legs mid-stride. The fabric creases loosely rather than holding a set shape. The garment asserts a brutalist simplicity that prioritizes the kinetic action of the wearer over decorative complexity."
+          "label": "Sand Shift Dress",
+          "description": "A sand-coloured shift with side vents."
         }
       ]
     },
@@ -276,14 +276,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Horizontal Torsional Strapping",
-          "description": "The horizontal torsional strapping wraps the charcoal vest in two crossed bands across the bust and midriff before trailing loose past the hip. This sartorial intervention applies theories of bodily discipline and restraint to an otherwise structured top. The flat fabric belts compress the volume of the vest against the ribcage. The excess length swings freely as a kinetic counterweight. This detail refuses fluid drape to assert an aesthetic of martial readiness and engineered containment."
+          "label": "Black Leather Tunic",
+          "description": "A black leather tunic with a wide belt panel across the waist."
         },
         {
           "x": 50,
           "y": 90,
-          "label": "Monolithic Leather Sneaker Boot",
-          "description": "The monolithic leather sneaker boot anchors the dark look with a massive black padded exterior. This footwear utilizes architectural shielding to protect the ankle and instep completely. The stark white sole creates a harsh geometric baseline against the runway floor. This element completes the ensemble by enforcing a heavy and aggressive stride."
+          "label": "Black Trainers",
+          "description": "Black trainers with chunky soles."
         }
       ]
     }
@@ -291,39 +291,65 @@
   "tags": {
     "brand": "Rick Owens",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "Activism & Crisis Response (Anti-Racism) | Body Politics & Corporeal Interventions | Queer Theory & Subcultural Systems | Surveillance & Architectural Shielding",
-    "theories": "Identity and Subjectivity | Intersectionality",
+    "politics": "Body Politics & Corporeal Interventions | Activism & Crisis Response (Anti-Racism)",
+    "theories": "Identity and Subjectivity",
     "gender": "Womenswear",
-    "materials": "Heavy/Untreated Fabrics (Washed Leather, Densely Woven Wools, Crisp Cottons)",
+    "materials": "Leather | Knit",
     "geography": "Paris (Chambre Syndicale)",
-    "anatomy": "Monolithic Massing | Suspended Drape | Architectural Shielding and Armour",
+    "anatomy": "Suspended Drape | Architectural Shielding and Armour",
     "format": "Theatrical Stage Performance"
   },
   "notes": {
-    "provenance": "This entry refers to Rick Owens's Spring/Summer 2014 collection, officially titled \"Vicious\". Instead of casting traditional fashion models, Owens hired forty professional \"stepping\" dancers to present the garments. Stepping is a hybrid of step dancing, cheerleading, and military drill that originally evolved in African-American colleges.",
-    "strategy": "Brutalist Soul: Owens's structural strategy for his garments mirrors Brutalist architecture, utilizing a stark, almost monastic color palette of \"dust and bone\" alongside long, dramatic drapes. Monolithic Massing: His designs favor monumental, sculptural silhouettes built from heavy, often untreated fabrics like washed leather, crisp cottons, and densely woven wools. The garments function less like traditional clothing and more like a \"second skin for a nomadic tribe\". Architectural Shielding: By employing sweeping lines, exaggerated shoulders, and architectural cut-outs, Owens sculpts space with a powerful hand, turning the wearer into a \"walking monument of carefully considered forms and voids\". These heavy leather forms act as physical armor, offering protection and distance through their robust materiality. Visceral Wearability: Unlike avant-garde pieces that remain on a pedestal, Owens engineers his complex, Brutalist garments to be lived-in and walked-in, functioning as a daily uniform for the modern urbanite.",
-    "critique": "Combating Exclusion and Racism: The runway presentation of \"Vicious\" was a highly charged socio-political statement. By having forty dancers pound the runway with aggressive \"grit faces\" rather than traditional, passive pouting lips, the collection served as a direct critique of the culture of exclusion, elitism, and racism that is deeply prevalent in the fashion industry. Subcultural Roots and Post-Binary Identity: Owens's overarching political framework is deeply queer and rooted in the goth and punk subcultures of Los Angeles and Paris. He utilizes these subcultural origins to offer a post-binary vision of masculinity and femininity that is grounded in the reality of the \"body in crisis\". Redefining the Avant-Garde: By treating clothing as philosophy, Owens acts as an architect of a new fashion language. He establishes that garments can possess immense strength while simultaneously housing quiet vulnerability, transforming the \"unwearable\" into a visceral expression of human lifestyle and defiance."
+    "provenance": "Rick Owens showed his Spring/Summer 2014 women's collection, Vicious, in Paris on 26 September 2013. Instead of models he cast forty women from four step teams: the Zetas of Howard University, the Washington Divas, Momentum and Soul Steppers. Stepping, a form of dance built from rhythms made with hands and feet, has its roots in African American culture and in the step routines of college fraternities and sororities. The routine was choreographed by LeeAnet Noble with her mother, Lauretta Malloy Noble, who worked on it for five months between New York and Washington. Owens needed ten women in each troupe, one for each look, and the teams were grouped by colour, white, sand, brown and black. They stomped, beat their chests and shouted in unison with the stern 'grit face' of competitive stepping, and the show ended with the dancers leaving in a linked human chain.",
+    "strategy": "The clothes were athletic, even aggressive, as Susannah Frankel put it, with Owens's usual draping, wrapping and folding slashed, spliced and laced to allow the dancers to move. There were draped tops and tunics, leather vests, knit shorts and dresses, many with hoods or veils that framed the face like a nun's habit, all worn with chunky trainers. Black leather tunics zip up the front or lace at the side, one dress is hung with black pompoms, sand jersey is wrapped around the body like a toga, and grey tunics are strapped with bands of white. Noble said Owens wanted intensity: this was not a piece where it was time for smiles. The grit face replaced the model's blank expression, and the stamping replaced the catwalk walk.",
+    "critique": "Owens told Frankel that he was presenting the women as tough and strong, not wearing pretty things or beautiful make-up, and not as Naomi Campbell. The Paris audience responded with tears and screams. Style Bubble called it one of the most provocative and pertinent statements of the season, Wallpaper* said it electrified a jaded fashion audience, and Tim Blanks later put it on his list of the greatest shows of all time. Not everyone agreed. Some on social media said elegance in Paris was dead, and Owens acknowledged that the show was not necessarily what the Black community was looking for and could have been seen as offensive. That tension is part of its importance. It put bodies and a culture that fashion usually excluded at the centre of the runway, on their own terms."
   },
   "sources": [
     {
+      "author": "Deidre Dyer",
+      "title": "Paris Fashion Week: Rick Owens Had Steppers Model His Spring 2014 Collection",
+      "publication": "The FADER",
+      "date": "2013-09-26",
+      "url": "https://www.thefader.com/2013/09/26/rick-owens-had-steppers-model-his-spring-2014-collection/",
+      "type": "article"
+    },
+    {
+      "author": "Deidre Dyer",
+      "title": "Interview: LeeAnet Noble, Choreographer of Rick Owens' Paris Fashion Week Steppers",
+      "publication": "The FADER",
+      "date": "2013-10-08",
+      "url": "https://www.thefader.com/2013/10/08/rick-owens-paris-fashion-week-steppers-interview-choreographer-leeanet-noble-2",
+      "type": "interview"
+    },
+    {
+      "author": "Susannah Frankel",
+      "title": "Rick Owens on Controversy and Adolescence",
+      "publication": "AnOther",
+      "date": "2015-04-13",
+      "url": "https://www.anothermag.com/fashion-beauty/7272/rick-owens-on-controversy-and-adolescence",
+      "type": "interview"
+    },
+    {
+      "author": "Susie Lau",
+      "title": "Step in Time",
+      "publication": "Style Bubble",
+      "date": "2013-09-27",
+      "url": "https://stylebubble.co.uk/style_bubble/2013/09/step-in-time.html",
+      "type": "review"
+    },
+    {
+      "author": "JJ Martin",
+      "title": "Video: Rick Owens' stomping S/S 2014 fashion show",
+      "publication": "Wallpaper*",
+      "url": "https://wallpaper.com/fashion/video-rick-owens-stomping-ss-2014-fashion-show",
+      "type": "video"
+    },
+    {
+      "author": "Tim Blanks",
       "title": "Tim Blanks' Top Fashion Shows of All Time: Rick Owens, September 26, 2013",
       "publication": "The Business of Fashion",
       "url": "https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-rick-owens-september-26-2013",
-      "type": "review",
-      "author": "Tim Blanks"
-    },
-    {
-      "title": "Interview: LeeAnet Noble, Choreographer of Rick Owens' Paris Fashion Week Steppers",
-      "publication": "The FADER",
-      "url": "https://www.thefader.com/2013/10/08/rick-owens-paris-fashion-week-steppers-interview-choreographer-leeanet-noble-2",
-      "type": "interview",
-      "date": "2013-10-08"
-    },
-    {
-      "title": "Rick Owens on Controversy and Adolescence",
-      "publication": "AnOther Magazine",
-      "url": "https://www.anothermag.com/fashion-beauty/7272/rick-owens-on-controversy-and-adolescence",
-      "type": "interview"
+      "type": "review"
     }
   ],
   "photo_credit": "Marcus Tondo / Indigitalimages.com",
@@ -332,10 +358,10 @@
     "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/rick-owens"
   },
   "vibes": [
-    "step dressing",
-    "human backpack",
-    "community runway",
-    "dark romanticism",
-    "anti-fashion spectacle"
+    "step teams",
+    "grit face",
+    "casting as statement",
+    "draped monochrome",
+    "human chain finale"
   ]
 }
