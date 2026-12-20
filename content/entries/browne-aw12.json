@@ -6,7 +6,7 @@
   "year": 2012,
   "season": "AW",
   "published": "2026-05-18",
-  "summary_plain": "Thom Browne turned the New York Public Library into a dreamlike set where models stepped out of wooden coffins in dark veils and grey suits. It took the office suit and made it strange and ghostly.",
+  "summary_plain": "Thom Browne laid ten models in wooden coffins as girls who had 'died for fashion', then had them rise and stand guard while the collection walked past. The clothes were grey tailoring, tartan and white, folded, layered and puffed into strange shapes.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Exaggerated Flannel Cropped Jacket",
-          "description": "The exaggerated flannel cropped jacket inflates the upper arms into massive rounded sleeves while tapering sharply at the natural waist. It completely obscures the natural shoulder line. This tailoring extreme applies the subversion of traditional femininity by replacing soft contouring with aggressive bulbous massing. The stiff grey wool mimics mid-century menswear fabrics. The front features a tight column of dark buttons. The garment asserts a highly structured and slightly suffocating upper carapace."
+          "label": "Cropped Grey Jacket",
+          "description": "A cropped grey wool jacket with a row of buttons and a huge curved panel rising from one shoulder."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Structured Herringbone Midi Skirt",
-          "description": "The structured herringbone midi skirt drops tightly from the high waist before swelling outward over the hips. It creates a rigid diamond-shaped lower silhouette. This structural logic utilizes monolithic massing to fuse classic tailoring textiles with surreal proportion distortion. The dark grey fabric holds deep rigid creases without soft drape. The hem tapers inward sharply at the knee. The skirt completes the look by anchoring the massive upper jacket with an equally unsettling geometric base."
+          "label": "Cocoon Skirt",
+          "description": "A dark textured skirt that swells out and curves back in at the knee, a cocoon silhouette."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil binds the head tightly within a sheer black netting. It forces the pale face and metallic silver lips into sharp relief. This styling detail engages with the uncanny by transforming the model into an anonymous doll-like figure. The fine mesh sits close to the skin unlike the larger domed veils. It functions as a dark filter over the human features. The accessory asserts the collection's relentless commitment to macabre theatricality."
+          "label": "Sheer Black Hood",
+          "description": "A sheer black hood pulled over the head and face, worn by most of the models."
         }
       ]
     },
@@ -37,14 +37,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Sculptural Quilted Coat Dress",
-          "description": "The sculptural quilted coat dress structures the body into a massive rigid diamond. It features enormous pointed shoulders and jutting geometric hip panniers. This structural extreme applies the semiotic sabotage of the uniform by taking the quilted texture of classic outerwear and mutating it into a rigid avant-garde costume. The pale grey fabric is heavily stitched to maintain its sharp angular folds. The front is fastened tightly with a long row of buttons. The garment asserts an unyielding architectural armor that completely overrides biological anatomy."
+          "label": "Dress with Quilted Triangles",
+          "description": "A pale grey dress with large quilted triangles standing out at the shoulders and hips."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Grey Hood",
+          "description": "A grey hood pulled up around the head."
         }
       ]
     },
@@ -54,14 +54,8 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Layered Asymmetrical Wool Coat",
-          "description": "The layered asymmetrical wool coat wraps the torso in multiple tiers of dense grey fabric. It features a massive structured drape slung over the left shoulder. This material strategy engages with monolithic massing by piling heavy mid-century tailoring textiles into a single chaotic volume. The stiff wool holds its shape rigidly against gravity. The front is layered with a contrasting patterned under-skirt. The outerwear asserts an oppressive and slightly unbalanced architectural presence."
-        },
-        {
-          "x": 50,
-          "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Layered Patterned Pieces",
+          "description": "Layers of grey, check and small-patterned pieces stacked over one another, with a large folded collar."
         }
       ]
     },
@@ -71,14 +65,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Cropped Plaid Flannel Jacket",
-          "description": "The cropped plaid flannel jacket truncates sharply above the waist while inflating the sleeves into massive rounded volumes. It features the signature red white and blue grosgrain ribbon trimming the lapel. This tailoring approach applies the semiotic sabotage of the uniform by fracturing a traditional menswear pattern into a bizarre feminine silhouette. The stiff grey plaid holds its bulky shape rigidly. A tight column of dark buttons runs down the matching high-waisted skirt. The garment asserts an incredibly tense and heavily restricted posture."
+          "label": "Tartan Jacket and Dress",
+          "description": "A cropped tartan jacket over a long button-front tartan dress, one of the tartan looks in the reviews."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Sheer Hood",
+          "description": "A sheer hood over slicked hair."
         }
       ]
     },
@@ -88,20 +82,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Asymmetrical Wool Capelet",
-          "description": "The asymmetrical wool capelet wraps the upper torso in a heavy dark grey fabric. It hangs violently askew across the chest and fastens with a massive knot over the right hip. This structural logic utilizes monolithic massing to obscure the upper anatomy entirely behind a thick tailoring textile. The dense wool absorbs light to create a heavy visual block. The model's arms are completely hidden beneath the drape. The outerwear asserts an imposing and deeply unyielding protective shell."
+          "label": "Draped Black Wool Panel",
+          "description": "A grey top with a heavy black wool panel draped over one shoulder."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Flared Grey Wool Skirt",
-          "description": "The flared grey wool skirt drops rigidly from beneath the knotted capelet into a stiff A-line shape. It features a thick banded hem in a slightly lighter shade. This material application provides a static formal base for the chaotic upper volume. The heavy fabric falls without fluid drape. The hem breaks cleanly below the knee. The garment completes the severe monochromatic uniform by enforcing a highly disciplined and heavy silhouette."
+          "label": "Full Grey Skirt",
+          "description": "A full grey skirt with a pale band at the hem."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Black Hood",
+          "description": "A sheer black hood worn over the face."
         }
       ]
     },
@@ -111,14 +105,14 @@
         {
           "x": 50,
           "y": 40,
-          "label": "Deconstructed Pinstripe Suit Dress",
-          "description": "The deconstructed pinstripe suit dress explodes a traditional grey corporate suit into a chaotic multi-layered gown. It features massive structural bows and stiff overlapping panels that defy ergonomic logic. This structural extreme applies the semiotic sabotage of the uniform by completely destroying the function of the menswear fabric. The stiff grey wool with white pinstripes holds sharp deep folds. The massive bow across the chest swallows the upper torso entirely. The garment asserts a highly theatrical and slightly grotesque reassembly of formalwear."
+          "label": "Folded Draped Jacket",
+          "description": "A patterned grey jacket with a huge folded and gathered drape at the front, over matching trousers."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Sheer Hood",
+          "description": "A sheer hood over the head and face."
         }
       ]
     },
@@ -128,14 +122,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Camel Hair Funnel-Neck Tunic",
-          "description": "The camel hair funnel-neck tunic drops cleanly over the torso in a solid block of pale brown fabric. It features a high structured collar and thick fur-trimmed cuffs. This tailoring choice utilizes monochromatic armor to construct a garment that prioritizes dense texture over bright color. The heavy fabric hangs flatly without defining the waist. The dark brown fur adds a heavy tactile weight to the wrists and neck. The outerwear asserts a rigid protective warmth that functions as a luxurious shield."
+          "label": "Camel Tunic with Fur Trim",
+          "description": "A camel tunic with fur at the collar and cuffs over a grey skirt."
         },
         {
           "x": 50,
           "y": 12,
-          "label": "Fur-Trimmed Skull Cap",
-          "description": "The fur-trimmed skull cap binds the head tightly in dark material leaving only a sheer mesh over the face. It heavily obscures the skull's natural proportions. This styling detail engages with the uncanny by transforming the model into an anonymous almost ecclesiastical figure. The thick fur creates a stark horizontal line across the forehead. The metallic silver lipstick flashes brightly beneath the netting. The accessory completes the look by isolating the face within a heavy protective frame."
+          "label": "Fur Hat",
+          "description": "A tall dark fur hat pulled close over the head."
         }
       ]
     },
@@ -145,14 +139,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed White Bouclé Suit",
-          "description": "The deconstructed white bouclé suit folds rigid thick fabric into an aggressive architectural diamond over the torso. It utilizes extreme tailoring to create a shape completely divorced from human anatomy. This structural extreme applies the subversion of traditional femininity by taking a classic ladies-who-lunch textile and mutating it into a sharp combative armor. The stiff white fabric holds deep sharp creases. Thick dark piping borders every erratic panel. The garment asserts an unyielding and imposing physical presence."
+          "label": "White Lantern Dress",
+          "description": "A white dress puffed into a lantern shape, with a textured surface and dark edging, worn with a white collar and long black gloves."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Sheer Hood",
+          "description": "A sheer black hood over the face."
         }
       ]
     },
@@ -162,14 +156,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Quilted Black Silk Coat Dress",
-          "description": "The quilted black silk coat dress structures the body into a massive rigid diamond. It features a high buttoned collar and an aggressive flare at the hips. This structural extreme applies the semiotic sabotage of the uniform by taking the quilted texture of classic outerwear and mutating it into a rigid avant-garde costume. The dark fabric is heavily stitched with a diamond pattern to maintain its sharp angular folds. The front is fastened tightly with a long row of buttons. The garment asserts an unyielding architectural armor that completely overrides biological anatomy."
+          "label": "Button-Front Black Dress",
+          "description": "A black button-front dress with a textured surface and white collar and cuffs, one of the black dresses in the reviews."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Black Hood",
+          "description": "A close black hood over the head and face."
         }
       ]
     },
@@ -179,14 +173,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Mirrored Sequin Embellished Gown",
-          "description": "The mirrored sequin embellished gown falls heavily to the floor in a rigid column of brilliant silver reflections. It is completely paved in small geometric mirrors. This material strategy engages with monolithic massing by transforming the entire body into a solid shimmering monolith. The dense embellishment creates a stiff heavy drape that lacks fluid movement. A white tulle cape explodes outward from the shoulders in stark contrast to the rigid dress. The garment asserts an overwhelming theatrical presence that functions as a highly visible suit of armor."
+          "label": "Embellished Column and Organza",
+          "description": "A column dress of mirrored, lattice embellishment under layers of white organza."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Organza Ruff",
+          "description": "White organza rising around the neck and head."
         }
       ]
     },
@@ -196,20 +190,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Sculptural White Wool Coat",
-          "description": "The sculptural white wool coat aggressively alters the upper silhouette with enormous pointed shoulders that dwarf the head. It creates a rigid triangular volume over the torso. This structural extreme applies the semiotic sabotage of the uniform by mutating a formal overcoat into an imposing almost alien architecture. The dense white fabric features tight rows of fabric-covered buttons. Large angular pockets jut outward from the hips. The outerwear asserts an unyielding and intimidating physical presence."
+          "label": "Sculpted White Coat Dress",
+          "description": "A white coat dress sculpted into points at the shoulders and hips, with a long row of buttons."
         },
         {
           "x": 50,
           "y": 15,
-          "label": "Tulle Mourning Veil",
-          "description": "The tulle mourning veil obscures the entire head within a sheer black dome. It isolates the face behind a dark fragile barrier. This accessory utilizes bodily obfuscation to erase individual identity and enforce the macabre narrative of the collection. The stiff netting is shaped into a rigid oval. The metallic silver lipstick flashes subtly through the mesh. The piece completes the silhouette by emphasizing the uncanny reanimated aesthetic of the staging."
+          "label": "Black Hood",
+          "description": "A black hood above the white coat dress."
         },
         {
           "x": 45,
           "y": 85,
-          "label": "Pointed Wool Train",
-          "description": "The pointed wool train drags heavily across the runway in a long continuous sweep of fabric. It is bordered by signature grosgrain ribbon trimming. This material extension engages with corporeal resurrection by mimicking the dragging burial shrouds of gothic fantasy. The stiff fabric is folded deeply to create a massive structural tail. A row of pointed fabric spikes runs down the center line. The garment completes the dramatic volume by ensuring the model occupies an immense spatial footprint."
+          "label": "Striped Train",
+          "description": "A long scalloped train edged with a red, white and blue stripe."
         }
       ]
     }
@@ -217,29 +211,39 @@
   "tags": {
     "brand": "Thom Browne",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
-    "politics": "The Macabre & Institutional Critique | Subversion of Traditional Femininity | Anti-Essentialism",
-    "theories": "The Uncanny | Semiotic Sabotage of the Uniform | Corporeal Resurrection",
+    "politics": "The Macabre | Subversion of Traditional Femininity",
+    "theories": "The Uncanny",
     "gender": "Womenswear",
-    "materials": "Grey Flannel | Heavy Wool | Tulle (Veils) | Silk | Grosgrain",
+    "materials": "Grey Wool | Tartan | Fur | Organza | Embellishment",
     "geography": "New York (CFDA/NYFW)",
-    "anatomy": "Constricted Volume and Exaggerated Proportions | Monolithic Massing | Sartorial Armour | Bodily Obfuscation (Veiling)",
+    "anatomy": "Constricted Volume and Exaggerated Proportions | Bodily Obfuscation (Veiling)",
     "format": "Theatrical Stage Performance"
   },
   "notes": {
-    "provenance": "This entry indexes Thom Browne's Autumn/Winter 2012 Womenswear collection, famously staged within the wood paneled halls of the New York Public Library. Solidifying Browne's reputation as a high-density research terminal for theatrical image-making, the presentation transformed the institutional setting into a surreal dreamscape. Instead of a traditional runway, the space was populated with wooden caskets. The models emerged from these macabre resting places clad in dark veils and monochromatic tailoring, sporting metallic silver lipstick. Operating completely outside the traditional fashion media ecosystem of trend-based consumption, the collection functioned as a visionary exploration of the uncanny, mapping the intersections of rigid American tailoring and gothic fantasy.",
-    "strategy": "Macabre Staging and Corporeal Resurrection: Browne engineered a highly controlled, cinematic environment by utilizing caskets to illustrate an uncanny state of dreaming and resurrection. This specific spatial volume forced the audience to confront the garments as artifacts of the afterlife, blending the clinical precision of his tailoring with a theatrical, surrealist narrative. Monochromatic Armour: The collection relied on a rigorous, monochromatic palette of black, white, and signature grey. By isolating these tones, Browne stripped away superficial embellishment in favor of uncompromising structural integrity, utilizing heavy wools and flannels to construct garments that act as surrealist armour. Bodily Obfuscation and Exaggerated Proportions: Models were shrouded in tulle veils, effectively erasing individual identity to emphasize the monolithic massing of the clothing. The tailoring warped traditional mid-century silhouettes by deploying inflated shoulders, extreme peplums, and bound layers that actively subverted standard anatomical codes.",
-    "critique": "Semiotic Sabotage of the Uniform: By filtering the rigid codes of the mid-century grey flannel suit through a darkly feminine and gothic lens, Browne engaged in a rigorous audit of American corporate conformity. The collection dismantled the structural power of the uniform, morphing it into an avant-garde costume that questions the boundaries between the living and the dead. The Uncanny and the Anti-Spectacle: While the staging was undeniably theatrical, the clinical execution of the garments provided a forensic analysis of the uncanny. The models functioned as living dolls or reanimated brides, utilizing visionary image-making to challenge societal comfort zones and explore the anxieties surrounding death, beauty, and female bodily autonomy. Institutional Critique: By placing this morbid display inside the hallowed, academic halls of a major public library, Browne actively engaged in institutional critique. The juxtaposition of rigorous academia with subversive visual culture cemented the runway as a cultural artifact rather than a mere commercial exercise."
+    "provenance": "Thom Browne showed his Autumn/Winter 2012 women's collection in New York in February 2012. The show began with ten wooden coffins set in a row. A woman in a grey suit, cast as a kind of rector, introduced them as holding ten beautiful girls who had died for fashion, and in Browne's scenario the girls were brought back to life by their love of fashion. The models climbed out and stood like sentinels while the rest of the cast walked among them. The clothes were described as cocoon silhouettes, strong shoulders, full skirts, tartan and harlequin prints and button-front black dresses, with layered, folded, draped and spiked pieces, tailored jackets and skirts of different lengths stacked on top of one another, and wool scarves made in the shape of foxes, complete with heads and legs, draped over the shoulders.",
+    "strategy": "Browne starts from his own vocabulary, the grey suit, buttoned fronts, white collars and cuffs and a red, white and blue stripe, and then distorts it. Jackets are cropped and given huge curved panels at one shoulder, dresses sprout quilted triangles at the shoulders and hips, and skirts swell into cocoons. Layers of check, tartan and small patterns are stacked like a collage. The palette moves from grey and tartan through camel and black to white, ending with a lantern-shaped white dress, a column of mirrored embellishment under clouds of organza and a sculpted white coat dress with a long, scalloped train. Sheer black hoods cover most heads, and long gloves and pointed boots complete a look that is both prim and ghostly.",
+    "critique": "Cool Hunting found the collection less expected and more toned down than the staging suggested, wearable but still wantonly indulgent, and that tension is the point. The coffins and the girls who died for fashion make a joke about the sacrifices of dressing up, but the clothes underneath are recognisably tailored, buttoned and well made. Browne's method is to push the codes of the conservative suit until they become eerie, and here the effect is less horror than a strange, formal dream."
   },
   "sources": [
     {
-      "title": "Thom Browne New York Womenswear A/W 2012 — Show Report",
-      "publication": "SHOWstudio",
-      "url": "https://showstudio.com/collections/autumn-winter-2012/thom_browne_new_york_womenswear_a_w_2012/show_report",
+      "author": "Shawn Brackbill",
+      "title": "Thom Browne",
+      "publication": "Interview",
+      "date": "2012-02-14",
+      "url": "https://interviewmagazine.com/fashion/fashion-week-backstage-thom-browne",
+      "type": "article"
+    },
+    {
+      "title": "Thom Browne Catwalk Fashion Show New York FW2012",
+      "publication": "Team Peter Stigter",
+      "date": "2012-02-15",
+      "url": "https://www.teampeterstigter.com/new-york/thom-browne-catwalk-fashion-show-new-york-fw2012/",
       "type": "review"
     },
     {
       "title": "Thom Browne Women's Fall 2012",
       "publication": "Cool Hunting",
+      "date": "2012-02-18",
       "url": "https://coolhunting.com/design/thom-browne-women-s-fall-2012",
       "type": "article"
     }
@@ -250,10 +254,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2012-ready-to-wear/thom-browne"
   },
   "vibes": [
-    "dark academia",
-    "gothic tailoring",
-    "the uncanny",
-    "macabre prep",
-    "deconstructed classic"
+    "died for fashion",
+    "wooden coffins",
+    "grey tailoring",
+    "cocoon shapes",
+    "gothic prep"
   ]
 }
