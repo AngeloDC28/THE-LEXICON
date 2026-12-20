@@ -6,7 +6,7 @@
   "year": 2015,
   "season": "SS",
   "published": "2026-05-18",
-  "summary_plain": "Craig Green's models walked barefoot carrying wooden frames like kites and sails tied to their bodies. The show was so moving that some people in the audience cried, and it made his name overnight.",
+  "summary_plain": "In his first solo show, Craig Green sent barefoot men down the runway in quilted jackets and wrapped trousers tied with ribbons, some carrying wooden frames with fabric sails behind them like flags. Some of the audience cried.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/green-ss15/green-ss15-01.jpg",
@@ -14,20 +14,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Quilted Off-White Jacket",
-          "description": "The quilted off-white jacket engulfs the torso in a massive heavily textured textile. It features distinct vertical stitching channels holding dense padding. This material choice engages with the semiotic sabotage of workwear by elevating industrial quilted insulation into a high-fashion runway coat. The bright fabric reflects light softly. The wide sleeves dwarf the arms. The outerwear asserts a hybridized aesthetic combining utilitarian warmth with avant-garde volume."
+          "label": "White Quilted Jacket",
+          "description": "A white quilted jacket with pockets, closed with ribbon ties instead of buttons."
         },
         {
           "x": 45,
           "y": 30,
-          "label": "Fabric Tie Fastenings",
-          "description": "The fabric tie fastenings secure the heavy jacket across the chest and sleeves. They replace traditional zippers or buttons with raw white ribbons. This structural logic utilizes deconstructed assembly to force a delicate fragile closure mechanism onto a heavy piece of outerwear. The matching white ties hang loosely when unfastened. They provide a subtle kinetic movement against the stiff quilted fabric. The detail asserts a posture of vulnerability as strength."
+          "label": "Ribbon Ties",
+          "description": "Long white ribbon ties hanging loose at the front of the jacket."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Quilted Off-White Trousers",
-          "description": "The quilted off-white trousers drop heavily from the waist into a wide bell-shaped silhouette. They mirror the exact texture and vertical stitching of the jacket above. This application of monolithic massing completes a full suit of oppressive synthetic fabric. The stiff material holds deep rigid folds that fall to the bare feet. The hem is uneven and slightly ragged. The trousers assert a ceremonial almost religious volume that completely obscures the legs."
+          "label": "Wide White Trousers",
+          "description": "Wide white trousers with ties falling from the waist, worn barefoot."
         }
       ]
     },
@@ -37,20 +37,20 @@
         {
           "x": 45,
           "y": 15,
-          "label": "Wooden Sail Frame Accessory",
-          "description": "The wooden sail frame accessory extends from the back in a massive geometric structure. It features sheer white muslin stretched across a raw timber frame. This structural extreme applies kinetic extension and corporeal framing. It acts as a sail catching the breeze as the model walks barefoot. The stark white structure isolates the garment as an artifact of a modern spiritual subculture. The accessory asserts an anthropological critique of traditional male stoicism by replacing aggressive posturing with poetic frailty."
+          "label": "Frame and Sail",
+          "description": "A tall wooden frame carried behind the body with a sheer white sail of cotton voile."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed White Shirting",
-          "description": "The deconstructed white shirting wraps the torso in crisp cotton. It features raw edges and an unfastened placket that exposes the chest. This structural intervention utilizes deconstructed assembly that rejects conventional heavy tailoring. It uses a system of simple fabric ties instead of standard buttons. The stark white fabric holds deep irregular creases. The sleeves are pushed up to the elbows. The top asserts a slouchy loose silhouette punctuated by deliberate slits."
+          "label": "White Wrap Shirt",
+          "description": "A long white shirt wrapped and layered over the body."
         },
         {
           "x": 50,
           "y": 75,
-          "label": "Wrapped Cotton Trousers",
-          "description": "The wrapped cotton trousers drop from a heavily knotted waist into a fluid draped volume. They feature an extra panel of fabric tied like a sarong. This material application engages with spiritual asceticism by providing a Zen-like base for the outfit. The pale cotton falls cleanly over bare feet. It lacks any formal creasing or hardware. The trousers complete the look by anchoring the complex top in an aesthetic of monastic retreat."
+          "label": "Wrapped Trousers",
+          "description": "Loose white trousers wrapped at the waist."
         }
       ]
     },
@@ -60,20 +60,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Quilted Metallic Jacket",
-          "description": "The quilted metallic jacket engulfs the upper body in a massive heavily textured silver textile. It features distinct vertical stitching channels holding dense padding. This material choice engages with the semiotic sabotage of workwear by elevating industrial quilted insulation into a high-fashion runway coat. The shiny fabric reflects light intensely. The wide sleeves dwarf the arms. The outerwear asserts a hybridized aesthetic combining utilitarian warmth with avant-garde volume."
+          "label": "Black Striped Quilting",
+          "description": "A black jacket in striped quilting, one of the exploded quilted jackets."
         },
         {
           "x": 45,
           "y": 30,
-          "label": "Fabric Tie Fastenings",
-          "description": "The fabric tie fastenings secure the heavy jacket across the chest. They replace traditional zippers or buttons with raw black ribbons. This structural logic utilizes deconstructed assembly to force a delicate fragile closure mechanism onto a heavy piece of outerwear. The black ties contrast sharply with the metallic silver base. They hang loosely when unfastened. The detail asserts a posture of vulnerability as strength."
+          "label": "Ties at the Chest",
+          "description": "Black ribbon ties fastening the jacket at the chest."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Quilted Metallic Trousers",
-          "description": "The quilted metallic trousers drop heavily from the waist into a wide bell-shaped silhouette. They mirror the exact texture and vertical stitching of the jacket above. This application of spatial volume completes a full suit of oppressive synthetic fabric. The stiff material holds deep rigid folds that fall to the bare feet. The hem is uneven and slightly ragged. The trousers assert a ceremonial almost religious volume that completely obscures the legs."
+          "label": "Quilted Wrap Skirt",
+          "description": "A long quilted black panel wrapped over trousers."
         }
       ]
     },
@@ -83,14 +83,14 @@
         {
           "x": 65,
           "y": 25,
-          "label": "Wooden Sail Frame Accessory",
-          "description": "The wooden sail frame accessory extends from the back in a massive geometric structure. It features sheer black muslin stretched across a raw timber frame. This structural extreme applies kinetic extension and corporeal framing. It acts as a sail catching the breeze as the model walks barefoot. The dark structure isolates the garment as an artifact of a modern spiritual subculture. The accessory asserts an anthropological critique of traditional male stoicism by replacing aggressive posturing with poetic frailty."
+          "label": "Black Sail Frame",
+          "description": "A wooden frame rising above the model with a black voile sail."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed Black Tunic",
-          "description": "The deconstructed black tunic drapes softly over the chest and stomach. It features long fabric ties that loosely bind the waist. This material strategy utilizes deconstructed assembly that rejects conventional heavy tailoring. It is constructed entirely from soft lightweight cotton. The dark fabric absorbs the runway lighting completely. The front slit exposes a sliver of bare skin. The garment asserts a slouchy loose silhouette that embraces vulnerability as strength."
+          "label": "Black Wrap Tunic",
+          "description": "A black wrap tunic with long ties."
         }
       ]
     },
@@ -101,13 +101,13 @@
           "x": 50,
           "y": 30,
           "label": "Cut-Out Jersey Top",
-          "description": "The cut-out jersey top clings tightly to the upper body in pale blue stretch fabric. It features precise circular and oval voids exposing the chest and shoulders. This structural logic utilizes deconstructed assembly to punctuate the tight silhouette with deliberate holes featuring perfectly bound edges. The soft material highlights the natural musculature beneath. The long sleeves are interrupted by matching cut-outs. The top asserts a post-gender modularity that strips away anatomical hyper-focus."
+          "description": "A white long-sleeved top with holes cut through the chest, arms and waist."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Wrapped Cotton Trousers",
-          "description": "The wrapped cotton trousers drop from a heavily knotted waist into a fluid draped volume. They feature an extra panel of fabric tied like a sarong. This material application engages with spiritual asceticism by providing a Zen-like base for the outfit. The pale cotton falls cleanly over bare feet. It lacks any formal creasing or hardware. The trousers complete the look by anchoring the complex top in an aesthetic of monastic retreat."
+          "label": "White Wrapped Trousers",
+          "description": "Full white trousers wrapped and tied at the waist."
         }
       ]
     },
@@ -117,14 +117,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Tied Workwear Jacket",
-          "description": "The tied workwear jacket structures the upper body in a crisp bright blue cotton. It features large functional patch pockets alongside a classic point collar. This material intervention engages with the semiotic sabotage of workwear by treating a banal laborer's jacket with delicate fastening techniques. The fabric tie fastenings secure the front in place of traditional buttons. The boxy fit drops cleanly over the hips. The garment asserts an intense electric blue deployed to project a specific energetic frequency."
+          "label": "Blue Tied Jacket",
+          "description": "A chemical blue jacket fastened with ties."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Fringed Straight-Leg Trousers",
-          "description": "The fringed straight-leg trousers drop rigidly to the ankle in the exact same bright blue cotton. They are heavily adorned with long trailing fabric strips along the side seams. This structural choice applies kinetic extension to the lower body. The thick blue ribbons whip wildly as the model walks barefoot. The crisp fabric holds a slight crease. The waist is largely obscured by the jacket hem. The piece completes the uniform by turning an ordinary work pant into a dynamic spatial object."
+          "label": "Blue Trousers with Cords",
+          "description": "Blue trousers with long cords hanging and flying around the legs."
         }
       ]
     },
@@ -134,20 +134,20 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Quilted Electric Blue Jacket",
-          "description": "The quilted electric blue jacket engulfs the torso in a massive heavily textured textile. It features distinct vertical stitching channels holding dense padding. This material choice engages with the semiotic sabotage of workwear by elevating industrial quilted insulation into a high-fashion runway coat. The bright fabric reflects light intensely. The wide sleeves dwarf the arms. The outerwear asserts a hybridized aesthetic combining utilitarian warmth with avant-garde volume."
+          "label": "Blue Quilted Jacket",
+          "description": "A blue quilted jacket with wide sleeves and pockets."
         },
         {
           "x": 45,
           "y": 30,
-          "label": "Fabric Tie Fastenings",
-          "description": "The fabric tie fastenings secure the heavy jacket across the chest. They replace traditional zippers or buttons with raw black ribbons. This structural logic utilizes deconstructed assembly to force a delicate fragile closure mechanism onto a heavy piece of outerwear. The black ties contrast sharply with the metallic blue base. They hang loosely when unfastened. The detail asserts a posture of vulnerability as strength."
+          "label": "Blue Ties",
+          "description": "Ribbon ties fastening the quilted jacket."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Quilted Electric Blue Trousers",
-          "description": "The quilted electric blue trousers drop heavily from the waist into a wide bell-shaped silhouette. They mirror the exact texture and vertical stitching of the jacket above. This application of spatial volume completes a full suit of oppressive synthetic fabric. The stiff material holds deep rigid folds that fall to the bare feet. The hem is uneven and slightly ragged. The trousers assert a ceremonial almost religious volume that completely obscures the legs."
+          "label": "Blue Quilted Trousers",
+          "description": "Wide blue quilted trousers to the ankle."
         }
       ]
     },
@@ -157,14 +157,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Oversized Denim Topcoat",
-          "description": "The oversized denim topcoat swallows the body in a massive volume of dark blue jean fabric. It features drastically dropped shoulders alongside an unfastened front. This structural extreme applies the concept of vulnerability as strength by overwhelming the wearer in protective fabric while leaving the chest entirely bare. The stiff fabric holds deep heavy folds. The shiny inner lining is exposed as the coat hangs wide open. The garment asserts a defensive slouched posture typical of the designer's anti-fashion ethos."
+          "label": "Long Indigo Coat",
+          "description": "A long indigo coat worn open over a black wrap top."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Wide-Leg Denim Trousers",
-          "description": "The wide-leg denim trousers drop from a high waist into a deeply gathered volume. They provide a heavy utilitarian base for the exposed torso above. This material choice engages with the semiotic sabotage of workwear by utilizing the most ubiquitous casual fabric for a highly dramatic runway silhouette. The dark denim falls to the bare feet without formal creasing. Trailing black ribbons dangle from the waistline. The piece completes the look by fusing extreme architectural volume with aggressively normal casual wear."
+          "label": "Indigo Trousers",
+          "description": "Wide indigo trousers with a frayed hem."
         }
       ]
     },
@@ -174,14 +174,14 @@
         {
           "x": 65,
           "y": 25,
-          "label": "Wooden Sail Frame Accessory",
-          "description": "The wooden sail frame accessory extends from the back in a massive geometric structure. It features sheer black muslin stretched across a raw timber frame. This structural extreme applies kinetic extension and corporeal framing. It acts as a sail catching the breeze as the model walks barefoot. The dark structure isolates the garment as an artifact of a modern spiritual subculture. The accessory asserts an anthropological critique of traditional male stoicism by replacing aggressive posturing with poetic frailty."
+          "label": "Black Sail Frame",
+          "description": "A frame with a dark sail carried high behind the model like a flag."
         },
         {
           "x": 50,
           "y": 45,
-          "label": "Deconstructed Black Tunic",
-          "description": "The deconstructed black tunic drapes softly over the chest and stomach. It features long fabric ties that loosely bind the waist. This material strategy utilizes deconstructed assembly that rejects conventional heavy tailoring. It is constructed entirely from soft lightweight cotton. The dark fabric absorbs the runway lighting completely. The front slit exposes a sliver of bare skin. The garment asserts a slouchy loose silhouette that embraces vulnerability as strength."
+          "label": "Indigo Tunic",
+          "description": "A dark indigo tunic and trousers with ties hanging from the waist."
         }
       ]
     }
@@ -189,37 +189,57 @@
   "tags": {
     "brand": "Craig Green",
     "era": "2010 to 2019; The Rise of Emotional Menswear",
-    "politics": "Gender Transgression & Fluidity | Deconstruction of Working-Class Masculinity",
-    "theories": "Vulnerability as Strength | Spiritual Asceticism | Semiotic Sabotage of Workwear",
+    "politics": "Gender Transgression & Fluidity",
+    "theories": "Vulnerability as Strength | Spiritual Asceticism",
     "gender": "Menswear",
-    "materials": "Quilted Hessian | Muslin | Wood (Scaffolding / Masts) | Cardboard",
+    "materials": "Striped Quilting | Cotton Voile | Cotton | Knitted Jersey | Plywood",
     "geography": "London (BFC)",
-    "anatomy": "Spatial Volume and Kinetic Extension | Deconstructed Assembly (Tie-Fastenings) | Martial Silhouettes (Samurai / Guru)",
+    "anatomy": "Spatial Volume and Kinetic Extension | Deconstructed Assembly (Tie-Fastenings)",
     "format": "Traditional Runway"
   },
   "notes": {
-    "provenance": "This entry indexes Craig Green's inaugural solo runway presentation for Spring/Summer 2015 at London Collections: Men. The show is universally cited as a definitive \"fashion moment,\" famously moving its audience to tears. A look from this collection was selected by Topman's Gordon Richardson as the \"Dress of the Year 2015\" for Bath's Fashion Museum, marking the first time a menswear designer received this institutional honor. Green operated from a highly controlled, anti-spectacle ethos, pivoting away from the heavy opulence of his previous season toward what he termed \"DIY masculinity,\" rooted in his Hendon upbringing among builders and tradesmen.",
-    "strategy": "Kinetic Extensions and Corporeal Framing: Green utilized wood, cardboard, and muslin to create kite-like structures and sail-masts worn by barefoot models. These architectural interventions acted as kinetic extensions of the body, allowing garments to actively catch the breeze and interface with the surrounding spatial volume. Deconstructed Assembly: The collection rejected conventional heavy tailoring and hardware; instead of standard zips or buttons, Green employed a system of simple fabric ties to pull, wrap, and close the garments. This created slouchy, loose silhouettes punctuated by deliberate slits and holes with perfectly bound edges. Monochromatic Asceticism: To maintain rigorous aesthetic focus, the collection utilized a limited palette. Most notably, an intense electric blue was deployed to project a specific energetic frequency, acting as a visual palette cleanser from the extreme multi-tonal prints of previous seasons.",
-    "critique": "Subversion of Hyper-Masculinity: Green engineered an anthropological critique of traditional male stoicism. By sending barefoot models down the runway in sweeping robes that evoked samurais, priests, and gurus, he replaced aggressive posturing with a radical vulnerability. This established a new paradigm where delicacy and emotion exude structural power. Post-Gender Modularity: Although strictly scheduled as a menswear presentation, the fluid geometry of the collection immediately captured a dedicated female clientele. The garments stripped away anatomical hyper-focus, functioning as unisex armor and reflecting the collapsing boundaries of gender-specific semiotics. Spiritual Asceticism: The aesthetic language of the collection operated as a minimalist, almost monastic retreat. Reviewer Tim Blanks noted the \"Zen-like\" quality of the clothing, isolating the garments as artifacts of a modern, spiritual subculture, distinct from the trend-based consumption of the era."
+    "provenance": "Craig Green showed his first solo collection, Spring/Summer 2015, at London Collections: Men in June 2014, after showing with Fashion East and then three seasons on the MAN catwalk. He had been known for crude wooden sculptures that covered the face. This time the structures moved behind the body: angular frames of plywood rose above some of the models, with sheets of cotton voile tied to them, floating like flags or sails. The models walked barefoot to music by Wim Mertens and Enya. The clothes were lightweight wrap jackets and shirts closed with ribbon ties instead of buttons, voluminous utility trousers and exploded quilted jackets in striped quilting, in white, black, a chemical blue and indigo. Green said he wanted it to feel like the end of a silent protest. The show reportedly reduced some of the audience to tears.",
+    "strategy": "The collection is built from a few simple moves. Garments wrap and tie rather than button, so long cords and sashes fly out as the models walk. Quilting, usually a lining, becomes the outside of jackets and trousers, giving them a padded, protective weight. Holes cut through jersey tops and loose, layered trousers give the clothes the look of work uniforms or robes. Colour is reduced to one shade per look, all white, all black, all blue, so that the shapes read clearly. The frames add the drama. Carried like banners, with the voile streaming behind, they turned a row of young men into something between a procession of workers, flag-bearers and pilgrims.",
+    "critique": "Dazed called it a breathtakingly beautiful silent protest and a rare, honest moment for fashion, and Tim Blanks wrote that it was a fashion moment rare enough to be an urban myth, a repudiation of mass, repetitive materialism. Green himself said it was meant to be masculine but with a kind of beauty, rather than something feminine. That balance is what made the show so affecting. The clothes are tough and practical, quilted, tied, built like workwear, but the bare feet, the sails and the slow procession made the men look vulnerable, even devotional. AnOther reported overwhelming critical acclaim, and the show made his name."
   },
   "sources": [
     {
-      "title": "Craig Green London Menswear S/S 2015 — Show Report",
-      "publication": "SHOWstudio",
-      "url": "https://www.showstudio.com/collections/spring-summer-2015/craig_green_london_menswear_s_s_2015/show-report",
+      "author": "Isabella Burley",
+      "title": "Craig Green SS15 Menswear",
+      "publication": "Dazed",
+      "date": "2014-06-17",
+      "url": "https://www.dazeddigital.com/fashion/article/20336/1/craig-green-ss15",
       "type": "review"
     },
     {
-      "title": "Craig Green: The Modern Wanderers",
-      "publication": "METAL Magazine",
-      "url": "https://metalmagazine.eu/post/craig-green-the-modern-wanderers-amrita-pal",
-      "type": "article",
-      "author": "Amrita Pal"
+      "author": "Mhairi Graham",
+      "title": "The Cult of Craig Green",
+      "publication": "AnOther",
+      "date": "2014-06-23",
+      "url": "https://www.anothermag.com/fashion-beauty/3701/the-cult-of-craig-green",
+      "type": "article"
     },
     {
-      "title": "Craig Green's Reimagined Vision of Workwear",
-      "publication": "Grailed",
-      "url": "https://www.grailed.com/drycleanonly/craig-green-master-class",
+      "author": "Dan Thawley",
+      "title": "Craig Green S/S 2015",
+      "publication": "Wallpaper*",
+      "url": "https://wallpaper.com/fashion/fashionweeks/menswear-ss-2015/london/craig-green-ss-2015",
+      "type": "review"
+    },
+    {
+      "author": "Nate Bodansky",
+      "title": "Craig Green 2015 Spring/Summer Collection",
+      "publication": "Hypebeast",
+      "date": "2014-06-18",
+      "url": "https://hypebeast.com/2014/2/craig-green-2015-spring-summer-collection",
+      "type": "article"
+    },
+    {
+      "author": "Maisie Skidmore",
+      "title": "We pick our favourite collections from the menswear shows so far",
+      "publication": "It's Nice That",
+      "date": "2014-06-27",
+      "url": "https://www.itsnicethat.com/articles/menswear-spring-summer-2015",
       "type": "article"
     }
   ],
@@ -229,10 +249,10 @@
     "url": "https://www.vogue.com/fashion-shows/spring-2015-menswear/craig-green"
   },
   "vibes": [
-    "raw menswear",
-    "vulnerable masculinity",
-    "workwear deconstructed",
-    "emotional tailoring",
-    "bare minimum"
+    "silent protest",
+    "wooden frames and sails",
+    "barefoot procession",
+    "ribbon ties",
+    "quilted workwear"
   ]
 }

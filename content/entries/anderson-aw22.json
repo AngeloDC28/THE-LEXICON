@@ -6,7 +6,7 @@
   "year": 2022,
   "season": "AW",
   "published": "2026-05-21",
-  "summary_plain": "Jonathan Anderson showed huge, oddly shaped knits and clothes that seem to sit in the wrong place on the body. It played with what we expect clothes to look like, and his pieces spread fast online.",
+  "summary_plain": "Instead of a runway, JW Anderson had Juergen Teller photograph Hari Nef in the collection and drove the pictures around Milan on billboard vans. The clothes mixed Carrie posters, 1980s cartoons, hairy knits and an inflatable balloon top.",
   "images": [
     {
       "src": "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-01.jpg",
@@ -14,8 +14,8 @@
         {
           "x": 50,
           "y": 65,
-          "label": "Guerrilla Ad-Truck: Pink Anime-Print Look",
-          "description": "This is not a runway photograph but a street document: one of the JW Anderson AW 2022 campaign's oversized box-truck billboards, its side panel wrapped in a vinyl print showing a model in a pink long-sleeved dress bearing a graphic anime-character motif across the skirt, a matching anime-print handbag on her arm, and an enormous black curly wig framing a deliberately overdone glamour-shot face. Wheatpasted onto working delivery trucks driven through Milan rather than displayed in a gallery or magazine, the campaign collapses runway image and street advertising into a single object — a Dadaist détournement of commercial signage that welds the fashion image directly to the vehicle that would otherwise sell soap or soda."
+          "label": "Cartoon Print on a Van",
+          "description": "A billboard van in Milan showing Hari Nef in a curly black wig and a pink dress printed with a Run Hany cartoon character."
         }
       ]
     },
@@ -25,8 +25,8 @@
         {
           "x": 55,
           "y": 60,
-          "label": "Guerrilla Ad-Truck: 'Carrie' Jacket Look",
-          "description": "A separate billboard truck, photographed at night beside passing traffic, carries a close-cropped image of a model in a black jacket collaged with fragments of found photography and a hand-scrawled slogan reading 'TAKE CARRIE TO THE...'. She holds a small round clutch bag stencilled with the word 'CARRIE' in red block letters, her hair styled into a loose strawberry-blonde perm. The collaged, tabloid-clipping surface of the jacket and the deliberately campy, B-movie reference in the text align the campaign with camp's affection for degraded, low-culture image sources, continuing the collection's interest in surrealist domesticity and mass-produced glamour."
+          "label": "Carrie Print Jacket",
+          "description": "A night-time van picture of Nef in a blonde bob and a black jacket printed with posters for Carrie, holding a bag reading 'CARRIE'."
         }
       ]
     },
@@ -36,14 +36,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Tinsel-Fringed Crop Top",
-          "description": "The tinsel-fringed crop top covers the upper torso in a highly textured pink synthetic yarn. It features a high funnel neckline and elongated dolman sleeves that taper to the wrist. This material application utilizes the semiotic sabotage of the party decoration by transforming a cheap festive tinsel texture into a dense architectural knit shell. The fuzzy fibre creates a chaotic visual noise that absorbs studio light unevenly. The cropped hem exposes the midriff above a matching skirt. The garment asserts a posture of calculated post-pandemic absurdity, dressing the body in what reads as party streamers rather than couture yarn."
+          "label": "Hairy Pink Knit",
+          "description": "A cropped pink jumper in a long, hairy knit."
         },
         {
           "x": 50,
           "y": 65,
-          "label": "Tinsel-Fringed Cutout Midi Skirt",
-          "description": "The tinsel-fringed midi skirt continues the same dense pink synthetic yarn down the body, its hem cut with a sharp diagonal slit that exposes one knee, while matching fringed leg warmers pool over open-toe silver sandals below. The exaggerated texture running unbroken from sweater to legwarmer removes any visual seam between garment categories — top, skirt, and hosiery all read as a single continuous fibrous surface. The look's uniform pink density transforms the wearer into a soft, faintly comic monochrome object, consistent with the collection's recurring interest in absurd, non-human textures applied to the body."
+          "label": "Hairy Knit Trousers",
+          "description": "Matching hairy trousers with holes at the knees, the hairy trousers of the campaign."
         }
       ]
     },
@@ -53,14 +53,14 @@
         {
           "x": 50,
           "y": 30,
-          "label": "Inflatable Tube Bandeau",
-          "description": "The inflatable tube bandeau acts as a rigid horizontal barrier across the chest, constructed from thick black patent tubes stacked like a segmented rib cage or a party balloon column. It sits away from the body on its own internal structure rather than following the natural curve of the bust. This replaces a traditional bodice with an object borrowed from cheap party decoration, engaging directly with corporeal distortion through trapped, alien componentry. The glossy black surface catches the studio lighting sharply, asserting an uncomfortable, deliberately non-anatomical upper architecture."
+          "label": "Inflatable Balloon Bandeau",
+          "description": "A black bandeau made from an inflatable balloon, worn with a curly black wig."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Sweeping Black Fringe Skirt",
-          "description": "Below the rigid bandeau, an immense black fringe skirt swings from the hips in long strands of synthetic fibre, whipping outward as the model shifts her weight so that the legs disappear entirely beneath a churning dark mass. The stark contrast between the bandeau's total rigidity and the skirt's total kinetic looseness stages the same corporeal-distortion logic as the top through the opposite structural method — instead of trapped componentry, exaggerated fibrous volume — producing a silhouette that oscillates between architecture and animal pelt."
+          "label": "Shaggy Black Skirt",
+          "description": "A long black skirt covered in shaggy fringe that sways around the legs."
         }
       ]
     },
@@ -70,14 +70,14 @@
         {
           "x": 50,
           "y": 45,
-          "label": "Printed Metallic Balloon Dress",
-          "description": "The printed metallic dress wraps the body in a stiff silver textile scrawled with fragmented lettering and gathered at the waist into an asymmetric ruffled peplum, its hem printed with a row of glossy black, cream, and gold spheres reading as a string of deflated or discarded party balloons. Draped over one shoulder with a matching printed bow, the dress takes the ultimate symbol of celebration and renders it in a slightly tarnished, crumpled register rather than a bright one. The garment asserts a theatrical, faintly melancholic volume consistent with the collection's semiotic sabotage of party imagery."
+          "label": "One-Shoulder Print Dress",
+          "description": "A one-shoulder dress in a shiny silver print with a ruffle at the shoulder and hip."
         },
         {
           "x": 33,
           "y": 32,
-          "label": "Printed Red Handbag",
-          "description": "A rounded red leather handbag hangs from the model's raised hand, its surface printed with the same collaged photographic and graphic motifs that recur across the dress and campaign, set against the same saturated red as the bag's structure. This accessory carries the print's chaotic visual narrative onto functional hardware in the manner of surrealist domesticity, ensuring that even the most utilitarian object in the look — a bag meant to hold things — is absorbed into the collection's total image-surface logic rather than left as plain, unprinted leather."
+          "label": "Red Bag",
+          "description": "A small red bag held up beside the head."
         }
       ]
     },
@@ -87,8 +87,8 @@
         {
           "x": 45,
           "y": 60,
-          "label": "Guerrilla Ad-Truck: Reclining Figure Look",
-          "description": "This billboard panel breaks from the standing full-length format used elsewhere in the campaign: a model lies flat on the studio floor, both legs raised straight into the air to display a pair of gold metallic heeled sandals and a matching gold handbag looped over one ankle, while a shock of red fibrous texture — hair or a fur-trimmed hood — spills around her head at the bottom of the frame. The truck's hand-lettered 'JWA JT' signage runs beneath the image like a caption. The horizontal, off-kilter pose treats the billboard less as a coherent fashion photograph than as a piece of absurdist choreography stretched across the side of a moving vehicle."
+          "label": "Van with Reclining Pose",
+          "description": "A billboard van showing Nef lying on her back with her legs in the air, lettered with 'JWA' and 'JT'."
         }
       ]
     },
@@ -98,14 +98,14 @@
         {
           "x": 50,
           "y": 35,
-          "label": "Glossy Blue Leather Biker Jacket",
-          "description": "The glossy blue leather biker jacket structures the upper body in a highly reflective bright hide, its multiple zippered pockets and cropped moto cut worn open over a plain black bandeau top. This outerwear choice applies the subversion of the mundane by rendering a basic biker jacket in a blinding, almost synthetic pop-art blue. The stiff leather holds sharp creases at the elbows as both arms raise overhead. The saturated colour contrasts violently with the white trousers below. The jacket asserts an imposing, highly visible upper carapace over an otherwise soft silhouette."
+          "label": "Blue Leather Jacket",
+          "description": "A glossy blue leather jacket over a black bandeau, with a cartoon print bag."
         },
         {
           "x": 50,
           "y": 70,
-          "label": "Balloon-Studded White Trousers",
-          "description": "The balloon-studded white trousers drop from the waist in a wide gathered volume, entirely covered edge to edge in hundreds of soft white latex balloon-like petals stitched on as texture. This material extreme engages directly with corporeal distortion via trapped componentry, appending cheap party debris to the legs as if it were embroidery. The dense rubbery texture obscures the trousers' actual cut entirely, bunching awkwardly above silver mule heels. The garment completes the silhouette by carrying the collection's balloon motif from printed surface into literal three-dimensional object."
+          "label": "Tufted White Trousers",
+          "description": "White trousers covered in rows of soft tufts."
         }
       ]
     },
@@ -115,8 +115,8 @@
         {
           "x": 45,
           "y": 55,
-          "label": "Guerrilla Ad-Truck: Green Sequin Dress Diptych",
-          "description": "Mounted on the flank of a box truck, this billboard presents two campaign images side by side: a full-length shot of a model in a dark green sequinned mini dress with dangling fringe earrings, and beside it a tight close-up of the same exaggerated blonde wig and heavily lined eyes. The diptych format borrows directly from tabloid and mall-photography layouts — full body next to beauty close-up — a vernacular the campaign deliberately mimics rather than parodies from a distance. Installed on the street rather than in a fashion magazine, the poster continues the collection's argument that advertising imagery and clothing are functionally the same category of object."
+          "label": "Van with Green Dress",
+          "description": "A van showing two pictures of Nef in a blonde wig and a short green dress."
         }
       ]
     },
@@ -126,8 +126,8 @@
         {
           "x": 50,
           "y": 55,
-          "label": "Guerrilla Ad-Truck: Red Tracksuit Look",
-          "description": "The billboard truck's night-lit panel shows a model in a red tracksuit printed with the same anime-character graphic seen elsewhere in the campaign, one fist raised theatrically, a small clutch bag shaped like a cassette player swinging from her wrist. The oversized black curly wig repeats across multiple looks in the campaign, functioning as a unifying costume element rather than an individual styling choice. The hand-lettered 'JWA JT' tag repeating along the base of the truck reads as both graffiti signature and brand mark, blurring authorship between street tagging and official campaign design."
+          "label": "Cartoon Tracksuit",
+          "description": "A van showing Nef in red track pants and a red and white tracksuit top printed with a cartoon character."
         }
       ]
     },
@@ -137,8 +137,8 @@
         {
           "x": 40,
           "y": 55,
-          "label": "Guerrilla Ad-Truck: Black Gown Look",
-          "description": "Here the truck's billboard panel shows a model in a black one-shoulder gown, her curled dark wig loose across bare shoulders as she reaches one hand down toward the ground in a deliberately awkward, unglamorous pose. A small graphic logo is visible printed low on the skirt. Photographed against a plain grey studio backdrop and then blown up to the scale of a delivery truck, the image's original intimacy is destroyed by the sheer scale of the reproduction — the billboard format itself becomes the primary formal event, dwarfing the garment it depicts."
+          "label": "Van with Black Gown",
+          "description": "A van showing Nef in a long black gown, crouching towards the camera."
         }
       ]
     }
@@ -146,30 +146,38 @@
   "tags": {
     "brand": "JW Anderson",
     "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
-    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity | Queer Theory & Subcultural Systems",
-    "theories": "Surrealism | Postmodernism | Object-Oriented Ontology | Aesthetic Philosophy",
+    "politics": "Queer Theory & Subcultural Systems",
+    "theories": "Surrealism | Postmodernism | Camp",
     "gender": "Womenswear | Menswear",
-    "materials": "Sculptural Intarsia Knit | Felted Wool | Printed Denim | Structural Cotton Twill | Resin-Coated Leather",
+    "materials": "Hairy Knits | Printed Jersey | Leather | Inflatable Vinyl | Feathers and Fringe",
     "geography": "London (BFC)",
-    "anatomy": "Displaced Anatomy and Padding | Modular Componentry | Anatomical Interaction | Monolithic Massing",
-    "format": "Traditional Runway"
+    "anatomy": "Displaced Anatomy and Padding",
+    "format": "Guerrilla / Street Presentation"
   },
   "notes": {
-    "provenance": "Jonathan Anderson presented JW Anderson's Autumn/Winter 2022 collection in February 2022 at the Saatchi Gallery in London, staging it during London Fashion Week as a homecoming of sorts: Anderson typically shows in London for the women's collections and in Milan for men's, but had consolidated both into a single joint presentation. The collection arrived during a period in which Anderson had achieved a level of critical and cultural visibility unusual for an independent British designer — his work at Loewe had established him as one of the most intellectually ambitious creative directors working in the luxury system, and the JW Anderson label had developed a reputation for producing runway moments that generated immediate cultural traction, from the pigeon-bag controversy of AW 2021 to the viral TikTok recreations of his patchwork cardigans. AW 2022 continued this trajectory, presenting a collection built around extreme volume, craft-intensive knitwear, and the deliberate disruption of expected proportions.",
-    "strategy": "Anderson's structural strategy centred on the subversion of the silhouette through deliberate anatomical dislocation: garments that misidentified or displaced the body's expected contours. Sculptural intarsia knitwear produced torso-length garments in which the relationship between garment and body was systematically ambiguous — knitted forms that read as clothing at one scale and as sculptural objects at another. The proportional system was consistently extreme: very narrow legs against very wide shoulders; very long bodices against very short skirts. Felted wool outerwear was structured to maintain its form independently of the body wearing it, producing coats that functioned as wearable architecture.",
-    "critique": "Anderson's practice — at both JW Anderson and Loewe — constitutes the most sustained contemporary argument for fashion as an intellectual practice conducted through objects rather than images. His AW 2022 collection extends this argument through its treatment of craft: the intarsia knitwear is not decorative but structural, not applied but integral to the garment's form. The collection raises the question that Anderson's work consistently poses: at what point does a garment become an object, and at what point does it remain clothing? The answer his practice implies is that this distinction is less stable than fashion discourse usually assumes — that the most interesting garments occupy the space where clothing and object become indistinguishable, and that this indistinguishability is a form of critical intelligence about what fashion can do."
+    "provenance": "JW Anderson did not show its Autumn/Winter 2022 women's collection on a runway. On the last day of Milan Fashion Week, in February 2022, white vans carrying billboards drove to locations around Milan, each blown up with a picture of the American model and actor Hari Nef in the collection. The campaign had three phases. Juergen Teller photographed Nef in the studio, in a series of wigs that changed her persona from look to look. Loïc Prigent made a short mock documentary, 'Falling for Fall', in which Nef walked through the studio and atelier and kept falling over, getting up in a new outfit each time. Then the studio pictures and film stills went onto the vans, which Teller photographed again beside the Duomo, building sites, graffitied road signs and rubbish bins. The references included posters for the 1976 horror film Carrie printed on shirts and trousers, characters from the 1980s Korean cartoon Run Hany on tracksuit tops and bags, chandeliers and balloons.",
+    "strategy": "The pictures make the clothes part of a joke about fashion's self-importance. In the studio Nef poses stiffly or sprawls on the floor, and the clothes are just as playful: a cropped pink jumper and trousers in a long, hairy knit, a black bandeau made from an inflatable balloon over a skirt of shaggy black fringe, a one-shoulder dress in a shiny print with a red bag, a blue leather jacket over white trousers covered in tufts, red track pants with a cartoon tracksuit top. On the vans the same images look like cheap advertising, parked in the everyday city. Hair, too, is a garment here. As the press notes put it, a change of hairdo completely flips the persona.",
+    "critique": "'I think sometimes we take ourselves incredibly seriously,' Anderson told AnOther, and the campaign is a reply to that. Since the pandemic Anderson and Teller had made a run of offbeat lookbooks, and this one took the images out of the fashion system altogether and putting them on the street. The Impression called it a very smart and fun way to develop a collection. It also shows how a brand without a runway can still make an event: the vans, the film and the photographs together did the work of a show, and they could be seen by anyone walking through Milan."
   },
   "sources": [
     {
-      "title": "JW Anderson Focuses on Fun for its FW22 Men's and Pre-Fall 2022 Women's Collection",
-      "publication": "Hypebeast",
-      "url": "https://hypebeast.com/2022/1/jw-anderson-fall-winter-2022-collection-runway",
-      "type": "review"
+      "title": "Juergen Teller Shoots Hari Nef for JW Anderson",
+      "publication": "AnOther",
+      "date": "2022-02-28",
+      "url": "https://www.anothermag.com/fashion-beauty/13917/juergen-teller-shoots-hari-nef-for-jw-anderson",
+      "type": "article"
     },
     {
-      "title": "JW Anderson Autumn/Winter 2022",
-      "publication": "AnOther Magazine",
-      "url": "https://www.anothermag.com/fashion-beauty/gallery/12140/jw-anderson-autumn-winter-2022/37",
+      "author": "Mark Wittmer",
+      "title": "JW Anderson Fall/Winter 2022 Ad Campaign",
+      "publication": "The Impression",
+      "url": "https://theimpression.com/jw-anderson-fall-winter-2022-ad-campaign/",
+      "type": "article"
+    },
+    {
+      "title": "JW Anderson Autumn/Winter 2022 Womenswear (gallery)",
+      "publication": "AnOther",
+      "url": "https://www.anothermag.com/fashion-beauty/gallery/12216/jw-anderson-autumn-winter-2022-womenswear/0",
       "type": "article"
     }
   ],
@@ -179,10 +187,10 @@
     "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/j-w-anderson"
   },
   "vibes": [
-    "surreal objects",
-    "gender bending",
-    "art-fashion crossover",
-    "body horror chic",
-    "conceptual weird"
+    "billboard vans",
+    "Juergen Teller",
+    "Carrie posters",
+    "wig changes",
+    "unglamorous humour"
   ]
 }
