@@ -3,14 +3,15 @@
  * Nexus connections panel with force-directed graph and list views.
  */
 
-import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=005f321';
-import { AppState } from './core-state.js?v=005f321';
-import { getTranslation } from './translations.js?v=005f321';
-import { safeCover } from './categories.js?v=005f321';
+import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=00d1c8b';
+import { AppState } from './core-state.js?v=00d1c8b';
+import { getTranslation } from './translations.js?v=00d1c8b';
+import { safeCover } from './categories.js?v=00d1c8b';
 
 // Track active simulation cleanup across re-opens
 let _cancelSim = null;
 let _currentView = 'graph'; // 'graph' | 'list'
+let _viewPicked = false;     // true once the reader chooses a tab
 let _lastEntry = null;
 let _lastConnections = null;
 let _lastCallbacks = null;
@@ -48,12 +49,15 @@ export function openConnectionMatrix(entryId, archiveData, callbacks) {
   const tabList     = $('nexus-tab-list');
   if (tabGraph && !tabGraph._nexusBound) {
     tabGraph._nexusBound = true;
-    tabGraph.addEventListener('click',    () => setNexusView('graph'));
-    tabTimeline.addEventListener('click', () => setNexusView('timeline'));
-    tabList.addEventListener('click',     () => setNexusView('list'));
+    tabGraph.addEventListener('click',    () => { _viewPicked = true; setNexusView('graph'); });
+    tabTimeline.addEventListener('click', () => { _viewPicked = true; setNexusView('timeline'); });
+    tabList.addEventListener('click',     () => { _viewPicked = true; setNexusView('list'); });
   }
 
-  setNexusView(_currentView, true);
+  // Phones open on the List: the graph is unreadable at 375px (spec 4.9).
+  // Once the reader picks a tab, that choice sticks for the visit.
+  const phone = window.matchMedia('(max-width: 767px)').matches;
+  setNexusView(phone && !_viewPicked ? 'list' : _currentView, true);
 }
 
 const TABS = ['graph', 'timeline', 'list'];

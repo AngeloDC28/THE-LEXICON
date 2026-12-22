@@ -2,15 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion } from './core-utils.js?v=005f321';
-import { AppState, updateHash } from './core-state.js?v=005f321';
-import { getFilteredEntries } from './search-engine.js?v=005f321';
-import { getTranslation } from './translations.js?v=005f321';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=005f321';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=005f321';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=005f321';
-import { safeCover } from './categories.js?v=005f321';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=005f321';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=00d1c8b';
+import { AppState, updateHash } from './core-state.js?v=00d1c8b';
+import { getFilteredEntries } from './search-engine.js?v=00d1c8b';
+import { getTranslation } from './translations.js?v=00d1c8b';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=00d1c8b';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=00d1c8b';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=00d1c8b';
+import { safeCover } from './categories.js?v=00d1c8b';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=00d1c8b';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -366,8 +366,22 @@ function renderMobileIntro(entry) {
   const summary = entry.summary_plain ? getTranslation(entry.summary_plain, lang) : '';
   el.innerHTML = `
     <h1 class="dmi-title">${escapeHtml(brand)}<span class="dmi-when">${escapeHtml(when)}${subtitle ? ' · ' + escapeHtml(subtitle) : ''}</span></h1>
-    <span class="detail-accent-tag" data-cat="${cat}">${escapeHtml(categoryPlain(cat).toUpperCase())}</span>
+    <div class="dmi-row">
+      <span class="detail-accent-tag" data-cat="${cat}">${escapeHtml(categoryPlain(cat).toUpperCase())}</span>
+      <button type="button" class="dmi-share" aria-label="Share this show">Share ↗</button>
+    </div>
     ${summary ? `<p class="dmi-summary">${escapeHtml(summary)}</p>` : ''}`;
+  // The phone's own share sheet, with the plain summary as the text (spec
+  // 4.10). Where there is none (most desktops), copy the link instead.
+  el.querySelector('.dmi-share')?.addEventListener('click', async () => {
+    const url = `${window.location.origin}/entry/${entry.id}`;
+    const title = entry.title || brand;
+    if (navigator.share) {
+      try { await navigator.share({ title: `${title} · THE LEXICON`, text: summary || title, url }); } catch { /* dismissed */ }
+      return;
+    }
+    try { await navigator.clipboard.writeText(url); showToast('Link copied'); } catch { showToast(url); }
+  });
 }
 
 function renderBreadcrumb(entry) {

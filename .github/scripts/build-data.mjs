@@ -27,7 +27,7 @@
  *   3. Run `npm run build-data` (also runs in preflight on every deploy).
  *   4. Commit the JSON and the updated database.js (data/ is rebuilt on deploy).
  */
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -47,6 +47,12 @@ const missing = order.filter(id => !filesInDir.has(id));
 if (orphan.length)  throw new Error('entries on disk but not in order.json: ' + orphan.join(', '));
 if (missing.length) throw new Error('ids in order.json but no entry file: ' + missing.join(', '));
 
+// Average colour of each cover (written by cover-colors.mjs), used as the
+// grid card's placeholder while the photo loads. Optional: a show without one
+// just gets the plain card background.
+const COLORS_FILE = join(ROOT, 'content', 'cover-colors.json');
+const coverColors = existsSync(COLORS_FILE) ? JSON.parse(readFileSync(COLORS_FILE, 'utf8')) : {};
+
 const archive = order.map(id => {
   const { $schema, ...entry } = JSON.parse(readFileSync(join(ENTRIES, id + '.json'), 'utf8'));
   return entry;
@@ -59,6 +65,7 @@ function light(entry) {
   return {
     ...rest,
     note_keys: NOTE_KEYS.filter(k => notes?.[k]),
+    ...(coverColors[entry.id] ? { cover_color: coverColors[entry.id] } : {}),
     images: (entry.images || []).map(img => ({
       ...img,
       hotspots: (img.hotspots || []).map(({ description, ...spot }) => spot),

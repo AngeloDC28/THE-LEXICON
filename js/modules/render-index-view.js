@@ -10,14 +10,14 @@
  * Keyboard-navigable (j/k for rows, Enter to open, /, ?, V, I).
  * Toggle persists in localStorage as 'lexicon.view-mode' (visual | index).
  */
-import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=005f321';
-import { AppState } from './core-state.js?v=005f321';
-import { getFilteredEntries } from './search-engine.js?v=005f321';
-import { getTranslation } from './translations.js?v=005f321';
+import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=00d1c8b';
+import { AppState } from './core-state.js?v=00d1c8b';
+import { getFilteredEntries } from './search-engine.js?v=00d1c8b';
+import { getTranslation } from './translations.js?v=00d1c8b';
 
 // Axis mapping and names live in categories.js (shared with the build
 // scripts); re-exported here so existing imports keep working.
-import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=005f321';
+import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=00d1c8b';
 export { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName };
 
 // Extract a short label from a long politics tag.

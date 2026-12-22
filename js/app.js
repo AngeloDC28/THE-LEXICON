@@ -10,29 +10,29 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=005f321';
+import { imageDimensions } from './modules/image-dimensions.js?v=00d1c8b';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=005f321';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=00d1c8b';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=005f321';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=005f321';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=005f321';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=005f321';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=005f321';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=00d1c8b';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=00d1c8b';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=00d1c8b';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=00d1c8b';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=00d1c8b';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=005f321';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=005f321';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=005f321';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=005f321';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=005f321';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=005f321';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=005f321';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=005f321';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=005f321';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=005f321';
-import { renderGlossaryModal } from './modules/glossary.js?v=005f321';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=005f321';
+import { switchView } from './modules/navigation.js?v=00d1c8b';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=00d1c8b';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=00d1c8b';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=00d1c8b';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=00d1c8b';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=00d1c8b';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=00d1c8b';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=00d1c8b';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=00d1c8b';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=00d1c8b';
+import { renderGlossaryModal } from './modules/glossary.js?v=00d1c8b';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=00d1c8b';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -56,6 +56,7 @@ const callbacks = {
       btn.style.opacity = saved ? '1' : '0.4';
       btn.setAttribute('aria-pressed', String(saved));
     }
+    syncMobileSaveButton(id);
     // The bookmark list lives in localStorage, outside the search cache
     // key — without this the "Saved" view kept showing an entry after it
     // was un-bookmarked.
@@ -66,7 +67,7 @@ const callbacks = {
     const modal = $(id + '-modal');
     if (modal) { modal.classList.add('hidden'); restoreFocus(); }
   },
-  addRecentlyViewed: (id) => addRecentlyViewed(id, archiveData, callbacks),
+  addRecentlyViewed: (id) => { addRecentlyViewed(id, archiveData, callbacks); syncMobileSaveButton(id); },
   updateMetaForEntry: updateMetaForEntry,
   extractAccentColor: extractAccentColor,
   resetMeta: resetMeta,
@@ -81,7 +82,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=005f321');
+  const { archiveData: staticData } = await import('../database.js?v=00d1c8b');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -1363,6 +1364,8 @@ function setupEventListeners() {
   }
   $('btn-cmd-palette-hint')?.addEventListener('click', openCmdPalette);
   $('btn-hero-search')?.addEventListener('click', openCmdPalette);
+  $('btn-header-search')?.addEventListener('click', openCmdPalette);
+  $('btn-cmd-close')?.addEventListener('click', () => { toggleCmdPalette(archiveData, callbacks); restoreFocus(); });
   $('btn-kbd-help-footer')?.addEventListener('click', showKeyboardHelp);
 
   // Cite Entry modal: build BibTeX + Chicago + permalink for the active entry
@@ -1438,8 +1441,11 @@ function setupEventListeners() {
   $('btn-save-to-folder')?.addEventListener('click', () => {
     openSaveFolderModal();
   });
+  // Phones: one tap saves the show on this device, no sign-in (spec 4.10).
+  // Signed-in readers still get their folders.
   $('btn-save-folder-mobile')?.addEventListener('click', () => {
-    openSaveFolderModal();
+    if (currentUser) { openSaveFolderModal(); return; }
+    if (AppState.selectedEntryId) toggleBookmark(AppState.selectedEntryId, callbacks);
   });
 
   $('btn-export-all-folders')?.addEventListener('click', () => exportAllFolders());
@@ -1646,10 +1652,7 @@ function setupEventListeners() {
     if (!sheet) return;
     sheet.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
-    syncMobileSheetChips();
-    syncYearRangeSlider();
-    updateMobileSheetUrl();
-    updateMbsResultCount();
+    renderMobileSheet();
     const closeBtn = $('btn-mobile-filter-close');
     if (closeBtn) requestAnimationFrame(() => closeBtn.focus());
     trapFocus(sheet);
@@ -1670,61 +1673,40 @@ function setupEventListeners() {
   $('btn-mobile-filter-close')?.addEventListener('click', closeMobileSheet);
   $('mobile-sheet-backdrop')?.addEventListener('click', closeMobileSheet);
 
-  // Chip toggle in bottom sheet
-  document.querySelectorAll('.mbs-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      const filterKey = chip.dataset.mbsFilter;
-      const val = chip.dataset.mbsVal;
-      const current = AppState.filters[filterKey] || '';
-      const activeVals = current.split('|').map(s => s.trim()).filter(Boolean);
-      const idx = activeVals.indexOf(val);
-      if (idx >= 0) { activeVals.splice(idx, 1); } else { activeVals.push(val); }
-      AppState.filters[filterKey] = activeVals.length ? activeVals.join('|') : null;
-      syncMobileSheetChips();
-      updateMobileSheetUrl();
-      updateMbsResultCount();
-    });
+  // One delegated handler for every chip in the sheet: big idea, decade and
+  // sort are single-choice (tap again to clear); "More filters" chips add to
+  // AppState.filters like the desktop sidebar does.
+  $('mobile-filter-sheet')?.addEventListener('click', (e) => {
+    const chip = e.target.closest('.mbs-chip');
+    if (!chip) return;
+    if (chip.dataset.mbsIdea) {
+      AppState.analyticalCat = AppState.analyticalCat === chip.dataset.mbsIdea ? null : chip.dataset.mbsIdea;
+    } else if (chip.dataset.mbsDecade) {
+      const d = parseInt(chip.dataset.mbsDecade, 10);
+      const on = AppState.yearRange?.min === d && AppState.yearRange?.max === d + 9;
+      AppState.yearRange = on ? { min: 1980, max: 2025 } : { min: d, max: d + 9 };
+    } else if (chip.dataset.mbsSort) {
+      AppState.sortMode = chip.dataset.mbsSort;
+    } else if (chip.dataset.mbsFilter) {
+      const key = chip.dataset.mbsFilter, val = chip.dataset.mbsVal;
+      const vals = (AppState.filters[key] || '').split('|').map(v => v.trim()).filter(Boolean);
+      const at = vals.indexOf(val);
+      if (at >= 0) vals.splice(at, 1); else vals.push(val);
+      AppState.filters[key] = vals.length ? vals.join('|') : null;
+    } else return;
+    invalidateSearchCache();
+    renderMobileSheet();
   });
 
   $('btn-mbs-clear')?.addEventListener('click', () => {
     AppState.filters = emptyFilters();
+    AppState.analyticalCat = null;
     AppState.yearRange = { min: 1980, max: 2025 };
-    syncMobileSheetChips();
-    syncYearRangeSlider();
-    updateMobileSheetUrl();
-    updateMbsResultCount();
-  });
-
-  $('btn-mbs-apply')?.addEventListener('click', closeMobileSheet);
-
-  // Year range dual-thumb slider
-  const minInput = $('mbs-year-min');
-  const maxInput = $('mbs-year-max');
-  function updateYearRangeUI() {
-    if (!minInput || !maxInput) return;
-    const mn = parseInt(minInput.value);
-    const mx = parseInt(maxInput.value);
-    const span = 2025 - 1980;
-    const fill = $('mbs-year-fill');
-    if (fill) {
-      fill.style.left  = ((mn - 1980) / span * 100) + '%';
-      fill.style.right = ((2025 - mx)  / span * 100) + '%';
-    }
-    const label = $('mbs-year-label');
-    if (label) label.textContent = (mn === 1980 && mx === 2025) ? 'ALL' : `${mn}–${mx}`;
-    AppState.yearRange = { min: mn, max: mx };
     invalidateSearchCache();
-    updateMobileSheetUrl();
-    updateMbsResultCount();
-  }
-  minInput?.addEventListener('input', () => {
-    if (parseInt(minInput.value) >= parseInt(maxInput.value)) minInput.value = parseInt(maxInput.value) - 1;
-    updateYearRangeUI();
+    renderMobileSheet();
   });
-  maxInput?.addEventListener('input', () => {
-    if (parseInt(maxInput.value) <= parseInt(minInput.value)) maxInput.value = parseInt(minInput.value) + 1;
-    updateYearRangeUI();
-  });
+
+  $('btn-mbs-apply')?.addEventListener('click', () => { closeMobileSheet(); syncHashFromState(); });
 }
 
 // ── Mobile bottom-sheet helpers ──────────────────────────────────────
@@ -1743,7 +1725,7 @@ function syncMobileSheetChips() {
     .flatMap(v => v.split('|').filter(Boolean)).length;
   const yr = AppState.yearRange || { min: 1980, max: 2025 };
   const yearActive = yr.min > 1980 || yr.max < 2025 ? 1 : 0;
-  const total = tagTotal + yearActive;
+  const total = tagTotal + yearActive + (AppState.analyticalCat ? 1 : 0);
   const badge = $('mobile-filter-count');
   if (badge) {
     badge.textContent = total;
@@ -1751,41 +1733,34 @@ function syncMobileSheetChips() {
   }
 }
 
-function syncYearRangeSlider() {
-  const minInput = $('mbs-year-min');
-  const maxInput = $('mbs-year-max');
-  if (!minInput || !maxInput) return;
-  const { min, max } = AppState.yearRange || { min: 1980, max: 2025 };
-  minInput.value = min;
-  maxInput.value = max;
-  const span = 2025 - 1980;
-  const fill = $('mbs-year-fill');
-  if (fill) {
-    fill.style.left  = ((min - 1980) / span * 100) + '%';
-    fill.style.right = ((2025 - max)  / span * 100) + '%';
-  }
-  const label = $('mbs-year-label');
-  if (label) label.textContent = (min === 1980 && max === 2025) ? 'ALL' : `${min}–${max}`;
-}
-
-function updateMobileSheetUrl() {
-  const urlEl = $('mbs-shareable-url');
-  if (!urlEl) return;
-  const params = new URLSearchParams();
-  for (const [k, v] of Object.entries(AppState.filters)) {
-    if (v) params.set(k, v);
-  }
+// Filter sheet (spec 4.7): plain big ideas, decades and sort as chips, built
+// from the same names as the axis cards, plus the live result count.
+const MBS_DECADES = [1980, 1990, 2000, 2010, 2020];
+const MBS_SORTS = [['default', 'Our order'], ['year-desc', 'Newest'], ['year-asc', 'Oldest'], ['brand-az', 'Designer A–Z']];
+function renderMobileSheet() {
+  const chip = (attrs, label, on) =>
+    `<button type="button" class="mbs-chip${on ? ' active' : ''}" aria-pressed="${on}" ${attrs}>${label}</button>`;
+  const ideas = $('mbs-idea-chips');
+  if (ideas) ideas.innerHTML = Object.entries(CATEGORY_PLAIN).map(([key, p]) =>
+    chip(`data-mbs-idea="${key}" data-cat="${key}"`, escapeHtml(p.title), AppState.analyticalCat === key)).join('');
   const yr = AppState.yearRange || { min: 1980, max: 2025 };
-  if (yr.min > 1980) params.set('y_min', yr.min);
-  if (yr.max < 2025) params.set('y_max', yr.max);
-  const qs = params.toString();
-  urlEl.textContent = qs ? `${window.location.origin}/#grid?${qs}` : '—';
+  const decades = $('mbs-decade-chips');
+  if (decades) decades.innerHTML = MBS_DECADES.map(d =>
+    chip(`data-mbs-decade="${d}"`, `${String(d).slice(2)}s`, yr.min === d && yr.max === d + 9)).join('');
+  const sorts = $('mbs-sort-chips');
+  if (sorts) sorts.innerHTML = MBS_SORTS.map(([mode, label]) =>
+    chip(`data-mbs-sort="${mode}"`, label, (AppState.sortMode || 'default') === mode)).join('');
+  syncMobileSheetChips();
+  updateMbsResultCount();
 }
 
 function updateMbsResultCount() {
   const countEl = $('mbs-result-count');
   if (!countEl || !archiveData) return;
-  countEl.textContent = `· ${getFilteredEntries(archiveData).length} RESULTS`;
+  const n = getFilteredEntries(archiveData).length;
+  countEl.textContent = n === archiveData.length ? `all ${n} shows` : `${n} ${n === 1 ? 'show' : 'shows'}`;
+  $('btn-mbs-apply')?.toggleAttribute('disabled', n === 0);
+  if (n === 0) countEl.textContent = 'no shows: clear a filter';
 }
 
 // ── HERO (Phase 1 — populates right column with featured entry) ──
@@ -2096,6 +2071,18 @@ function openSaveFolderModal(entryId) {
   }
   openModal('save-folder-modal');
   renderSaveFolderModal();
+}
+
+// The phone toolbar's Save button says whether this show is saved on the
+// device. Signed-in readers save to folders, so it stays "Save" for them.
+function syncMobileSaveButton(id = AppState.selectedEntryId) {
+  const btn = $('btn-save-folder-mobile');
+  if (!btn || !id || id !== AppState.selectedEntryId) return;
+  const saved = !currentUser && isBookmarked(id);
+  btn.setAttribute('aria-pressed', String(saved));
+  btn.setAttribute('aria-label', saved ? 'Saved on this device. Tap to remove' : (currentUser ? 'Save to folder' : 'Save on this device'));
+  const label = btn.querySelector('.btn-label-mobile');
+  if (label) label.textContent = saved ? 'Saved' : getTranslation('btn_save_mobile', AppState.language);
 }
 
 // ── CITATIONS (Phase 3 — multi-format export) ──

@@ -5,12 +5,12 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=005f321';
-import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=005f321';
-import { getFilteredEntries } from './search-engine.js?v=005f321';
-import { getTranslation } from './translations.js?v=005f321';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=005f321';
-import { safeCover } from './categories.js?v=005f321';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=00d1c8b';
+import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=00d1c8b';
+import { getFilteredEntries } from './search-engine.js?v=00d1c8b';
+import { getTranslation } from './translations.js?v=00d1c8b';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=00d1c8b';
+import { safeCover } from './categories.js?v=00d1c8b';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {
@@ -79,6 +79,7 @@ export function renderImageGrid(archiveData, callbacks) {
   }
 
   let html = '';
+  const byId = new Map(entries.map(e => [e.id, e]));
   entries.forEach((entry, index) => {
     const imgs = entry.images;
     // One cover per collection. Showing every look (550+ tiles) made the
@@ -107,7 +108,9 @@ export function renderImageGrid(archiveData, callbacks) {
       const season = entry.season || '';
       const year = entry.year || '----';
       // "Loewe · Spring/Summer 2023": SS/AW mean nothing to a newcomer.
-      const metaLine = `${brand.toUpperCase()} · ${[seasonLong(season), year].filter(Boolean).join(' ')}`;
+      // Two spans so phones can put the designer and the season on their own
+      // lines instead of cutting off "LOEWE · SPRING/SUM…" (spec 4.3).
+      const metaLine = `<span class="gc-brand">${escapeHtml(brand.toUpperCase())}</span><span class="gc-sep"> · </span><span class="gc-season">${escapeHtml([seasonLong(season), year].filter(Boolean).join(' '))}</span>`;
       // The plain summary is what a newcomer reads; it falls back to the
       // first sentence of the critique for entries that don't have one yet.
       const hook = i === 0 ? entrySummary(entry, s => getTranslation(s, AppState.language), 220) : '';
@@ -151,6 +154,13 @@ export function renderImageGrid(archiveData, callbacks) {
   });
 
   grid.innerHTML = html;
+  // Each card shows its cover's own colour until the photo arrives (set via
+  // the style object: the CSP blocks style="" attributes in markup).
+  grid.querySelectorAll('.grid-cell[data-entry-id]').forEach(cell => {
+    const color = byId.get(cell.dataset.entryId)?.cover_color;
+    const box = color && cell.querySelector('.grid-cell-img');
+    if (box) box.style.backgroundColor = color;
+  });
   grid.querySelectorAll('img').forEach(img => {
     img.addEventListener('load', () => img.classList.add('loaded'));
     img.addEventListener('error', () => {
@@ -298,7 +308,6 @@ export function renderFeaturedStrip(archiveData) {
       ? getTranslation(entry.tags.brand, lang).toUpperCase()
       : '—';
     const year = entry.year || '----';
-    const season = entry.season ? entry.season.toUpperCase() : 'ARCHIVE';
     const label = categoryPlain(cat);
     const firstImg = safeCover(entry);
     const imgSrc = firstImg?.src ? resolveImgSrc({ src: firstImg.src }) : null;
@@ -320,7 +329,7 @@ export function renderFeaturedStrip(archiveData) {
         </div>
         <div class="feat-card-img">${imgHtml}</div>
         <div class="feat-card-body">
-          <div class="feat-card-meta">${brand} · ${year} · ${season}</div>
+          <div class="feat-card-meta">${brand} · ${entry.season ? seasonLong(entry.season) + ' ' : ''}${year}</div>
           ${hook ? `<div class="feat-card-hook">${escapeHtml(hook)}</div>` : ''}
         </div>
       </div>`;

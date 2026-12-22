@@ -667,7 +667,15 @@ html:not(.dark) .gc-meta { color: rgba(0,0,0,0.65); }
 }
 html:not(.dark) .gc-hook { color: rgba(0,0,0,0.75); }
 /* Cards are too narrow at 2-col to show the critique hook legibly */
-@media (max-width: 767px) { .gc-hook { display: none; } }
+@media (max-width: 767px) {
+  .gc-hook { display: none; }
+  /* Designer (bold) over "Spring/Summer 1999", both whole (spec 4.3). */
+  .gc-meta { white-space: normal; overflow: visible; }
+  .gc-brand { display: block; font-weight: 700; color: #fff; overflow-wrap: anywhere; }
+  html:not(.dark) .gc-brand { color: #000; }
+  .gc-sep { display: none; }
+  .gc-season { display: block; text-transform: none; letter-spacing: 0.04em; margin-top: 2px; }
+}
 .gc-vibes {
   display: flex;
   flex-wrap: wrap;
@@ -1628,7 +1636,7 @@ html:not(.dark) .mobile-sheet-close:focus-visible { outline-color: #000; }
 html:not(.dark) .mobile-sheet-section { border-bottom-color: #e0e0dc; }
 .mobile-sheet-section:last-of-type { border-bottom: none; }
 
-.mobile-sheet-section h4 {
+.mobile-sheet-section h3, .mbs-more summary {
   font-size: var(--t-mono-xs);
   letter-spacing: 0.28em;
   color: #666;
@@ -1648,9 +1656,8 @@ html:not(.dark) .mobile-sheet-section { border-bottom-color: #e0e0dc; }
   min-height: 44px;
   border: 1px solid #2a2a2a;
   font-size: var(--t-mono-xs);
-  letter-spacing: 0.16em;
-  color: #bbb;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ddd;
   background: transparent;
   font-family: var(--font-mono);
   cursor: pointer;
@@ -1668,95 +1675,34 @@ html:not(.dark) .mbs-chip:hover:not(.active) { border-color: #000; color: #000; 
 .mbs-chip:focus-visible { outline: 2px solid #CCFF00; outline-offset: 2px; }
 html:not(.dark) .mbs-chip:focus-visible { outline-color: #000; }
 
-/* ── Year range slider ─────────────────────────────── */
-.mbs-range-wrap {
-  position: relative;
-  height: 36px;
-  margin: 8px 0 4px;
-}
-.mbs-range-track {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: rgba(255,255,255,0.12);
-  transform: translateY(-50%);
-  border-radius: 2px;
-  pointer-events: none;
-}
-html:not(.dark) .mbs-range-track { background: rgba(0,0,0,0.12); }
-.mbs-range-fill {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  background: #CCFF00;
-  border-radius: 2px;
-}
-.mbs-range {
-  -webkit-appearance: none;
-  appearance: none;
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 100%;
-  height: 3px;
-  background: transparent;
-  pointer-events: none;
-}
-.mbs-range:focus-visible::-webkit-slider-thumb { outline: 2px solid #CCFF00; outline-offset: 3px; }
-.mbs-range:focus-visible::-moz-range-thumb { outline: 2px solid #CCFF00; outline-offset: 3px; }
-.mbs-range::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #CCFF00;
-  border: 2px solid #000;
-  cursor: pointer;
-  pointer-events: all;
-  box-shadow: 0 0 0 1px rgba(204,255,0,0.4);
-}
-.mbs-range::-moz-range-thumb {
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #CCFF00;
-  border: 2px solid #000;
-  cursor: pointer;
-  pointer-events: all;
-  box-shadow: 0 0 0 1px rgba(204,255,0,0.4);
-}
-.mbs-range-bounds {
-  display: flex;
-  justify-content: space-between;
-  font-size: 12px;
-  font-family: var(--font-mono);
-  letter-spacing: 0.1em;
-  opacity: 0.4;
-  margin-top: 2px;
-}
-
-.mbs-url {
-  padding: 8px 10px;
-  background: #000;
-  border: 1px solid #2a2a2a;
-  font-size: var(--t-mono-xs);
-  color: #aaa;
-  font-family: var(--font-mono);
-  letter-spacing: 0.05em;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-html:not(.dark) .mbs-url { background: #fafaf8; border-color: #e0e0dc; color: #555; }
-
+/* Sticky at the bottom of the sheet so the result count is always in reach. */
 .mobile-sheet-actions {
   display: flex;
   gap: 8px;
-  margin-top: 20px;
+  position: sticky;
+  bottom: 0;
+  margin: 20px -16px 0;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: inherit;
+  border-top: 1px solid #2a2a2a;
 }
+.mbs-head-actions { display: flex; align-items: center; gap: 8px; }
+.mbs-head-actions .mbs-btn-clear { flex: none; padding: 0 12px; letter-spacing: 0.08em; }
+.mbs-btn-apply[disabled] { opacity: 0.5; cursor: not-allowed; }
+.mbs-btn-apply { letter-spacing: 0.08em; }
+.mbs-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; list-style: none; color: #aaa; }
+.mbs-more summary::after { content: ' +'; margin-left: 6px; }
+.mbs-more[open] summary::after { content: ' −'; }
+.mbs-more summary::-webkit-details-marker { display: none; }
+.mbs-more h3 { margin-top: 8px; }
+/* Big-idea chips carry their axis colour as a left rule, plus the word. */
+.mbs-chip[data-cat] { border-left: 4px solid var(--axis-c, #888); }
+.mbs-chip[data-cat="corporeal"]  { --axis-c: var(--c-corporeal); }
+.mbs-chip[data-cat="semiotic"]   { --axis-c: var(--c-semiotic); }
+.mbs-chip[data-cat="subculture"] { --axis-c: var(--c-subculture); }
+.mbs-chip[data-cat="critique"]   { --axis-c: var(--c-critique); }
+.mbs-chip[data-cat="strategy"]   { --axis-c: var(--c-strategy); }
+.mbs-chip[data-cat="provenance"] { --axis-c: var(--c-provenance); }
 .mbs-btn-clear, .mbs-btn-apply {
   flex: 1;
   padding: 13px;
@@ -5322,4 +5268,62 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
 #mobile-notes-body, #mobile-hotspot-sheet-body, #mobile-filter-sheet, #matrix-content,
 #connection-matrix .matrix-panel, #index-panel, #cmd-results, .modal-body, #about-modal-body {
   overscroll-behavior: contain;
+}
+
+/* Phones: the Nexus opens on List, so List comes first in the tab row. */
+@media (max-width: 767px) {
+  #nexus-tab-list { order: -2; }
+  #nexus-tab-timeline { order: -1; }
+}
+
+/* ── Search on phones (spec 4.6): full screen, ✕ to close, suggestions
+   instead of command syntax, 16px input so iOS doesn't zoom. ── */
+.cmd-close { display: none; }
+.cmd-chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 16px 16px; }
+.cmd-chip {
+  min-height: 44px; padding: 0 16px; border: 1px solid currentColor;
+  font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.04em;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.cmd-chip:active { background: #CCFF00; color: #000; border-color: #CCFF00; }
+@media (max-width: 767px) {
+  #cmd-palette { padding: 0; align-items: stretch; }
+  #cmd-palette > div.cmd-panel:nth-child(2) { max-width: none; max-height: none; height: 100dvh; border: 0; box-shadow: none; padding: 0; }
+  #cmd-palette .cmd-esc, #cmd-palette .cmd-hints, #cmd-scope-bar { display: none; }
+  #cmd-palette .cmd-close {
+    display: flex; align-items: center; justify-content: center;
+    min-width: 44px; min-height: 44px; font-size: 18px; border: 1px solid currentColor;
+  }
+  #cmd-input { font-size: 16px; text-transform: none; }
+  #cmd-results { padding-bottom: env(safe-area-inset-bottom); }
+}
+
+/* Share button beside the big-idea chip on phones and tablets (spec 4.10). */
+@media (max-width: 1023px) {
+  .dmi-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .dmi-share {
+    min-height: 44px; min-width: 44px; padding: 0 14px;
+    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer;
+  }
+  .dmi-share:active { background: #CCFF00; color: #000; border-color: #CCFF00; }
+}
+html:not(.dark) .mobile-sheet-actions { border-top-color: #ccc; }
+/* The sticky action row carries the safe-area padding, so the panel needs none below it. */
+#mobile-filter-sheet .mobile-sheet-panel { padding-bottom: 0; }
+
+/* Filter sheet ✕: a real 44px target (was a tiny "×"). Sort moved into the
+   sheet on phones, so the separate Sort button above the grid goes. */
+@media (max-width: 767px) {
+  .mobile-sheet-close { min-width: 44px; min-height: 44px; font-size: 18px; color: inherit; border: 1px solid currentColor; display: flex; align-items: center; justify-content: center; }
+  #btn-sort-cycle { display: none !important; }
+}
+
+/* The cookie notice is fixed to the bottom on a first visit (z 10000). Sheets
+   and full-screen search end above it instead of under it, so their bottom
+   buttons ("Show 12 shows", the last results) are never covered (spec §5). */
+@media (max-width: 767px) {
+  .mobile-sheet, #mobile-filter-sheet, #mobile-notes-sheet, #mobile-hotspot-sheet { bottom: var(--cookie-banner-h, 0px); }
+  #cmd-palette > div.cmd-panel:nth-child(2) { height: calc(100dvh - var(--cookie-banner-h, 0px)); }
+  #cmd-palette { bottom: auto; }
 }

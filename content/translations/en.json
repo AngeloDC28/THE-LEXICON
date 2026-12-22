@@ -138,8 +138,8 @@
     "<strong>Location</strong>",
     "London, United Kingdom"
   ],
-  "bookmarked": "Bookmarked",
-  "bookmark_removed": "Bookmark removed",
+  "bookmarked": "Saved on this device",
+  "bookmark_removed": "Removed from Saved",
   "btn_reset_system": "Reset System",
   "loading": "LOADING THE LEXICON",
   "accept_terms": "Accept",

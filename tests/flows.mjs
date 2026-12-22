@@ -19,6 +19,8 @@
  *   8. In both themes no text blends into its background (home, a show,
  *      the Provenance / Critique / Strategy panel, the Nexus tabs and the
  *      sign-in box).
+ *   9. Phone filter sheet, Save without sign-in, full-screen search with
+ *      suggestions, and the Nexus opening on its List view (spec 4.6–4.10).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
  */
@@ -455,6 +457,62 @@ async function main() {
         await toggleTheme(page);
         await page.waitForTimeout(300);
       }
+    });
+
+    await flow('phone filter sheet: big idea + decade, live count, Show N applies it, Back closes', browser, async (page) => {
+      await tap(page, '#btn-dismiss-orientation');
+      await tap(page, '#btn-mobile-filter');
+      const ideas = await page.$$eval('#mbs-idea-chips .mbs-chip', els => els.map(e => e.textContent.trim()));
+      expect(ideas.length === 6 && ideas.includes('Changing the body'), `big-idea chips: [${ideas.join(', ')}]`);
+      await tap(page, '[data-mbs-idea="corporeal"]');
+      await tap(page, '[data-mbs-decade="1990"]');
+      const label = (await page.textContent('#btn-mbs-apply')).trim();
+      const n = parseInt(label.match(/\d+/)?.[0] || '-1', 10);
+      expect(n > 0 && n < 45, `apply button says "${label}"`);
+      await tap(page, '#btn-mbs-apply');
+      const cards = await page.$$eval('#image-grid .grid-cell', els => els.length);
+      expect(cards === n, `button promised ${n} shows, grid shows ${cards}`);
+      await tap(page, '#btn-mobile-filter');
+      await page.goBack(); await page.waitForTimeout(500);
+      const open = await page.evaluate(() => !document.getElementById('mobile-filter-sheet').classList.contains('hidden'));
+      expect(!open, 'Back did not close the filter sheet');
+    });
+
+    await flow('phone Save: one tap saves on the device, no sign-in; tap again removes', browser, async (page) => {
+      await page.goto(BASE + '/entry/chanel-aw14', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      await tap(page, '#btn-save-folder-mobile');
+      const st = await page.evaluate(() => ({
+        pressed: document.getElementById('btn-save-folder-mobile').getAttribute('aria-pressed'),
+        auth: !document.getElementById('auth-modal').classList.contains('hidden'),
+        stored: localStorage.getItem('lexicon-bookmarks') || '',
+      }));
+      expect(!st.auth, 'Save opened the sign-in box');
+      expect(st.pressed === 'true' && st.stored.includes('chanel-aw14'), `not saved: pressed=${st.pressed} stored=${st.stored}`);
+      await tap(page, '#btn-save-folder-mobile');
+      const after = await page.evaluate(() => document.getElementById('btn-save-folder-mobile').getAttribute('aria-pressed'));
+      expect(after === 'false', 'second tap did not remove it');
+    });
+
+    await flow('phone search: full screen, suggestions find shows, ✕ closes; Nexus opens on List', browser, async (page) => {
+      await tap(page, '#btn-header-search');
+      const full = await page.evaluate(() => {
+        const r = document.querySelector('#cmd-palette .cmd-panel').getBoundingClientRect();
+        // Full screen down to the cookie notice, which it must not run under.
+        const banner = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--cookie-banner-h')) || 0;
+        return r.top <= 1 && r.height >= innerHeight - banner - 2 && r.width >= innerWidth - 2;
+      });
+      expect(full, 'search is not full screen');
+      await tap(page, '[data-cmd-suggest="punk"]');
+      const hits = await page.$$eval('#cmd-results .cmd-item[data-entry-id]', els => els.length);
+      expect(hits > 0, 'the "punk" suggestion found nothing');
+      await tap(page, '#btn-cmd-close');
+      expect(await page.evaluate(() => document.getElementById('cmd-palette').classList.contains('hidden')), '✕ did not close search');
+      await page.goto(BASE + '/entry/chanel-aw14', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      await tap(page, '#btn-nexus-mobile');
+      const sel = await page.getAttribute('#nexus-tab-list', 'aria-selected');
+      expect(sel === 'true', 'Nexus did not open on the List view');
     });
 
     await flow('desktop: Provenance / Critique / Strategy panel is readable in both themes', browser, async (page) => {

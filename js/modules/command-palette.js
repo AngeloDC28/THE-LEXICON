@@ -3,14 +3,31 @@
  * Logic for the CMD+K command palette.
  */
 
-import { $, scrollMotion } from './core-utils.js?v=005f321';
-import { AppState } from './core-state.js?v=005f321';
-import { getTranslation } from './translations.js?v=005f321';
-import { searchTextFor, loadSearchText } from './entry-data.js?v=005f321';
+import { $, scrollMotion } from './core-utils.js?v=00d1c8b';
+import { AppState } from './core-state.js?v=00d1c8b';
+import { getTranslation } from './translations.js?v=00d1c8b';
+import { searchTextFor, loadSearchText } from './entry-data.js?v=00d1c8b';
 
 let cmdSelectedIndex = -1;
 let cmdResults = [];
 let cmdScope = 'all'; // 'all' | 'entries' | 'tags' | 'commands'
+
+// Words that each find several shows (checked against the notes).
+const SUGGESTIONS = ['punk', 'robot', 'tattoo', 'flower', 'denim', 'climate'];
+const RECENT_KEY = 'lexicon-recent-searches';
+const isPhone = () => window.matchMedia('(max-width: 767px)').matches;
+const escapeAttr = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function getRecentSearches() {
+  try { return JSON.parse(localStorage.getItem(RECENT_KEY) || '[]').slice(0, 5); } catch { return []; }
+}
+function rememberSearch(q) {
+  q = q.trim();
+  if (!q || /:/.test(q)) return;   // skip empty and command-syntax queries
+  try {
+    const list = [q, ...getRecentSearches().filter(x => x.toLowerCase() !== q.toLowerCase())].slice(0, 5);
+    localStorage.setItem(RECENT_KEY, JSON.stringify(list));
+  } catch { /* private mode: no history */ }
+}
 
 export function toggleCmdPalette(archiveData, callbacks) {
   const modal = $('cmd-palette');
@@ -115,6 +132,24 @@ export function renderCmdResults(query, archiveData, callbacks) {
   const container = $('cmd-results');
   if (!container) return;
   cmdSelectedIndex = -1;
+
+  if (!query.trim() && isPhone()) {
+    // Phones (spec 4.6): suggestions and recent searches, no command syntax.
+    const recent = getRecentSearches();
+    const chip = (q) => `<button type="button" class="cmd-chip" data-cmd-suggest="${escapeAttr(q)}">${escapeAttr(q)}</button>`;
+    container.innerHTML = `
+      <div class="cmd-group-head">TRY</div>
+      <div class="cmd-chips">${SUGGESTIONS.map(chip).join('')}</div>
+      ${recent.length ? `<div class="cmd-group-head">RECENT</div><div class="cmd-chips">${recent.map(chip).join('')}</div>` : ''}`;
+    cmdResults = [];
+    updateResultCount(0);
+    container.querySelectorAll('[data-cmd-suggest]').forEach(b => b.addEventListener('click', () => {
+      const input = $('cmd-input');
+      if (input) { input.value = b.dataset.cmdSuggest; input.focus(); }
+      renderCmdResults(b.dataset.cmdSuggest, archiveData, callbacks);
+    }));
+    return;
+  }
 
   if (!query.trim()) {
     container.innerHTML = `
@@ -238,6 +273,7 @@ function bindCmdActions(container, archiveData, callbacks) {
   // Entry navigation
   container.querySelectorAll('.cmd-item[data-entry-id]').forEach((el) => {
     el.addEventListener('click', () => {
+      rememberSearch($('cmd-input')?.value || '');
       closePalette();
       document.dispatchEvent(new CustomEvent('lexicon:navigate', { detail: { id: el.dataset.entryId, idx: 0 } }));
     });
