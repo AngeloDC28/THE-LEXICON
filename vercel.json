@@ -173,6 +173,16 @@
       "source": "/entry/:slug/0",
       "destination": "/entry/:slug",
       "permanent": true
+    },
+    {
+      "source": "/entry/miyake-ss99",
+      "destination": "/entry/miyake-ss95",
+      "permanent": true
+    },
+    {
+      "source": "/entry/hood-by-air-ss14",
+      "destination": "/entry/hood-by-air-aw14",
+      "permanent": true
     }
   ],
   "rewrites": [

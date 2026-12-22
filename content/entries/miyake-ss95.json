@@ -1,0 +1,308 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "miyake-ss95",
+  "title": "Issey Miyake SS 1995",
+  "subtitle": "",
+  "year": 1995,
+  "season": "SS",
+  "published": "2026-05-12",
+  "summary_plain": "Issey Miyake's mostly pastel Paris show was built on pleats pressed in after a garment is sewn. Its best-known moment came when barefoot models stood still while their hooped Minaret dresses bounced up and down around them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Pale Green Pleated Coat",
+          "description": "A long coat in pale mint pleats, wide at the sleeves and open down the front, worn over darker green."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Dark Green Pleats",
+          "description": "Underneath, a high-necked top and close-fitting trousers in dark green pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Minaret Dress",
+          "description": "A Minaret dress in pale apricot. Rings of pleated fabric are held out by hoops sewn inside, stepping wider towards the hem."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Pleated Shift Bodice",
+          "description": "Above the hoops the dress is a plain sleeveless pleated shift. The model is barefoot on the stairs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Two-Colour Minaret",
+          "description": "A Minaret dress split down the middle, green on one side and apricot on the other. The Powerhouse example is striped in greens, orange and grey."
+        },
+        {
+          "x": 25,
+          "y": 30,
+          "label": "More Minarets Behind",
+          "description": "Behind her, more Minaret dresses in grey and apricot come down the stairs, every model barefoot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 45,
+          "label": "Shiny Pleated Coat",
+          "description": "A long coat in shiny pleats with huge rounded sleeves that stand away from the arm."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Striped Pleated Mini Dress",
+          "description": "Under it, a short lilac dress in fine horizontal pleats with a sweetheart neckline, worn with wraparound sunglasses."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Crinkled Dress",
+          "description": "A floor-length navy dress in crinkled fabric, falling loose from the shoulder, with long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Deep V-Neck",
+          "description": "The neckline drops into a deep, narrow V, the only cut into an otherwise plain column."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Long Black Coat",
+          "description": "A long black coat buttoned from the collar to the knee, worn over wide black trousers."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "Black Lace-Up Boots",
+          "description": "Black lace-up ankle boots, a heavier and tougher note under the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Sheer Hooded Robe",
+          "description": "A long robe in sheer crinkled fabric covering the whole body, with a seam running down the front."
+        },
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Veiled Face",
+          "description": "The hood comes down over the face, so the model walks the stairs fully veiled. Vogue links the shapes to Noh theatre."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Crinkled Shiny Jacket",
+          "description": "A long jacket in crinkled, glossy navy fabric with wide lapels, close in cut to a man's suit jacket."
+        },
+        {
+          "x": 48,
+          "y": 12,
+          "label": "Crushed Patent Cap",
+          "description": "A glossy black cap crushed out of shape, close to a biker's cap. Vogue notes silhouettes borrowed from bikers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Cropped Lilac Jacket",
+          "description": "A short double-breasted lilac jacket with broad, square shoulders, ending above the waist."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Crumpled Gold Hat",
+          "description": "A crumpled metallic gold hat, one of several soft hats in the show crushed into shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 55,
+          "label": "Plaid Suit",
+          "description": "A navy and white plaid suit: a long fitted jacket with a deep neckline and matching wide trousers."
+        },
+        {
+          "x": 40,
+          "y": 8,
+          "label": "Pale Yellow Hat",
+          "description": "A big pale yellow hat with a tall, rumpled crown and a wide brim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Orange Jacket and Trousers",
+          "description": "A loose orange jacket with patch pockets, buttoned to the neck and worn with matching wide trousers."
+        },
+        {
+          "x": 45,
+          "y": 8,
+          "label": "Crushed Black Hat",
+          "description": "A black hat in a shiny, crushed material that looks like crumpled cellophane."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Polka-Dot Shift",
+          "description": "A short sleeveless shift in pink with white dots, cut straight and loose."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Socks and Purple Boots",
+          "description": "White slouch socks and purple lace-up boots, a sporty finish under the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 65,
+          "label": "Colour-Blocked Shirt Dress",
+          "description": "A long lilac shirt dress crossed by wide bands of a deeper blue-violet."
+        },
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Shirt Collar",
+          "description": "The top is cut like a man's shirt, with a pointed collar and buttoned placket, running straight to the ankles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.jpg",
+      "hotspots": [
+        {
+          "x": 75,
+          "y": 60,
+          "label": "Sheer White Coat",
+          "description": "A white coat in sheer, stiff fabric with long sleeves, worn open down the front."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Pintucked Panels",
+          "description": "Two panels of fine pintucks run down the front edges, the pleating idea scaled down to stitching."
+        },
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Huge White Hat",
+          "description": "A huge white hat with a crumpled brim, wide enough to shade the shoulders."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Issey Miyake",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Industrial Production | East and West",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Heat-Set Polyester Pleats | Crinkled and Sheer Fabrics",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Sculptural Volume (Hooped Minaret Dresses)",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Issey Miyake showed his Spring/Summer 1995 collection in Paris in October 1994, and Vogue Runway dates its review 14 October 1994. By then pleats were his signature. Vogue says he began experimenting with machine pleating in 1988 and launched the lighter Pleats Please Issey Miyake line in 1993. The show was mostly pastel, and the music was live: the Liu Ensemble played 8th-century Asian music, dressed in pleats like the models. Miyake told The New York Times, as Vogue reports, that this was to show \"that there is just one world for everyone\".\n\nThe Powerhouse Museum in Sydney holds a Minaret dress from the collection (95/143/1-1), acquired in June 1995. It is a sleeveless, round-necked pleated polyester dress with seven metal hoops sewn inside, from the waist to mid-calf, in wide stripes of greens, orange and grey. The museum's notes date Pleats Please to the late 1980s, while Vogue gives 1988 for the first experiments and 1993 for the line.",
+    "strategy": "The technique reverses the usual order. Fabric is normally pleated first and then cut and sewn. Vogue explains that Miyake's garments were cut and sewn first from polyester two to three times larger than the finished size, then folded, wrapped in paper and fed through a heat press that set the pleats for good. The pleats belong to the garment rather than the cloth: they shrink it to size, hold their shape and let it move.\n\nVogue reads a meeting of East and West in the silhouettes, drawn from Noh theatre and from bikers, and the photos show both: long robes and a veiled hood next to a crushed, glossy cap and a cropped jacket. The Minaret dresses, Vogue says, referenced paper lanterns and Paul Poiret's lampshade dress. Primadonna Zine describes the range as running from formal A-lines to disc shapes, like pastel petals.",
+    "critique": "The famous moment came about halfway through. A group of barefoot models stood still while their hooped Minaret dresses bounced up and down around them, which Vogue compares to a Slinky and calls the show's \"most magical and uplifting moment\". It showed what the pleats are for: the dress moves on its own, and the body inside barely has to.\n\nNot everything was pleated. The photos also show tailoring in crinkled and shiny fabrics, a plaid suit, a polka-dot shift, a sheer white coat and soft hats crushed into shape. The collection set the new technique beside Miyake's existing wardrobe rather than replacing it."
+  },
+  "sources": [
+    {
+      "title": "Issey Miyake Spring 1995 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/issey-miyake",
+      "type": "review",
+      "date": "1994-10-14",
+      "author": "Laird Borrelli-Persson"
+    },
+    {
+      "title": "Dress, 'Minaret', pleated, polyester, designed by Issey Miyake, made by Miyake Design Studio, Japan, 1995",
+      "publication": "Powerhouse Collection",
+      "url": "https://collection.powerhouse.com.au/object/400302",
+      "type": "archive",
+      "date": "1995"
+    },
+    {
+      "title": "Pleat It!",
+      "publication": "Primadonna Zine",
+      "url": "https://www.primadonnazine.com/issue-03/pleat-it",
+      "type": "article",
+      "author": "Hillary Zager"
+    }
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/issey-miyake"
+  },
+  "vibes": [
+    "pleats",
+    "paper lanterns",
+    "pastel",
+    "east meets west",
+    "bouncing hoops"
+  ]
+}

@@ -413,59 +413,59 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1472
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-01.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-02.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-03.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-04.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-05.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-06.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-07.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-09.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-10.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-11.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-12.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-13.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-14.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.jpg": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-15.jpg": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.jpg": {
     "w": 1000,
     "h": 1500
   },
@@ -1265,59 +1265,59 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1472
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-01.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-02.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-03.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-04.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-05.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-06.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-07.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-09.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-10.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-11.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-12.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-13.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-14.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.webp": {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/miyake-ss99/miyake-ss99-15.webp": {
+  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.webp": {
     "w": 1000,
     "h": 1500
   },
@@ -2421,43 +2421,43 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-01.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-02.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-03.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-04.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-05.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-06.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-07.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-08.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-09.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.jpg": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-10.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.jpg": {
     "w": 1000,
     "h": 1499
   },
@@ -2645,7 +2645,7 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-11.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.jpg": {
     "w": 1000,
     "h": 1499
   },
@@ -2885,23 +2885,23 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1500
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-01.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-02.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-04.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-07.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-09.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.webp": {
     "w": 1000,
     "h": 1499
   },
@@ -3465,7 +3465,7 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-1.jpg": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.jpg": {
     "w": 1000,
     "h": 1499
   },
@@ -4365,31 +4365,31 @@ export const imageDimensions = {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-03.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-05.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-06.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-08.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-1.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-10.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.webp": {
     "w": 1000,
     "h": 1499
   },
-  "THE-LEXICON-ASSETS/hood-by-air-ss14/hood-by-air-ss14-11.webp": {
+  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.webp": {
     "w": 1000,
     "h": 1499
   },

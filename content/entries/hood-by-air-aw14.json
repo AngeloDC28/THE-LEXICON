@@ -1,0 +1,277 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "hood-by-air-aw14",
+  "title": "Hood By Air AW 2014",
+  "subtitle": "",
+  "year": 2014,
+  "season": "AW",
+  "published": "2026-05-18",
+  "summary_plain": "Shayne Oliver's Hood By Air brought New York's ballroom scene to fashion week. Logo streetwear, grommeted suede and zipped denim met tailoring, and the show ended with shirtless dancers in wigs vogueing down the runway.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Logo Leather Coat",
+          "description": "A long black leather coat with HBA and large numbers pressed into the leather across the chest and sleeves."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Zipped Leather Boots",
+          "description": "Knee-high black boots zipped up the front, on chunky soles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Pale Toggle Coat",
+          "description": "A long stone-coloured coat with toggle fastenings, worn open over a white shirt."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Black Waist Panel",
+          "description": "A black panel binds the waist under the open coat, close to a corset."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Leather Trousers",
+          "description": "Wide black leather trousers, creased and slouching over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Photo-Print Top",
+          "description": "A black long-sleeved top printed with blocks of landscape and sky photographs, with HOOD BY AIR lettering at the chest."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Padlock Chain",
+          "description": "A heavy chain with a padlock worn as a necklace, a detail repeated through the show."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Gold Trainers",
+          "description": "Metallic gold high-top trainers under plain black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Eyelet Sweatshirt",
+          "description": "A burgundy sweatshirt crossed with rows of metal eyelets threaded with laces."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Slashed Trousers",
+          "description": "Matching trousers with the same eyelet bands and open slashes at the knee."
+        },
+        {
+          "x": 20,
+          "y": 40,
+          "label": "Red Leather Bag",
+          "description": "A red leather bag with long dangling straps, carried under the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Logo Sweatshirt",
+          "description": "An oversized pale sweatshirt printed with a circle of fine lines and a black HBA block."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Logo-Band Trousers",
+          "description": "White trousers with black HBA bands across the knees, worn with chunky white boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "White Layers",
+          "description": "An all-white look: a long coat over a hooded layer and a shirt, each one longer than the last."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Wide White Trousers",
+          "description": "Wide white trousers falling straight to the floor over pale trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Leather Overcoat",
+          "description": "A black leather coat with a big standing collar, worn over black knitwear."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Padlock Necklace",
+          "description": "A chain and padlock hang at the neck, over long hair streaked black and blonde."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Cropped Felt Blazer",
+          "description": "A grey felt blazer cut short to bare the midriff, with a fur piece draped over one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Grey Trousers",
+          "description": "Matching grey trousers, loose through the leg and tucked into tall boots."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Orange Zip Boots",
+          "description": "Tall orange boots with black toes, zipped up the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Suede Zip Jacket",
+          "description": "A tan suede jacket with zipped pockets and a gold satin lining showing at the hem."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Cargo Trousers",
+          "description": "Wide tan cargo trousers with deep pockets down the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Velvet-Striped Jacket",
+          "description": "A dark zip jacket banded with stripes of blue velvet across the body and sleeves."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "HBA Denim",
+          "description": "Jeans with loose denim flaps at the thigh and HBA lettering down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Grommeted Suede Bomber",
+          "description": "A tan suede bomber covered in rows of metal grommets, the kind of piece Vogue listed among the hits."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Zipped Logo Jeans",
+          "description": "Jeans with zips running across the legs and HBA printed at the shin."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Hood By Air (HBA)",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Queer Theory & Subcultural Systems (Ballroom Culture) | Class Dynamics (Streetwear and Luxury) | Gender Deconstruction & Fluidity",
+    "theories": "Subcultural Expression | Logo Play",
+    "gender": "Co-ed / Unisex",
+    "materials": "Leather | Suede | Denim | Jersey | Felt",
+    "geography": "New York (CFDA/NYFW)",
+    "anatomy": "Hardware (Zips, Grommets, Padlocks) | Layered Volume",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Hood By Air showed its Autumn/Winter 2014 collection in New York on Sunday 9 February 2014, in what The FADER called a massive space on the city's west side. The FADER described Shayne Oliver's label as having grown from a downtown art favourite into hip-hop's most iconic brand, and Kanye West sat in the front row alongside Vogue editors.\n\nThe cast mixed men and women, Refinery29 reported, with obviously fake hairpieces and androgynous make-up. In the photos the hair runs long and straight in streaks of blonde, black and grey, and padlocks on heavy chains hang at several necks.",
+    "strategy": "Maya Singer's Vogue review makes the point that Oliver used the runway to make statements about gender, power, class and beauty, while also selling clothes. She lists the likely hits: oversized football jerseys printed with a magnified bruise, grommeted suede and leather bombers, and jeans covered in HBA zips. She expected the denim to move quickly from cult item to the mainstream.\n\nRefinery29 describes zips, saturated graphics and a narrow palette, in clothes that crossed street, logo and suit culture. The photos show that mix: long leather coats and a cropped felt blazer beside logo sweatshirts, cargo trousers, eyelet-laced jersey and padlock necklaces.",
+    "critique": "The finale is what people remember. About a dozen muscular young men in HBA denim (Vogue), shirtless and in blonde wigs (The FADER), came out and vogued, whipping their hair and posing at the end of the runway. Singer found the style so athletic and aggressive that it might deserve another name. Refinery29 called it a powerful disruption of fashion week's dull final walks, and wrote that the ambiguity of ball culture had exploded on the runway.\n\nRefinery29 and The FADER both compared it with Rick Owens's Paris show of step dancers, and The FADER thought the hometown version hit harder. Singer gave the last word to the product: the dancing was unforgettable, and so were the jeans."
+  },
+  "sources": [
+    {
+      "title": "Hood By Air Fall 2014 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/hood-by-air",
+      "type": "review",
+      "date": "2014-02-09",
+      "author": "Maya Singer"
+    },
+    {
+      "title": "Hood By Air Traded The Catwalk For The Duckwalk At NYFW",
+      "publication": "Refinery29",
+      "url": "https://www.refinery29.com/en-us/2014/02/62250/hood-by-air-autumn-winter-2014-nyfw-show",
+      "type": "review",
+      "date": "2014-02-10",
+      "author": "Hayden Manders"
+    },
+    {
+      "title": "Behind the Scenes: Hood By Air",
+      "publication": "The FADER",
+      "url": "https://www.thefader.com/2014/02/10/behind-the-scenes-hood-by-air",
+      "type": "article",
+      "date": "2014-02-10",
+      "author": "Alex Frank"
+    }
+  ],
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "vibes": [
+    "ballroom culture",
+    "streetwear elevated",
+    "queer underground",
+    "logo play",
+    "hardware"
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/hood-by-air"
+  }
+}
