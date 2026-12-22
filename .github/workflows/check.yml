@@ -61,8 +61,9 @@ jobs:
           cache: 'npm'
       - name: Install dev dependencies (playwright-core, sharp)
         run: npm ci --no-audit --no-fund
-      - name: Build entry and static pages, stage out/
+      - name: Build data, entry and static pages, stage out/
         run: |
+          node .github/scripts/build-data.mjs
           node .github/scripts/generate-entry-pages.mjs
           node .github/scripts/generate-static-pages.mjs
           node .github/scripts/stage-output.mjs
