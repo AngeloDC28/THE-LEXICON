@@ -2,15 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=00d1c8b';
-import { AppState, updateHash } from './core-state.js?v=00d1c8b';
-import { getFilteredEntries } from './search-engine.js?v=00d1c8b';
-import { getTranslation } from './translations.js?v=00d1c8b';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=00d1c8b';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=00d1c8b';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=00d1c8b';
-import { safeCover } from './categories.js?v=00d1c8b';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=00d1c8b';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=55dc512';
+import { AppState, updateHash } from './core-state.js?v=55dc512';
+import { getFilteredEntries } from './search-engine.js?v=55dc512';
+import { getTranslation } from './translations.js?v=55dc512';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=55dc512';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=55dc512';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=55dc512';
+import { safeCover } from './categories.js?v=55dc512';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=55dc512';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);

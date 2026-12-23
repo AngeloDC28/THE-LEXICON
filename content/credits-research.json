@@ -183,7 +183,7 @@
         "date": "2026-11-22"
       }
     },
-    "hood-by-air-ss14": {
+    "hood-by-air-aw14": {
       "traced": null,
       "evidence": "Lens returned no results (two attempts)",
       "checked_2": {
@@ -194,6 +194,10 @@
       "season_conflict": {
         "date": "2026-11-27",
         "finding": "TinEye: the cover (-01) is Vogue Runway asset 55c6513408298d8be21d5ee9 (file HOO_0019), crawled on vogue.com/fashion-shows/fall-2015-ready-to-wear/hood-by-air. dHash distance 2. So the cover is from Hood By Air Fall 2015, not Spring 2014. It is no longer in that show's current gallery (35 looks, Stefano Masse / Indigitalimages.com: no match) nor in Fall 2015 Menswear, so no credit is printed for it. Images 02-11 match neither show."
+      },
+      "season_resolved": {
+        "date": "2026-12-20",
+        "finding": "All 11 images match Vogue Runway Hood By Air Fall 2014 ready-to-wear (looks 1,5,7,10,14,18,19,24,25,33,36; dHash distance 0-4). Credit: Yannis Vlamos / Indigitalimages.com. URL: https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/hood-by-air. Show 9 February 2014 (Vogue pubDate, Refinery29, The FADER). Plan: re-date entry to AW14 (id hood-by-air-aw14) and rewrite. The earlier Fall 2015 reading came from the cover asset also being listed on the Fall 2014 page."
       }
     },
     "klein-aw17": {
@@ -266,7 +270,7 @@
         "date": "2026-11-22"
       }
     },
-    "miyake-ss99": {
+    "miyake-ss95": {
       "traced": null,
       "evidence": "8 matches, all Instagram/Pinterest (largest 2000x2571). Captions date this photo to Issey Miyake FW 1994-95 or SS 1995",
       "flag": "Possibly the wrong season for an SS99 entry: check before crediting",
@@ -279,6 +283,10 @@
       "season_conflict": {
         "date": "2026-11-22",
         "finding": "All 14 images match Vogue Runway Issey Miyake Spring 1995 ready-to-wear (dHash distance 0-5 each); none match Spring 1998, and Vogue has no Spring 1999 show. The entry is dated SS99: the photos are from SS95. Needs an editorial decision (re-date the entry, or replace the images)."
+      },
+      "season_resolved": {
+        "date": "2026-12-20",
+        "finding": "Re-date to SS95 (id miyake-ss95) approved by the user. Sources read: Vogue Runway Spring 1995 review (Laird Borrelli-Persson; pleated, mostly pastel; live 8th-century Asian music by the Liu Ensemble; Noh theatre and bikers; Minaret dresses after paper lanterns and Poiret; barefoot models bouncing in hooped Minaret dresses), Powerhouse 95/143/1-1 Minaret dress (launched Paris October 1994, seven internal hoops), Primadonna Zine (Hillary Zager)."
       }
     },
     "moschino-aw14": {
