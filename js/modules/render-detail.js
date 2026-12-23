@@ -2,15 +2,16 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=55dc512';
-import { AppState, updateHash } from './core-state.js?v=55dc512';
-import { getFilteredEntries } from './search-engine.js?v=55dc512';
-import { getTranslation } from './translations.js?v=55dc512';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=55dc512';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=55dc512';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=55dc512';
-import { safeCover } from './categories.js?v=55dc512';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=55dc512';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=fd8eac9';
+import { AppState, updateHash } from './core-state.js?v=fd8eac9';
+import { getFilteredEntries } from './search-engine.js?v=fd8eac9';
+import { getTranslation } from './translations.js?v=fd8eac9';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=fd8eac9';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=fd8eac9';
+import { initImageGestures, resetZoom } from './image-gestures.js?v=fd8eac9';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=fd8eac9';
+import { safeCover } from './categories.js?v=fd8eac9';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=fd8eac9';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -66,7 +67,10 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
   AppState.currentImageIndex = (typeof imgIdx === 'number') ? Math.min(imgIdx, imgs.length - 1) : 0;
 
   withViewTransition(() => {
-    window.scrollTo({ top: 0, behavior: scrollMotion() });
+    // A new show starts at the top. Paging through looks of the same show
+    // (swipe, ‹ ›) keeps the reader where they are: jumping to the top threw
+    // the photo they were swiping off screen.
+    if (_previousEntryId !== entryId) window.scrollTo({ top: 0, behavior: scrollMotion() });
     const detailView = $('detail-image-view');
     if (detailView) {
       detailView.classList.remove('hidden');
@@ -89,7 +93,15 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
     renderSources(entry);
     renderRelatedEntries(entry, archiveData, callbacks);
     renderHotspots(entry, $('detail-image-wrapper'));
-    setupSwipeGestures(archiveData, callbacks);
+    // Swipe between looks (inside this show only), pinch / double-tap zoom.
+    initImageGestures({
+      canSwipe: (dir) => {
+        const shown = archiveData.find(e => e.id === AppState.selectedEntryId);
+        const next = AppState.currentImageIndex + dir;
+        return !!shown && next >= 0 && next < (shown.images?.length || 0);
+      },
+      onSwipe: (dir) => navigateEntry(dir, archiveData, callbacks),
+    });
   });
 
   // The title, summary and photo are drawn from database.js straight away;
@@ -486,6 +498,7 @@ function renderImage(entry, callbacks) {
   }
 
   renderContentNote(currentImgObj);
+  resetZoom();   // every look starts at 1×
 
   const titleEl = $('active-entry-title');
   if (titleEl) {
@@ -923,38 +936,6 @@ function preloadAdjacentImages(entry) {
       img.src = webpUrl || jpegUrl;
     }
   });
-}
-
-let swipeTouchStartX = null;
-let swipeTouchStartY = null;
-let swipeCallbackRef = null;
-
-function setupSwipeGestures(archiveData, callbacks) {
-  const wrapper = $('detail-image-wrapper');
-  if (!wrapper) return;
-
-  if (swipeCallbackRef) {
-    wrapper.removeEventListener('touchstart', swipeCallbackRef.start);
-    wrapper.removeEventListener('touchend', swipeCallbackRef.end);
-  }
-
-  const onStart = (e) => {
-    swipeTouchStartX = e.touches[0].clientX;
-    swipeTouchStartY = e.touches[0].clientY;
-  };
-  const onEnd = (e) => {
-    if (swipeTouchStartX === null) return;
-    const dx = e.changedTouches[0].clientX - swipeTouchStartX;
-    const dy = e.changedTouches[0].clientY - swipeTouchStartY;
-    swipeTouchStartX = null;
-    swipeTouchStartY = null;
-    if (Math.abs(dx) < 40 || Math.abs(dy) > Math.abs(dx)) return;
-    navigateEntry(dx < 0 ? 1 : -1, archiveData, callbacks);
-  };
-
-  wrapper.addEventListener('touchstart', onStart, { passive: true });
-  wrapper.addEventListener('touchend', onEnd, { passive: true });
-  swipeCallbackRef = { start: onStart, end: onEnd };
 }
 
 function setupDetailControls() {

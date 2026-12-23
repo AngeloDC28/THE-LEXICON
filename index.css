@@ -5327,3 +5327,37 @@ html:not(.dark) .mobile-sheet-actions { border-top-color: #ccc; }
   #cmd-palette > div.cmd-panel:nth-child(2) { height: calc(100dvh - var(--cookie-banner-h, 0px)); }
   #cmd-palette { bottom: auto; }
 }
+
+/* ── Show-page photo gestures (image-gestures.js; mobile spec 4.4, §5, §7) ──
+   On touch screens the page keeps vertical scrolling and the photo takes
+   horizontal swipes and pinches; once zoomed it takes every drag (pan). */
+@media (pointer: coarse) {
+  #detail-image-wrapper { touch-action: pan-y; }
+}
+#detail-image-wrapper.is-zoomed { touch-action: none; overflow: hidden; }
+#detail-image-wrapper.is-dragging { overflow: hidden; }
+#detail-image-wrapper.is-zoomed::after { display: none; }
+#detail-image { will-change: auto; }
+#detail-image-wrapper.is-zoomed #detail-image, #detail-image-wrapper.is-dragging #detail-image { will-change: transform; }
+
+.detail-zoom-controls { display: none; }
+@media (max-width: 1023px) {
+  .detail-zoom-controls {
+    display: flex; gap: 8px;
+    position: absolute; top: 24px; right: 24px; z-index: 300;
+  }
+  .detail-zoom-controls button {
+    min-width: 44px; min-height: 44px;
+    font-family: var(--font-mono); font-size: 22px; line-height: 1;
+    color: #fff; background: rgba(0,0,0,0.78); border: 1px solid rgba(255,255,255,0.6);
+    display: flex; align-items: center; justify-content: center; cursor: pointer;
+  }
+  .detail-zoom-controls button:active:not(:disabled) { background: #CCFF00; color: #000; border-color: #CCFF00; }
+  .detail-zoom-controls button:disabled { opacity: 0.35; cursor: default; }
+  .detail-zoom-controls button:focus-visible { outline: 2px solid #CCFF00; outline-offset: 2px; }
+}
+/* Phones: "Look 3 of 16" instead of a row of tiny dots (spec 4.4). */
+@media (max-width: 767px) {
+  #image-counter .img-dot { display: none; }
+  #image-counter .img-count { margin-left: 0; font-size: 13px; }
+}

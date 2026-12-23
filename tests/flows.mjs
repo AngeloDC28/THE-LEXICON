@@ -21,6 +21,8 @@
  *      sign-in box).
  *   9. Phone filter sheet, Save without sign-in, full-screen search with
  *      suggestions, and the Nexus opening on its List view (spec 4.6–4.10).
+ *  10. Show-page photo: swipe between looks inside the show without the page
+ *      jumping, pinch, double-tap and the − button (spec 4.4, §7).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
  */
@@ -513,6 +515,53 @@ async function main() {
       await tap(page, '#btn-nexus-mobile');
       const sel = await page.getAttribute('#nexus-tab-list', 'aria-selected');
       expect(sel === 'true', 'Nexus did not open on the List view');
+    });
+
+    await flow('phone photo: swipe changes look (not show, no scroll jump); pinch, double-tap and − zoom', browser, async (page) => {
+      const cdp = await page.context().newCDPSession(page);
+      const touch = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map((q, i) => ({ x: q[0], y: q[1], id: i })) });
+      const drag = async (a, b, a2 = null, b2 = null) => {
+        await touch('touchStart', a2 ? [a, a2] : [a]);
+        for (let i = 1; i <= 8; i++) {
+          const f = i / 8, at = (u, v) => [u[0] + (v[0] - u[0]) * f, u[1] + (v[1] - u[1]) * f];
+          await touch('touchMove', a2 ? [at(a, b), at(a2, b2)] : [at(a, b)]);
+        }
+        await touch('touchEnd', []);
+        await page.waitForTimeout(600);
+      };
+      // A point on the photo that is not a hotspot crosshair.
+      const spot = () => page.evaluate(() => {
+        const r = document.getElementById('detail-image-wrapper').getBoundingClientRect();
+        for (let fy = 0.3; fy < 0.95; fy += 0.05) for (let fx = 0.15; fx < 0.85; fx += 0.05) {
+          const x = r.x + r.width * fx, y = r.y + r.height * fy, el = document.elementFromPoint(x, y);
+          if (el?.closest('#detail-image-wrapper') && !el.closest('.hotspot-btn')) return { x, y, cx: r.x + r.width / 2 };
+        }
+        return null;
+      });
+      const look = () => page.evaluate(() => ({ path: location.pathname, y: scrollY, zoomed: document.getElementById('detail-image-wrapper').classList.contains('is-zoomed') }));
+      await page.goto(BASE + '/entry/chanel-aw14', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      await page.evaluate(() => { const r = document.getElementById('detail-image-wrapper').getBoundingClientRect(); window.scrollTo(0, scrollY + r.top - 120); });
+      await page.waitForTimeout(300);
+      let p = await spot(); const y0 = (await look()).y;
+      await drag([p.cx + 60, p.y], [p.cx - 140, p.y]);
+      let s = await look();
+      expect(s.path === '/entry/chanel-aw14/1', `swipe left went to ${s.path}`);
+      expect(Math.abs(s.y - y0) < 5, `changing look scrolled the page from ${y0} to ${s.y}`);
+      p = await spot(); await drag([p.cx - 60, p.y], [p.cx + 140, p.y]);
+      p = await spot(); await drag([p.cx - 60, p.y], [p.cx + 140, p.y]);
+      s = await look();
+      expect(s.path === '/entry/chanel-aw14', `swiping right past the first look went to ${s.path}`);
+      p = await spot(); await drag([p.cx - 20, p.y], [p.cx - 90, p.y - 50], [p.cx + 20, p.y], [p.cx + 90, p.y + 50]);
+      expect((await look()).zoomed, 'pinch did not zoom');
+      for (let i = 0; i < 4; i++) { await page.evaluate(() => document.getElementById('btn-zoom-out').click()); await page.waitForTimeout(250); }
+      expect(!(await look()).zoomed, 'the − button did not zoom back out');
+      p = await spot();
+      for (let i = 0; i < 2; i++) { await touch('touchStart', [[p.x, p.y]]); await touch('touchEnd', []); await page.waitForTimeout(80); }
+      await page.waitForTimeout(500);
+      expect((await look()).zoomed, 'double-tap did not zoom in');
+      const lb = await page.evaluate(() => !document.getElementById('image-lightbox')?.classList.contains('hidden'));
+      expect(!lb, 'a tap on the photo opened the full-screen lightbox on a phone');
     });
 
     await flow('desktop: Provenance / Critique / Strategy panel is readable in both themes', browser, async (page) => {

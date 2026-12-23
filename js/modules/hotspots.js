@@ -5,10 +5,10 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=55dc512';
-import { AppState } from './core-state.js?v=55dc512';
-import { getTranslation } from './translations.js?v=55dc512';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=55dc512';
+import { $, escapeHtml } from './core-utils.js?v=fd8eac9';
+import { AppState } from './core-state.js?v=fd8eac9';
+import { getTranslation } from './translations.js?v=fd8eac9';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=fd8eac9';
 
 let _archiveData = [];
 let _triggerBtn = null;

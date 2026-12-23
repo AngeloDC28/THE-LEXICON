@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/js/boot.js?v=55dc512"></script>
+  <script src="/js/boot.js?v=fd8eac9"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>THE LEXICON — fashion history, indexed analytically</title>
@@ -78,7 +78,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/index.css?v=55dc512" />
+  <link rel="stylesheet" href="/index.css?v=fd8eac9" />
 </head>
 
 <body>
@@ -632,6 +632,14 @@
               <!-- Sticky Note Squares (top-right triggers) -->
               <div id="sticky-squares" class="absolute top-4 right-16 z-[300] flex flex-col gap-[6px] pointer-events-auto"></div>
 
+              <!-- Zoom buttons for touch screens: the button alternative to pinch
+                   and double-tap (mobile spec §7). Hidden at ≥1024px, where the
+                   lightbox and fullscreen controls do this job. -->
+              <div id="detail-zoom-controls" class="detail-zoom-controls" role="group" aria-label="Zoom the photo">
+                <button type="button" id="btn-zoom-out" aria-label="Zoom out" disabled>−</button>
+                <button type="button" id="btn-zoom-in" aria-label="Zoom in">+</button>
+              </div>
+
               <!-- Image counter / dots (bottom-centre of image sector) -->
               <div id="image-counter" class="shrink-0 flex flex-wrap items-center justify-center gap-3 pt-3 pb-1 z-[200]" aria-live="polite" aria-label="Image navigation"></div>
               <div id="detail-image-credit" class="shrink-0 px-4 pb-2 text-[9px] font-mono tracking-[0.08em] text-white/30 text-center leading-relaxed"></div>
@@ -1082,7 +1090,7 @@
     </div>
 
     <!-- MAIN ENTRY POINT -->
-    <script type="module" src="/js/app.js?v=55dc512"></script>
+    <script type="module" src="/js/app.js?v=fd8eac9"></script>
 
   </div>
 
