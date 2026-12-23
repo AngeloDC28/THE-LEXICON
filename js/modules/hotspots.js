@@ -5,10 +5,11 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=fd8eac9';
-import { AppState } from './core-state.js?v=fd8eac9';
-import { getTranslation } from './translations.js?v=fd8eac9';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=fd8eac9';
+import { $, escapeHtml } from './core-utils.js?v=9a741c1';
+import { AppState } from './core-state.js?v=9a741c1';
+import { getTranslation } from './translations.js?v=9a741c1';
+import { focusOn, resetZoom } from './image-gestures.js?v=9a741c1';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=9a741c1';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -31,6 +32,7 @@ export function initHotspotInteractions(archiveData) {
 
   // Step through the current photo's notes from inside the sheet.
   const step = (dir) => {
+    if (_tour) { tourStep(dir); return; }
     const entry = _archiveData.find(e => e.id === AppState.selectedEntryId);
     const n = entry?.images?.[AppState.currentImageIndex]?.hotspots?.length || 0;
     if (n < 2 || AppState.activeHotspot === null) return;
@@ -132,6 +134,7 @@ function showHotspot(index) {
 }
 
 export function cleanupHotspots() {
+  if (_tour) endTour();
   const prevTrigger = _triggerBtn;
   _triggerBtn = null;
   AppState.activeHotspot = null;
@@ -251,16 +254,132 @@ window.addEventListener('resize', () => {
   });
 });
 
-export function toggleMobileHotspots() {
+// ── "Look closer" (mobile spec 4.5) ───────────────────────────────────────
+// The toolbar's Look closer button walks through every note on every look of
+// the show, in order: the photo zooms onto each note's spot and the note sheet
+// shows its text, with Prev / Next stepping across looks. The crosshair being
+// read stays bright, the others dim. ✕, swipe-down or Back on the sheet end it
+// (they all go through cleanupHotspots), and so does changing look by hand.
+let _tour = false;
+let _pendingNote = null;   // note to show once the next look has drawn
+
+const notesOf = (entry, look) => entry?.images?.[look]?.hotspots || [];
+const currentEntry = () => _archiveData.find(e => e.id === AppState.selectedEntryId);
+
+function setTourButton(on) {
   const btn = $('btn-toggle-hotspots-mobile');
-  const detail = $('detail-image-view');
-  if (!detail) return;
-  const isVisible = detail.classList.contains('show-hotspots');
-  detail.classList.toggle('show-hotspots', !isVisible);
-  if (isVisible) cleanupHotspots();
-  // The button is an icon span + a .btn-label-mobile span. Writing
-  // textContent on the button itself wiped both and left a long
-  // "HOTSPOTS ON" string that doesn't fit the 65px column — so state is
-  // carried by aria-pressed (styled in CSS) and the label is left alone.
-  if (btn) btn.setAttribute('aria-pressed', String(!isVisible));
+  if (btn) btn.setAttribute('aria-pressed', String(on));
+}
+
+/** Disable Look closer on a show with no notes at all. Called on every open. */
+export function syncLookCloser() {
+  const btn = $('btn-toggle-hotspots-mobile');
+  const entry = currentEntry();
+  if (btn) btn.disabled = !(entry?.images || []).some(im => (im.hotspots || []).length);
+}
+
+function showTourNote(index) {
+  const entry = currentEntry();
+  const look = AppState.currentImageIndex;
+  const notes = notesOf(entry, look);
+  const spot = notes[index];
+  if (!spot) return;
+  _triggerBtn = document.querySelector(`.hotspot-btn[data-index="${index}"]`) || _triggerBtn;
+  showHotspot(index);
+  const wrapper = $('detail-image-wrapper');
+  wrapper?.classList.add('is-touring');
+
+  // Where we are in the whole show, and whether there is anywhere to go.
+  const looks = entry.images || [];
+  const before = looks.slice(0, look).some(im => (im.hotspots || []).length) || index > 0;
+  const after = looks.slice(look + 1).some(im => (im.hotspots || []).length) || index < notes.length - 1;
+  const nav = $('mobile-hotspot-sheet-nav');
+  if (nav) nav.hidden = false;
+  const count = $('mobile-hotspot-sheet-count');
+  if (count) count.textContent = `Look ${look + 1} · ${index + 1} of ${notes.length}`;
+  const prev = $('btn-hotspot-prev'), next = $('btn-hotspot-next');
+  if (prev) prev.disabled = !before;
+  if (next) { next.textContent = after ? 'Next ›' : 'Done'; next.setAttribute('aria-label', after ? 'Next note' : 'Finish Look closer'); }
+
+  // Bring the photo up under the header, then zoom onto the note's spot in
+  // the part of the photo that is above the sheet.
+  if (!wrapper) return;
+  const header = $('primary-header');
+  const hs = header ? getComputedStyle(header).position : '';
+  const top = (hs === 'fixed' || hs === 'sticky') ? header.getBoundingClientRect().bottom + 8 : 8;
+  window.scrollTo({ top: window.scrollY + wrapper.getBoundingClientRect().top - top, behavior: 'auto' });
+  requestAnimationFrame(() => {
+    const sheet = $('mobile-hotspot-sheet');
+    const sheetTop = sheet ? sheet.getBoundingClientRect().top : window.innerHeight;
+    const visible = sheetTop - wrapper.getBoundingClientRect().top;
+    focusOn((Number(spot.x) || 50) / 100, (Number(spot.y) || 50) / 100, 2.5, visible);
+  });
+}
+
+function tourStep(dir) {
+  const entry = currentEntry();
+  if (!entry) return;
+  const look = AppState.currentImageIndex;
+  const next = (AppState.activeHotspot ?? -1) + dir;
+  if (next >= 0 && next < notesOf(entry, look).length) { showTourNote(next); return; }
+  let l = look + dir;
+  while (l >= 0 && l < entry.images.length && !notesOf(entry, l).length) l += dir;
+  if (l < 0) return;
+  if (l >= entry.images.length) { cleanupHotspots(); return; }   // "Done"
+  _pendingNote = dir > 0 ? 0 : notesOf(entry, l).length - 1;
+  document.dispatchEvent(new CustomEvent('lexicon:navigate', { detail: { id: entry.id, idx: l } }));
+}
+
+export function startTour() {
+  const entry = currentEntry();
+  if (!entry) return;
+  let l = AppState.currentImageIndex;
+  while (l < entry.images.length && !notesOf(entry, l).length) l++;
+  if (l >= entry.images.length) { l = 0; while (l < entry.images.length && !notesOf(entry, l).length) l++; }
+  if (l >= entry.images.length) return;
+  _tour = true;
+  setTourButton(true);
+  if (l === AppState.currentImageIndex) showTourNote(0);
+  else {
+    _pendingNote = 0;
+    document.dispatchEvent(new CustomEvent('lexicon:navigate', { detail: { id: entry.id, idx: l } }));
+  }
+}
+
+function endTour() {
+  _tour = false;
+  _pendingNote = null;
+  setTourButton(false);
+  $('detail-image-wrapper')?.classList.remove('is-touring');
+  const next = $('btn-hotspot-next'), prev = $('btn-hotspot-prev');
+  if (next) { next.textContent = 'Next ›'; next.setAttribute('aria-label', 'Next note'); }
+  if (prev) prev.disabled = false;
+  resetZoom();
+}
+
+// After a look is drawn: carry the tour on to its note, or end the tour if
+// the reader changed look themselves. The crosshairs are added during the
+// render, so wait for them.
+// Deferred a tick: app.js hands this module the archive in its own listener
+// for the same event, which runs after this one.
+document.addEventListener('lexicon-detail-opened', () => queueMicrotask(onDetailOpened));
+function onDetailOpened() {
+  syncLookCloser();
+  if (!_tour) return;
+  if (_pendingNote === null) { endTour(); return; }
+  const want = _pendingNote;
+  _pendingNote = null;
+  let tries = 0;
+  const go = () => {
+    if (!_tour) return;
+    const drawnFor = $('detail-image-wrapper')?.dataset.hotspotsFor;
+    if (drawnFor === `${AppState.selectedEntryId}/${AppState.currentImageIndex}` && document.querySelector(`.hotspot-btn[data-index="${want}"]`)) showTourNote(want);
+    else if (++tries < 40) requestAnimationFrame(go);
+  };
+  requestAnimationFrame(go);
+}
+
+export function toggleMobileHotspots() {
+  if (_tour) cleanupHotspots();
+  else startTour();
 }

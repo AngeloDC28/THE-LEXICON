@@ -23,6 +23,7 @@
  *      suggestions, and the Nexus opening on its List view (spec 4.6–4.10).
  *  10. Show-page photo: swipe between looks inside the show without the page
  *      jumping, pinch, double-tap and the − button (spec 4.4, §7).
+ *  11. Look closer: the tour zooms onto each note across looks (spec 4.5).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
  */
@@ -562,6 +563,36 @@ async function main() {
       expect((await look()).zoomed, 'double-tap did not zoom in');
       const lb = await page.evaluate(() => !document.getElementById('image-lightbox')?.classList.contains('hidden'));
       expect(!lb, 'a tap on the photo opened the full-screen lightbox on a phone');
+    });
+
+    await flow('phone Look closer: zooms onto each note, crosses looks, Done and ✕ end it', browser, async (page) => {
+      const st = () => page.evaluate(() => {
+        const w = document.getElementById('detail-image-wrapper');
+        const a = document.querySelector('.hotspot-btn.active');
+        const sheet = document.getElementById('mobile-hotspot-sheet');
+        const ar = a?.getBoundingClientRect(), sr = sheet.getBoundingClientRect();
+        return { path: location.pathname, open: sheet.classList.contains('open'), zoomed: w.classList.contains('is-zoomed'),
+          touring: w.classList.contains('is-touring'), next: document.getElementById('btn-hotspot-next').textContent.trim(),
+          visible: !!ar && ar.top >= 0 && ar.bottom <= sr.top };
+      });
+      await page.goto(BASE + '/entry/westwood-aw81', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      const n = await page.$$eval('.hotspot-btn', els => els.length);
+      await tap(page, '#btn-toggle-hotspots-mobile');
+      let s = await st();
+      expect(s.open && s.zoomed && s.touring, `tour did not start zoomed with the note open: ${JSON.stringify(s)}`);
+      expect(s.visible, 'the note being read is hidden behind the sheet');
+      for (let i = 0; i < n; i++) await tap(page, '#btn-hotspot-next');
+      s = await st();
+      expect(s.path === '/entry/westwood-aw81/1' && s.open && s.zoomed, `Next past the last note of look 1: ${JSON.stringify(s)}`);
+      for (let i = 0; i < 40 && (await st()).next !== 'Done'; i++) await tap(page, '#btn-hotspot-next');
+      await tap(page, '#btn-hotspot-next');
+      s = await st();
+      expect(!s.open && !s.zoomed && !s.touring, `Done did not end the tour: ${JSON.stringify(s)}`);
+      await tap(page, '#btn-toggle-hotspots-mobile');
+      await tap(page, '#btn-close-hotspot-sheet');
+      s = await st();
+      expect(!s.open && !s.zoomed && !s.touring, `✕ did not end the tour: ${JSON.stringify(s)}`);
     });
 
     await flow('desktop: Provenance / Critique / Strategy panel is readable in both themes', browser, async (page) => {

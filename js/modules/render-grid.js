@@ -5,12 +5,12 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=fd8eac9';
-import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=fd8eac9';
-import { getFilteredEntries } from './search-engine.js?v=fd8eac9';
-import { getTranslation } from './translations.js?v=fd8eac9';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=fd8eac9';
-import { safeCover } from './categories.js?v=fd8eac9';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=9a741c1';
+import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=9a741c1';
+import { getFilteredEntries } from './search-engine.js?v=9a741c1';
+import { getTranslation } from './translations.js?v=9a741c1';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=9a741c1';
+import { safeCover } from './categories.js?v=9a741c1';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {

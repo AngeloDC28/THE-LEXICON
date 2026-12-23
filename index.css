@@ -5232,6 +5232,7 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
   color: #CCFF00; background: transparent; border: 1px solid rgba(204,255,0,0.4);
 }
 .hotspot-sheet-count { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; color: rgba(255,255,255,0.75); }
+.hotspot-sheet-count { letter-spacing: 0.02em; text-align: center; white-space: nowrap; }
 
 /* Touch screens: every tap shows a pressed state at once (mobile spec §5,
    Feedback). Hover styles never fire on a phone, so without this a tap had
@@ -5360,4 +5361,13 @@ html:not(.dark) .mobile-sheet-actions { border-top-color: #ccc; }
 @media (max-width: 767px) {
   #image-counter .img-dot { display: none; }
   #image-counter .img-count { margin-left: 0; font-size: 13px; }
+}
+
+/* "Look closer" tour (hotspots.js): the note being read stays bright. */
+#detail-image-wrapper.is-touring .hotspot-btn:not(.active) { opacity: 0.3; }
+#btn-toggle-hotspots-mobile[aria-pressed="true"] { background: #CCFF00; color: #000; }
+#btn-toggle-hotspots-mobile:disabled { opacity: 0.35; }
+#btn-hotspot-prev:disabled { opacity: 0.35; }
+@media (max-width: 1023px) {
+  #btn-toggle-hotspots-mobile .btn-label-mobile { white-space: normal; line-height: 1.1; text-align: center; }
 }

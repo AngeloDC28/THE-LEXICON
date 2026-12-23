@@ -20,7 +20,7 @@
  * render-detail.js calls initImageGestures() once and resetZoom() whenever a
  * new look is drawn.
  */
-import { $ } from './core-utils.js?v=fd8eac9';
+import { $ } from './core-utils.js?v=9a741c1';
 
 const MAX_SCALE = 4;
 const DOUBLE_TAP_SCALE = 2.5;
@@ -89,6 +89,23 @@ function syncButtons() {
   const veiled = !!wrap?.classList.contains('is-veiled');
   if (out) out.disabled = veiled || scale <= 1.01;
   if (inn) inn.disabled = veiled || scale >= MAX_SCALE - 0.01;
+}
+
+/**
+ * Zoom so the photo point at (fx, fy), as fractions of its width and height,
+ * sits in the middle of the part of the photo that is on screen
+ * (`visibleHeight` px from its top, e.g. down to an open sheet). Used by the
+ * "Look closer" tour in hotspots.js.
+ */
+export function focusOn(fx, fy, target = 2.5, visibleHeight = null) {
+  if (!wrap) return;
+  const r = wrap.getBoundingClientRect();
+  const vh = Math.max(80, Math.min(r.height, visibleHeight ?? r.height));
+  scale = Math.min(MAX_SCALE, Math.max(1, target));
+  tx = r.width / 2 - fx * r.width * scale;
+  ty = vh / 2 - fy * r.height * scale;
+  clampPan();
+  apply(true);
 }
 
 export function resetZoom() {

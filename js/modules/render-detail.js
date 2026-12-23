@@ -2,16 +2,16 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=fd8eac9';
-import { AppState, updateHash } from './core-state.js?v=fd8eac9';
-import { getFilteredEntries } from './search-engine.js?v=fd8eac9';
-import { getTranslation } from './translations.js?v=fd8eac9';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=fd8eac9';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=fd8eac9';
-import { initImageGestures, resetZoom } from './image-gestures.js?v=fd8eac9';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=fd8eac9';
-import { safeCover } from './categories.js?v=fd8eac9';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=fd8eac9';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=9a741c1';
+import { AppState, updateHash } from './core-state.js?v=9a741c1';
+import { getFilteredEntries } from './search-engine.js?v=9a741c1';
+import { getTranslation } from './translations.js?v=9a741c1';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=9a741c1';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=9a741c1';
+import { initImageGestures, resetZoom } from './image-gestures.js?v=9a741c1';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=9a741c1';
+import { safeCover } from './categories.js?v=9a741c1';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=9a741c1';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -865,6 +865,9 @@ function renderHotspots(entry, container) {
   const imgs = entry.images;
   const currentImgObj = imgs[AppState.currentImageIndex];
   const hotspots = currentImgObj?.hotspots || [];
+  // Which show and look these crosshairs belong to (the Look closer tour
+  // waits for the new look's set before zooming).
+  container.dataset.hotspotsFor = `${entry.id}/${AppState.currentImageIndex}`;
 
   hotspots.forEach((spot, i) => {
     const btn = document.createElement('button');
