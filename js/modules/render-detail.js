@@ -2,16 +2,16 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=6e1349c';
-import { AppState, updateHash } from './core-state.js?v=6e1349c';
-import { getFilteredEntries } from './search-engine.js?v=6e1349c';
-import { getTranslation } from './translations.js?v=6e1349c';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=6e1349c';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=6e1349c';
-import { initImageGestures, resetZoom } from './image-gestures.js?v=6e1349c';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=6e1349c';
-import { safeCover } from './categories.js?v=6e1349c';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=6e1349c';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, showToast } from './core-utils.js?v=9412ae9';
+import { AppState, updateHash } from './core-state.js?v=9412ae9';
+import { getFilteredEntries } from './search-engine.js?v=9412ae9';
+import { getTranslation } from './translations.js?v=9412ae9';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=9412ae9';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=9412ae9';
+import { initImageGestures, resetZoom } from './image-gestures.js?v=9412ae9';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=9412ae9';
+import { safeCover } from './categories.js?v=9412ae9';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=9412ae9';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -70,7 +70,11 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
     // A new show starts at the top. Paging through looks of the same show
     // (swipe, ‹ ›) keeps the reader where they are: jumping to the top threw
     // the photo they were swiping off screen.
-    if (_previousEntryId !== entryId) window.scrollTo({ top: 0, behavior: scrollMotion() });
+    if (_previousEntryId !== entryId) {
+      window.scrollTo({ top: 0, behavior: scrollMotion() });
+      const stack = $('detail-desktop-stack');   // tablets scroll the show in here
+      if (stack) stack.scrollTop = 0;
+    }
     const detailView = $('detail-image-view');
     if (detailView) {
       detailView.classList.remove('hidden');
@@ -559,13 +563,40 @@ function renderImage(entry, callbacks) {
  * renderBrutalistNodes
  * Injects the Tricolour sticky notes into the sidebar.
  */
+// Below 1024px the notes sit in the page under the photo as three collapsible
+// sections (mobile spec 4.4): plain question first, theory name and reading
+// time underneath, the first one open. What the reader opened is remembered
+// while they swipe through the looks of the same show.
+const stackedNotes = window.matchMedia('(max-width: 1023px)');
+let _openNotes = { id: null, open: new Set() };
+let _notesEntry = null;
+stackedNotes.addEventListener('change', () => {
+  if (_notesEntry && AppState.selectedEntryId === _notesEntry.id) renderBrutalistNodes(_notesEntry);
+});
+
+function bindNoteToggle(node, id) {
+  const btn = node.querySelector('.node-toggle');
+  const body = node.querySelector('.node-body');
+  btn?.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    body.hidden = !open;
+    if (open) _openNotes.open.add(id); else _openNotes.open.delete(id);
+  });
+}
+
 function renderBrutalistNodes(entry) {
   const container = $('sticky-note-container');
   if (!container) return;
+  _notesEntry = entry;
+  if (_openNotes.id !== entry.id) _openNotes = { id: entry.id, open: new Set(['provenance']) };
+  const stacked = stackedNotes.matches;
 
   // We want to keep the Analytical Payload div, so we clear only other nodes
   const existingNodes = container.querySelectorAll('.brutalist-node:not(#analytical-payload)');
   existingNodes.forEach(n => n.remove());
+  // One contents list: a new one was prepended on every look.
+  container.querySelectorAll('.notes-toc').forEach(n => n.remove());
 
   const lang = AppState.language;
   const t = (k) => getTranslation(k, lang);
@@ -575,6 +606,8 @@ function renderBrutalistNodes(entry) {
     { id: 'critique',   num: '02', label: t('note_critique'),   class: 'node-critique'   },
     { id: 'strategy',   num: '03', label: t('note_strategy'),   class: 'node-strategy'   }
   ];
+  // What happened, how it was made, then what it means (spec 4.4).
+  if (stacked) nodeTypes.push(...nodeTypes.splice(1, 1));
 
   nodeTypes.forEach(type => {
     let rawText = entry.notes?.[type.id] || '';
@@ -609,6 +642,19 @@ function renderBrutalistNodes(entry) {
         <h3 id="note-${type.id}-label" class="node-label"><span class="node-num">${type.num}</span> [ ${type.label.toUpperCase()} ]<span class="node-plain"> · ${escapeHtml(t(`note_${type.id}_plain`))}</span></h3>
         <div class="node-body">${bodyHtml}</div>
       `;
+      if (stacked) {
+        const open = _openNotes.open.has(type.id);
+        const mins = Math.max(1, Math.round(text.split(/\s+/).length / 200));
+        node.classList.add('is-accordion');
+        node.querySelector('.node-label').innerHTML = `<button type="button" class="node-toggle" aria-expanded="${open}" aria-controls="note-${type.id}-body">
+          <span class="node-q">${escapeHtml(t(`note_${type.id}_plain`))}</span>
+          <span class="node-sub">${escapeHtml(type.label)} · ${mins} min</span>
+        </button>`;
+        const body = node.querySelector('.node-body');
+        body.id = `note-${type.id}-body`;
+        body.hidden = !open;
+        bindNoteToggle(node, type.id);
+      }
       container.appendChild(node);
     }
   });
@@ -735,7 +781,10 @@ function renderMetadataGrid(entry) {
     { key: 'format',    label: t('tax_format'),    value: entry.tags.format },
   ].filter(f => f.value);
   grid.innerHTML = fields.map(f => {
-    const translated = getTranslation(f.value, lang) || '--';
+    // Several values are stored as "A | B"; in the page below 1024px they are
+    // read as text, so join them with commas.
+    const joined = getTranslation(f.value, lang) || '--';
+    const translated = stackedNotes.matches ? joined.split('|').map(v => v.trim()).filter(Boolean).join(', ') : joined;
     if (!f.value) {
       return `<div class="space-y-1">
         <div class="text-[7px] font-mono uppercase tracking-[0.2em] text-white/40">${f.label}</div>
@@ -947,11 +996,11 @@ function setupDetailControls() {
     fsBtn.onclick = () => toggleFullscreen();
   }
 
-  // Auto-reveal the metadata sidebar on desktop so sticky notes, tech specs,
-  // and related entries are visible without a hunt. Mobile still uses the
-  // bottom-sheet pattern (sidebar would overflow a phone width).
+  // The notes, quick facts, sources, related shows and Cite: a side column on
+  // desktop, in the page under the photo below 1024px. It used to stay hidden
+  // there, which left phones and tablets no way to reach any of it.
   const sidebar = $('detail-metadata-sidebar');
-  if (sidebar && window.innerWidth >= 1024) sidebar.classList.remove('hidden');
+  if (sidebar) sidebar.classList.remove('hidden');
 
   const taxToggle = $('btn-tax-toggle');
   if (taxToggle) {

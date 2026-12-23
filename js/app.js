@@ -10,29 +10,29 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=6e1349c';
+import { imageDimensions } from './modules/image-dimensions.js?v=9412ae9';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=6e1349c';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=9412ae9';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=6e1349c';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=6e1349c';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=6e1349c';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=6e1349c';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=6e1349c';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=9412ae9';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=9412ae9';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=9412ae9';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=9412ae9';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=9412ae9';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=6e1349c';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=6e1349c';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=6e1349c';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=6e1349c';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=6e1349c';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=6e1349c';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=6e1349c';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=6e1349c';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=6e1349c';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=6e1349c';
-import { renderGlossaryModal } from './modules/glossary.js?v=6e1349c';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=6e1349c';
+import { switchView } from './modules/navigation.js?v=9412ae9';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=9412ae9';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=9412ae9';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=9412ae9';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=9412ae9';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=9412ae9';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=9412ae9';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=9412ae9';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=9412ae9';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=9412ae9';
+import { renderGlossaryModal } from './modules/glossary.js?v=9412ae9';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=9412ae9';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,7 +83,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=6e1349c');
+  const { archiveData: staticData } = await import('../database.js?v=9412ae9');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -301,9 +301,12 @@ function refreshChrome() {
   if (btnContactMobile) btnContactMobile.textContent = t('nav_contact_mobile').toUpperCase();
 
   const btnLangLabel = $('btn-lang-toggle-label');
-  const btnLangMobile = $('btn-lang-toggle-mobile');
   if (btnLangLabel) btnLangLabel.textContent = lang.toUpperCase() + ' ▾';
-  if (btnLangMobile) btnLangMobile.textContent = (t('nav_language') + ': ' + lang.toUpperCase()).toUpperCase();
+  const langPicker = $('menu-lang-select');
+  if (langPicker) {
+    langPicker.innerHTML = ALL_LANGS.map(l => `<option value="${l.code}"${l.code === lang ? ' selected' : ''}>${l.label}</option>`).join('');
+    if ($('menu-lang-label')) $('menu-lang-label').textContent = t('nav_language');
+  }
   renderLangDropdown();
 
   const btnTheme = $('btn-theme-toggle');
@@ -579,6 +582,7 @@ function refreshSortLabel() {
 function refreshContent() {
   syncHashFromState();
   syncTabbar();
+  syncShowsBar();
   refreshSortLabel();
   const filtered = getFilteredEntries(archiveData);
   renderEntryList(archiveData, callbacks);
@@ -992,6 +996,7 @@ function setupEventListeners() {
   // to sign in instead, and come back to the folders afterwards.
   const openFolders = () => {
     if (!currentUser) { requireAuth('/#folders', 'Sign in to save shows into your own folders.'); return; }
+    if (AppState.selectedEntryId) closeDetail(callbacks, archiveData);   // opened from a show page's menu
     switchView('folders', callbacks);
   };
   $('btn-folders-toggle')?.addEventListener('click', openFolders);
@@ -1041,7 +1046,14 @@ function setupEventListeners() {
     if (e.key === 'Enter') { e.preventDefault(); $('btn-delete-account-confirm')?.click(); }
   });
   $('btn-theme-toggle-mobile')?.addEventListener('click', toggleTheme);
-  $('btn-lang-toggle-mobile')?.addEventListener('click', toggleLanguage);
+  // A picker, not a button that stepped through every language one tap at a time.
+  $('menu-lang-select')?.addEventListener('change', (e) => chooseLanguage(e.target.value));
+  $('btn-ideas-mobile')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    toggleHamburger(true);
+    goTab('home');
+    requestAnimationFrame(() => $('axes-browse')?.scrollIntoView({ block: 'start', behavior: 'instant' }));
+  });
   $('btn-auth-toggle-mobile')?.addEventListener('click', () => {
     // Close drawer first so the modal isn't competing with it visually
     const panel = $('index-panel');
@@ -1235,6 +1247,7 @@ function setupEventListeners() {
     if (tab === 'search') { openCmdPalette(); return; }
     if (AppState.currentView !== 'grid') switchView('grid', callbacks);
     AppState.bookmarksOnly = tab === 'saved';
+    AppState.activeFolderId = null;   // a tab always leaves the folder being viewed
     $('btn-show-bookmarks')?.setAttribute('aria-pressed', String(AppState.bookmarksOnly));
     invalidateSearchCache();
     if (tab === 'home') showLanding();
@@ -1338,14 +1351,7 @@ function setupEventListeners() {
   }
   $('btn-nexus-mobile')?.addEventListener('click', openNexus);
   $('btn-related-open-nexus')?.addEventListener('click', openNexus);
-  $('btn-notes-mobile')?.addEventListener('click', () => openMobileNotes());
-  $('btn-close-mobile-notes')?.addEventListener('click', () => {
-    $('mobile-notes-sheet')?.classList.add('hidden');
-    restoreFocus();
-  });
-  document.querySelectorAll('.mobile-note-tab').forEach(tab => {
-    tab.addEventListener('click', () => showMobileNote(tab.dataset.mobileNote));
-  });
+  $('btn-notes-mobile')?.addEventListener('click', goToAnalysis);
   $('btn-viewer-prev')?.addEventListener('click', () => navigateEntry(-1, archiveData, callbacks));
   $('btn-viewer-next')?.addEventListener('click', () => navigateEntry(1, archiveData, callbacks));
 
@@ -1398,6 +1404,8 @@ function setupEventListeners() {
 
   // Cite Entry modal: build BibTeX + Chicago + permalink for the active entry
   $('btn-cite-entry')?.addEventListener('click', () => openCiteModal());
+  // Phones show one citation format at a time (spec 4.10); the picker says which.
+  $('cite-format')?.addEventListener('change', (e) => showCiteFormat(e.target.value));
   document.querySelectorAll('.cite-copy-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       const which = btn.dataset.citeCopy;
@@ -1698,6 +1706,21 @@ function setupEventListeners() {
   };
 
   $('btn-mobile-filter')?.addEventListener('click', openMobileSheet);
+  $('btn-shows-clear')?.addEventListener('click', () => {
+    const saved = AppState.bookmarksOnly;
+    clearAllFilters();
+    if (saved) { AppState.bookmarksOnly = true; invalidateSearchCache(); refreshContent(); }
+    focusRegion($('shows-count'));
+  });
+  $('shows-sort')?.addEventListener('change', (e) => { setSort(e.target.value); refreshContent(); });
+  $('mbs-selects')?.addEventListener('change', (e) => {
+    const key = e.target.dataset.mbsSelect;
+    if (!key || e.target.value === '*') return;
+    AppState.filters[key] = e.target.value || null;
+    invalidateSearchCache();
+    syncMobileSheetChips();
+    updateMbsResultCount();
+  });
   $('btn-mobile-filter-close')?.addEventListener('click', closeMobileSheet);
   $('mobile-sheet-backdrop')?.addEventListener('click', closeMobileSheet);
 
@@ -1714,7 +1737,7 @@ function setupEventListeners() {
       const on = AppState.yearRange?.min === d && AppState.yearRange?.max === d + 9;
       AppState.yearRange = on ? { min: 1980, max: 2025 } : { min: d, max: d + 9 };
     } else if (chip.dataset.mbsSort) {
-      AppState.sortMode = chip.dataset.mbsSort;
+      setSort(chip.dataset.mbsSort);
     } else if (chip.dataset.mbsFilter) {
       const key = chip.dataset.mbsFilter, val = chip.dataset.mbsVal;
       const vals = (AppState.filters[key] || '').split('|').map(v => v.trim()).filter(Boolean);
@@ -1765,6 +1788,49 @@ function syncMobileSheetChips() {
 // from the same names as the axis cards, plus the live result count.
 const MBS_DECADES = [1980, 1990, 2000, 2010, 2020];
 const MBS_SORTS = [['default', 'Our order'], ['year-desc', 'Newest'], ['year-asc', 'Oldest'], ['brand-az', 'Designer A–Z']];
+function setSort(mode) {
+  AppState.sortMode = mode;
+  try { localStorage.setItem('lexicon.sort-mode', mode); } catch(e) {}
+}
+
+// The remaining axes as pickers under "More filters". They used to be
+// reachable on phones only through the menu's category grid.
+const MBS_SELECTS = ['brand', 'era', 'politics', 'theories', 'materials', 'geography', 'anatomy', 'format'];
+function renderMbsSelects() {
+  const box = $('mbs-selects');
+  if (!box) return;
+  const t = (k) => getTranslation(k, AppState.language);
+  const esc = (v) => escapeHtml(v).replace(/"/g, '&quot;');
+  box.innerHTML = MBS_SELECTS.map(key => {
+    const counts = new Map();
+    archiveData.forEach(e => new Set((e.tags?.[key] || '').split('|').map(v => v.trim()).filter(Boolean)).forEach(v => counts.set(v, (counts.get(v) || 0) + 1)));
+    const values = [...counts.keys()].sort((a, b) => a.localeCompare(b));
+    const active = (AppState.filters[key] || '').split('|').map(v => v.trim()).filter(Boolean);
+    // Several values can be active from a shared link; the picker says so.
+    const many = active.length > 1 ? `<option value="*" selected>${active.length} selected</option>` : '';
+    return `<label class="mbs-select"><span>${esc(t('tax_' + key))}</span><select data-mbs-select="${key}">${many}<option value="">Any</option>${values.map(v =>
+      `<option value="${esc(v)}"${active.length === 1 && active[0] === v ? ' selected' : ''}>${esc(t(v))}${key === 'brand' ? '' : ` (${counts.get(v)})`}</option>`).join('')}</select></label>`;
+  }).join('');
+}
+
+/** The phone row above the shows: count, Clear, sort. */
+function syncShowsBar() {
+  const count = $('shows-count');
+  if (!count || !archiveData) return;
+  const n = getFilteredEntries(archiveData).length;
+  const q = (AppState.searchQuery || '').trim();
+  const folder = AppState.activeFolderId && AppState.archivalFolders.find(f => f.id === AppState.activeFolderId);
+  count.textContent = `${n} ${AppState.bookmarksOnly ? 'saved' : (n === 1 ? 'show' : 'shows')}${folder ? ` in ${folder.name}` : ''}${q ? ` for “${q}”` : ''}`;
+  syncMobileSheetChips();   // the number on the Filter button
+  const clear = $('btn-shows-clear');
+  if (clear) clear.hidden = !(folder || isSearchActive({ ...captureSearchState(), bookmarksOnly: false }));
+  const sort = $('shows-sort');
+  if (sort) {
+    if (!sort.options.length) sort.innerHTML = MBS_SORTS.map(([mode, label]) => `<option value="${mode}">${label}</option>`).join('');
+    sort.value = AppState.sortMode || 'default';
+  }
+}
+
 function renderMobileSheet() {
   const chip = (attrs, label, on) =>
     `<button type="button" class="mbs-chip${on ? ' active' : ''}" aria-pressed="${on}" ${attrs}>${label}</button>`;
@@ -1778,6 +1844,7 @@ function renderMobileSheet() {
   const sorts = $('mbs-sort-chips');
   if (sorts) sorts.innerHTML = MBS_SORTS.map(([mode, label]) =>
     chip(`data-mbs-sort="${mode}"`, label, (AppState.sortMode || 'default') === mode)).join('');
+  renderMbsSelects();
   syncMobileSheetChips();
   updateMbsResultCount();
 }
@@ -2136,6 +2203,18 @@ function syncTabbar() {
 }
 
 // ── CITATIONS (Phase 3 — multi-format export) ──
+// Harvard first: it is what UK schools and universities ask for. The choice
+// is remembered. Only matters below 768px, where the other formats are hidden.
+const CITE_FORMAT_KEY = 'lexicon-cite-format';
+function showCiteFormat(which) {
+  const blocks = [...document.querySelectorAll('#cite-modal [data-cite-block]')];
+  if (!blocks.some(b => b.dataset.citeBlock === which)) which = 'harvard';
+  blocks.forEach(b => b.classList.toggle('is-current', b.dataset.citeBlock === which));
+  const picker = $('cite-format');
+  if (picker) picker.value = which;
+  try { localStorage.setItem(CITE_FORMAT_KEY, which); } catch(e) {}
+}
+
 function openCiteModal(entryId) {
   const entry = archiveData.find(e => e.id === (entryId || AppState.selectedEntryId));
   if (!entry) return;
@@ -2199,6 +2278,10 @@ function openCiteModal(entryId) {
   if ($('cite-harvard')) $('cite-harvard').textContent = harvard;
   if ($('cite-bibtex'))  $('cite-bibtex').textContent  = bibtex;
   if ($('cite-url'))     $('cite-url').textContent     = url;
+
+  let format = 'harvard';
+  try { format = localStorage.getItem(CITE_FORMAT_KEY) || format; } catch(e) {}
+  showCiteFormat(format);
 
   modal.classList.remove('hidden');
   modal.querySelector('[data-modal-close]')?.focus();
@@ -2431,64 +2514,13 @@ function ensureSearchText() {
   });
 }
 
-function openMobileNotes() {
-  const sheet = $('mobile-notes-sheet');
-  if (!sheet) return;
-  sheet.classList.remove('hidden');
-  showMobileNote('provenance');
-  requestAnimationFrame(() => $('btn-close-mobile-notes')?.focus());
-  trapFocus(sheet);
-}
-
-function showMobileNote(type) {
-  const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
-  if (!entry) return;
-  if (!isFullEntry(entry)) {
-    const body = $('mobile-notes-body');
-    if (body) { body.textContent = 'Loading…'; body.setAttribute('aria-busy', 'true'); }
-    loadFullEntry(entry).then(() => {
-      body?.removeAttribute('aria-busy');
-      const open = !$('mobile-notes-sheet')?.classList.contains('hidden');
-      if (isFullEntry(entry) && open && AppState.selectedEntryId === entry.id) showMobileNote(type);
-    });
-    return;
-  }
-  if (!entry.notes) return;
-  const lang = AppState.language;
-  const labels = {
-    provenance: getTranslation('note_provenance', lang),
-    critique:   getTranslation('note_critique', lang),
-    strategy:   getTranslation('note_strategy', lang)
-  };
-  const colors = {
-    provenance: { bg: '#E6FF00', fg: '#000' },
-    critique:   { bg: '#FF0000', fg: '#fff' },
-    strategy:   { bg: '#0000FF', fg: '#fff' }
-  };
-  let raw = entry.notes[type] || '';
-  let text = getTranslation(raw, lang).replace(/\[cite:\s*\d+\]/g, '').replace(/—/g, ' —').replace(/--/g, ' —').trim();
-  const titleEl = $('mobile-notes-title');
-  const bodyEl  = $('mobile-notes-body');
-  if (titleEl) {
-    titleEl.textContent = labels[type] || type.toUpperCase();
-    const hdr = titleEl.parentElement;
-    if (hdr && colors[type]) {
-      hdr.style.background = colors[type].bg;
-      hdr.style.color      = colors[type].fg;
-    }
-  }
-  if (bodyEl) bodyEl.textContent = text || '—';
-  document.querySelectorAll('.mobile-note-tab').forEach(t => {
-    const isActive = t.dataset.mobileNote === type;
-    t.setAttribute('aria-selected', String(isActive));
-    if (isActive) {
-      t.style.background = colors[type].bg;
-      t.style.color      = colors[type].fg;
-    } else {
-      t.style.background = '';
-      t.style.color      = '';
-    }
-  });
+// Phones and tablets: the toolbar's Notes button goes to the analysis, which
+// is in the page under the photo.
+function goToAnalysis() {
+  const title = $('analysis-title');
+  if (!title) return;
+  title.scrollIntoView({ block: 'start', behavior: scrollMotion() });
+  focusRegion(title);
 }
 
 let _lastHamburgerToggle = 0;
@@ -2630,11 +2662,9 @@ function renderLangDropdown() {
         dd.classList.add('hidden');
         return;
       }
-      AppState.language = code;
-      try { localStorage.setItem('lexicon-lang', code); } catch(e) {}
       dd.classList.add('hidden');
       $('btn-lang-toggle')?.setAttribute('aria-expanded', 'false');
-      applyLanguage(code);
+      chooseLanguage(code);
     });
   });
 }
@@ -2681,13 +2711,12 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-function toggleLanguage() {
-  const codes = ALL_LANGS.map(l => l.code);
-  let idx = codes.indexOf(AppState.language);
-  idx = (idx + 1) % codes.length;
-  AppState.language = codes[idx];
-  try { localStorage.setItem('lexicon-lang', AppState.language); } catch(e) {}
-  applyLanguage(AppState.language);
+/** One place to switch language: header dropdown and phone menu. */
+function chooseLanguage(code) {
+  if (!code || code === AppState.language) return;
+  AppState.language = code;
+  try { localStorage.setItem('lexicon-lang', code); } catch(e) {}
+  applyLanguage(code);
 }
 
 function renderFoldersView() {

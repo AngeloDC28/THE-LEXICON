@@ -19,7 +19,6 @@
 const SHEETS = [
   { id: 'index-panel', open: (el) => el.classList.contains('translate-x-0'), close: () => document.getElementById('btn-hamburger')?.click() },
   { id: 'mobile-hotspot-sheet', open: (el) => el.classList.contains('open') },
-  { id: 'mobile-notes-sheet' },
   { id: 'mobile-filter-sheet' },
   { id: 'connection-matrix' },
   { id: 'cmd-palette' },
@@ -73,11 +72,10 @@ window.addEventListener('popstate', (e) => {
 });
 
 // ── Swipe down to close (mobile spec §5, Sheets) ─────────────────────────
-// The two bottom sheets follow the finger down and close past a threshold,
-// or spring back. A drag only starts from the top of the sheet, or anywhere
+// The hotspot sheet follows the finger down and closes past a threshold,
+// or springs back. A drag only starts from the top of the sheet, or anywhere
 // when its text is scrolled to the top, so reading by scrolling still works.
 const SWIPE_SHEETS = [
-  { id: 'mobile-notes-sheet', body: 'mobile-notes-body' },
   { id: 'mobile-hotspot-sheet', body: 'mobile-hotspot-sheet-body' },
 ];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');

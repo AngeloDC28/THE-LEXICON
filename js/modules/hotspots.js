@@ -5,11 +5,11 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=6e1349c';
-import { AppState } from './core-state.js?v=6e1349c';
-import { getTranslation } from './translations.js?v=6e1349c';
-import { focusOn, resetZoom } from './image-gestures.js?v=6e1349c';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=6e1349c';
+import { $, escapeHtml } from './core-utils.js?v=9412ae9';
+import { AppState } from './core-state.js?v=9412ae9';
+import { getTranslation } from './translations.js?v=9412ae9';
+import { focusOn, resetZoom } from './image-gestures.js?v=9412ae9';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=9412ae9';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -304,10 +304,12 @@ function showTourNote(index) {
   // Bring the photo up under the header, then zoom onto the note's spot in
   // the part of the photo that is above the sheet.
   if (!wrapper) return;
-  const header = $('primary-header');
-  const hs = header ? getComputedStyle(header).position : '';
-  const top = (hs === 'fixed' || hs === 'sticky') ? header.getBoundingClientRect().bottom + 8 : 8;
-  window.scrollTo({ top: window.scrollY + wrapper.getBoundingClientRect().top - top, behavior: 'auto' });
+  // Phones scroll the page under the sticky top bar; tablets scroll the show
+  // inside its own box.
+  const phone = window.matchMedia('(max-width: 767px)').matches;
+  const box = $('detail-desktop-stack');
+  const top = 8 + (phone ? ($('primary-header')?.offsetHeight || 0) : (box?.getBoundingClientRect().top || 0));
+  (phone ? window : box)?.scrollBy({ top: wrapper.getBoundingClientRect().top - top, behavior: 'instant' });
   requestAnimationFrame(() => {
     const sheet = $('mobile-hotspot-sheet');
     const sheetTop = sheet ? sheet.getBoundingClientRect().top : window.innerHeight;

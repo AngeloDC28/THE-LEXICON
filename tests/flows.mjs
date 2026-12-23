@@ -24,6 +24,8 @@
  *  10. Show-page photo: swipe between looks inside the show without the page
  *      jumping, pinch, double-tap and the − button (spec 4.4, §7).
  *  11. Look closer: the tour zooms onto each note across looks (spec 4.5).
+ *  13. Show page: analysis, facts, sources, related and Cite in the page;
+ *      the row above the shows; the short menu (spec 4.3, 4.4, 4.10, 4.11).
  *  12. Tab bar: Home / Shows / Saved / Search on browse screens (spec 4.1).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
@@ -31,13 +33,18 @@
 import { chromium } from 'playwright-core';
 import { startServer } from './serve.mjs';
 
-const PORT = 4180;
+// --shard=1/3 runs every third flow (on its own port), so the suite can be
+// split into parts that run side by side. Without it, every flow runs.
+const [SHARD, SHARDS] = (process.argv.find(a => a.startsWith('--shard='))?.slice(8) || '1/1').split('/').map(Number);
+let flowIndex = 0;
+const PORT = 4179 + SHARD;
 const BASE = `http://localhost:${PORT}`;
 const PHONE = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 
 const results = [];
 const DESKTOP = { viewport: { width: 1440, height: 900 } };
 async function flow(name, browser, fn, { desktop = false, reducedMotion = false } = {}) {
+  if (flowIndex++ % SHARDS !== SHARD - 1) return;
   const ctx = await browser.newContext({ ...(desktop ? DESKTOP : PHONE), ...(reducedMotion ? { reducedMotion: 'reduce' } : {}) });
   const page = await ctx.newPage();
   const errors = [];
@@ -300,14 +307,24 @@ async function main() {
       await page.waitForTimeout(1500);
       const n = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
       expect(n === pick.n, `searching "${pick.w}" (only in the notes) showed ${n} shows, expected ${pick.n}`);
-      // And typed into the search box on a fresh page (focus fetches the text).
-      await page.goto(BASE + '/', { waitUntil: 'networkidle' });
-      await page.waitForTimeout(800);
+    });
+
+    await flow('desktop: typing in the search box finds words that are only in the notes', browser, async (page) => {
+      const pick = await page.evaluate(async () => {
+        const text = await (await fetch('/data/search.json')).json();
+        const db = (await (await fetch('/database.js')).text()).toLowerCase();
+        for (const id of Object.keys(text)) for (const w of text[id].toLowerCase().match(/[a-z]{8,}/g) || []) {
+          if (!db.includes(w)) return { w, n: Object.values(text).filter(t => t.toLowerCase().includes(w)).length };
+        }
+        return null;
+      });
+      expect(pick, 'could not find a notes-only word to search for');
+      // Focusing the box fetches the text.
       await page.evaluate((w) => { const i = document.getElementById('search-input'); i.focus(); i.value = w; i.dispatchEvent(new Event('input', { bubbles: true })); }, pick.w);
       await page.waitForTimeout(1500);
       const typed = await page.evaluate(() => document.querySelectorAll('#image-grid .grid-cell').length);
       expect(typed === pick.n, `typing "${pick.w}" showed ${typed} shows, expected ${pick.n}`);
-    });
+    }, { desktop: true });
 
     await flow('languages: English downloads no language file; French loads its strings', browser, async (page) => {
       const i18n = [];
@@ -338,22 +355,22 @@ async function main() {
       await page.waitForTimeout(1200);
       const state = () => page.evaluate(() => ({
         show: document.getElementById('app-root').classList.contains('detail-mode-active'),
-        notes: !document.getElementById('mobile-notes-sheet').classList.contains('hidden'),
+        cite: !document.getElementById('cite-modal').classList.contains('hidden'),
         menu: document.getElementById('index-panel').classList.contains('translate-x-0'),
         path: location.pathname,
       }));
-      // 1. Back closes the notes sheet, and the show stays open.
-      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      // 1. Back closes the Cite sheet, and the show stays open.
+      await page.evaluate(() => document.getElementById('btn-cite-entry').click());
       await page.waitForTimeout(400);
-      expect((await state()).notes, 'the notes sheet did not open');
+      expect((await state()).cite, 'the Cite sheet did not open');
       await page.goBack(); await page.waitForTimeout(600);
       let st = await state();
-      expect(!st.notes, 'Back did not close the notes sheet');
-      expect(st.show && st.path.startsWith('/entry/'), 'Back from the notes sheet left the show (' + st.path + ')');
+      expect(!st.cite, 'Back did not close the Cite sheet');
+      expect(st.show && st.path.startsWith('/entry/'), 'Back from the Cite sheet left the show (' + st.path + ')');
       // 2. Closing with the ✕ leaves no extra history step: Back now leaves the show.
-      await page.evaluate(() => document.getElementById('btn-notes-mobile').click());
+      await page.evaluate(() => document.getElementById('btn-cite-entry').click());
       await page.waitForTimeout(400);
-      await page.evaluate(() => document.getElementById('btn-close-mobile-notes').click());
+      await page.evaluate(() => document.getElementById('cite-modal').querySelector('[data-modal-close]').click());
       await page.waitForTimeout(600);
       await page.goBack(); await page.waitForTimeout(800);
       st = await state();
@@ -623,6 +640,87 @@ async function main() {
       await tap(page, '[data-tab="home"]');
       s = await st();
       expect(s.active === 'home' && s.landing && s.cards === 45, `Home: ${JSON.stringify(s)}`);
+    });
+
+    await flow('phone show page: analysis, facts, sources, related and Cite are all in the page', browser, async (page) => {
+      await page.goto(BASE + '/entry/mcqueen-ss99', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      const s = await page.evaluate(() => {
+        const vis = (q) => { const e = document.querySelector(q); return !!e && e.getClientRects().length > 0; };
+        return { missing: ['#note-provenance', '#note-strategy', '#note-critique', '#metadata-grid', '#sources-list li', '.related-entry-btn', '#btn-cite-entry'].filter(q => !vis(q)),
+          order: [...document.querySelectorAll('.node-toggle')].map(b => b.querySelector('.node-q').textContent + ':' + b.getAttribute('aria-expanded')).join(' | '),
+          h1: [...document.querySelectorAll('h1')].filter(h => h.getClientRects().length && !h.closest('[inert]')).length };
+      });
+      expect(!s.missing.length, 'not on the phone show page: ' + s.missing.join(', '));
+      expect(s.order === 'what happened:true | how it was made:false | what it means:false', 'sections are ' + s.order);
+      expect(s.h1 === 1, `${s.h1} visible h1s`);
+      await tap(page, '#btn-notes-mobile');
+      const top = await page.evaluate(() => Math.round(document.getElementById('analysis-title').getBoundingClientRect().top));
+      expect(top >= 56 && top < 200, 'Notes did not bring the analysis under the top bar (' + top + ')');
+      await tap(page, '#note-critique .node-toggle');
+      await page.evaluate(() => document.getElementById('btn-viewer-next').click()); await page.waitForTimeout(700);
+      const kept = await page.evaluate(() => ({ open: document.querySelector('#note-critique .node-toggle').getAttribute('aria-expanded'), tocs: document.querySelectorAll('.notes-toc').length }));
+      expect(kept.open === 'true', 'the section the reader opened closed when they changed look');
+      expect(kept.tocs === 1, `${kept.tocs} copies of the notes contents list`);
+    });
+
+    await flow('phone show page: the menu button opens a menu you can see, and it closes again', browser, async (page) => {
+      await page.goto(BASE + '/entry/chanel-aw14', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      await tap(page, '#btn-hamburger');
+      // Hit-test with inert off: inert content is skipped by elementFromPoint,
+      // which hid the fact that the show was painted over the menu.
+      const on = await page.evaluate(() => {
+        const ip = document.getElementById('image-panel'); ip.removeAttribute('inert');
+        const hit = [[40, 100], [40, 400], [40, innerHeight - 30]].map(([x, y]) => !!document.elementFromPoint(x, y)?.closest('#index-panel, #cookie-banner'));
+        ip.setAttribute('inert', ''); return hit;
+      });
+      expect(on.every(Boolean), 'the menu is hidden on a show page: ' + on.join());
+      await tap(page, '#btn-hamburger');
+      const st = await page.evaluate(() => ({ inert: document.getElementById('image-panel').inert, lock: document.body.style.overflow }));
+      expect(!st.inert && !st.lock, 'the page stayed locked after closing the menu');
+    });
+
+    await flow('phone Cite: Harvard first, one format at a time, choice remembered', browser, async (page) => {
+      await page.goto(BASE + '/entry/mcqueen-ss99', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      const shown = () => page.evaluate(() => [...document.querySelectorAll('#cite-modal [data-cite-block]')].filter(b => b.getClientRects().length).map(b => b.dataset.citeBlock).join());
+      await tap(page, '#btn-cite-entry');
+      expect(await shown() === 'harvard', 'Cite shows ' + await shown());
+      await page.selectOption('#cite-format', 'mla');
+      expect(await shown() === 'mla', 'picking MLA shows ' + await shown());
+      await page.reload({ waitUntil: 'networkidle' }); await page.waitForTimeout(900);
+      await tap(page, '#btn-cite-entry');
+      expect(await shown() === 'mla', 'after a reload Cite shows ' + await shown());
+    });
+
+    await flow('phone shows row: sticks under the top bar, sorts, counts and clears; menu is short', browser, async (page) => {
+      await tap(page, '[data-tab="shows"]');
+      const st = await page.evaluate(async () => {
+        window.scrollTo({ top: 1500, behavior: 'instant' }); await new Promise(r => setTimeout(r, 200));
+        const t = (id) => Math.round(document.getElementById(id).getBoundingClientRect().top);
+        return { header: t('primary-header'), row: t('shows-bar'), wide: document.documentElement.scrollWidth, vw: innerWidth, count: document.getElementById('shows-count').textContent };
+      });
+      expect(st.header === 0 && st.row === 56, `after scrolling, top bar at ${st.header}, row at ${st.row}`);
+      expect(st.wide <= 375 && st.vw === 375, `the page is ${st.wide}px wide on a 375px phone`);
+      expect(st.count === '45 shows', 'count says ' + st.count);
+      await page.selectOption('#shows-sort', 'year-asc'); await page.waitForTimeout(500);
+      expect(/WESTWOOD/.test(await page.textContent('#image-grid .gc-brand')), 'Oldest does not start with Westwood');
+      await tap(page, '#btn-mobile-filter');
+      await page.locator('.mbs-more summary').click();
+      await page.selectOption('[data-mbs-select="brand"]', { index: 1 });
+      await tap(page, '#btn-mbs-apply');
+      expect(await page.textContent('#shows-count') === '1 show', 'picking one designer: ' + await page.textContent('#shows-count'));
+      await tap(page, '#btn-shows-clear');
+      const c = await page.evaluate(() => ({ n: document.getElementById('shows-count').textContent, badge: document.getElementById('mobile-filter-count').classList.contains('hidden') }));
+      expect(c.n === '45 shows' && c.badge, `after Clear: ${JSON.stringify(c)}`);
+      await tap(page, '#btn-hamburger');
+      const menu = await page.evaluate(() => {
+        const on = [...document.querySelectorAll('#index-panel a, #index-panel button, #index-panel select')].filter(e => e.getClientRects().length);
+        return { n: on.length, covered: on.filter(e => { const r = e.getBoundingClientRect(); const h = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !h || !(e === h || e.contains(h)); }).map(e => e.id || e.textContent.trim()) };
+      });
+      expect(menu.n <= 12, `the phone menu has ${menu.n} controls`);
+      expect(!menu.covered.length, 'covered in the menu: ' + menu.covered.join(', '));
     });
 
     await flow('desktop: Provenance / Critique / Strategy panel is readable in both themes', browser, async (page) => {

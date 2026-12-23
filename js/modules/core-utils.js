@@ -227,6 +227,7 @@ export function shortBrand(brand) {
 /** "SS" → "Spring/Summer", "AW" → "Autumn/Winter"; anything else unchanged. */
 export function seasonLong(season) {
   const s = String(season || '').toUpperCase();
+  if (s.startsWith('COUTURE-')) return `Couture ${seasonLong(s.slice(8))}`;   // "Couture-AW"
   return s === 'SS' ? 'Spring/Summer' : s === 'AW' || s === 'FW' ? 'Autumn/Winter' : (season || '');
 }
 

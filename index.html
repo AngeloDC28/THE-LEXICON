@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/js/boot.js?v=6e1349c"></script>
+  <script src="/js/boot.js?v=9412ae9"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>THE LEXICON — fashion history, indexed analytically</title>
@@ -78,7 +78,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/index.css?v=6e1349c" />
+  <link rel="stylesheet" href="/index.css?v=9412ae9" />
 </head>
 
 <body>
@@ -234,11 +234,13 @@
           <div class="grid grid-cols-3 gap-px bg-black/10 dark:bg-white/10">
             <button type="button" id="btn-folders-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Folders</button>
             <button type="button" id="btn-auth-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Sign In</button>
-            <button type="button" id="btn-lang-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Lang</button>
+            <a href="/#ideas" id="btn-ideas-mobile" class="menu-ideas t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring flex items-center justify-center">Six big ideas</a>
+            <label class="menu-lang bg-bone dark:bg-darkBase t-mono-xs font-bold font-mono uppercase tracking-[0.08em] px-2 min-h-[48px]"><span id="menu-lang-label">Language</span><select id="menu-lang-select" translate="no" data-notranslate></select></label>
             <button type="button" id="btn-theme-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Theme</button>
             <a href="/about" id="btn-about-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring flex items-center justify-center">About</a>
             <a href="/glossary" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring flex items-center justify-center">Glossary</a>
             <button type="button" id="btn-contact-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Contact</button>
+            <p class="menu-legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
           </div>
         </div>
 
@@ -349,6 +351,15 @@
             <button type="button" id="btn-sort-cycle" class="t-mono-xs font-mono uppercase tracking-[0.08em] lg:tracking-[0.15em] opacity-50 hover:opacity-100 transition-opacity border border-current px-2 py-2 whitespace-nowrap shrink-0 min-h-[44px] inline-flex items-center" aria-label="Cycle sort order">Sort: Newest</button>
             <span id="current-view-label" class="hidden lg:inline t-mono-xs font-mono font-bold uppercase tracking-wider opacity-50">VISUAL</span>
           </div>
+        </div>
+
+        <!-- Phones: one sticky row above the shows (mobile spec 4.3): how many,
+             Filter, Sort. Filled by syncShowsBar() in app.js. -->
+        <div id="shows-bar" class="shows-bar">
+          <p id="shows-count" class="shows-count" aria-live="polite"></p>
+          <button type="button" id="btn-shows-clear" class="shows-clear" hidden>Clear</button>
+          <button type="button" id="btn-mobile-filter" class="shows-filter" aria-label="Open filter panel">Filter<span class="mf-count hidden" id="mobile-filter-count"></span></button>
+          <label class="shows-sort"><span class="sr-only">Sort shows</span><select id="shows-sort"></select></label>
         </div>
 
         <!-- Grid View -->
@@ -517,10 +528,6 @@
           <button type="button" data-tab="saved"><span aria-hidden="true">★</span><span>Saved</span><span id="tab-saved-count" class="tab-count" hidden></span></button>
         </nav>
 
-        <!-- Mobile filter button (visible only on small screens) -->
-        <button id="btn-mobile-filter" class="mobile-filter-btn" type="button" aria-label="Open filter panel">
-          <span>FILTER</span><span class="mf-count hidden" id="mobile-filter-count"></span><span>▾</span>
-        </button>
 
         <!-- Mobile bottom-sheet filter -->
         <div id="mobile-filter-sheet" class="mobile-sheet hidden" role="dialog" aria-modal="true" aria-labelledby="mbs-title">
@@ -550,6 +557,7 @@
             </div>
             <details class="mobile-sheet-section mbs-more">
               <summary>More filters</summary>
+              <div id="mbs-selects" class="mbs-selects"></div>
               <h3>Collection</h3>
               <div class="mobile-sheet-chips" id="mbs-gender-chips">
                 <button type="button" class="mbs-chip" aria-pressed="false" data-mbs-filter="gender" data-mbs-val="Menswear">Menswear</button>
@@ -751,20 +759,6 @@
               <span class="t-mono-base leading-none">★</span><span class="btn-label-mobile">Save</span>
             </button>
           </div>
-
-          <!-- Mobile Notes Sheet (slides up from bottom on mobile) -->
-          <div id="mobile-notes-sheet" class="lg:hidden hidden fixed inset-x-0 bottom-0 z-[300] bg-bone dark:bg-darkBase border-t-2 border-acid max-h-[70vh] flex flex-col" role="dialog" aria-modal="true" aria-labelledby="mobile-notes-title">
-            <div class="flex items-center justify-between px-4 py-3 border-b border-black/20 dark:border-white/20 bg-black text-white">
-              <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.2em]" id="mobile-notes-title">Forensic Notes</span>
-              <button type="button" id="btn-close-mobile-notes" aria-label="Close notes" class="text-lg font-bold leading-none px-2 min-h-[44px] min-w-[44px] flex items-center justify-center">×</button>
-            </div>
-            <div class="grid grid-cols-3 gap-px bg-black/20 dark:bg-white/20 shrink-0" role="tablist" aria-label="Forensic note types">
-              <button type="button" role="tab" data-mobile-note="provenance" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Provenance</button>
-              <button type="button" role="tab" data-mobile-note="critique" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Critique</button>
-              <button type="button" role="tab" data-mobile-note="strategy" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Strategy</button>
-            </div>
-            <div id="mobile-notes-body" role="tabpanel" class="flex-1 overflow-y-auto p-5 t-mono-base leading-relaxed font-mono"></div>
-          </div>
         </div>
 
 
@@ -782,8 +776,19 @@
         <h2 id="cite-modal-title" class="text-sm font-bold font-mono uppercase tracking-[0.1em] mb-1 border-b border-black dark:border-white pb-2">Cite This Entry</h2>
         <p id="cite-modal-subtitle" class="t-mono-xs font-mono opacity-60 uppercase tracking-wide mb-5">For academic and editorial reference.</p>
 
+        <label class="cite-format-row">
+          <span>Format</span>
+          <select id="cite-format">
+            <option value="harvard">Harvard</option>
+            <option value="mla">MLA (9th)</option>
+            <option value="apa">APA (7th)</option>
+            <option value="chicago">Chicago (17th)</option>
+            <option value="bibtex">BibTeX</option>
+            <option value="url">Link only</option>
+          </select>
+        </label>
         <div class="space-y-5">
-          <div>
+          <div data-cite-block="chicago">
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-chicago-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Chicago (17th)</span>
               <button type="button" data-cite-copy="chicago" aria-label="Copy Chicago citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -791,7 +796,7 @@
             <pre id="cite-chicago" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
 
-          <div>
+          <div data-cite-block="mla">
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">MLA (9th)</span>
               <button type="button" data-cite-copy="mla" aria-label="Copy MLA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -799,7 +804,7 @@
             <pre id="cite-mla" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
 
-          <div>
+          <div data-cite-block="apa">
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">APA (7th)</span>
               <button type="button" data-cite-copy="apa" aria-label="Copy APA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -807,7 +812,7 @@
             <pre id="cite-apa" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
 
-          <div>
+          <div data-cite-block="harvard">
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Harvard</span>
               <button type="button" data-cite-copy="harvard" aria-label="Copy Harvard citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -815,7 +820,7 @@
             <pre id="cite-harvard" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
 
-          <div>
+          <div data-cite-block="bibtex">
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-bibtex-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">BibTeX</span>
               <button type="button" data-cite-copy="bibtex" aria-label="Copy BibTeX citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -823,7 +828,7 @@
             <pre id="cite-bibtex" class="t-mono-sm font-mono leading-relaxed whitespace-pre bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3 overflow-x-auto"></pre>
           </div>
 
-          <div>
+          <div data-cite-block="url">
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-url-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Permalink</span>
               <button type="button" data-cite-copy="url" aria-label="Copy permalink URL" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
@@ -1099,7 +1104,7 @@
     </div>
 
     <!-- MAIN ENTRY POINT -->
-    <script type="module" src="/js/app.js?v=6e1349c"></script>
+    <script type="module" src="/js/app.js?v=9412ae9"></script>
 
   </div>
 

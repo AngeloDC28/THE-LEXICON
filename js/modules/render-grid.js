@@ -5,13 +5,13 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=6e1349c';
-import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=6e1349c';
-import { getBookmarks } from './storage.js?v=6e1349c';
-import { getFilteredEntries } from './search-engine.js?v=6e1349c';
-import { getTranslation } from './translations.js?v=6e1349c';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=6e1349c';
-import { safeCover } from './categories.js?v=6e1349c';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=9412ae9';
+import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=9412ae9';
+import { getBookmarks } from './storage.js?v=9412ae9';
+import { getFilteredEntries } from './search-engine.js?v=9412ae9';
+import { getTranslation } from './translations.js?v=9412ae9';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=9412ae9';
+import { safeCover } from './categories.js?v=9412ae9';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {
@@ -200,6 +200,8 @@ export function renderEntryList(archiveData, callbacks) {
   // see). Re-renders fire normally once the drawer opens via
   // toggleHamburger → callbacks.onUpdate.
   const panel = $('index-panel');
+  // Phones have no show list in the menu: the Shows tab is for that (spec 4.11).
+  if (window.innerWidth < 768) return;
   if (window.innerWidth < 1024 && panel && panel.classList.contains('-translate-x-full')) {
     return;
   }

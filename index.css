@@ -149,9 +149,6 @@ html.dark #app-root {
   #app-root.detail-mode-active .main-shell {
     flex-direction: column;
   }
-  #app-root.detail-mode-active #index-panel {
-    display: none;
-  }
   #app-root.detail-mode-active #image-panel {
     width: 100%;
     flex: 1;
@@ -281,7 +278,10 @@ html:not(.dark) #cite-modal > div:nth-child(2) {
     top: 0;
     bottom: 0;
     width: 85% !important;
-    z-index: 50;
+    /* Over the show page (z 100), its toolbar and the tab bar, under the top
+       bar. The menu used to open underneath a show, and on phones was hidden
+       there altogether, so tapping the menu button just froze the page. */
+    z-index: 900;
     transform: translateX(-100%);
     transition: transform 0.3s ease;
     will-change: transform;
@@ -291,6 +291,7 @@ html:not(.dark) #cite-modal > div:nth-child(2) {
   #index-panel.translate-x-0 {
     transform: translateX(0) !important;
   }
+  #drawer-backdrop { z-index: 890; }
   /* Status ribbon: 4-col single row on mobile instead of 2×2 grid */
   #status-ribbon { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #status-ribbon > div:nth-child(3),
@@ -325,53 +326,6 @@ html:not(.dark) #cite-modal > div:nth-child(2) {
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-  }
-  /* Mobile notes sheet */
-  #mobile-notes-sheet {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 300;
-    height: 70vh; height: 70dvh;
-    max-height: 70vh; max-height: 70dvh;
-    display: flex;
-    flex-direction: column;
-    border-top: 2px solid #CCFF00;
-    background: var(--c-bg, #0a0a0a);
-  }
-  html:not(.dark) #mobile-notes-sheet { background: #f5f5f0; }
-  #mobile-notes-sheet.hidden { display: none !important; }
-  #mobile-notes-sheet > div:first-child {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px 16px;
-    background: #000;
-    color: #fff;
-    border-bottom: 1px solid rgba(255,255,255,0.2);
-    flex-shrink: 0;
-  }
-  #mobile-notes-sheet [role="tablist"] {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
-    flex-shrink: 0;
-  }
-  #mobile-notes-sheet .mobile-note-tab {
-    padding: 12px 8px;
-    min-height: 44px;
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  #mobile-notes-body {
-    flex: 1;
-    overflow-y: auto;
-    padding: 20px;
-    font-size: 14px;
-    line-height: 1.6;
   }
   /* Mobile hotspot annotation sheet */
   #mobile-hotspot-sheet {
@@ -1527,29 +1481,6 @@ html:not(.dark) .who-role { color: #000; }
 html:not(.dark) .who-use { color: #555; }
 
 /* ─── Phase 2: Mobile Filter Button ───────────────────────────────── */
-.mobile-filter-btn {
-  display: none;
-  position: fixed;
-  /* Sit above the cookie banner while it's showing (var set from JS). */
-  bottom: calc(16px + env(safe-area-inset-bottom) + var(--cookie-banner-h, 0px));
-  right: calc(14px + env(safe-area-inset-right));
-  transition: bottom 0.2s ease;
-  z-index: 80;
-  background: #fff;
-  color: #000;
-  border: none;
-  padding: 10px 16px;
-  min-height: 44px;
-  font-size: var(--t-mono-xs);
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  gap: 6px;
-  align-items: center;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-  cursor: pointer;
-}
 .mf-count {
   background: #CCFF00;
   color: #000;
@@ -1558,11 +1489,6 @@ html:not(.dark) .who-use { color: #555; }
   font-weight: 900;
   border-radius: 2px;
 }
-@media (max-width: 767px) {
-  .mobile-filter-btn { display: flex; }
-}
-/* Hide filter FAB while in detail mode — detail bar occupies the bottom */
-.detail-mode-active .mobile-filter-btn { display: none !important; }
 
 /* ─── Phase 2: Mobile Bottom-Sheet Filter ─────────────────────────── */
 .mobile-sheet {
@@ -2397,7 +2323,6 @@ html:not(.dark) .node-strategy .node-label   { color: #2F49D1; }
    EB Garamond, sentence case, at body size. Mono stays for the labels. */
 .brutalist-node .node-body,
 #sticky-panel-body,
-#mobile-notes-body,
 #mobile-hotspot-sheet-body,
 #payload-content .leading-relaxed {
   font-family: var(--font-serif) !important;
@@ -4224,7 +4149,6 @@ html:not(.dark) .saved-search-chip:focus-within { color: #000; border-color: #00
   #custom-cursor,
   #orientation-panel,
   #mobile-detail-actions,
-  #mobile-notes-sheet,
   #cmd-palette,
   #kbd-help-modal,
   #save-folder-modal,
@@ -4456,11 +4380,6 @@ html:not(.dark) .saved-search-chip:focus-within { color: #000; border-color: #00
 }
 
 /* ── MOBILE NOTES TABS ── */
-.mobile-note-tab { background: transparent; border: none; cursor: pointer; }
-.mobile-note-tab[aria-selected="true"] { background: #CCFF00; color: #000; }
-html:not(.dark) .mobile-note-tab[aria-selected="true"] { background: #000; color: #fff; }
-.mobile-note-tab:focus-visible { outline: 2px solid #CCFF00; outline-offset: -2px; }
-html:not(.dark) .mobile-note-tab:focus-visible { outline-color: #000; }
 
 /* ── MOBILE HOTSPOT BOTTOM SHEET ── */
 #mobile-hotspot-sheet {
@@ -4964,11 +4883,6 @@ html:not(.dark) #payload-leader { border-top-color: #000; }
   #app-root:not(.detail-mode-active):has(#orientation-panel:not(.hidden)) #view-controls-bar { display: none !important; }
 }
 
-/* The floating FILTER button sat on top of the introduction text on phones.
-   It appears once the reader is in the archive. */
-@media (max-width: 767px) {
-  #app-root:has(#orientation-panel:not(.hidden)) #btn-mobile-filter { display: none !important; }
-}
 @media (max-width: 767px) {
   .hero-col-right .hero-bg-img { background-position: center 18%; }
   .hero-col-right .hero-bg-img.loaded { opacity: 0.8; }
@@ -5084,7 +4998,6 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
 /* ── Phone menu drawer ── */
 @media (max-width: 1023px) {
   /* The floating FILTER button sat on top of the open drawer's list. */
-  body:has(#index-panel.translate-x-0) #btn-mobile-filter { display: none !important; }
   /* Big-idea headings in the drawer list are filter buttons: 44px targets. */
   #entry-list .entry-cat-header { min-height: 44px; display: flex; align-items: center; width: 100%; }
 }
@@ -5178,7 +5091,12 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
    overlay, and the views behind it are hidden while it is open. JS uses
    pageScroller() (core-utils.js) to save and restore the right scroll. */
 @media (max-width: 767px) {
-  html, body { height: auto; min-height: 100%; overflow-x: hidden; overflow-y: visible; display: block; }
+  /* Overflow on body only: with it on html as well, body became a scroll box
+     of its own and the "sticky" header scrolled away with the page. This way
+     the browser applies it to the whole page, and body.style.overflow =
+     "hidden" (open sheets) really does stop the page behind. */
+  html { height: auto; min-height: 100%; overflow: visible; display: block; }
+  body { height: auto; min-height: 100%; overflow-x: hidden; overflow-y: visible; display: block; }
   #app-root, #app-root > .main-shell, #image-panel { display: block; overflow: visible !important; height: auto; min-height: 0; flex: none; }
   #primary-header { position: sticky; top: 0; z-index: 1000; }
 
@@ -5189,7 +5107,7 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
   #app-root.detail-mode-active #view-controls-bar { display: none !important; }
 
   #app-root.detail-mode-active #detail-image-view {
-    position: relative; inset: auto; height: auto !important; min-height: calc(100dvh - 62px);
+    position: relative; inset: auto; height: auto !important; min-height: calc(100dvh - 56px);
   }
   #app-root.detail-mode-active #detail-desktop-stack { flex: none; }
   /* The photo gets most of the screen, not all of it, so the title above and
@@ -5206,7 +5124,6 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
 /* Bottom sheets: a drag handle says "swipe me down" (sheet-history.js does
    the swiping). Mobile spec §5, Sheets. */
 @media (max-width: 1023px) {
-  #mobile-notes-sheet::before,
   .mobile-hotspot-sheet-inner::before {
     content: '';
     display: block;
@@ -5246,7 +5163,7 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
 
 /* Reduced motion: sheets and the menu appear without sliding (mobile spec §7). */
 @media (prefers-reduced-motion: reduce) {
-  #mobile-hotspot-sheet, #mobile-notes-sheet, #index-panel, #mobile-filter-sheet, #connection-matrix .matrix-panel {
+  #mobile-hotspot-sheet, #index-panel, #mobile-filter-sheet, #connection-matrix .matrix-panel {
     transition: none !important;
   }
 }
@@ -5266,7 +5183,7 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
 [tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
 /* Scrolling to the end of a sheet's text no longer carries on and scrolls
    the page behind it (scroll chaining), which lost the reader's place. */
-#mobile-notes-body, #mobile-hotspot-sheet-body, #mobile-filter-sheet, #matrix-content,
+#mobile-hotspot-sheet-body, #mobile-filter-sheet, #matrix-content,
 #connection-matrix .matrix-panel, #index-panel, #cmd-results, .modal-body, #about-modal-body {
   overscroll-behavior: contain;
 }
@@ -5324,7 +5241,7 @@ html:not(.dark) .mobile-sheet-actions { border-top-color: #ccc; }
    and full-screen search end above it instead of under it, so their bottom
    buttons ("Show 12 shows", the last results) are never covered (spec §5). */
 @media (max-width: 767px) {
-  .mobile-sheet, #mobile-filter-sheet, #mobile-notes-sheet, #mobile-hotspot-sheet { bottom: var(--cookie-banner-h, 0px); }
+  .mobile-sheet, #mobile-filter-sheet, #mobile-hotspot-sheet { bottom: var(--cookie-banner-h, 0px); }
   #cmd-palette > div.cmd-panel:nth-child(2) { height: calc(100dvh - var(--cookie-banner-h, 0px)); }
   #cmd-palette { bottom: auto; }
 }
@@ -5401,9 +5318,154 @@ html:not(.dark) .mobile-sheet-actions { border-top-color: #ccc; }
   }
   .tab-count[hidden] { display: none; }
   .detail-mode-active .mobile-tabbar { display: none; }
-  /* Room for the bar under the page, and the FILTER button sits above it. */
+  /* Room for the bar under the page. */
   #app-root:not(.detail-mode-active) { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
-  .mobile-filter-btn { bottom: calc(56px + 12px + env(safe-area-inset-bottom) + var(--cookie-banner-h, 0px)); }
 }
 .saved-empty-title { font-family: var(--font-serif); font-size: 1.5rem; margin: 0 0 8px; }
 .saved-empty-text { font-family: var(--font-serif); font-size: 1.05rem; opacity: 0.8; max-width: 30ch; margin: 0; }
+
+/* ── Show page below 1024px: everything is in the page (mobile spec 4.4) ──
+   Photo, then Analysis as three collapsible sections, Quick facts, Sources,
+   Shows like this and Cite. This column used to stay hidden on phones and
+   tablets, so none of it could be reached there. */
+@media (max-width: 1023px) {
+  #detail-image-sector { flex: 0 0 auto; }
+  #detail-metadata-sidebar { overflow: visible; flex: 0 0 auto; padding-bottom: calc(80px + env(safe-area-inset-bottom) + var(--cookie-banner-h, 0px)); }
+  /* The name, season and summary are already above the photo. */
+  #detail-sidebar-header, #btn-reading-mode, #notes-toc { display: none; }
+  #analysis-title, #tech-specs-title { scroll-margin-top: 80px; }
+  #detail-metadata-sidebar > div { padding-left: 16px; padding-right: 16px; }
+  #sticky-note-container { gap: 0; padding-top: 0; }
+  .detail-section-title { font-size: 13px; }
+  /* The Provenance / Critique / Strategy squares over the photo: replaced by the sections below it. */
+  #sticky-squares { display: none !important; }
+
+  .brutalist-node.is-accordion {
+    padding: 0; border: 0 !important; border-left: 0 !important; border-top: 1px solid rgba(255,255,255,0.2) !important;
+    background: transparent !important; cursor: default;
+  }
+  .brutalist-node.is-accordion:last-child { border-bottom: 1px solid rgba(255,255,255,0.2) !important; }
+  html:not(.dark) .brutalist-node.is-accordion { border-color: rgba(0,0,0,0.2) !important; background: transparent !important; }
+  .is-accordion .node-label { margin: 0; padding: 0; border: 0; letter-spacing: 0; }
+  .node-toggle {
+    position: relative; width: 100%; min-height: 60px; padding: 10px 44px 10px 14px; text-align: left; cursor: pointer;
+    background: transparent; border: 0; border-left: 4px solid currentColor; color: inherit;
+    display: flex; flex-direction: column; justify-content: center; gap: 2px;
+  }
+  .node-toggle .node-q { display: block; font-family: var(--font-serif); font-size: 1.375rem; font-weight: 500; line-height: 1.2; text-transform: none; color: #fff; }
+  .node-toggle .node-q::first-letter { text-transform: uppercase; }
+  html:not(.dark) .node-toggle .node-q { color: #000; }
+  .node-toggle .node-sub { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+  .node-toggle::after { content: '+'; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-family: var(--font-mono); font-size: 22px; font-weight: 400; color: #fff; }
+  html:not(.dark) .node-toggle::after { color: #000; }
+  .node-toggle[aria-expanded="true"]::after { content: '−'; }
+  .node-toggle:focus-visible { outline: 2px solid #CCFF00; outline-offset: -2px; }
+  html:not(.dark) .node-toggle:focus-visible { outline-color: #000; }
+  .is-accordion .node-body { padding: 4px 0 20px; font-size: 1.125rem !important; line-height: 1.6; }
+
+  #metadata-grid { gap: 12px 16px; }
+  #metadata-grid { align-items: start; }
+  #metadata-grid .metadata-tag-btn { min-height: 44px; display: flex; flex-direction: column; justify-content: flex-start; align-self: start; }
+  #metadata-grid .metadata-tag-btn > div:last-child { font-size: 14px; line-height: 1.4; text-transform: none; letter-spacing: 0.02em; }
+
+  /* Shows like this: a row to swipe through, the next card peeking in. */
+  #related-entries-grid { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; margin: 0 -16px; padding: 0 16px 8px; scrollbar-width: none; }
+  #related-entries-grid::-webkit-scrollbar { display: none; }
+  #related-entries-grid .related-entry-btn { flex: 0 0 42%; max-width: 190px; scroll-snap-align: start; scroll-margin-left: 16px; }
+  #related-entries-grid .related-entry-btn > div:nth-child(2) { font-size: 13px; color: inherit; }
+  #related-entries-grid .related-entry-btn > div:nth-child(3) { font-size: 12px; opacity: 0.8; color: inherit; }
+
+  /* The toolbar already has Save, Nexus and Back; Share is by the title. */
+  #active-entry-title, #btn-bookmark-entry, #btn-open-matrix, #btn-save-to-folder, #btn-copy-link, #btn-back-grid { display: none; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Tablets keep the fixed shell, so the show scrolls inside it. */
+  #detail-desktop-stack { overflow-y: auto; }
+  #detail-image { max-height: 70dvh !important; }
+  #detail-metadata-sidebar > div { padding-left: 32px; padding-right: 32px; }
+  #related-entries-grid .related-entry-btn { flex-basis: 24%; }
+}
+@media print { .node-body[hidden] { display: block !important; } }
+
+/* ── Cite on phones: a bottom sheet with one format (spec 4.10) ── */
+.cite-format-row { display: none; }
+@media (max-width: 767px) {
+  #cite-modal { align-items: flex-end; padding: 0; bottom: var(--cookie-banner-h, 0px); }
+  #cite-modal > div:nth-child(2) { max-width: none; border-width: 2px 0 0; border-color: #CCFF00; box-shadow: none; padding: 20px 16px calc(20px + env(safe-area-inset-bottom)); }
+  #cite-modal [data-modal-close] { top: 8px; right: 8px; min-width: 44px; min-height: 44px; font-size: 16px; }
+  .cite-format-row { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-family: var(--font-mono); font-size: 13px; }
+  .cite-format-row select { flex: 1; }
+  #cite-modal [data-cite-block]:not(.is-current) { display: none; }
+  #cite-modal [data-cite-block] { display: flex; flex-direction: column-reverse; gap: 12px; }
+  #cite-modal [data-cite-block] > div { margin: 0; }
+  #cite-modal [data-cite-block] > div > span { display: none; }
+  #cite-modal .cite-copy-btn { width: 100%; min-height: 48px; background: #CCFF00; color: #000; border-color: #CCFF00; font-size: 14px; font-weight: 700; }
+  #cite-modal pre { font-size: 14px; margin: 0; }
+}
+/* Selects styled like the site's own controls (16px, so iOS doesn't zoom). */
+.cite-format-row select, .shows-sort select, .menu-lang select {
+  min-height: 44px; padding: 0 34px 0 12px; font-family: var(--font-mono); font-size: 16px; color: inherit;
+  border: 1px solid currentColor; appearance: none; -webkit-appearance: none; cursor: pointer;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;
+}
+.cite-format-row select option, .shows-sort select option, .menu-lang select option { color: #000; background: #fff; }
+
+/* ── Phone top bar (56px, spec 4.1) and the row above the shows (4.3) ── */
+.shows-bar { display: none; }
+@media (max-width: 767px) {
+  #primary-header { height: calc(56px + env(safe-area-inset-top)); padding-top: env(safe-area-inset-top); padding-bottom: 0; }
+  #primary-header #btn-hamburger { min-width: 44px; min-height: 44px; padding: 6px; }
+
+  .shows-bar {
+    display: flex; align-items: center; gap: 8px; padding: 6px 12px;
+    position: sticky; top: calc(56px + env(safe-area-inset-top)); z-index: 40;
+    background: #0a0a0a; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  html:not(.dark) .shows-bar { background: #f5f5f0; color: #000; border-bottom-color: rgba(0,0,0,0.2); }
+  /* Home and show pages have no grid to filter; the menu covers it. */
+  #app-root:has(#orientation-panel:not(.hidden)) .shows-bar, .detail-mode-active .shows-bar { display: none; }
+  .shows-count { flex: 1; min-width: 0; margin: 0; font-family: var(--font-mono); font-size: 13px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .shows-count:focus { outline: none; }
+  .shows-filter, .shows-clear { min-height: 44px; min-width: 44px; padding: 0 12px; font-family: var(--font-mono); font-size: 14px; color: inherit; background: transparent; border: 1px solid currentColor; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .shows-clear { border-color: transparent; padding: 0 6px; text-decoration: underline; text-underline-offset: 3px; }
+  .shows-clear[hidden] { display: none; }
+  .shows-sort select { font-size: 16px; max-width: 118px; padding-left: 10px; padding-right: 28px; background-position: right 9px center; }
+
+  .mbs-selects { display: grid; gap: 12px; margin-bottom: 20px; }
+  .mbs-select > span { display: block; margin-bottom: 4px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; color: #aaa; }
+  html:not(.dark) .mbs-select > span { color: #555; }
+  .mbs-select select { width: 100%; min-height: 44px; padding: 0 34px 0 12px; font-family: var(--font-mono); font-size: 16px; color: #fff; border: 1px solid #444; appearance: none; -webkit-appearance: none; text-overflow: ellipsis;
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center; }
+  html:not(.dark) .mbs-select select { color: #000; border-color: #bbb; }
+  .mbs-select option { color: #000; background: #fff; }
+
+  /* ── The menu (4.11): a short list. Shows, search and filters have their
+     own places on phones: the tab bar, search, and the filter sheet. ── */
+  #index-panel > :not(#mobile-quick-nav) { display: none !important; }
+  #mobile-quick-nav { border-bottom: 0; background: transparent; padding-top: calc(56px + env(safe-area-inset-top)); padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  #mobile-quick-nav > div { display: flex; flex-direction: column; gap: 0; background: transparent; }
+  #mobile-quick-nav > div > a, #mobile-quick-nav > div > button, .menu-lang {
+    width: 100%; min-height: 56px; padding: 0 20px; display: flex; align-items: center; justify-content: flex-start; text-align: left;
+    background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 15px; letter-spacing: 0.06em; font-weight: 500;
+  }
+  html:not(.dark) #mobile-quick-nav > div > a, html:not(.dark) #mobile-quick-nav > div > button, html:not(.dark) .menu-lang { border-bottom-color: rgba(0,0,0,0.15); }
+  #btn-about-mobile { order: -4; }
+  #mobile-quick-nav a[href="/glossary"] { order: -3; }
+  #btn-ideas-mobile { order: -2; }
+  .menu-lang select { margin-left: auto; max-width: 60%; text-transform: none; }
+  .menu-legal { display: flex; gap: 8px; margin: 12px 0 0; padding: 0 12px; }
+  .menu-legal a { min-height: 44px; min-width: 44px; padding: 0 8px; display: inline-flex; align-items: center; font-family: var(--font-mono); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+}
+@media (min-width: 768px) { .menu-legal, .menu-ideas { display: none !important; } }
+.menu-lang { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.menu-lang select { min-width: 0; border-color: transparent; }
+/* Hover tooltips are no use on a phone: a tap left them stuck open, and the
+   ones on right-hand cards made the page 16px wider than the screen. The
+   big-idea names they explain are in plain words, on Home and in the menu. */
+@media (max-width: 767px) {
+  [data-tooltip]::before, [data-tooltip]::after { content: none !important; display: none !important; }
+}
+/* Messages sit above the show toolbar / tab bar, not on top of the buttons. */
+@media (max-width: 1023px) {
+  #toast { bottom: calc(76px + env(safe-area-inset-bottom) + var(--cookie-banner-h, 0px)); width: max-content; max-width: calc(100vw - 32px); }
+}
