@@ -9,10 +9,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'  # primes npm cache for future steps that need it
       - name: Parse + duplicate-import scan
         run: node .github/scripts/check.mjs
@@ -48,24 +48,23 @@ jobs:
       - name: Credits — every entry credited or explicitly pending
         run: node .github/scripts/check-credits.mjs
 
-  # Phone layout and interaction checks (docs/mobile-spec.md §8). Builds the
-  # pages the tests visit, serves out/ the way Vercel does and drives the
-  # Chrome that ships on GitHub's Ubuntu runners via playwright-core.
+  # Phone layout and interaction checks (docs/mobile-spec.md §8). Runs the
+  # full build Vercel runs (npm run preflight), serves out/ the way Vercel
+  # does and drives the Chrome that ships on GitHub's Ubuntu runners via
+  # playwright-core. (It used to build only some of the pages, and failed on
+  # every push once the build started writing per-show notes to data/.)
   phone:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
       - name: Install dev dependencies (playwright-core, sharp)
         run: npm ci --no-audit --no-fund
-      - name: Build entry and static pages, stage out/
-        run: |
-          node .github/scripts/generate-entry-pages.mjs
-          node .github/scripts/generate-static-pages.mjs
-          node .github/scripts/stage-output.mjs
+      - name: Build the site exactly as Vercel does
+        run: npm run preflight
       - name: Phone layout (320 / 375 / 430px)
         run: npm run test:mobile -- --report
       - name: Phone and desktop interaction flows
