@@ -44,11 +44,6 @@
   "modal_auth_desc": "Anmeldedaten für Magic Link eingeben.",
   "modal_auth_transmit": "[ Senden ]",
   "modal_about_title": "Über uns",
-  "modal_about_body": [
-    "THE LEXICON ist ein Hochleistungs-Forschungsterminal für die forensische Analyse visueller Kultur und subkultureller Theorie.",
-    "Das Verzeichnis arbeitet strikt außerhalb des traditionellen Modemedien-Ökosystems und kartiert die Schnittstellen von ästhetischer Sprache, historischen Präzedenzfällen und struktureller Macht.",
-    "Dieses System wurde für Kulturkritiker und visuelle Strategen entwickelt und dekodiert die zugrunde liegende Mechanik von Klassendynamik und körperlicher Autonomie durch die Linse visionärer Bildsprache."
-  ],
   "modal_contact_title": "Kontakt",
   "modal_contact_body": [
     "System-Kommunikation",

@@ -5,7 +5,7 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml } from './core-utils.js?v=8c5e43b';
+import { $, escapeHtml, viewportAtLeast } from './core-utils.js?v=8c5e43b';
 import { AppState } from './core-state.js?v=8c5e43b';
 import { getTranslation } from './translations.js?v=8c5e43b';
 import { loadFullEntry, isFullEntry } from './entry-data.js?v=8c5e43b';
@@ -83,7 +83,7 @@ function showHotspot(index) {
   let text = getTranslation(spot.description || '', AppState.language);
   text = text.replace(/\[cite:\s*\d+\]/g, '').replace(/—/g, ' —').replace(/--/g, ' —').trim();
 
-  if (window.innerWidth < 1024) {
+  if (!viewportAtLeast(1024)) {
     // Mobile: slide-up bottom sheet with scrollable, readable text
     const sheet = $('mobile-hotspot-sheet');
     const labelEl = $('mobile-hotspot-sheet-label');
@@ -173,7 +173,7 @@ export function placePayload(btn) {
   const sector = $('detail-image-sector');
   const wrapper = $('detail-image-wrapper');
   if (!payload || !sector || !wrapper || !btn) return;
-  if (window.innerWidth < 1024) return; // mobile uses the bottom sheet
+  if (!viewportAtLeast(1024)) return; // mobile uses the bottom sheet
 
   // Live in the stage, not inside the image wrapper.
   if (payload.parentElement !== sector) sector.appendChild(payload);
@@ -246,7 +246,7 @@ window.addEventListener('resize', () => {
     const btn = AppState.activeHotspot !== null
       ? document.querySelector(`.hotspot-btn[data-index="${AppState.activeHotspot}"]`)
       : null;
-    if (btn && window.innerWidth >= 1024) placePayload(btn);
+    if (btn && viewportAtLeast(1024)) placePayload(btn);
     else hidePayloadLeader();
   });
 });

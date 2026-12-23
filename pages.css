@@ -28,7 +28,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 2px; }
 
 .doc { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
 .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acid); margin: 0 0 8px; }
-h1 { font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); line-height: 1.1; font-weight: 500; margin: 0 0 16px; }
+h1, .about-headline { font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); line-height: 1.1; font-weight: 500; margin: 0 0 16px; }
 h2 { font-family: var(--mono); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700;
   margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
 .lede { font-size: 1.2em; color: var(--fg); }
@@ -52,10 +52,11 @@ strong { color: var(--fg); font-weight: 600; }
   letter-spacing: 0.08em; text-align: center; color: var(--muted); }
 .foot p { margin: 6px 0; }
 
-@media (prefers-color-scheme: light) {
-  :root { --bg: #F5F5F0; --fg: #0A0A0A; --muted: rgba(10,10,10,0.75); --line: rgba(10,10,10,0.2); color-scheme: light; }
-  .eyebrow, .term dt, .bar nav a[aria-current="page"] { color: #4d6600; }
-  .ideas li { border-left-color: #0A0A0A; }
-  .term:target { background: rgba(204,255,0,0.35); }
-  a:hover { color: #4d6600; }
-}
+/* Light theme: set by js/page-theme.js from the theme picked in the app
+   (it used to follow the device setting, so a reader who chose light in the
+   app could land on a dark About page). */
+html.light { --bg: #F5F5F0; --fg: #0A0A0A; --muted: rgba(10,10,10,0.75); --line: rgba(10,10,10,0.2); color-scheme: light; }
+html.light .eyebrow, html.light .term dt, html.light .bar nav a[aria-current="page"] { color: #4d6600; }
+html.light .ideas li { border-left-color: #0A0A0A; }
+html.light .term:target { background: rgba(204,255,0,0.35); }
+html.light a:hover { color: #4d6600; }

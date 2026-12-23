@@ -22,7 +22,7 @@ import { writeFileSync, mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GLOSSARY, FASHION_BASICS } from '../../js/modules/glossary-data.js';
-import { CATEGORY_PLAIN, CATEGORY_LABELS } from '../../js/modules/categories.js';
+import { aboutHtml, aboutDescription } from '../../js/modules/about-content.js';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const BASE = 'https://thelexicon.xyz';
@@ -57,6 +57,8 @@ function page({ slug, title, description, body }) {
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="/favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="THE LEXICON" href="/feed.xml" />
+  <script src="/js/page-theme.js"></script>
+  <link rel="stylesheet" href="/public/fonts/fonts.css" />
   <link rel="stylesheet" href="/pages.css" />
 </head>
 <body>
@@ -82,40 +84,12 @@ ${body}
 }
 
 // ── About ────────────────────────────────────────────────────────────────
-const ideas = Object.keys(CATEGORY_PLAIN).map(k =>
-  `<li><strong>${esc(CATEGORY_PLAIN[k].title)}</strong> <span class="theory">${esc(CATEGORY_LABELS[k])}</span><br>${esc(CATEGORY_PLAIN[k].blurb)}</li>`).join('\n      ');
-
+// Text shared with the app's About pop-up (js/modules/about-content.js).
 const about = page({
   slug: 'about',
   title: 'About',
-  description: `THE LEXICON explains ${entries.length} famous fashion shows (${SPAN}): what they meant, where the ideas came from, and what they inspired.`,
-  body: `    <p class="eyebrow">About</p>
-    <h1>Fashion shows, explained.</h1>
-    <p class="lede">THE LEXICON explains ${entries.length} famous fashion shows from ${SPAN}: what happened, why people still talk about them, where the ideas came from and what they went on to inspire.</p>
-
-    <h2>Who makes it</h2>
-    <p>THE LEXICON is researched and written by Angelo Sanchez Dela Cruz, a researcher and cultural analyst based in London. It is independent: no brand pays to appear, there are no ads, and nothing you do on the site is tracked.</p>
-
-    <h2>Who it's for</h2>
-    <p>Anyone curious about why clothes look the way they do, from a student starting an essay to a designer checking where an idea came from. Every show starts with a short, plain summary; the longer notes underneath go into the detail for people who want it. Stylists, costume teams and critics use it for references that hold up.</p>
-
-    <h2>How each show is written up</h2>
-    <ul>
-      <li><strong>A plain summary</strong> of what happened and why it matters.</li>
-      <li><strong>Notes pinned to the photos</strong>, usually three per look, on what you are looking at.</li>
-      <li><strong>Three longer notes:</strong> provenance (what happened), critique (what it means) and strategy (how it was made).</li>
-      <li><strong>Sources</strong> for every show, so you can check the facts and cite them.</li>
-      <li><strong>Tags</strong> on nine axes (designer, era, politics, theory, gender, materials, place, body and format) that link related shows in the Nexus.</li>
-    </ul>
-
-    <h2>The six big ideas</h2>
-    <p>Every show is filed under one big idea. The plain name comes first; the theory name underneath is the one used in fashion writing.</p>
-    <ul class="ideas">
-      ${ideas}
-    </ul>
-
-    <h2>Get in touch</h2>
-    <p>Spotted a mistake, want to suggest a show, or need a press kit? Email <a href="mailto:info@thelexicon.xyz">info@thelexicon.xyz</a>. For institutional licensing: <a href="mailto:licensing@thelexicon.xyz">licensing@thelexicon.xyz</a>.</p>`,
+  description: aboutDescription(entries.length, SPAN),
+  body: '    ' + aboutHtml(entries.length, SPAN),
 });
 
 // ── Glossary ─────────────────────────────────────────────────────────────

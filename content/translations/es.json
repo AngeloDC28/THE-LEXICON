@@ -48,11 +48,6 @@
   "modal_auth_desc": "Ingrese sus credenciales para recibir un enlace mágico.",
   "modal_auth_transmit": "[ Transmitir ]",
   "modal_about_title": "Acerca de",
-  "modal_about_body": [
-    "THE LEXICON es un terminal de investigación de alta densidad diseñado para el análisis forense de la cultura visual y la teoría subcultural.",
-    "Operando estrictamente fuera del ecosistema tradicional de los medios de moda, el directorio mapea las intersecciones del lenguaje estético, los precedentes históricos y el poder estructural.",
-    "Diseñado para críticos culturales y estrategas visuales, este sistema decodifica la mecánica subyacente de la dinámica de clase y la autonomía corporal a través de la lente de la creación de imágenes visionarias."
-  ],
   "modal_contact_title": "Contacto",
   "modal_contact_body": [
     "Comunicaciones del Sistema",

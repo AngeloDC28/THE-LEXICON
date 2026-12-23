@@ -2,7 +2,7 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion } from './core-utils.js?v=8c5e43b';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, viewportAtLeast } from './core-utils.js?v=8c5e43b';
 import { AppState, updateHash } from './core-state.js?v=8c5e43b';
 import { getFilteredEntries } from './search-engine.js?v=8c5e43b';
 import { getTranslation } from './translations.js?v=8c5e43b';
@@ -953,7 +953,7 @@ function setupDetailControls() {
   // and related entries are visible without a hunt. Mobile still uses the
   // bottom-sheet pattern (sidebar would overflow a phone width).
   const sidebar = $('detail-metadata-sidebar');
-  if (sidebar && window.innerWidth >= 1024) sidebar.classList.remove('hidden');
+  if (sidebar && viewportAtLeast(1024)) sidebar.classList.remove('hidden');
 
   const taxToggle = $('btn-tax-toggle');
   if (taxToggle) {

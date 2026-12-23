@@ -14,6 +14,7 @@ import http from 'node:http';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join, extname, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { brotliCompressSync, constants as zc } from 'node:zlib';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const OUT = join(ROOT, 'out');
@@ -66,8 +67,16 @@ export function startServer(port = 4173) {
       return res.end(nf ? readFileSync(nf) : 'Not found');
     }
     headers['Content-Type'] = headers['Content-Type'] || MIME[extname(file).toLowerCase()] || 'application/octet-stream';
+    // Compress text the way Vercel does (brotli), so throttled measurements
+    // here match production instead of sending megabytes of raw JS.
+    let body = readFileSync(file);
+    if (/\.(html|css|js|mjs|json|svg|xml|txt)$/i.test(file) && /\bbr\b/.test(req.headers['accept-encoding'] || '')) {
+      body = brotliCompressSync(body, { params: { [zc.BROTLI_PARAM_QUALITY]: 5 } });
+      headers['Content-Encoding'] = 'br';
+      headers['Vary'] = 'Accept-Encoding';
+    }
     res.writeHead(200, headers);
-    res.end(readFileSync(file));
+    res.end(body);
   });
   return new Promise((ok, fail) => {
     server.once('error', fail);

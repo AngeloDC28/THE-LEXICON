@@ -47,7 +47,7 @@ function walk(dir, out = []) {
     else if (/\.(jpe?g|png)$/i.test(name)) out.push(p);
     // A .webp with no JPEG/PNG sibling is itself a source image (an entry can
     // reference one directly), so it needs capping and a thumbnail too.
-    else if (/\.webp$/i.test(name) && !/\.t480\.webp$/i.test(name)
+    else if (/\.webp$/i.test(name) && !/\.t\d+\.webp$/i.test(name)
       && !['.jpg', '.jpeg', '.png'].some(ext => existsSync(p.replace(/\.webp$/i, ext)))) out.push(p);
   }
   return out;
@@ -105,10 +105,21 @@ for (const file of files) {
 }
 
 if (CHECK) {
+  // Every show's cover needs its 160px copy (image-extras.mjs): the sidebar
+  // list loads it through <picture>, which has no fallback if it is missing.
+  const ENTRIES = join(ROOT, 'content', 'entries');
+  for (const f of readdirSync(ENTRIES).filter((n) => n.endsWith('.json'))) {
+    const e = JSON.parse(readFileSync(join(ENTRIES, f), 'utf8'));
+    if (/REPLACE/.test(e.id || '')) continue;
+    const cover = (e.images || []).find((i) => !i.content_note) || (e.images || [])[0];
+    if (!cover?.src) continue;
+    const t = join(ROOT, 'public', cover.src.replace(/^\/?(public\/)?/, '')).replace(/\.(jpe?g|png|webp)$/i, '.t160.webp');
+    if (!existsSync(t)) problems.push(`missing small cover (run npm run optimize-images): ${e.id}`);
+  }
   // Size cap: verify from the dimensions cache rather than decoding 600 files.
   const dims = JSON.parse((await import('node:fs')).readFileSync(join(ROOT, 'content', 'image-dimensions.json'), 'utf8'));
   for (const [k, d] of Object.entries(dims)) {
-    if (/\.t480\.webp$/.test(k)) continue;
+    if (/\.t\d+\.webp$/.test(k)) continue;
     if (d.w > MAX_W || d.h > MAX_H) problems.push(`over ${MAX_W}×${MAX_H}: ${k} (${d.w}×${d.h})`);
   }
   if (problems.length) {

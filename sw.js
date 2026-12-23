@@ -3,23 +3,24 @@
  *
  * Strategy:
  *   Navigation requests: network-first (always fresh HTML shell after deploy)
- *   App shell static (CSS/manifest/favicon): stale-while-revalidate
- *   Entry images (/public/THE-LEXICON-ASSETS/**): stale-while-revalidate
- *   database.js: network-first, stale-while-revalidate fallback
- *   Show text (/data/entries/*.json, /data/search.json): stale-while-revalidate,
- *     so every show already opened can be read offline
- *   JS modules (/js/**): stale-while-revalidate
+ *   Anything versioned with ?v=<sha> (scripts, styles, database.js, show
+ *     text, language files) and the show photos: cache-first. A new deploy
+ *     changes the ?v, and a photo never changes once published, so a cached
+ *     copy is always right and there is nothing to revalidate. (Until v4
+ *     these were stale-while-revalidate, which re-downloaded every module and
+ *     photo in the background on every visit.)
+ *   Unversioned shell files (manifest, favicon): stale-while-revalidate
+ *   Old ?v copies are pruned when a newer build's copy is stored.
  *   External (Google APIs, Firebase, fonts): passthrough (no cache)
  */
 
-const CACHE_VERSION = 3; // 3: database.js split into database.js + data/
+const CACHE_VERSION = 4; // 4: cache-first for versioned files and photos
 const CACHE_NAME   = `lexicon-v${CACHE_VERSION}`;
 const IMAGES_CACHE = `lexicon-images-v${CACHE_VERSION}`;
 
 const SHELL = [
   '/',
   '/index.html',
-  '/index.css',
   '/favicon.svg',
   '/site.webmanifest',
 ];
@@ -60,21 +61,20 @@ self.addEventListener('fetch', (e) => {
   // Only handle same-origin
   if (url.origin !== self.location.origin) return;
 
-  // Entry images: stale-while-revalidate
-  if (url.pathname.startsWith('/public/THE-LEXICON-ASSETS/')) {
-    e.respondWith(staleWhileRevalidate(request, IMAGES_CACHE));
+  // Show photos and self-hosted fonts never change once published.
+  if (url.pathname.startsWith('/public/THE-LEXICON-ASSETS/') || url.pathname.startsWith('/public/fonts/')) {
+    e.respondWith(cacheFirst(request, IMAGES_CACHE));
     return;
   }
 
-  // Show text, fetched when a show opens: versioned by ?v=, so a cached
-  // copy is always the right one for that build.
-  if (url.pathname.startsWith('/data/')) {
-    e.respondWith(staleWhileRevalidate(request, CACHE_NAME));
+  // Versioned by ?v=<sha>: the cached copy is always the one for that build.
+  if (url.searchParams.has('v') && request.mode !== 'navigate') {
+    e.respondWith(cacheFirst(request, CACHE_NAME, true));
     return;
   }
 
-  // database.js: network-first, fall back to cache
-  if (url.pathname === '/database.js') {
+  // database.js or show text without a version (old pages): network-first
+  if (url.pathname === '/database.js' || url.pathname.startsWith('/data/')) {
     e.respondWith(networkFirst(request, CACHE_NAME));
     return;
   }
@@ -130,6 +130,32 @@ async function networkFirst(request, cacheName) {
     return response;
   } catch {
     return cache.match(request);
+  }
+}
+
+async function cacheFirst(request, cacheName, versioned = false) {
+  const cache = await caches.open(cacheName);
+  const cached = await cache.match(request);
+  if (cached) return cached;
+  try {
+    const response = await fetch(request);
+    if (response.ok) {
+      await cache.put(request, response.clone());
+      if (versioned) pruneOtherVersions(cache, request.url);
+    }
+    return response;
+  } catch {
+    return Response.error();
+  }
+}
+
+// Drop copies of the same file from older builds (same path, other ?v).
+async function pruneOtherVersions(cache, href) {
+  const url = new URL(href);
+  const v = url.searchParams.get('v');
+  for (const req of await cache.keys()) {
+    const u = new URL(req.url);
+    if (u.pathname === url.pathname && u.searchParams.get('v') !== v) cache.delete(req);
   }
 }
 

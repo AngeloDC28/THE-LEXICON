@@ -4,4945 +4,1238 @@
  * Used by render code to set width/height on <img> tags so the browser
  * can reserve space and avoid layout shift.
  */
-export const imageDimensions = {
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-01.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-02.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-03.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-04.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-05.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-06.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-07.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-08.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-09.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-10.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-11.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-12.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-13.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-14.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-15.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-01.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-02.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-03.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-04.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-05.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-06.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-07.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-08.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-09.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-10.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-11.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-12.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-13.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-14.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-15.jpg": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-01.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-02.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-03.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-04.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-05.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-06.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-07.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-08.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-09.jpg": {
-    "w": 982,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-10.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-11.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-12.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-13.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-14.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-15.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-01.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-02.jpg": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-03.jpg": {
-    "w": 1000,
-    "h": 1477
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-04.jpg": {
-    "w": 1000,
-    "h": 1496
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-06.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-07.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-08.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-09.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-10.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-11.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-12.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-14.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-15.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-16.jpg": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-01.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-02.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-03.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-04.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-05.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-06.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-07.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-08.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-09.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-10.jpg": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-05.jpg": {
-    "w": 961,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-06.jpg": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-11.jpg": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-14.jpg": {
-    "w": 978,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-15.jpg": {
-    "w": 978,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-16.jpg": {
-    "w": 1000,
-    "h": 1472
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-13.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-14.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-15.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-01.jpg": {
-    "w": 1000,
-    "h": 1482
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-02.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-03.jpg": {
-    "w": 1000,
-    "h": 1497
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-04.jpg": {
-    "w": 965,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-05.jpg": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-06.jpg": {
-    "w": 1000,
-    "h": 1462
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-07.jpg": {
-    "w": 1000,
-    "h": 1366
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-08.jpg": {
-    "w": 1000,
-    "h": 1476
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-09.jpg": {
-    "w": 1000,
-    "h": 1473
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-10.jpg": {
-    "w": 1000,
-    "h": 1466
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-11.jpg": {
-    "w": 1000,
-    "h": 1468
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-12.jpg": {
-    "w": 984,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-13.jpg": {
-    "w": 1000,
-    "h": 1448
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-14.jpg": {
-    "w": 997,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-15.jpg": {
-    "w": 994,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-16.jpg": {
-    "w": 992,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-13.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-14.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-15.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-01.jpg": {
-    "w": 998,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-02.jpg": {
-    "w": 1000,
-    "h": 1490
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-03.jpg": {
-    "w": 1000,
-    "h": 1476
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-04.jpg": {
-    "w": 1000,
-    "h": 1471
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-05.jpg": {
-    "w": 1000,
-    "h": 1430
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-06.jpg": {
-    "w": 1000,
-    "h": 1482
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-07.jpg": {
-    "w": 1000,
-    "h": 1480
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-08.jpg": {
-    "w": 1000,
-    "h": 1486
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-09.jpg": {
-    "w": 969,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-10.jpg": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-11.jpg": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-12.jpg": {
-    "w": 954,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-13.jpg": {
-    "w": 990,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-14.jpg": {
-    "w": 1000,
-    "h": 1481
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-15.jpg": {
-    "w": 1000,
-    "h": 1485
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-01.jpg": {
-    "w": 924,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-02.jpg": {
-    "w": 908,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-03.jpg": {
-    "w": 927,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-04.jpg": {
-    "w": 971,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-05.jpg": {
-    "w": 918,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-06.jpg": {
-    "w": 937,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-07.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-01.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-02.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-03.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-04.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-05.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-06.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-07.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-08.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-09.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-10.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-11.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-12.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-13.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-14.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-15.jpg": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-01.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-02.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-03.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-04.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-05.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-06.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-07.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-08.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-09.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-10.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-11.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-12.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-13.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-14.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-15.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-01.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-02.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-03.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-04.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-05.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-06.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-07.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-08.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-09.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-10.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-11.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-12.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-13.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-14.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-15.webp": {
-    "w": 558,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-01.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-02.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-03.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-04.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-05.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-06.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-07.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-08.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-09.webp": {
-    "w": 982,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-10.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-11.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-12.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-13.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-14.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-15.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-01.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-02.webp": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-03.webp": {
-    "w": 1000,
-    "h": 1477
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-04.webp": {
-    "w": 1000,
-    "h": 1496
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-06.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-07.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-08.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-09.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-10.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-11.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-12.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-14.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-15.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-16.webp": {
-    "w": 1000,
-    "h": 1495
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-01.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-02.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-03.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-04.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-05.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-06.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-07.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-08.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-09.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/lang-aw98/lang-aw98-10.webp": {
-    "w": 1000,
-    "h": 1278
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-05.webp": {
-    "w": 961,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-06.webp": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-11.webp": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-14.webp": {
-    "w": 978,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-15.webp": {
-    "w": 978,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-16.webp": {
-    "w": 1000,
-    "h": 1472
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-13.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-14.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-15.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-01.webp": {
-    "w": 1000,
-    "h": 1482
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-02.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-03.webp": {
-    "w": 1000,
-    "h": 1497
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-04.webp": {
-    "w": 965,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-05.webp": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-06.webp": {
-    "w": 1000,
-    "h": 1462
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-07.webp": {
-    "w": 1000,
-    "h": 1366
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-08.webp": {
-    "w": 1000,
-    "h": 1476
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-09.webp": {
-    "w": 1000,
-    "h": 1473
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-10.webp": {
-    "w": 1000,
-    "h": 1466
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-11.webp": {
-    "w": 1000,
-    "h": 1468
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-13.webp": {
-    "w": 1000,
-    "h": 1448
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-14.webp": {
-    "w": 997,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-15.webp": {
-    "w": 994,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-16.webp": {
-    "w": 992,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-13.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-14.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-15.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-01.webp": {
-    "w": 998,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-02.webp": {
-    "w": 1000,
-    "h": 1490
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-03.webp": {
-    "w": 1000,
-    "h": 1476
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-04.webp": {
-    "w": 1000,
-    "h": 1471
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-05.webp": {
-    "w": 1000,
-    "h": 1430
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-06.webp": {
-    "w": 1000,
-    "h": 1482
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-07.webp": {
-    "w": 1000,
-    "h": 1480
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-08.webp": {
-    "w": 1000,
-    "h": 1486
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-09.webp": {
-    "w": 969,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-10.webp": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-11.webp": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-12.webp": {
-    "w": 954,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-13.webp": {
-    "w": 990,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-14.webp": {
-    "w": 1000,
-    "h": 1481
-  },
-  "THE-LEXICON-ASSETS/prada-ss96/prada-ss96-15.webp": {
-    "w": 1000,
-    "h": 1485
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-01.webp": {
-    "w": 924,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-02.webp": {
-    "w": 908,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-03.webp": {
-    "w": 927,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-04.webp": {
-    "w": 971,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-05.webp": {
-    "w": 918,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-06.webp": {
-    "w": 937,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-07.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-01.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-02.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-03.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-04.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-05.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-06.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-07.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-08.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-09.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-10.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-11.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-12.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-13.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-14.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-15.webp": {
-    "w": 999,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-01.jpg": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-02.jpg": {
-    "w": 967,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-03.jpg": {
-    "w": 983,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-04.jpg": {
-    "w": 988,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-05.jpg": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-06.jpg": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-07.jpg": {
-    "w": 990,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-08.jpg": {
-    "w": 981,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-09.jpg": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-10.jpg": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-01.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-02.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-03.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-04.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-05.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-06.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-07.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-08.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-09.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-01.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-02.jpg": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-01.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-02.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-03.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-04.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-05.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-06.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-07.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-08.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-09.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-10.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-03.jpg": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-01.webp": {
-    "w": 996,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-02.webp": {
-    "w": 967,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-03.webp": {
-    "w": 983,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-04.webp": {
-    "w": 988,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-05.webp": {
-    "w": 980,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-06.webp": {
-    "w": 993,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-07.webp": {
-    "w": 990,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-08.webp": {
-    "w": 981,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-09.webp": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-10.webp": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-01.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-02.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-03.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-04.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-05.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-06.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-07.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-08.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-09.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-01.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-02.webp": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-01.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-02.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-03.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-04.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-05.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-06.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-07.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-08.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-09.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-10.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-04.webp": {
-    "w": 980,
-    "h": 653
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-05.webp": {
-    "w": 640,
-    "h": 641
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-04.jpg": {
-    "w": 980,
-    "h": 653
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-05.jpg": {
-    "w": 640,
-    "h": 641
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-01.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-02.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-03.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-04.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-05.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-06.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-07.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-08.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-09.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-10.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-11.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-13.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-14.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-15.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-16.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-1.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-16.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-17.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-13.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-01.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-02.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-03.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-04.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-05.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-06.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-07.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-08.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-09.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-10.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/browne-aw12/browne-aw12-11.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-13.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-14.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-15.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-16.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/green-ss15/green-ss15-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-1.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-16.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-17.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/serre-ss20/serre-ss20-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-13.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-01.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-02.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-03.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-04.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-05.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-06.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-07.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-08.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-09.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-10.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-11.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-12.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-13.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-14.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.jpg.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-010.jpg": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.01.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.02.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.03.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.04.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.05.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.06.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.07.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.08.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.09.jpg": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-07.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-08.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-09.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-10.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-01.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-02.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-03.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-04.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-05.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-06.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-07.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-08.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-09.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-10.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-11.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-12.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-13.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-14.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-15.jpg": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.01.jpg": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.02.jpg": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.01.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.02.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.03.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.04.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.05.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.06.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.07.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.08.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.09.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.10.jpg": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-12.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-13.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-14.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-15.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.03.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.04.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.05.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.07.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.08.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.09.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.10.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.11.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-01.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-02.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-03.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-04.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-05.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-06.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-012jpg.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.jpg": {
-    "w": 567,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.jpg": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-010.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-011.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-012.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-013.jpg": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.01.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.02.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.03.jpg": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.06.jpg": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-01.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-02.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-03.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-04.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-05.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-06.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-07.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-08.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-09.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/celine-ss10/celine-ss10-10.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-12.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-13.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-14.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/klein-aw17/klein-aw17-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-010.webp": {
-    "w": 1000,
-    "h": 1494
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-12.webp": {
-    "w": 984,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.01.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.02.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.03.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.04.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.05.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.06.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.07.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.08.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.09.webp": {
-    "w": 1000,
-    "h": 1498
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-07.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-08.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-09.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-10.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-01.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-02.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-03.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-04.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-05.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-06.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-07.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-08.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-09.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-10.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-11.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-12.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-13.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-14.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/sander-ss11/sander-ss11-15.webp": {
-    "w": 683,
-    "h": 1024
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.01.webp": {
-    "w": 991,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.02.webp": {
-    "w": 973,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/simons-aw01/simons-aw01.09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.01.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.02.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.03.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.04.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.05.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.06.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.07.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.08.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.09.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.10.webp": {
-    "w": 418,
-    "h": 625
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-12.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-13.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-14.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-15.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.03.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.04.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.05.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.06.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.07.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.08.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.09.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.10.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.11.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-01.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-02.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-03.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-04.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-05.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-06.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.webp": {
-    "w": 567,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.webp": {
-    "w": 564,
-    "h": 850
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-010.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-011.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-012.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-013.webp": {
-    "w": 1000,
-    "h": 1499
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-03.webp": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.01.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.02.webp": {
-    "w": 1000,
-    "h": 1500
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.03.webp": {
-    "w": 1000,
-    "h": 1489
-  },
-  "THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.06.webp": {
-    "w": 1000,
-    "h": 1500
-  }
-};
+export const imageDimensions = {"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-01.jpg":{"w":1000,"h":1498,"c":"#606a70"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-02.jpg":{"w":1000,"h":1498,"c":"#707a81"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-03.jpg":{"w":1000,"h":1498,"c":"#7d8792"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-04.jpg":{"w":1000,"h":1498,"c":"#8d9498"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-05.jpg":{"w":1000,"h":1498,"c":"#737f86"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-06.jpg":{"w":1000,"h":1498,"c":"#848e91"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-07.jpg":{"w":1000,"h":1498,"c":"#6f7b85"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-08.jpg":{"w":1000,"h":1498,"c":"#797f84"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-09.jpg":{"w":1000,"h":1498,"c":"#6f777c"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-10.jpg":{"w":1000,"h":1498,"c":"#6e7578"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-11.jpg":{"w":1000,"h":1498,"c":"#848784"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-12.jpg":{"w":1000,"h":1498,"c":"#869094"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-13.jpg":{"w":1000,"h":1498,"c":"#8d9494"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-14.jpg":{"w":1000,"h":1498,"c":"#8b9393"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-15.jpg":{"w":1000,"h":1498,"c":"#757e83"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-01.jpg":{"w":1000,"h":1500,"c":"#979185"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-02.jpg":{"w":1000,"h":1500,"c":"#93897a"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-03.jpg":{"w":1000,"h":1500,"c":"#a49b8b"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-04.jpg":{"w":1000,"h":1500,"c":"#a9a397"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-05.jpg":{"w":1000,"h":1500,"c":"#a7a094"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-06.jpg":{"w":1000,"h":1500,"c":"#bcb5a4"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-07.jpg":{"w":1000,"h":1500,"c":"#b5ac9b"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-08.webp":{"w":1000,"h":1500,"c":"#bdb5a8"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-09.jpg":{"w":1000,"h":1500,"c":"#a29b8e"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-10.jpg":{"w":1000,"h":1500,"c":"#b4b2a8"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-11.jpg":{"w":1000,"h":1500,"c":"#aaa190"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-12.jpg":{"w":1000,"h":1500,"c":"#bbb3a4"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-13.jpg":{"w":1000,"h":1500,"c":"#c1b7a5"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-14.jpg":{"w":1000,"h":1500,"c":"#aba18f"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-15.jpg":{"w":1000,"h":1500,"c":"#aba18d"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-01.jpg":{"w":558,"h":850,"c":"#56564c"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-02.jpg":{"w":558,"h":850,"c":"#484942"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-03.jpg":{"w":558,"h":850,"c":"#373a34"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-04.jpg":{"w":558,"h":850,"c":"#2a2322"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-05.jpg":{"w":558,"h":850,"c":"#30231e"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-06.jpg":{"w":558,"h":850,"c":"#48463b"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-07.jpg":{"w":558,"h":850,"c":"#393c35"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-08.jpg":{"w":558,"h":850,"c":"#4d4e4b"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-09.jpg":{"w":558,"h":850,"c":"#4f4e44"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-10.jpg":{"w":558,"h":850,"c":"#464541"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-11.jpg":{"w":558,"h":850,"c":"#484a42"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-12.jpg":{"w":558,"h":850,"c":"#45493d"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-13.jpg":{"w":558,"h":850,"c":"#4c3936"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-14.jpg":{"w":558,"h":850,"c":"#3e403e"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-15.jpg":{"w":558,"h":850,"c":"#42433e"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-01.jpg":{"w":991,"h":1500,"c":"#705a67"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-02.jpg":{"w":991,"h":1500,"c":"#6b6770"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-03.jpg":{"w":991,"h":1500,"c":"#6e6268"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-04.jpg":{"w":991,"h":1500,"c":"#776f74"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-05.jpg":{"w":991,"h":1500,"c":"#79746c"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-06.jpg":{"w":991,"h":1500,"c":"#716c78"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-07.jpg":{"w":991,"h":1500,"c":"#716e73"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-08.jpg":{"w":991,"h":1500,"c":"#6b4445"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-09.jpg":{"w":982,"h":1500,"c":"#715359"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-10.jpg":{"w":991,"h":1500,"c":"#896a6a"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-11.jpg":{"w":991,"h":1500,"c":"#a49891"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-12.jpg":{"w":991,"h":1500,"c":"#736d69"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-13.jpg":{"w":991,"h":1500,"c":"#767276"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-14.jpg":{"w":991,"h":1500,"c":"#6a4048"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-15.jpg":{"w":991,"h":1500,"c":"#6d6368"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-01.jpg":{"w":1000,"h":1495,"c":"#756057"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-02.jpg":{"w":993,"h":1500,"c":"#ab9183"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-03.jpg":{"w":1000,"h":1477,"c":"#644a38"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-04.jpg":{"w":1000,"h":1496,"c":"#4a3e39"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-05.jpg":{"w":1000,"h":1500,"c":"#7b6254"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-06.jpg":{"w":996,"h":1500,"c":"#85665d"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-07.jpg":{"w":1000,"h":1495,"c":"#876b57"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-08.jpg":{"w":1000,"h":1495,"c":"#675d5b"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-09.jpg":{"w":1000,"h":1495,"c":"#807470"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-10.jpg":{"w":1000,"h":1495,"c":"#81785f"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-11.jpg":{"w":1000,"h":1495,"c":"#7e6f70"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-12.jpg":{"w":1000,"h":1495,"c":"#5b4d4c"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-13.jpg":{"w":1000,"h":1500,"c":"#504134"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-14.jpg":{"w":1000,"h":1495,"c":"#76665f"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-15.jpg":{"w":1000,"h":1495,"c":"#7c6a57"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-16.jpg":{"w":1000,"h":1495,"c":"#957766"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-01.jpg":{"w":1000,"h":1278,"c":"#747a77"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-02.jpg":{"w":1000,"h":1278,"c":"#999f9d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-03.jpg":{"w":1000,"h":1278,"c":"#8d938f"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-04.jpg":{"w":1000,"h":1278,"c":"#828785"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-05.jpg":{"w":1000,"h":1278,"c":"#989f9d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-06.jpg":{"w":1000,"h":1278,"c":"#8d9390"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-07.jpg":{"w":1000,"h":1278,"c":"#8a918d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-08.jpg":{"w":1000,"h":1278,"c":"#96998d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-09.jpg":{"w":1000,"h":1278,"c":"#6c7373"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-10.jpg":{"w":1000,"h":1278,"c":"#828583"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-01.jpg":{"w":1000,"h":1500,"c":"#4a4943"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-02.jpg":{"w":1000,"h":1500,"c":"#7d786f"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-03.jpg":{"w":1000,"h":1500,"c":"#867e75"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-04.jpg":{"w":1000,"h":1500,"c":"#847f77"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-05.jpg":{"w":961,"h":1500,"c":"#acaca3"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-06.jpg":{"w":980,"h":1500,"c":"#a3a1a0"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-07.jpg":{"w":1000,"h":1500,"c":"#918a7e"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-08.jpg":{"w":1000,"h":1500,"c":"#857f76"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-09.jpg":{"w":1000,"h":1500,"c":"#877f75"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-10.jpg":{"w":1000,"h":1500,"c":"#90867c"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-11.jpg":{"w":980,"h":1500,"c":"#403d3c"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-12.jpg":{"w":1000,"h":1500,"c":"#686259"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-13.jpg":{"w":1000,"h":1500,"c":"#888077"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-14.jpg":{"w":978,"h":1500,"c":"#96928d"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-15.jpg":{"w":978,"h":1500,"c":"#393632"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-16.jpg":{"w":1000,"h":1472,"c":"#84807d"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.jpg":{"w":1000,"h":1500,"c":"#a2a5b7"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.jpg":{"w":1000,"h":1500,"c":"#757791"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.jpg":{"w":1000,"h":1500,"c":"#6c645b"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.jpg":{"w":1000,"h":1500,"c":"#696a88"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.jpg":{"w":1000,"h":1500,"c":"#8388a2"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.jpg":{"w":1000,"h":1500,"c":"#6e6a69"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.jpg":{"w":1000,"h":1500,"c":"#5b6294"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.jpg":{"w":1000,"h":1500,"c":"#333e65"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.jpg":{"w":1000,"h":1500,"c":"#9fa6bc"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.jpg":{"w":1000,"h":1500,"c":"#667197"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.jpg":{"w":1000,"h":1500,"c":"#966459"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.jpg":{"w":1000,"h":1500,"c":"#aaaccc"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.jpg":{"w":1000,"h":1500,"c":"#86889f"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.jpg":{"w":1000,"h":1500,"c":"#9d938a"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-01.jpg":{"w":1000,"h":1499,"c":"#b38f90"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-02.jpg":{"w":1000,"h":1499,"c":"#b1a29f"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-03.jpg":{"w":1000,"h":1499,"c":"#a6a7a8"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-04.jpg":{"w":1000,"h":1499,"c":"#9f9a96"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-05.jpg":{"w":1000,"h":1499,"c":"#a29c99"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-06.jpg":{"w":1000,"h":1499,"c":"#aea89a"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-07.jpg":{"w":1000,"h":1499,"c":"#a7a18f"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-08.jpg":{"w":1000,"h":1499,"c":"#aea68e"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-09.jpg":{"w":1000,"h":1499,"c":"#9d6e76"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-10.jpg":{"w":1000,"h":1499,"c":"#acb0b1"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-11.jpg":{"w":1000,"h":1499,"c":"#c7b990"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-12.jpg":{"w":1000,"h":1499,"c":"#897f7d"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-13.jpg":{"w":1000,"h":1499,"c":"#9a9998"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-14.jpg":{"w":1000,"h":1499,"c":"#b59b9b"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-15.jpg":{"w":1000,"h":1499,"c":"#a09a97"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-01.jpg":{"w":1000,"h":1482,"c":"#69709a"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-02.jpg":{"w":1000,"h":1498,"c":"#635696"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-03.jpg":{"w":1000,"h":1497,"c":"#7783ac"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-04.jpg":{"w":965,"h":1500,"c":"#777db5"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-05.jpg":{"w":973,"h":1500,"c":"#312241"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-06.jpg":{"w":1000,"h":1462,"c":"#767694"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-07.jpg":{"w":1000,"h":1366,"c":"#272541"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-08.jpg":{"w":1000,"h":1476,"c":"#3c3963"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-09.jpg":{"w":1000,"h":1473,"c":"#494e8c"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-10.jpg":{"w":1000,"h":1466,"c":"#5a5b9e"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-11.jpg":{"w":1000,"h":1468,"c":"#555aab"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-12.jpg":{"w":984,"h":1500,"c":"#7a638e"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-13.jpg":{"w":1000,"h":1448,"c":"#846f7b"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-14.jpg":{"w":997,"h":1500,"c":"#8a7fbf"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-15.jpg":{"w":994,"h":1500,"c":"#6c2b5f"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-16.jpg":{"w":992,"h":1500,"c":"#6c5e91"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-01.jpg":{"w":1000,"h":1499,"c":"#918b88"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-02.jpg":{"w":1000,"h":1499,"c":"#7f7a77"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-03.jpg":{"w":1000,"h":1499,"c":"#8b8a87"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-04.jpg":{"w":1000,"h":1499,"c":"#989491"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-05.jpg":{"w":1000,"h":1499,"c":"#a59b8f"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-06.jpg":{"w":1000,"h":1499,"c":"#aba097"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-07.jpg":{"w":1000,"h":1499,"c":"#a7a29a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-08.jpg":{"w":1000,"h":1499,"c":"#888380"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-09.jpg":{"w":1000,"h":1499,"c":"#94908c"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-10.jpg":{"w":1000,"h":1499,"c":"#9b9593"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-11.jpg":{"w":1000,"h":1499,"c":"#9f9d9a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-12.jpg":{"w":1000,"h":1499,"c":"#a29c96"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-13.jpg":{"w":1000,"h":1499,"c":"#98938d"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-14.jpg":{"w":1000,"h":1499,"c":"#a7a29a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-15.jpg":{"w":1000,"h":1499,"c":"#8f8a86"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-01.jpg":{"w":998,"h":1500,"c":"#d9d3d4"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-02.jpg":{"w":1000,"h":1490,"c":"#d0c5b0"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-03.jpg":{"w":1000,"h":1476,"c":"#b9b5ab"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-04.jpg":{"w":1000,"h":1471,"c":"#bfb5a6"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-05.jpg":{"w":1000,"h":1430,"c":"#bab0a1"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-06.jpg":{"w":1000,"h":1482,"c":"#d5d0c3"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-07.jpg":{"w":1000,"h":1480,"c":"#d2c6bf"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-08.jpg":{"w":1000,"h":1486,"c":"#b4aea1"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-09.jpg":{"w":969,"h":1500,"c":"#aba07f"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-10.jpg":{"w":993,"h":1500,"c":"#a89c8b"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-11.jpg":{"w":1000,"h":1489,"c":"#d7d5cf"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-12.jpg":{"w":954,"h":1500,"c":"#d8d2c7"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-13.jpg":{"w":990,"h":1500,"c":"#d8d2c8"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-14.jpg":{"w":1000,"h":1481,"c":"#d5cdc3"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-15.jpg":{"w":1000,"h":1485,"c":"#d9d1c6"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-01.jpg":{"w":1000,"h":1500,"c":"#b69da8"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-02.jpg":{"w":1000,"h":1500,"c":"#908e8f"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-03.jpg":{"w":1000,"h":1500,"c":"#debecd"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-04.jpg":{"w":1000,"h":1500,"c":"#b2aba6"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-05.jpg":{"w":1000,"h":1500,"c":"#918f92"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-06.jpg":{"w":1000,"h":1500,"c":"#afa8a8"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-07.jpg":{"w":1000,"h":1500,"c":"#afb1b2"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-08.jpg":{"w":1000,"h":1500,"c":"#c0c0be"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-09.jpg":{"w":1000,"h":1500,"c":"#7a4d5e"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-10.jpg":{"w":1000,"h":1500,"c":"#b3aca7"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-11.jpg":{"w":1000,"h":1500,"c":"#c7c7c3"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-12.jpg":{"w":1000,"h":1500,"c":"#b25f69"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-13.jpg":{"w":1000,"h":1500,"c":"#8c8a8b"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-14.jpg":{"w":1000,"h":1500,"c":"#9f9b98"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-15.jpg":{"w":1000,"h":1500,"c":"#d1d3d0"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-01.jpg":{"w":924,"h":1500,"c":"#39312d"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-02.jpg":{"w":908,"h":1500,"c":"#3d3833"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-03.jpg":{"w":927,"h":1500,"c":"#433d39"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-04.jpg":{"w":971,"h":1500,"c":"#5d5754"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-05.jpg":{"w":918,"h":1500,"c":"#453d38"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-06.jpg":{"w":937,"h":1500,"c":"#6c6560"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-07.jpg":{"w":999,"h":1500,"c":"#756d63"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-01.jpg":{"w":996,"h":1500,"c":"#4a4a4a"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-02.jpg":{"w":996,"h":1500,"c":"#5d534a"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-03.jpg":{"w":996,"h":1500,"c":"#4d4b49"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-04.jpg":{"w":996,"h":1500,"c":"#514f51"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-05.jpg":{"w":996,"h":1500,"c":"#4d4a4c"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-06.jpg":{"w":996,"h":1500,"c":"#494645"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-07.jpg":{"w":999,"h":1500,"c":"#514b42"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-08.jpg":{"w":999,"h":1500,"c":"#554d49"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-09.jpg":{"w":999,"h":1500,"c":"#574f44"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-10.jpg":{"w":999,"h":1500,"c":"#444042"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-11.jpg":{"w":999,"h":1500,"c":"#514f55"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-12.jpg":{"w":999,"h":1500,"c":"#4c4948"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-13.jpg":{"w":999,"h":1500,"c":"#4d4a48"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-14.jpg":{"w":999,"h":1500,"c":"#474745"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-15.jpg":{"w":999,"h":1500,"c":"#6b615f"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-01.webp":{"w":1000,"h":1498,"c":"#606a70"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-02.webp":{"w":1000,"h":1498,"c":"#707a81"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-03.webp":{"w":1000,"h":1498,"c":"#7d8792"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-04.webp":{"w":1000,"h":1498,"c":"#8d9498"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-05.webp":{"w":1000,"h":1498,"c":"#737f86"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-06.webp":{"w":1000,"h":1498,"c":"#848e91"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-07.webp":{"w":1000,"h":1498,"c":"#6f7b85"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-08.webp":{"w":1000,"h":1498,"c":"#797f84"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-09.webp":{"w":1000,"h":1498,"c":"#6f777c"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-10.webp":{"w":1000,"h":1498,"c":"#6e7578"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-11.webp":{"w":1000,"h":1498,"c":"#848784"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-12.webp":{"w":1000,"h":1498,"c":"#869094"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-13.webp":{"w":1000,"h":1498,"c":"#8d9494"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-14.webp":{"w":1000,"h":1498,"c":"#8b9393"},
+"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-ss07-15.webp":{"w":1000,"h":1498,"c":"#757e83"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-01.webp":{"w":1000,"h":1500,"c":"#979185"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-02.webp":{"w":1000,"h":1500,"c":"#93897a"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-03.webp":{"w":1000,"h":1500,"c":"#a49b8b"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-04.webp":{"w":1000,"h":1500,"c":"#a9a397"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-05.webp":{"w":1000,"h":1500,"c":"#a7a094"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-06.webp":{"w":1000,"h":1500,"c":"#bcb5a4"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-07.webp":{"w":1000,"h":1500,"c":"#b5ac9b"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-09.webp":{"w":1000,"h":1500,"c":"#a29b8e"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-10.webp":{"w":1000,"h":1500,"c":"#b4b2a8"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-11.webp":{"w":1000,"h":1500,"c":"#aaa190"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-12.webp":{"w":1000,"h":1500,"c":"#bbb3a4"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-13.webp":{"w":1000,"h":1500,"c":"#c1b7a5"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-14.webp":{"w":1000,"h":1500,"c":"#aba18f"},
+"THE-LEXICON-ASSETS/chalayan-aw00/chalayan-aw00-15.webp":{"w":1000,"h":1500,"c":"#aba18d"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-01.webp":{"w":558,"h":850,"c":"#56564c"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-02.webp":{"w":558,"h":850,"c":"#484942"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-03.webp":{"w":558,"h":850,"c":"#373a34"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-04.webp":{"w":558,"h":850,"c":"#2a2322"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-05.webp":{"w":558,"h":850,"c":"#30231e"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-06.webp":{"w":558,"h":850,"c":"#48463b"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-07.webp":{"w":558,"h":850,"c":"#393c35"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-08.webp":{"w":558,"h":850,"c":"#4d4e4b"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-09.webp":{"w":558,"h":850,"c":"#4f4e44"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-10.webp":{"w":558,"h":850,"c":"#464541"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-11.webp":{"w":558,"h":850,"c":"#484a42"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-12.webp":{"w":558,"h":850,"c":"#45493d"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-13.webp":{"w":558,"h":850,"c":"#4c3936"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-14.webp":{"w":558,"h":850,"c":"#3e403e"},
+"THE-LEXICON-ASSETS/galliano-dior-ss00/galliano-dior-ss00-15.webp":{"w":558,"h":850,"c":"#42433e"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-01.webp":{"w":991,"h":1500,"c":"#705a67"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-02.webp":{"w":991,"h":1500,"c":"#6b6770"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-03.webp":{"w":991,"h":1500,"c":"#6e6268"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-04.webp":{"w":991,"h":1500,"c":"#776f74"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-05.webp":{"w":991,"h":1500,"c":"#79746c"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-06.webp":{"w":991,"h":1500,"c":"#716c78"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-07.webp":{"w":991,"h":1500,"c":"#716e73"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-08.webp":{"w":991,"h":1500,"c":"#6b4445"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-09.webp":{"w":982,"h":1500,"c":"#715359"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-10.webp":{"w":991,"h":1500,"c":"#896a6a"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-11.webp":{"w":991,"h":1500,"c":"#a49891"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-12.webp":{"w":991,"h":1500,"c":"#736d69"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-13.webp":{"w":991,"h":1500,"c":"#767276"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-14.webp":{"w":991,"h":1500,"c":"#6a4048"},
+"THE-LEXICON-ASSETS/garcons-ss97/garcons-ss97-15.webp":{"w":991,"h":1500,"c":"#6d6368"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-01.webp":{"w":1000,"h":1495,"c":"#756057"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-02.webp":{"w":993,"h":1500,"c":"#ab9183"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-03.webp":{"w":1000,"h":1477,"c":"#644a38"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-04.webp":{"w":1000,"h":1496,"c":"#4a3e39"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-05.webp":{"w":1000,"h":1500,"c":"#7b6254"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-06.webp":{"w":996,"h":1500,"c":"#85665d"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-07.webp":{"w":1000,"h":1495,"c":"#876b57"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-08.webp":{"w":1000,"h":1495,"c":"#675d5b"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-09.webp":{"w":1000,"h":1495,"c":"#807470"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-10.webp":{"w":1000,"h":1495,"c":"#81785f"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-11.webp":{"w":1000,"h":1495,"c":"#7e6f70"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-12.webp":{"w":1000,"h":1495,"c":"#5b4d4c"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-13.webp":{"w":1000,"h":1500,"c":"#504134"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-14.webp":{"w":1000,"h":1495,"c":"#76665f"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-15.webp":{"w":1000,"h":1495,"c":"#7c6a57"},
+"THE-LEXICON-ASSETS/gaultier-ss94/gaultier-ss94-16.webp":{"w":1000,"h":1495,"c":"#957766"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-01.webp":{"w":1000,"h":1278,"c":"#747a77"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-02.webp":{"w":1000,"h":1278,"c":"#999f9d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-03.webp":{"w":1000,"h":1278,"c":"#8d938f"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-04.webp":{"w":1000,"h":1278,"c":"#828785"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-05.webp":{"w":1000,"h":1278,"c":"#989f9d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-06.webp":{"w":1000,"h":1278,"c":"#8d9390"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-07.webp":{"w":1000,"h":1278,"c":"#8a918d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-08.webp":{"w":1000,"h":1278,"c":"#96998d"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-09.webp":{"w":1000,"h":1278,"c":"#6c7373"},
+"THE-LEXICON-ASSETS/lang-aw98/lang-aw98-10.webp":{"w":1000,"h":1278,"c":"#828583"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-01.webp":{"w":1000,"h":1500,"c":"#4a4943"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-02.webp":{"w":1000,"h":1500,"c":"#7d786f"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-03.webp":{"w":1000,"h":1500,"c":"#867e75"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-04.webp":{"w":1000,"h":1500,"c":"#847f77"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-05.webp":{"w":961,"h":1500,"c":"#acaca3"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-06.webp":{"w":980,"h":1500,"c":"#a3a1a0"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-07.webp":{"w":1000,"h":1500,"c":"#918a7e"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-08.webp":{"w":1000,"h":1500,"c":"#857f76"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-09.webp":{"w":1000,"h":1500,"c":"#877f75"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-10.webp":{"w":1000,"h":1500,"c":"#90867c"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-11.webp":{"w":980,"h":1500,"c":"#403d3c"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-12.webp":{"w":1000,"h":1500,"c":"#686259"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-13.webp":{"w":1000,"h":1500,"c":"#888077"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-14.webp":{"w":978,"h":1500,"c":"#96928d"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-15.webp":{"w":978,"h":1500,"c":"#393632"},
+"THE-LEXICON-ASSETS/mcqueen-ss99/mcqueen-ss99-16.webp":{"w":1000,"h":1472,"c":"#84807d"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-01.webp":{"w":1000,"h":1500,"c":"#a2a5b7"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-02.webp":{"w":1000,"h":1500,"c":"#757791"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-03.webp":{"w":1000,"h":1500,"c":"#6c645b"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-04.webp":{"w":1000,"h":1500,"c":"#696a88"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-05.webp":{"w":1000,"h":1500,"c":"#8388a2"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-06.webp":{"w":1000,"h":1500,"c":"#6e6a69"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-07.webp":{"w":1000,"h":1500,"c":"#5b6294"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-09.webp":{"w":1000,"h":1500,"c":"#333e65"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-10.webp":{"w":1000,"h":1500,"c":"#9fa6bc"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-11.webp":{"w":1000,"h":1500,"c":"#667197"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-12.webp":{"w":1000,"h":1500,"c":"#966459"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-13.webp":{"w":1000,"h":1500,"c":"#aaaccc"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-14.webp":{"w":1000,"h":1500,"c":"#86889f"},
+"THE-LEXICON-ASSETS/miyake-ss95/miyake-ss95-15.webp":{"w":1000,"h":1500,"c":"#9d938a"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-01.webp":{"w":1000,"h":1499,"c":"#b38f90"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-02.webp":{"w":1000,"h":1499,"c":"#b1a29f"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-03.webp":{"w":1000,"h":1499,"c":"#a6a7a8"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-04.webp":{"w":1000,"h":1499,"c":"#9f9a96"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-05.webp":{"w":1000,"h":1499,"c":"#a29c99"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-06.webp":{"w":1000,"h":1499,"c":"#aea89a"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-07.webp":{"w":1000,"h":1499,"c":"#a7a18f"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-08.webp":{"w":1000,"h":1499,"c":"#aea68e"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-09.webp":{"w":1000,"h":1499,"c":"#9d6e76"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-10.webp":{"w":1000,"h":1499,"c":"#acb0b1"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-11.webp":{"w":1000,"h":1499,"c":"#c7b990"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-12.webp":{"w":1000,"h":1499,"c":"#897f7d"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-13.webp":{"w":1000,"h":1499,"c":"#9a9998"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-14.webp":{"w":1000,"h":1499,"c":"#b59b9b"},
+"THE-LEXICON-ASSETS/moschino-aw14/moschino-aw14-15.webp":{"w":1000,"h":1499,"c":"#a09a97"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-01.webp":{"w":1000,"h":1482,"c":"#69709a"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-02.webp":{"w":1000,"h":1498,"c":"#635696"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-03.webp":{"w":1000,"h":1497,"c":"#7783ac"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-04.webp":{"w":965,"h":1500,"c":"#777db5"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-05.webp":{"w":973,"h":1500,"c":"#312241"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-06.webp":{"w":1000,"h":1462,"c":"#767694"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-07.webp":{"w":1000,"h":1366,"c":"#272541"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-08.webp":{"w":1000,"h":1476,"c":"#3c3963"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-09.webp":{"w":1000,"h":1473,"c":"#494e8c"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-10.webp":{"w":1000,"h":1466,"c":"#5a5b9e"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-11.webp":{"w":1000,"h":1468,"c":"#555aab"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-13.webp":{"w":1000,"h":1448,"c":"#846f7b"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-14.webp":{"w":997,"h":1500,"c":"#8a7fbf"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-15.webp":{"w":994,"h":1500,"c":"#6c2b5f"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-16.webp":{"w":992,"h":1500,"c":"#6c5e91"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-01.webp":{"w":1000,"h":1499,"c":"#918b88"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-02.webp":{"w":1000,"h":1499,"c":"#7f7a77"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-03.webp":{"w":1000,"h":1499,"c":"#8b8a87"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-04.webp":{"w":1000,"h":1499,"c":"#989491"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-05.webp":{"w":1000,"h":1499,"c":"#a59b8f"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-06.webp":{"w":1000,"h":1499,"c":"#aba097"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-07.webp":{"w":1000,"h":1499,"c":"#a7a29a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-08.webp":{"w":1000,"h":1499,"c":"#888380"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-09.webp":{"w":1000,"h":1499,"c":"#94908c"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-10.webp":{"w":1000,"h":1499,"c":"#9b9593"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-11.webp":{"w":1000,"h":1499,"c":"#9f9d9a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-12.webp":{"w":1000,"h":1499,"c":"#a29c96"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-13.webp":{"w":1000,"h":1499,"c":"#98938d"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-14.webp":{"w":1000,"h":1499,"c":"#a7a29a"},
+"THE-LEXICON-ASSETS/owens-ss14/owens-ss14-15.webp":{"w":1000,"h":1499,"c":"#8f8a86"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-01.webp":{"w":998,"h":1500,"c":"#d9d3d4"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-02.webp":{"w":1000,"h":1490,"c":"#d0c5b0"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-03.webp":{"w":1000,"h":1476,"c":"#b9b5ab"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-04.webp":{"w":1000,"h":1471,"c":"#bfb5a6"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-05.webp":{"w":1000,"h":1430,"c":"#bab0a1"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-06.webp":{"w":1000,"h":1482,"c":"#d5d0c3"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-07.webp":{"w":1000,"h":1480,"c":"#d2c6bf"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-08.webp":{"w":1000,"h":1486,"c":"#b4aea1"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-09.webp":{"w":969,"h":1500,"c":"#aba07f"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-10.webp":{"w":993,"h":1500,"c":"#a89c8b"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-11.webp":{"w":1000,"h":1489,"c":"#d7d5cf"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-12.webp":{"w":954,"h":1500,"c":"#d8d2c7"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-13.webp":{"w":990,"h":1500,"c":"#d8d2c8"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-14.webp":{"w":1000,"h":1481,"c":"#d5cdc3"},
+"THE-LEXICON-ASSETS/prada-ss96/prada-ss96-15.webp":{"w":1000,"h":1485,"c":"#d9d1c6"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-01.webp":{"w":1000,"h":1500,"c":"#b69da8"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-02.webp":{"w":1000,"h":1500,"c":"#908e8f"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-03.webp":{"w":1000,"h":1500,"c":"#debecd"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-04.webp":{"w":1000,"h":1500,"c":"#b2aba6"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-05.webp":{"w":1000,"h":1500,"c":"#918f92"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-06.webp":{"w":1000,"h":1500,"c":"#afa8a8"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-07.webp":{"w":1000,"h":1500,"c":"#afb1b2"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-08.webp":{"w":1000,"h":1500,"c":"#c0c0be"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-09.webp":{"w":1000,"h":1500,"c":"#7a4d5e"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-10.webp":{"w":1000,"h":1500,"c":"#b3aca7"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-11.webp":{"w":1000,"h":1500,"c":"#c7c7c3"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-12.webp":{"w":1000,"h":1500,"c":"#b25f69"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-13.webp":{"w":1000,"h":1500,"c":"#8c8a8b"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-14.webp":{"w":1000,"h":1500,"c":"#9f9b98"},
+"THE-LEXICON-ASSETS/schiaparelli-ss21/schiaparelli-ss21-15.webp":{"w":1000,"h":1500,"c":"#d1d3d0"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-01.webp":{"w":924,"h":1500,"c":"#39312d"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-02.webp":{"w":908,"h":1500,"c":"#3d3833"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-03.webp":{"w":927,"h":1500,"c":"#433d39"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-04.webp":{"w":971,"h":1500,"c":"#5d5754"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-05.webp":{"w":918,"h":1500,"c":"#453d38"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-06.webp":{"w":937,"h":1500,"c":"#6c6560"},
+"THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-07.webp":{"w":999,"h":1500,"c":"#756d63"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-01.webp":{"w":996,"h":1500,"c":"#4a4a4a"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-02.webp":{"w":996,"h":1500,"c":"#5d534a"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-03.webp":{"w":996,"h":1500,"c":"#4d4b49"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-04.webp":{"w":996,"h":1500,"c":"#514f51"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-05.webp":{"w":996,"h":1500,"c":"#4d4a4c"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-06.webp":{"w":996,"h":1500,"c":"#494645"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-07.webp":{"w":999,"h":1500,"c":"#514b42"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-08.webp":{"w":999,"h":1500,"c":"#554d49"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-09.webp":{"w":999,"h":1500,"c":"#574f44"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-10.webp":{"w":999,"h":1500,"c":"#444042"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-11.webp":{"w":999,"h":1500,"c":"#514f55"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-12.webp":{"w":999,"h":1500,"c":"#4c4948"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-13.webp":{"w":999,"h":1500,"c":"#4d4a48"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-14.webp":{"w":999,"h":1500,"c":"#474745"},
+"THE-LEXICON-ASSETS/yamamoto-aw98/yamamoto-aw98-15.webp":{"w":999,"h":1500,"c":"#6b615f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-01.jpg":{"w":1000,"h":1500,"c":"#4c382b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-02.jpg":{"w":1000,"h":1500,"c":"#51423b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-03.jpg":{"w":1000,"h":1500,"c":"#312724"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-04.jpg":{"w":1000,"h":1500,"c":"#74553f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-05.jpg":{"w":1000,"h":1500,"c":"#4a3125"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-06.jpg":{"w":1000,"h":1500,"c":"#41332d"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-07.jpg":{"w":1000,"h":1500,"c":"#5b4c45"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-08.jpg":{"w":1000,"h":1500,"c":"#47372f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-09.jpg":{"w":1000,"h":1500,"c":"#4b3d37"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-10.jpg":{"w":1000,"h":1500,"c":"#523c2e"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-01.jpg":{"w":996,"h":1500,"c":"#4f494c"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-02.jpg":{"w":967,"h":1500,"c":"#787473"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-03.jpg":{"w":983,"h":1500,"c":"#787271"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-04.jpg":{"w":988,"h":1500,"c":"#87827f"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-05.jpg":{"w":980,"h":1500,"c":"#545265"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-06.jpg":{"w":993,"h":1500,"c":"#7c7e88"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-07.jpg":{"w":990,"h":1500,"c":"#65696a"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-08.jpg":{"w":981,"h":1500,"c":"#685f5c"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-09.jpg":{"w":1000,"h":1494,"c":"#686164"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-10.jpg":{"w":1000,"h":1494,"c":"#756c72"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-01.jpg":{"w":1000,"h":1498,"c":"#9b9b99"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-02.jpg":{"w":1000,"h":1498,"c":"#b5b7b9"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-03.jpg":{"w":1000,"h":1498,"c":"#a0a2a4"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-04.jpg":{"w":1000,"h":1498,"c":"#afb0ae"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-05.jpg":{"w":1000,"h":1498,"c":"#a5a6a7"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-06.jpg":{"w":1000,"h":1498,"c":"#919495"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-07.jpg":{"w":1000,"h":1498,"c":"#adafb0"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-08.jpg":{"w":1000,"h":1498,"c":"#a7a9aa"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-09.jpg":{"w":1000,"h":1498,"c":"#a7a69f"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-01.jpg":{"w":991,"h":1500,"c":"#353a41"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-02.jpg":{"w":973,"h":1500,"c":"#3a3f44"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-03.jpg":{"w":1000,"h":1500,"c":"#404b67"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-04.jpg":{"w":1000,"h":1500,"c":"#4f5a6a"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-05.jpg":{"w":1000,"h":1500,"c":"#6377a3"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-07.jpg":{"w":1000,"h":1500,"c":"#313856"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-08.jpg":{"w":1000,"h":1500,"c":"#434e7b"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-09.jpg":{"w":1000,"h":1500,"c":"#2d3946"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-01.jpg":{"w":418,"h":625,"c":"#514f49"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-02.jpg":{"w":418,"h":625,"c":"#4a4947"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-03.jpg":{"w":418,"h":625,"c":"#626261"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-04.jpg":{"w":418,"h":625,"c":"#5e372e"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-05.jpg":{"w":418,"h":625,"c":"#7f3e32"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-06.jpg":{"w":418,"h":625,"c":"#5a5c5c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-07.jpg":{"w":418,"h":625,"c":"#55585c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-08.jpg":{"w":418,"h":625,"c":"#635e5a"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-09.jpg":{"w":418,"h":625,"c":"#50504b"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-10.jpg":{"w":418,"h":625,"c":"#5d5c59"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-01.jpg":{"w":1000,"h":1500,"c":"#ada3a3"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-02.jpg":{"w":1000,"h":1500,"c":"#908481"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-03.jpg":{"w":1000,"h":1500,"c":"#beb5b6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-04.jpg":{"w":1000,"h":1500,"c":"#b9afb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-05.jpg":{"w":1000,"h":1500,"c":"#b1a6a6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-06.jpg":{"w":1000,"h":1500,"c":"#9b9698"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-07.jpg":{"w":1000,"h":1500,"c":"#b1a7aa"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-08.jpg":{"w":1000,"h":1500,"c":"#aaa5a8"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-09.jpg":{"w":1000,"h":1500,"c":"#a7a1a4"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-10.jpg":{"w":1000,"h":1500,"c":"#b3adb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-11.jpg":{"w":1000,"h":1500,"c":"#bbb0b0"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-01.jpg":{"w":1000,"h":1500,"c":"#7e7e7e"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-02.jpg":{"w":1000,"h":1500,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-03.jpg":{"w":1000,"h":1489,"c":"#676767"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-06.jpg":{"w":1000,"h":1500,"c":"#686868"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-01.webp":{"w":1000,"h":1500,"c":"#4c382b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-02.webp":{"w":1000,"h":1500,"c":"#51423b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-03.webp":{"w":1000,"h":1500,"c":"#312724"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-04.webp":{"w":1000,"h":1500,"c":"#74553f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-05.webp":{"w":1000,"h":1500,"c":"#4a3125"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-06.webp":{"w":1000,"h":1500,"c":"#41332d"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-07.webp":{"w":1000,"h":1500,"c":"#5b4c45"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-08.webp":{"w":1000,"h":1500,"c":"#47372f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-09.webp":{"w":1000,"h":1500,"c":"#4b3d37"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00-10.webp":{"w":1000,"h":1500,"c":"#523c2e"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-01.webp":{"w":996,"h":1500,"c":"#4f494c"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-02.webp":{"w":967,"h":1500,"c":"#787473"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-03.webp":{"w":983,"h":1500,"c":"#787271"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-04.webp":{"w":988,"h":1500,"c":"#87827f"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-05.webp":{"w":980,"h":1500,"c":"#545265"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-06.webp":{"w":993,"h":1500,"c":"#7c7e88"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-07.webp":{"w":990,"h":1500,"c":"#65696a"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-08.webp":{"w":981,"h":1500,"c":"#685f5c"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-09.webp":{"w":1000,"h":1494,"c":"#686164"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-10.webp":{"w":1000,"h":1494,"c":"#756c72"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-01.webp":{"w":1000,"h":1498,"c":"#9b9b99"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-02.webp":{"w":1000,"h":1498,"c":"#b5b7b9"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-03.webp":{"w":1000,"h":1498,"c":"#a0a2a4"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-04.webp":{"w":1000,"h":1498,"c":"#afb0ae"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-05.webp":{"w":1000,"h":1498,"c":"#a5a6a7"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-06.webp":{"w":1000,"h":1498,"c":"#919495"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-07.webp":{"w":1000,"h":1498,"c":"#adafb0"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-08.webp":{"w":1000,"h":1498,"c":"#a7a9aa"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06-09.webp":{"w":1000,"h":1498,"c":"#a7a69f"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-01.webp":{"w":991,"h":1500,"c":"#353a41"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-02.webp":{"w":973,"h":1500,"c":"#3a3f44"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-03.webp":{"w":1000,"h":1500,"c":"#404b67"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-04.webp":{"w":1000,"h":1500,"c":"#4f5a6a"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-05.webp":{"w":1000,"h":1500,"c":"#6377a3"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-07.webp":{"w":1000,"h":1500,"c":"#313856"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-08.webp":{"w":1000,"h":1500,"c":"#434e7b"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01-09.webp":{"w":1000,"h":1500,"c":"#2d3946"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-01.webp":{"w":418,"h":625,"c":"#514f49"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-02.webp":{"w":418,"h":625,"c":"#4a4947"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-03.webp":{"w":418,"h":625,"c":"#626261"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-04.webp":{"w":418,"h":625,"c":"#5e372e"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-05.webp":{"w":418,"h":625,"c":"#7f3e32"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-06.webp":{"w":418,"h":625,"c":"#5a5c5c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-07.webp":{"w":418,"h":625,"c":"#55585c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-08.webp":{"w":418,"h":625,"c":"#635e5a"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-09.webp":{"w":418,"h":625,"c":"#50504b"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03-10.webp":{"w":418,"h":625,"c":"#5d5c59"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-01.webp":{"w":1000,"h":1500,"c":"#ada3a3"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-03.webp":{"w":1000,"h":1500,"c":"#beb5b6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-04.webp":{"w":1000,"h":1500,"c":"#b9afb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-05.webp":{"w":1000,"h":1500,"c":"#b1a6a6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-06.webp":{"w":1000,"h":1500,"c":"#9b9698"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-07.webp":{"w":1000,"h":1500,"c":"#b1a7aa"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-08.webp":{"w":1000,"h":1500,"c":"#aaa5a8"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-09.webp":{"w":1000,"h":1500,"c":"#a7a1a4"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-10.webp":{"w":1000,"h":1500,"c":"#b3adb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-11.webp":{"w":1000,"h":1500,"c":"#bbb0b0"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-04.webp":{"w":980,"h":653,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-05.webp":{"w":640,"h":641,"c":"#3b3b3b"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-06.webp":{"w":1000,"h":1500,"c":"#686868"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-04.jpg":{"w":980,"h":653,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-05.jpg":{"w":640,"h":641,"c":"#3b3b3b"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-01.jpg":{"w":683,"h":1024,"c":"#372c26"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-02.jpg":{"w":683,"h":1024,"c":"#54473f"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-03.jpg":{"w":683,"h":1024,"c":"#55473e"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-04.jpg":{"w":683,"h":1024,"c":"#4c3a32"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-05.jpg":{"w":683,"h":1024,"c":"#503d33"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-06.jpg":{"w":683,"h":1024,"c":"#4a3c35"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-07.jpg":{"w":683,"h":1024,"c":"#392a21"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-08.jpg":{"w":683,"h":1024,"c":"#443a35"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-09.jpg":{"w":683,"h":1024,"c":"#201a16"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-10.jpg":{"w":683,"h":1024,"c":"#6d5e59"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-11.jpg":{"w":683,"h":1024,"c":"#52463f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-01.jpg":{"w":1000,"h":1499,"c":"#aca1a3"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-02.jpg":{"w":1000,"h":1499,"c":"#b6b2af"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-03.jpg":{"w":1000,"h":1499,"c":"#a5978c"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-04.jpg":{"w":1000,"h":1499,"c":"#a7a5a0"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-05.jpg":{"w":1000,"h":1499,"c":"#9da4a3"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-06.jpg":{"w":1000,"h":1499,"c":"#b3b3a8"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-07.jpg":{"w":1000,"h":1499,"c":"#a7a3aa"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-08.jpg":{"w":1000,"h":1499,"c":"#a1a49f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-09.jpg":{"w":1000,"h":1499,"c":"#aeaea9"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-10.jpg":{"w":1000,"h":1499,"c":"#91908f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-11.jpg":{"w":1000,"h":1499,"c":"#979a97"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-12.jpg":{"w":1000,"h":1499,"c":"#999f9c"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-13.jpg":{"w":1000,"h":1499,"c":"#92938b"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-14.jpg":{"w":1000,"h":1499,"c":"#a9aaad"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-15.jpg":{"w":1000,"h":1499,"c":"#b3a09b"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-16.jpg":{"w":1000,"h":1499,"c":"#aea9a5"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-01.jpg":{"w":1000,"h":1499,"c":"#b8b9b9"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-02.jpg":{"w":1000,"h":1499,"c":"#c3c8c9"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-03.jpg":{"w":1000,"h":1499,"c":"#757977"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-04.jpg":{"w":1000,"h":1499,"c":"#969c9b"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-05.jpg":{"w":1000,"h":1499,"c":"#b6bec0"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-06.jpg":{"w":1000,"h":1499,"c":"#819eb1"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-07.jpg":{"w":1000,"h":1499,"c":"#8cadc2"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-08.jpg":{"w":1000,"h":1499,"c":"#76818b"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-09.jpg":{"w":1000,"h":1499,"c":"#7b827f"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-01.jpg":{"w":1000,"h":1500,"c":"#93a1a8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-02.jpg":{"w":1000,"h":1500,"c":"#94a7b2"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-03.jpg":{"w":1000,"h":1500,"c":"#84959f"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-04.jpg":{"w":1000,"h":1500,"c":"#92a2a8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-05.jpg":{"w":1000,"h":1500,"c":"#8a939a"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-06.jpg":{"w":1000,"h":1500,"c":"#7793a1"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-07.jpg":{"w":1000,"h":1500,"c":"#768d96"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-08.jpg":{"w":1000,"h":1500,"c":"#66888d"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-09.jpg":{"w":1000,"h":1500,"c":"#739ba5"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-1.jpg":{"w":1000,"h":1500,"c":"#7f8d97"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-10.jpg":{"w":1000,"h":1500,"c":"#8a939d"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-11.jpg":{"w":1000,"h":1500,"c":"#6a8f97"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-12.jpg":{"w":1000,"h":1500,"c":"#8d9da5"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-13.jpg":{"w":1000,"h":1500,"c":"#9bb1b8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-14.jpg":{"w":1000,"h":1500,"c":"#7f93a2"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-15.jpg":{"w":1000,"h":1500,"c":"#87a0a6"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-16.jpg":{"w":1000,"h":1500,"c":"#817a88"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-17.jpg":{"w":1000,"h":1500,"c":"#a5aab6"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.jpg":{"w":1000,"h":1499,"c":"#242429"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.jpg":{"w":1000,"h":1499,"c":"#575250"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.jpg":{"w":1000,"h":1499,"c":"#433531"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.jpg":{"w":1000,"h":1499,"c":"#715e5c"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.jpg":{"w":1000,"h":1499,"c":"#4f4847"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.jpg":{"w":1000,"h":1499,"c":"#66615f"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.jpg":{"w":1000,"h":1499,"c":"#3e3936"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.jpg":{"w":1000,"h":1499,"c":"#756d68"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.jpg":{"w":1000,"h":1499,"c":"#423630"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.jpg":{"w":1000,"h":1499,"c":"#1d1d23"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-01.jpg":{"w":1000,"h":1500,"c":"#9e9794"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-02.jpg":{"w":1000,"h":1500,"c":"#a5a29d"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-03.jpg":{"w":1000,"h":1500,"c":"#b6ab9f"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-05.jpg":{"w":1000,"h":1500,"c":"#b59993"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-06.jpg":{"w":1000,"h":1500,"c":"#b3ada3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-07.jpg":{"w":1000,"h":1500,"c":"#b7afa3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-08.jpg":{"w":1000,"h":1500,"c":"#a5958e"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-09.jpg":{"w":1000,"h":1500,"c":"#a9a9a3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-10.jpg":{"w":1000,"h":1500,"c":"#afa6aa"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-11.jpg":{"w":1000,"h":1500,"c":"#b4aaa1"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-12.jpg":{"w":1000,"h":1500,"c":"#98948d"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-01.jpg":{"w":1000,"h":1500,"c":"#78766b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-02.jpg":{"w":1000,"h":1500,"c":"#6c6b5f"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-03.jpg":{"w":1000,"h":1500,"c":"#878577"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-04.jpg":{"w":1000,"h":1500,"c":"#7d796c"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-05.jpg":{"w":1000,"h":1500,"c":"#848173"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-06.jpg":{"w":1000,"h":1500,"c":"#94776b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-07.jpg":{"w":1000,"h":1500,"c":"#a28b7b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-08.jpg":{"w":1000,"h":1500,"c":"#877363"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-09.jpg":{"w":1000,"h":1500,"c":"#949389"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-10.jpg":{"w":1000,"h":1500,"c":"#8b877d"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-11.jpg":{"w":1000,"h":1500,"c":"#6d6c62"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-12.jpg":{"w":1000,"h":1500,"c":"#6b6a5f"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-13.jpg":{"w":1000,"h":1500,"c":"#666d67"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-14.jpg":{"w":1000,"h":1500,"c":"#72796b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-15.jpg":{"w":1000,"h":1500,"c":"#6a7368"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-01.jpg":{"w":1000,"h":1499,"c":"#302022"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-02.jpg":{"w":1000,"h":1499,"c":"#2f2e2c"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-03.jpg":{"w":1000,"h":1499,"c":"#463c38"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-04.jpg":{"w":1000,"h":1499,"c":"#2f2b2a"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-05.jpg":{"w":1000,"h":1499,"c":"#262a2e"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-06.jpg":{"w":1000,"h":1499,"c":"#2e2e2d"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-07.jpg":{"w":1000,"h":1499,"c":"#2b2a2a"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-08.jpg":{"w":1000,"h":1499,"c":"#20201f"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-09.jpg":{"w":1000,"h":1499,"c":"#393737"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-10.jpg":{"w":1000,"h":1499,"c":"#423d34"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-11.jpg":{"w":1000,"h":1499,"c":"#421f21"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-01.jpg":{"w":1000,"h":1499,"c":"#aca8a6"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-02.jpg":{"w":1000,"h":1499,"c":"#969291"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-03.jpg":{"w":1000,"h":1499,"c":"#b3b0b2"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-04.jpg":{"w":1000,"h":1499,"c":"#afaaac"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-05.jpg":{"w":1000,"h":1499,"c":"#999391"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-06.jpg":{"w":1000,"h":1499,"c":"#aea9a7"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-07.jpg":{"w":1000,"h":1499,"c":"#8e8987"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-08.jpg":{"w":1000,"h":1499,"c":"#a19c9b"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-09.jpg":{"w":1000,"h":1499,"c":"#b3a9a3"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.jpg":{"w":1000,"h":1499,"c":"#433934"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.jpg":{"w":1000,"h":1500,"c":"#b9afa3"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-12.jpg":{"w":1000,"h":1499,"c":"#252824"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-10.jpg":{"w":1000,"h":1499,"c":"#988686"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-11.jpg":{"w":1000,"h":1499,"c":"#a6a2a3"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-12.jpg":{"w":1000,"h":1499,"c":"#c0a6ab"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-13.jpg":{"w":1000,"h":1499,"c":"#bab4b1"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-01.webp":{"w":683,"h":1024,"c":"#372c26"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-02.webp":{"w":683,"h":1024,"c":"#54473f"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-03.webp":{"w":683,"h":1024,"c":"#55473e"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-04.webp":{"w":683,"h":1024,"c":"#4c3a32"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-05.webp":{"w":683,"h":1024,"c":"#503d33"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-06.webp":{"w":683,"h":1024,"c":"#4a3c35"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-07.webp":{"w":683,"h":1024,"c":"#392a21"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-08.webp":{"w":683,"h":1024,"c":"#443a35"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-09.webp":{"w":683,"h":1024,"c":"#201a16"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-10.webp":{"w":683,"h":1024,"c":"#6d5e59"},
+"THE-LEXICON-ASSETS/browne-aw12/browne-aw12-11.webp":{"w":683,"h":1024,"c":"#52463f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-01.webp":{"w":1000,"h":1499,"c":"#aca1a3"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-02.webp":{"w":1000,"h":1499,"c":"#b6b2af"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-03.webp":{"w":1000,"h":1499,"c":"#a5978c"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-04.webp":{"w":1000,"h":1499,"c":"#a7a5a0"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-06.webp":{"w":1000,"h":1499,"c":"#b3b3a8"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-07.webp":{"w":1000,"h":1499,"c":"#a7a3aa"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-08.webp":{"w":1000,"h":1499,"c":"#a1a49f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-09.webp":{"w":1000,"h":1499,"c":"#aeaea9"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-10.webp":{"w":1000,"h":1499,"c":"#91908f"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-11.webp":{"w":1000,"h":1499,"c":"#979a97"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-12.webp":{"w":1000,"h":1499,"c":"#999f9c"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-13.webp":{"w":1000,"h":1499,"c":"#92938b"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-14.webp":{"w":1000,"h":1499,"c":"#a9aaad"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-15.webp":{"w":1000,"h":1499,"c":"#b3a09b"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-16.webp":{"w":1000,"h":1499,"c":"#aea9a5"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-01.webp":{"w":1000,"h":1499,"c":"#b8b9b9"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-02.webp":{"w":1000,"h":1499,"c":"#c3c8c9"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-03.webp":{"w":1000,"h":1499,"c":"#757977"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-04.webp":{"w":1000,"h":1499,"c":"#969c9b"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-05.webp":{"w":1000,"h":1499,"c":"#b6bec0"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-06.webp":{"w":1000,"h":1499,"c":"#819eb1"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-07.webp":{"w":1000,"h":1499,"c":"#8cadc2"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-08.webp":{"w":1000,"h":1499,"c":"#76818b"},
+"THE-LEXICON-ASSETS/green-ss15/green-ss15-09.webp":{"w":1000,"h":1499,"c":"#7b827f"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-01.webp":{"w":1000,"h":1500,"c":"#93a1a8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-02.webp":{"w":1000,"h":1500,"c":"#94a7b2"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-03.webp":{"w":1000,"h":1500,"c":"#84959f"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-04.webp":{"w":1000,"h":1500,"c":"#92a2a8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-05.webp":{"w":1000,"h":1500,"c":"#8a939a"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-06.webp":{"w":1000,"h":1500,"c":"#7793a1"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-07.webp":{"w":1000,"h":1500,"c":"#768d96"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-08.webp":{"w":1000,"h":1500,"c":"#66888d"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-09.webp":{"w":1000,"h":1500,"c":"#739ba5"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-1.webp":{"w":1000,"h":1500,"c":"#7f8d97"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-10.webp":{"w":1000,"h":1500,"c":"#8a939d"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-11.webp":{"w":1000,"h":1500,"c":"#6a8f97"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-12.webp":{"w":1000,"h":1500,"c":"#8d9da5"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-13.webp":{"w":1000,"h":1500,"c":"#9bb1b8"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-14.webp":{"w":1000,"h":1500,"c":"#7f93a2"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-15.webp":{"w":1000,"h":1500,"c":"#87a0a6"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-16.webp":{"w":1000,"h":1500,"c":"#817a88"},
+"THE-LEXICON-ASSETS/gucci-aw18/gucci-aw18-17.webp":{"w":1000,"h":1500,"c":"#a5aab6"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-01.webp":{"w":1000,"h":1499,"c":"#242429"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-02.webp":{"w":1000,"h":1499,"c":"#575250"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-04.webp":{"w":1000,"h":1499,"c":"#715e5c"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-07.webp":{"w":1000,"h":1499,"c":"#3e3936"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-09.webp":{"w":1000,"h":1499,"c":"#423630"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-01.webp":{"w":1000,"h":1500,"c":"#9e9794"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-02.webp":{"w":1000,"h":1500,"c":"#a5a29d"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-03.webp":{"w":1000,"h":1500,"c":"#b6ab9f"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.webp":{"w":1000,"h":1500,"c":"#b9afa3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-05.webp":{"w":1000,"h":1500,"c":"#b59993"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-06.webp":{"w":1000,"h":1500,"c":"#b3ada3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-07.webp":{"w":1000,"h":1500,"c":"#b7afa3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-08.webp":{"w":1000,"h":1500,"c":"#a5958e"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-09.webp":{"w":1000,"h":1500,"c":"#a9a9a3"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-10.webp":{"w":1000,"h":1500,"c":"#afa6aa"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-11.webp":{"w":1000,"h":1500,"c":"#b4aaa1"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-12.webp":{"w":1000,"h":1500,"c":"#98948d"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-01.webp":{"w":1000,"h":1500,"c":"#78766b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-02.webp":{"w":1000,"h":1500,"c":"#6c6b5f"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-03.webp":{"w":1000,"h":1500,"c":"#878577"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-04.webp":{"w":1000,"h":1500,"c":"#7d796c"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-05.webp":{"w":1000,"h":1500,"c":"#848173"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-06.webp":{"w":1000,"h":1500,"c":"#94776b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-07.webp":{"w":1000,"h":1500,"c":"#a28b7b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-08.webp":{"w":1000,"h":1500,"c":"#877363"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-09.webp":{"w":1000,"h":1500,"c":"#949389"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-10.webp":{"w":1000,"h":1500,"c":"#8b877d"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-11.webp":{"w":1000,"h":1500,"c":"#6d6c62"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-12.webp":{"w":1000,"h":1500,"c":"#6b6a5f"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-13.webp":{"w":1000,"h":1500,"c":"#666d67"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-14.webp":{"w":1000,"h":1500,"c":"#72796b"},
+"THE-LEXICON-ASSETS/serre-ss20/serre-ss20-15.webp":{"w":1000,"h":1500,"c":"#6a7368"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-01.webp":{"w":1000,"h":1499,"c":"#302022"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-02.webp":{"w":1000,"h":1499,"c":"#2f2e2c"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-03.webp":{"w":1000,"h":1499,"c":"#463c38"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-04.webp":{"w":1000,"h":1499,"c":"#2f2b2a"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-05.webp":{"w":1000,"h":1499,"c":"#262a2e"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-06.webp":{"w":1000,"h":1499,"c":"#2e2e2d"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-07.webp":{"w":1000,"h":1499,"c":"#2b2a2a"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-08.webp":{"w":1000,"h":1499,"c":"#20201f"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-09.webp":{"w":1000,"h":1499,"c":"#393737"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-10.webp":{"w":1000,"h":1499,"c":"#423d34"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-11.webp":{"w":1000,"h":1499,"c":"#421f21"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-12.webp":{"w":1000,"h":1499,"c":"#252824"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-01.webp":{"w":1000,"h":1499,"c":"#aca8a6"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-02.webp":{"w":1000,"h":1499,"c":"#969291"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-03.webp":{"w":1000,"h":1499,"c":"#b3b0b2"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-04.webp":{"w":1000,"h":1499,"c":"#afaaac"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-05.webp":{"w":1000,"h":1499,"c":"#999391"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-06.webp":{"w":1000,"h":1499,"c":"#aea9a7"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-07.webp":{"w":1000,"h":1499,"c":"#8e8987"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-08.webp":{"w":1000,"h":1499,"c":"#a19c9b"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-09.webp":{"w":1000,"h":1499,"c":"#b3a9a3"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-10.webp":{"w":1000,"h":1499,"c":"#988686"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-11.webp":{"w":1000,"h":1499,"c":"#a6a2a3"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-12.webp":{"w":1000,"h":1499,"c":"#c0a6ab"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-13.webp":{"w":1000,"h":1499,"c":"#bab4b1"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-01.jpg":{"w":1000,"h":1499,"c":"#8b8788"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-02.jpg":{"w":1000,"h":1499,"c":"#8f8e92"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-03.jpg":{"w":1000,"h":1499,"c":"#9b9b9d"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-04.jpg":{"w":1000,"h":1499,"c":"#979695"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-05.jpg":{"w":1000,"h":1499,"c":"#8a8a8b"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-06.jpg":{"w":1000,"h":1499,"c":"#7e7a74"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-07.jpg":{"w":1000,"h":1499,"c":"#8a898a"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-08.jpg":{"w":1000,"h":1499,"c":"#8c8c8c"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-09.jpg":{"w":1000,"h":1499,"c":"#888584"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-10.jpg":{"w":1000,"h":1499,"c":"#8a8a8a"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.01.jpg":{"w":1000,"h":1500,"c":"#4c382b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.02.jpg":{"w":1000,"h":1500,"c":"#51423b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.03.jpg":{"w":1000,"h":1500,"c":"#312724"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.04.jpg":{"w":1000,"h":1500,"c":"#74553f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.05.jpg":{"w":1000,"h":1500,"c":"#4a3125"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.06.jpg":{"w":1000,"h":1500,"c":"#41332d"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.07.jpg":{"w":1000,"h":1500,"c":"#5b4c45"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.08.jpg":{"w":1000,"h":1500,"c":"#47372f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.09.jpg":{"w":1000,"h":1500,"c":"#4b3d37"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.10.jpg":{"w":1000,"h":1500,"c":"#523c2e"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-01.jpg":{"w":1000,"h":1500,"c":"#a9a2a5"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-02.jpg":{"w":1000,"h":1500,"c":"#836e6a"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-03.jpg":{"w":1000,"h":1500,"c":"#cfc9c8"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-04.jpg":{"w":1000,"h":1500,"c":"#b3b7b9"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-05.jpg":{"w":1000,"h":1500,"c":"#c3bfbb"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-06.jpg":{"w":1000,"h":1500,"c":"#8f97a0"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-07.jpg":{"w":1000,"h":1500,"c":"#b7bcc1"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-08.jpg":{"w":1000,"h":1500,"c":"#868784"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-09.jpg":{"w":1000,"h":1500,"c":"#a69b92"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-10.jpg":{"w":1000,"h":1500,"c":"#96a0a8"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-01.jpg":{"w":1000,"h":1500,"c":"#9fa09f"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-02.jpg":{"w":1000,"h":1500,"c":"#9e9ea0"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-03.jpg":{"w":1000,"h":1500,"c":"#a7928b"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-04.jpg":{"w":1000,"h":1500,"c":"#84888a"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-05.jpg":{"w":1000,"h":1500,"c":"#919496"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-06.jpg":{"w":1000,"h":1500,"c":"#8e9192"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-07.jpg":{"w":1000,"h":1500,"c":"#a4a39c"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-08.jpg":{"w":1000,"h":1500,"c":"#919394"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-09.jpg":{"w":1000,"h":1500,"c":"#929194"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-10.jpg":{"w":1000,"h":1500,"c":"#929799"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-11.jpg":{"w":1000,"h":1500,"c":"#919a9d"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-12.jpg":{"w":1000,"h":1500,"c":"#9c9d9d"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-13.jpg":{"w":1000,"h":1500,"c":"#a5a8a8"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-14.jpg":{"w":1000,"h":1500,"c":"#8d8f91"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-01.jpg":{"w":683,"h":1024,"c":"#b7aa9e"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-02.jpg":{"w":683,"h":1024,"c":"#bcad9d"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-03.jpg":{"w":683,"h":1024,"c":"#ad9d8d"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-04.jpg":{"w":683,"h":1024,"c":"#c1b0a0"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-05.jpg":{"w":683,"h":1024,"c":"#afa39a"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-06.jpg":{"w":683,"h":1024,"c":"#b3a393"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-07.jpg":{"w":683,"h":1024,"c":"#bba997"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-08.jpg":{"w":683,"h":1024,"c":"#ada199"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-09.jpg":{"w":683,"h":1024,"c":"#b7a99e"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-10.jpg":{"w":683,"h":1024,"c":"#b6a89d"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-01.jpg":{"w":1000,"h":1500,"c":"#bdbed7"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-02.jpg":{"w":1000,"h":1500,"c":"#a9b0d8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-03.jpg":{"w":1000,"h":1500,"c":"#a1b7e5"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-04.jpg":{"w":1000,"h":1500,"c":"#9aaddc"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-05.jpg":{"w":1000,"h":1500,"c":"#98aed8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-06.jpg":{"w":1000,"h":1500,"c":"#b6b9da"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-07.jpg":{"w":1000,"h":1500,"c":"#bfbed8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-08.jpg":{"w":1000,"h":1500,"c":"#9fb7e5"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-09.jpg":{"w":1000,"h":1500,"c":"#8b9bd3"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-10.jpg":{"w":1000,"h":1500,"c":"#adbde6"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-01.jpg":{"w":1000,"h":1500,"c":"#453834"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-02.jpg":{"w":1000,"h":1500,"c":"#4f3f3b"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-03.jpg":{"w":1000,"h":1500,"c":"#5c4a47"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-04.jpg":{"w":1000,"h":1500,"c":"#514141"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-05.jpg":{"w":1000,"h":1500,"c":"#6b5c58"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-06.jpg":{"w":1000,"h":1500,"c":"#574945"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-07.jpg":{"w":1000,"h":1500,"c":"#564641"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-08.jpg":{"w":1000,"h":1500,"c":"#71625e"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-09.jpg":{"w":1000,"h":1500,"c":"#564742"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-10.jpg":{"w":1000,"h":1500,"c":"#625550"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-01.jpg":{"w":1000,"h":1499,"c":"#433931"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-02.jpg":{"w":1000,"h":1499,"c":"#4a3c3a"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-03.jpg":{"w":1000,"h":1499,"c":"#443732"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-04.jpg":{"w":1000,"h":1499,"c":"#523f38"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-05.jpg":{"w":1000,"h":1499,"c":"#5f5042"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-06.jpg":{"w":1000,"h":1499,"c":"#493a35"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-07.jpg":{"w":1000,"h":1499,"c":"#4e312e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-08.jpg":{"w":1000,"h":1499,"c":"#493833"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-09.jpg":{"w":1000,"h":1499,"c":"#51322e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-10.jpg":{"w":1000,"h":1499,"c":"#553f38"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-11.jpg":{"w":1000,"h":1499,"c":"#51403e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-12.jpg":{"w":1000,"h":1499,"c":"#4c3b34"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-13.jpg":{"w":1000,"h":1499,"c":"#4f3f3c"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-14.jpg":{"w":1000,"h":1499,"c":"#4b3936"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.jpg":{"w":1000,"h":1499,"c":"#433934"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-01.jpg":{"w":1000,"h":1500,"c":"#8f8e93"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-02.jpg":{"w":1000,"h":1500,"c":"#707173"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-03.jpg":{"w":1000,"h":1500,"c":"#898486"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-04.jpg":{"w":1000,"h":1500,"c":"#8d8989"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-05.jpg":{"w":1000,"h":1500,"c":"#887775"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-06.jpg":{"w":1000,"h":1500,"c":"#857e7d"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-07.jpg":{"w":1000,"h":1500,"c":"#9f927e"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-08.jpg":{"w":1000,"h":1500,"c":"#897876"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-09.jpg":{"w":1000,"h":1500,"c":"#848285"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-10.jpg":{"w":1000,"h":1500,"c":"#87807f"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-11.jpg":{"w":1000,"h":1500,"c":"#989191"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-12.jpg":{"w":1000,"h":1500,"c":"#8f8b8a"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-13.jpg":{"w":1000,"h":1500,"c":"#716767"},
+"THE-LEXICON-ASSETS/loewe-ss23/loewe-ss23-04.jpg.webp":{"w":1000,"h":1500,"c":"#b8afa3"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-010.jpg":{"w":1000,"h":1494,"c":"#756c72"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-01.jpg":{"w":1000,"h":1500,"c":"#5c5a5b"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-02.jpg":{"w":1000,"h":1500,"c":"#62636c"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-03.jpg":{"w":1000,"h":1500,"c":"#605a58"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-04.jpg":{"w":1000,"h":1500,"c":"#6d6363"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-05.jpg":{"w":1000,"h":1500,"c":"#615e61"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-06.jpg":{"w":1000,"h":1500,"c":"#6d5d58"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-07.jpg":{"w":1000,"h":1500,"c":"#6d5e5a"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-08.jpg":{"w":1000,"h":1500,"c":"#5e5b5f"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-09.jpg":{"w":1000,"h":1500,"c":"#696367"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-10.jpg":{"w":1000,"h":1500,"c":"#51515b"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-11.jpg":{"w":1000,"h":1500,"c":"#5c6163"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-12.jpg":{"w":1000,"h":1500,"c":"#615d61"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.01.jpg":{"w":1000,"h":1498,"c":"#9b9b99"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.02.jpg":{"w":1000,"h":1498,"c":"#b5b7b9"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.03.jpg":{"w":1000,"h":1498,"c":"#a0a2a4"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.04.jpg":{"w":1000,"h":1498,"c":"#afb0ae"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.05.jpg":{"w":1000,"h":1498,"c":"#a5a6a7"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.06.jpg":{"w":1000,"h":1498,"c":"#919495"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.07.jpg":{"w":1000,"h":1498,"c":"#adafb0"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.08.jpg":{"w":1000,"h":1498,"c":"#a7a9aa"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.09.jpg":{"w":1000,"h":1498,"c":"#a7a69f"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-01.jpg":{"w":1000,"h":1499,"c":"#302a25"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-02.jpg":{"w":1000,"h":1499,"c":"#322b26"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-03.jpg":{"w":1000,"h":1499,"c":"#362f27"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-04.jpg":{"w":1000,"h":1499,"c":"#4f423a"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-05.jpg":{"w":1000,"h":1499,"c":"#3b342c"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-06.jpg":{"w":1000,"h":1499,"c":"#3c332b"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-07.jpg":{"w":1000,"h":1499,"c":"#413830"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-08.jpg":{"w":1000,"h":1499,"c":"#4d443d"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-09.jpg":{"w":1000,"h":1499,"c":"#3c332c"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-10.jpg":{"w":1000,"h":1499,"c":"#382f28"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-01.jpg":{"w":683,"h":1024,"c":"#817e7c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-02.jpg":{"w":683,"h":1024,"c":"#566358"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-03.jpg":{"w":683,"h":1024,"c":"#756f6c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-04.jpg":{"w":683,"h":1024,"c":"#887f7c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-05.jpg":{"w":683,"h":1024,"c":"#7b767e"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-06.jpg":{"w":683,"h":1024,"c":"#77726f"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-07.jpg":{"w":683,"h":1024,"c":"#6f6a69"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-08.jpg":{"w":683,"h":1024,"c":"#78695e"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-09.jpg":{"w":683,"h":1024,"c":"#6c716d"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-10.jpg":{"w":683,"h":1024,"c":"#868772"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-11.jpg":{"w":683,"h":1024,"c":"#625f5f"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-12.jpg":{"w":683,"h":1024,"c":"#8c6765"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-13.jpg":{"w":683,"h":1024,"c":"#6b6765"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-14.jpg":{"w":683,"h":1024,"c":"#755e71"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-15.jpg":{"w":683,"h":1024,"c":"#6c605e"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.01.jpg":{"w":991,"h":1500,"c":"#353a41"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.02.jpg":{"w":973,"h":1500,"c":"#3a3f44"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.03.jpg":{"w":1000,"h":1500,"c":"#404b67"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.04.jpg":{"w":1000,"h":1500,"c":"#4f5a6a"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.05.jpg":{"w":1000,"h":1500,"c":"#6377a3"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.07.jpg":{"w":1000,"h":1500,"c":"#313856"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.08.jpg":{"w":1000,"h":1500,"c":"#434e7b"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.09.jpg":{"w":1000,"h":1500,"c":"#2d3946"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.01.jpg":{"w":418,"h":625,"c":"#514f49"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.02.jpg":{"w":418,"h":625,"c":"#4a4947"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.03.jpg":{"w":418,"h":625,"c":"#626261"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.04.jpg":{"w":418,"h":625,"c":"#5e372e"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.05.jpg":{"w":418,"h":625,"c":"#7f3e32"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.06.jpg":{"w":418,"h":625,"c":"#5a5c5c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.07.jpg":{"w":418,"h":625,"c":"#55585c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.08.jpg":{"w":418,"h":625,"c":"#635e5a"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.09.jpg":{"w":418,"h":625,"c":"#50504b"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.10.jpg":{"w":418,"h":625,"c":"#5d5c59"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-01.jpg":{"w":1000,"h":1500,"c":"#ce2d92"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-02.jpg":{"w":1000,"h":1500,"c":"#d2248f"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-03.jpg":{"w":1000,"h":1500,"c":"#cc208e"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-04.jpg":{"w":1000,"h":1500,"c":"#c33284"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-05.jpg":{"w":1000,"h":1500,"c":"#dd3fac"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-06.jpg":{"w":1000,"h":1500,"c":"#c8318b"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-07.jpg":{"w":1000,"h":1500,"c":"#d63399"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-08.jpg":{"w":1000,"h":1500,"c":"#b54787"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-09.jpg":{"w":1000,"h":1500,"c":"#a8467f"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-10.jpg":{"w":1000,"h":1500,"c":"#822f61"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-11.jpg":{"w":1000,"h":1500,"c":"#93336d"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-12.jpg":{"w":1000,"h":1500,"c":"#b54084"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-13.jpg":{"w":1000,"h":1500,"c":"#c73386"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-14.jpg":{"w":1000,"h":1500,"c":"#cc3a8e"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-15.jpg":{"w":1000,"h":1500,"c":"#d0238e"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.01.jpg":{"w":1000,"h":1500,"c":"#ada3a3"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.02.jpg":{"w":1000,"h":1500,"c":"#908481"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.03.jpg":{"w":1000,"h":1500,"c":"#beb5b6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.04.jpg":{"w":1000,"h":1500,"c":"#b9afb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.05.jpg":{"w":1000,"h":1500,"c":"#b1a6a6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.06.jpg":{"w":1000,"h":1500,"c":"#9b9698"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.07.jpg":{"w":1000,"h":1500,"c":"#b1a7aa"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.08.jpg":{"w":1000,"h":1500,"c":"#aaa5a8"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.09.jpg":{"w":1000,"h":1500,"c":"#a7a1a4"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.10.jpg":{"w":1000,"h":1500,"c":"#b3adb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.11.jpg":{"w":1000,"h":1500,"c":"#bbb0b0"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-01.jpg":{"w":1000,"h":1499,"c":"#5d5748"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-02.jpg":{"w":1000,"h":1499,"c":"#464135"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-03.jpg":{"w":1000,"h":1499,"c":"#535342"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-04.jpg":{"w":1000,"h":1499,"c":"#4a4a36"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-05.jpg":{"w":1000,"h":1499,"c":"#393a2d"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-06.jpg":{"w":1000,"h":1499,"c":"#4d513f"},
+"THE-LEXICON-ASSETS/vetements-aw15/vetements-aw15-012jpg.webp":{"w":1000,"h":1499,"c":"#252824"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.jpg":{"w":564,"h":850,"c":"#b5b0ab"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.jpg":{"w":564,"h":850,"c":"#b6b4aa"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.jpg":{"w":564,"h":850,"c":"#8d8884"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.jpg":{"w":564,"h":850,"c":"#c6c1bd"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.jpg":{"w":564,"h":850,"c":"#b1ada9"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.jpg":{"w":564,"h":850,"c":"#b5b1ae"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.jpg":{"w":564,"h":850,"c":"#bcb4b2"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.jpg":{"w":564,"h":850,"c":"#aba5a4"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.jpg":{"w":564,"h":850,"c":"#beb59d"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.jpg":{"w":564,"h":850,"c":"#d2bfaf"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.jpg":{"w":564,"h":850,"c":"#b7b0a7"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.jpg":{"w":564,"h":850,"c":"#bab0ab"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.jpg":{"w":567,"h":850,"c":"#afa9aa"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.jpg":{"w":564,"h":850,"c":"#b0a19c"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.jpg":{"w":564,"h":850,"c":"#96949f"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-010.jpg":{"w":1000,"h":1499,"c":"#988686"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-011.jpg":{"w":1000,"h":1499,"c":"#a6a2a3"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-012.jpg":{"w":1000,"h":1499,"c":"#c0a6ab"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-013.jpg":{"w":1000,"h":1499,"c":"#bab4b1"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.01.jpg":{"w":1000,"h":1500,"c":"#7e7e7e"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.02.jpg":{"w":1000,"h":1500,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.03.jpg":{"w":1000,"h":1489,"c":"#676767"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.06.jpg":{"w":1000,"h":1500,"c":"#686868"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-01.webp":{"w":1000,"h":1499,"c":"#8b8788"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-02.webp":{"w":1000,"h":1499,"c":"#8f8e92"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-03.webp":{"w":1000,"h":1499,"c":"#9b9b9d"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-04.webp":{"w":1000,"h":1499,"c":"#979695"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-05.webp":{"w":1000,"h":1499,"c":"#8a8a8b"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-06.webp":{"w":1000,"h":1499,"c":"#7e7a74"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-07.webp":{"w":1000,"h":1499,"c":"#8a898a"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-08.webp":{"w":1000,"h":1499,"c":"#8c8c8c"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-09.webp":{"w":1000,"h":1499,"c":"#888584"},
+"THE-LEXICON-ASSETS/ackermann-aw14/ackermann-aw14-10.webp":{"w":1000,"h":1499,"c":"#8a8a8a"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.01.webp":{"w":1000,"h":1500,"c":"#4c382b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.02.webp":{"w":1000,"h":1500,"c":"#51423b"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.03.webp":{"w":1000,"h":1500,"c":"#312724"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.04.webp":{"w":1000,"h":1500,"c":"#74553f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.05.webp":{"w":1000,"h":1500,"c":"#4a3125"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.06.webp":{"w":1000,"h":1500,"c":"#41332d"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.07.webp":{"w":1000,"h":1500,"c":"#5b4c45"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.08.webp":{"w":1000,"h":1500,"c":"#47372f"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.09.webp":{"w":1000,"h":1500,"c":"#4b3d37"},
+"THE-LEXICON-ASSETS/adrover-aw00/adrover-aw00.10.webp":{"w":1000,"h":1500,"c":"#523c2e"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-01.webp":{"w":1000,"h":1500,"c":"#a9a2a5"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-02.webp":{"w":1000,"h":1500,"c":"#836e6a"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-03.webp":{"w":1000,"h":1500,"c":"#cfc9c8"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-04.webp":{"w":1000,"h":1500,"c":"#b3b7b9"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-05.webp":{"w":1000,"h":1500,"c":"#c3bfbb"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-06.webp":{"w":1000,"h":1500,"c":"#8f97a0"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-07.webp":{"w":1000,"h":1500,"c":"#b7bcc1"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-08.webp":{"w":1000,"h":1500,"c":"#868784"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-09.webp":{"w":1000,"h":1500,"c":"#a69b92"},
+"THE-LEXICON-ASSETS/anderson-aw22/anderson-aw22-10.webp":{"w":1000,"h":1500,"c":"#96a0a8"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-01.webp":{"w":1000,"h":1500,"c":"#9fa09f"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-02.webp":{"w":1000,"h":1500,"c":"#9e9ea0"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-03.webp":{"w":1000,"h":1500,"c":"#a7928b"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-04.webp":{"w":1000,"h":1500,"c":"#84888a"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-05.webp":{"w":1000,"h":1500,"c":"#919496"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-06.webp":{"w":1000,"h":1500,"c":"#8e9192"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-07.webp":{"w":1000,"h":1500,"c":"#a4a39c"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-08.webp":{"w":1000,"h":1500,"c":"#919394"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-09.webp":{"w":1000,"h":1500,"c":"#929194"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-10.webp":{"w":1000,"h":1500,"c":"#929799"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-11.webp":{"w":1000,"h":1500,"c":"#919a9d"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-12.webp":{"w":1000,"h":1500,"c":"#9c9d9d"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-13.webp":{"w":1000,"h":1500,"c":"#a5a8a8"},
+"THE-LEXICON-ASSETS/bottega-veneta-aw19/bottega-veneta-aw19-14.webp":{"w":1000,"h":1500,"c":"#8d8f91"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-01.webp":{"w":683,"h":1024,"c":"#b7aa9e"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-02.webp":{"w":683,"h":1024,"c":"#bcad9d"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-03.webp":{"w":683,"h":1024,"c":"#ad9d8d"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-04.webp":{"w":683,"h":1024,"c":"#c1b0a0"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-05.webp":{"w":683,"h":1024,"c":"#afa39a"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-06.webp":{"w":683,"h":1024,"c":"#b3a393"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-07.webp":{"w":683,"h":1024,"c":"#bba997"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-08.webp":{"w":683,"h":1024,"c":"#ada199"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-09.webp":{"w":683,"h":1024,"c":"#b7a99e"},
+"THE-LEXICON-ASSETS/celine-ss10/celine-ss10-10.webp":{"w":683,"h":1024,"c":"#b6a89d"},
+"THE-LEXICON-ASSETS/chanel-aw14/chanel-aw14-05.webp":{"w":1000,"h":1499,"c":"#9da4a3"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-01.webp":{"w":1000,"h":1500,"c":"#bdbed7"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-02.webp":{"w":1000,"h":1500,"c":"#a9b0d8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-03.webp":{"w":1000,"h":1500,"c":"#a1b7e5"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-04.webp":{"w":1000,"h":1500,"c":"#9aaddc"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-05.webp":{"w":1000,"h":1500,"c":"#98aed8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-06.webp":{"w":1000,"h":1500,"c":"#b6b9da"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-07.webp":{"w":1000,"h":1500,"c":"#bfbed8"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-08.webp":{"w":1000,"h":1500,"c":"#9fb7e5"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-09.webp":{"w":1000,"h":1500,"c":"#8b9bd3"},
+"THE-LEXICON-ASSETS/chromat-ss20/chromat-ss20-10.webp":{"w":1000,"h":1500,"c":"#adbde6"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-01.webp":{"w":1000,"h":1500,"c":"#453834"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-02.webp":{"w":1000,"h":1500,"c":"#4f3f3b"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-03.webp":{"w":1000,"h":1500,"c":"#5c4a47"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-04.webp":{"w":1000,"h":1500,"c":"#514141"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-05.webp":{"w":1000,"h":1500,"c":"#6b5c58"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-06.webp":{"w":1000,"h":1500,"c":"#574945"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-07.webp":{"w":1000,"h":1500,"c":"#564641"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-08.webp":{"w":1000,"h":1500,"c":"#71625e"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-09.webp":{"w":1000,"h":1500,"c":"#564742"},
+"THE-LEXICON-ASSETS/coperni-ss23/coperni-ss23-10.webp":{"w":1000,"h":1500,"c":"#625550"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-01.webp":{"w":1000,"h":1499,"c":"#433931"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-02.webp":{"w":1000,"h":1499,"c":"#4a3c3a"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-03.webp":{"w":1000,"h":1499,"c":"#443732"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-04.webp":{"w":1000,"h":1499,"c":"#523f38"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-05.webp":{"w":1000,"h":1499,"c":"#5f5042"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-06.webp":{"w":1000,"h":1499,"c":"#493a35"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-07.webp":{"w":1000,"h":1499,"c":"#4e312e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-08.webp":{"w":1000,"h":1499,"c":"#493833"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-09.webp":{"w":1000,"h":1499,"c":"#51322e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-10.webp":{"w":1000,"h":1499,"c":"#553f38"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-11.webp":{"w":1000,"h":1499,"c":"#51403e"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-12.webp":{"w":1000,"h":1499,"c":"#4c3b34"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-13.webp":{"w":1000,"h":1499,"c":"#4f3f3c"},
+"THE-LEXICON-ASSETS/givenchy-aw15/givenchy-aw15-14.webp":{"w":1000,"h":1499,"c":"#4b3936"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-03.webp":{"w":1000,"h":1499,"c":"#433531"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-05.webp":{"w":1000,"h":1499,"c":"#4f4847"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-06.webp":{"w":1000,"h":1499,"c":"#66615f"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-08.webp":{"w":1000,"h":1499,"c":"#756d68"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-1.webp":{"w":1000,"h":1499,"c":"#433934"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-10.webp":{"w":1000,"h":1499,"c":"#1d1d23"},
+"THE-LEXICON-ASSETS/hood-by-air-aw14/hood-by-air-aw14-11.webp":{"w":1000,"h":1499,"c":"#433934"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-01.webp":{"w":1000,"h":1500,"c":"#8f8e93"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-02.webp":{"w":1000,"h":1500,"c":"#707173"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-03.webp":{"w":1000,"h":1500,"c":"#898486"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-04.webp":{"w":1000,"h":1500,"c":"#8d8989"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-05.webp":{"w":1000,"h":1500,"c":"#887775"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-06.webp":{"w":1000,"h":1500,"c":"#857e7d"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-07.webp":{"w":1000,"h":1500,"c":"#9f927e"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-08.webp":{"w":1000,"h":1500,"c":"#897876"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-09.webp":{"w":1000,"h":1500,"c":"#848285"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-10.webp":{"w":1000,"h":1500,"c":"#87807f"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-11.webp":{"w":1000,"h":1500,"c":"#989191"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-12.webp":{"w":1000,"h":1500,"c":"#8f8b8a"},
+"THE-LEXICON-ASSETS/klein-aw17/klein-aw17-13.webp":{"w":1000,"h":1500,"c":"#716767"},
+"THE-LEXICON-ASSETS/margiela-aw00/margiela-aw00-010.webp":{"w":1000,"h":1494,"c":"#756c72"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-01.webp":{"w":1000,"h":1500,"c":"#5c5a5b"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-02.webp":{"w":1000,"h":1500,"c":"#62636c"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-03.webp":{"w":1000,"h":1500,"c":"#605a58"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-04.webp":{"w":1000,"h":1500,"c":"#6d6363"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-05.webp":{"w":1000,"h":1500,"c":"#615e61"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-06.webp":{"w":1000,"h":1500,"c":"#6d5d58"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-07.webp":{"w":1000,"h":1500,"c":"#6d5e5a"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-08.webp":{"w":1000,"h":1500,"c":"#5e5b5f"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-09.webp":{"w":1000,"h":1500,"c":"#696367"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-10.webp":{"w":1000,"h":1500,"c":"#51515b"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-11.webp":{"w":1000,"h":1500,"c":"#5c6163"},
+"THE-LEXICON-ASSETS/miu-miu-ss22/miu-miu-ss22-12.webp":{"w":1000,"h":1500,"c":"#615d61"},
+"THE-LEXICON-ASSETS/mugler-aw95/mugler-aw95-12.webp":{"w":984,"h":1500,"c":"#7a638e"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.01.webp":{"w":1000,"h":1498,"c":"#9b9b99"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.02.webp":{"w":1000,"h":1498,"c":"#b5b7b9"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.03.webp":{"w":1000,"h":1498,"c":"#a0a2a4"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.04.webp":{"w":1000,"h":1498,"c":"#afb0ae"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.05.webp":{"w":1000,"h":1498,"c":"#a5a6a7"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.06.webp":{"w":1000,"h":1498,"c":"#919495"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.07.webp":{"w":1000,"h":1498,"c":"#adafb0"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.08.webp":{"w":1000,"h":1498,"c":"#a7a9aa"},
+"THE-LEXICON-ASSETS/pugh-aw06/pugh-aw06.09.webp":{"w":1000,"h":1498,"c":"#a7a69f"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-01.webp":{"w":1000,"h":1499,"c":"#302a25"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-02.webp":{"w":1000,"h":1499,"c":"#322b26"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-03.webp":{"w":1000,"h":1499,"c":"#362f27"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-04.webp":{"w":1000,"h":1499,"c":"#4f423a"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-05.webp":{"w":1000,"h":1499,"c":"#3b342c"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-06.webp":{"w":1000,"h":1499,"c":"#3c332b"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-07.webp":{"w":1000,"h":1499,"c":"#413830"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-08.webp":{"w":1000,"h":1499,"c":"#4d443d"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-09.webp":{"w":1000,"h":1499,"c":"#3c332c"},
+"THE-LEXICON-ASSETS/saint-laurent-aw13/saint-laurent-aw13-10.webp":{"w":1000,"h":1499,"c":"#382f28"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-01.webp":{"w":683,"h":1024,"c":"#817e7c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-02.webp":{"w":683,"h":1024,"c":"#566358"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-03.webp":{"w":683,"h":1024,"c":"#756f6c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-04.webp":{"w":683,"h":1024,"c":"#887f7c"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-05.webp":{"w":683,"h":1024,"c":"#7b767e"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-06.webp":{"w":683,"h":1024,"c":"#77726f"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-07.webp":{"w":683,"h":1024,"c":"#6f6a69"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-08.webp":{"w":683,"h":1024,"c":"#78695e"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-09.webp":{"w":683,"h":1024,"c":"#6c716d"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-10.webp":{"w":683,"h":1024,"c":"#868772"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-11.webp":{"w":683,"h":1024,"c":"#625f5f"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-12.webp":{"w":683,"h":1024,"c":"#8c6765"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-13.webp":{"w":683,"h":1024,"c":"#6b6765"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-14.webp":{"w":683,"h":1024,"c":"#755e71"},
+"THE-LEXICON-ASSETS/sander-ss11/sander-ss11-15.webp":{"w":683,"h":1024,"c":"#6c605e"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.01.webp":{"w":991,"h":1500,"c":"#353a41"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.02.webp":{"w":973,"h":1500,"c":"#3a3f44"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.03.webp":{"w":1000,"h":1500,"c":"#404b67"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.04.webp":{"w":1000,"h":1500,"c":"#4f5a6a"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.05.webp":{"w":1000,"h":1500,"c":"#6377a3"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.07.webp":{"w":1000,"h":1500,"c":"#313856"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.08.webp":{"w":1000,"h":1500,"c":"#434e7b"},
+"THE-LEXICON-ASSETS/simons-aw01/simons-aw01.09.webp":{"w":1000,"h":1500,"c":"#2d3946"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.01.webp":{"w":418,"h":625,"c":"#514f49"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.02.webp":{"w":418,"h":625,"c":"#4a4947"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.03.webp":{"w":418,"h":625,"c":"#626261"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.04.webp":{"w":418,"h":625,"c":"#5e372e"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.05.webp":{"w":418,"h":625,"c":"#7f3e32"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.06.webp":{"w":418,"h":625,"c":"#5a5c5c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.07.webp":{"w":418,"h":625,"c":"#55585c"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.08.webp":{"w":418,"h":625,"c":"#635e5a"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.09.webp":{"w":418,"h":625,"c":"#50504b"},
+"THE-LEXICON-ASSETS/undercover-ss03/undercover-ss03.10.webp":{"w":418,"h":625,"c":"#5d5c59"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-01.webp":{"w":1000,"h":1500,"c":"#ce2d92"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-02.webp":{"w":1000,"h":1500,"c":"#d2248f"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-03.webp":{"w":1000,"h":1500,"c":"#cc208e"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-04.webp":{"w":1000,"h":1500,"c":"#c33284"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-05.webp":{"w":1000,"h":1500,"c":"#dd3fac"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-06.webp":{"w":1000,"h":1500,"c":"#c8318b"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-07.webp":{"w":1000,"h":1500,"c":"#d63399"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-08.webp":{"w":1000,"h":1500,"c":"#b54787"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-09.webp":{"w":1000,"h":1500,"c":"#a8467f"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-10.webp":{"w":1000,"h":1500,"c":"#822f61"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-11.webp":{"w":1000,"h":1500,"c":"#93336d"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-12.webp":{"w":1000,"h":1500,"c":"#b54084"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-13.webp":{"w":1000,"h":1500,"c":"#c73386"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-14.webp":{"w":1000,"h":1500,"c":"#cc3a8e"},
+"THE-LEXICON-ASSETS/valentino-aw22/valentino-aw22-15.webp":{"w":1000,"h":1500,"c":"#d0238e"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11-02.webp":{"w":1000,"h":1500,"c":"#908481"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.01.webp":{"w":1000,"h":1500,"c":"#ada3a3"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.02.webp":{"w":1000,"h":1500,"c":"#908481"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.03.webp":{"w":1000,"h":1500,"c":"#beb5b6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.04.webp":{"w":1000,"h":1500,"c":"#b9afb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.05.webp":{"w":1000,"h":1500,"c":"#b1a6a6"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.06.webp":{"w":1000,"h":1500,"c":"#9b9698"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.07.webp":{"w":1000,"h":1500,"c":"#b1a7aa"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.08.webp":{"w":1000,"h":1500,"c":"#aaa5a8"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.09.webp":{"w":1000,"h":1500,"c":"#a7a1a4"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.10.webp":{"w":1000,"h":1500,"c":"#b3adb2"},
+"THE-LEXICON-ASSETS/van-herpen-aw11/van-herpen-aw11.11.webp":{"w":1000,"h":1500,"c":"#bbb0b0"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-01.webp":{"w":1000,"h":1499,"c":"#5d5748"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-02.webp":{"w":1000,"h":1499,"c":"#464135"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-03.webp":{"w":1000,"h":1499,"c":"#535342"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-04.webp":{"w":1000,"h":1499,"c":"#4a4a36"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-05.webp":{"w":1000,"h":1499,"c":"#393a2d"},
+"THE-LEXICON-ASSETS/van-noten-ss15/van-noten-ss15-06.webp":{"w":1000,"h":1499,"c":"#4d513f"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.webp":{"w":564,"h":850,"c":"#b5b0ab"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.webp":{"w":564,"h":850,"c":"#b6b4aa"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.webp":{"w":564,"h":850,"c":"#8d8884"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.webp":{"w":564,"h":850,"c":"#c6c1bd"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.webp":{"w":564,"h":850,"c":"#b1ada9"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.webp":{"w":564,"h":850,"c":"#b5b1ae"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.webp":{"w":564,"h":850,"c":"#bcb4b2"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.webp":{"w":564,"h":850,"c":"#aba5a4"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.webp":{"w":564,"h":850,"c":"#beb59d"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.webp":{"w":564,"h":850,"c":"#d2bfaf"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.webp":{"w":564,"h":850,"c":"#b7b0a7"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.webp":{"w":564,"h":850,"c":"#bab0ab"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.webp":{"w":567,"h":850,"c":"#afa9aa"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.webp":{"w":564,"h":850,"c":"#b0a19c"},
+"THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.webp":{"w":564,"h":850,"c":"#96949f"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-010.webp":{"w":1000,"h":1499,"c":"#988686"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-011.webp":{"w":1000,"h":1499,"c":"#a6a2a3"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-012.webp":{"w":1000,"h":1499,"c":"#c0a6ab"},
+"THE-LEXICON-ASSETS/watanabe-aw15/watanabe-aw15-013.webp":{"w":1000,"h":1499,"c":"#bab4b1"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-01.webp":{"w":1000,"h":1500,"c":"#7e7e7e"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-02.webp":{"w":1000,"h":1500,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81-03.webp":{"w":1000,"h":1489,"c":"#676767"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.01.webp":{"w":1000,"h":1500,"c":"#7e7e7e"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.02.webp":{"w":1000,"h":1500,"c":"#7f7f7f"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.03.webp":{"w":1000,"h":1489,"c":"#676767"},
+"THE-LEXICON-ASSETS/westwood-aw81/westwood-aw81.06.webp":{"w":1000,"h":1500,"c":"#686868"}};

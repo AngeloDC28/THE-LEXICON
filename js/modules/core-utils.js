@@ -106,17 +106,16 @@ export const resolveImgSrc = (imgObj, fallback) => {
 export function initCustomCursor() {
   const cursor = $('custom-cursor');
   if (!cursor) return;
+  // transform only: follows the pointer on the compositor, in the same frame,
+  // without touching layout (left/top did, on every mouse event).
+  let x = 0, y = 0, scale = 1, shown = false;
+  const place = () => { cursor.style.transform = `translate3d(${x}px, ${y}px, 0) scale(${scale})`; };
   document.addEventListener('mousemove', (e) => {
-    cursor.style.left = `${e.clientX}px`;
-    cursor.style.top  = `${e.clientY}px`;
-    cursor.style.visibility = 'visible'; // starts hidden so it doesn't sit parked at (0,0)
-  });
-  document.addEventListener('mousedown', () => {
-    cursor.classList.add('cursor-expanding');
-  });
-  document.addEventListener('mouseup', () => {
-    cursor.classList.remove('cursor-expanding');
-  });
+    x = e.clientX; y = e.clientY; place();
+    if (!shown) { cursor.style.visibility = 'visible'; shown = true; } // starts hidden so it doesn't sit parked at (0,0)
+  }, { passive: true });
+  document.addEventListener('mousedown', () => { scale = 3.5; place(); });
+  document.addEventListener('mouseup', () => { scale = 1; place(); });
   document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; });
   document.addEventListener('mouseenter',  () => { cursor.style.opacity = '1'; });
 }
@@ -158,6 +157,39 @@ export function thumbSrc(srcOrObj) {
   const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
   if (!src) return '';
   return src.replace(/\.(jpe?g|png|webp)$/i, '.t480.webp');
+}
+
+/**
+ * imgColor — the photo's average colour ("#rrggbb", from image-extras.mjs),
+ * or '' if unknown. Painted behind an image while it loads.
+ */
+export function imgColor(srcOrObj) {
+  if (!_imgDimsMap) return '';
+  const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
+  const d = _imgDimsMap[src];
+  return (d && d.c) || '';
+}
+
+/**
+ * applyPlaceholders — turn data-ph="#rrggbb" into the --ph custom property on
+ * every element under root. Templates can't use style="--ph:…": the site's
+ * Content-Security-Policy (style-src 'self') blocks inline style attributes,
+ * while setting a property from script is allowed.
+ */
+export function applyPlaceholders(root) {
+  if (!root) return;
+  root.querySelectorAll('[data-ph]').forEach((el) => el.style.setProperty('--ph', el.dataset.ph));
+}
+
+/**
+ * smallSrc — the 160px-wide WebP of a show's cover (foo-01.t160.webp),
+ * written by image-extras.mjs for covers only. For covers drawn small (the
+ * sidebar list, the home page line-up).
+ */
+export function smallSrc(srcOrObj) {
+  const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
+  if (!src) return '';
+  return src.replace(/\.(jpe?g|png|webp)$/i, '.t160.webp');
 }
 
 /** Escape text for safe interpolation into innerHTML or a quoted attribute. */
@@ -277,3 +309,15 @@ export function showToast(message) {
   }, 3000);
 }
 
+
+/**
+ * viewportAtLeast(px) — true when the viewport is at least px wide.
+ * Use this instead of window.innerWidth: reading innerWidth while the page
+ * has pending changes makes Chrome lay out the whole page first. At start-up
+ * four such reads cost about 0.9s of layout on a mid-range phone. A media
+ * query answers without layout. Same breakpoints as the CSS (768, 1024).
+ */
+const _mq = {};
+export function viewportAtLeast(px) {
+  return (_mq[px] ||= window.matchMedia(`(min-width: ${px}px)`)).matches;
+}

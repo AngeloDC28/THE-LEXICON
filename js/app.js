@@ -13,7 +13,7 @@ const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]
 import { imageDimensions } from './modules/image-dimensions.js?v=8c5e43b';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=8c5e43b';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=8c5e43b';
 setImageDimensions(imageDimensions);
 import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=8c5e43b';
 import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=8c5e43b';
@@ -33,6 +33,7 @@ import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_
 import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=8c5e43b';
 import { renderGlossaryModal } from './modules/glossary.js?v=8c5e43b';
 import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=8c5e43b';
+import { safeCover } from './modules/categories.js?v=eada8ba';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -215,7 +216,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // Shorten search placeholder on mobile — full query syntax hint overflows at 375px
-  if (window.innerWidth < 768) {
+  if (!viewportAtLeast(768)) {
     const si = $('search-input');
     if (si) si.placeholder = 'Search archive...';
   }
@@ -334,7 +335,7 @@ function refreshChrome() {
     // the CLEAR button — the full prompt only fits on desktop.
     const fullPh  = t('search_placeholder');
     const shortPh = t('search_placeholder_short') || 'Search archive…';
-    searchInput.placeholder = window.innerWidth < 768 ? shortPh : fullPh;
+    searchInput.placeholder = !viewportAtLeast(768) ? shortPh : fullPh;
   }
 
   const btnClearDir = $('btn-clear-directory');
@@ -482,11 +483,7 @@ function refreshChrome() {
   const aboutTitle = $('about-modal-title');
   if (aboutTitle) aboutTitle.textContent = t('modal_about_title');
 
-  const aboutBody = $('about-modal-body');
-  if (aboutBody) {
-    const v = t('modal_about_body');
-    aboutBody.innerHTML = (Array.isArray(v) ? v : [v]).map(p => `<p>${p}</p>`).join('');
-  }
+  // (The About text comes from js/modules/about-content.js: fillAboutModal.)
 
   // Contact Modal
   const contactTitle = $('contact-modal-title');
@@ -758,8 +755,58 @@ export function syncHashFromState() {
 // Replayed by DOMContentLoaded after loadArchiveData() resolves.
 let _pendingEntryRoute = null;
 
+// The About text is shared with the static /about page
+// (js/modules/about-content.js), loaded the first time the pop-up opens.
+let _aboutFilled = false;
+// True when the pop-up was opened from inside the app (an /about entry was
+// pushed onto history), so closing it can step back instead of adding '/'.
+let _aboutPushed = false;
+function leaveAboutUrl() {
+  if (window.location.pathname !== '/about') return;
+  if (_aboutPushed) { _aboutPushed = false; history.back(); }
+  else history.replaceState(null, '', '/'); // arrived on /about directly: don't add history
+}
+async function fillAboutModal() {
+  const body = $('about-modal-body');
+  if (!body || _aboutFilled) return;
+  _aboutFilled = true;
+  try {
+    const { aboutHtml } = await import('./modules/about-content.js?v=eada8ba');
+    const years = archiveData.map(e => e.year).filter(Boolean);
+    const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
+    body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });
+  } catch (err) {
+    _aboutFilled = false;
+    console.error('LEXICON_ABOUT_LOAD_FAILED', err);
+  }
+}
+
+// Every About link in the app (header, phone menu, footer) opens the pop-up
+// instead of leaving for the static page. The address still becomes /about,
+// so it can be shared, and Back closes it.
+document.addEventListener('click', (ev) => {
+  if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+  const link = ev.target.closest && ev.target.closest('a[href="/about"]');
+  if (!link) return;
+  ev.preventDefault();
+  // opened from the phone menu: close the menu first
+  if ($('index-panel')?.classList.contains('translate-x-0') && $('index-panel').contains(link)) toggleHamburger(true);
+  if (window.location.pathname !== '/about') { history.pushState(null, '', '/about'); _aboutPushed = true; }
+  handleRouting();
+});
+
 function handleRouting() {
   if (_suppressHashSync) return;
+
+  // Back/Forward away from /about closes the About pop-up
+  if (window.location.pathname !== '/about') {
+    const about = $('about-modal');
+    if (about && !about.classList.contains('hidden')) {
+      about.classList.add('hidden');
+      _aboutPushed = false;
+      restoreFocus();
+    }
+  }
 
   // /about as a routable URL
   if (window.location.pathname === '/about') {
@@ -767,6 +814,7 @@ function handleRouting() {
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute('href', 'https://thelexicon.xyz/about');
     const aboutModal = $('about-modal');
+    fillAboutModal();
     if (aboutModal && aboutModal.classList.contains('hidden')) {
       const focusEl = aboutModal.querySelector('[data-modal-close]') || aboutModal.querySelector('button');
       aboutModal.classList.remove('hidden');
@@ -1073,11 +1121,11 @@ function setupEventListeners() {
   // .taxonomy-expanded class on #taxonomy-section). No-op visually on
   // desktop because the grid is always shown there.
   // On desktop the taxonomy panel is always visible; reflect that in aria-expanded.
-  if (window.innerWidth >= 1024) {
+  if (viewportAtLeast(1024)) {
     $('btn-taxonomy-collapse')?.setAttribute('aria-expanded', 'true');
   }
   $('btn-taxonomy-collapse')?.addEventListener('click', () => {
-    if (window.innerWidth >= 1024) return;
+    if (viewportAtLeast(1024)) return;
     const section = $('taxonomy-section');
     const toggle  = $('btn-taxonomy-collapse');
     if (!section) return;
@@ -1099,7 +1147,7 @@ function setupEventListeners() {
     el.addEventListener('click', () => {
       const modalId = el.getAttribute('data-modal-backdrop');
       $(modalId + '-modal').classList.add('hidden');
-      if (modalId === 'about' && window.location.pathname === '/about') history.pushState(null, '', '/');
+      if (modalId === 'about') leaveAboutUrl();
       restoreFocus();
     });
   });
@@ -1107,7 +1155,7 @@ function setupEventListeners() {
     el.addEventListener('click', () => {
       const modalId = el.getAttribute('data-modal-close');
       $(modalId + '-modal').classList.add('hidden');
-      if (modalId === 'about' && window.location.pathname === '/about') history.pushState(null, '', '/');
+      if (modalId === 'about') leaveAboutUrl();
       restoreFocus();
     });
   });
@@ -1472,7 +1520,7 @@ function setupEventListeners() {
         document.body.style.overflow = '';
         // Same URL clean-up the About close button does — otherwise the
         // address stays on /about and a reload reopens the dialog.
-        if (openDialog.id === 'about-modal' && window.location.pathname === '/about') history.pushState(null, '', '/');
+        if (openDialog.id === 'about-modal') leaveAboutUrl();
         restoreFocus();
         e.preventDefault();
         return;
@@ -1798,6 +1846,8 @@ function renderHero(archiveData) {
     const years = archiveData.map(e => e.year).filter(Boolean);
     if (years.length) statYears.textContent = `${Math.min(...years)}–${Math.max(...years)}`;
   }
+  const ghost = $('hero-ghost');
+  if (ghost) ghost.textContent = String(archiveData.length);
 
   // Populate landing section content (always — so they're ready when shown)
   renderAxesBrowse(archiveData);
@@ -1838,6 +1888,8 @@ function renderHero(archiveData) {
     });
   }
 
+  renderHeroLineup(archiveData);
+
   if (picks.length === 0) return;
 
   let heroIndex = 0;
@@ -1867,6 +1919,9 @@ function renderHero(archiveData) {
 
     const descEl = $('hero-featured-desc');
     if (descEl) descEl.textContent = hook;
+
+    const lookEl = $('hero-look');
+    if (lookEl) lookEl.textContent = `LOOK ${String(idx + 1).padStart(2, '0')} / ${String(picks.length).padStart(2, '0')}`;
 
 
     // Update dot indicators
@@ -1913,13 +1968,20 @@ function renderHero(archiveData) {
     const bgImg = (candidate.images || []).find(im => !im.content_note);
     if (bgEl && bgImg) {
       bgEl.classList.remove('loaded');
-      // WebP sibling (written for every archive image by resize-images.mjs):
-      // ~40% smaller than the JPEG, and this is the home page's largest paint.
-      const src = webpSrc(resolveImgSrc(bgImg));
-      bgEl.style.backgroundImage = `url(${src})`;
-      const img = new Image();
-      img.onload = () => bgEl.classList.add('loaded');
-      img.src = src;
+      // WebP only (every archive image has a .webp and a 480px .t480.webp):
+      // the browser takes the 480px copy on phones and the full one on wide
+      // screens. This is the home page's largest paint.
+      const full = webpSrc(resolveImgSrc(bgImg));
+      const small = resolveImgSrc({ src: thumbSrc(bgImg) });
+      const ph = imgColor(bgImg);
+      const col = $('hero-featured-slot');
+      if (col && ph) col.style.setProperty('--ph', ph);
+      bgEl.onload = () => bgEl.classList.add('loaded');
+      bgEl.sizes = '(min-width: 1280px) 32vw, (min-width: 768px) 45vw, 100vw';
+      bgEl.srcset = `${small} 480w, ${full} 1000w`;
+      bgEl.src = full;
+      if (bgEl.complete && bgEl.naturalWidth) bgEl.classList.add('loaded');
+      if (idx > 0) bgEl.fetchPriority = 'auto';
     }
   }
 
@@ -1936,6 +1998,41 @@ function renderHero(archiveData) {
       showHeroEntry(heroIndex);
     }, 6000);
   }
+}
+
+// ── HERO LINE-UP ──
+// Every show's opening look in a row, oldest first, like the line-up at the
+// end of a show. 160px covers (image-extras.mjs, ~4KB each), lazy-loaded, so
+// looks further along the row only download when scrolled to. Static: it
+// scrolls sideways by hand (or trackpad, or keyboard), nothing moves on its own.
+function renderHeroLineup(archiveData) {
+  const track = $('hero-lineup-track');
+  if (!track || track.dataset.ready) return;
+  track.dataset.ready = '1';
+  const shows = [...archiveData].sort((a, b) => (a.year || 0) - (b.year || 0));
+  const count = $('hero-lineup-count');
+  if (count) count.textContent = `${shows.length} SHOWS`;
+  track.setAttribute('role', 'list');
+  track.setAttribute('aria-label', 'Every show in the archive, oldest first');
+  track.innerHTML = shows.map((e, i) => {
+    const cover = safeCover(e);
+    if (!cover?.src) return '';
+    const label = `${e.tags?.brand || ''} ${seasonLong(e.season)} ${e.year || ''}`.trim();
+    const ph = imgColor(cover);
+    return `<button type="button" role="listitem" class="lineup-look" data-lineup-entry="${escapeHtml(e.id)}" aria-label="Open ${escapeHtml(label)}"${ph ? ` data-ph="${ph}"` : ''}>
+      <span class="lineup-img"><img src="${resolveImgSrc({ src: smallSrc(cover) })}" alt="" loading="lazy" decoding="async" width="160" height="240"></span>
+      <span class="lineup-cap"><span class="lineup-brand">${escapeHtml(shortBrand(e.tags?.brand || e.title || ''))}</span><span class="lineup-year">${e.year || ''}</span></span>
+    </button>`;
+  }).join('');
+  applyPlaceholders(track);
+  track.querySelectorAll('img').forEach((img) => {
+    if (img.complete && img.naturalWidth) img.classList.add('loaded');
+    img.addEventListener('load', () => img.classList.add('loaded'), { once: true });
+  });
+  track.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-lineup-entry]');
+    if (btn) openDetail(btn.dataset.lineupEntry, 0, archiveData, callbacks);
+  });
 }
 
 // ── BROWSE BY ANALYTICAL AXIS (second door — enter by lens, not designer) ──
@@ -2483,7 +2580,7 @@ function toggleHamburger(force = false) {
     btn.setAttribute('aria-expanded', 'true');
     // Prevent body scroll behind the mobile drawer; desktop is unaffected
     // because the drawer transform is a no-op at lg breakpoint.
-    if (window.innerWidth < 1024) {
+    if (!viewportAtLeast(1024)) {
       document.body.style.overflow = 'hidden';
       // While the drawer covers the page, the page behind it is out of
       // reach for keyboard and screen-reader users, and focus moves in.
@@ -2499,7 +2596,7 @@ function toggleHamburger(force = false) {
     // table), which froze the page for ~1s on a laptop and longer on a
     // phone before the drawer appeared. Wait two frames so the slide-in
     // starts first and the tap gets an immediate response.
-    if (window.innerWidth < 1024) {
+    if (!viewportAtLeast(1024)) {
       requestAnimationFrame(() => requestAnimationFrame(() => renderEntryList(archiveData, callbacks)));
     }
   }
@@ -2746,7 +2843,7 @@ function exportAllFolders() {
 // Floating image preview that appears when hovering an entry-item on desktop.
 // A single <div> is reused for all entries to avoid per-item DOM cost.
 function initEntryHoverPreview() {
-  if (window.innerWidth < 1024) return; // desktop only
+  if (!viewportAtLeast(1024)) return; // desktop only
 
   const preview = document.createElement('div');
   preview.id = 'entry-hover-preview';
@@ -2788,7 +2885,7 @@ function initEntryHoverPreview() {
 }
 
 function initMobileGestures() {
-  if (window.innerWidth >= 1024) return;
+  if (viewportAtLeast(1024)) return;
 
   // Swiping between images is handled by render-detail.js on the image
   // wrapper itself. A second handler used to live here on the whole detail
@@ -2836,7 +2933,7 @@ function setupAccessibleNavigation() {
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     const panel = $('index-panel');
-    if (window.innerWidth < 1024 && panel?.classList.contains('translate-x-0')) {
+    if (!viewportAtLeast(1024) && panel?.classList.contains('translate-x-0')) {
       e.preventDefault();
       toggleHamburger(true);
       $('btn-hamburger')?.focus();

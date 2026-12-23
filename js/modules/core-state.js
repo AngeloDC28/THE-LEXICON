@@ -165,11 +165,10 @@ export const taxonomyData = {
     'Gallery / Museum Installation','Static Presentation','Salon / Intimate Appointment',
     'Immersive Environment','Performance Art / Live Action','Kinetic / Mechanical Runway',
     'Public / Open-Access Spectacle','Pop-Up / Temporary Structure','Live Streamed Event',
-    'Fashion Film / Cinematic Narrative','Lookbook / Still Photography',
+    'Lookbook / Still Photography',
     'Social Media Native Campaign','Augmented Reality (AR)','3D Rendered Environment',
-    'Editorial Exclusive Release','Archival / Found Footage Assemblage',
-    'Interactive Web Experience','Documentary / BTS Format',
-    'Television / Broadcast Special','Virtual Showroom / Portal'
+    'Editorial Exclusive Release',
+    'Interactive Web Experience','Virtual Showroom / Portal'
   ],
   anatomy: [
     'Monolithic Massing','Radical Asymmetry','Compressed Proportions',

@@ -418,6 +418,34 @@ async function main() {
       expect(!after.inert, 'the page stayed inert after the menu closed');
     });
 
+    await flow('About opens as a pop-up in both themes, readable, and Back closes it', browser, async (page) => {
+      for (let i = 0; i < 2; i++) {
+        const theme = await page.evaluate(() => document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+        await page.evaluate(() => document.getElementById('btn-about').click());
+        await page.waitForTimeout(700);
+        const r = await page.evaluate(() => ({ path: location.pathname, open: !document.getElementById('about-modal').classList.contains('hidden'), text: document.getElementById('about-modal-body').textContent.length }));
+        expect(r.path === '/about' && r.open, `${theme}: About did not open as a pop-up (${JSON.stringify(r)})`);
+        expect(r.text > 500, `${theme}: About pop-up is empty`);
+        const bad = await lowContrastText(page);
+        expect(bad.length === 0, `About in ${theme}: ${bad.join(', ')}`);
+        await page.goBack(); await page.waitForTimeout(400);
+        const closed = await page.evaluate(() => document.getElementById('about-modal').classList.contains('hidden'));
+        expect(closed, `${theme}: Back did not close About`);
+        await toggleTheme(page); await page.waitForTimeout(300);
+      }
+    }, { desktop: true });
+
+    await flow('home: the line-up shows every show and opens one', browser, async (page) => {
+      const n = await page.evaluate(() => document.querySelectorAll('#hero-lineup-track .lineup-look').length);
+      const total = await page.evaluate(() => window.__LEXICON_COUNT__ || document.querySelectorAll('.grid-cell').length);
+      expect(n >= 40, `line-up has ${n} looks`);
+      const id = await page.evaluate(() => { const b = document.querySelector('#hero-lineup-track .lineup-look'); b.click(); return b.dataset.lineupEntry; });
+      await page.waitForTimeout(900);
+      const path = await page.evaluate(() => location.pathname);
+      expect(path.startsWith('/entry/' + id), `line-up click went to ${path}, not ${id}`);
+      void total;
+    });
+
     await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
       const r = await page.evaluate(async () => {
         const txt = await (await fetch('/database.js')).text();

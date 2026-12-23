@@ -5,7 +5,7 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=8c5e43b';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=8c5e43b';
 import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=8c5e43b';
 import { getFilteredEntries } from './search-engine.js?v=8c5e43b';
 import { getTranslation } from './translations.js?v=8c5e43b';
@@ -129,7 +129,7 @@ export function renderImageGrid(archiveData, callbacks) {
           <div class="grid-cell-tag-strip" data-cat="${tagCategory}">
             <span class="gc-tag-label"${catTip ? ` data-tooltip="${catTip.replace(/"/g, '&quot;')}"` : ''}>${tagLabel}</span>
           </div>
-          <div class="grid-cell-img group">
+          <div class="grid-cell-img group"${imgColor(imgObj) ? ` data-ph="${imgColor(imgObj)}"` : ''}>
             ${hotspotBadge}
             ${note ? `<span class="grid-cell-note" aria-hidden="true">Content note: ${escapeHtml(note)}</span>` : ''}
             <picture>
@@ -151,7 +151,9 @@ export function renderImageGrid(archiveData, callbacks) {
   });
 
   grid.innerHTML = html;
+  applyPlaceholders(grid);
   grid.querySelectorAll('img').forEach(img => {
+    if (img.complete && img.naturalWidth) img.classList.add('loaded'); // already in memory cache
     img.addEventListener('load', () => img.classList.add('loaded'));
     img.addEventListener('error', () => {
       img.src = BROKEN_ASSET;
@@ -180,7 +182,7 @@ export function renderEntryList(archiveData, callbacks) {
   // see). Re-renders fire normally once the drawer opens via
   // toggleHamburger → callbacks.onUpdate.
   const panel = $('index-panel');
-  if (window.innerWidth < 1024 && panel && panel.classList.contains('-translate-x-full')) {
+  if (!viewportAtLeast(1024) && panel && panel.classList.contains('-translate-x-full')) {
     return;
   }
   const filtered = getFilteredEntries(archiveData);
@@ -239,10 +241,11 @@ export function renderEntryList(archiveData, callbacks) {
     // Thumbnail — first image of entry, shown inline on desktop
     const firstImg = safeCover(entry);
     const fullSrc = firstImg?.src ? resolveImgSrc({ src: firstImg.src }) : null;
-    const smallSrc = firstImg ? resolveImgSrc({ src: thumbSrc(firstImg) }) : null;
+    // 160px cover: the thumbnail is drawn 32px wide, and used to download the 480px one
+    const tinySrc = firstImg ? resolveImgSrc({ src: smallSrc(firstImg) }) : null;
     const thumb = fullSrc
-      ? `<picture class="entry-item-thumb" aria-hidden="true">
-           <source type="image/webp" srcset="${smallSrc}">
+      ? `<picture class="entry-item-thumb" aria-hidden="true"${imgColor(firstImg) ? ` data-ph="${imgColor(firstImg)}"` : ''}>
+           <source type="image/webp" srcset="${tinySrc}">
            <img src="${fullSrc}" alt="" loading="lazy" decoding="async">
          </picture>`
       : '';
@@ -261,6 +264,7 @@ export function renderEntryList(archiveData, callbacks) {
         </div>
       </div>`;
   }).join('');
+  applyPlaceholders(container);
   container.querySelectorAll('.entry-item-thumb img').forEach(img => {
     img.addEventListener('error', () => {
       img.parentElement.style.display = 'none';

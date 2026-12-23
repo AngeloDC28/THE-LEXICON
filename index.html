@@ -71,12 +71,11 @@
 
   <link rel="stylesheet" href="/public/tailwind.css" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap"
-    rel="stylesheet"
-  />
+  <!-- Fonts are self-hosted (public/fonts). The two preloads are the faces
+       the first screen uses, so text doesn't wait for the CSS to find them. -->
+  <link rel="preload" href="/public/fonts/jetbrains-mono-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/public/fonts/eb-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/public/fonts/fonts.css" />
 
   <link rel="stylesheet" href="/index.css?v=8c5e43b" />
 </head>
@@ -355,9 +354,15 @@
           <!-- Hero (Phase 1 redesign — two-column layout matching 01-homepage mockup) -->
           <section id="orientation-panel" class="hero-panel mb-1" aria-label="Site introduction">
             <button id="btn-close-orientation" type="button" aria-label="Hide the introduction" class="hero-close">×</button>
+            <!-- Corner marks: decoration only -->
+            <span class="hero-crop hero-crop--tl" aria-hidden="true"></span>
+            <span class="hero-crop hero-crop--tr" aria-hidden="true"></span>
+            <span class="hero-crop hero-crop--bl" aria-hidden="true"></span>
+            <span class="hero-crop hero-crop--br" aria-hidden="true"></span>
 
             <!-- Left column: headline + stats + actions -->
             <div class="hero-col-left">
+              <span class="hero-ghost" id="hero-ghost" aria-hidden="true">45</span>
               <div>
                 <div class="hero-eyebrow"><span class="hero-bar"></span>FASHION HISTORY, EXPLAINED</div>
                 <h2 class="hero-headline">See where every fashion idea <em>actually</em> came from.</h2>
@@ -377,10 +382,14 @@
             <!-- Right column: featured entry teaser (populated by JS) -->
             <div class="hero-col-right" id="hero-featured-slot">
               <!-- Background image (populated by JS) -->
-              <div id="hero-bg-img" class="hero-bg-img" aria-hidden="true"></div>
+              <!-- A real <img> (it was a CSS background, which the browser only
+                   finds after the scripts run): srcset picks the 480px copy on
+                   phones, and the first one is fetched at high priority. -->
+              <img id="hero-bg-img" class="hero-bg-img" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
               <div class="hero-bg-overlay" aria-hidden="true"></div>
               <div class="hero-featured-meta">
                 <span>FEATURED SHOW</span>
+                <span class="hero-look" id="hero-look" aria-hidden="true">LOOK 01</span>
               </div>
               <div class="hero-featured-content">
                 <span class="hero-featured-tag" id="hero-tag-label">CHANGING THE BODY</span>
@@ -394,6 +403,12 @@
                 <button type="button" class="hero-dot" data-hero-idx="2" aria-label="Featured entry 3" aria-pressed="false"></button>
                 <button type="button" class="hero-dot" data-hero-idx="3" aria-label="Featured entry 4" aria-pressed="false"></button>
               </div>
+            </div>
+
+            <!-- The line-up: every show's opening look, oldest first (filled by renderHeroLineup in app.js) -->
+            <div class="hero-lineup" id="hero-lineup">
+              <div class="hero-lineup-head"><span>THE LINE-UP</span><span id="hero-lineup-count" aria-hidden="true">45 SHOWS</span></div>
+              <div class="hero-lineup-track" id="hero-lineup-track"></div>
             </div>
           </section>
           <!-- How It Works (shown below featured strip when orientation is visible) -->
@@ -498,7 +513,7 @@
                 <div class="who-cell"><div class="who-role">DESIGNERS</div><div class="who-use">Reference checks. Avoid accidental repeats. Find lineage for new ideas.</div></div>
                 <div class="who-cell"><div class="who-role">STUDENTS</div><div class="who-use">Citable sources for dissertations, essays, and critical writing.</div></div>
                 <div class="who-cell"><div class="who-role">STYLISTS</div><div class="who-use">Build moodboards anchored in real history, not Pinterest drift.</div></div>
-                <div class="who-cell"><div class="who-role">COSTUME</div><div class="who-use">Period-accurate references for film, television, and theatre.</div></div>
+                <div class="who-cell"><div class="who-role">HISTORIANS</div><div class="who-use">Dates, venues and sources for every show, so the details hold up.</div></div>
                 <div class="who-cell"><div class="who-role">CRITICS</div><div class="who-use">Fact-check lineage. Win arguments. Find the original.</div></div>
               </div>
             </div>
@@ -1020,7 +1035,7 @@
           <h2 id="about-modal-title" class="text-sm md:text-base font-bold font-mono uppercase tracking-[0.15em]">About</h2>
           <button type="button" data-modal-close="about" class="text-sm font-bold font-mono uppercase tracking-[0.06em] hover:opacity-60 p-2 -m-2 focus-ring" aria-label="Close"><span aria-hidden="true">[ X Close ]</span></button>
         </div>
-        <div id="about-modal-body" class="font-mono text-sm md:text-base leading-relaxed uppercase tracking-[0.04em] space-y-6"></div>
+        <div id="about-modal-body" class="about-doc"></div>
       </div>
     </div>
 
