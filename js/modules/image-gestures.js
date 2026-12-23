@@ -20,7 +20,7 @@
  * render-detail.js calls initImageGestures() once and resetZoom() whenever a
  * new look is drawn.
  */
-import { $ } from './core-utils.js?v=9a741c1';
+import { $ } from './core-utils.js?v=6e1349c';
 
 const MAX_SCALE = 4;
 const DOUBLE_TAP_SCALE = 2.5;

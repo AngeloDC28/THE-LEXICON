@@ -3,11 +3,11 @@
  * Timeline matrix, filter chips, and metadata.
  */
 
-import { $, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET } from './core-utils.js?v=9a741c1';
-import { AppState } from './core-state.js?v=9a741c1';
-import { getTranslation } from './translations.js?v=9a741c1';
-import { invalidateSearchCache } from './search-engine.js?v=9a741c1';
-import { safeCover } from './categories.js?v=9a741c1';
+import { $, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET } from './core-utils.js?v=6e1349c';
+import { AppState } from './core-state.js?v=6e1349c';
+import { getTranslation } from './translations.js?v=6e1349c';
+import { invalidateSearchCache } from './search-engine.js?v=6e1349c';
+import { safeCover } from './categories.js?v=6e1349c';
 
 export function renderTimeline(archiveData, callbacks) {
   const container = $('timeline-matrix');

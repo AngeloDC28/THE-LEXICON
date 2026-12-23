@@ -10,29 +10,29 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=9a741c1';
+import { imageDimensions } from './modules/image-dimensions.js?v=6e1349c';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=9a741c1';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion } from './modules/core-utils.js?v=6e1349c';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=9a741c1';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=9a741c1';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=9a741c1';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=9a741c1';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=9a741c1';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=6e1349c';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=6e1349c';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=6e1349c';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=6e1349c';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=6e1349c';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=9a741c1';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=9a741c1';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=9a741c1';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=9a741c1';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=9a741c1';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=9a741c1';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=9a741c1';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=9a741c1';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=9a741c1';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=9a741c1';
-import { renderGlossaryModal } from './modules/glossary.js?v=9a741c1';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=9a741c1';
+import { switchView } from './modules/navigation.js?v=6e1349c';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=6e1349c';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=6e1349c';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=6e1349c';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=6e1349c';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=6e1349c';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=6e1349c';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=6e1349c';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=6e1349c';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=6e1349c';
+import { renderGlossaryModal } from './modules/glossary.js?v=6e1349c';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=6e1349c';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -62,6 +62,7 @@ const callbacks = {
     // was un-bookmarked.
     invalidateSearchCache();
     if (AppState.bookmarksOnly) refreshContent();
+    syncTabbar();
   },
   closeModal: (id) => {
     const modal = $(id + '-modal');
@@ -82,7 +83,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=9a741c1');
+  const { archiveData: staticData } = await import('../database.js?v=6e1349c');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -577,6 +578,7 @@ function refreshSortLabel() {
 
 function refreshContent() {
   syncHashFromState();
+  syncTabbar();
   refreshSortLabel();
   const filtered = getFilteredEntries(archiveData);
   renderEntryList(archiveData, callbacks);
@@ -1216,6 +1218,32 @@ function setupEventListeners() {
     });
   };
   $('btn-dismiss-orientation')?.addEventListener('click', dismissOrientation);
+
+  // ── Phone tab bar: Home · Shows · Search · Saved (mobile spec 4.1) ──
+  // Home brings the introduction back (once dismissed it used to be gone for
+  // good), Shows is the full grid, Saved is the grid of shows saved on this
+  // device, Search opens search.
+  const showLanding = () => {
+    $('orientation-panel')?.classList.remove('hidden');
+    try { localStorage.removeItem(INTRO_DISMISSED_KEY); } catch(e) {}
+    renderHero(archiveData);           // reveals the sections and starts the hero
+    $('featured-strip')?.classList.remove('hidden');
+    renderFeaturedStrip(archiveData);
+  };
+  const goTab = (tab) => {
+    if (AppState.selectedEntryId) closeDetail(callbacks, archiveData);
+    if (tab === 'search') { openCmdPalette(); return; }
+    if (AppState.currentView !== 'grid') switchView('grid', callbacks);
+    AppState.bookmarksOnly = tab === 'saved';
+    $('btn-show-bookmarks')?.setAttribute('aria-pressed', String(AppState.bookmarksOnly));
+    invalidateSearchCache();
+    if (tab === 'home') showLanding();
+    else if (!$('orientation-panel')?.classList.contains('hidden')) dismissOrientation();
+    refreshContent();
+    pageScroller().scrollTop = 0;
+    syncTabbar();
+  };
+  document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => goTab(btn.dataset.tab)));
   $('btn-close-orientation')?.addEventListener('click', dismissOrientation);
   // "VIEW ALL ENTRIES →" collapses the landing sections and scrolls to grid
   $('btn-hide-featured')?.addEventListener('click', () => {
@@ -1902,9 +1930,12 @@ function renderHero(archiveData) {
 
   // Auto-rotate every 6 seconds if prefers-reduced-motion is not set
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && picks.length > 1) {
-    let heroTimer = setInterval(() => {
+    // One timer only: Home (tab bar) can show the hero again, which calls
+    // this again.
+    clearInterval(_heroTimer);
+    _heroTimer = setInterval(() => {
       if ($('orientation-panel')?.classList.contains('hidden')) {
-        clearInterval(heroTimer);
+        clearInterval(_heroTimer);
         return;
       }
       heroIndex = (heroIndex + 1) % picks.length;
@@ -1912,6 +1943,8 @@ function renderHero(archiveData) {
     }, 6000);
   }
 }
+
+let _heroTimer = null;
 
 // ── BROWSE BY ANALYTICAL AXIS (second door — enter by lens, not designer) ──
 // Plain title first (for newcomers), theory name underneath (for experts).
@@ -2083,6 +2116,23 @@ function syncMobileSaveButton(id = AppState.selectedEntryId) {
   btn.setAttribute('aria-label', saved ? 'Saved on this device. Tap to remove' : (currentUser ? 'Save to folder' : 'Save on this device'));
   const label = btn.querySelector('.btn-label-mobile');
   if (label) label.textContent = saved ? 'Saved' : getTranslation('btn_save_mobile', AppState.language);
+}
+
+// Which tab is lit: Saved while only saved shows are listed, Home while the
+// introduction is showing, otherwise Shows. Saved also carries a count.
+function syncTabbar() {
+  const bar = $('mobile-tabbar');
+  if (!bar) return;
+  const landing = !$('orientation-panel')?.classList.contains('hidden');
+  const active = AppState.bookmarksOnly ? 'saved' : (landing && AppState.currentView === 'grid' ? 'home' : 'shows');
+  bar.querySelectorAll('[data-tab]').forEach(b => {
+    const on = b.dataset.tab === active;
+    b.classList.toggle('active', on);
+    if (b.dataset.tab !== 'search') { if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  });
+  const n = getBookmarks().length;
+  const badge = $('tab-saved-count');
+  if (badge) { badge.textContent = n; badge.hidden = n === 0; }
 }
 
 // ── CITATIONS (Phase 3 — multi-format export) ──

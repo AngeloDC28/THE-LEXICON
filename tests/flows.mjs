@@ -24,6 +24,7 @@
  *  10. Show-page photo: swipe between looks inside the show without the page
  *      jumping, pinch, double-tap and the − button (spec 4.4, §7).
  *  11. Look closer: the tour zooms onto each note across looks (spec 4.5).
+ *  12. Tab bar: Home / Shows / Saved / Search on browse screens (spec 4.1).
  *
  * Uses the machine's Chrome via playwright-core (see tests/mobile.mjs).
  */
@@ -593,6 +594,35 @@ async function main() {
       await tap(page, '#btn-close-hotspot-sheet');
       s = await st();
       expect(!s.open && !s.zoomed && !s.touring, `✕ did not end the tour: ${JSON.stringify(s)}`);
+    });
+
+    await flow('phone tab bar: Shows, Saved (empty, then one), Home brings the intro back; hidden on shows', browser, async (page) => {
+      const st = () => page.evaluate(() => ({
+        active: document.querySelector('#mobile-tabbar .active')?.dataset.tab,
+        landing: !document.getElementById('orientation-panel').classList.contains('hidden'),
+        cards: document.querySelectorAll('#image-grid .grid-cell').length,
+        empty: !!document.querySelector('.saved-empty-title'),
+        bar: getComputedStyle(document.getElementById('mobile-tabbar')).display !== 'none',
+      }));
+      let s = await st();
+      expect(s.bar && s.active === 'home' && s.landing, `first visit: ${JSON.stringify(s)}`);
+      await tap(page, '[data-tab="shows"]');
+      s = await st();
+      expect(s.active === 'shows' && !s.landing && s.cards === 45, `Shows: ${JSON.stringify(s)}`);
+      await tap(page, '[data-tab="saved"]');
+      s = await st();
+      expect(s.active === 'saved' && s.empty, `empty Saved: ${JSON.stringify(s)}`);
+      await page.goto(BASE + '/entry/chanel-aw14', { waitUntil: 'networkidle' });
+      await page.waitForTimeout(900);
+      expect(!(await st()).bar, 'the tab bar shows on a show page');
+      await tap(page, '#btn-save-folder-mobile');
+      await tap(page, '#btn-back-grid-mobile');
+      await tap(page, '[data-tab="saved"]');
+      s = await st();
+      expect(s.active === 'saved' && s.cards === 1, `Saved after saving one show: ${JSON.stringify(s)}`);
+      await tap(page, '[data-tab="home"]');
+      s = await st();
+      expect(s.active === 'home' && s.landing && s.cards === 45, `Home: ${JSON.stringify(s)}`);
     });
 
     await flow('desktop: Provenance / Critique / Strategy panel is readable in both themes', browser, async (page) => {

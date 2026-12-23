@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/js/boot.js?v=9a741c1"></script>
+  <script src="/js/boot.js?v=6e1349c"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>THE LEXICON — fashion history, indexed analytically</title>
@@ -78,7 +78,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="/index.css?v=9a741c1" />
+  <link rel="stylesheet" href="/index.css?v=6e1349c" />
 </head>
 
 <body>
@@ -507,6 +507,15 @@
             </div>
           </div>
         </div>
+
+        <!-- Phone tab bar (mobile spec 4.1): browse screens only; the show
+             toolbar takes its place on show pages. -->
+        <nav id="mobile-tabbar" class="mobile-tabbar" aria-label="Main">
+          <button type="button" data-tab="home"><span aria-hidden="true">⌂</span><span>Home</span></button>
+          <button type="button" data-tab="shows"><span aria-hidden="true">▦</span><span>Shows</span></button>
+          <button type="button" data-tab="search"><span aria-hidden="true">⌕</span><span>Search</span></button>
+          <button type="button" data-tab="saved"><span aria-hidden="true">★</span><span>Saved</span><span id="tab-saved-count" class="tab-count" hidden></span></button>
+        </nav>
 
         <!-- Mobile filter button (visible only on small screens) -->
         <button id="btn-mobile-filter" class="mobile-filter-btn" type="button" aria-label="Open filter panel">
@@ -1090,7 +1099,7 @@
     </div>
 
     <!-- MAIN ENTRY POINT -->
-    <script type="module" src="/js/app.js?v=9a741c1"></script>
+    <script type="module" src="/js/app.js?v=6e1349c"></script>
 
   </div>
 

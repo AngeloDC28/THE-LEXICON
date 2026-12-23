@@ -5,12 +5,13 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=9a741c1';
-import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=9a741c1';
-import { getFilteredEntries } from './search-engine.js?v=9a741c1';
-import { getTranslation } from './translations.js?v=9a741c1';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=9a741c1';
-import { safeCover } from './categories.js?v=9a741c1';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET } from './core-utils.js?v=6e1349c';
+import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=6e1349c';
+import { getBookmarks } from './storage.js?v=6e1349c';
+import { getFilteredEntries } from './search-engine.js?v=6e1349c';
+import { getTranslation } from './translations.js?v=6e1349c';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=6e1349c';
+import { safeCover } from './categories.js?v=6e1349c';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {
@@ -50,6 +51,15 @@ export function renderImageGrid(archiveData, callbacks) {
     if (folIndicator) folIndicator.classList.add('hidden');
   }
 
+  if (entries.length === 0 && AppState.bookmarksOnly && !getBookmarks().length) {
+    // The Saved tab with nothing saved yet: say how to save, not "no results".
+    grid.innerHTML = `
+      <div class="col-span-full flex flex-col items-center justify-center py-24 text-center px-6">
+        <p class="saved-empty-title">Nothing saved yet</p>
+        <p class="saved-empty-text">Tap ★ Save on any show and it will wait for you here, on this device.</p>
+      </div>`;
+    return;
+  }
   if (entries.length === 0) {
     const lang = AppState.language;
     const activeFilters = Object.entries(AppState.filters).filter(([_, v]) => v);
