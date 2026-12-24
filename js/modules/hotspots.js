@@ -175,8 +175,12 @@ export function placePayload(btn) {
   if (!payload || !sector || !wrapper || !btn) return;
   if (!viewportAtLeast(1024)) return; // mobile uses the bottom sheet
 
-  // Live in the stage, not inside the image wrapper.
-  if (payload.parentElement !== sector) sector.appendChild(payload);
+  // Live in the stack that holds both the stage and the notes column. The
+  // stage clips its overflow, so a card placed over the notes column (the
+  // no-gutter case below) used to be cut off entirely, leaving only the
+  // leader line visible.
+  const host = $('detail-desktop-stack') || sector;
+  if (payload.parentElement !== host) host.appendChild(payload);
   payload.classList.add('payload-docked');
 
   const s = sector.getBoundingClientRect();
@@ -209,8 +213,9 @@ export function placePayload(btn) {
   // Measure at the final width, then centre on the hotspot and clamp.
   const h = payload.offsetHeight;
   const top = Math.max(s.top + 12, Math.min(hy - h / 2, s.bottom - h - 12));
-  payload.style.left = (left - s.left) + 'px';
-  payload.style.top = (top - s.top) + 'px';
+  const o = host.getBoundingClientRect();
+  payload.style.left = (left - o.left) + 'px';
+  payload.style.top = (top - o.top) + 'px';
 
   // Leader line from the hotspot to the card's near edge.
   let leader = $('payload-leader');
@@ -218,14 +223,14 @@ export function placePayload(btn) {
     leader = document.createElement('div');
     leader.id = 'payload-leader';
     leader.setAttribute('aria-hidden', 'true');
-    sector.appendChild(leader);
   }
+  if (leader.parentElement !== host) host.appendChild(leader);
   const cardOnLeft = left + width / 2 < hx;
   const ex = cardOnLeft ? left + width : left;
   const ey = Math.max(top + 16, Math.min(hy, top + h - 16));
   const dx = ex - hx, dy = ey - hy;
-  leader.style.left = (hx - s.left) + 'px';
-  leader.style.top = (hy - s.top) + 'px';
+  leader.style.left = (hx - o.left) + 'px';
+  leader.style.top = (hy - o.top) + 'px';
   leader.style.width = Math.hypot(dx, dy) + 'px';
   leader.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`;
   leader.classList.add('visible');
