@@ -246,7 +246,7 @@ function auditShow(e) {
   // Museums and archives (type "archive"/"catalogue"/"book") may be named.
   const pressNames = new Set(PRESS_TERMS);
   for (const src of e.sources || []) {
-    if (!['archive', 'catalogue', 'book'].includes(src.type) && src.publication && !PARTICIPANTS.has(src.publication)) {
+    if (!['archive', 'catalogue', 'book', 'press-release'].includes(src.type) && src.publication && !PARTICIPANTS.has(src.publication)) {
       for (const part of String(src.publication).split(/\s+via\s+|\s*[/,]\s*/)) if (part.trim().length > 2) pressNames.add(part.trim());
     }
   }

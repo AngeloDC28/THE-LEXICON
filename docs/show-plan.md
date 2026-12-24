@@ -8,9 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 85 on the site · 0 in progress · 125
-candidates · 210 in all. 82 candidates have a Vogue Runway gallery; the
-other 43 are in the reserve and need photos from somewhere else. Reaching
+**Status (24 December 2026):** 85 on the site · 0 in progress · 168
+candidates · 253 in all. 120 candidates have a Vogue Runway gallery (38 of
+them from London Fashion Week, added with priority); the other 48 are in
+the reserve and need photos from somewhere else. Reaching
 150 takes 65 of the 82, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
@@ -33,7 +34,7 @@ coverage starts around 1988. Each needs a museum, Europeana Fashion
 (fashionheritage.eu) or photo-agency archive, and often a `photo_limits`
 entry in its research file (adding-a-show.md, section 9).
 
-**Recent seasons:** the list runs to Autumn/Winter 2026. Choose later shows
+**Recent seasons:** the list runs to Spring/Summer 2027 for London, Autumn/Winter 2026 elsewhere. Choose later shows
 by what has been reviewed since, the same way.
 
 ---
@@ -135,7 +136,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (82)
+## Candidates with a Vogue Runway gallery (120)
 
 ### 1990s (0)
 
@@ -261,6 +262,79 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
 | 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
+### London Fashion Week (38)
+
+Added on 24 December 2026, with priority. The British Fashion Council's
+line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
+order: brands showing in February 2027 come first, through their newest
+show, Spring/Summer 2027 (London, 17 to 21 September 2026). Each gallery
+below was opened on Vogue Runway on 24 December 2026. Vogue prints photo
+credits only on the slideshow pages, so read each photo's credit there when
+adding the show. **Look for the brand's press release or show notes** for
+every show here (docs/adding-a-show.md, section 5).
+
+When the February 2027 shows have happened and been reviewed, add their
+Autumn/Winter 2027 shows the same way, starting with this list.
+
+**Showing in February 2027**
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 119 | Yaku | "Chapter 8: Can't Rush Cooked Food", NewGen, 20 September 2026 (**do first**) | 23 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku) · [10 Magazine](https://10magazine.com/london-fashion-week-ss27/) |
+| 120 | Alexander McQueen (2nd) | SS27, the return to London | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen) |
+| 121 | Mulberry by Christopher Kane | First collection, SS27 | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry) |
+| 122 | Burberry (2nd) | SS27 | 61 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum) |
+| 123 | Simone Rocha (2nd) | SS27 | 44 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha) |
+| 124 | Erdem (2nd) | SS27 | 45 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem) |
+| 125 | Richard Quinn | SS27 (his AW18 show is #50) | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn) |
+| 126 | Harris Reed | SS27 | 16 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/harris-reed) |
+| 127 | Chopova Lowena | SS27 | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena) |
+| 128 | Stefan Cooke | SS27 | 27 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke) |
+| 129 | Labrum London | SS27 | 40 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london) |
+| 130 | Mowalola | SS27 | 35 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola) |
+| 131 | Bora Aksu | SS27 | 31 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu) |
+| 132 | Di Petsa | SS27 | 40 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa) |
+| 133 | Emilia Wickstead | SS27 | 42 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead) |
+| 134 | Edeline Lee | SS27 | 37 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/edeline-lee) |
+| 135 | Aaron Esh | SS27 | 36 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh) |
+| 136 | Alessandra Rich | SS27 | 33 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich) |
+| 137 | Tolu Coker | SS27 | 17 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker) |
+| 138 | Patrick McDowell | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell) |
+| 139 | Eudon Choi | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi) |
+| 140 | Petra Fagerström | SS27, NewGen | 22 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom) |
+| 141 | Oscar Ouyang | SS27, NewGen | 28 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang) |
+| 142 | Charlie Constantinou | SS27, NewGen | 31 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou) |
+| 143 | Mark Fast | SS27 | 33 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mark-fast) |
+| 144 | Mithridate | SS27 | 47 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mithridate) |
+| 145 | Fashion East | SS27, the group show for new designers | 53 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/fashion-east) |
+| 146 | Pauline Dujancourt | SS27, NewGen | 29 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/pauline-dujancourt) |
+| 147 | 5000 | SS27 | 15 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/5000) |
+| 148 | Francesca Lake | SS27, NewGen | 16 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/francesca-lake) |
+
+**Showed in September 2026, not on the February 2027 line-up**
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 149 | Toga | SS27 | 35 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/toga) |
+| 150 | Roksanda | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/roksanda) |
+| 151 | Paolo Carzana | SS27 | 31 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/paolo-carzana) |
+| 152 | Masha Popova | SS27 | 19 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/masha-popova) |
+| 153 | Susan Fang (her AW24 show is #84) | SS27 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/susan-fang) |
+| 154 | Natasha Zinko | SS27 | 43 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/natasha-zinko) |
+| 155 | Yuhan Wang | SS27 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yuhan-wang) |
+| 156 | Talia Byre | SS27 | 29 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/talia-byre) |
+
+**On the February 2027 line-up, no Spring/Summer 2027 gallery on Vogue
+Runway:** Agro Studio, Karoline Vitto, Keburia, Kyle Ho, Leo Prothmann,
+Lueder, Paul Costelloe, Sage Nation, Sól Hansdóttir, Ten C, Yuhan Ao,
+\_J.L-A.L\_, Dreaming Eli, Feben, Ida Immendorff, John Richmond, Lucila Safdie,
+Maria Grachvogel, Raw Mango, Stephen Jones Millinery, Adon, CompletedWorks,
+Liberowe, Sarah Regensburger, Abigail Ajobi, KseniaSchnaider, Selasi,
+Sinead Gorey, A Letter, Liza Keane, Myat and Onalaja, plus the London
+College of Fashion and Central Saint Martins MA shows. Each needs photos
+from the brand or the British Fashion Council, credited as given
+("Courtesy of …"), before it can go in. Check again in February 2027.
+
 ### Already on the list
 
 Also controversial or badly received: Dior's "Clochard" couture SS00,
@@ -281,7 +355,7 @@ show (R25); Pyer Moss SS19 and Jacquemus SS20 (both on the site).
 
 ---
 
-## Reserve: needs another photo source (43)
+## Reserve: needs another photo source (48)
 
 | # | Brand | Show | Source |
 |---|---|---|---|
@@ -333,6 +407,22 @@ Reserve shows without a link are well documented; their sources are found
 during research.
 
 ---
+
+**The first fashion shows.** Added on 24 December 2026, so the archive
+starts where the runway did. No single show started it: dressmakers' own
+assistants wore the clothes in the shop, and couturiers moved step by step
+towards seasonal presentations
+([Encyclopedia.com, Fashion Shows](https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/fashion-shows)).
+These need museum or archive images and a `photo_limits` entry; a section
+on how the fashion show itself began belongs in their notes.
+
+| # | Brand | Show | Source |
+|---|---|---|---|
+| R44 | Charles Frederick Worth | His wife dressed in the house's newest designs to promenade in the Bois de Boulogne, Paris, 19th century (date the earliest documented occasion in research) | [Encyclopedia.com](https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/fashion-shows) |
+| R45 | Ehrich Brothers | The New York store's fashion show of 1903, likely the first in the United States | [Slate](https://slate.com/culture/2006/02/a-brief-history-of-the-fashion-show.html) |
+| R46 | Lucile | The theatre show for the opening of her New York branch, 1910, with named mannequins | [Encyclopedia.com](https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/fashion-shows) |
+| R47 | Paul Poiret | The tour with his mannequins through Europe, 1911 (and the United States, 1913) | [Encyclopedia.com](https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/fashion-shows) |
+| R48 | Jean Patou | The tour of the United States with his mannequins, 1924 | [Encyclopedia.com](https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/fashion-shows) |
 
 ## Coverage: themes, tags and gaps
 

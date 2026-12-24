@@ -118,6 +118,16 @@ it came from: this becomes the `claims` list in step 8.
    Times, WWD, the Guardian, the Independent, the Telegraph, Interview, i-D,
    Dazed. These say what the show was like on the day.
 3. **The designer's own words:** interviews, show notes, the house's archive.
+   **Look for the press release** for every show, recent ones above all:
+   the brand's own site or newsroom, the British Fashion Council or other
+   fashion-week pages, the show notes handed out at the show. Record it with
+   `type: "press-release"` and the brand (or council) as `publication`. Use
+   it for what the house says: the collection's title, the designer's stated
+   ideas, and the team (styling, casting, music, set, collaborators). Write
+   those as the house's account ("the show notes describe…"), and check
+   dates, venues and numbers against an independent source. Never take a
+   judgement from a press release. If a release is only on a password-only
+   press site, behind a sign-in, or shared by request, put it in `unread`.
 4. **Later long reads and books:** AnOther, SHOWstudio, exhibition
    catalogues, monographs.
 

@@ -257,6 +257,7 @@
         "type": {
           "enum": [
             "review",
+            "press-release",
             "book",
             "article",
             "catalogue",
