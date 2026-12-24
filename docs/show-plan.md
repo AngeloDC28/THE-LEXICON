@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 81 on the site · 0 in progress · 124
-candidates · 205 in all. 84 candidates have a Vogue Runway gallery; the
-other 40 are in the reserve and need photos from somewhere else. Reaching
-150 takes 69 of the 84, or swaps for any that drop out.
+**Status (24 December 2026):** 81 on the site · 0 in progress · 129
+candidates · 210 in all. 86 candidates have a Vogue Runway gallery; the
+other 43 are in the reserve and need photos from somewhere else. Reaching
+150 takes 69 of the 86, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -131,7 +131,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (84)
+## Candidates with a Vogue Runway gallery (86)
 
 ### 1990s (0)
 
@@ -251,6 +251,16 @@ All the 1990s candidates are on the site.
 | 115 | Barragán | SS23 (Mexico) | 27 · Daniele Oberrauch / Gorunway.com | [Remezcla](https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/) |
 | 116 | Lagos Space Programme | "Rock & Roll Consciousness", menswear AW25 (Nigeria) | 16 · Courtesy of Lagos Space Programme | [WWD via Yahoo](https://uk.style.yahoo.com/lagos-space-programme-hits-reset-152556230.html) |
 
+### Brands not yet on the site (2)
+
+Added for brands already on the brand list that have no show on the site.
+Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
+| 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
+
 ### Already on the list
 
 Also controversial or badly received: Dior's "Clochard" couture SS00,
@@ -271,7 +281,7 @@ show (R25); Pyer Moss SS19 and Jacquemus SS20 (both on the site).
 
 ---
 
-## Reserve: needs another photo source (40)
+## Reserve: needs another photo source (43)
 
 | # | Brand | Show | Source |
 |---|---|---|---|
@@ -315,6 +325,9 @@ show (R25); Pyer Moss SS19 and Jacquemus SS20 (both on the site).
 | R38 | Yeezy | Season 9, Paris, October 2022: the "White Lives Matter" shirts | [Variety](https://variety.com/2022/music/news/kanye-west-white-lives-matter-shirt-runway-show-1235391709) |
 | R39 | Indigenous New York Fashion Week | The first edition, September 2025 | [W](https://www.wmagazine.com/culture/indigenous-new-york-fashion-week-photos) |
 | R40 | Doublet | The SS21 runway at Rakuten Fashion Week Tokyo, October 2020 (Vogue's SS21 menswear gallery isn't this show) | [Hypebeast](https://hypebeast.com/2020/10/doublet-ss21-tokyo-fashion-week-runway-show) |
+| R41 | Tom Ford | The first womenswear show under his own name, SS11, for about 100 guests at his Madison Avenue store. Terry Richardson was the only photographer, so there is no runway gallery | [AFP via FashionNetwork](https://ww.fashionnetwork.com/news/Marc-jacobs-looks-to-70s-tom-ford-guards-his-secrets,123768.html) |
+| R42 | The Row | The first show on the Paris schedule, AW22 (no Vogue Runway gallery found) | [10 Magazine](https://10magazine.com/the-row-ready-to-wear-aw22/) |
+| R43 | Noir Kei Ninomiya | The first show, AW15, in the Comme des Garçons showroom in Paris (Vogue's galleries start at SS16) | [Fashion Headline](https://www.fashion-headline.com/en/article/16038) |
 
 Reserve shows without a link are well documented; their sources are found
 during research.
@@ -533,6 +546,15 @@ one, as a judgement retag.
   as a second geography value. The geography note now also counts
   Dolce & Gabbana AW15 under Neoclassical / Sacred Iconography. The
   Coverage counts include all thirty-six.
+- **Five brands without a show on the site:** Ralph Lauren's 50th-anniversary
+  show in Central Park (#117) and Fear of God's first runway show at the
+  Hollywood Bowl (#118) have Vogue Runway galleries. Vogue files the
+  Ralph Lauren show as Fall 2018, and its Spring 2019 page is the
+  February 2019 breakfast show. Tom Ford's own-label womenswear debut
+  (R41), The Row's first show on the Paris schedule (R42) and Noir Kei
+  Ninomiya's first show (R43) go to the reserve, because Vogue Runway has
+  no gallery for them. One source was read for each, and none of the five
+  was dropped.
 - **Second round:** 11 controversial or badly received shows, 6 landmark
   shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
   Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
