@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Proenza Schouler is the New York label of Jack McCollough and Lazaro Hernandez. Their autumn/winter 2013 collection was shown at New York Fashion Week in February 2013.\n\nThe season before, they had shown loud, busy prints that they said came from browsing the internet. This collection turned away from that almost completely. It was quiet, tailored and nearly all black and white, and its shapes looked back to couture and to a more grown-up, polished client.\n\nBy then much of fashion was designed and made with the help of computers, and McCollough and Hernandez had a name for experimenting with new fabrics and techniques, even when not every experiment worked. Their earlier collections had a playful, downtown edge. This one was aimed at a poised, grown-up woman, and it treated classic clothes such as tweed suits and cocktail dresses with a new seriousness.",
     "strategy": "The designers said the idea behind the collection was softness, in shape, colour and texture. The palette was almost all black and white, with small touches of pale colour such as mint, lilac and peach. Coats and jackets had rounded shoulders and nipped waists, skirts were slim and knee-length, and many looks were belted high.\n\nMuch of the work went into the fabrics, which were developed with new machine processes over many months. Several materials that look like tweed or lace are in fact made of leather. A few dresses were embroidered with long vertical lines of chain, and some skirts were made of long, feathery fringe.\n\nTowards the end the clothes moved towards evening, with wide sculpted belts, peplums and skirts in pale lace.\n\nThe sheer lace looks that closed the show are left out of the photos here.",
-    "critique": "The collection's strength is in its fabrics, because the new techniques are used to change how familiar clothes feel rather than to show off. From a distance the looks are classic suits, coats and shifts. Up close the tweed and lace turn out to be leather, which makes the technology part of the clothes instead of a gimmick laid on top.\n\nThe softness the designers spoke about is not always visible, because the strict black and white and the firm, sculpted shapes read as hard and graphic. The chain-embroidered dresses in particular feel made to be photographed, and they sit apart from the quieter idea behind the rest.\n\nThe turn away from the season before matters, because it showed the label moving from youthful novelty to polished, grown-up clothes without giving up its interest in invention."
+    "critique": "The collection's strength is in its fabrics, because the new techniques are used to change how familiar clothes feel rather than to show off. From a distance the looks are classic suits, coats and shifts. Up close the tweed and lace turn out to be leather, which makes the technology part of the clothes instead of a gimmick laid on top.\n\nThe softness the designers spoke about is not always visible, because the strict black and white and the firm, sculpted shapes read as hard and graphic. The chain-embroidered dresses in particular feel made to be photographed, and they sit apart from the quieter idea behind the rest.\n\nThe turn away from the season before matters, because it showed the label moving from youthful novelty to polished, grown-up clothes without giving up its interest in invention.",
+    "theory": "Richard Sennett is a sociologist who studies work. In The Craftsman (2008) he describes craftsmanship as the basic human wish to do a job well for its own sake. Good craft, in his account, means building skill through practice and paying attention to the work rather than to yourself. It also means a close partnership between head and hand, and between the person and the machine. He links it to what he calls material consciousness, an alertness to the stuff being worked, and he finds it in Roman brickmakers and Renaissance goldsmiths but also in computer programmers, doctors and cooks.\n\nA good cook shows it with a food processor as much as with a knife. The machine does the chopping, but the cook still judges by eye and touch when the dough or the sauce is right.\n\nFor clothes, Sennett raises the question of whether a machine extends the maker's skill or replaces it, a live question at a time when much of fashion is designed and made with computers.\n\nProenza Schouler's fabrics are a case of the machine serving the craft. The designers spent many months developing new machine processes for them, and from a distance the result looks classic, like the tweed coat in look 15 or the lacy jacket in look 12. Up close, several of the collection's tweeds and laces turn out to be leather. The machine was used to make a familiar cloth feel new, which is Sennett's partnership of hand and machine in practice. The white cocoon coat in look 5 shows the same patience with material, its thick, nubbly cloth shaped into a rounded swell.\n\nSennett also shows the limit. His craftsman works for the job's own sake, but a fashion collection also has to sell and to photograph well. The chain-embroidered dresses in looks 13 and 16 feel made for the camera more than for the wearer, and they sit apart from the quiet idea of softness behind the rest. The craft here also hides itself. Leather made to pass as tweed asks you not to notice the skill, while Sennett's workshops are places where apprentices learn by working beside masters, and skill that disguises itself is harder to pass on."
   },
   "photo_credit": "Marcus Tondo / InDigital | GoRunway",
   "image_source": {
@@ -541,6 +542,31 @@
       "url": "https://www.nytimes.com/2013/02/15/fashion/ralph-lauren-marchesa-proenza-schouler-calvin-klein-fashion-review.html",
       "type": "review",
       "note": "Written the day after the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    },
+    {
+      "author": "Richard Sennett",
+      "title": "The Craftsman",
+      "publication": "Yale University Press",
+      "date": "2009-03-31",
+      "url": "https://yalebooks.yale.edu/book/9780300151190/the-craftsman/",
+      "type": "book",
+      "note": "Paperback edition. Read: the publisher's description."
+    },
+    {
+      "title": "The Craftsman",
+      "publication": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780300119091",
+      "type": "article",
+      "note": "Review of the Yale hardback. Read in full."
+    },
+    {
+      "author": "Keith Tester",
+      "title": "The Book of the Week: The Craftsman",
+      "publication": "Times Higher Education",
+      "date": "2008-03-06",
+      "url": "https://www.timeshighereducation.com/books/the-book-of-the-week-the-craftsman/400967.article",
+      "type": "article",
+      "note": "Review. Read for the publication date of the book (7 February 2008) and its account of the workshop."
     }
   ]
 }

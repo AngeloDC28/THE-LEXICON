@@ -1,0 +1,28 @@
+{
+  "id": "gucci-aw18",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The Feminist Perspectives on the Body entry says Haraway published her Cyborg Manifesto in 1985, aiming to overcome the binary of nature and culture and to breach the boundaries between human and animal and between animal and machine. Her cyborg is a creature at once animal and machine in a world both natural and crafted, and with it she resists any appeal to a pure nature behind the body. The entry gives the 1991 reprint's title, 'A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the 1980s'",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminist-body/"
+      ]
+    },
+    {
+      "claim": "The Trans Philosophy entry describes Donna Haraway as a feminist science studies scholar",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/trans/"
+      ]
+    }
+  ],
+  "conflicts": [
+    "The provenance had dated Haraway's 'Cyborg Manifesto' to 1984. The Feminist Perspectives on the Body entry says it was published in 1985 (another entry dates its first version to 1983), so the provenance now says 1985, matching the Theory section."
+  ],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

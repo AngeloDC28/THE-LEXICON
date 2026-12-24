@@ -213,6 +213,20 @@
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
       ]
+    },
+    {
+      "claim": "The publisher's description says The Empire of Fashion traces fashion's change from an upper-class privilege into a vehicle of popular expression, closely following the rise of democratic values, and calls Lipovetsky a social philosopher. The English edition is dated 1994",
+      "in": "theory",
+      "sources": [
+        "https://press.princeton.edu/books/paperback/9780691102627/the-empire-of-fashion"
+      ]
+    },
+    {
+      "claim": "The description says Lipovetsky argues that mass-produced fashion offers many choices that let consumers become complex individuals, that superficiality fosters tolerance, and that people who can fulfil so many desires can lose their sense of identity",
+      "in": "theory",
+      "sources": [
+        "https://press.princeton.edu/books/paperback/9780691102627/the-empire-of-fashion"
+      ]
     }
   ],
   "conflicts": [

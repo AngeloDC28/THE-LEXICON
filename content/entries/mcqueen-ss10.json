@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Alexander McQueen showed Plato's Atlantis, his spring/summer 2010 collection, in Paris in October 2009. Its story was a dark forecast: as the ice caps melted and the seas rose, people would have to evolve to live under water again, back where life began.\n\nThe show was made with the photographer Nick Knight and streamed live on the internet, which was new for a fashion show. Shortly before it started, the singer Lady Gaga told her followers online that the show would play her new song, and huge numbers of people tried to watch.\n\nIn the hall, two cameras on large robotic arms moved up and down a white runway, filming the models and showing them on a screen behind. A film by Knight played on that screen as the show began.",
     "strategy": "The collection moved through the stages of that story. It began on land, in greens and browns with reptile prints, and moved into the water in aqua, blue and purple, with prints taken from sea creatures. Every print was made digitally and drawn for one particular garment, so the pattern is mirrored down the centre of the body and follows the cut.\n\nMost looks were short dresses with a fitted waist and a skirt that swells out at the hips, shaped with folds, pleats and padding. Sleeves were puffed and folded, and shoulders were built up. A few pieces of grey and black tailoring were cut away to show colour beneath, including a slim grey coat hollowed out at the front.\n\nThe models' hair was shaped into tall peaks, and they walked in huge platform shoes known as the Armadillo, curved like the hull of a ship or the armoured head of a sea creature, which hid the shape of the foot entirely. The last look is covered in shining paillettes like the scales of a fish.\n\nA few looks in sheer fabric are left out of the photos here.",
-    "critique": "The collection is a high point of McQueen's craft, because the technology serves the clothes instead of replacing them. Each digital print was drawn for one garment and placed to follow its cut, so pattern and shape were designed together. That is why the dresses still look new: the print is part of the construction, not decoration laid on top.\n\nIts weakness is repetition, because most of the show is the same short dress in a changing print. In the hall it could feel like one idea told many times, and the most original new shapes, such as the hollowed grey coat, are easy to miss among the prints.\n\nThe live stream changed what a fashion show could be. By planning the show for cameras and an audience watching online as much as for the people in the room, McQueen and Knight treated the runway as a broadcast. The story behind it, of a world flooded by melting ice, also gives the collection a weight that a show about clothes alone would not have."
+    "critique": "The collection is a high point of McQueen's craft, because the technology serves the clothes instead of replacing them. Each digital print was drawn for one garment and placed to follow its cut, so pattern and shape were designed together. That is why the dresses still look new: the print is part of the construction, not decoration laid on top.\n\nIts weakness is repetition, because most of the show is the same short dress in a changing print. In the hall it could feel like one idea told many times, and the most original new shapes, such as the hollowed grey coat, are easy to miss among the prints.\n\nThe live stream changed what a fashion show could be. By planning the show for cameras and an audience watching online as much as for the people in the room, McQueen and Knight treated the runway as a broadcast. The story behind it, of a world flooded by melting ice, also gives the collection a weight that a show about clothes alone would not have.",
+    "theory": "Marshall McLuhan was a Canadian communication theorist who became famous in the 1960s for studying how mass media change the way people think and behave. In Understanding Media (1964) he coined the phrase 'the medium is the message'. A medium is the form that information comes in, such as print, radio or television. McLuhan argued that the form matters more than whatever it carries, because each medium uses our senses in a different mix and so changes what we notice and how we take it in. The way a thing reaches us becomes part of what it means.\n\nA friend's news told face to face lands differently from the same words in a text message, even though the content is identical.\n\nFor clothes this matters because most people never see fashion in a room. They meet it in photographs and on screens, so the medium shapes which clothes succeed and even how they are designed.\n\nPlato's Atlantis was planned for the screen. It was streamed live on the internet, which was new for a fashion show, and huge numbers of people tried to watch. In the hall, cameras on robotic arms tracked the models along the runway and showed them on a screen behind, so even the guests watched a broadcast. The clothes suit that medium. Every print was made digitally and mirrored down the centre of the body, as in look 1 and the sea-creature dress in look 12, so each look reads at once as a symmetrical image. The Armadillo shoes in look 1 curve under the foot with no heel, a shape that photographs as something no longer quite human.\n\nMcLuhan's slogan stops fitting at the clothes themselves. It is often read to mean that content matters less than its channel, but here the content was made with great care, each print drawn for one garment so that it follows the cut. The screen also favoured some things over others. The prints read well online, while the most original new shapes, such as the grey coat hollowed out to show colour beneath in look 15, are easy to miss. The medium carried the show to a huge audience, but it also chose what that audience saw."
   },
   "photo_credit": "Marcio Madeira",
   "image_source": {
@@ -540,6 +541,24 @@
       "url": "https://www.metmuseum.org/art/collection/search/702246",
       "type": "archive",
       "note": "Museum record of a pair of the boots from the show."
+    },
+    {
+      "author": "Frank D. Zingrone",
+      "title": "Marshall McLuhan",
+      "publication": "The Canadian Encyclopedia",
+      "date": "2015-08-28",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/marshall-mcluhan",
+      "type": "article",
+      "note": "Published online 2012, last edited 2015. Read for his life, field and the meaning of \"the medium is the message\"."
+    },
+    {
+      "author": "Marshall McLuhan",
+      "title": "Understanding Media: The Extensions of Man",
+      "publication": "Routledge",
+      "date": "2001-05-18",
+      "url": "https://www.routledge.com/understanding-media/mcluhan/p/book/9780415253970",
+      "type": "book",
+      "note": "Second edition of the 1964 book. Read: the publisher's description."
     }
   ]
 }

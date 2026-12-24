@@ -1,0 +1,26 @@
+{
+  "id": "loewe-ss23",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The lecture notes give Freud's definition of the uncanny (1919) as the class of frightening things that leads back to what is known and familiar. They note that the only earlier study, by Ernst Jentsch (1906), tied the uncanny to the unfamiliar and to intellectual uncertainty, and that Freud disputes both",
+      "in": "theory",
+      "sources": [
+        "https://courses.washington.edu/freudlit/Uncanny.Notes.html"
+      ]
+    },
+    {
+      "claim": "The notes explain that heimlich means homely, familiar and comfortable but also concealed or secret, that unheimlich is its negation, and that for Freud the heimlich is also what is concealed from the self",
+      "in": "theory",
+      "sources": [
+        "https://courses.washington.edu/freudlit/Uncanny.Notes.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

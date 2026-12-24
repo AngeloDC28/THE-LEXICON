@@ -338,7 +338,8 @@
   "notes": {
     "provenance": "Nicolas Ghesquière showed Balenciaga's Spring/Summer 2007 collection in Paris in October 2006. He said he had been thinking of robotic articulation, car parts and droids, and of the androids in films such as Tron and The Terminator, and that the studio gathered documentation on robots from comics, movies and Japanese artists. He called it an expression of the future as it was perceived twenty years earlier. The pieces everyone talked about were the leggings, gold and articulated like armour and handmade from metal. 'I wanted to express the idea of artificial legs, robot legs,' he said. They were reported to be worth around 100,000 US dollars.",
     "strategy": "The collection is built on hard, shiny surfaces. 'We lacquered fabrics, we hand-wove vinyl, we plasticised horsehair,' Ghesquière said. There were skinny tailored jackets with gleaming strips of black vinyl at the shoulder, boxy, articulated jackets, skin-tight trousers in gunmetal and copper, cocktail dresses moulded in wet-look PVC, toughened leather biker jackets with stiff A-line skirts, and knitted copper dresses draped like a goddess's. Prints were based on computer circuitry and on magnified human cells. There was no volume, but there were layers and fake layers. Sunglasses looked like laboratory visors, and platform sandals were wrapped with BMX bike chains. The FIT museum holds a black patent leather sheath from the show, overlaid with wrapped, enamel-coated silk.",
-    "critique": "The leggings were extreme and the show short, sharp and theatrical, and they became among the most written-about pieces of the season, because they made the body look like a machine at a time when fashion was dressing it in nostalgia. Buyers doubted that anyone would rush out for C-3PO trousers, but Ghesquière insisted you could wear them with a T-shirt and that they were more modern than an evening dress. The show captured a mood for futurism in the Paris collections that season. Its strength is in how it looks backward and forward at once, imagining the future the way 1980s films did, and turning the body into a kind of machine through surface and shine."
+    "critique": "The leggings were extreme and the show short, sharp and theatrical, and they became among the most written-about pieces of the season, because they made the body look like a machine at a time when fashion was dressing it in nostalgia. Buyers doubted that anyone would rush out for C-3PO trousers, but Ghesquière insisted you could wear them with a T-shirt and that they were more modern than an evening dress. The show captured a mood for futurism in the Paris collections that season. Its strength is in how it looks backward and forward at once, imagining the future the way 1980s films did, and turning the body into a kind of machine through surface and shine.",
+    "theory": "Maurice Merleau-Ponty was a French philosopher of the mid-1900s. In Phenomenology of Perception (1945) he argued that we know our bodies from the inside, not as objects we look at. He called the background sense that tells us where our limbs are and what they can do the body schema. It works below conscious thought, so you do not work out where your hand is before you reach for a cup. It also changes with habit. Things we use often are taken into it until they feel like part of us.\n\nDriving is the usual example. An experienced driver parks close to other cars without measuring, because the car's size has become part of their sense of their own body.\n\nClothes matter here because they are the things most often taken in this way. People learn how wide a coat is or how a long skirt moves on stairs, and after a while they stop noticing. A new shape feels strange until the body learns it.\n\nGhesquière said he wanted artificial legs, robot legs, and the gold leggings in looks 13 and 15 are exactly that, handmade from metal and jointed like a robot's. The white leggings in look 12 have pads at the knee like robot joints, and look 14 straps gold metal at the knee like armour. Visor sunglasses and platform sandals wrapped in bike chains (look 3) turn the whole figure into a machine. The joints follow the leg's own hinges, which is Merleau-Ponty's point in metal, because a machine part only becomes yours when it moves the way your body already moves. Ghesquière insisted the leggings could be worn with a T-shirt, a bet that a body would take them in the way a driver takes in a car.\n\nThe theory stops fitting at the runway. Merleau-Ponty describes the body from the inside, over months of habit. The leggings were reported to be worth around 100,000 dollars and were made to be seen for a few seconds, so no body lived in them long enough to learn them. A photograph shows only the outside of a machine body, never what it feels like to wear one, and that inside view is the one his philosophy is about."
   },
   "sources": [
     {
@@ -362,6 +363,23 @@
       "publication": "The Museum at FIT",
       "url": "https://fashionmuseum.fitnyc.edu/objects/129490/evening-dress",
       "type": "archive"
+    },
+    {
+      "author": "Ted Toadvine",
+      "title": "Maurice Merleau-Ponty",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2023-09-28",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "type": "article",
+      "note": "Substantive revision of the 2016 entry. Read for the body schema and the habit body in Phenomenology of Perception (1945)."
+    },
+    {
+      "author": "Jack Reynolds",
+      "title": "Merleau-Ponty, Maurice",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/merleau/",
+      "type": "article",
+      "note": "Read for its account of how a car is absorbed into the body schema."
     }
   ],
   "photo_credit": "Marcio Madeira",

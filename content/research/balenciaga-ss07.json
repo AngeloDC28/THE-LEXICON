@@ -1,0 +1,26 @@
+{
+  "id": "balenciaga-ss07",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The Merleau-Ponty entry explains the body schema, from Phenomenology of Perception (1945), as a system of bodily movements and spatial equivalences working before conscious thought, which gives us our direct sense of our own movements. It also describes the habit body, built up from layers of past activity",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/merleau-ponty/"
+      ]
+    },
+    {
+      "claim": "The encyclopedia account of Merleau-Ponty uses driving as its example: an experienced driver knows the dimensions of the car and parks without monitoring it, because the car is absorbed into the body schema almost as precisely as our own sense of space",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/merleau/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

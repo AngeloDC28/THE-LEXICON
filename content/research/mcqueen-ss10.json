@@ -248,6 +248,21 @@
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen/slideshow/collection"
       ]
+    },
+    {
+      "claim": "The encyclopedia entry calls McLuhan (1911–1980) a communication theorist who became internationally famous in the 1960s for his studies of the effects of mass media on thought and behaviour, and says Understanding Media (1964) made his reputation worldwide",
+      "in": "theory",
+      "sources": [
+        "https://www.thecanadianencyclopedia.ca/en/article/marshall-mcluhan"
+      ]
+    },
+    {
+      "claim": "The entry explains that each medium's form arranges the senses in a different ratio and so creates new forms of awareness, and that this is the sense in which the medium is the message. The publisher's page says McLuhan coined the phrase in 1964",
+      "in": "theory",
+      "sources": [
+        "https://www.thecanadianencyclopedia.ca/en/article/marshall-mcluhan",
+        "https://www.routledge.com/understanding-media/mcluhan/p/book/9780415253970"
+      ]
     }
   ],
   "conflicts": [
