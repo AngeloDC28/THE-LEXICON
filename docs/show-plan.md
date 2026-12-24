@@ -339,33 +339,30 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 15 | Mugler "Les Insectes" #10, Chalayan "Between" #12, Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 16 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
-| Street to runway | 4 | Perry Ellis #3, Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
-| Borders and belonging | 2 | Xuly Bët #7, Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
-| Technology and the future | 1 | Chalayan SS07 #19, McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 7 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Fashion vs. fashion | 17 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Street to runway | 5 | Perry Ellis #3, Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Borders and belonging | 3 | Xuly Bët #7, Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
+| Technology and the future | 3 | Chalayan SS07 #19, McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
+| Who is looking | 2 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
-Six of the seven "Who is looking" shows are there only by default: their
-`politics` tags match no theme. Only Prada SS96 is there for a reason
-(feminist theory). Coperni SS23 and Gaultier SS94 carry technology and
-globalisation tags but land in "Changing the body", because Body Politics
-is tested first.
+Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
+land in "Changing the body", because Body Politics is tested first.
 
-### Tags that need a judgement (not yet changed)
+### Politics tags changed on 24 December 2026
 
-These `politics` tags aren't on the official list. Each needs a decision
-against the show's notes before it changes, because it moves the show to
-another theme on the site.
+These eight shows had `politics` tags that weren't on the official list,
+so six of them sat in "Who is looking" only by default. They now use
+official values; five moved theme.
 
-| Show | Politics now | Suggested | Theme now → after |
+| Show | Was | Now | Theme before → after |
 |---|---|---|---|
 | browne-aw12 | The Macabre \| Subversion of Traditional Femininity | Feminist Theory & The Subverted Gaze | Who is looking (default) → Who is looking |
 | green-ss15 | Gender Transgression & Fluidity | Gender Deconstruction & Fluidity | Who is looking (default) → Street to runway |
 | gucci-aw18 | Post-Humanism \| Identity Fluidity & Hybridity \| Anti-Essentialism | Techno-Politics & Digital Identities | Who is looking (default) → Technology and the future |
-| klein-aw17 | American Identity & Nationalism \| Class Dynamics & Anti-Elitism \| Gender Fluidity & Americana | Globalisation & Cultural Hybridity \| Class Dynamics & Anti-Elitism | Fashion vs. fashion → Fashion vs. fashion (without Class Dynamics: Borders and belonging) |
+| klein-aw17 | American Identity & Nationalism \| Class Dynamics & Anti-Elitism \| Gender Fluidity & Americana | Globalisation & Cultural Hybridity \| Class Dynamics & Anti-Elitism | Fashion vs. fashion → Fashion vs. fashion |
 | loewe-ss23 | Post-Digital Reality \| The Absurd and Hyper-Surrealism \| Natural Artifice | Techno-Politics & Digital Identities \| Ecological Politics & Resource Extraction | Who is looking (default) → Technology and the future |
-| miyake-ss95 | Industrial Production \| East and West | Globalisation & Cultural Hybridity | Who is looking (default) → Borders and belonging (with Labour Politics: Fashion vs. fashion) |
-| serre-ss20 | Eco-Futurism & Climate Anxiety \| Upcycling as Institutional Critique | Ecological Politics & Resource Extraction \| Anti-Consumerism & Institutional Critique | Fashion vs. fashion → Fashion vs. fashion (ecology alone: Technology and the future) |
+| miyake-ss95 | Industrial Production \| East and West | Globalisation & Cultural Hybridity | Who is looking (default) → Borders and belonging |
+| serre-ss20 | Eco-Futurism & Climate Anxiety \| Upcycling as Institutional Critique | Ecological Politics & Resource Extraction \| Anti-Consumerism & Institutional Critique | Fashion vs. fashion → Fashion vs. fashion |
 | vuitton-ss08 | Art and Commerce | Anti-Consumerism & Institutional Critique | Who is looking (default) → Fashion vs. fashion |
 
 `materials`, `anatomy` and `theories` are mostly free text on the older
