@@ -5,12 +5,12 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=3d3f8e0';
-import { AppState, isYearFiltered, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=3d3f8e0';
-import { getFilteredEntries } from './search-engine.js?v=3d3f8e0';
-import { getTranslation } from './translations.js?v=3d3f8e0';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=3d3f8e0';
-import { safeCover } from './categories.js?v=3d3f8e0';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=b557a55';
+import { AppState, isYearFiltered, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=b557a55';
+import { getFilteredEntries } from './search-engine.js?v=b557a55';
+import { getTranslation } from './translations.js?v=b557a55';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=b557a55';
+import { safeCover } from './categories.js?v=b557a55';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {
@@ -67,7 +67,7 @@ export function renderImageGrid(archiveData, callbacks) {
         <div class="text-xs font-mono uppercase tracking-widest text-black/40 dark:text-white/40 mb-3">${getTranslation('null_set', lang)}</div>
         <div class="t-mono-xs font-mono text-black/30 dark:text-white/30 mb-4">${getTranslation('null_set_desc', lang)}</div>
         ${filtersList}
-        <button type="button" id="btn-reset-filters-null" class="border border-black dark:border-white t-mono-xs font-mono uppercase tracking-widest px-4 py-2 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">${getTranslation('btn_reset_system', lang)}</button>
+        <button type="button" id="btn-reset-filters-null" class="border border-black dark:border-white t-mono-xs font-mono uppercase tracking-widest px-4 py-2 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">${getTranslation('btn_reset_system', lang)}</button>
       </div>`;
     $('btn-reset-filters-null')?.addEventListener('click', () => {
       AppState.filters = emptyFilters();
@@ -100,7 +100,7 @@ export function renderImageGrid(archiveData, callbacks) {
       const tagColor = `--c-${tagCategory}`;
       const catTip   = getTranslation(`cat_tip_${tagCategory}`, AppState.language);
 
-      const hotspotCount = imgs.reduce((n, im) => n + (im?.hotspots || []).length, 0);
+      const hotspotCount = imgs.reduce((n, im) => n + (im?.hotspots ? im.hotspots.length : (im?.hs || 0)), 0);
       const hotspotBadge = hotspotCount > 0
         ? `<div class="grid-cell-hotspot-badge" aria-hidden="true">◉ ${hotspotCount} note${hotspotCount > 1 ? 's' : ''}</div>`
         : '';
@@ -216,7 +216,7 @@ export function renderEntryList(archiveData, callbacks) {
       <div role="status" aria-live="polite" class="p-6 border border-black/10 dark:border-white/10 m-4">
         <p class="t-mono-xs font-mono uppercase tracking-[0.2em] text-acid mb-2">FILTER NULL</p>
         <p class="t-mono-sm font-mono text-black/70 dark:text-white/70 mb-3">${emptyMsg}</p>
-        ${hasActiveFilters ? `<button type="button" id="btn-clear-all-filters" class="t-mono-xs font-mono font-bold uppercase tracking-[0.2em] border border-current px-3 py-1.5 hover:bg-acid hover:text-black hover:border-acid transition-colors focus-ring">${t('clear_all_filters') || 'CLEAR FILTERS'}</button>` : ''}
+        ${hasActiveFilters ? `<button type="button" id="btn-clear-all-filters" class="t-mono-xs font-mono font-bold uppercase tracking-[0.2em] border border-current px-3 py-1.5 hover:bg-acid hover:text-onacid hover:border-acid transition-colors focus-ring">${t('clear_all_filters') || 'CLEAR FILTERS'}</button>` : ''}
       </div>`;
     return;
   }

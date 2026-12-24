@@ -1,0 +1,26 @@
+{
+  "id": "simons-aw01",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Thornton's Club Cultures (1995) reworks Bourdieu's cultural capital as subcultural capital, a form of being in the know that is learned outside formal education and can be embodied or objectified in style",
+      "in": "theory",
+      "sources": [
+        "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html"
+      ]
+    },
+    {
+      "claim": "Thornton argues that media are integral to the formation of subcultures: some media legitimate a scene or preserve its esoteric knowledge, while others popularise it and are seen to sell out",
+      "in": "theory",
+      "sources": [
+        "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

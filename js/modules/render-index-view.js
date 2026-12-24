@@ -10,14 +10,14 @@
  * Keyboard-navigable (j/k for rows, Enter to open, /, ?, V, I).
  * Toggle persists in localStorage as 'lexicon.view-mode' (visual | index).
  */
-import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=3d3f8e0';
-import { AppState, isYearFiltered } from './core-state.js?v=3d3f8e0';
-import { getFilteredEntries } from './search-engine.js?v=3d3f8e0';
-import { getTranslation } from './translations.js?v=3d3f8e0';
+import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=b557a55';
+import { AppState, isYearFiltered } from './core-state.js?v=b557a55';
+import { getFilteredEntries } from './search-engine.js?v=b557a55';
+import { getTranslation } from './translations.js?v=b557a55';
 
 // Axis mapping and names live in categories.js (shared with the build
 // scripts); re-exported here so existing imports keep working.
-import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=3d3f8e0';
+import { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName } from './categories.js?v=b557a55';
 export { getTagCategory, CATEGORY_LABELS, categoryLabel, CATEGORY_PLAIN, categoryPlain, seasonName };
 
 // Extract a short label from a long politics tag.
@@ -197,7 +197,7 @@ export function renderIndexView(archiveData, resetPage = false) {
     const focused = idx === _focusedRowIndex ? 'focused' : '';
 
     // STATUS: hotspot count + note completeness
-    const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots?.length || 0), 0);
+    const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots ? img.hotspots.length : (img?.hs || 0)), 0);
     const noteCount = (entry.note_keys || ['provenance', 'critique', 'strategy', 'theory'].filter(k => entry.notes?.[k])).length;
     const statusParts = [];
     if (hotspotCount > 0) statusParts.push(`◉ ${hotspotCount} notes`);

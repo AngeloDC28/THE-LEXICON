@@ -59,16 +59,18 @@ function light(entry) {
   return {
     ...rest,
     note_keys: NOTE_KEYS.filter(k => notes?.[k]),
-    images: (entry.images || []).map(img => ({
+    // Hotspots are only needed once a show is open, so database.js keeps
+    // just their count (hs); the spots come with the show's own file.
+    images: (entry.images || []).map(({ hotspots, ...img }) => ({
       ...img,
-      hotspots: (img.hotspots || []).map(({ description, ...spot }) => spot),
+      hs: (hotspots || []).length,
     })),
   };
 }
 
 const searchText = (entry) => [
   ...NOTE_KEYS.map(k => entry.notes?.[k] || ''),
-  ...(entry.images || []).flatMap(img => (img.hotspots || []).map(s => s.description || '')),
+  ...(entry.images || []).flatMap(img => (img.hotspots || []).map(s => `${s.label || ''} ${s.description || ''}`.trim())),
 ].filter(Boolean).join(' ');
 
 const banner = `/**

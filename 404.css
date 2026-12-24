@@ -29,7 +29,7 @@ body {
   font-size: 56px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  color: #CCFF00;
+  color: #C4807A;
   margin: 0 0 4px 0;
   line-height: 1;
 }
@@ -48,8 +48,8 @@ body {
 }
 a.cta {
   display: inline-block;
-  border: 1px solid #CCFF00;
-  color: #CCFF00;
+  border: 1px solid #C4807A;
+  color: #C4807A;
   text-decoration: none;
   padding: 12px 20px;
   font-size: 12px;
@@ -59,9 +59,9 @@ a.cta {
   transition: background 0.15s, color 0.15s;
 }
 a.cta:hover, a.cta:focus-visible {
-  background: #CCFF00;
+  background: #C4807A;
   color: #000;
-  outline: 2px solid #CCFF00;
+  outline: 2px solid #C4807A;
   outline-offset: 2px;
 }
 .meta {
@@ -75,5 +75,5 @@ a.cta:hover, a.cta:focus-visible {
 .sub { margin-top: 24px; }
 .links, .shows { font-size: 14px; line-height: 1.8; }
 .links a, .shows a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.links a:hover, .shows a:hover { color: #CCFF00; }
+.links a:hover, .shows a:hover { color: #C4807A; }
 .shows { list-style: none; padding: 0; margin: 8px 0 0; }

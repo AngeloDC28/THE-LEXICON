@@ -1,0 +1,26 @@
+{
+  "id": "ackermann-aw14",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Entwistle's chapter (Buy This Book, Routledge, 1997) describes 1980s power dressing as a uniform for the business or executive woman: a tailored skirt suit with shoulder pads in grey, blue or navy, with token feminine touches such as bows and discreet jewellery",
+      "in": "theory",
+      "sources": [
+        "https://www.taylorfrancis.com/chapters/edit/10.4324/9781315004853-24/power-dressing-construction-career-woman-joanne-entwistle"
+      ]
+    },
+    {
+      "claim": "The chapter starts from dress manuals such as John T. Molloy's Women: Dress for Success, which presented this wardrobe as the way for women to reach positions of power in a man's world of work",
+      "in": "theory",
+      "sources": [
+        "https://www.taylorfrancis.com/chapters/edit/10.4324/9781315004853-24/power-dressing-construction-career-woman-joanne-entwistle"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

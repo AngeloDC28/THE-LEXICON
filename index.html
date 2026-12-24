@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/js/boot.js?v=3d3f8e0"></script>
+  <script src="/js/boot.js?v=b557a55"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>THE LEXICON — fashion history, indexed analytically</title>
@@ -10,7 +10,7 @@
        a binary asset. Black square with acid-green 'L' monogram. -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#FAF9F6">
   <meta name="asset-base" content="/public">
 
   <!-- SEO & Social Meta Tags -->
@@ -77,7 +77,7 @@
   <link rel="preload" href="/public/fonts/eb-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/public/fonts/fonts.css" />
 
-  <link rel="stylesheet" href="/index.css?v=3d3f8e0" />
+  <link rel="stylesheet" href="/index.css?v=b557a55" />
 </head>
 
 <body>
@@ -268,13 +268,13 @@
         <!-- Mobile Quick Nav (top of drawer, immediately visible) -->
         <div id="mobile-quick-nav" class="lg:hidden border-b-[1px] border-black/80 dark:border-white/20 shrink-0 bg-overlay dark:bg-darkSurface">
           <div class="grid grid-cols-3 gap-px bg-black/10 dark:bg-white/10">
-            <button type="button" id="btn-folders-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Folders</button>
-            <button type="button" id="btn-auth-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Sign In</button>
-            <button type="button" id="btn-lang-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Lang</button>
-            <button type="button" id="btn-theme-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Theme</button>
-            <a href="/about" id="btn-about-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring flex items-center justify-center">About</a>
-            <a href="/glossary" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring flex items-center justify-center">Glossary</a>
-            <button type="button" id="btn-contact-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-black focus-ring">Contact</button>
+            <button type="button" id="btn-folders-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring">Folders</button>
+            <button type="button" id="btn-auth-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring">Sign In</button>
+            <button type="button" id="btn-lang-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring">Lang</button>
+            <button type="button" id="btn-theme-toggle-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring">Theme</button>
+            <a href="/about" id="btn-about-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring flex items-center justify-center">About</a>
+            <a href="/glossary" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring flex items-center justify-center">Glossary</a>
+            <button type="button" id="btn-contact-mobile" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] bg-bone dark:bg-darkBase px-2 py-3 min-h-[48px] active:bg-acid active:text-onacid focus-ring">Contact</button>
           </div>
         </div>
 
@@ -288,7 +288,7 @@
 
         <!-- Search -->
         <div id="search-wrapper" class="border-b-[1px] border-black/80 dark:border-white/20 p-3 shrink-0">
-          <div id="active-folder-indicator" class="hidden mb-2 p-2 bg-black text-white dark:bg-acid dark:text-black flex justify-between items-center t-mono-xs font-mono uppercase tracking-widest">
+          <div id="active-folder-indicator" class="hidden mb-2 p-2 bg-black text-white dark:bg-acid dark:text-onacid flex justify-between items-center t-mono-xs font-mono uppercase tracking-widest">
             <span>Filtering: <span id="active-folder-name"></span></span>
             <button type="button" id="btn-clear-folder-filter" aria-label="Clear active folder filter" class="underline min-h-[44px] px-2 focus-ring">Clear</button>
           </div>
@@ -313,7 +313,7 @@
               <span id="filter-result-count" class="text-[8px] font-mono opacity-40 uppercase tracking-widest hidden"></span>
             </div>
             <div id="saved-search-bar" class="flex flex-wrap items-center gap-1.5 mt-1">
-              <button type="button" id="btn-save-search" class="hidden text-[8px] font-bold font-mono uppercase tracking-[0.1em] border border-acid text-acid px-2 py-1 min-h-[28px] hover:bg-acid hover:text-black transition-colors focus-ring" aria-label="Save the current search and filters">+ Save search</button>
+              <button type="button" id="btn-save-search" class="hidden text-[8px] font-bold font-mono uppercase tracking-[0.1em] border border-acid text-acid px-2 py-1 min-h-[28px] hover:bg-acid hover:text-onacid transition-colors focus-ring" aria-label="Save the current search and filters">+ Save search</button>
               <div id="saved-search-list" class="flex flex-wrap gap-1.5" role="list" aria-label="Saved searches"></div>
             </div>
           </div>
@@ -415,7 +415,7 @@
               <div>
                 <div class="hero-eyebrow"><span class="hero-bar"></span>FASHION HISTORY, EXPLAINED</div>
                 <h2 class="hero-headline">See where every fashion idea <em>actually</em> came from.</h2>
-                <p class="hero-sub">45 famous fashion shows, explained: what they meant, where the ideas came from, and what they inspired.</p>
+                <p class="hero-sub">Famous fashion shows, explained: what they meant, where the ideas came from, and what they inspired.</p>
                 <div class="hero-actions">
                   <button id="btn-dismiss-orientation" class="hero-btn-pri" type="button">Start exploring →</button>
                   <button id="btn-hero-search" class="hero-btn-sec" type="button">Search</button>
@@ -679,7 +679,7 @@
             <!-- CENTER: Image Sector -->
             <div id="detail-image-sector" class="flex-1 relative flex flex-col items-center justify-center p-4 lg:p-12 border-r border-white/10">
               <div id="detail-image-wrapper" class="relative inline-block max-w-full max-h-full">
-                <div id="scan-line" class="hidden absolute left-0 right-0 h-[2px] bg-acid shadow-[0_0_15px_#CCFF00] z-[5] pointer-events-none"></div>
+                <div id="scan-line" class="hidden absolute left-0 right-0 h-[2px] bg-acid shadow-[0_0_15px_var(--acid)] z-[5] pointer-events-none text-onacid"></div>
                 <div id="accent-glow" class="absolute inset-0 pointer-events-none opacity-40 mix-blend-screen z-[1]"></div>
                 <picture>
                   <source id="detail-image-webp" type="image/webp" srcset="" />
@@ -807,7 +807,7 @@
             <button type="button" id="btn-nexus-mobile" aria-label="Open Nexus" class="flex flex-col items-center justify-center gap-0.5 border border-white/20 text-white py-2 text-[8px] font-bold uppercase tracking-wider min-h-[48px] focus-ring">
               <span class="t-mono-base leading-none">◈</span><span class="btn-label-mobile">Nexus</span>
             </button>
-            <button type="button" id="btn-save-folder-mobile" aria-label="Save to folder" class="flex flex-col items-center justify-center gap-0.5 bg-acid text-black py-2 text-[8px] font-bold uppercase tracking-wider min-h-[48px] focus-ring">
+            <button type="button" id="btn-save-folder-mobile" aria-label="Save to folder" class="flex flex-col items-center justify-center gap-0.5 bg-acid text-onacid py-2 text-[8px] font-bold uppercase tracking-wider min-h-[48px] focus-ring">
               <span class="t-mono-base leading-none">★</span><span class="btn-label-mobile">Save</span>
             </button>
           </div>
@@ -837,7 +837,7 @@
     <!-- CITE ENTRY MODAL -->
     <div id="cite-modal" class="hidden fixed inset-0 z-[6000] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="cite-modal-title">
       <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" data-modal-backdrop="cite"></div>
-      <div class="relative w-full max-w-xl bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_#CCFF00] p-6 flex flex-col max-h-[85vh] overflow-y-auto">
+      <div class="relative w-full max-w-xl bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_var(--acid)] p-6 flex flex-col max-h-[85vh] overflow-y-auto">
         <button type="button" data-modal-close="cite" class="absolute top-4 right-4 text-xs font-bold uppercase tracking-wider hover:opacity-70 focus-ring" aria-label="Close">X</button>
         <h2 id="cite-modal-title" class="text-sm font-bold font-mono uppercase tracking-[0.1em] mb-1 border-b border-black dark:border-white pb-2">Cite This Entry</h2>
         <p id="cite-modal-subtitle" class="t-mono-xs font-mono opacity-60 uppercase tracking-wide mb-5">For academic and editorial reference.</p>
@@ -846,7 +846,7 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-chicago-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Chicago (17th)</span>
-              <button type="button" data-cite-copy="chicago" aria-label="Copy Chicago citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="chicago" aria-label="Copy Chicago citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-chicago" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
@@ -854,7 +854,7 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">MLA (9th)</span>
-              <button type="button" data-cite-copy="mla" aria-label="Copy MLA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="mla" aria-label="Copy MLA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-mla" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
@@ -862,7 +862,7 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">APA (7th)</span>
-              <button type="button" data-cite-copy="apa" aria-label="Copy APA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="apa" aria-label="Copy APA citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-apa" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
@@ -870,7 +870,7 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Harvard</span>
-              <button type="button" data-cite-copy="harvard" aria-label="Copy Harvard citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="harvard" aria-label="Copy Harvard citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-harvard" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-words bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
@@ -878,7 +878,7 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-bibtex-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">BibTeX</span>
-              <button type="button" data-cite-copy="bibtex" aria-label="Copy BibTeX citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="bibtex" aria-label="Copy BibTeX citation" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-bibtex" class="t-mono-sm font-mono leading-relaxed whitespace-pre bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3 overflow-x-auto"></pre>
           </div>
@@ -886,14 +886,14 @@
           <div>
             <div class="flex items-baseline justify-between mb-2">
               <span id="cite-url-label" class="t-mono-xs font-bold font-mono uppercase tracking-[0.15em]">Permalink</span>
-              <button type="button" data-cite-copy="url" aria-label="Copy permalink URL" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-black transition-colors focus-ring">Copy</button>
+              <button type="button" data-cite-copy="url" aria-label="Copy permalink URL" class="cite-copy-btn t-mono-xs font-mono uppercase tracking-widest border border-current px-2 py-1 min-h-[44px] hover:bg-black hover:text-white dark:hover:bg-acid dark:hover:text-onacid transition-colors focus-ring">Copy</button>
             </div>
             <pre id="cite-url" class="t-mono-sm font-mono leading-relaxed whitespace-pre-wrap break-all bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 p-3"></pre>
           </div>
         </div>
 
         <div class="mt-6 pt-4 border-t border-black/10 dark:border-white/10">
-          <button type="button" id="btn-print-entry" class="w-full flex items-center justify-center gap-2 t-mono-xs font-bold tracking-widest uppercase border-2 border-black dark:border-acid bg-black dark:bg-acid text-white dark:text-black px-2 py-3 min-h-[48px] hover:bg-transparent hover:text-black dark:hover:bg-transparent dark:hover:text-acid transition-colors focus-ring"><span aria-hidden="true">⎙</span> Print / Save as PDF</button>
+          <button type="button" id="btn-print-entry" class="w-full flex items-center justify-center gap-2 t-mono-xs font-bold tracking-widest uppercase border-2 border-black dark:border-acid bg-black dark:bg-acid text-white dark:text-onacid px-2 py-3 min-h-[48px] hover:bg-transparent hover:text-black dark:hover:bg-transparent dark:hover:text-acid transition-colors focus-ring"><span aria-hidden="true">⎙</span> Print / Save as PDF</button>
           <p class="t-mono-xs font-mono opacity-50 text-center mt-2">Outputs a reader-friendly page: image, notes, metadata, and permalink.</p>
         </div>
       </div>
@@ -940,7 +940,7 @@
     <!-- SAVE TO FOLDER MODAL -->
     <div id="save-folder-modal" class="hidden fixed inset-0 z-[5000] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="save-folder-modal-title">
       <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" data-modal-backdrop="save-folder" aria-hidden="true"></div>
-      <div class="relative w-full max-w-md bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_#CCFF00] p-6 flex flex-col max-h-[80vh]">
+      <div class="relative w-full max-w-md bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_var(--acid)] p-6 flex flex-col max-h-[80vh]">
         <button type="button" data-modal-close="save-folder" class="absolute top-4 right-4 text-xs font-bold uppercase tracking-wider hover:opacity-70 focus-ring" aria-label="Close">X</button>
         <h2 id="save-folder-modal-title" class="text-sm font-bold font-mono uppercase tracking-[0.1em] mb-4 border-b border-black dark:border-white pb-2">Save to Archival Folder</h2>
         <div class="flex-1 overflow-y-auto mb-6 space-y-2" id="folder-list-container"></div>
@@ -948,7 +948,7 @@
           <label for="new-folder-name" class="block t-mono-xs font-bold uppercase tracking-widest mb-2">Create New Folder</label>
           <div class="flex gap-2">
             <input type="text" id="new-folder-name" autocomplete="off" autocorrect="off" spellcheck="false" maxlength="60" class="flex-1 bg-transparent border border-black dark:border-white p-2 min-h-[44px] t-mono-xs font-mono uppercase focus:outline-none focus:border-acid dark:focus:border-acid" placeholder="FOLDER_TITLE" />
-            <button type="button" id="btn-create-folder" class="border border-black dark:border-white bg-black dark:bg-acid text-white dark:text-black px-4 py-2 min-h-[44px] t-mono-xs font-bold uppercase tracking-widest focus-ring">Create</button>
+            <button type="button" id="btn-create-folder" class="border border-black dark:border-white bg-black dark:bg-acid text-white dark:text-onacid px-4 py-2 min-h-[44px] t-mono-xs font-bold uppercase tracking-widest focus-ring">Create</button>
           </div>
         </div>
       </div>
@@ -957,7 +957,7 @@
     <!-- KEYBOARD SHORTCUTS HELP MODAL (?) -->
     <div id="kbd-help-modal" class="hidden fixed inset-0 z-[3000] flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="kbd-help-title">
       <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" data-modal-backdrop="kbd-help" aria-hidden="true"></div>
-      <div class="relative w-full max-w-xl bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_#CCFF00] p-6 font-mono">
+      <div class="relative w-full max-w-xl bg-bone dark:bg-darkBase border border-black dark:border-white shadow-[4px_4px_0_0_#000] dark:shadow-[4px_4px_0_0_var(--acid)] p-6 font-mono">
         <button type="button" data-modal-close="kbd-help" class="absolute top-3 right-3 text-sm font-bold uppercase tracking-wider hover:opacity-70 focus-ring p-2" aria-label="Close keyboard shortcuts">X</button>
         <h2 id="kbd-help-title" class="text-sm font-bold uppercase tracking-[0.2em] mb-4 border-b border-black dark:border-white pb-2">Keyboard Shortcuts</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 t-mono-xs uppercase tracking-wider">
@@ -1158,7 +1158,7 @@
     </div>
 
     <!-- MAIN ENTRY POINT -->
-    <script type="module" src="/js/app.js?v=3d3f8e0"></script>
+    <script type="module" src="/js/app.js?v=b557a55"></script>
 
   </div>
 

@@ -41,7 +41,7 @@
  * Theory (notes.theory, docs/theory-plan.md): checked whenever a show has
  * one, and required for every show published on or after
  * THEORY_REQUIRED_FROM (until then, shows without one are only counted):
- *   - 120–300 words, naming at least one theorist from THEORISTS and citing
+ *   - 180–380 words, naming at least one theorist from THEORISTS and citing
  *     the work with its year
  *   - at least 2 claims in the research file with "in": "theory"
  *   - different thinking for different houses: two shows by different
@@ -117,7 +117,7 @@ const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund', 'Maria
 // ── Theory ────────────────────────────────────────────────────────────────
 // Shows published on or after this date must have notes.theory. Set when the
 // backfill starts (docs/theory-plan.md); null = not yet required.
-const THEORY_REQUIRED_FROM = null;
+const THEORY_REQUIRED_FROM = '2026-12-25';
 // Culture theorists and academics the Theory section may rest on. Ambiguous
 // surnames are listed in full. Add a name here when a show genuinely needs
 // someone new; the list is a check on spelling and variety, not a canon.
@@ -232,7 +232,7 @@ function auditShow(e) {
     if (THEORY_REQUIRED_FROM && String(e.published || '') >= THEORY_REQUIRED_FROM) add('no Theory section (notes.theory): docs/theory-plan.md');
   } else {
     const tw = words(theory);
-    if (tw < 120 || tw > 300) add(`theory ${tw} words (120–300)`);
+    if (tw < 180 || tw > 380) add(`theory ${tw} words (180–380)`);
     const who = theoristsIn(theory);
     if (!who.length) add('theory names no theorist from THEORISTS (audit-shows.mjs): add the name there if it is genuinely missing');
     if (!/\b(1[5-9]\d\d|20[0-2]\d)\b/.test(theory)) add('theory cites no work: give the title and year of the book or essay');
@@ -262,6 +262,18 @@ function auditShow(e) {
   // ── Research ──
   if (!research) {
     add(`no research file (${researchPath}): see docs/adding-a-show.md`);
+    return { issues, notes };
+  }
+  // An older show not yet brought up to standard may have a research file
+  // holding only its Theory claims (docs/theory-plan.md). Check those, and
+  // count the rest as the one missing-research finding it had before.
+  const theoryOnly = legacy.has(e.id) && !(research.photos || []).length
+    && (research.claims || []).length > 0 && (research.claims || []).every((c) => c.in === 'theory');
+  if (theoryOnly) {
+    add(`research file holds only Theory claims (${researchPath}): photos and facts not yet recorded`);
+    const srcUrls = new Set((e.sources || []).map((x) => x.url));
+    if (research.claims.length < 2) add('fewer than 2 claims with "in": "theory"');
+    for (const c of research.claims) if (!(c.sources || []).length || (c.sources || []).some((u) => !srcUrls.has(u))) add(`theory claim cites a source not listed on the show: "${String(c.claim).slice(0, 60)}"`);
     return { issues, notes };
   }
   if (research.id !== e.id) add(`research file id "${research.id}" doesn't match`);

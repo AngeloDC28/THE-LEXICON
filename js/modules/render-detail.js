@@ -2,15 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, viewportAtLeast } from './core-utils.js?v=3d3f8e0';
-import { AppState, updateHash } from './core-state.js?v=3d3f8e0';
-import { getFilteredEntries } from './search-engine.js?v=3d3f8e0';
-import { getTranslation } from './translations.js?v=3d3f8e0';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=3d3f8e0';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=3d3f8e0';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=3d3f8e0';
-import { safeCover } from './categories.js?v=3d3f8e0';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=3d3f8e0';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, viewportAtLeast } from './core-utils.js?v=b557a55';
+import { AppState, updateHash } from './core-state.js?v=b557a55';
+import { getFilteredEntries } from './search-engine.js?v=b557a55';
+import { getTranslation } from './translations.js?v=b557a55';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=b557a55';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=b557a55';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=b557a55';
+import { safeCover } from './categories.js?v=b557a55';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=b557a55';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);
@@ -103,8 +103,10 @@ export function openDetail(entryId, imgIdx, archiveData, callbacks) {
       renderBrutalistNodes(entry);
       renderStickyOverlay(entry);
       renderSources(entry);
-      // Hotspot buttons need no redraw: their text is read from the same
-      // objects when shown, and loadFullEntry filled it in.
+      // The hotspots arrive with the show's file: draw them, and describe
+      // the photo with their labels.
+      renderHotspots(entry, $('detail-image-wrapper'));
+      describeImage(entry);
       document.dispatchEvent(new CustomEvent('lexicon-detail-text-loaded', { detail: { id: entry.id } }));
     });
   }
@@ -428,6 +430,18 @@ function renderContentNote(imgObj) {
   wrapper.appendChild(veil);
 }
 
+// "Look 3 of 16" says nothing about the picture. The hotspot labels are
+// already a curated description of what is in it, so use them (once the
+// show's file has brought them).
+function describeImage(entry) {
+  const imgEl = $('detail-image');
+  const imgs = entry?.images || [];
+  if (!imgEl || !imgs.length) return;
+  const parts = (imgs[AppState.currentImageIndex]?.hotspots || []).map(h => h.label).filter(Boolean);
+  const described = parts.length ? `: ${parts.join(', ')}` : '';
+  imgEl.alt = `${imgEl.dataset.baseAlt || entry.title || entry.id}, look ${(AppState.currentImageIndex || 0) + 1} of ${imgs.length}${described}`;
+}
+
 function renderImage(entry, callbacks) {
   const imgs = entry.images;
   const currentImgObj = imgs[AppState.currentImageIndex];
@@ -464,11 +478,8 @@ function renderImage(entry, callbacks) {
     const baseAlt = entry.title
       || [entry.tags?.brand, entry.season, entry.year].filter(Boolean).join(' ')
       || entry.id;
-    // "Look 3 of 16" says nothing about the picture. The hotspot labels are
-    // already a curated description of what is in it, so use them.
-    const parts = (currentImgObj?.hotspots || []).map(h => h.label).filter(Boolean);
-    const described = parts.length ? `: ${parts.join(', ')}` : '';
-    imgEl.alt = `${baseAlt}, look ${(AppState.currentImageIndex || 0) + 1} of ${imgs.length}${described}`;
+    imgEl.dataset.baseAlt = baseAlt;
+    describeImage(entry);
   }
 
   renderContentNote(currentImgObj);
@@ -477,7 +488,7 @@ function renderImage(entry, callbacks) {
   if (titleEl) {
     const brand = getTranslation(entry.tags.brand, AppState.language);
     const currentImgObj2 = imgs[AppState.currentImageIndex];
-    const hotspotCount = (currentImgObj2?.hotspots || []).length;
+    const hotspotCount = currentImgObj2?.hotspots ? currentImgObj2.hotspots.length : (currentImgObj2?.hs || 0);
     const annLabel = hotspotCount === 1
       ? getTranslation('hotspot_annotation', AppState.language)
       : getTranslation('hotspot_annotations', AppState.language);

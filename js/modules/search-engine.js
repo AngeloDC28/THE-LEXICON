@@ -3,11 +3,11 @@
  * Logic for filtering entries and interacting with the taxonomy system.
  */
 
-import { $, scrollMotion } from './core-utils.js?v=3d3f8e0';
-import { AppState, taxonomyData, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=3d3f8e0';
-import { getTranslation } from './translations.js?v=3d3f8e0';
-import { getTagCategory } from './render-index-view.js?v=3d3f8e0';
-import { searchTextFor, searchTextLoaded } from './entry-data.js?v=3d3f8e0';
+import { $, scrollMotion } from './core-utils.js?v=b557a55';
+import { AppState, taxonomyData, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=b557a55';
+import { getTranslation } from './translations.js?v=b557a55';
+import { getTagCategory } from './render-index-view.js?v=b557a55';
+import { searchTextFor, searchTextLoaded } from './entry-data.js?v=b557a55';
 
 let searchCache = new Map();
 
@@ -214,7 +214,7 @@ export function renderTaxonomyGrid() {
     const activeValsCount = isFiltered ? filterVal.split('|').filter(Boolean).length : 0;
     const activeClass = isActive
       ? 'bg-black text-white dark:bg-white dark:text-black'
-      : (isFiltered ? 'bg-acid text-black' : '');
+      : (isFiltered ? 'bg-acid text-onacid' : '');
     const spanClass = type.span ? 'taxonomy-cell--full' : '';
     const activeLabel = isFiltered
       ? ` <span class="taxonomy-cell-filter">· ${activeValsCount > 1 ? `${activeValsCount} selected` : getTranslation(filterVal, lang)}</span>`
@@ -279,7 +279,7 @@ export function renderTaxonomySub(callbacks, archiveData) {
         const count = countMap.get(val);
         const countBadge = count ? ` <span class="opacity-50 text-[8px] font-normal normal-case">${count}</span>` : '';
         const activeClass = isActive
-          ? 'border-acid bg-acid text-black hover:opacity-80'
+          ? 'border-acid bg-acid text-onacid hover:opacity-80'
           : 'border-black/30 dark:border-white/30 hover:border-black dark:hover:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black';
         const zeroClass = !count ? ' opacity-30' : '';
         return `<button type="button"

@@ -479,13 +479,16 @@ async function main() {
       expect((await look()).startsWith('LOOK 02'), 'Next did not work with reduced motion');
     }, { desktop: true, reducedMotion: true });
 
-    await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
+    await flow('database.js stays light: no notes or hotspots, under 3KB a show', browser, async (page) => {
       const r = await page.evaluate(async () => {
         const txt = await (await fetch('/database.js')).text();
-        return { kb: Math.round(txt.length / 1024), notes: /"notes":/.test(txt), descriptions: /"description":/.test(txt) };
+        const { archiveData } = await import('/database.js');
+        return { kb: txt.length / 1024, shows: archiveData.length, notes: /"notes":/.test(txt), spots: /"(description|hotspots)":/.test(txt) };
       });
-      expect(!r.notes && !r.descriptions, 'database.js contains notes or hotspot descriptions again');
-      expect(r.kb < 300, `database.js is ${r.kb}KB`);
+      expect(!r.notes && !r.spots, 'database.js contains notes or hotspots again');
+      // The archive keeps growing, so the budget is per show (about 2.3KB
+      // today): it still catches anything that bloats every entry.
+      expect(r.kb / r.shows < 3, `database.js is ${r.kb.toFixed(0)}KB for ${r.shows} shows (${(r.kb / r.shows).toFixed(2)}KB each)`);
     });
 
     await flow('both themes: Nexus (graph, timeline, list) and sign-in box are readable', browser, async (page) => {
