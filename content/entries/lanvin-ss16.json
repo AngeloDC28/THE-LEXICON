@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lanvin-ss16",
+  "title": "Lanvin SS 2016",
+  "subtitle": "",
+  "year": 2016,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Alber Elbaz's spring 2016 show for Lanvin, in Paris in October 2015, ran like a stage show under the house's name in lights. It left stitches and corsets showing, and it turned out to be his last: he left the house four weeks later.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "White Shirt",
+          "description": "A crisp white shirt with a pointed collar is tucked into the trousers."
+        },
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Full Sleeves",
+          "description": "The sleeves balloon out wide before gathering at the cuff."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "High-Waisted Trousers",
+          "description": "Black trousers sit high on the waist and narrow towards the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Basting Stitches",
+          "description": "Loose white stitches are left showing in the folds of the black skirt."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Black Top",
+          "description": "A loose black top falls over the waist of the skirt."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "label": "Ankle Boots",
+          "description": "Black ankle boots with a low heel finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Satin Skirt",
+          "description": "A black satin skirt flares out in deep, loose folds."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Black Jacket",
+          "description": "A black jacket with satin lapels is worn over a white shirt."
+        },
+        {
+          "x": 51,
+          "y": 92,
+          "label": "Pointed Flats",
+          "description": "Black pointed shoes with a low heel finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 22,
+          "label": "Shoulder Ruffle",
+          "description": "A large white ruffle sweeps up from one shoulder."
+        },
+        {
+          "x": 55,
+          "y": 28,
+          "label": "White Blouse",
+          "description": "A white blouse with a high neck is cut loose over the trousers."
+        },
+        {
+          "x": 37,
+          "y": 52,
+          "label": "Small Bag",
+          "description": "A small white bag hangs low from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Ruffle Dress",
+          "description": "A loose red dress has ruffles at the shoulders and hem."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Slouchy Boots",
+          "description": "Rust-red suede boots slouch in folds around the ankle."
+        },
+        {
+          "x": 37,
+          "y": 72,
+          "label": "Hanging Strap",
+          "description": "A long red strap hangs loose at the side of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Leather Trench",
+          "description": "A black leather trench coat is belted loosely at the waist."
+        },
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Red Bag",
+          "description": "A small red bag is held at the hip."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Slouchy Boots",
+          "description": "Black boots slouch in folds around the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-07.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Frayed White Top",
+          "description": "A sleeveless white tweed top is left frayed at the hem and armholes."
+        },
+        {
+          "x": 55,
+          "y": 57,
+          "label": "Frayed Tweed Skirt",
+          "description": "A grey tweed skirt ends in a raw, fringed hem."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "Black Boots",
+          "description": "Black leather boots reach to the middle of the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Black Column Dress",
+          "description": "A long black dress falls straight from the shoulders to the floor."
+        },
+        {
+          "x": 38,
+          "y": 20,
+          "label": "Jewelled Straps",
+          "description": "Jewelled straps hold the dress up at the shoulders."
+        },
+        {
+          "x": 55,
+          "y": 92,
+          "label": "Long Hem",
+          "description": "The hem of the long dress brushes the floor around the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Blazer Dress",
+          "description": "A long black blazer is worn as a dress over a white shirt."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Top-Handle Bag",
+          "description": "A small bag with a top handle is held at the side."
+        },
+        {
+          "x": 70,
+          "y": 48,
+          "label": "White Cuffs",
+          "description": "White shirt cuffs show at the ends of the black sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 41,
+          "label": "Corset Band",
+          "description": "A pale pink corset band shows where the gown is pinned open."
+        },
+        {
+          "x": 55,
+          "y": 25,
+          "label": "Mustard Jersey",
+          "description": "The mustard gown is cut close to the body above the waist."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Draped Skirt",
+          "description": "The skirt is gathered in deep folds towards one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Purple Satin",
+          "description": "A short purple satin dress is cut straight and loose."
+        },
+        {
+          "x": 58,
+          "y": 17,
+          "label": "High Collar",
+          "description": "A tall satin collar stands up around the neck."
+        },
+        {
+          "x": 37,
+          "y": 49,
+          "label": "Red Bag",
+          "description": "A small red bag hangs from a thin chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Sequins",
+          "description": "A red dress is covered in sequins from neck to hem."
+        },
+        {
+          "x": 55,
+          "y": 19,
+          "label": "Jewelled Collar",
+          "description": "A jewelled necklace sits at the base of the neck."
+        },
+        {
+          "x": 52,
+          "y": 92,
+          "label": "Glitter Shoes",
+          "description": "Purple glitter shoes with pointed toes finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-13.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Sculpted Ruffle",
+          "description": "A huge satin ruffle rises over one shoulder and down the side."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Blue Satin Dress",
+          "description": "A short blue satin dress is cut close to the body."
+        },
+        {
+          "x": 52,
+          "y": 92,
+          "label": "White Boots",
+          "description": "White ankle boots with a low heel finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Silver Sequins",
+          "description": "A long-sleeved dress is covered in silver sequins."
+        },
+        {
+          "x": 58,
+          "y": 20,
+          "label": "Bow Brooch",
+          "description": "A jewelled bow is pinned near the neckline of the dress."
+        },
+        {
+          "x": 55,
+          "y": 92,
+          "label": "Red Shoes",
+          "description": "Red shoes with pointed toes finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Green Satin",
+          "description": "A short green satin dress is cut in a straight line."
+        },
+        {
+          "x": 43,
+          "y": 37,
+          "label": "Gold Bow",
+          "description": "A gold bow is pinned at the waist of the dress."
+        },
+        {
+          "x": 37,
+          "y": 20,
+          "label": "Blue Bow",
+          "description": "A blue bow is pinned on one shoulder of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Layered Lace",
+          "description": "A black dress is made of layers of lace with ragged edges."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Lace Bodice",
+          "description": "The bodice is edged with soft lace and held up by thin straps."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Thin Belt",
+          "description": "A thin belt with a jewelled buckle sits at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-17.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 55,
+          "label": "Bright Print",
+          "description": "A long dress is printed in bold green, yellow and purple shapes."
+        },
+        {
+          "x": 58,
+          "y": 17,
+          "label": "Fabric Flower",
+          "description": "A large fabric flower is pinned at the collar."
+        },
+        {
+          "x": 27,
+          "y": 60,
+          "label": "Small Bag",
+          "description": "A small black bag hangs low from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-18.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Graffiti Coat",
+          "description": "A coat is printed all over with the house name in white scribbles."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Printed Dress",
+          "description": "A pink and red printed dress shows under the open coat."
+        },
+        {
+          "x": 55,
+          "y": 92,
+          "label": "Red Shoes",
+          "description": "Red shoes with ankle straps finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-19.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Leopard Top",
+          "description": "A leopard-print top is worn loose over the skirt."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Name-Print Skirt",
+          "description": "A black skirt is printed with the house name and address in white."
+        },
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Red Flower",
+          "description": "A red fabric flower is pinned at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-20.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Name Print",
+          "description": "The dress is printed all over with the house name and address."
+        },
+        {
+          "x": 35,
+          "y": 20,
+          "label": "Shoulder Ruffle",
+          "description": "A ruffle rises from one shoulder of the dress."
+        },
+        {
+          "x": 36,
+          "y": 54,
+          "label": "Red Bag",
+          "description": "A small red bag is held at the hip."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Lanvin",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Anti-Consumerism & Institutional Critique",
+    "theories": "Institutional Critique | Deconstructionist Logic (Derrida)",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Reflective & Refractive Media",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Deconstructed Assembly | Suspended Drape",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "Alber Elbaz showed his spring/summer 2016 collection for Lanvin in Paris on 1 October 2015. The house's name was spelled out in bright lights over the runway, like a theatre sign, and the show moved quickly through a series of acts.\n\nIt opened with black-and-white daywear, such as a white shirt with full sleeves over high-waisted black trousers. Then came simple silk dresses and sculpted cocktail dresses, draped evening gowns, sequinned party clothes, and a finale of prints covered in shoes, handbags, leopard spots and the Lanvin name.\n\nFour weeks later, on 28 October 2015, the house announced that Elbaz was leaving after fourteen years as its creative director, following disagreements with the company's owners. That made this his last collection for Lanvin.",
+    "strategy": "Elbaz left the making of the clothes on show. Loose white stitches, the kind that are usually pulled out before a garment is finished, were left in the folds of dark skirts. Tweed was left frayed at the edges. Draped evening gowns were pinned open at the waist to show the corsetry underneath.\n\nThe glamour was pushed just as hard: oversized ruffles at the shoulder, jewelled bows pinned on at odd angles, and dresses covered entirely in sequins. Black dresses were built from layers of lace.\n\nThe finale turned the house's own shopping bags, shoes and name into prints, as if Lanvin were selling souvenirs of itself.",
+    "critique": "The show made a case for craft against fashion that only aims to sell. Leaving the stitches and corsets in view mattered, because it reminded the audience that clothes are made by hand and slowly, and that the making is part of what they are worth.\n\nThe printed finale works as a joke on the business Elbaz was in. Covering clothes with the house's own bags, shoes and name turned the logo, the thing that sells, into decoration, which is both funny and a little sad.\n\nSeen after his exit four weeks later, the show is easy to read as a farewell. That reading is hindsight, because nothing on the runway announced an ending. Its energy came from a designer arguing with the industry, not leaving it."
+  },
+  "photo_credit": "Marcus Tondo / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin"
+  },
+  "vibes": [
+    "name in lights",
+    "stitches left showing",
+    "pinned-open gowns",
+    "sequins",
+    "souvenir prints"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Lanvin Spring 2016 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-10-01",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Lanvin Spring 2016 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2015-10-01",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. Sheer looks and the designer's bow are not used."
+    },
+    {
+      "author": "Lauren Indvik",
+      "title": "Lanvin Brought the Party to Paris for Spring 2016",
+      "publication": "Fashionista",
+      "date": "2015-10-02",
+      "url": "https://fashionista.com/2015/10/lanvin-spring-2016",
+      "type": "review",
+      "note": "Written the day after the show."
+    },
+    {
+      "author": "Monica Karski",
+      "title": "Alber Elbaz leaving Lanvin",
+      "publication": "FashionNetwork",
+      "date": "2015-10-28",
+      "url": "https://uk.fashionnetwork.com/news/Alber-elbaz-leaving-lanvin,588541.html",
+      "type": "article",
+      "note": "A news report on the day his departure was announced."
+    },
+    {
+      "author": "Ted Stansfield",
+      "title": "Alber Elbaz was forced out of Lanvin by shareholders",
+      "publication": "Dazed",
+      "date": "2015-10-29",
+      "url": "https://www.dazeddigital.com/fashion/article/27191/1/alber-elbaz-was-forced-out-of-lanvin-by-shareholders",
+      "type": "article",
+      "note": "Includes Elbaz's statement on leaving."
+    }
+  ]
+}

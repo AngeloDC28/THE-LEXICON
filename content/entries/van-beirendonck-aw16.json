@@ -1,0 +1,537 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "van-beirendonck-aw16",
+  "title": "Walter Van Beirendonck AW 2016",
+  "subtitle": "Woest",
+  "year": 2016,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Walter Van Beirendonck's men's show for autumn/winter 2016, in Paris in January 2016, was called Woest, Flemish for furious. Bright, toy-like clothes carried his anger at terrorism, the migrant crisis and the leaders he blamed for them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Felt Cartoon Head",
+          "description": "A round-eared cartoon head in soft white felt is stitched to the jacket."
+        },
+        {
+          "x": 65,
+          "y": 34,
+          "label": "Felt Glove",
+          "description": "A soft white felt glove hangs from the front of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Printed Trousers",
+          "description": "Wide green trousers are printed with long pale squiggles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Felt Loops",
+          "description": "Thick rolls of red felt loop across the chest of the coat."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Zigzag Band",
+          "description": "A red band with jagged teeth runs across the front of the coat."
+        },
+        {
+          "x": 33,
+          "y": 62,
+          "label": "Long Red Coat",
+          "description": "A long red coat falls almost to the ankle over printed trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Felt Cartoon Head",
+          "description": "A round-eared cartoon head in yellow felt is stitched to the jacket."
+        },
+        {
+          "x": 65,
+          "y": 35,
+          "label": "Felt Glove",
+          "description": "A soft yellow felt glove hangs from the front of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Leopard Trousers",
+          "description": "Wide leopard-print trousers end just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-04.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 9,
+          "label": "Painted Face",
+          "description": "A black shape is painted across one side of the face."
+        },
+        {
+          "x": 61,
+          "y": 29,
+          "label": "Pocket Shape",
+          "description": "A cartoon head outline in white felt sits on the breast pocket."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "White Suit",
+          "description": "The white suit has wide trousers that fall in a straight line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 32,
+          "label": "Ruffled Scarf",
+          "description": "A green ruffled scarf hangs over one shoulder and down the arm."
+        },
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Sleeveless Tunic",
+          "description": "A sleeveless printed tunic is worn over the trousers like a short dress."
+        },
+        {
+          "x": 56,
+          "y": 73,
+          "label": "Leopard Trousers",
+          "description": "Leopard-print trousers show below the hem of the tunic."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-06.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Ruffled Cape",
+          "description": "A teal checked cape falls from one shoulder in deep ruffles."
+        },
+        {
+          "x": 58,
+          "y": 64,
+          "label": "Leopard Layers",
+          "description": "A leopard-print tunic is worn over matching wide trousers."
+        },
+        {
+          "x": 13,
+          "y": 81,
+          "label": "Ruffled Hem",
+          "description": "The teal cape ends in a deep ruffle near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 9,
+          "label": "Painted Face",
+          "description": "A black shape is painted across one side of the face."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Black Bomber",
+          "description": "A black bomber jacket is fastened with long silver zips."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Wide Trousers",
+          "description": "Wide black trousers end just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-08.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 23,
+          "label": "Monster Face",
+          "description": "A bright cartoon monster face covers the front of the jacket."
+        },
+        {
+          "x": 31,
+          "y": 36,
+          "label": "Leather Sleeves",
+          "description": "The sleeves of the jacket are dark brown leather."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Leopard Trousers",
+          "description": "Wide leopard-print trousers end just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Monster Face",
+          "description": "A green cartoon monster face covers the front of the jacket."
+        },
+        {
+          "x": 36,
+          "y": 41,
+          "label": "Red Leather",
+          "description": "The jacket is made of shiny red leather with fitted sleeves."
+        },
+        {
+          "x": 50,
+          "y": 91,
+          "label": "Two-Tone Shoes",
+          "description": "Red and black shoes with raised heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-10.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 11,
+          "label": "Face Chain",
+          "description": "A thin gold chain is strung across the face."
+        },
+        {
+          "x": 25,
+          "y": 50,
+          "label": "Leopard Coat",
+          "description": "A long leopard-print coat hangs open over the suit."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Yellow Suit",
+          "description": "A bright yellow suit is worn with nothing beneath the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 19,
+          "label": "Fur Collar",
+          "description": "A shaggy brown fur collar sits at the neck of the coat."
+        },
+        {
+          "x": 28,
+          "y": 45,
+          "label": "Yellow Plastic Coat",
+          "description": "A long coat in shiny yellow plastic is cut straight and loose."
+        },
+        {
+          "x": 44,
+          "y": 77,
+          "label": "Leopard Trousers",
+          "description": "Leopard-print trousers show below the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 19,
+          "label": "Shearling Collar",
+          "description": "A pale shearling collar sits at the neck of the coat."
+        },
+        {
+          "x": 28,
+          "y": 50,
+          "label": "Black Plastic Coat",
+          "description": "A long coat in shiny black plastic catches the light in creases."
+        },
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Leopard Shirt",
+          "description": "A leopard-print shirt shows under the open coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 36,
+          "label": "Fur Panel",
+          "description": "A panel of shaggy brown fur runs down the front of the jacket."
+        },
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Red Plastic",
+          "description": "The sides and sleeves of the jacket are shiny red plastic."
+        },
+        {
+          "x": 53,
+          "y": 73,
+          "label": "Leopard Trousers",
+          "description": "Wide leopard-print trousers end just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Totem Face",
+          "description": "Big red eyes and curved shapes form a face on the coat."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Pointed Shapes",
+          "description": "Black and white triangles point down the lower half of the coat."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Black Trousers",
+          "description": "Wide black trousers show below the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Graphic Knit",
+          "description": "A pale blue jumper is knitted with a big green and black face."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Matching Leggings",
+          "description": "Close-fitting leggings carry the same bold shapes as the jumper."
+        },
+        {
+          "x": 46,
+          "y": 91,
+          "label": "Pale Shoes",
+          "description": "Pale leather shoes with raised heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-16.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Totem Face",
+          "description": "Black, green and red shapes form a face on the white coat."
+        },
+        {
+          "x": 59,
+          "y": 30,
+          "label": "Gold Buttons",
+          "description": "Gold buttons run down the front and across the shoulders of the coat."
+        },
+        {
+          "x": 61,
+          "y": 84,
+          "label": "Printed Shoes",
+          "description": "Shoes printed in bright colours finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-17.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Embroidered Front",
+          "description": "The cream sweatshirt is covered in embroidered dots, fish and flowers."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Woest Script",
+          "description": "The word Woest is embroidered across the front in red script."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Striped Trousers",
+          "description": "Wide trousers shine with stripes of metallic thread."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Woven Pattern",
+          "description": "A green and black pattern is woven into the shiny fabric."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Fringed Hem",
+          "description": "The long tunic ends in a fringed hem over the trousers."
+        },
+        {
+          "x": 44,
+          "y": 74,
+          "label": "Striped Trousers",
+          "description": "Dark green trousers are printed with pale stripes and squiggles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-19.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 41,
+          "label": "Blanket Coat",
+          "description": "A brushed wool coat is patterned in green, blue and white blocks."
+        },
+        {
+          "x": 46,
+          "y": 10,
+          "label": "Face Chain",
+          "description": "A thin gold chain is strung across the face."
+        },
+        {
+          "x": 54,
+          "y": 87,
+          "label": "Printed Shoes",
+          "description": "Pale shoes with coloured patterns finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-20.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 49,
+          "label": "Black Circle",
+          "description": "A large black circle sits in the middle of the coat."
+        },
+        {
+          "x": 39,
+          "y": 37,
+          "label": "Brushed Coat",
+          "description": "A brushed wool coat is patterned in red, white and gold."
+        },
+        {
+          "x": 54,
+          "y": 84,
+          "label": "Leopard Trousers",
+          "description": "Leopard-print trousers show below the hem of the coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Walter Van Beirendonck",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Activism & Crisis Response",
+    "theories": "Camp and Kitsch Subversion | Affect Theory",
+    "gender": "Menswear",
+    "materials": "Animal Protein Fibres | Thermoplastic Membranes",
+    "geography": "Paris (Chambre Syndicale) | The Antwerp Scene",
+    "anatomy": "Modular Componentry | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Walter Van Beirendonck showed his autumn/winter 2016 men's collection in Paris on 20 January 2016. He called it Woest, a Flemish word that means furious. The Belgian designer said he was angry about the state of the world: terrorism, the treatment of migrants, and the leaders he blamed for both. The show came in the months after terrorist attacks in Paris, while Europe was also struggling with a migrant crisis.\n\nThe clothes were as bright as ever. Jackets in white, red and yellow had soft felt shapes stitched on, among them cartoon heads, gloves and loops. Leopard print ran through the show, often as wide, shortish trousers worn with multicoloured shoes. There were shiny plastic coats with fur collars, coats and knits printed with faces like totem poles, and brushed blanket coats in bold blocks of colour.\n\nOne clear plastic jumper carried a patch with the word WOEST and a plea to stop terrorising the world. The last look was a black coat with a dark figure draped across it.",
+    "strategy": "Van Beirendonck set soft, childlike things against violent ones. Felt scarves had a cuddly toy at one end and the shape of a weapon, such as a chainsaw, at the other. Some models had black shapes painted across their faces, and others had gold chains strung across their cheeks.\n\nHe said the scarves were meant as puppets, because people today feel like puppets with someone else pulling the strings. The dark figure on the closing coat made the same point.\n\nLeopard print and shaggy fur ran through the bright colours. Long tunics worn over trousers, woven silks and blanket coats gave the show a travelling, global feel.",
+    "critique": "The show made anger look cheerful, and that was its point. Wrapping a message about terror and the migrant crisis in toy shapes and candy colours made it harder to look away from, because the audience came for the playful clothes and found the weapons and the slogans inside them.\n\nThe approach also has a limit. A felt chainsaw or a printed slogan can name a crisis but cannot change it, so the clothes risk being enjoyed as fun while the message slides past.\n\nWhat keeps the show from being only a gesture is that the anger was built into the garments, not printed on top. The weapons were soft toys and the puppet figure was part of the coat, so the argument travelled with the clothes when they left the runway."
+  },
+  "photo_credit": "Kim Weston Arnold / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck"
+  },
+  "vibes": [
+    "felt toys",
+    "leopard print",
+    "totem faces",
+    "blanket coats",
+    "furious colour"
+  ],
+  "sources": [
+    {
+      "author": "Alexander Fury",
+      "title": "Walter Van Beirendonck Fall 2016 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2016-01-20",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Walter Van Beirendonck Fall 2016 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2016-01-20",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. Looks with a clear or mesh top that shows the body, and the designer's bow, are not used."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "Walter Van Beirendonck rallies against an intolerant world",
+      "publication": "Dazed",
+      "date": "2016-01-21",
+      "url": "https://www.dazeddigital.com/fashion/article/29327/1/walter-van-beirendonck-rallies-against-an-intolerant-world",
+      "type": "review",
+      "note": "Written the day after the show, with comments from the designer."
+    },
+    {
+      "author": "AFP",
+      "title": "Trousers go baggy as Paris men's fashion gets supersized",
+      "publication": "FashionNetwork",
+      "date": "2016-01-21",
+      "url": "https://us.fashionnetwork.com/news/Trousers-go-baggy-as-paris-men-s-fashion-gets-supersized,618984.html",
+      "type": "review",
+      "note": "A wire report on the day's shows, with comments from the designer."
+    }
+  ]
+}

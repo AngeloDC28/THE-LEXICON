@@ -1,0 +1,537 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-ss17",
+  "title": "Christian Dior SS 2017",
+  "subtitle": "",
+  "year": 2017,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Maria Grazia Chiuri's first Dior collection, shown in Paris in September 2016, was the first by a woman leading the house. It mixed white fencing jackets and trainers with tulle gowns, and one T-shirt read \"We Should All Be Feminists\".",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 24,
+          "label": "Heart Patch",
+          "description": "A small red heart is embroidered on the chest of the fencing jacket."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Breeches",
+          "description": "White breeches end just below the knee, like a fencer's."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "White Trainers",
+          "description": "Flat white trainers are embroidered with a small black bee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 24,
+          "label": "Side Fastening",
+          "description": "The fencing jacket fastens with buttons along one side of the chest."
+        },
+        {
+          "x": 54,
+          "y": 65,
+          "label": "Tiered Tulle",
+          "description": "A white skirt is built from many soft tiers of tulle."
+        },
+        {
+          "x": 31,
+          "y": 56,
+          "label": "Strap Bag",
+          "description": "A white bag hangs from a long, wide strap with buckle holes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 34,
+          "label": "Buckled Straps",
+          "description": "White straps with buckles hold the quilted jacket closed at the side."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Embroidered Bee",
+          "description": "A tiny black bee is embroidered at the waist of the jacket."
+        },
+        {
+          "x": 44,
+          "y": 91,
+          "label": "White Trainers",
+          "description": "Flat white trainers are worn with the cropped white trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 32,
+          "label": "Side Buttons",
+          "description": "A row of dark buttons runs down one side of the jacket."
+        },
+        {
+          "x": 53,
+          "y": 60,
+          "label": "Breeches",
+          "description": "White breeches end just below the knee, like a fencer's."
+        },
+        {
+          "x": 51,
+          "y": 89,
+          "label": "Pointed Shoes",
+          "description": "Black pointed shoes with thin heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 30,
+          "label": "Quilted Sleeves",
+          "description": "The white jacket has quilted sleeves and a high collar."
+        },
+        {
+          "x": 49,
+          "y": 53,
+          "label": "Shirt Dress",
+          "description": "A short white shirt dress shows below the jacket."
+        },
+        {
+          "x": 44,
+          "y": 82,
+          "label": "Lace-Up Boots",
+          "description": "White boots lace up the front to just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 25,
+          "label": "Lettered Straps",
+          "description": "The shoulder straps are white with black lettering along them."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Corset Top",
+          "description": "A fitted white top is shaped and seamed like a corset."
+        },
+        {
+          "x": 53,
+          "y": 66,
+          "label": "Cropped Trousers",
+          "description": "Slim white trousers end just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 32,
+          "label": "Buckled Straps",
+          "description": "White straps with buckles fasten across the quilted jacket."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Black Trousers",
+          "description": "Slim black trousers are cropped just above the ankle."
+        },
+        {
+          "x": 36,
+          "y": 68,
+          "label": "Black Bag",
+          "description": "A black leather bag with a round handle is held low."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Embroidered Bees",
+          "description": "Rows of small black bees are embroidered across the white top."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Black Breeches",
+          "description": "Fitted black breeches end just below the knee."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Pointed Shoes",
+          "description": "Black pointed shoes with thin heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Veiled Visor",
+          "description": "A black visor with a short net veil shades the face."
+        },
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Diagonal Strap",
+          "description": "A wide black strap crosses the body from shoulder to hip."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Black Mini Dress",
+          "description": "A short black sleeveless dress is cut close to the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 46,
+          "label": "Black Peacoat",
+          "description": "A double-breasted black peacoat is worn over a short skirt."
+        },
+        {
+          "x": 57,
+          "y": 30,
+          "label": "Diagonal Strap",
+          "description": "A wide black strap crosses the coat from shoulder to hip."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Pointed Shoes",
+          "description": "Black pointed shoes with thin heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 41,
+          "label": "Black Cape Coat",
+          "description": "A loose black cape coat falls from the shoulders to the knee."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "High Collar",
+          "description": "A high collar stands up around the neck of the coat."
+        },
+        {
+          "x": 38,
+          "y": 73,
+          "label": "Woven Bag",
+          "description": "A black and white woven bag hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Quilted Leather",
+          "description": "A black leather top is quilted in a diamond pattern, like fencing padding."
+        },
+        {
+          "x": 51,
+          "y": 47,
+          "label": "White Shirt",
+          "description": "A white shirt hangs out below the leather top."
+        },
+        {
+          "x": 43,
+          "y": 63,
+          "label": "Leather Breeches",
+          "description": "Black leather breeches end just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 25,
+          "label": "Quilted Jacket",
+          "description": "A white quilted jacket zips up the front to a high collar."
+        },
+        {
+          "x": 40,
+          "y": 67,
+          "label": "Striped Trousers",
+          "description": "White trousers have a broad black stripe down each leg."
+        },
+        {
+          "x": 58,
+          "y": 93,
+          "label": "Striped Sandals",
+          "description": "Flat sandals have black and white striped straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Quilted Top",
+          "description": "A black leather top is quilted in a pattern of triangles."
+        },
+        {
+          "x": 51,
+          "y": 52,
+          "label": "Leather Skirt",
+          "description": "A short black leather skirt zips up the front."
+        },
+        {
+          "x": 58,
+          "y": 90,
+          "label": "Pointed Shoes",
+          "description": "Black pointed shoes with thin heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Slogan T-Shirt",
+          "description": "A white T-shirt printed with the feminist slogan shows under the jacket."
+        },
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Fitted Jacket",
+          "description": "A black jacket is nipped in at the waist and flares over the hips."
+        },
+        {
+          "x": 56,
+          "y": 65,
+          "label": "Tiered Skirt",
+          "description": "A long black skirt falls in many ruffled tiers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 21,
+          "label": "Lettered Straps",
+          "description": "The shoulder straps are white with black lettering along them."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Quilted Bodice",
+          "description": "The black leather bodice is quilted in a pattern of triangles."
+        },
+        {
+          "x": 58,
+          "y": 66,
+          "label": "Leather Skirt",
+          "description": "A full black leather skirt falls in soft folds to mid-calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-17.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Printed T-Shirt",
+          "description": "A white T-shirt with a sparkling figure eight shows under the jacket."
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Black Suit",
+          "description": "A black jacket and slim trousers make a plain trouser suit."
+        },
+        {
+          "x": 58,
+          "y": 88,
+          "label": "Lace-Up Shoes",
+          "description": "Black lace-up shoes with low heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-18.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Lace Top",
+          "description": "A dark lace top with a high neck shows under the coat."
+        },
+        {
+          "x": 54,
+          "y": 47,
+          "label": "Shirt Hem",
+          "description": "The hem of a white shirt hangs below the lace top."
+        },
+        {
+          "x": 67,
+          "y": 65,
+          "label": "Long Coat",
+          "description": "A long black coat falls open almost to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Visor Hat",
+          "description": "A wide black visor shades the face from above."
+        },
+        {
+          "x": 51,
+          "y": 21,
+          "label": "Crossed Straps",
+          "description": "Two straps cross at the neck to hold up the gown."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Long Black Gown",
+          "description": "A long black gown falls straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss17/dior-ss17-20.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 56,
+          "label": "Trench Coat",
+          "description": "A long beige trench coat hangs open over the dress."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Leather Strap",
+          "description": "A tan leather strap crosses the coat from shoulder to hip."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Flower Lace",
+          "description": "A pale dress is covered in raised lace flowers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "The Subverted Gaze | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Tailored Rigidity | Membrane and Transparency",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Maria Grazia Chiuri showed her first collection for Christian Dior in Paris on 30 September 2016, in the gardens of the Musée Rodin, on a plain wooden runway lined with wooden benches. She was the first woman to lead the house, and she came to Dior after many years at Valentino.\n\nRuth Bell opened the show in a white fencing jacket and knee-length breeches. Quilted white fencing jackets with buckled straps came back again and again, worn with trainers and knee-high boots embroidered with bees. Black tailoring followed, including a peacoat and long coats, then quilted black leather, and finally long tulle dresses embroidered with flowers, insects and tarot imagery.\n\nUnder some of the jackets were plain white T-shirts. One of them read \"We Should All Be Feminists\".",
+    "strategy": "Chiuri took the women's fencing uniform as her starting point, because fencing, she said, joins thinking and action. The quilted white jackets, breeches and buckled straps of the fencing kit run through the first half of the show.\n\nShe also borrowed from an earlier Dior designer. The bee had been a motif of Hedi Slimane's menswear at the house, and here it appears on trainers, boots, jackets and gowns.\n\nThe collection set sporty clothes beside fragile ones. Practical pieces such as trainers, T-shirts and a peacoat sit next to the lace and embroidered tulle she had been known for at Valentino.",
+    "critique": "Putting a feminist slogan on a T-shirt was a strong opening statement, because it had the first woman to lead the house say plainly what her appointment meant. It turned a quiet milestone in a company's history into a public position.\n\nIt was also easy to criticise. A slogan T-shirt sold by a luxury house turns a political idea into a product, which can make it look more like marketing than activism, and the message reaches only the people who can afford to wear it.\n\nThe clothes did more of the work than the slogan. Fencing kits, flat trainers and practical tailoring suggest a woman who moves and competes, and setting them beside soft tulle dresses argues that a woman need not choose between strength and softness."
+  },
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior"
+  },
+  "vibes": [
+    "fencing whites",
+    "bee embroidery",
+    "slogan T-shirt",
+    "quilted leather",
+    "tulle"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Christian Dior Spring 2017 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2016-09-30",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Christian Dior Spring 2017 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2016-09-30",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the models. Only the opening model is named in the text, because reviews also name her. Sheer looks, looks with underwear showing through tulle, and the designer's bow are not used."
+    },
+    {
+      "author": "Ted Stansfield",
+      "title": "What went down at Dior SS17",
+      "publication": "Dazed",
+      "date": "2016-09-30",
+      "url": "https://www.dazeddigital.com/fashion/article/33162/1/what-went-down-at-dior-ss17",
+      "type": "review",
+      "note": "Written the day of the show, quoting the show notes."
+    },
+    {
+      "author": "Gillian Brett",
+      "title": "5 things you need to know about Maria Grazia Chiuri's Dior SS17 debut",
+      "publication": "Marie Claire UK",
+      "date": "2016-10-01",
+      "url": "https://www.marieclaire.co.uk/news/fashion-news/dior-spring-summer-2017-maria-grazia-chiuri-debut-374799",
+      "type": "review",
+      "note": "Written the day after the show."
+    }
+  ]
+}
