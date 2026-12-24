@@ -10,7 +10,7 @@
  * factual line built from the archive itself.
  */
 
-import { $ } from './core-utils.js?v=bb6d41a';
+import { $ } from './core-utils.js?v=2063761';
 
 export function initHeaderTypewriter(archiveData) {
   const textEl = $('telemetry-text');

@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 09:25:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:03:00 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -517,6 +517,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/chanel-ss15</guid>
     <description>Karl Lagerfeld turned the Grand Palais into a Paris street for Chanel's spring 2015 show. Tweed suits and watercolour-printed boots ended in a staged feminist march, with models carrying placards, which some enjoyed and some saw as a cause borrowed for a show.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Gucci AW 2015 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/gucci-aw15</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/gucci-aw15</guid>
+    <description>Alessandro Michele's first women's show for Gucci, in Milan in February 2015, swapped the house's sleek glamour for a vintage-shop look of bow blouses, floral dresses, fur and big glasses, with men and women in much the same clothes.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Yeezy AW 2015 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/yeezy-aw15</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/yeezy-aw15</guid>
+    <description>Kanye West's first collection with adidas, shown in New York in February 2015 and staged with the artist Vanessa Beecroft, lined models up in rows in torn knits, military layers and skin-toned bodysuits, and launched the Yeezy Boost trainers.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Dolce &amp; Gabbana AW 2015 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/dolce-gabbana-aw15</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/dolce-gabbana-aw15</guid>
+    <description>Dolce &amp; Gabbana's &quot;Viva la Mamma&quot; show in Milan in March 2015 celebrated mothers. Models walked with babies and small children, one walked while pregnant, and the clothes were covered in roses, crowns, love notes and children's drawings.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rick Owens SS 2016 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/owens-ss16</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/owens-ss16</guid>
+    <description>Rick Owens's spring 2016 show in Paris, called Cyclops, was about women supporting women. In about a quarter of the looks one woman carried another down the runway, strapped to her back or front or hanging upside down.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/owens-ss16/owens-ss16-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

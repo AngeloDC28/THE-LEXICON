@@ -1,0 +1,552 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dolce-gabbana-aw15",
+  "title": "Dolce & Gabbana AW 2015",
+  "subtitle": "Viva la Mamma",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Dolce & Gabbana's \"Viva la Mamma\" show in Milan in March 2015 celebrated mothers. Models walked with babies and small children, one walked while pregnant, and the clothes were covered in roses, crowns, love notes and children's drawings.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Script Message",
+          "description": "Words of love to a mother are stitched across the front in black script."
+        },
+        {
+          "x": 55,
+          "y": 57,
+          "label": "Rose Hem",
+          "description": "Red roses and cut-out lace trim the hem of the pink dress."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Rose Shoes",
+          "description": "Strappy shoes carry small red roses at the toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Fitted Mauve Dress",
+          "description": "A fitted pale mauve dress curves over a pregnant belly."
+        },
+        {
+          "x": 48,
+          "y": 20,
+          "label": "Square Neckline",
+          "description": "Thin black straps show at the square neckline of the dress."
+        },
+        {
+          "x": 30,
+          "y": 65,
+          "label": "Black Handbag",
+          "description": "A small black handbag with a top handle hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Embroidered Roses",
+          "description": "Red roses with gold stems are embroidered over a pink dress."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "High Neck",
+          "description": "A high funnel neck sits close under the chin."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Pale Bag",
+          "description": "A small pale bag hangs low from a chain in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Big Rose",
+          "description": "A big red rose with gold leaves is sewn on the chest."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Blue Shift",
+          "description": "A short pale blue dress has three-quarter sleeves and a flared skirt."
+        },
+        {
+          "x": 26,
+          "y": 66,
+          "label": "Sparkling Bag",
+          "description": "A small sparkling bag is held low in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 40,
+          "label": "Green Fur Coat",
+          "description": "A green fur coat with three-quarter sleeves is worn open."
+        },
+        {
+          "x": 25,
+          "y": 78,
+          "label": "Fur Tote of Roses",
+          "description": "A matching green fur tote is filled with red roses."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Rose Dress",
+          "description": "The black dress under the coat is embroidered with roses."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Love Note",
+          "description": "A message to Mum is written across the front in black script."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Red Roses",
+          "description": "Large red roses are embroidered across the white dress."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Jewelled Bag",
+          "description": "A grey jewelled bag hangs low from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Rose Embroidery",
+          "description": "A black dress is embroidered with big red roses and green leaves."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Black Skirt",
+          "description": "The skirt of the black dress falls just below the knee."
+        },
+        {
+          "x": 50,
+          "y": 93,
+          "label": "Dark Red Heels",
+          "description": "Dark red heels with ankle straps finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Red Brocade Dress",
+          "description": "A short red brocade dress flares out from the waist."
+        },
+        {
+          "x": 44,
+          "y": 10,
+          "label": "Jewelled Headphones",
+          "description": "Gold, jewelled headphones are worn over the ears like a crown."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Embroidered Rose",
+          "description": "A large red rose with a long stem is embroidered on the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Yellow Love Note",
+          "description": "A yellow sweater has a love note to Mum stitched in green script."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Buttoned Skirt",
+          "description": "A pale blue pencil skirt is closed with big green buttons."
+        },
+        {
+          "x": 37,
+          "y": 12,
+          "label": "Fur Headphones",
+          "description": "Green fur headphones are worn over the ears."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Child's Drawings",
+          "description": "A white dress is covered with embroidered pictures that look drawn by a child."
+        },
+        {
+          "x": 61,
+          "y": 58,
+          "label": "Black Cat",
+          "description": "A black cat appliqué sits among the pictures on the skirt."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Black Bag",
+          "description": "A small black bag with a top handle hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Red Script",
+          "description": "A message about the most beautiful mother in the world is stitched in red."
+        },
+        {
+          "x": 62,
+          "y": 57,
+          "label": "Family Drawing",
+          "description": "A small drawing of a family is sewn near the hem."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Quilted Bag",
+          "description": "A small black quilted bag hangs low from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Black Coat",
+          "description": "A black double-breasted coat is cut close to the body."
+        },
+        {
+          "x": 72,
+          "y": 20,
+          "label": "Fur Collar",
+          "description": "A dark teal fur collar spreads over the shoulders."
+        },
+        {
+          "x": 57,
+          "y": 10,
+          "label": "Gold Headphones",
+          "description": "Gold headphones are worn under a jewelled headband."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Mother and Child",
+          "description": "A painting of a mother holding her child is printed on the dress."
+        },
+        {
+          "x": 62,
+          "y": 52,
+          "label": "Printed Roses",
+          "description": "Red roses are printed all around the painting."
+        },
+        {
+          "x": 31,
+          "y": 62,
+          "label": "Gold Box Bag",
+          "description": "A small gold box bag hangs from a short chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Jewelled Letters",
+          "description": "Big jewelled letters spell a message to the most beautiful mum in the world."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Pink Coat Dress",
+          "description": "A pale pink coat dress falls to just below the knee."
+        },
+        {
+          "x": 33,
+          "y": 62,
+          "label": "White Box Bag",
+          "description": "A small white box bag is held in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Love Forever",
+          "description": "Jewelled letters spell \"love forever\" in Italian across the dress."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Red Brocade",
+          "description": "The red brocade dress has a high neck and long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 93,
+          "label": "Black Shoes",
+          "description": "Black shoes with a strap across the ankle finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Pink Cape",
+          "description": "A pale pink cape falls over a matching short dress."
+        },
+        {
+          "x": 55,
+          "y": 25,
+          "label": "Gold Script",
+          "description": "Gold script and a red rose are embroidered across the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Crown and Headphones",
+          "description": "A jewelled crown sits above red headphones over the ears."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long-Stemmed Roses",
+          "description": "A black dress with long sleeves is embroidered with long-stemmed roses."
+        },
+        {
+          "x": 30,
+          "y": 75,
+          "label": "Bag of Roses",
+          "description": "A grey fur bag is filled with red roses."
+        },
+        {
+          "x": 50,
+          "y": 95,
+          "label": "Black Heels",
+          "description": "Plain black heels are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Drawing Print",
+          "description": "A full silk skirt is printed with children's drawings and writing."
+        },
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Green Ribbon",
+          "description": "A thin green ribbon marks the waist of the dress."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Platform Shoes",
+          "description": "Black platform shoes are fastened with ankle straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Turquoise Scarf",
+          "description": "A turquoise silk scarf is tied around the neck."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Printed Coat",
+          "description": "A black coat is printed with bright, childlike drawings."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Box Bag",
+          "description": "A small black box bag hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-aw15/dolce-gabbana-aw15-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Strapless Drawing Dress",
+          "description": "A strapless ivory dress with a full skirt is covered in drawings and writing."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Gold Crown",
+          "description": "A gold crown set with jewels sits on the head."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Gold Sandals",
+          "description": "Gold sandals peep out from under the full skirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Dolce & Gabbana",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Narrative Curation | Mythology and Contemporary Lore (Barthes)",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Fine Precious Metallics",
+    "geography": "Milan (Camera Nazionale) | Neoclassical / Sacred Iconography",
+    "anatomy": "Tailored Rigidity",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "Domenico Dolce and Stefano Gabbana showed their autumn/winter 2015 women's collection in Milan on 1 March 2015. They called it Viva la Mamma. Their men's show in January had been about the family, and this one was about the mother at its centre.\n\nWhen the lights came up, mothers and their children were sitting on the set like a living family portrait. On the runway, three models carried babies or walked with small children, and the model Bianca Balti walked while pregnant. The music included the Spice Girls' song \"Mama\".\n\nThe house's signatures, black lace and red roses, were all there, but this time the house's favourite subject, the Italian family, was acted out on the stage itself.",
+    "strategy": "Almost every piece carried a message to a mother. Love notes in Italian and French were stitched across dresses and sweaters in loose, childish handwriting, and some prints and embroideries were based on children's drawings of houses, flowers and families.\n\nThe rose ran through everything: embroidered in red on black, pink and white dresses, and carried in fur shopping bags. One dress was printed with an old painting of a mother and her child.\n\nUnder the sweetness were the house's usual strong shapes: black lace, pencil skirts, fitted shifts and fur coats. Jewelled headphones, some trimmed with fur, were worn like crowns. The colours kept mostly to black, white, red and gold, with touches of green.",
+    "critique": "The show worked because it was sincere about its subject. Putting real mothers and children on the set turned the house's favourite idea, the Italian family, into something warm rather than a pose, and even sceptical viewers found it hard to resist.\n\nIt is also a narrow picture of women, because it puts motherhood at the centre of a woman's life and surrounds it with roses, crowns and church paintings. For anyone outside that picture, the celebration can read as a rule about what a woman should be.\n\nLater that month, in a magazine interview, the designers spoke for the traditional family and against IVF, surrogacy and adoption by gay couples. The singer Elton John called for a boycott of the house, and others joined him. That made the show harder to read as simple warmth, because its picture of the family now looked like a statement about which families count.\n\nUsing babies and small children in a fashion production raises fair questions, because they cannot choose to be there. The mood on the day was gentle, but children as part of a runway spectacle are worth looking at with care."
+  },
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com / Feudi e Guaineri",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana"
+  },
+  "vibes": [
+    "mothers and children",
+    "red roses",
+    "love notes",
+    "children's drawings",
+    "jewelled crowns"
+  ],
+  "sources": [
+    {
+      "author": "Tim Blanks",
+      "title": "Dolce & Gabbana Fall 2015 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Dolce & Gabbana Fall 2015 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2015-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. Photos that show children, the finale and the designers' bow are not used."
+    },
+    {
+      "title": "An ode to motherhood at Dolce & Gabbana",
+      "publication": "ANSA",
+      "date": "2015-03-02",
+      "url": "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html",
+      "type": "article",
+      "note": "A news agency report written the day after the show."
+    },
+    {
+      "author": "Susannah Frankel",
+      "title": "Dolce & Gabbana Autumn Winter 2015: Mother Love",
+      "publication": "Grazia",
+      "date": "2015-03-01",
+      "url": "https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report/",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Elton John, others criticize Dolce & Gabbana on IVF views",
+      "publication": "CBS News",
+      "date": "2015-03-15",
+      "url": "https://www.cbsnews.com/news/elton-john-others-criticize-dolce-gabbana-on-ivf-views",
+      "type": "article",
+      "note": "A news agency report on the interview and the boycott call, two weeks after the show."
+    },
+    {
+      "title": "Furious Elton John Calls for Boycott of Dolce and Gabbana Over IVF Comments",
+      "publication": "NBC News",
+      "date": "2015-03-15",
+      "url": "https://www.nbcnews.com/news/amp/ncna323786",
+      "type": "article",
+      "note": "A news report on the interview and the boycott call."
+    }
+  ]
+}

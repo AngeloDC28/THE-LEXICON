@@ -1,0 +1,555 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gucci-aw15",
+  "title": "Gucci AW 2015",
+  "subtitle": "",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Alessandro Michele's first women's show for Gucci, in Milan in February 2015, swapped the house's sleek glamour for a vintage-shop look of bow blouses, floral dresses, fur and big glasses, with men and women in much the same clothes.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "Green Leather Suit",
+          "description": "A tailored suit is cut in soft, shiny green leather."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Thin Black Tie",
+          "description": "A thin black tie is knotted over a pale blue shirt."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Horsebit Bag",
+          "description": "A brown bag with a metal clasp hangs from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Tiered Blue Dress",
+          "description": "A pale blue sleeveless dress falls in soft tiers of pleats."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Red Bow",
+          "description": "A big red velvet bow is tied at the neck."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Black Loafers",
+          "description": "Plain black loafers are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Zigzag Fur Coat",
+          "description": "A long fur coat is patterned with pink and red zigzag stripes."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Knitted Hat",
+          "description": "A green knitted hat sits low over the hair."
+        },
+        {
+          "x": 64,
+          "y": 50,
+          "label": "Long Scarf",
+          "description": "A long dark knitted scarf hangs almost to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Floral Dress",
+          "description": "A long floral dress has a soft bow at the neck and frilled cuffs."
+        },
+        {
+          "x": 70,
+          "y": 52,
+          "label": "Frilled Cuff",
+          "description": "A deep frill falls from the cuff over the hand."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Fur-Lined Loafers",
+          "description": "Loafers lined with long fur spill out around the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Bow Blouse",
+          "description": "A pink silk blouse is tied in a soft bow at the neck."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Burgundy Trousers",
+          "description": "Straight trousers in deep burgundy are worn high on the waist."
+        },
+        {
+          "x": 40,
+          "y": 93,
+          "label": "Black Loafers",
+          "description": "Black loafers with metal bits finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Floral Tea Dress",
+          "description": "A long tea dress is printed with pink and white flowers."
+        },
+        {
+          "x": 73,
+          "y": 45,
+          "label": "Flared Sleeves",
+          "description": "Long sleeves flare out wide over the hands."
+        },
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Tied Neck",
+          "description": "A soft bow is tied at the neck of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Burgundy Blazer",
+          "description": "A burgundy blazer is worn loose over a pleated skirt."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Pleated Skirt",
+          "description": "A pale violet pleated skirt falls below the knee."
+        },
+        {
+          "x": 55,
+          "y": 95,
+          "label": "Fur-Lined Loafers",
+          "description": "Loafers lined with long fur are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Shaggy Fur Coat",
+          "description": "A long coat in shaggy brown fur is worn open."
+        },
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Green Bow",
+          "description": "A green bow with a gold flower sits at the neck."
+        },
+        {
+          "x": 60,
+          "y": 95,
+          "label": "Red Flats",
+          "description": "Flat red shoes add a bright touch below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Red Ruffled Dress",
+          "description": "A red dress is covered in tiers of loose ruffles."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Ruffled Sleeves",
+          "description": "Ruffles run in bands down the short sleeves."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Uneven Hem",
+          "description": "The ruffles fall to an uneven hem below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Camel Trench Coat",
+          "description": "A camel trench coat is buttoned high and worn long."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Red Knitted Hat",
+          "description": "A bright red knitted hat sits over big glasses."
+        },
+        {
+          "x": 35,
+          "y": 80,
+          "label": "Chain Bag",
+          "description": "A small brown bag hangs low from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Burgundy Suit",
+          "description": "A burgundy suit is edged in white piping, like old pyjamas."
+        },
+        {
+          "x": 58,
+          "y": 84,
+          "label": "Piped Trousers",
+          "description": "White piping runs down the hem of the trousers."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Silk Scarf",
+          "description": "A printed silk scarf is knotted loosely at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Military Coat",
+          "description": "A double-breasted khaki coat has rows of brass buttons."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Blue Fur Cuffs",
+          "description": "Thick blue fur cuffs are added to the sleeves."
+        },
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Red Badge",
+          "description": "A small red badge is sewn onto the chest of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Brocade Suit",
+          "description": "A trouser suit is made in a brown and gold patterned brocade."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Matching Trousers",
+          "description": "The trousers repeat the brocade pattern down to the ankle."
+        },
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Blue Flower",
+          "description": "A big blue fabric flower is pinned at the collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Blue Plissé Dress",
+          "description": "A bright blue dress is crinkled all over with fine pleats."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Jewelled Collar",
+          "description": "A collar of dark jewels sits at the neckline."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Purple Flats",
+          "description": "Dark purple flat shoes are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Piped Black Suit",
+          "description": "A black trouser suit is edged with white piping."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Double-G Buckle",
+          "description": "A belt with the interlocking double-G buckle sits at the waist."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Red Beret",
+          "description": "A red beret is worn on the back of the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Bronze Pleats",
+          "description": "A bronze metallic dress is pressed into fine pleats."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Pink Fur Cuffs",
+          "description": "Pink fur cuffs are added to the sleeves."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Blue Bow",
+          "description": "A long pale blue bow hangs from the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Geometric Coat",
+          "description": "A coat is woven in a gold and brown cube pattern."
+        },
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Orange Bow",
+          "description": "A big orange bow is tied at the neck."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Bobble Hat",
+          "description": "A red and white knitted bobble hat tops the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-18.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Red Military Coat",
+          "description": "A long red coat has two rows of brass buttons."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Fur Cuffs",
+          "description": "Dark fur cuffs are added to the sleeves."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Wide Black Trousers",
+          "description": "Wide black trousers show below the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-19.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Embroidered Sweater",
+          "description": "A blue sweater is embroidered with roses and a bird."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Lace Trousers",
+          "description": "Loose trousers are made in pale pink lace."
+        },
+        {
+          "x": 32,
+          "y": 75,
+          "label": "Green Bag",
+          "description": "A small green bag hangs from a chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw15/gucci-aw15-20.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 49,
+          "label": "Ruffled Cuff",
+          "description": "A magenta blouse ends in loose ruffled cuffs."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Double-G Belt",
+          "description": "A black belt with the double-G buckle sits at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Red Trousers",
+          "description": "Wide bright red trousers fall to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gucci",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Gender Deconstruction & Fluidity",
+    "theories": "Postmodern Pastiche | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Milan (Camera Nazionale)",
+    "anatomy": "Pleat and Fold Architecture | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Alessandro Michele showed his first women's collection as creative director of Gucci in Milan on 25 February 2015, on the opening day of the city's autumn/winter shows. He had only just taken over from Frida Giannini, and his first men's show, in January, had been put together at short notice.\n\nThe audience came in through an all-black entrance and sat facing a metal catwalk. On every seat was a note quoting the Italian philosopher Giorgio Agamben on being out of step with one's own time.\n\nThe clothes looked as if they had been gathered from vintage shops and an old family trunk: bow blouses, floral tea dresses, fur coats, pleated skirts, trouser suits and loafers lined with fur. Men and women walked in looks that were often interchangeable. It was a sharp break from the polished, sexy Gucci of Tom Ford and Frida Giannini.",
+    "strategy": "The collection put together things that are not meant to match. Soft bow blouses sat with tailored trousers, floral chiffon with leather, and mink with knitted bobble hats. Many pieces had creases pressed into odd places, as if they had been folded away for years.\n\nMen's tailoring and soft blouses were shared between men and women, so the line between the two often disappeared. Accessories did as much work as the clothes: big glasses, berets, heavy rings, and loafers lined with fur.\n\nThe house's own past came back quietly. The interlocking double-G logo returned on belts and on a new bag, but it was mixed in with everything else rather than shown off.\n\nThe sheer looks are left out of the photos here.",
+    "critique": "The show mattered because it changed what a big luxury house could look like. Instead of one polished image of a rich, sexy woman, it offered a dressing-up box to pick from, and that made Gucci feel personal again.\n\nIts weakness at first was finish, because so much of it looked loose and unfinished on purpose. One review found it charming but too young, and wondered whether a house known for its sophistication could live on vintage-shop romance.\n\nThe blurring of men's and women's clothes is the most lasting part, because it was done without slogans. Men and women simply walked in the same bow blouses and suits, and that made the idea feel ordinary rather than shocking."
+  },
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci"
+  },
+  "vibes": [
+    "vintage shop",
+    "bow blouses",
+    "fur-lined loafers",
+    "big glasses",
+    "gender blur"
+  ],
+  "sources": [
+    {
+      "author": "Nicole Phelps",
+      "title": "Gucci Fall 2015 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-02-25",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Gucci Fall 2015 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2015-02-25",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. The last photo shows the designer and is not used."
+    },
+    {
+      "author": "Vanessa Friedman",
+      "title": "At Gucci, a New Philosophy",
+      "publication": "The New York Times",
+      "date": "2015-02-25",
+      "url": "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-new-philosophy-fashion-week-2015.html",
+      "type": "review",
+      "note": "Written the day of the show. Partly read: the page stops at a subscription wall after its opening paragraphs."
+    },
+    {
+      "author": "John Koblin",
+      "title": "At Gucci, a Messy Exit for One Designer Opens an Unlikely Door for Another",
+      "publication": "The New York Times",
+      "date": "2015-02-24",
+      "url": "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-messy-exit-for-one-designer-opens-an-unlikely-door-for-another.html",
+      "type": "article",
+      "note": "Written the day before the show. Partly read: the page stops at a subscription wall."
+    },
+    {
+      "author": "Elisa Cecchi",
+      "title": "Nostalgic romance shines at Gucci",
+      "publication": "ANSA",
+      "date": "2015-02-26",
+      "url": "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/02/26/nostalgic-romance-shines-at-gucci_24d37dd5-6708-45f0-bce9-ad0cfc0d51d2.html",
+      "type": "article",
+      "note": "A news agency report written the day after the show."
+    },
+    {
+      "author": "Dominique Muret",
+      "title": "Gucci: the revolution is underway",
+      "publication": "FashionNetwork",
+      "date": "2015-06-23",
+      "url": "https://ww.fashionnetwork.com/news/Gucci-the-revolution-is-underway,542771.html",
+      "type": "article",
+      "note": "Written four months later, about the next men's collection. Used only for the short notice of the January men's show."
+    }
+  ]
+}

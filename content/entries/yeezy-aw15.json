@@ -1,0 +1,537 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "yeezy-aw15",
+  "title": "Yeezy AW 2015",
+  "subtitle": "Season 1",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Kanye West's first collection with adidas, shown in New York in February 2015 and staged with the artist Vanessa Beecroft, lined models up in rows in torn knits, military layers and skin-toned bodysuits, and launched the Yeezy Boost trainers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Shaggy Black Jacket",
+          "description": "A short, boxy black jacket is made in a shaggy, fur-like fabric."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Cropped Sweatpants",
+          "description": "Dark sweatpants are gathered tight just below the knee."
+        },
+        {
+          "x": 35,
+          "y": 93,
+          "label": "Knitted Trainers",
+          "description": "Low black trainers have a knitted upper and a thick sole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Satin Bomber",
+          "description": "An oversized black bomber jacket is cut in shiny satin."
+        },
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Worn Patch",
+          "description": "A worn, frayed patch sits on the sleeve of the bomber."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Suede Ankle Boots",
+          "description": "Pale suede ankle boots have a pointed toe and a slim heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Torn Green Sweater",
+          "description": "An olive sweater is torn with holes across the front and sleeves."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Slim Sweatpants",
+          "description": "Slim olive sweatpants are gathered tight at the ankle."
+        },
+        {
+          "x": 55,
+          "y": 93,
+          "label": "High-Top Trainers",
+          "description": "Grey high-top trainers have a strap across the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Shredded Sweater",
+          "description": "A dark sweater is shredded at the sleeves and the hem."
+        },
+        {
+          "x": 30,
+          "y": 52,
+          "label": "Torn Cuff",
+          "description": "The cuff of the sweater is pulled into loose, torn threads."
+        },
+        {
+          "x": 35,
+          "y": 92,
+          "label": "Cream Boots",
+          "description": "Chunky cream boots are laced up the front of the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Distressed Knit",
+          "description": "A loose dark knit is pulled into holes and runs."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Wide Shorts",
+          "description": "Wide dark shorts fall almost to the knee."
+        },
+        {
+          "x": 35,
+          "y": 93,
+          "label": "Knitted Trainers",
+          "description": "Low black trainers have a knitted upper and a thick sole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Sweater Dress",
+          "description": "An oversized dark knit, full of holes, is worn as a short dress."
+        },
+        {
+          "x": 32,
+          "y": 55,
+          "label": "Frayed Sleeve",
+          "description": "The long sleeve ends in a frayed edge over the hand."
+        },
+        {
+          "x": 40,
+          "y": 92,
+          "label": "Cream Boots",
+          "description": "Chunky cream boots are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Olive Bomber",
+          "description": "A padded olive bomber jacket is made in shiny nylon."
+        },
+        {
+          "x": 48,
+          "y": 7,
+          "label": "Brown Cap",
+          "description": "A brown cap with a short brim is pulled low over the eyes."
+        },
+        {
+          "x": 43,
+          "y": 78,
+          "label": "Green Knee Socks",
+          "description": "Dark green knee socks are pulled up over the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "Oatmeal Sweater",
+          "description": "A huge oatmeal sweater hangs past the hips with long sleeves."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Knitted Trousers",
+          "description": "Matching knitted trousers bunch up at the ankle."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Suede Boots",
+          "description": "Grey suede boots have a thick sole and laces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Wide Tan Top",
+          "description": "A tan top is cut wide and long over the hips."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Bunched Trousers",
+          "description": "Loose brown trousers are bunched up above heavy boots."
+        },
+        {
+          "x": 40,
+          "y": 92,
+          "label": "Heavy Boots",
+          "description": "Heavy dark boots with thick soles finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Padded Vest",
+          "description": "A green padded vest sits over the chest like body armour."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Sweat Shorts",
+          "description": "Green sweat shorts with a raw hem reach to the knee."
+        },
+        {
+          "x": 35,
+          "y": 93,
+          "label": "High-Top Trainers",
+          "description": "Grey high-top trainers are laced up over the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pink T-Shirt",
+          "description": "A loose pink T-shirt with short sleeves hangs over the hips."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Brown Joggers",
+          "description": "Brown joggers are gathered and bunched above the ankle."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Laced Boots",
+          "description": "Dark laced boots with thick soles finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sand Parka",
+          "description": "A loose sand-coloured parka is worn as a short dress."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Gathered Hem",
+          "description": "The parka is gathered at the hem with a drawstring."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Pale Ankle Boots",
+          "description": "Tan tights run into pale, pointed ankle boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Coral Tunic",
+          "description": "A long coral top falls well past the hips."
+        },
+        {
+          "x": 45,
+          "y": 52,
+          "label": "Tied Sweater",
+          "description": "A matching sweater is knotted around the waist."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Pointed Boots",
+          "description": "Pale, pointed ankle boots are worn with bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red Tunic",
+          "description": "A wide red top has elbow-length sleeves and a raw hem."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Red Tights",
+          "description": "Bright orange-red tights run straight into matching boots."
+        },
+        {
+          "x": 45,
+          "y": 93,
+          "label": "Red Boots",
+          "description": "Pointed boots in the same orange-red finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Grey Sweatshirt",
+          "description": "An oversized grey sweatshirt has long, loose sleeves."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Raw-Edged Shorts",
+          "description": "Grey sweat shorts are left with raw, unfinished hems."
+        },
+        {
+          "x": 40,
+          "y": 93,
+          "label": "High-Top Trainers",
+          "description": "Grey high-top trainers are laced up over the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Brown Anorak",
+          "description": "A brown anorak has a half zip and a hood."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Dark Trousers",
+          "description": "Dark trousers are gathered tight at the ankle."
+        },
+        {
+          "x": 40,
+          "y": 92,
+          "label": "Laced Boots",
+          "description": "Pale suede boots are laced up over the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-17.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Long Black Coat",
+          "description": "A long black coat is worn open over a hoodie."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Black Hoodie",
+          "description": "A black hoodie sits under the coat with the hood down."
+        },
+        {
+          "x": 40,
+          "y": 93,
+          "label": "Striped Trainers",
+          "description": "Low trainers have a striped, knitted upper in grey and teal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Olive Sweater Dress",
+          "description": "A big olive sweater is worn as a short dress."
+        },
+        {
+          "x": 40,
+          "y": 80,
+          "label": "Over-the-Knee Boots",
+          "description": "Grey boots reach over the knee and end in a pointed toe."
+        },
+        {
+          "x": 30,
+          "y": 52,
+          "label": "Long Sleeves",
+          "description": "The sleeves are so long they cover the hands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Camouflage Anorak",
+          "description": "A camouflage anorak is worn open at the neck."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Gathered Sweatpants",
+          "description": "Black sweatpants are gathered tight below the knee."
+        },
+        {
+          "x": 35,
+          "y": 93,
+          "label": "Knitted Trainers",
+          "description": "Low black trainers have a knitted upper and a thick sole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-aw15/yeezy-aw15-20.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Long Camouflage Coat",
+          "description": "A long camouflage coat falls to just above the knee."
+        },
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Flap Pockets",
+          "description": "Big flap pockets sit high on the chest of the coat."
+        },
+        {
+          "x": 40,
+          "y": 92,
+          "label": "High-Top Trainers",
+          "description": "Grey high-top trainers have a strap across the ankle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Yeezy",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Body Politics & Corporeal Interventions",
+    "theories": "The Society of the Spectacle (Debord) | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Unisex / Neutral",
+    "materials": "Artificially Degraded Textiles | Elastomeric Compounds",
+    "geography": "New York (CFDA)",
+    "anatomy": "Monolithic Massing | Membrane and Transparency",
+    "format": "Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Yeezy Season 1 was Kanye West's first collection with adidas Originals, for men and women. It was shown during New York Fashion Week on 12 February 2015, after months of rumour about what the clothes would look like.\n\nWest staged it with the Italian performance artist Vanessa Beecroft, who is known for arranging groups of models in strict formations, often nearly undressed. There was no runway. Instead the models were lined up in close rows, like soldiers, in the middle of a dark room.\n\nThe clothes came in a narrow range of colours: skin tones, military green, grey-blue and black. The show also launched the trainers West made with adidas, including the high-top Yeezy Boost 750, and the shoes drew more attention than anything else.",
+    "strategy": "The collection looked like the kit of a worn-out army. Sweaters were torn full of holes, vests were padded like body armour, and sweatpants were gathered at the knee or the ankle. Shapes were loose and oversized, and most of the colour came from the skin tones of the bodysuits and tights.\n\nThe women's looks were built on skin-toned body stockings and leggings worn under short coats and huge knits, so the body read as almost bare. The men's looks kept to layered sweats, parkas and camouflage.\n\nFootwear was the heart of the deal with adidas: high-top and low-top Boost trainers, chunky snow boots, and suede heels for women.\n\nThe sheerest bodysuit looks are left out of the photos here.",
+    "critique": "The staging was stronger than the clothes, because it turned a fashion show into a picture people remembered. Rows of still models in muted colours looked like a generation dressed for a long, hard winter.\n\nAs fashion, the clothes were less new than the setting, because torn knits, sweats and parkas were not new ideas. Judged as a designer rather than a star, West offered familiar pieces in a strong mood.\n\nIts real importance was commercial, because it showed that a musician's name and a sports brand could put trainers at the centre of a fashion week. The shoes, not the clothes, were what most people wanted from it."
+  },
+  "photo_credit": "Alessandro Garofalo / Feudiguaineri.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals"
+  },
+  "vibes": [
+    "military rows",
+    "torn knits",
+    "skin tones",
+    "camouflage",
+    "trainers"
+  ],
+  "sources": [
+    {
+      "author": "Tim Blanks",
+      "title": "Kanye West x Adidas Originals Fall 2015 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-02-12",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals",
+      "type": "review",
+      "note": "Written the night of the show."
+    },
+    {
+      "title": "Kanye West x Adidas Originals Fall 2015 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2015-02-12",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. The last photo shows the designer and is not used."
+    },
+    {
+      "author": "Jian DeLeon",
+      "title": "What It Was Like to Attend the Kanye West x Adidas Fashion Show",
+      "publication": "Complex",
+      "date": "2015-02-13",
+      "url": "https://www.complex.com/style/a/jian-deleon/kanye-west-adidas-fashion-show-yeezy-season-1-experience",
+      "type": "review",
+      "note": "A first-hand account written the day after the show."
+    },
+    {
+      "author": "Pete Williams",
+      "title": "adidas Originals x Kanye West YEEZY SEASON 1 Runway Show Recap",
+      "publication": "Highsnobiety",
+      "date": "2015-02-12",
+      "url": "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
+      "type": "article",
+      "note": "Written the evening of the show."
+    }
+  ]
+}

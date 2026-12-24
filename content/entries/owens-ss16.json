@@ -1,0 +1,571 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "owens-ss16",
+  "title": "Rick Owens SS 2016",
+  "subtitle": "Cyclops",
+  "year": 2016,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Rick Owens's spring 2016 show in Paris, called Cyclops, was about women supporting women. In about a quarter of the looks one woman carried another down the runway, strapped to her back or front or hanging upside down.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Sleeveless Duster",
+          "description": "A long black sleeveless coat hangs open over the body to below the knee."
+        },
+        {
+          "x": 55,
+          "y": 58,
+          "label": "Long Slit",
+          "description": "The front of the black coat splits open from the hip down to the hem."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Black Boots",
+          "description": "Black leather boots with low heels reach to mid-calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Draped Sand Dress",
+          "description": "A sand-coloured dress hangs in soft folds under the open coat."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Long Black Coat",
+          "description": "A long black coat with wide lapels is worn open to the knee."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Black Boots",
+          "description": "Black leather boots rise to just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Black Leather",
+          "description": "Black leather with buckled straps binds the two women together at the chest."
+        },
+        {
+          "x": 63,
+          "y": 8,
+          "label": "Boots in the Air",
+          "description": "The carried woman's black boots point straight up above the carrier's head."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Hanging Hair",
+          "description": "The carried woman hangs upside down, her hair falling to the carrier's knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Draped Shift",
+          "description": "A pale sand dress is wrapped and folded across the chest."
+        },
+        {
+          "x": 40,
+          "y": 59,
+          "label": "Black Shorts",
+          "description": "Black shorts peek out below the hem of the pale dress."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Gladiator Sandals",
+          "description": "Black sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Pale Draped Dress",
+          "description": "The carried woman's pale dress falls the wrong way as she hangs upside down."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Upside-Down Head",
+          "description": "The carried woman hangs head down, her hair almost touching the floor."
+        },
+        {
+          "x": 38,
+          "y": 15,
+          "label": "Legs Over Shoulders",
+          "description": "The carried woman's legs rest over the shoulders of the model carrying her."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 52,
+          "label": "Spiral Wrap",
+          "description": "A band of pale green fabric spirals round the body from shoulder to hem."
+        },
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Draped Hood",
+          "description": "A soft drape of fabric gathers at the neck like a hood."
+        },
+        {
+          "x": 52,
+          "y": 90,
+          "label": "Tan Sandals",
+          "description": "Tan sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Grey Cropped Top",
+          "description": "The carried woman wears a grey cropped top, seen from behind."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Crossed Straps",
+          "description": "Pale straps cross over the carried woman's back to hold her in place."
+        },
+        {
+          "x": 25,
+          "y": 62,
+          "label": "Cream Skirt",
+          "description": "A cream skirt flares out on either side of the pair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 55,
+          "label": "Copper Spiral",
+          "description": "A shiny copper band spirals round the white dress."
+        },
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Rust Shoulder Drape",
+          "description": "A rust-coloured drape folds over the shoulders and chest."
+        },
+        {
+          "x": 60,
+          "y": 28,
+          "label": "Silver Panel",
+          "description": "A panel of silver fabric runs down from one shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Rust Dress",
+          "description": "A rust-coloured dress is wrapped and pinned across the body."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Copper Skirt",
+          "description": "Crinkled copper fabric balloons out around the hips."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Tan Sandals",
+          "description": "Tan sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-10.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 30,
+          "label": "Crinkled Anorak",
+          "description": "A dark crinkled anorak with a hood is worn open over the dress."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Dark Shift",
+          "description": "A dark grey shift dress falls loosely to mid-thigh."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Silver Sandals",
+          "description": "Silver sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Grey Crop Top",
+          "description": "The carried woman wears a grey cropped top, seen upside down."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Olive Straps",
+          "description": "Olive green straps cross over her back and tie her to the carrier."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Long Hair",
+          "description": "The carried woman's long hair hangs down almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-12.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Bomber Jacket",
+          "description": "A dark grey bomber jacket with a zip front is worn open."
+        },
+        {
+          "x": 55,
+          "y": 58,
+          "label": "Draped Dress",
+          "description": "A dark dress below the jacket is gathered into loose folds."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Silver Sandals",
+          "description": "Silver sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Buckled Harness",
+          "description": "A black harness with metal buckles straps the pair together."
+        },
+        {
+          "x": 15,
+          "y": 65,
+          "label": "Outstretched Arm",
+          "description": "The carried woman's arm reaches out to the side in a black sleeve."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Black Leather Dress",
+          "description": "The carrier wears a short black leather dress in crumpled layers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-14.jpg",
+      "hotspots": [
+        {
+          "x": 17,
+          "y": 33,
+          "label": "Feet at the Shoulders",
+          "description": "The carried woman's feet, in strappy sandals, rest forward over the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Black Dress",
+          "description": "A short black dress hangs straight from the shoulders."
+        },
+        {
+          "x": 30,
+          "y": 63,
+          "label": "Hanging Arms",
+          "description": "The carried woman's arms hang down behind the carrier's hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-15.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 20,
+          "label": "Silver Collar",
+          "description": "A crumpled silver panel sits over one shoulder like a collar."
+        },
+        {
+          "x": 27,
+          "y": 40,
+          "label": "Cream Cape",
+          "description": "A cream cape-like coat hangs wide from the shoulders."
+        },
+        {
+          "x": 57,
+          "y": 62,
+          "label": "Wide Shorts",
+          "description": "Loose cream shorts end just above the knee under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Draped Black Top",
+          "description": "A black top is wrapped and folded around the body."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Black Skirt",
+          "description": "A short, full black skirt sits at mid-thigh."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "Black Sandals",
+          "description": "Black sandals with many straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Chest Buckles",
+          "description": "Pale buckles fasten the harness across the chest."
+        },
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Carried Feet",
+          "description": "The carried woman's feet, in grey shoes, poke out at the carrier's sides."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Black Boots",
+          "description": "Black leather boots rise to just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Silver Mini Dress",
+          "description": "A short silver dress shines under the white harness."
+        },
+        {
+          "x": 47,
+          "y": 30,
+          "label": "White Harness",
+          "description": "A white harness with buckles crosses the chest."
+        },
+        {
+          "x": 48,
+          "y": 90,
+          "label": "Grey Sandals",
+          "description": "Grey sandals with straps climb up the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-19.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 12,
+          "label": "Boots in the Air",
+          "description": "The carried woman's black boots point up above the carrier's shoulders."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Zip Jacket",
+          "description": "A black jacket with white zips hangs upside down on the carried woman."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Black Boots",
+          "description": "The carrier walks in black leather boots that reach the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-ss16/owens-ss16-20.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 40,
+          "label": "Black Anorak",
+          "description": "A long black anorak with white zip trim is worn open."
+        },
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Short Black Dress",
+          "description": "A short black dress with a high neck sits under the anorak."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Black Boots",
+          "description": "Black leather boots reach to just below the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Rick Owens",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Body Politics & Corporeal Interventions | Feminist Theory & The Subverted Gaze",
+    "theories": "Bodily Autonomy and Transgression | The Subverted Gaze",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins | Plant-Based Cellulose",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Displaced Anatomy and Padding | Deconstructed Assembly",
+    "format": "Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Rick Owens showed his spring/summer 2016 women's collection in Paris on 1 October 2015. It shared its name, Cyclops, with his men's collection for the same season. Owens said the men's show had been about a focused drive forward, and that for women the same focus turned to nourishment, sisterhood, motherhood and women supporting other women.\n\nThe show was staged among bare concrete pillars, and the singer Eska sang live as the models walked. In about a quarter of the looks, one woman carried another down the runway. Some were strapped to the walker's back, some to her front, and some hung upside down with their legs over her shoulders. Owens said the women doing the carrying were gymnasts recruited in Paris.\n\nOnline, the show was quickly nicknamed \"human backpacks\", often as a joke.",
+    "strategy": "Many of the clothes were among Owens's easiest to wear: long sleeveless coats, crinkled anoraks and loose shift dresses in black, sand and pale green. Other dresses were pieced together and wrapped in spiralling bands of copper and silver, in the sculpted shapes he is known for.\n\nThe carrying was the real statement. The straps that held the women together were part of the clothes, and Owens described them as a support rather than a restraint, a picture of the bond between women. The idea he gave was women raising women and taking on each other's weight.",
+    "critique": "The show turned an idea into something you could see. Saying that women hold each other up is easy. Showing women physically carrying one another down a runway made the point with real bodies and real weight, which is why the image stayed with people.\n\nThe nickname \"human backpacks\" shows the risk of that approach. A single striking picture travels faster than its meaning, so many people online saw only a stunt and missed both the idea and the clothes.\n\nThe carried women hung upside down or were folded against another body with their faces hidden. Read one way, this is trust and support. Read another, it turns women into something other women wear. The show leaves both readings open, because the straps that hold someone up are also the straps that tie them down."
+  },
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens"
+  },
+  "vibes": [
+    "women carrying women",
+    "harness straps",
+    "upside down",
+    "concrete pillars",
+    "crinkled anoraks"
+  ],
+  "sources": [
+    {
+      "author": "Maya Singer",
+      "title": "Rick Owens Spring 2016 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-10-01",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Rick Owens Spring 2016 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2015-10-01",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. A look with a sheer top and the designer's bow are not used."
+    },
+    {
+      "author": "Susie Lau",
+      "title": "What you need to understand about those 'human backpacks'",
+      "publication": "Dazed",
+      "date": "2015-10-04",
+      "url": "https://www.dazeddigital.com/fashion/article/26840/1/what-you-need-to-understand-about-rick-owens-human-backpacks",
+      "type": "interview",
+      "note": "Includes an interview with Owens, quotes from the show notes and a gallery of the show."
+    },
+    {
+      "author": "Hayley Spencer",
+      "title": "Rick Owens SS16 Show Featured Women Wearing Other Women As Backpacks",
+      "publication": "Grazia",
+      "date": "2015-10-02",
+      "url": "https://graziadaily.co.uk/fashion/news/rick-owens-spring-summer-2016-show-women-carrying-women-backpacks/",
+      "type": "article",
+      "note": "Quotes Owens on the Cyclops name and the theme."
+    },
+    {
+      "title": "The Internet Is Freaking Out About Rick Owens' \"Human Backpacks\"",
+      "publication": "The FADER",
+      "date": "2015-10-01",
+      "url": "https://thefader.com/2015/10/01/rick-owens-ss16-backpacks",
+      "type": "article",
+      "note": "Quotes Owens on the Cyclops name and the straps."
+    },
+    {
+      "author": "Skylar Bergl",
+      "title": "Rick Owens Just Sent Models Carrying Other Models Down The Runway",
+      "publication": "Complex",
+      "date": "2015-10-01",
+      "url": "https://www.complex.com/style/2015/10/rick-owens-spring-summer-2016-runway-models-carrying-other-models",
+      "type": "article",
+      "note": "A short news report written the day of the show."
+    },
+    {
+      "author": "Alice Newell-Hanson",
+      "title": "the models wore human backpacks at rick owens",
+      "publication": "i-D",
+      "date": "2015-10-01",
+      "url": "https://i-d.co/article/the-models-wore-human-backpacks-at-rick-owens/",
+      "type": "article",
+      "note": "A short news report written the day of the show."
+    },
+    {
+      "title": "Rick Owens Human Backpacks 2016 Spring Summer",
+      "publication": "Hypebeast",
+      "date": "2015-10-01",
+      "url": "https://hypebeast.com/2015/10/rick-owens-human-backpacks-2016-spring-summer",
+      "type": "article",
+      "note": "A short news report written the day of the show."
+    }
+  ]
+}
