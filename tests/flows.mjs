@@ -262,7 +262,8 @@ async function main() {
         sources: document.querySelectorAll('#sources-list li').length,
         busy: document.getElementById('sticky-note-container')?.getAttribute('aria-busy'),
       }));
-      expect(r.notes.length === 3 && r.notes.every(n => n > 100), `expected three notes with text, got lengths [${r.notes}]`);
+      // Three notes, or four once the show has a Theory section.
+      expect((r.notes.length === 3 || r.notes.length === 4) && r.notes.every(n => n > 100), `expected three or four notes with text, got lengths [${r.notes}]`);
       expect(r.sources > 0, 'the sources list is empty');
       expect(r.busy === null, 'the notes are still marked as loading');
       // Tap a hotspot: its sheet must have the note text, not an empty body.
