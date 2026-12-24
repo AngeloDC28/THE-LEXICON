@@ -6,7 +6,7 @@
  * text appear before any script runs). Keep the rule in this one place so the
  * two always agree. No browser APIs: it runs in Node too.
  */
-import { getTagCategory } from './categories.js?v=1a2784f';
+import { getTagCategory } from './categories.js?v=bb6d41a';
 
 export const HERO_CATS = ['corporeal', 'critique', 'subculture', 'semiotic'];
 const PER_IDEA = 2;

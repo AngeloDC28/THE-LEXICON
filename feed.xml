@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 08:48:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:25:52 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -489,6 +489,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/valentino-ss08</guid>
     <description>Valentino Garavani's last couture show, held in Paris in January 2008 after 45 years in fashion: pastel day coats and suits, flower prints, black and white, and long evening gowns, ending with every model in the same red gown.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Christian Lacroix AW 2009 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/lacroix-aw09</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/lacroix-aw09</guid>
+    <description>Christian Lacroix's couture show of July 2009, held after his house went into administration and expected to be his last. Made with work given for free by his loyal workshops, it was mostly black and midnight blue, and ended with a bride in gold.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Alexander McQueen SS 2010 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/mcqueen-ss10</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/mcqueen-ss10</guid>
+    <description>Alexander McQueen's spring 2010 show imagined people evolving to live under the sea as the ice caps melted. Shown in digital prints of reptiles and sea creatures and towering shoes, it was also streamed live on the internet.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Proenza Schouler AW 2013 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/proenza-aw13</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/proenza-aw13</guid>
+    <description>Proenza Schouler's autumn 2013 show in New York swapped the bright internet-inspired prints of the season before for quiet black and white tailoring. Much of it was about new fabrics, such as leather made to look like tweed or lace.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Chanel SS 2015 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/chanel-ss15</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/chanel-ss15</guid>
+    <description>Karl Lagerfeld turned the Grand Palais into a Paris street for Chanel's spring 2015 show. Tweed suits and watercolour-printed boots ended in a staged feminist march, with models carrying placards, which some enjoyed and some saw as a cause borrowed for a show.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

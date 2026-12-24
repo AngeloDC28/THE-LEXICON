@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "proenza-aw13",
+  "title": "Proenza Schouler AW 2013",
+  "subtitle": "",
+  "year": 2013,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Proenza Schouler's autumn 2013 show in New York swapped the bright internet-inspired prints of the season before for quiet black and white tailoring. Much of it was about new fabrics, such as leather made to look like tweed or lace.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-01.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 35,
+          "label": "Rounded White Jacket",
+          "description": "A short white jacket with rounded shoulders and a curved front opens the show."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Black Pencil Skirt",
+          "description": "A black pencil skirt is split at the front above the knee."
+        },
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Black Clutch",
+          "description": "A flat black clutch is tucked under the arm against the white jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Sheath Dress",
+          "description": "A plain white dress with long sleeves follows the body closely to below the knee."
+        },
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Black Clutch",
+          "description": "A black clutch with a fold-over flap is held at the waist."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Round Neckline",
+          "description": "A high, round neckline sits close around the base of the throat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-03.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 62,
+          "label": "Long Black Coat",
+          "description": "A long black coat with rounded shoulders falls almost to the ankle."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Mini Dress",
+          "description": "A short white dress shows down the centre where the coat hangs open."
+        },
+        {
+          "x": 70,
+          "y": 35,
+          "label": "Wide Sleeve",
+          "description": "The sleeves of the coat are cut wide and full, curving out from the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Cropped Black Jacket",
+          "description": "A short black jacket with rounded shoulders stops just above the waist."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Wrapped White Skirt",
+          "description": "A white skirt wraps across the front and narrows towards the knee."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Curved Front",
+          "description": "The front edges of the jacket curve away from each other above the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Textured Cocoon Coat",
+          "description": "A white coat in a thick, nubbly cloth swells out in a rounded cocoon shape."
+        },
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Black Turtleneck",
+          "description": "A black turtleneck shows above the collarless white coat."
+        },
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Black Clutch",
+          "description": "A black clutch is carried high against the chest of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Angled White Jacket",
+          "description": "A white jacket crosses over at the front in a sharp, angled line."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Lilac Skirt",
+          "description": "A pale lilac skirt falls straight to just below the knee."
+        },
+        {
+          "x": 40,
+          "y": 31,
+          "label": "White Gloves",
+          "description": "White gloves finish the long sleeves of the white jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Lilac Coat",
+          "description": "A long lilac-grey coat with soft shoulders hangs open at the front."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "White Trousers",
+          "description": "Loose white trousers taper towards the ankle under the coat."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Black Clutch",
+          "description": "A black clutch is held against the coat in a white-gloved hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-08.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 40,
+          "label": "White Coat",
+          "description": "A long white coat is worn open and pushed back off the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Black Leather Skirt",
+          "description": "A shiny black leather skirt runs down towards the ankle under the coat."
+        },
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Black Bag",
+          "description": "A black bag is held in a white-gloved hand against the chest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Wide White Belt",
+          "description": "A wide white belt wraps the waist of a black and white dress."
+        },
+        {
+          "x": 38,
+          "y": 52,
+          "label": "Two-Tone Panels",
+          "description": "The dress is white down the front and black at the sides."
+        },
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Short Sleeves",
+          "description": "Short black sleeves stand stiffly away from the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Black Leather Coat",
+          "description": "A long, soft black leather coat is worn open over trousers."
+        },
+        {
+          "x": 66,
+          "y": 68,
+          "label": "White Stripe",
+          "description": "A white stripe runs down the side of the black trousers."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "White Band",
+          "description": "A narrow band of white shows at the waist under the black top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-11.jpg",
+      "hotspots": [
+        {
+          "x": 70,
+          "y": 30,
+          "label": "Speckled Jacket",
+          "description": "A cropped jacket is speckled black and white like a lace pattern."
+        },
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Diagonal Band",
+          "description": "A broad white band runs diagonally across the front of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Speckled Skirt",
+          "description": "A knee-length skirt in the same speckled pattern turns mostly black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Thin Black Belt",
+          "description": "A thin black belt cinches the speckled jacket at the waist."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Lacy Pattern",
+          "description": "A black and white lacy pattern covers the jacket, broken by plain panels."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Straight Skirt",
+          "description": "A straight black skirt with a fine white pattern falls to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Black Corset Belt",
+          "description": "A wide black leather belt wraps the waist like a corset."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Chain Embroidery",
+          "description": "Long vertical lines of chain embroidery run down the skirt."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Shimmering Bodice",
+          "description": "The bodice shimmers with fine vertical rows of silver embroidery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 25,
+          "label": "Tweed Jacket",
+          "description": "A boxy jacket in black and white tweed has a cropped, straight hem."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Wrap Skirt",
+          "description": "A matching tweed skirt wraps over at the front."
+        },
+        {
+          "x": 46,
+          "y": 86,
+          "label": "White Bows",
+          "description": "White bows tie the straps of the black shoes at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Tweed Coat",
+          "description": "A long tweed coat in black and white is set with plain white patches."
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "label": "White Patch",
+          "description": "A square white patch is set into the tweed like a pocket."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Front Slit",
+          "description": "A slit opens the coat at the front just above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Band",
+          "description": "A wide white band circles the waist of the sleeveless dress."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Chain Embroidery",
+          "description": "Long vertical lines of chain embroidery cover the bodice."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Darker Skirt",
+          "description": "The skirt continues the vertical lines in a darker grey down to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Fading Top",
+          "description": "A loose top fades from black at the shoulders to white at the hem."
+        },
+        {
+          "x": 40,
+          "y": 60,
+          "label": "Fringed Skirt",
+          "description": "A skirt of long, feathery black and white fringe swings around the knees."
+        },
+        {
+          "x": 28,
+          "y": 55,
+          "label": "Black Gloves",
+          "description": "Long black gloves cover the hands and the wrists."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Dark Knit Sweater",
+          "description": "A dark grey knitted sweater hangs loose over the hips."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Pink and White Fringe",
+          "description": "A skirt of long feathery fringe in pink, white and black falls to the knee."
+        },
+        {
+          "x": 68,
+          "y": 30,
+          "label": "Long Sleeves",
+          "description": "Long, loose sleeves fall past the wrists of the knitted sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Spotted Top",
+          "description": "A fitted top is printed with black spots on a peach ground."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Peach Belt",
+          "description": "A wide plain peach belt sits high at the waist."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Spotted Pencil Skirt",
+          "description": "A matching spotted pencil skirt runs down to just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/proenza-aw13/proenza-aw13-20.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "White Wrapped Belt",
+          "description": "A stiff white belt is wrapped and folded around the waist like a peplum."
+        },
+        {
+          "x": 57,
+          "y": 22,
+          "label": "Lacy Black Top",
+          "description": "A long-sleeved top is cut in a lacy black and white pattern."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Pale Wrap Skirt",
+          "description": "A pale lace skirt wraps over at the front and opens in a split."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Proenza Schouler",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Techno-Politics & Digital Identities",
+    "theories": "Remediation | Techno-Optimism and Accelerationism",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins | Animal Protein Fibres",
+    "geography": "New York (CFDA)",
+    "anatomy": "Tailored Rigidity | Geometric Abstraction",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Proenza Schouler is the New York label of Jack McCollough and Lazaro Hernandez. Their autumn/winter 2013 collection was shown at New York Fashion Week in February 2013.\n\nThe season before, they had shown loud, busy prints that they said came from browsing the internet. This collection turned away from that almost completely. It was quiet, tailored and nearly all black and white, and its shapes looked back to couture and to a more grown-up, polished client.\n\nBy then much of fashion was designed and made with the help of computers, and McCollough and Hernandez had a name for experimenting with new fabrics and techniques, even when not every experiment worked. Their earlier collections had a playful, downtown edge. This one was aimed at a poised, grown-up woman, and it treated classic clothes such as tweed suits and cocktail dresses with a new seriousness.",
+    "strategy": "The designers said the idea behind the collection was softness, in shape, colour and texture. The palette was almost all black and white, with small touches of pale colour such as mint, lilac and peach. Coats and jackets had rounded shoulders and nipped waists, skirts were slim and knee-length, and many looks were belted high.\n\nMuch of the work went into the fabrics, which were developed with new machine processes over many months. Several materials that look like tweed or lace are in fact made of leather. A few dresses were embroidered with long vertical lines of chain, and some skirts were made of long, feathery fringe.\n\nTowards the end the clothes moved towards evening, with wide sculpted belts, peplums and skirts in pale lace.\n\nThe sheer lace looks that closed the show are left out of the photos here.",
+    "critique": "The collection's strength is in its fabrics, because the new techniques are used to change how familiar clothes feel rather than to show off. From a distance the looks are classic suits, coats and shifts. Up close the tweed and lace turn out to be leather, which makes the technology part of the clothes instead of a gimmick laid on top.\n\nThe softness the designers spoke about is not always visible, because the strict black and white and the firm, sculpted shapes read as hard and graphic. The chain-embroidered dresses in particular feel made to be photographed, and they sit apart from the quieter idea behind the rest.\n\nThe turn away from the season before matters, because it showed the label moving from youthful novelty to polished, grown-up clothes without giving up its interest in invention."
+  },
+  "photo_credit": "Marcus Tondo / InDigital | GoRunway",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler"
+  },
+  "vibes": [
+    "black and white",
+    "leather as tweed",
+    "rounded shoulders",
+    "chain embroidery",
+    "softness"
+  ],
+  "sources": [
+    {
+      "author": "Nicole Phelps",
+      "title": "Proenza Schouler Fall 2013 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2013-02",
+      "url": "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Proenza Schouler Fall 2013 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2013-02",
+      "url": "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. The last photo shows the designers and is not used."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "Proenza Schouler: A Sense of Softness",
+      "publication": "The New York Times",
+      "date": "2013-02-13",
+      "url": "https://runway.blogs.nytimes.com/2013/02/13/proenza-schouler-a-sense-of-softness/",
+      "type": "review",
+      "note": "Written the day of the show, on the paper's runway blog."
+    },
+    {
+      "author": "Indigo Clarke",
+      "title": "Show Report: Proenza Schouler A/W 13 Womenswear",
+      "publication": "SHOWstudio",
+      "date": "2013-02-14",
+      "url": "https://www.showstudio.com/collections/autumn-winter-2013/proenza_schouler_aw_13_womenswear/show-report",
+      "type": "review",
+      "note": "Written the day after the show."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "Ralph Lauren, Marchesa, Proenza Schouler, Calvin Klein",
+      "publication": "The New York Times",
+      "date": "2013-02-14",
+      "url": "https://www.nytimes.com/2013/02/15/fashion/ralph-lauren-marchesa-proenza-schouler-calvin-klein-fashion-review.html",
+      "type": "review",
+      "note": "Written the day after the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    }
+  ]
+}

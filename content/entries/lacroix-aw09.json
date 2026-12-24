@@ -1,0 +1,536 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lacroix-aw09",
+  "title": "Christian Lacroix AW 2009 Couture",
+  "subtitle": "",
+  "year": 2009,
+  "season": "Couture-AW",
+  "published": "2026-12-24",
+  "summary_plain": "Christian Lacroix's couture show of July 2009, held after his house went into administration and expected to be his last. Made with work given for free by his loyal workshops, it was mostly black and midnight blue, and ended with a bride in gold.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Cocoon Dress",
+          "description": "Hanne Gaby Odiele opens the show in a loose midnight blue dress with wide batwing sleeves."
+        },
+        {
+          "x": 45,
+          "y": 23,
+          "label": "Fabric Rose",
+          "description": "A black fabric rose is pinned high on the chest of the dress."
+        },
+        {
+          "x": 45,
+          "y": 6,
+          "label": "Flat Black Hat",
+          "description": "A flat-crowned black hat with a stiff brim sits low over the eyes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Jewelled Buttons",
+          "description": "Vlada Roslyakova in a short black caped coat closed with three large jewelled buttons."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Lace Hem",
+          "description": "Black lace embroidery runs all the way around the lower edge of the cape."
+        },
+        {
+          "x": 45,
+          "y": 79,
+          "label": "Embroidered Stocking",
+          "description": "Black embroidery climbs up the front of one sheer black stocking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Navy Coat-Dress",
+          "description": "Gwen Loos in a navy coat-dress that flares out into a short, full skirt."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Fur Collar",
+          "description": "A small black fur collar sits close around the base of the neck."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Jewelled Brooch",
+          "description": "A long jewelled brooch hangs down the front just below the collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Gold Embroidery",
+          "description": "Siri Tollerød in a black cape with a front panel thick with gold embroidery."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Fur Collar",
+          "description": "A deep black fur collar wraps up around the neck and chin."
+        },
+        {
+          "x": 67,
+          "y": 55,
+          "label": "Long Black Gloves",
+          "description": "Long black leather gloves reach up from the hands to disappear under the cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Tweed Jacket",
+          "description": "Daria Strokous in a fitted tweed jacket with rounded flaps over the hips."
+        },
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Jewelled Clasp",
+          "description": "A large jewelled clasp closes the jacket at the waist."
+        },
+        {
+          "x": 45,
+          "y": 56,
+          "label": "White Skirt",
+          "description": "A short white skirt is edged with a band of cut-out embroidery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Gold Top",
+          "description": "Olga Sherer in a sleeveless top made of crumpled gold metallic cloth."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "Black Bell Skirt",
+          "description": "A black skirt with fine ripples flares out into a short bell shape."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Black Waistband",
+          "description": "A plain black band marks the waist between the gold top and the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-07.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 37,
+          "label": "Gold Buttons",
+          "description": "Kori Richardson in a black jacket with a row of gold buttons down one edge."
+        },
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Blue Chiffon Scarf",
+          "description": "A long scarf of bright blue chiffon spills out of the jacket and down one side."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Cream Pencil Skirt",
+          "description": "A short cream skirt narrows over the hips and stops above the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Violet Jacket",
+          "description": "Hanna Rundlöf in a short violet jacket with the sleeves pushed up."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Black Lace Skirt",
+          "description": "A short black lace skirt ends in a scalloped hem above the knee."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Spotted Scarf",
+          "description": "A black and white spotted scarf is knotted at the throat around a jewel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Check Coat",
+          "description": "Kim Noorda in a short black and white check coat with a strong shape."
+        },
+        {
+          "x": 45,
+          "y": 16,
+          "label": "Polka Dot Scarf",
+          "description": "A black scarf with white polka dots is tied high around the neck."
+        },
+        {
+          "x": 28,
+          "y": 22,
+          "label": "Square Shoulders",
+          "description": "The shoulders of the coat stand out square, well beyond the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Graphic Print Dress",
+          "description": "Elsa Sylvan in a dress printed with bold black and white brushstroke stripes."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Wide Black Hat",
+          "description": "A very wide black hat with a flat brim hides most of the face."
+        },
+        {
+          "x": 45,
+          "y": 24,
+          "label": "Draped Neck",
+          "description": "The printed cloth is draped and knotted loosely around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Beaded Bodice",
+          "description": "Daiane Conterato in a black jacket worn open over a black beaded bodice."
+        },
+        {
+          "x": 58,
+          "y": 40,
+          "label": "Embroidered Pockets",
+          "description": "Silver embroidery decorates the pocket flaps on the front of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Lace Hem",
+          "description": "A sheer black layer with a lace trim falls below the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Black V-Neck Dress",
+          "description": "Gwen Loos in a black dress with long sleeves and a deep V neck."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Silver Embroidery",
+          "description": "A band of silver embroidery runs diagonally across the front of the dress."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Jewelled Necklace",
+          "description": "A jewelled collar necklace sits close around the base of the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Large Bow",
+          "description": "Hanne Gaby Odiele in a navy jacket with a large black satin bow at the chest."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Striped Skirt",
+          "description": "A short skirt has narrow vertical stripes of black and silver."
+        },
+        {
+          "x": 37,
+          "y": 19,
+          "label": "Raised Shoulders",
+          "description": "The shoulders of the jacket are cut high and sharp, with satin on top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 23,
+          "label": "Lace Panel",
+          "description": "Siri Tollerød in a black jacket with a panel of black lace down the chest."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Flared Peplum",
+          "description": "A deep peplum flares out over the hips in stiff black folds."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Beaded Skirt",
+          "description": "A short, straight skirt is covered in grey beading."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Bunched Taffeta",
+          "description": "Daria Strokous in a short black taffeta dress bunched into puffs and folds."
+        },
+        {
+          "x": 48,
+          "y": 18,
+          "label": "White Ruffle",
+          "description": "A white ruffle trims the neckline like a small collar."
+        },
+        {
+          "x": 30,
+          "y": 28,
+          "label": "Puffed Sleeves",
+          "description": "Big puffed sleeves sit low, off the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 62,
+          "label": "One-Shoulder Gown",
+          "description": "Hanna Rundlöf in a navy one-shouldered dress that falls straight to the floor."
+        },
+        {
+          "x": 33,
+          "y": 18,
+          "label": "Shoulder Brooch",
+          "description": "A small jewelled brooch sits on the single strap of the dress."
+        },
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Diagonal Neckline",
+          "description": "The neckline cuts in a straight diagonal from one shoulder to under the other arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Draped Neckline",
+          "description": "Kim Noorda in a black top with a soft neckline draped wide across the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Beaded Hips",
+          "description": "A band of black beading sits low around the hips."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Tulle Skirt",
+          "description": "A long skirt of black tulle spreads out down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Strapless Bodice",
+          "description": "Heidi Mount in a strapless bodice covered in pale sequins."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Full Lace Skirt",
+          "description": "A full midnight blue skirt is layered with black lace and sequins."
+        },
+        {
+          "x": 55,
+          "y": 77,
+          "label": "Scalloped Hem",
+          "description": "The skirt ends in a scalloped lace edge just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "White Bow",
+          "description": "Daiane Conterato wears a large white bow tied across the waist of a black dress."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Blue Satin Tiers",
+          "description": "Tiers of folded blue satin form a full skirt."
+        },
+        {
+          "x": 40,
+          "y": 80,
+          "label": "Black Lace Underskirt",
+          "description": "A deep black lace underskirt shows beneath the blue satin tiers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lacroix-aw09/lacroix-aw09-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Gilded Halo",
+          "description": "Vlada Roslyakova as the bride, framed by a tall gilded headdress shaped like a halo."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Gold on Pale Satin",
+          "description": "The pale satin gown is covered in gold embroidery and edged with lace."
+        },
+        {
+          "x": 73,
+          "y": 52,
+          "label": "Flower Posies",
+          "description": "Small bunches of red, yellow and white flowers are pinned to the gown."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Lacroix",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Labour Politics & Industrial Production",
+    "theories": "Marxist Materialism | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "Paris (Fédération de la Haute Couture)",
+    "anatomy": "Tailored Rigidity | Pleat and Fold Architecture",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Christian Lacroix opened his couture house in 1987. In 2009 its owners put the business into administration, and most of the people who worked there faced losing their jobs. His autumn/winter 2009 couture show, in Paris in July, might have been his last.\n\nThe collection was made at the last minute and on very little money. Embroiderers, milliners, shoemakers and seamstresses loyal to the house gave their work for nothing so that the show could go ahead.\n\nAt the end the bride came out and Lacroix led her down the runway. The audience stood to applaud him, and the designer and many of the models were in tears.",
+    "strategy": "Without the money for the rich colours and decoration he usually used, Lacroix kept almost everything to black and midnight blue and put the effort into shape. There were short caped coats and coat-dresses, bell-shaped skirts, jackets with peplums and bunched taffeta party dresses.\n\nThe detail went into ruffles, frills and bows, often placed at the back of plain dark dresses. A navy one-shouldered dress falls straight to the floor. Some colour still came through: gold embroidery on a black cape, a gold top, a violet jacket and a ball skirt of blue satin tiers.\n\nThe last look was a wedding dress in pale satin and gold, worn with a tall gilded headdress shaped like a halo, so that the bride looked like a saint in a church painting.\n\nA few looks with sheer tulle or lace are left out of the photos here.",
+    "critique": "The collection works because it turns a shortage into a discipline. With no budget for his usual colour and ornament, Lacroix showed how much of his skill lay in cut. The dark coats and dresses look like clothes a client could actually wear, which is exactly what a possible new owner of the house needed to see.\n\nIts weakness is that the restraint was forced rather than chosen, because the show was shaped by what the house could no longer afford. Without the bold colour and decoration he was known for, some of the looks could have come from any good couture house of the time.\n\nThe bride is where the old Lacroix returns, because it is the one look made with his full love of ornament and religious imagery. Ending on it turned a sales pitch into a farewell, and the image of the designer leading her out, with the workshops' unpaid work behind every seam, is why the show is remembered."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix"
+  },
+  "vibes": [
+    "farewell",
+    "midnight blue",
+    "peplum jackets",
+    "gilded halo",
+    "donated work"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Christian Lacroix Fall 2009 Couture",
+      "publication": "Vogue Runway",
+      "date": "2009-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Christian Lacroix Fall 2009 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2009-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in each look. The last photo shows the designer with the bride and is not used."
+    },
+    {
+      "title": "Models, \"petites mains\" in tears after last Lacroix show",
+      "publication": "FashionNetwork",
+      "date": "2009-07-07",
+      "url": "https://au.fashionnetwork.com/news/Models-petites-mains-in-tears-after-last-Lacroix-show,67511.html",
+      "type": "article",
+      "note": "News agency report written the day of the show."
+    },
+    {
+      "author": "Suzy Menkes",
+      "title": "Christian Lacroix: Cheers and a Few Tears",
+      "publication": "The New York Times",
+      "date": "2009-07-07",
+      "url": "https://www.nytimes.com/2009/07/08/fashion/08iht-rchris.html",
+      "type": "review",
+      "note": "Written the day of the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    }
+  ]
+}

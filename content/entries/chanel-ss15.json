@@ -1,0 +1,545 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chanel-ss15",
+  "title": "Chanel SS 2015",
+  "subtitle": "Boulevard Chanel",
+  "year": 2015,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Karl Lagerfeld turned the Grand Palais into a Paris street for Chanel's spring 2015 show. Tweed suits and watercolour-printed boots ended in a staged feminist march, with models carrying placards, which some enjoyed and some saw as a cause borrowed for a show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Tweed Trouser Suit",
+          "description": "The show opens with a loose trouser suit in flecked grey and black tweed."
+        },
+        {
+          "x": 47,
+          "y": 22,
+          "label": "Bright Print Shirt",
+          "description": "A shirt in a bright pink and orange print shows at the open neck."
+        },
+        {
+          "x": 29,
+          "y": 68,
+          "label": "Hanging Bag",
+          "description": "A pale grey bag hangs low from a chain with a round charm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-02.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 65,
+          "label": "Blurred Tweed",
+          "description": "A trouser suit in a tweed woven with blurred streaks of blue, green and pink."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Watercolour Scarf",
+          "description": "A long scarf printed in pink watercolour hangs down the front."
+        },
+        {
+          "x": 66,
+          "y": 50,
+          "label": "Grey Bag",
+          "description": "A small grey bag is carried low in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Check Tweed Top",
+          "description": "A short-sleeved tweed top in a red and blue check."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Wide Check Trousers",
+          "description": "Wide, floor-length trousers are cut in the same red and blue check."
+        },
+        {
+          "x": 32,
+          "y": 66,
+          "label": "Slogan Bag",
+          "description": "A small red bag is printed with the French words for \"I am not on sale\"."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Paint Spot Jacket",
+          "description": "A black jacket is covered in scattered spots of bright paint colour."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Matching Skirt",
+          "description": "A knee-length skirt carries the same scattered spots of colour."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Watercolour Boots",
+          "description": "Knee-high boots are printed in swirls of red, orange and yellow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "White Collar",
+          "description": "A crisp white collar and a pink bow sit over a black blouse."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Watercolour Skirt",
+          "description": "A skirt is printed in large blots of orange, violet and pink."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Printed Boots",
+          "description": "Knee-high boots repeat the bright watercolour print of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-06.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Watercolour Cape",
+          "description": "A short jacket flares into wide, cape-like sleeves in a bold watercolour print."
+        },
+        {
+          "x": 56,
+          "y": 55,
+          "label": "White Skirt",
+          "description": "A short white skirt shows under the printed jacket."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Printed Boots",
+          "description": "Knee-high boots in the same print finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-07.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 65,
+          "label": "Long Tweed Coat",
+          "description": "A long tweed coat in mixed colours falls down to the ankle."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "White Top",
+          "description": "A plain white top sits under the open coat."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Watercolour Trousers",
+          "description": "Loose trousers are printed in large blots of red, orange and violet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 65,
+          "label": "Printed Lining",
+          "description": "The coat opens to show a lining in a bright watercolour print."
+        },
+        {
+          "x": 70,
+          "y": 40,
+          "label": "Green Tweed Coat",
+          "description": "A long coat in a mixed green tweed hangs open from the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Short Tweed Skirt",
+          "description": "A short tweed skirt in pink and grey sits under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Green Safari Shirt",
+          "description": "A dark green shirt with patch pockets is worn over matching trousers."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Cropped Trousers",
+          "description": "Wide green trousers are cropped just above the ankle."
+        },
+        {
+          "x": 68,
+          "y": 70,
+          "label": "Camouflage Case",
+          "description": "A boxy bag printed in camouflage is carried by its handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Pink Safari Jacket",
+          "description": "A pale pink jacket has patch pockets and a wide collar."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Wide Pink Trousers",
+          "description": "Matching pale pink trousers are wide and cropped above the ankle."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Gold Sandals",
+          "description": "Flat gold sandals with straps cross over the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Flower Embroidery",
+          "description": "A short top is crusted with pink and white embroidered flowers."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Flower Hem",
+          "description": "A band of pink fabric flowers trims the hem of the white skirt."
+        },
+        {
+          "x": 52,
+          "y": 17,
+          "label": "White Collar",
+          "description": "A pointed white collar sits high and crisp at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Navy Shift",
+          "description": "A navy shift dress with short sleeves is edged in silver."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Metallic Hem",
+          "description": "A deep band of silver metallic squares forms the hem."
+        },
+        {
+          "x": 69,
+          "y": 48,
+          "label": "Silver Cuffs",
+          "description": "Silver cuffs are stacked high around the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "White Piping",
+          "description": "White piping picks out the seams and pockets of a navy jacket."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Navy Dress",
+          "description": "A plain navy dress falls to just above the knee."
+        },
+        {
+          "x": 78,
+          "y": 77,
+          "label": "White Quilted Bag",
+          "description": "A white quilted bag hangs from a long chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Sailor Stripes",
+          "description": "A navy cardigan dress is knitted in broad white sailor stripes."
+        },
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Gold Belt",
+          "description": "A thin gold belt sits at the waist of the striped knit."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Striped Boots",
+          "description": "Knee-high boots are knitted in the same navy and white stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Ruffled Cape Collar",
+          "description": "A wide white ruffled collar spreads over the shoulders like a small cape."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Pinstripe Jacket",
+          "description": "A grey pinstripe jacket buttons all the way down the front."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Black Shorts",
+          "description": "Short black shorts show below the hem of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-16.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 25,
+          "label": "Ruffled Shoulders",
+          "description": "Big white ruffles stand up over the shoulders of the blouse."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Wide Gold Belt",
+          "description": "A wide gold belt circles the waist over the white blouse."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Pinstripe Shorts",
+          "description": "Navy pinstripe shorts reach to just above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-17.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Beaded Jacket",
+          "description": "A short black jacket is decorated with beads and embroidery."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Gold Belt",
+          "description": "A wide gold belt cinches a white top over the hips."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pinstripe Trousers",
+          "description": "Wide pinstripe trousers are cropped above gold shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-18.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Gold Jacket",
+          "description": "A cropped jacket in shining gold is worn open over a shirt."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Black Tie",
+          "description": "A thin black tie hangs down over a white shirt."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Black Lace",
+          "description": "Wide black lace culottes fall to the middle of the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Pleated White Strips",
+          "description": "A short white dress is made of narrow pleated strips with black stripes."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Crossed Straps",
+          "description": "Black straps cross at the neck and run over the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Two-Tone Shoes",
+          "description": "Flat shoes in black and white are fastened at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss15/chanel-ss15-20.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "History Is Her Story",
+          "description": "One placard reads \"History Is Her Story\", one of the slogans carried in the march."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Women's Rights Placard",
+          "description": "A placard declares that women's rights are more than alright."
+        },
+        {
+          "x": 50,
+          "y": 12,
+          "label": "Street Set",
+          "description": "The Grand Palais was rebuilt as a Paris street, with building fronts all around."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chanel",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "The Society of the Spectacle (Debord) | Visual Rhetoric",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Theatrical Stage Performance | Immersive Environment"
+  },
+  "notes": {
+    "provenance": "Karl Lagerfeld showed Chanel's spring/summer 2015 collection in Paris on 30 September 2014. The Grand Palais was rebuilt as a wide Paris street called Boulevard Chanel, with stone building fronts, pavements and even puddles on the road.\n\nAt the end of the show the models came back out together as a street protest. Led by Cara Delevingne with a megaphone, they marched down the boulevard carrying placards with slogans such as \"Ladies First\", \"History Is Her Story\" and \"Women's Rights Are More Than Alright\".\n\nLagerfeld linked the idea to the student protests of May 1968 in Paris, and pointed to his mother's interest in feminism. Not everyone took it as he meant it: some in the audience and some writers afterwards felt that a fashion house had borrowed the look of a political cause for a show.",
+    "strategy": "The collection was long and varied, with no single story. It opened with loose tweed trouser suits, in grey and in blurred, multicoloured weaves, worn with flat shoes. Then came bright watercolour prints, splashed across coats, skirts, linings and knee-high boots.\n\nOther sections were plainer: green and pink safari suits, navy tailoring with its seams picked out in white, sailor stripes, pinstripe shorts, white blouses with big ruffled collars and wide gold belts. Near the end came a gold jacket, black lace and short dresses of white pleated strips.\n\nSmall details carried the street theme, such as a red bag printed with the French words for \"I am not on sale\".\n\nA few looks in sheer organza and lace are left out of the photos here.",
+    "critique": "The set and the march are why the show is remembered, because they turned a runway into a news image. Pictures of models with placards travelled far beyond the fashion audience, which is exactly what a house of Chanel's size wants from a show.\n\nThe protest is also the show's weakness, because it borrowed the look of political action without asking anything of anyone. The placards were playful and broad, and the clothes would have been the same without them. For some viewers this made feminism look like a theme for one season rather than a cause.\n\nThe collection itself is stronger than the argument around it, because it is generous and practical. Flat shoes, trouser suits, shorts and easy layers are clothes for a woman who walks through a city, and that quiet point about freedom of movement may say more than the slogans did."
+  },
+  "photo_credit": "Marcus Tondo / Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel"
+  },
+  "vibes": [
+    "street set",
+    "placards",
+    "watercolour prints",
+    "tweed trouser suits",
+    "flat shoes"
+  ],
+  "sources": [
+    {
+      "author": "Tim Blanks",
+      "title": "Chanel Spring 2015 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2014-09-30",
+      "url": "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Chanel Spring 2015 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2014-09-30",
+      "url": "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel/slideshow/collection",
+      "type": "archive",
+      "note": "The file names are camera numbers and do not name the models. The last photo shows the designer leading the march and is not used."
+    },
+    {
+      "title": "Karl Lagerfeld stages a feminist revolution at Chanel SS15",
+      "publication": "Dazed",
+      "date": "2014-09-30",
+      "url": "https://www.dazeddigital.com/fashion/article/22002/1/karl-lagerfeld-stages-a-feminist-revolution-at-chanel-ss15",
+      "type": "article",
+      "note": "Written the day of the show."
+    },
+    {
+      "author": "Megan Gibson",
+      "title": "Cara Delevingne Leads Faux Feminist Protest at Chanel",
+      "publication": "TIME",
+      "date": "2014-09-30",
+      "url": "https://time.com/3449319/chanel-feminist-protest/",
+      "type": "article",
+      "note": "Written the day of the show."
+    },
+    {
+      "author": "Vanessa Friedman",
+      "title": "At Paris Fashion Week, Chanel, Valentino, Saint Laurent and More",
+      "publication": "The New York Times",
+      "date": "2014-09-30",
+      "url": "https://www.nytimes.com/2014/10/01/fashion/paris-fashion-week-chanel-karl-lagerfeld-valentino-saint-laurent-hedi-slimane.html",
+      "type": "review",
+      "note": "Written the day of the show. Partly read: the page stops at a subscription wall before its Chanel section, and only a photo caption about the march is used."
+    }
+  ]
+}

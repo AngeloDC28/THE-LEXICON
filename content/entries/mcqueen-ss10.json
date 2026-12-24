@@ -1,0 +1,545 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-ss10",
+  "title": "Alexander McQueen SS 2010",
+  "subtitle": "Plato's Atlantis",
+  "year": 2010,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Alexander McQueen's spring 2010 show imagined people evolving to live under the sea as the ice caps melted. Shown in digital prints of reptiles and sea creatures and towering shoes, it was also streamed live on the internet.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Mirrored Print",
+          "description": "Magdalena Frackowiak opens the show in a dress whose print is mirrored down the centre of the body."
+        },
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Yellow Hip Panels",
+          "description": "Yellow panels flare out over the hips like a pair of fins."
+        },
+        {
+          "x": 43,
+          "y": 90,
+          "label": "Armadillo Shoes",
+          "description": "The tall platform shoes curve under the foot in a single shape with no heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Raised Collar",
+          "description": "Karmen Pedaru in a printed dress with a wide collar that rises up around the head."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Snake Print",
+          "description": "A pale snakeskin print runs down the centre of the dress."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Gathered Hem",
+          "description": "The skirt is gathered into soft bunches at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-03.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 24,
+          "label": "Puffed Sleeves",
+          "description": "Kasia Struss in a dress with short sleeves puffed into round shapes."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Snake Print Bodice",
+          "description": "A pale snake print runs down the fitted bodice of the dress."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Full Skirt",
+          "description": "The short skirt springs out in stiff folds all around the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 22,
+          "label": "Sculpted Shoulders",
+          "description": "Eugenia Mandzhieva in a printed top with huge shoulders that rise up and curve out."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Green Print",
+          "description": "A green and grey print is mirrored across the front of the top."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Black Mini Skirt",
+          "description": "A plain black mini skirt shows below the long printed top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sleeveless Print Dress",
+          "description": "Irina Kulikova in a sleeveless dress printed in green, yellow and brown."
+        },
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Yellow Panels",
+          "description": "Bright yellow panels sit over the hips like a pair of fins."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Flared Hips",
+          "description": "The skirt flares out sideways at the hips before falling in folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Cape Shoulders",
+          "description": "Alana Zimmer in a dress with a short cape built into the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Amber Print",
+          "description": "An amber and brown print is mirrored down the front of the dress."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "Platform Shoes",
+          "description": "Dark platform shoes curve out under the feet with no visible heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Green Print Dress",
+          "description": "Liu Wen in a fitted dress printed in green, gold and brown."
+        },
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Rounded Hips",
+          "description": "The dress swells out into rounded shapes over the hips."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Wide Neckline",
+          "description": "A wide, straight neckline runs from one shoulder to the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Brown Belt",
+          "description": "Jacquelyn Jablonski in an olive jacket cinched with a wide brown belt."
+        },
+        {
+          "x": 38,
+          "y": 58,
+          "label": "Ballooning Trousers",
+          "description": "Olive trousers balloon out at the thighs and narrow again below the knee."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "High Collar",
+          "description": "A high collar with gold embroidery closes up around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Folded Collar",
+          "description": "Alice Gibb in a gold jacquard dress with a wide collar folded out over the shoulders."
+        },
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Puffed Sleeves",
+          "description": "Big puffed sleeves are gathered into a band above the elbow."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Jacquard Skirt",
+          "description": "The short skirt is woven with a fine pattern in gold and brown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Bronze Top",
+          "description": "Heidi Mount in a fitted bronze top with a high neck and long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Feathered Skirt",
+          "description": "The short skirt is covered in brown feathers that turn blue at the hem."
+        },
+        {
+          "x": 30,
+          "y": 58,
+          "label": "Matching Clutch",
+          "description": "A small clutch bag in a matching pattern hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Copper Print",
+          "description": "Kim Noorda in a copper and blue print dress fitted close to the body."
+        },
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Split Cape",
+          "description": "A short cape falls from the shoulders and opens over the arms."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Fringed Hem",
+          "description": "The hem of the skirt breaks into a soft fringe of blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sea Creature Print",
+          "description": "Constance Jablonski in a pale blue dress printed with mirrored sea creatures."
+        },
+        {
+          "x": 28,
+          "y": 50,
+          "label": "Folded Skirt",
+          "description": "The skirt is folded out into stiff, pointed shapes at the sides."
+        },
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Square Shoulders",
+          "description": "The shoulders are cut square and stand slightly out from the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Jewelled Collar",
+          "description": "Kate Somers wears a wide collar crusted with gold and green stones."
+        },
+        {
+          "x": 32,
+          "y": 30,
+          "label": "Folded Sleeves",
+          "description": "The puffed sleeves are folded into deep pleats around the arm."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Aqua Print",
+          "description": "An aqua and blue print is mirrored down the front of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Ruffled Skirt",
+          "description": "Karlie Kloss in a short blue dress with a skirt of layered ruffles."
+        },
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Deep V Neck",
+          "description": "A deep V neckline runs down the front of the printed bodice."
+        },
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Fanned Bodice",
+          "description": "Fine folds fan out across the bodice from the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Hollowed Coat",
+          "description": "Tanya Dziahileva in a slim grey coat cut away in a curve to show the dress beneath."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Print Dress",
+          "description": "A pale blue print dress shows through the curved opening of the coat."
+        },
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Grey Tailoring",
+          "description": "The coat is cut from grey suiting cloth with sharp shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Grey Jacket Dress",
+          "description": "Nicola Haffmans in a grey dress cut like a fitted jacket with a deep V."
+        },
+        {
+          "x": 28,
+          "y": 30,
+          "label": "Stiff Sleeves",
+          "description": "Short sleeves stand out from the shoulders in a stiff, rounded shape."
+        },
+        {
+          "x": 55,
+          "y": 57,
+          "label": "Panelled Skirt",
+          "description": "The skirt is cut into separate panels that open as she walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-17.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 51,
+          "label": "Porthole Openings",
+          "description": "Kristy Kaurova in a black coat with round openings set into the pocket flaps."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Black Leggings",
+          "description": "Close black leggings with pale seams run down into the shoes."
+        },
+        {
+          "x": 66,
+          "y": 58,
+          "label": "Round Clutch",
+          "description": "A small round black clutch bag hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Flared Skirt",
+          "description": "Kamila Filipčíková in a fitted black dress with a skirt that flares out stiffly."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Curved Panels",
+          "description": "Curved panels of shiny black are set into the dress over the hips."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "High Neck",
+          "description": "A high neck closes snugly around the throat of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-19.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Blue Print",
+          "description": "Elena Melnik in a dark blue print dress with a short jacket over the top."
+        },
+        {
+          "x": 34,
+          "y": 50,
+          "label": "Puffed Peplum",
+          "description": "A puffed peplum swells out all around the hips."
+        },
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Wide Collar",
+          "description": "A wide collar stands out over the shoulders of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss10/mcqueen-ss10-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Iridescent Paillettes",
+          "description": "Polina Kasina closes the show in a dress covered in iridescent paillettes like fish scales."
+        },
+        {
+          "x": 30,
+          "y": 38,
+          "label": "Rounded Sleeves",
+          "description": "Full rounded sleeves swell out from the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Matching Leggings",
+          "description": "Leggings in the same shining scales run down into the shoes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Ecological Politics & Resource Extraction",
+    "theories": "Post-Humanism | Techno-Optimism and Accelerationism",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Prosthetic Extension | Displaced Anatomy and Padding",
+    "format": "Live Streamed Event"
+  },
+  "notes": {
+    "provenance": "Alexander McQueen showed Plato's Atlantis, his spring/summer 2010 collection, in Paris in October 2009. Its story was a dark forecast: as the ice caps melted and the seas rose, people would have to evolve to live under water again, back where life began.\n\nThe show was made with the photographer Nick Knight and streamed live on the internet, which was new for a fashion show. Shortly before it started, the singer Lady Gaga told her followers online that the show would play her new song, and huge numbers of people tried to watch.\n\nIn the hall, two cameras on large robotic arms moved up and down a white runway, filming the models and showing them on a screen behind. A film by Knight played on that screen as the show began.",
+    "strategy": "The collection moved through the stages of that story. It began on land, in greens and browns with reptile prints, and moved into the water in aqua, blue and purple, with prints taken from sea creatures. Every print was made digitally and drawn for one particular garment, so the pattern is mirrored down the centre of the body and follows the cut.\n\nMost looks were short dresses with a fitted waist and a skirt that swells out at the hips, shaped with folds, pleats and padding. Sleeves were puffed and folded, and shoulders were built up. A few pieces of grey and black tailoring were cut away to show colour beneath, including a slim grey coat hollowed out at the front.\n\nThe models' hair was shaped into tall peaks, and they walked in huge platform shoes known as the Armadillo, curved like the hull of a ship or the armoured head of a sea creature, which hid the shape of the foot entirely. The last look is covered in shining paillettes like the scales of a fish.\n\nA few looks in sheer fabric are left out of the photos here.",
+    "critique": "The collection is a high point of McQueen's craft, because the technology serves the clothes instead of replacing them. Each digital print was drawn for one garment and placed to follow its cut, so pattern and shape were designed together. That is why the dresses still look new: the print is part of the construction, not decoration laid on top.\n\nIts weakness is repetition, because most of the show is the same short dress in a changing print. In the hall it could feel like one idea told many times, and the most original new shapes, such as the hollowed grey coat, are easy to miss among the prints.\n\nThe live stream changed what a fashion show could be. By planning the show for cameras and an audience watching online as much as for the people in the room, McQueen and Knight treated the runway as a broadcast. The story behind it, of a world flooded by melting ice, also gives the collection a weight that a show about clothes alone would not have."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen"
+  },
+  "vibes": [
+    "rising seas",
+    "engineered prints",
+    "Armadillo shoes",
+    "robotic cameras",
+    "live stream"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Alexander McQueen Spring 2010 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2009-10",
+      "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Alexander McQueen Spring 2010 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2009-10",
+      "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in each look. The last photo shows the designer and is not used."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "McQueen: Leaping Lizards",
+      "publication": "The New York Times",
+      "date": "2009-10-06",
+      "url": "https://runway.blogs.nytimes.com/2009/10/06/mcqueen-leaping-lizards/",
+      "type": "review",
+      "note": "Written the night of the show, on the paper's runway blog."
+    },
+    {
+      "author": "Kate Bethune",
+      "title": "Encyclopedia of Collections: Plato's Atlantis",
+      "publication": "Victoria and Albert Museum",
+      "date": "2015",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-platos-atlantis/",
+      "type": "book",
+      "note": "Museum text taken from the exhibition book Alexander McQueen, edited by Claire Wilcox."
+    },
+    {
+      "title": "\"Armadillo\" boots, spring/summer 2010",
+      "publication": "The Metropolitan Museum of Art",
+      "date": "2010",
+      "url": "https://www.metmuseum.org/art/collection/search/702246",
+      "type": "archive",
+      "note": "Museum record of a pair of the boots from the show."
+    }
+  ]
+}
