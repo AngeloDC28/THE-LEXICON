@@ -1,0 +1,26 @@
+{
+  "id": "undercover-ss03",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Kristeva's Powers of Horror (1980) describes the abject as neither inside nor outside, neither subject nor object, neither self nor other, troubling identity and order through the instability of borders and limits",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminism-psychoanalysis/"
+      ]
+    },
+    {
+      "claim": "Kristeva gives bodily fluids such as sweat, blood, pus and milk as examples of what is banished in forming the self, and describes the abject as repellent but also fascinating",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminism-psychoanalysis/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

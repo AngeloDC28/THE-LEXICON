@@ -247,6 +247,20 @@
         "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-new-philosophy-fashion-week-2015.html",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci/slideshow/collection"
       ]
+    },
+    {
+      "claim": "Butler's Gender Trouble (1990) holds that gender is performative: not a stable identity from which acts follow but something instituted through a stylised repetition of acts, such as wearing gender-coded clothing",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminism-gender/"
+      ]
+    },
+    {
+      "claim": "For Butler, repeating gendering acts congeals gender so that people falsely think of it as something they naturally are, and gender is an illusion maintained by prevailing power structures",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminism-gender/"
+      ]
     }
   ],
   "conflicts": [

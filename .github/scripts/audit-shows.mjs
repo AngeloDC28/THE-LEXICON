@@ -117,7 +117,7 @@ const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund', 'Maria
 // ── Theory ────────────────────────────────────────────────────────────────
 // Shows published on or after this date must have notes.theory. Set when the
 // backfill starts (docs/theory-plan.md); null = not yet required.
-const THEORY_REQUIRED_FROM = null;
+const THEORY_REQUIRED_FROM = '2026-12-25';
 // Culture theorists and academics the Theory section may rest on. Ambiguous
 // surnames are listed in full. Add a name here when a show genuinely needs
 // someone new; the list is a check on spelling and variety, not a canon.

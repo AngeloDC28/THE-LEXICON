@@ -473,7 +473,7 @@
     "brand": "Gucci",
     "era": "2010 to 2019; The Digital and Streetwear Pivot",
     "politics": "Gender Deconstruction & Fluidity",
-    "theories": "Postmodern Pastiche | Radical Romanticism",
+    "theories": "Postmodern Pastiche | Radical Romanticism | Queer Performativity (Butler)",
     "gender": "Womenswear",
     "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
     "geography": "Milan (Camera Nazionale)",
@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Alessandro Michele showed his first women's collection as creative director of Gucci in Milan on 25 February 2015, on the opening day of the city's autumn/winter shows. He had only just taken over from Frida Giannini, and his first men's show, in January, had been put together at short notice.\n\nThe audience came in through an all-black entrance and sat facing a metal catwalk. On every seat was a note quoting the Italian philosopher Giorgio Agamben on being out of step with one's own time.\n\nThe clothes looked as if they had been gathered from vintage shops and an old family trunk: bow blouses, floral tea dresses, fur coats, pleated skirts, trouser suits and loafers lined with fur. Men and women walked in looks that were often interchangeable. It was a sharp break from the polished, sexy Gucci of Tom Ford and Frida Giannini.",
     "strategy": "The collection put together things that are not meant to match. Soft bow blouses sat with tailored trousers, floral chiffon with leather, and mink with knitted bobble hats. Many pieces had creases pressed into odd places, as if they had been folded away for years.\n\nMen's tailoring and soft blouses were shared between men and women, so the line between the two often disappeared. Accessories did as much work as the clothes: big glasses, berets, heavy rings, and loafers lined with fur.\n\nThe house's own past came back quietly. The interlocking double-G logo returned on belts and on a new bag, but it was mixed in with everything else rather than shown off.\n\nThe sheer looks are left out of the photos here.",
-    "critique": "The show mattered because it changed what a big luxury house could look like. Instead of one polished image of a rich, sexy woman, it offered a dressing-up box to pick from, and that made Gucci feel personal again.\n\nIts weakness at first was finish, because so much of it looked loose and unfinished on purpose. One review found it charming but too young, and wondered whether a house known for its sophistication could live on vintage-shop romance.\n\nThe blurring of men's and women's clothes is the most lasting part, because it was done without slogans. Men and women simply walked in the same bow blouses and suits, and that made the idea feel ordinary rather than shocking."
+    "critique": "The show mattered because it changed what a big luxury house could look like. Instead of one polished image of a rich, sexy woman, it offered a dressing-up box to pick from, and that made Gucci feel personal again.\n\nIts weakness at first was finish, because so much of it looked loose and unfinished on purpose. One review found it charming but too young, and wondered whether a house known for its sophistication could live on vintage-shop romance.\n\nThe blurring of men's and women's clothes is the most lasting part, because it was done without slogans. Men and women simply walked in the same bow blouses and suits, and that made the idea feel ordinary rather than shocking.",
+    "theory": "Judith Butler's Gender Trouble (1990) argues that gender is not something a person is but something a person does. It is built up through the stylised repetition of everyday acts, including wearing clothes coded as male or female, and that repetition makes gender look natural.\n\nMichele's first women's show for Gucci puts the clothing part of that claim to work. Male and female models walked in looks that were often interchangeable, and the same garments keep returning whoever wears them. A bow is tied at the neck of the pink blouse in look 5, the blue dress in look 2 and the coat in look 17. The suits in looks 11 and 15 are edged in white piping like old pyjamas, a detail that belongs to neither men's nor women's tailoring. Because the clothes no longer sort the wearers, one of the repeated acts that Butler says produces gender stops doing its work, and what the audience sees is a person in a blouse, not a man or a woman in the right clothes.\n\nThe theory fits only part of the show. For Butler, gender is held in place by power and repeated every day, so one season of clothes cannot undo it. The show also depended on the old codes. A bow still reads as feminine and a suit as masculine, and the effect works only because the audience knows that, so the codes are moved around rather than removed. Butler has nothing to say about the show's other idea either, the vintage-shop look of creased clothes that seem to have been stored away for years."
   },
   "photo_credit": "Yannis Vlamos / Indigitalimages.com",
   "image_source": {
@@ -550,6 +551,15 @@
       "url": "https://ww.fashionnetwork.com/news/Gucci-the-revolution-is-underway,542771.html",
       "type": "article",
       "note": "Written four months later, about the next men's collection. Used only for the short notice of the January men's show."
+    },
+    {
+      "author": "Mari Mikkola",
+      "title": "Feminist Perspectives on Sex and Gender",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2022-01-18",
+      "url": "https://plato.stanford.edu/entries/feminism-gender/",
+      "type": "article",
+      "note": "Substantive revision of the 2008 entry. Read for its account of Judith Butler's gender performativity in Gender Trouble (1990)."
     }
   ]
 }

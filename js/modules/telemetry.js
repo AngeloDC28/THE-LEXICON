@@ -10,7 +10,7 @@
  * factual line built from the archive itself.
  */
 
-import { $ } from './core-utils.js?v=2063761';
+import { $ } from './core-utils.js?v=168601d';
 
 // Last year the archive's scope covers, shown in the header.
 export const ARCHIVE_SCOPE_END = 2027;

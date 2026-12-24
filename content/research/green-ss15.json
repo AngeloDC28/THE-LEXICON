@@ -1,0 +1,26 @@
+{
+  "id": "green-ss15",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Flügel's The Psychology of Clothes (1930) says that at the end of the eighteenth century men gave up the brighter, more elaborate and varied forms of ornament, leaving them to women and making tailoring austere, and calls this the Great Masculine Renunciation",
+      "in": "theory",
+      "sources": [
+        "https://archive.org/details/fluegel-1930-clothes"
+      ]
+    },
+    {
+      "claim": "Flügel says man abandoned his claim to be considered beautiful and aimed at being useful and correctly dressed, and links the change to democratic ideals, the new respectability of work and the fading of sartorial distinctions between classes",
+      "in": "theory",
+      "sources": [
+        "https://archive.org/details/fluegel-1930-clothes"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

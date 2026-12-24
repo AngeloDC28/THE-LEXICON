@@ -1,0 +1,26 @@
+{
+  "id": "anderson-aw22",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Benjamin defines aura as the unique appearance or semblance of distance, no matter how close it may be, and judged its destruction by transience and reproducibility a salutary estrangement",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    },
+    {
+      "claim": "Benjamin's 'The Work of Art in the Age of Its Technological Reproducibility' (second version 1936) opposes ritual and politics, cult value and exhibition value, because he held the auratic to be useful for fascism",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
