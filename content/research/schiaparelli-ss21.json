@@ -1,0 +1,28 @@
+{
+  "id": "schiaparelli-ss21",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Lacan's essay on the mirror stage was first given in 1936 and re-presented, to wide recognition, in 1949",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/lacweb/",
+        "https://plato.stanford.edu/entries/lacan/"
+      ]
+    },
+    {
+      "claim": "Lacan argues that children of six to eighteen months, still physically uncoordinated, identify with the whole image they see in the mirror, which becomes the core of the ego and brings alienation",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/lacan/",
+        "https://iep.utm.edu/lacweb/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

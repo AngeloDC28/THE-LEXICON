@@ -106,7 +106,23 @@
     }
   ],
   "photos_verified": "2026-12-24",
-  "claims": [],
+  "claims": [
+    {
+      "claim": "Mauss gave his lecture on 'techniques of the body' to the Société Française de Psychologie in 1934",
+      "in": "theory",
+      "sources": [
+        "https://blog.oup.com/2016/01/bodies-of-culture-knowledge-vsi/"
+      ]
+    },
+    {
+      "claim": "Mauss argued that peoples have their own learned techniques of walking, eating, squatting and dressing, and his idea is used to study how bodily skills are acquired, including in sport",
+      "in": "theory",
+      "sources": [
+        "https://blog.oup.com/2016/01/bodies-of-culture-knowledge-vsi/",
+        "https://periodicos.fclar.unesp.br/estudos/en/article/view/12063"
+      ]
+    }
+  ],
   "conflicts": [],
   "unread": []
 }

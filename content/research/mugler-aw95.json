@@ -1,0 +1,44 @@
+{
+  "id": "mugler-aw95",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Kracauer wrote essays in the 1920s for the Frankfurter Zeitung, collected in The Mass Ornament, which he edited in 1963 (English edition 1995)",
+      "in": "theory",
+      "sources": [
+        "https://www.radicalphilosophy.com/article/cracking-the-cultural-code",
+        "https://www.hup.harvard.edu/books/9780674551633"
+      ]
+    },
+    {
+      "claim": "In 'The Mass Ornament' Kracauer compares the legs of the Tiller Girls to the hands in a factory, and argues that the mass ornament reflects the same principle as capitalist production",
+      "in": "theory",
+      "sources": [
+        "https://www.radicalphilosophy.com/article/cracking-the-cultural-code"
+      ]
+    },
+    {
+      "claim": "Kracauer treated surface entertainment and popular culture as worth serious study",
+      "in": "theory",
+      "sources": [
+        "https://www.radicalphilosophy.com/article/cracking-the-cultural-code",
+        "https://www.hup.harvard.edu/books/9780674551633"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [
+    {
+      "url": "https://hal.science/hal-03293237",
+      "note": "Graeme Gilloch on Kracauer and the orchestration of power: a bot check, not read."
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1057/9781137319678_7",
+      "note": "Chapter on the Tiller Girls: the page returned a server error, not read."
+    }
+  ],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

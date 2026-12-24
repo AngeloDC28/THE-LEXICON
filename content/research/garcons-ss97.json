@@ -1,0 +1,28 @@
+{
+  "id": "garcons-ss97",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Purity and Danger (1966) studies how traditional and modern societies classify things as clean or unclean, ordered or dirty",
+      "in": "theory",
+      "sources": [
+        "https://www.thebritishacademy.ac.uk/podcasts/great-thinkers-richard-fardon-mary-douglas/",
+        "https://www.taylorfrancis.com/chapters/mono/10.4324/9781912284771-1/ways-text-p%C3%A1draig-belton"
+      ]
+    },
+    {
+      "claim": "Douglas used the saying that dirt is matter out of place, and her work shows that any classification leaves things that do not fit, which are seen as dangerous but also powerful",
+      "in": "theory",
+      "sources": [
+        "https://www.thebritishacademy.ac.uk/podcasts/great-thinkers-richard-fardon-mary-douglas/",
+        "https://www.taylorfrancis.com/chapters/mono/10.4324/9781912284771-1/ways-text-p%C3%A1draig-belton"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

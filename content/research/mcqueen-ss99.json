@@ -1,0 +1,39 @@
+{
+  "id": "mcqueen-ss99",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Grosz's Volatile Bodies (1994) argues that the body is socially shaped, that biology is social, 'incomplete' and open to endless rewriting by culture",
+      "in": "theory",
+      "sources": [
+        "https://iupress.org/9780253208620/volatile-bodies/",
+        "https://plato.stanford.edu/entries/feminist-body/"
+      ]
+    },
+    {
+      "claim": "Grosz argues that the body described by Freud, Lacan, Merleau-Ponty and others is a male body, and turns to experiences specific to women",
+      "in": "theory",
+      "sources": [
+        "https://iupress.org/9780253208620/volatile-bodies/"
+      ]
+    },
+    {
+      "claim": "Grosz works to undo the opposition between nature and culture, thinking of the body in terms of active forces",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminist-body/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [
+    {
+      "url": "https://www.cambridge.org/core/journals/hypatia/article/why-should-our-bodies-end-at-the-skin-embodiment-boundaries-and-somatechnics/FB5E5730949BA1544BAB5F30AB54A5DF",
+      "note": "Hypatia article on bodies and their boundaries: a bot check, not read. Nothing about Grosz and prosthetics is claimed."
+    }
+  ],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

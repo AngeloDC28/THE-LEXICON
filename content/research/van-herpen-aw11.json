@@ -1,0 +1,37 @@
+{
+  "id": "van-herpen-aw11",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In The Posthuman (2013) Braidotti argues that advanced prosthetics, robotics and other technologies have blurred the line between the human and its others, showing the human is not purely natural",
+      "in": "theory",
+      "sources": [
+        "https://www.politybooks.com/bookdetail?book_slug=the-posthuman--9780745641584",
+        "https://rosibraidotti.com/publications/the-posthuman-2/"
+      ]
+    },
+    {
+      "claim": "Braidotti sees the posthuman as a way to understand flexible, multiple identities rather than as a loss, and extends it to other species and the planet",
+      "in": "theory",
+      "sources": [
+        "https://www.politybooks.com/bookdetail?book_slug=the-posthuman--9780745641584",
+        "https://rosibraidotti.com/publications/the-posthuman-2/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [
+    {
+      "url": "https://philarchive.org/rec/HOYRBT",
+      "note": "Review of The Posthuman: a bot check, not read."
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/0263276418771486",
+      "note": "Braidotti's article on the critical posthumanities: a bot check, not read."
+    }
+  ],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
