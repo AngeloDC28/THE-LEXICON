@@ -4,8 +4,7 @@
   --bg-overlay: #FDFCF0;
   --text-main: #242424;  /* graphite: near-black, softer than pure black */
   --border-color: rgba(0,0,0,0.8);
-  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', 'Consolas', 'Liberation Mono', 'Menlo', monospace;  /* metadata */
-  --font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;  /* interface */
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'Courier New', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
   /* Accent: archival oxide red. --acid keeps its old name so every rule
      that used the lime accent follows it. --on-acid is text set on it. */
   --acid: #6B3735;
@@ -104,7 +103,7 @@ html, body {
   padding: 0;
   background-color: var(--bg-base);
   color: var(--text-main);
-  font-family: var(--font-ui);
+  font-family: var(--font-mono);
   overflow: hidden;
   /* No colour transition here: every element inherits text colour from
      html/body, so animating it made inherited text lag ~2.4s behind the
@@ -5482,14 +5481,6 @@ a.hero-featured-title:focus-visible { outline: 2px solid var(--acid); outline-of
    !important, so a responsive utility can't undo it) */
 .tb-wide { display: none; }
 @media (min-width: 640px) { .tb-wide { display: inline; } }
-
-/* ── Type roles (design audit, Dec 2026) ─────────────────────────────────
-   Reading text: EB Garamond. Interface (buttons, menus, fields): Inter.
-   Metadata (dates, tags, identifiers, counts): IBM Plex Mono. Controls
-   carry Tailwind's font-mono from the old all-mono look; this moves them to
-   Inter. Add .meta-mono to a control that should stay in the mono face. */
-:is(button, select, input, textarea, label, [role="button"], [role="tab"]):not(.meta-mono) { font-family: var(--font-ui); }
-:is(button, select, [role="button"], [role="tab"]).tracking-widest:not(.meta-mono) { letter-spacing: 0.08em; }
 
 /* ── Light theme: graphite text and rules instead of pure black ── */
 :where(html:not(.dark)) .text-black { color: #242424; }

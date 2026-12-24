@@ -18,8 +18,7 @@ module.exports = {
         onacid: 'var(--on-acid)',
       },
       fontFamily: {
-        mono: ['"IBM Plex Mono"', 'ui-monospace', '"Cascadia Code"', 'monospace'],
-        ui: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', '"Cascadia Code"', '"Fira Code"', 'monospace'],
         serif: ['"EB Garamond"', 'Georgia', 'serif'],
       },
     },

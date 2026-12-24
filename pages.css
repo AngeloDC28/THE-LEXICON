@@ -1,13 +1,12 @@
 /* Styles for the static pages (/about, /glossary, /privacy, /terms), written
    by .github/scripts/generate-static-pages.mjs. External, not inline: the
    site's CSP (style-src 'self') blocks inline styles. Same language as the
-   app: bone and graphite (or black in dark mode), oxide red accent, Inter for
-   navigation, IBM Plex Mono for labels, EB Garamond for reading text. */
+   app: bone and graphite (or black in dark mode), oxide red accent, mono
+   labels, serif reading text. */
 :root {
   --bg: #0A0A0A; --fg: #FAF9F6; --muted: rgba(250,249,246,0.72); --line: rgba(250,249,246,0.2);
   --acid: #C4807A;
-  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  --ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --serif: 'EB Garamond', Georgia, 'Times New Roman', serif;
   color-scheme: dark;
 }
@@ -21,7 +20,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 2px; }
 .skip:focus { left: 16px; top: 16px; background: var(--acid); color: var(--bg); padding: 8px 12px; z-index: 10; }
 
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px;
-  padding: 12px 16px; border-bottom: 1px solid var(--line); font-family: var(--ui); font-size: 13px;
+  padding: 12px 16px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 13px;
   letter-spacing: 0.14em; text-transform: uppercase; }
 .bar .logo { font-weight: 700; letter-spacing: 0.25em; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .bar nav { display: flex; gap: 20px; }
