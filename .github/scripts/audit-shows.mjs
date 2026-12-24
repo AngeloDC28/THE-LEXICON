@@ -264,6 +264,18 @@ function auditShow(e) {
     add(`no research file (${researchPath}): see docs/adding-a-show.md`);
     return { issues, notes };
   }
+  // An older show not yet brought up to standard may have a research file
+  // holding only its Theory claims (docs/theory-plan.md). Check those, and
+  // count the rest as the one missing-research finding it had before.
+  const theoryOnly = legacy.has(e.id) && !(research.photos || []).length
+    && (research.claims || []).length > 0 && (research.claims || []).every((c) => c.in === 'theory');
+  if (theoryOnly) {
+    add(`research file holds only Theory claims (${researchPath}): photos and facts not yet recorded`);
+    const srcUrls = new Set((e.sources || []).map((x) => x.url));
+    if (research.claims.length < 2) add('fewer than 2 claims with "in": "theory"');
+    for (const c of research.claims) if (!(c.sources || []).length || (c.sources || []).some((u) => !srcUrls.has(u))) add(`theory claim cites a source not listed on the show: "${String(c.claim).slice(0, 60)}"`);
+    return { issues, notes };
+  }
   if (research.id !== e.id) add(`research file id "${research.id}" doesn't match`);
   const photos = research.photos || [];
   const galleryIds = research.gallery?.ids || [];

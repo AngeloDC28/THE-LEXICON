@@ -37,10 +37,10 @@ Vercel never sees them either. Only push a commit that passes.
   `out/` with esbuild (`LEXICON_NO_MINIFY=1` turns that off for profiling).
 - Fonts are self-hosted in `public/fonts/` (no Google Fonts request, no
   render-blocking third-party CSS). To regenerate them, download the CSS
-  from `fonts.googleapis.com/css2` for EB Garamond (reading), IBM Plex Mono (metadata) and Inter (interface) with a
+  from `fonts.googleapis.com/css2` for EB Garamond and JetBrains Mono with a
   modern browser user agent, save each `woff2` it lists into
   `public/fonts/`, and rewrite the URLs in `fonts.css` to `/public/fonts/…`
-  with `font-display: swap`. The three fonts used above the fold are
+  with `font-display: swap`. The two fonts used above the fold are
   preloaded in `index.html`.
 - The home page's featured show is written into `out/index.html` at build
   time (section 2b of `optimize-output.mjs`): photo, title, link and summary.
