@@ -4928,6 +4928,15 @@ html:not(.js) #custom-cursor { display: none !important; }
   max-height: calc(100% - 24px);
   overflow-y: auto;
 }
+/* Compact card for a narrow gutter (e.g. a notes panel is open). */
+#analytical-payload.payload-docked.payload-narrow {
+  min-width: 0 !important;
+  padding: 12px !important;
+  border-width: 3px !important;
+  box-shadow: 6px 6px 0px #000;
+}
+#analytical-payload.payload-narrow .node-label { letter-spacing: 0.12em; font-size: 10px; }
+#analytical-payload.payload-narrow #payload-content { font-size: 11.5px !important; line-height: 1.45 !important; }
 #payload-leader {
   position: absolute;
   height: 0;

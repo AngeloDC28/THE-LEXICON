@@ -5,10 +5,10 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml, viewportAtLeast } from './core-utils.js?v=20a1ab9';
-import { AppState } from './core-state.js?v=20a1ab9';
-import { getTranslation } from './translations.js?v=20a1ab9';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=20a1ab9';
+import { $, escapeHtml, viewportAtLeast } from './core-utils.js?v=16e6ece';
+import { AppState } from './core-state.js?v=16e6ece';
+import { getTranslation } from './translations.js?v=16e6ece';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=16e6ece';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -165,6 +165,7 @@ export function cleanupHotspots() {
  * it sits over the notes column instead — still off the image.
  */
 const PAYLOAD_MIN_W = 220;
+const PAYLOAD_NARROW_MIN_W = 140; // compact card, used when no gutter fits the full one
 const PAYLOAD_MAX_W = 340;
 const GUTTER_INSET = 56; // keeps clear of the prev/next image arrows
 
@@ -189,16 +190,31 @@ export function placePayload(btn) {
   const hx = hot.left + hot.width / 2;
   const hy = hot.top + hot.height / 2;
 
-  const leftGutter = img.left - s.left - GUTTER_INSET - 16;
-  const rightGutter = s.right - img.right - GUTTER_INSET - 16;
+  // Room between the photo and the prev/next arrows (measured, so the card
+  // never sits on an arrow); fall back to a fixed inset if they're missing.
+  const prev = $('btn-viewer-prev')?.getBoundingClientRect();
+  const next = $('btn-viewer-next')?.getBoundingClientRect();
+  const leftEdge = prev && prev.width ? prev.right + 4 : s.left + GUTTER_INSET;
+  const rightEdge = next && next.width ? next.left - 4 : s.right - GUTTER_INSET;
+  const leftGutter = img.left - 10 - leftEdge;
+  const rightGutter = rightEdge - (img.right + 10);
   const preferLeft = hx < img.left + img.width / 2;
   const order = preferLeft ? ['left', 'right'] : ['right', 'left'];
-  let side = order.find(sd => (sd === 'left' ? leftGutter : rightGutter) >= PAYLOAD_MIN_W) || null;
+  const room = (sd) => (sd === 'left' ? leftGutter : rightGutter);
+  let side = order.find(sd => room(sd) >= PAYLOAD_MIN_W) || null;
+  // No gutter fits the full card (typically a notes panel is open): use a
+  // compact card in the roomier gutter rather than covering the panel.
+  let narrow = false;
+  if (!side) {
+    const best = order.reduce((a, b) => (room(b) > room(a) ? b : a));
+    if (room(best) >= PAYLOAD_NARROW_MIN_W) { side = best; narrow = true; }
+  }
+  payload.classList.toggle('payload-narrow', narrow);
 
   let width, left;
   if (side) {
-    width = Math.min(PAYLOAD_MAX_W, side === 'left' ? leftGutter : rightGutter);
-    left = side === 'left' ? img.left - 16 - width : img.right + 16;
+    width = Math.min(PAYLOAD_MAX_W, room(side));
+    left = side === 'left' ? img.left - 10 - width : img.right + 10;
   } else {
     // No usable gutter: sit just past the stage, over whatever column is
     // next (the open Provenance/Critique/Strategy panel, or the notes
@@ -214,7 +230,12 @@ export function placePayload(btn) {
   payload.style.maxWidth = width + 'px';
   // Measure at the final width, then centre on the hotspot and clamp.
   const h = payload.offsetHeight;
-  const top = Math.max(s.top + 12, Math.min(hy - h / 2, s.bottom - h - 12));
+  // Stay below the Provenance / Critique / Strategy buttons if the card
+  // would sit under them.
+  let minTop = s.top + 12;
+  const sq = $('sticky-squares')?.getBoundingClientRect();
+  if (sq && sq.width && left < sq.right && left + width > sq.left) minTop = Math.max(minTop, sq.bottom + 10);
+  const top = Math.max(minTop, Math.min(hy - h / 2, s.bottom - h - 12));
   const o = host.getBoundingClientRect();
   payload.style.left = (left - o.left) + 'px';
   payload.style.top = (top - o.top) + 'px';
