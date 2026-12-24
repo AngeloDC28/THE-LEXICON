@@ -128,3 +128,4 @@ will be expanded to it in a later pass.
 |---|---|---|
 | 1 (24 Dec 2026) | Street to runway, all 8: Perry Ellis SS93, Raf Simons AW01, Undercover SS03, Gucci AW15, Ann Demeulemeester SS97, Craig Green SS15, Haider Ackermann AW14, JW Anderson AW22 | Hebdige, Thornton (with Bourdieu), Kristeva, Butler, Iris Marion Young, Flügel, Entwistle, Walter Benjamin |
 | 2 (24 Dec 2026) | Borders and belonging, all 8, the first written to the newcomer rule: Hussein Chalayan AW00, John Galliano AW94, Jacquemus SS20, Issey Miyake SS95, Pyer Moss SS19, Elie Saab AW03 Couture, Dries Van Noten SS15, Xuly Bët SS95 | Arendt, Edward Said, Baudrillard, Ingold, Du Bois, Veblen, Bakhtin, de Certeau |
+| Round 9 (24 Dec 2026) | New shows, written with Theory from the start: Louis Vuitton AW17, Gosha Rubchinskiy AW17, Molly Goddard AW17, Erdem AW17 | Simmel, Appadurai, Mulvey, Bhabha |

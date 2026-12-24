@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Kim Jones showed his autumn/winter 2017 men's collection for Louis Vuitton in Paris on 19 January 2017. He called it \"Friends and Heroes\" and based it on New York from the 1970s to the early 1990s, a time when, as he put it, uptown and downtown mixed. He named artists of that period, Jean-Michel Basquiat among them.\n\nThe show also launched a collaboration with Supreme, the skate brand that began as a shop in downtown New York in 1994. The history is what made it news. In 2000 Supreme sold skate decks printed with a version of the Louis Vuitton monogram, and Louis Vuitton sent it a cease-and-desist letter. Jones had known Supreme since his early jobs in the street clothing trade.\n\nThe opening look had a red Supreme waist bag strapped across a navy jacket. Red holdalls and trunks followed, along with denim woven with both brands' logos and a denim baseball shirt. Around these the clothes were loose: long coats in camel, wool and leather, roomy knits, printed silk shirts cut like pyjamas, and wide trousers worn with white trainers.",
     "strategy": "Jones did not hand the whole collection to the collaboration. On the runway the Supreme name appears mostly on bags, trunks and a few denim pieces, while the clothes underneath come from the house's own luxury workrooms, in cashmere, exotic skins and leather. That split lets the red logo announce the news while the clothes show what a luxury house can make that a skate shop cannot.\n\nThe shape of the clothes carries the New York idea. Coats are long and soft, knits hang low over the hips and trousers are wide and loose at the ankle. It is a clear move away from slim, tight tailoring, and it fits Jones's picture of a city where rich and poor, artists and bankers, wore the same places and borrowed from each other.\n\nThe denim plays with copying. Cloth covered in both logos looks like a market bootleg made official, and it recalls the logo clothes made without permission in Harlem in the 1980s. By putting that look on its own runway, the house turns a kind of copy it once fought into part of its own story.",
-    "critique": "The collaboration was the smartest part of the show, because it turned an old legal fight into a story of making peace that anyone could follow. A house that once told a skate brand to stop using its pattern now sold that pattern with the skate brand's name printed on it. Doing it on a Paris runway said that street clothing had become part of the luxury trade rather than a cheap copy of it.\n\nThe same move made the clothes hard to see. The red logo bags pull the eye in almost every photograph, and the loose coats and knits around them are quieter. This matters because the looser shape was the newer idea in the clothes, and the logos took the attention away from it.\n\nThe show also raises a fair question about who gains. Much of Supreme's appeal came from being small, local and hard to buy. Selling it through a global luxury house at luxury prices risked turning that appeal into a product, because something sold everywhere can no longer feel like a find."
+    "critique": "The collaboration was the smartest part of the show, because it turned an old legal fight into a story of making peace that anyone could follow. A house that once told a skate brand to stop using its pattern now sold that pattern with the skate brand's name printed on it. Doing it on a Paris runway said that street clothing had become part of the luxury trade rather than a cheap copy of it.\n\nThe same move made the clothes hard to see. The red logo bags pull the eye in almost every photograph, and the loose coats and knits around them are quieter. This matters because the looser shape was the newer idea in the clothes, and the logos took the attention away from it.\n\nThe show also raises a fair question about who gains. Much of Supreme's appeal came from being small, local and hard to buy. Selling it through a global luxury house at luxury prices risked turning that appeal into a product, because something sold everywhere can no longer feel like a find.",
+    "theory": "Georg Simmel was a sociologist writing in the early 1900s. In his essay 'Fashion' (1904) he argued that fashion does two opposite things at once. It is a form of imitation, so it joins people together, and it is a way of standing apart, so it divides them. His best-known model runs from the top down. The elite start a fashion. The classes below copy it, hoping to wipe out the visible difference, and the elite then drop it for something new, a cycle that speeds up as wealth spreads.\n\nAn everyday version is the quiet beach discovered by the rich. Once it fills up with everyone else, they move on to the next quiet beach, and the cycle starts again.\n\nSimmel matters for clothes because he explains why fashion has to keep changing. A style that everyone can copy no longer marks anyone out, so the people it was meant to mark have to find another.\n\nLouis Vuitton's collaboration with Supreme turns his model round. In 2000 the skate brand printed a version of the house monogram on skate decks, the lower ranks copying the elite just as Simmel predicted, and the house sent a letter to stop it. In this show the house copied back. The Supreme name is strapped across the chest in look 1, the monogram is printed in red on the small trunk in look 3, and the denim jacket in look 8 is woven with the monogram and the Supreme name together, so the bootleg becomes the official product.\n\nHis model stops fitting at the top of the ladder. Simmel assumed one ladder, with wealth at the top starting every fashion. Supreme's appeal came from being small and hard to buy, a kind of status that money alone could not supply, so here the elite were copying the street in order to stay ahead. The clothes under the logos, such as the scaled leather jacket in look 5 and the long camel coat in look 2, still came from the luxury workrooms. The street supplied the sign and the house kept the craft, a two-way trade his top-down cycle cannot quite describe."
   },
   "photo_credit": "Yannis Vlamos / Indigital.tv",
   "image_source": {
@@ -567,6 +568,33 @@
       "url": "https://www.highsnobiety.com/p/louis-vuitton-supreme-lawsuit",
       "type": "article",
       "note": "Despite its headline, it describes a cease-and-desist letter in 2000, not a court case."
+    },
+    {
+      "author": "Georg Simmel",
+      "title": "Fashion",
+      "publication": "Fox, Duffield and Company",
+      "date": "1904",
+      "url": "https://cuny.manifoldapp.org/read/georg-simmel-some-collected-works/section/a63bc5ba-6117-4583-8bdd-4f16f04ca00d",
+      "type": "book",
+      "note": "Read in the public-domain transcription on Manifold at CUNY (Georg Simmel: Some Collected Works): the passages on imitation, class and foreign fashions."
+    },
+    {
+      "author": "Georg Simmel",
+      "title": "Fashion",
+      "publication": "American Journal of Sociology",
+      "date": "1957-05",
+      "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Readings/SimmelFashion.htm",
+      "type": "article",
+      "note": "Vol. 62, no. 6, pages 541–558, a reprint of the 1904 essay. Read: the abstract on its citation page."
+    },
+    {
+      "author": "Peter Osborne and Matthew Charles",
+      "title": "Walter Benjamin",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-12-23",
+      "url": "https://plato.stanford.edu/entries/benjamin/",
+      "type": "article",
+      "note": "Read for its description of Georg Simmel."
     }
   ]
 }
