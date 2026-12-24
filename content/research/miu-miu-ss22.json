@@ -1,0 +1,27 @@
+{
+  "id": "miu-miu-ss22",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Discipline and Punish (1975) shows how disciplinary techniques produce \"docile bodies\" in prisoners, soldiers, workers and schoolchildren, making them more useful and easier to control",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/foucault/",
+        "https://iep.utm.edu/foucault/"
+      ]
+    },
+    {
+      "claim": "Foucault traced discipline from professional soldiering in the seventeenth century through the prison, the factory and universal schooling",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/foucault/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

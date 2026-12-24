@@ -1,0 +1,26 @@
+{
+  "id": "bottega-veneta-aw19",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Marx defines a commodity as a useful external object produced for exchange on a market, and uses \"fetishism\" for human creations that appear independent and come to dominate their makers",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/marx/"
+      ]
+    },
+    {
+      "claim": "In Capital (1867) Marx argues that in commodities a social relation between people takes the form of a relation between things",
+      "in": "theory",
+      "sources": [
+        "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

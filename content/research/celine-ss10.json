@@ -1,0 +1,26 @@
+{
+  "id": "celine-ss10",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Svendsen's Fashion: A Philosophy (2006) treats the new as fashion's governing principle, in a chapter titled 'The Principle of Fashion – The New', and analyses fashion's constant pursuit of the new",
+      "in": "theory",
+      "sources": [
+        "https://reaktionbooks.co.uk/work/fashion"
+      ]
+    },
+    {
+      "claim": "Svendsen argues that some catwalk fashions are closer to works of art than to fashionable clothing",
+      "in": "theory",
+      "sources": [
+        "https://reaktionbooks.co.uk/work/fashion"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

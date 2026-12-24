@@ -1,0 +1,26 @@
+{
+  "id": "chromat-ss20",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In Queer Phenomenology (2006) Ahmed argues that bodies take shape as they move through the world, directed toward or away from objects and others, and that being oriented means feeling at home and having certain objects within reach",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/queer-phenomenology"
+      ]
+    },
+    {
+      "claim": "Ahmed argues that social relations are arranged spatially and that orientations affect what can be reached",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/queer-phenomenology"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

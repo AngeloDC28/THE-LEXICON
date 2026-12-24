@@ -123,7 +123,7 @@ const THEORY_REQUIRED_FROM = '2026-12-25';
 // someone new; the list is a check on spelling and variety, not a canon.
 const THEORISTS = [
   'Adorno', 'Agamben', 'Sara Ahmed', 'Anzaldúa', 'Appadurai', 'Arendt', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
-  'Baudelaire', 'Baudrillard', 'Bauman', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Berlant', 'Bhabha',
+  'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Berlant', 'Bhabha',
   'Bordo', 'Bourdieu', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Cixous', 'Craik', 'Crenshaw', 'de Beauvoir',
   'de Certeau', 'Debord', 'Deleuze', 'Derrida', 'Mary Douglas', 'Du Bois', 'Eco', 'Edelman', 'Entwistle',
   'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Freud', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',

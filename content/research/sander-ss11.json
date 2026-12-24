@@ -1,0 +1,26 @@
+{
+  "id": "sander-ss11",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Vinken describes Fashion Zeitgeist as a trend marked by traces of the past and asks whether pioneering designs are part of a cyclical revival of forgotten fashions",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/fashion-zeitgeist-9781845200442/"
+      ]
+    },
+    {
+      "claim": "The first part of Vinken's Fashion Zeitgeist (2004) is titled Postfashion, and the book asks whether fashion has taken on a self-referential quality",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/fashion-zeitgeist-9781845200442/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

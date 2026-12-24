@@ -1,0 +1,26 @@
+{
+  "id": "coperni-ss23",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Heidegger's 'The Question Concerning Technology' was given as a lecture in 1953 and published in 1954",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/heidegger/"
+      ]
+    },
+    {
+      "claim": "Heidegger describes entities in the technological age as Bestand, \"stock\" defined by replaceability, gathered in a whole he calls Gestell (enframing), and calls the technological mode of revealing \"the supreme danger\"",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/heidegger/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

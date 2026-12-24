@@ -1,0 +1,26 @@
+{
+  "id": "givenchy-aw15",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In 'Eating the Other: Desire and Resistance' (1992) hooks argues that within commodity culture ethnicity becomes a spice that livens up mainstream white culture, and that such appreciation can continue older racial hierarchies, which she calls imperialist nostalgia",
+      "in": "theory",
+      "sources": [
+        "https://researchonline.ljmu.ac.uk/id/eprint/3025/"
+      ]
+    },
+    {
+      "claim": "hooks's framework is used to analyse portrayals of other cultures that seem affirmative but carry essentialist and stigmatising undertones",
+      "in": "theory",
+      "sources": [
+        "https://econpapers.repec.org/bookchap/sprsprchp/978-981-97-0285-5_5f3.htm"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

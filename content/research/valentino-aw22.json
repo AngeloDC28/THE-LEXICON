@@ -1,0 +1,26 @@
+{
+  "id": "valentino-aw22",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Batchelor's Chromophobia (2000) argues that a fear of corruption through colour runs through much Western thought",
+      "in": "theory",
+      "sources": [
+        "https://press.uchicago.edu/ucp/books/book/distributed/C/bo3536650.html"
+      ]
+    },
+    {
+      "claim": "Batchelor shows colour being purged by assigning it to a \"foreign body\", such as the feminine, the infantile or the vulgar, or by treating it as superficial and cosmetic, and studies artists who treat colour as a positive value",
+      "in": "theory",
+      "sources": [
+        "https://press.uchicago.edu/ucp/books/book/distributed/C/bo3536650.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
