@@ -7,7 +7,22 @@ the `theories` tag: 73 of the first 81 shows named no thinker in their text.
 
 ## What a Theory section is
 
-- **120–300 words**, in the site's own plain voice.
+- **180–380 words**, in the site's own plain voice.
+- **Written for someone who has never read theory**: a student, or a
+  reader who loves clothes but has never heard of the thinker. Assume
+  nothing. Each section explains, in this order:
+  1. **Who the thinker is**, in one line: their field and when they
+     wrote ("Julia Kristeva, a French psychoanalyst and literary theorist,
+     in 1980…").
+  2. **The idea in plain words**, with every technical term defined the
+     first time it appears ("the abject, meaning…"). If a word needs a
+     dictionary, explain it or drop it.
+  3. **An everyday example** of the idea away from fashion, so a reader
+     can check they have understood it before it is applied ("the
+     disgust most people feel at a hair in their food…").
+  4. **Why it matters for clothes in general**: what the idea lets us
+     see about dress that we would otherwise miss.
+  5. **This show**, then the looks, then the limits (below).
 - **One or two thinkers**, chosen because their ideas genuinely explain
   *this* show, not because they are famous. Name the work in the text with
   its year, in plain text (show text has no italics): "Dick Hebdige's
@@ -80,6 +95,9 @@ Read the section back against the photos and ask:
    what the show actually did (cut, material, casting, staging, timing).
 5. **Is it different** from the other houses' sections, in thinkers and in
    angle?
+6. **Would a first-year student follow it?** Read it as someone who has
+   never heard of the thinker. Every term is defined, the everyday example
+   makes the idea click, and nothing relies on knowing the theory already.
 
 If any answer is no, rewrite or choose another thinker.
 
@@ -100,6 +118,9 @@ If any answer is no, rewrite or choose another thinker.
    `content/entry.schema.json`, then **resume the new-show rounds** from
    docs/show-plan.md, each new show written with its Theory section from
    the start.
+
+Batch 1 (Street to runway) was written before the newcomer rule above and
+will be expanded to it in a later pass.
 
 ## Progress
 

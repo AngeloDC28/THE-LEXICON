@@ -197,7 +197,7 @@ export function renderIndexView(archiveData, resetPage = false) {
     const focused = idx === _focusedRowIndex ? 'focused' : '';
 
     // STATUS: hotspot count + note completeness
-    const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots?.length || 0), 0);
+    const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots ? img.hotspots.length : (img?.hs || 0)), 0);
     const noteCount = (entry.note_keys || ['provenance', 'critique', 'strategy', 'theory'].filter(k => entry.notes?.[k])).length;
     const statusParts = [];
     if (hotspotCount > 0) statusParts.push(`◉ ${hotspotCount} notes`);

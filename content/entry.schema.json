@@ -142,7 +142,7 @@
         "theory": {
           "type": "string",
           "minLength": 50,
-          "description": "120-300 words: one or two culture theorists or academics whose ideas explain this show, each idea in plain words, tied to specific looks, with the reasoning. Cite the work in the text (title, year). See docs/theory-plan.md."
+          "description": "180-380 words, for readers new to theory: who the thinker is, the idea in plain words with terms defined, an everyday example, why it matters for clothes, then tied to specific looks, with the reasoning. Cite the work in the text (title, year). See docs/theory-plan.md."
         }
       }
     },

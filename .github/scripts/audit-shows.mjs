@@ -41,7 +41,7 @@
  * Theory (notes.theory, docs/theory-plan.md): checked whenever a show has
  * one, and required for every show published on or after
  * THEORY_REQUIRED_FROM (until then, shows without one are only counted):
- *   - 120–300 words, naming at least one theorist from THEORISTS and citing
+ *   - 180–380 words, naming at least one theorist from THEORISTS and citing
  *     the work with its year
  *   - at least 2 claims in the research file with "in": "theory"
  *   - different thinking for different houses: two shows by different
@@ -232,7 +232,7 @@ function auditShow(e) {
     if (THEORY_REQUIRED_FROM && String(e.published || '') >= THEORY_REQUIRED_FROM) add('no Theory section (notes.theory): docs/theory-plan.md');
   } else {
     const tw = words(theory);
-    if (tw < 120 || tw > 300) add(`theory ${tw} words (120–300)`);
+    if (tw < 180 || tw > 380) add(`theory ${tw} words (180–380)`);
     const who = theoristsIn(theory);
     if (!who.length) add('theory names no theorist from THEORISTS (audit-shows.mjs): add the name there if it is genuinely missing');
     if (!/\b(1[5-9]\d\d|20[0-2]\d)\b/.test(theory)) add('theory cites no work: give the title and year of the book or essay');

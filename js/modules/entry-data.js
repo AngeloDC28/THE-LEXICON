@@ -5,7 +5,7 @@
  * .github/scripts/build-data.mjs). This module fetches the rest on demand:
  *
  *   loadFullEntry(entry)  fetches data/entries/<id>.json once and merges the
- *                         notes, sources and hotspot descriptions into the
+ *                         notes, sources and hotspots into the
  *                         entry object the rest of the app already holds,
  *                         so every module keeps reading entry.notes etc.
  *   loadSearchText()      fetches data/search.json once (notes + hotspot
@@ -23,6 +23,9 @@ const _pending = new Map();
 
 export const isFullEntry = (entry) => entry?._full === true;
 
+/** A photo's hotspot count, before or after the show's file has loaded. */
+export const hotspotCount = (img) => img?.hotspots ? img.hotspots.length : (img?.hs || 0);
+
 export function loadFullEntry(entry) {
   if (!entry) return Promise.resolve(entry);
   if (isFullEntry(entry)) return Promise.resolve(entry);
@@ -32,13 +35,11 @@ export function loadFullEntry(entry) {
     .then(full => {
       entry.notes = full.notes || {};
       entry.sources = full.sources || [];
-      // Fill descriptions into the hotspot objects already in use (by
-      // position), rather than replacing the arrays other code holds.
+      // database.js carries only each photo's hotspot count (hs); the spots
+      // themselves (position, label, description) arrive here.
       (full.images || []).forEach((img, i) => {
-        (img.hotspots || []).forEach((spot, j) => {
-          const mine = entry.images?.[i]?.hotspots?.[j];
-          if (mine && spot.description) mine.description = spot.description;
-        });
+        const mine = entry.images?.[i];
+        if (mine) mine.hotspots = img.hotspots || [];
       });
       Object.defineProperty(entry, '_full', { value: true, enumerable: false });
       return entry;

@@ -5492,3 +5492,15 @@ a.hero-featured-title:focus-visible { outline: 2px solid var(--acid); outline-of
 #hero-featured-slot, .hero-featured, #detail-image-wrapper, #image-lightbox, .feat-card, #connection-matrix .nexus-graph {
   --acid: var(--acid-on-dark); --acid-rgb: 196 128 122; --on-acid: #0A0A0A;
 }
+
+/* Category tooltip on a grid tile: centred on the label it was clipped at
+   the grid's left edge (and above the first row). Anchor it to the whole
+   tag strip instead and open it below, inside the tile's own width. */
+.grid-cell-tag-strip { position: relative; }
+.grid-cell-tag-strip .gc-tag-label[data-tooltip] { position: static; }
+.grid-cell-tag-strip .gc-tag-label[data-tooltip]::after {
+  top: 100%; bottom: auto;
+  left: 0; right: 0;
+  transform: none;
+  width: auto; max-width: none;
+}

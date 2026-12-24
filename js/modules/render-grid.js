@@ -100,7 +100,7 @@ export function renderImageGrid(archiveData, callbacks) {
       const tagColor = `--c-${tagCategory}`;
       const catTip   = getTranslation(`cat_tip_${tagCategory}`, AppState.language);
 
-      const hotspotCount = imgs.reduce((n, im) => n + (im?.hotspots || []).length, 0);
+      const hotspotCount = imgs.reduce((n, im) => n + (im?.hotspots ? im.hotspots.length : (im?.hs || 0)), 0);
       const hotspotBadge = hotspotCount > 0
         ? `<div class="grid-cell-hotspot-badge" aria-hidden="true">◉ ${hotspotCount} note${hotspotCount > 1 ? 's' : ''}</div>`
         : '';
