@@ -1,0 +1,33 @@
+{
+  "id": "miyake-ss95",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Ingold's 'The Textility of Making' (Cambridge Journal of Economics, 2010) argues against the hylomorphic model, in which making imposes form on the material world by an agent with a design in mind. He argues that the forms of things arise within fields of force and flows of material, and that making is a practice of weaving, read forwards as an itinerant, improvisatory and rhythmic movement",
+      "in": "theory",
+      "sources": [
+        "https://ideas.repec.org/a/oup/cambje/v34y2010i1p91-102.html"
+      ]
+    },
+    {
+      "claim": "To illustrate, Ingold compares carpentry and drawing, and links the historical turn from drawing lines to pulling them straight between predetermined points with the move from the textilic to the architectonic, which debased the former as craft and elevated the latter as technology",
+      "in": "theory",
+      "sources": [
+        "https://ideas.repec.org/a/oup/cambje/v34y2010i1p91-102.html"
+      ]
+    },
+    {
+      "claim": "Ingold's staff profile places him in the Department of Anthropology at the University of Aberdeen, and he took his BA in social anthropology at Cambridge in 1970",
+      "in": "theory",
+      "sources": [
+        "https://www.abdn.ac.uk/people/tim.ingold/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

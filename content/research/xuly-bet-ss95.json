@@ -262,6 +262,20 @@
         "https://www.metmuseum.org/art/collection/search/79996",
         "https://fashionmuseum.fitnyc.edu/objects/22195/coordinates-dress-crop-jacket-wrap-jacket"
       ]
+    },
+    {
+      "claim": "Mboukou quotes de Certeau's definitions: a strategy is the calculation or manipulation of power relationships that becomes possible once a subject with will and power, such as a business, an army, a city or a scientific institution, can be isolated, and it postulates a place that can be bounded as its own and serve as a base. A tactic is calculated action determined by the absence of such a place. It has only the place of the other, must play on a terrain imposed and organised by a foreign power, seizes the possibilities of the moment through cracks in surveillance, and poaches there",
+      "in": "theory",
+      "sources": [
+        "https://journals.openedition.org/leportique/2820"
+      ]
+    },
+    {
+      "claim": "The publisher describes the book as considering the uses individuals and groups make of social representations and behaviour, describing the tactics available to the common man for reclaiming autonomy from commerce, politics and culture. Its contents include the chapter Making Do: Uses and Tactics, and de Certeau (1925–1986) was Directeur d'Etudes at the Ecole des Hautes Etudes en Sciences Sociales in Paris and a visiting professor at the University of California, San Diego",
+      "in": "theory",
+      "sources": [
+        "https://www.ucpress.edu/books/the-practice-of-everyday-life/paper"
+      ]
     }
   ],
   "conflicts": [
@@ -285,6 +299,10 @@
     {
       "url": "https://www.fhcm.paris/en/news/a-conversation-with-lamine-badian-kouyateory-xuly-bet",
       "reason": "Fédération video interview: needs marketing cookies to play, so it was not watched."
+    },
+    {
+      "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN009808760/Description",
+      "reason": "Nantes university library record for L'Invention du quotidien, 1. Arts de faire (Union générale d'éditions, 10/18, 1980): the page is behind a bot check and was not opened. The 1980 date in the Theory section rests on this record and a second university catalogue as shown in search results."
     }
   ]
 }

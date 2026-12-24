@@ -393,7 +393,8 @@
   "notes": {
     "provenance": "Elie Saab grew up in Beirut. After a short spell studying fashion in Paris he returned to Lebanon, and in 1997 he began showing his collections in Italy. His name spread much further in 2002, when Halle Berry wore one of his gowns, a sheer deep red dress, to the Academy Awards, where she won Best Actress.\n\nIn 2003 the body that runs the Paris couture calendar invited him to show among its members. Couture week is the most closely judged stage in fashion, where houses are measured by the skill of their handwork rather than by their sales. This collection, shown in July 2003, was his first on the official schedule.\n\nThe show moved through greens, silvers, purples, golds and browns, in front of curtains lit in changing colours, and ended with a run of veiled bridal gowns.",
     "strategy": "The collection keeps returning to one formula: a short, glittering dress or bodice, often worn under a long trailing layer of chiffon, a loose coat or a fur. Belts and bodices hung with rows of small metal discs, like coins, recur through the show, along with deep necklines, high slits and sheer skirts.\n\nThere are a few heavier pieces. Long fur coats are thrown over chiffon gowns, one in grey and one in brown, and a dark printed coat opens to show a bright blue satin lining. Gold gowns are hung with fringe and fine chains, and a blue gown is beaded in a pattern of diamonds.\n\nThe ending changes tone. Five bridal gowns in white, ivory, silver, gold and pale blue, each with a long veil over the head, close the show. These long, heavily embroidered gowns, worn under veils, are the most formal pieces in it.",
-    "critique": "As a debut on the official couture calendar, this show is a missed chance, because it repeats one idea rather than proving range. Couture week judges a house on handwork and invention, and most of these looks are variations on the same short, sheer, sparkling dress. Seen one after another, the bareness stops feeling daring and starts feeling routine.\n\nThe decoration is the main problem. Sequins, metal discs and beads are piled on, but in the photos they read as glitter rather than as fine, careful embroidery, which is what couture clients pay for. Next to the most skilled embroidery shown in Paris that week, the surface work here looks heavy-handed.\n\nThe show still tells you something true about the designer. His reputation was made on the red carpet, and these clothes are built to be photographed under lights, which is where they work best. The bridal gowns at the end are the most convincing couture in the show, because they are covered, structured and visibly worked by hand, so the craft can be seen rather than lost under sparkle."
+    "critique": "As a debut on the official couture calendar, this show is a missed chance, because it repeats one idea rather than proving range. Couture week judges a house on handwork and invention, and most of these looks are variations on the same short, sheer, sparkling dress. Seen one after another, the bareness stops feeling daring and starts feeling routine.\n\nThe decoration is the main problem. Sequins, metal discs and beads are piled on, but in the photos they read as glitter rather than as fine, careful embroidery, which is what couture clients pay for. Next to the most skilled embroidery shown in Paris that week, the surface work here looks heavy-handed.\n\nThe show still tells you something true about the designer. His reputation was made on the red carpet, and these clothes are built to be photographed under lights, which is where they work best. The bridal gowns at the end are the most convincing couture in the show, because they are covered, structured and visibly worked by hand, so the craft can be seen rather than lost under sparkle.",
+    "theory": "Thorstein Veblen was an American economist. In The Theory of the Leisure Class (1899) he studied the rich of his day and argued that much of what they bought was for showing rather than using. He called it conspicuous consumption, meaning spending that is meant to be seen, and paired it with conspicuous waste: using up money or effort on things with no practical purpose, precisely because only the rich can afford to. In his chapter on dress he argues that elegant clothes are designed to show that the wearer does no useful work, and that women's dress makes the point most strongly. The long skirt, he wrote, 'hampers the wearer at every turn'.\n\nAn everyday version is a watch that costs a hundred times more than one that keeps the same time: the buyer pays partly for proof that they need not be sensible.\n\nVeblen matters for clothes because he explains why expensive dress is so often impractical. Length, fragility and fuss are not flaws but the message, because they show the wearer will do nothing useful in them.\n\nSaab's first show on the official Paris couture calendar reads almost like an illustration of the chapter. Long panels of chiffon trail to the floor in look 1, and look 3 drags a train from one side of a short dress, so the clothes slow walking down and rule out work altogether. The bridal gowns that close the show, in looks 18 to 20, add veils that fall past the shoulders or to the floor. The clearest image is the belts and bodices hung with small metal discs like coins, in looks 1, 5 and 6, because they turn the look of money itself into decoration.\n\nVeblen is less help on two points. He wrote about the American rich of 1899, and his account treats women's dress as a show of leisure demanded by propriety, which says little about women who choose couture for themselves. He also ties beauty to cost, so that what is cheap simply feels unworthy. Couture is judged on handwork, and this show's weakness, as the critique argues, is that its sparkle often hides the craft. Veblen explains why these dresses are impractical, but not whether they are good."
   },
   "photo_credit": "Marcio Madeira for Style.com",
   "image_source": {
@@ -438,6 +439,33 @@
       "url": "https://www.showstudio.com/contributors/elie_saab",
       "type": "article",
       "note": "Contributor biography of the designer."
+    },
+    {
+      "author": "Thorstein Veblen",
+      "title": "The Theory of the Leisure Class",
+      "publication": "Project Gutenberg",
+      "date": "1899",
+      "url": "https://www.gutenberg.org/ebooks/833",
+      "type": "book",
+      "note": "Read in the public-domain text: the chapter Dress as an Expression of the Pecuniary Culture."
+    },
+    {
+      "author": "Chiara Cordelli",
+      "title": "Capitalism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2026-08-05",
+      "url": "https://plato.stanford.edu/entries/capitalism/",
+      "type": "article",
+      "note": "Read for its description of Thorstein Veblen."
+    },
+    {
+      "author": "Douglas Kellner",
+      "title": "Jean Baudrillard",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2019-12-18",
+      "url": "https://plato.stanford.edu/entries/baudrillard/",
+      "type": "article",
+      "note": "Substantive revision of the 2005 entry. Read for its account of simulation and hyperreality in Simulacra and Simulation (1981), and of Veblen's influence on Baudrillard's early work."
     }
   ]
 }

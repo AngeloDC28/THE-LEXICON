@@ -1,0 +1,26 @@
+{
+  "id": "van-noten-ss15",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The IEP entry quotes Bakhtin's revised Dostoyevsky book: a person of the Middle Ages lived two lives, an official life, serious and subjugated to a strict hierarchical order, and the life of the carnival square, free and unrestricted, with ambivalent laughter and familiar contact with everyone. Both were legitimate but separated by strict temporal boundaries",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/bakhtin-circle/"
+      ]
+    },
+    {
+      "claim": "For Bakhtin the activities of the carnival square, collective ridicule of officialdom, inversion of hierarchy, violations of decorum and proportion and celebration of bodily excess, embody a popular conception of the world. The entry places the high point of this thinking in his 1965 study of Rabelais and the revised Dostoyevsky book",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/bakhtin-circle/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
