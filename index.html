@@ -385,30 +385,26 @@
               <!-- A real <img> (it was a CSS background, which the browser only
                    finds after the scripts run): srcset picks the 480px copy on
                    phones, and the first one is fetched at high priority. -->
-              <img id="hero-bg-img" class="hero-bg-img" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
+              <img id="hero-bg-img" class="hero-bg-img front" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
+              <!-- Second layer for the rotation: the next show's photo dissolves in over the current one -->
+              <img id="hero-bg-img-b" class="hero-bg-img" alt="" aria-hidden="true" decoding="async">
               <div class="hero-bg-overlay" aria-hidden="true"></div>
               <div class="hero-featured-meta">
                 <span>FEATURED SHOW</span>
                 <span class="hero-look" id="hero-look" aria-hidden="true">LOOK 01</span>
               </div>
-              <div class="hero-featured-content">
+              <div class="hero-featured-content" id="hero-featured-content" aria-live="off">
                 <span class="hero-featured-tag" id="hero-tag-label">CHANGING THE BODY</span>
-                <div class="hero-featured-title" id="hero-featured-title"><em>A single show rewrote the grammar of fashion spectacle.</em></div>
+                <a class="hero-featured-title" id="hero-featured-title" href="/"><em>A single show rewrote the grammar of fashion spectacle.</em></a>
                 <div class="hero-featured-brand" id="hero-featured-brand">— · —</div>
                 <div class="hero-featured-desc" id="hero-featured-desc"></div>
               </div>
-              <div class="hero-dots" aria-label="Featured entry navigation" role="group">
-                <button type="button" class="hero-dot active" data-hero-idx="0" aria-label="Featured entry 1" aria-pressed="true"></button>
-                <button type="button" class="hero-dot" data-hero-idx="1" aria-label="Featured entry 2" aria-pressed="false"></button>
-                <button type="button" class="hero-dot" data-hero-idx="2" aria-label="Featured entry 3" aria-pressed="false"></button>
-                <button type="button" class="hero-dot" data-hero-idx="3" aria-label="Featured entry 4" aria-pressed="false"></button>
+              <div class="hero-controls" role="group" aria-label="Featured shows">
+                <button type="button" class="hero-ctl" id="hero-prev" aria-label="Previous show"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <button type="button" class="hero-ctl" id="hero-pause" aria-label="Pause the rotation" aria-pressed="false"><svg class="i-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="1.8"/></svg><svg class="i-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button>
+                <button type="button" class="hero-ctl" id="hero-next" aria-label="Next show"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <span class="hero-progress" aria-hidden="true"><span class="hero-progress-bar" id="hero-progress-bar"></span></span>
               </div>
-            </div>
-
-            <!-- The line-up: every show's opening look, oldest first (filled by renderHeroLineup in app.js) -->
-            <div class="hero-lineup" id="hero-lineup">
-              <div class="hero-lineup-head"><span>THE LINE-UP</span><span id="hero-lineup-count" aria-hidden="true">45 SHOWS</span></div>
-              <div class="hero-lineup-track" id="hero-lineup-track"></div>
             </div>
           </section>
           <!-- How It Works (shown below featured strip when orientation is visible) -->

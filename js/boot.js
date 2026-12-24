@@ -72,6 +72,12 @@ window.onerror = function(msg, url, lineNo, columnNo, error) {
   window.__LEXICON_BOOT_ENTRY__ = { slug: slug, idx: parseInt(imgIdx, 10) };
 })();
 
+// 2b. Readers who closed the introduction: hide it before the first paint.
+//     (app.js hides it too, but only once the scripts have loaded, so it used
+//     to show for a moment and then vanish, moving the whole page up.)
+//     The key matches INTRO_DISMISSED_KEY in app.js.
+try { if (localStorage.getItem('lexicon-intro-dismissed-v2')) document.documentElement.classList.add('intro-dismissed'); } catch (e) {}
+
 // 3. Dark/light mode FOUC prevention
 (function() {
   var saved;

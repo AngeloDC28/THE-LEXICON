@@ -33,6 +33,7 @@ import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_
 import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=8c5e43b';
 import { renderGlossaryModal } from './modules/glossary.js?v=8c5e43b';
 import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=8c5e43b';
+import { pickHeroEntries } from './modules/hero-picks.js?v=8bd0803';
 import { safeCover } from './modules/categories.js?v=eada8ba';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
@@ -1874,165 +1875,182 @@ function renderHero(archiveData) {
   if (eow) eow.style.display = 'block';
   if (nexusT) nexusT.style.display = 'block';
 
-  // Pick one entry per category (most recent), up to 4 candidates
-  const HERO_CATS = ['corporeal', 'critique', 'subculture', 'semiotic'];
-  const sorted = [...archiveData].sort((a, b) => (b.year || 0) - (a.year || 0));
-  const hasNotes = (e) => (e.note_keys || []).some(k => k === 'critique' || k === 'provenance');
-  const picks = HERO_CATS.map(cat =>
-    sorted.find(e => getTagCategory(e.tags?.politics || '') === cat && hasNotes(e))
-  ).filter(Boolean);
-  // Fallback: use most recent entries with any notes
-  if (picks.length < 2) {
-    sorted.filter(hasNotes).slice(0, 4).forEach(e => {
-      if (!picks.includes(e)) picks.push(e);
-    });
-  }
-
-  renderHeroLineup(archiveData);
+  // One show per big idea, newest first (shared with the build: hero-picks.js)
+  const picks = pickHeroEntries(archiveData);
 
   if (picks.length === 0) return;
 
+  // ── Rotation ──
+  // Two stacked photo layers: the next show's photo is downloaded ahead,
+  // decoded, then dissolves in over the current one (no fade to black).
+  // A Web Animation drives the progress line, and its end moves to the next
+  // show, so pausing the animation pauses the rotation. It pauses on hover,
+  // when focus moves inside (until play is pressed), when the panel is off
+  // screen or the tab hidden, and with the pause button; with reduced motion it never moves by itself.
+  const INTERVAL = 6000;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const slot = $('hero-featured-slot');
+  const layers = [$('hero-bg-img'), $('hero-bg-img-b')].filter(Boolean);
+  const content = $('hero-featured-content');
+  const bar = $('hero-progress-bar');
+  const pauseBtn = $('hero-pause');
   let heroIndex = 0;
+  let front = 0;                 // which layer is showing
+  let userPaused = reduceMotion; // reduced motion: start paused, the reader can press play
+  let hover = false, offscreen = false;
+  let anim = null, fadeTimer = 0, textTimer = 0;
 
-  function showHeroEntry(idx) {
-    const candidate = picks[idx];
-    if (!candidate) return;
+  const coverOf = (c) => (c.images || []).find((im) => !im.content_note) || (c.images || [])[0];
+  const SIZES = '(min-width: 1280px) 32vw, (min-width: 768px) 45vw, 100vw';
+  const sources = (c) => {
+    const im = coverOf(c);
+    return im ? { full: webpSrc(resolveImgSrc(im)), small: resolveImgSrc({ src: thumbSrc(im) }), ph: imgColor(im) } : null;
+  };
+  const setImg = (el, src, priority) => {
+    if (el.getAttribute('src') === src.full) return;
+    el.sizes = SIZES;
+    el.srcset = `${src.small} 480w, ${src.full} 1000w`;
+    el.src = src.full;
+    el.fetchPriority = priority;
+  };
+  // Warm the cache for a show's photo without showing it (a detached image
+  // picks the same srcset candidate the layer will).
+  const warm = (c) => {
+    const src = c && sources(c);
+    if (!src) return;
+    const pre = new Image();
+    pre.fetchPriority = 'low';
+    pre.sizes = SIZES;
+    pre.srcset = `${src.small} 480w, ${src.full} 1000w`;
+  };
+
+  function fillText(candidate, idx) {
     const cat = getTagCategory(candidate.tags?.politics || '');
-    const tagLabel = categoryPlain(cat);
     const brand = (candidate.tags?.brand || '').toUpperCase();
-    const year = candidate.year || '—';
-    const season = candidate.season ? candidate.season.toUpperCase() : 'ARCHIVE';
-    const hook = entrySummary(candidate, s => getTranslation(s, AppState.language), 220);
-
     const tagEl = $('hero-tag-label');
     if (tagEl) {
-      tagEl.textContent = tagLabel.toUpperCase();
+      tagEl.textContent = categoryPlain(cat).toUpperCase();
       tagEl.style.borderColor = `var(--c-${cat})`;
       tagEl.style.color = `var(--c-${cat})`;
     }
-
     const titleEl = $('hero-featured-title');
-    if (titleEl && candidate.title) titleEl.innerHTML = `<em>${escapeHtml(candidate.title)}</em>`;
-
+    if (titleEl) {
+      titleEl.innerHTML = `<em>${escapeHtml(candidate.title || '')}</em>`;
+      titleEl.href = `/entry/${candidate.id}`;
+      titleEl.setAttribute('aria-label', `Open ${candidate.tags?.brand || ''} ${seasonLong(candidate.season)} ${candidate.year || ''}`.replace(/\s+/g, ' ').trim());
+    }
     const brandEl = $('hero-featured-brand');
-    if (brandEl) brandEl.textContent = `${brand} · ${seasonLong(candidate.season)} ${year}`.trim();
-
+    if (brandEl) brandEl.textContent = `${brand} · ${seasonLong(candidate.season)} ${candidate.year || '—'}`.trim();
     const descEl = $('hero-featured-desc');
-    if (descEl) descEl.textContent = hook;
-
+    if (descEl) descEl.textContent = entrySummary(candidate, (s) => getTranslation(s, AppState.language), 220);
     const lookEl = $('hero-look');
     if (lookEl) lookEl.textContent = `LOOK ${String(idx + 1).padStart(2, '0')} / ${String(picks.length).padStart(2, '0')}`;
-
-
-    // Update dot indicators
-    const dotsEl = panel.querySelector('.hero-dots');
-    if (dotsEl) {
-      const needed = picks.length;
-      const existing = dotsEl.querySelectorAll('.hero-dot');
-      // Rebuild if count changed
-      if (existing.length !== needed) {
-        dotsEl.innerHTML = picks.map((_, i) =>
-          `<button type="button" class="hero-dot${i === idx ? ' active' : ''}" data-hero-idx="${i}" aria-label="Show featured entry ${i + 1} of ${needed}" aria-pressed="${i === idx}"></button>`
-        ).join('');
-        dotsEl.querySelectorAll('.hero-dot').forEach(dotBtn => {
-          dotBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            heroIndex = parseInt(dotBtn.dataset.heroIdx, 10);
-            showHeroEntry(heroIndex);
-          });
-        });
-      } else {
-        existing.forEach((d, i) => {
-          d.classList.toggle('active', i === idx);
-          d.setAttribute('aria-pressed', String(i === idx));
-        });
-      }
-    }
-
-    // Make the right column clickable + keyboard-activatable to open the entry
-    const rightCol = $('hero-featured-slot');
-    if (rightCol) {
-      rightCol.style.cursor = 'pointer';
-      rightCol.setAttribute('role', 'link');
-      rightCol.setAttribute('tabindex', '0');
-      rightCol.setAttribute('aria-label', `Open featured show: ${candidate.tags?.brand || ''} ${candidate.year || ''}`);
-      const openCandidate = () => { openDetail(candidate.id, 0, archiveData, callbacks); };
-      rightCol.onclick = openCandidate;
-      rightCol.onkeydown = (e) => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCandidate(); }
-      };
-    }
-
-    // Hero background image
-    const bgEl = $('hero-bg-img');
-    const bgImg = (candidate.images || []).find(im => !im.content_note);
-    if (bgEl && bgImg) {
-      bgEl.classList.remove('loaded');
-      // WebP only (every archive image has a .webp and a 480px .t480.webp):
-      // the browser takes the 480px copy on phones and the full one on wide
-      // screens. This is the home page's largest paint.
-      const full = webpSrc(resolveImgSrc(bgImg));
-      const small = resolveImgSrc({ src: thumbSrc(bgImg) });
-      const ph = imgColor(bgImg);
-      const col = $('hero-featured-slot');
-      if (col && ph) col.style.setProperty('--ph', ph);
-      bgEl.onload = () => bgEl.classList.add('loaded');
-      bgEl.sizes = '(min-width: 1280px) 32vw, (min-width: 768px) 45vw, 100vw';
-      bgEl.srcset = `${small} 480w, ${full} 1000w`;
-      bgEl.src = full;
-      if (bgEl.complete && bgEl.naturalWidth) bgEl.classList.add('loaded');
-      if (idx > 0) bgEl.fetchPriority = 'auto';
-    }
   }
 
-  showHeroEntry(0);
-
-  // Auto-rotate every 6 seconds if prefers-reduced-motion is not set
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && picks.length > 1) {
-    let heroTimer = setInterval(() => {
-      if ($('orientation-panel')?.classList.contains('hidden')) {
-        clearInterval(heroTimer);
-        return;
-      }
-      heroIndex = (heroIndex + 1) % picks.length;
-      showHeroEntry(heroIndex);
-    }, 6000);
+  async function goTo(idx, { user = false } = {}) {
+    idx = (idx + picks.length) % picks.length;
+    const candidate = picks[idx];
+    const src = candidate && sources(candidate);
+    if (!src || !layers.length) return;
+    heroIndex = idx;
+    const incoming = layers.length > 1 ? layers[1 - front] : layers[0];
+    const outgoing = layers[front];
+    setImg(incoming, src, user ? 'high' : 'auto');
+    try { await incoming.decode(); } catch { /* still loading or failed: show anyway */ }
+    if (heroIndex !== idx) return; // the reader moved on while it loaded
+    if (slot && src.ph) slot.style.setProperty('--ph', src.ph);
+    clearTimeout(fadeTimer);
+    incoming.classList.add('front', 'loaded');
+    if (incoming !== outgoing) {
+      outgoing.classList.remove('front');
+      // keep the old photo underneath until the new one has fully faded in
+      fadeTimer = setTimeout(() => outgoing.classList.remove('loaded'), reduceMotion ? 0 : 1300);
+      front = 1 - front;
+    }
+    // text: a quick fade out, swap, fade in
+    if (content) {
+      content.setAttribute('aria-live', user ? 'polite' : 'off');
+      clearTimeout(textTimer);
+      content.classList.add('is-swapping');
+      textTimer = setTimeout(() => { fillText(candidate, idx); content.classList.remove('is-swapping'); }, reduceMotion ? 0 : 220);
+    } else fillText(candidate, idx);
+    restart();
+    warm(picks[(idx + 1) % picks.length]);
   }
-}
 
-// ── HERO LINE-UP ──
-// Every show's opening look in a row, oldest first, like the line-up at the
-// end of a show. 160px covers (image-extras.mjs, ~4KB each), lazy-loaded, so
-// looks further along the row only download when scrolled to. Static: it
-// scrolls sideways by hand (or trackpad, or keyboard), nothing moves on its own.
-function renderHeroLineup(archiveData) {
-  const track = $('hero-lineup-track');
-  if (!track || track.dataset.ready) return;
-  track.dataset.ready = '1';
-  const shows = [...archiveData].sort((a, b) => (a.year || 0) - (b.year || 0));
-  const count = $('hero-lineup-count');
-  if (count) count.textContent = `${shows.length} SHOWS`;
-  track.setAttribute('role', 'list');
-  track.setAttribute('aria-label', 'Every show in the archive, oldest first');
-  track.innerHTML = shows.map((e, i) => {
-    const cover = safeCover(e);
-    if (!cover?.src) return '';
-    const label = `${e.tags?.brand || ''} ${seasonLong(e.season)} ${e.year || ''}`.trim();
-    const ph = imgColor(cover);
-    return `<button type="button" role="listitem" class="lineup-look" data-lineup-entry="${escapeHtml(e.id)}" aria-label="Open ${escapeHtml(label)}"${ph ? ` data-ph="${ph}"` : ''}>
-      <span class="lineup-img"><img src="${resolveImgSrc({ src: smallSrc(cover) })}" alt="" loading="lazy" decoding="async" width="160" height="240"></span>
-      <span class="lineup-cap"><span class="lineup-brand">${escapeHtml(shortBrand(e.tags?.brand || e.title || ''))}</span><span class="lineup-year">${e.year || ''}</span></span>
-    </button>`;
-  }).join('');
-  applyPlaceholders(track);
-  track.querySelectorAll('img').forEach((img) => {
-    if (img.complete && img.naturalWidth) img.classList.add('loaded');
-    img.addEventListener('load', () => img.classList.add('loaded'), { once: true });
+  const running = () => !userPaused && !hover && !offscreen && !document.hidden;
+  function sync() {
+    if (anim) running() ? anim.play() : anim.pause();
+    slot?.classList.toggle('is-paused', !running());
+  }
+  function restart() {
+    anim?.cancel();
+    anim = null;
+    if (!bar || picks.length < 2 || typeof bar.animate !== 'function') return;
+    anim = bar.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: INTERVAL, easing: 'linear', fill: 'forwards' });
+    anim.onfinish = () => goTo(heroIndex + 1);
+    sync();
+  }
+
+  // The first show is already in the page (the build writes it in): just
+  // bring its text up to date (language) and start the clock.
+  fillText(picks[0], 0);
+  const first = sources(picks[0]);
+  if (first && layers[0]) {
+    setImg(layers[0], first, 'high');
+    layers[0].classList.add('front');
+    if (layers[0].complete && layers[0].naturalWidth) layers[0].classList.add('loaded');
+    else layers[0].addEventListener('load', () => layers[0].classList.add('loaded'), { once: true });
+    if (slot && first.ph) slot.style.setProperty('--ph', first.ph);
+  }
+
+  // Wire the controls once, even if the hero is rendered again.
+  if (slot?.dataset.rotation) return;
+  if (slot) slot.dataset.rotation = '1';
+  const controls = slot?.querySelector('.hero-controls');
+  if (picks.length < 2) { if (controls) controls.hidden = true; return; }
+
+  $('hero-prev')?.addEventListener('click', (e) => { e.stopPropagation(); goTo(heroIndex - 1, { user: true }); });
+  $('hero-next')?.addEventListener('click', (e) => { e.stopPropagation(); goTo(heroIndex + 1, { user: true }); });
+  const setPaused = (p) => {
+    userPaused = p;
+    if (pauseBtn) {
+      pauseBtn.setAttribute('aria-pressed', String(p));
+      pauseBtn.setAttribute('aria-label', p ? 'Play the rotation' : 'Pause the rotation');
+    }
+    if (!p && (!anim || anim.playState === 'finished')) restart();
+    sync();
+  };
+  pauseBtn?.addEventListener('click', (e) => { e.stopPropagation(); setPaused(!userPaused); });
+  setPaused(userPaused);
+
+  // Open the show: the title is the link (keyboard, screen readers); a click
+  // anywhere else on the photo does the same.
+  const openCurrent = () => openDetail(picks[heroIndex].id, 0, archiveData, callbacks);
+  $('hero-featured-title')?.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // new tab etc.
+    e.preventDefault(); e.stopPropagation(); openCurrent();
   });
-  track.addEventListener('click', (ev) => {
-    const btn = ev.target.closest('[data-lineup-entry]');
-    if (btn) openDetail(btn.dataset.lineupEntry, 0, archiveData, callbacks);
-  });
+  if (slot) {
+    slot.style.cursor = 'pointer';
+    slot.addEventListener('click', (e) => { if (!e.target.closest('.hero-controls, a, button')) openCurrent(); });
+    slot.addEventListener('mouseenter', () => { hover = true; sync(); });
+    slot.addEventListener('mouseleave', () => { hover = false; sync(); });
+    // Moving focus into the panel stops the rotation until the reader presses
+    // play (the usual rule for rotating panels). The play button itself is
+    // exempt, or pressing it would pause it again.
+    slot.addEventListener('focusin', (e) => { if (e.target !== pauseBtn && !userPaused) setPaused(true); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([en]) => { offscreen = !en.isIntersecting; sync(); }).observe(slot);
+    }
+  }
+  document.addEventListener('visibilitychange', sync);
+
+  // Start once the page has loaded, so the second photo doesn't compete with
+  // the first for the connection.
+  const begin = () => { restart(); warm(picks[1]); };
+  if (document.readyState === 'complete') begin();
+  else window.addEventListener('load', begin, { once: true });
 }
 
 // ── BROWSE BY ANALYTICAL AXIS (second door — enter by lens, not designer) ──

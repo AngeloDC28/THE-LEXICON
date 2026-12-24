@@ -184,7 +184,7 @@ export function applyPlaceholders(root) {
 /**
  * smallSrc — the 160px-wide WebP of a show's cover (foo-01.t160.webp),
  * written by image-extras.mjs for covers only. For covers drawn small (the
- * sidebar list, the home page line-up).
+ * sidebar list).
  */
 export function smallSrc(srcOrObj) {
   const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';

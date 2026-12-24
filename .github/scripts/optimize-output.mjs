@@ -80,6 +80,60 @@ for (const f of all.filter((p) => extname(p) === '.html')) {
   pages++;
 }
 
+// ── 2b. Home page: write the first featured show into the HTML ──
+// Without this the hero photo and its text only appear once every script and
+// the show data have loaded (about 1.5s later on a slow phone). The choice is
+// the app's own (hero-picks.js), so when the scripts arrive they find the same
+// show already there and carry on rotating from it.
+let heroNote = 'no hero';
+{
+  const home = join(OUT, 'index.html');
+  const url = (p) => new URL('file:///' + join(ROOT, p).split('\\').join('/')).href;
+  try {
+    const [{ archiveData }, { pickHeroEntries }, cats, cu] = await Promise.all([
+      import(url('out/database.js')), import(url('js/modules/hero-picks.js')),
+      import(url('js/modules/categories.js')), import(url('js/modules/core-utils.js')),
+    ]);
+    const picks = pickHeroEntries(archiveData);
+    const e = picks[0];
+    const cover = e && cats.safeCover(e);
+    if (e && cover?.src) {
+      const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      // resolveImgSrc reads the asset base from <meta name="asset-base"> (or
+      // window.LEXICON_ASSET_BASE) in the browser: give it the page's own value.
+      const base = (readFileSync(home, 'utf8').match(/<meta name="asset-base" content="([^"]*)"/) || [])[1] || '';
+      globalThis.window = { LEXICON_ASSET_BASE: base };
+      let full, small;
+      try {
+        full = cu.webpSrc(cu.resolveImgSrc(cover));
+        small = cu.resolveImgSrc({ src: cu.thumbSrc(cover) });
+      } finally { delete globalThis.window; }
+      for (const p of [full, small]) if (!existsSync(join(OUT, p.split('?')[0]))) throw new Error('missing ' + p);
+      const cat = cats.getTagCategory(e.tags?.politics || '');
+      const fill = (html, id, inner) => {
+        const re = new RegExp(`(<([a-z]+)[^>]*\\bid="${id}"[^>]*>)[\\s\\S]*?(</\\2>)`);
+        if (!re.test(html)) throw new Error('no #' + id);
+        return html.replace(re, `$1${inner}$3`);
+      };
+      let html = readFileSync(home, 'utf8');
+      const img = /<img id="hero-bg-img" class="hero-bg-img front"([^>]*)>/;
+      if (!img.test(html)) throw new Error('no #hero-bg-img');
+      html = html.replace(img, `<img id="hero-bg-img" class="hero-bg-img front loaded"$1 src="${full}" srcset="${small} 480w, ${full} 1000w" sizes="(min-width: 1280px) 32vw, (min-width: 768px) 45vw, 100vw">`);
+      html = fill(html, 'hero-tag-label', esc(cats.categoryPlain(cat).toUpperCase()));
+      html = fill(html, 'hero-featured-title', `<em>${esc(e.title)}</em>`);
+      html = html.replace(/(<a class="hero-featured-title" id="hero-featured-title" href=")[^"]*"/, `$1/entry/${e.id}"`);
+      html = fill(html, 'hero-featured-brand', esc(`${(e.tags?.brand || '').toUpperCase()} · ${cu.seasonLong(e.season)} ${e.year || '—'}`.trim()));
+      html = fill(html, 'hero-featured-desc', esc(cu.entrySummary(e, (t) => t, 220)));
+      html = fill(html, 'hero-look', `LOOK 01 / ${String(picks.length).padStart(2, '0')}`);
+      writeFileSync(home, html);
+      heroNote = 'hero ' + e.id;
+    }
+  } catch (err) {
+    // Not fatal: the scripts fill the hero as before.
+    console.warn(`LEXICON_OPTIMIZE_OUTPUT warn: hero not prerendered (${err.message})`);
+  }
+}
+
 // ── 3. Minify ──
 let transformSync = null;
 try { ({ transformSync } = await import('esbuild')); }
@@ -115,4 +169,4 @@ if (bad.length) {
   process.exit(1);
 }
 
-console.log(`LEXICON_OPTIMIZE_OUTPUT ok (${pages} pages, ${graph.size} preloads, ${minified} files minified ${Math.round(before / 1024)}KB → ${Math.round(after / 1024)}KB)`);
+console.log(`LEXICON_OPTIMIZE_OUTPUT ok (${heroNote}, ${pages} pages, ${graph.size} preloads, ${minified} files minified ${Math.round(before / 1024)}KB → ${Math.round(after / 1024)}KB)`);

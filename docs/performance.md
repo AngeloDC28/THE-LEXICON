@@ -42,6 +42,27 @@ Vercel never sees them either. Only push a commit that passes.
   `public/fonts/`, and rewrite the URLs in `fonts.css` to `/public/fonts/…`
   with `font-display: swap`. The two fonts used above the fold are
   preloaded in `index.html`.
+- The home page's featured show is written into `out/index.html` at build
+  time (section 2b of `optimize-output.mjs`): photo, title, link and summary.
+  The browser starts on the photo straight away instead of after every
+  script and the show data have loaded. The choice comes from
+  `js/modules/hero-picks.js`, which the app uses too, so the scripts find the
+  same show already in place. If that step fails, the build only warns and
+  the scripts fill the hero as before.
+- Returning readers who closed the introduction get `html.intro-dismissed`
+  from `boot.js` before the first paint, so it never flashes up and vanishes.
+
+## Featured rotation
+
+Eight shows at most (two per big idea), every 6 seconds. Two stacked photo
+layers: the next photo is fetched after the page has loaded, decoded, then
+dissolves in over the current one. The progress line is a Web Animation and
+its end moves to the next show, so pausing the animation pauses the rotation.
+It pauses on hover, when the panel is off screen or the tab hidden, and with
+the pause button; moving keyboard focus into the panel pauses it until Play
+is pressed. With reduced motion it starts paused. Tests:
+`home: the featured show rotates…` and `…with reduced motion…` in
+`tests/flows.mjs`.
 
 ## Images
 
@@ -59,7 +80,7 @@ The colour is painted behind a photo while it loads (`--ph`, set from
 `data-ph` by `applyPlaceholders` in `core-utils.js`, because the CSP blocks
 inline `style` attributes), so tiles fade from their own colour instead of
 popping in from black. The 160px covers are for small images: the sidebar
-list and the home page line-up. `resize-images.mjs --check` (part of the
+list. `resize-images.mjs --check` (part of the
 build) fails if a cover's small copy is missing.
 
 ## Smoothness

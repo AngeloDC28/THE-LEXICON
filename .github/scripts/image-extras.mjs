@@ -9,7 +9,7 @@
  *     instead of a black box.
  *  2. A 160px-wide WebP of each show's cover (foo-01.t160.webp), for places
  *     that draw a cover small: the sidebar list (a 32px thumbnail that used
- *     to download the 480px one) and the home page's line-up.
+ *     to download the 480px one).
  *
  * Run with `npm run optimize-images` after adding photos; the results are
  * committed, so the Vercel build never needs sharp for this. Cached by file

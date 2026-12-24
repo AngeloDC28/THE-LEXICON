@@ -961,31 +961,6 @@ html:not(.dark) .hero-col-right {
   max-width: 460px;
 }
 
-.hero-dots {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  gap: 6px;
-  margin-top: 16px;
-}
-.hero-dot {
-  width: 6px;
-  height: 6px;
-  min-width: 6px;
-  border: 1px solid #8a7a70;
-  padding: 0;
-  background: transparent;
-  cursor: pointer;
-  border-radius: 0;
-  position: relative;
-}
-.hero-dot::after {
-  content: '';
-  position: absolute;
-  inset: -8px;
-}
-.hero-dot.active { background: #8a7a70; }
-.hero-dot:focus-visible { outline: 2px solid #CCFF00; outline-offset: 3px; }
 
 /* Mobile: compact hero — left column only, grid bleeds below the fold */
 @media (max-width: 767px) {
@@ -5182,10 +5157,6 @@ html.dark #detail-image-credit a { color: rgba(255,255,255,0.62); }
   #cookie-banner .cookie-link { min-height: 44px !important; }
 
   /* Featured-show dots: a 44px tap area around the 6px dot. */
-  .hero-dot { width: 44px !important; height: 44px !important; min-width: 44px !important; border: 0 !important; background: transparent !important; }
-  .hero-dot::before { content: ''; position: absolute; inset: 19px; border: 1px solid #8a7a70; background: transparent; }
-  .hero-dot.active::before { background: #8a7a70; }
-  .hero-dots { gap: 0 !important; }
 
   #btn-hide-featured { min-height: 44px; }
   #btn-toggle-grid { min-width: 44px; justify-content: center; }
@@ -5306,7 +5277,7 @@ html:not(.dark) .grid-cell-img { background-color: var(--ph, #e8e8e4); }
   .grid-cell-img img.loaded { transition: none; }
 }
 
-/* ── OPENING SECTION: decoration and the line-up ──
+/* ── OPENING SECTION: decoration and the rotation ──
    Everything here is static and cheap to draw: no animation, no filters. */
 .hero-col-right { background-color: var(--ph, #120d0d); }
 
@@ -5363,100 +5334,6 @@ html:not(.dark) .hero-bar { background: #000; }
 .hero-look { font-family: var(--font-mono); color: #CCFF00; letter-spacing: 0.22em; }
 .hero-featured-meta { padding-right: 40px; } /* clear of the close button */
 
-/* The line-up: every show's opening look, oldest first */
-.hero-lineup {
-  grid-column: 1 / -1;
-  min-width: 0;
-  border-top: 1px solid #222;
-  background: #050505;
-  padding: 14px 0 12px;
-}
-html:not(.dark) .hero-lineup { border-top-color: #e0e0dc; background: #f7f6f1; }
-.hero-lineup-head {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 0 clamp(20px, 3.5vw, 48px) 10px;
-  font-family: var(--font-mono);
-  font-size: max(12px, var(--t-mono-xs));
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: #8a8a8a;
-}
-.hero-lineup-head span:first-child { color: #CCFF00; }
-html:not(.dark) .hero-lineup-head { color: #555; }
-html:not(.dark) .hero-lineup-head span:first-child { color: #000; }
-.hero-lineup-track {
-  display: flex;
-  gap: 10px;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x proximity;
-  scroll-padding-inline: clamp(20px, 3.5vw, 48px);
-  padding: 0 clamp(20px, 3.5vw, 48px) 8px;
-  scrollbar-width: thin;
-  scrollbar-color: #333 transparent;
-  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 56px), transparent);
-  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 56px), transparent);
-}
-html:not(.dark) .hero-lineup-track { scrollbar-color: #ccc transparent; }
-.lineup-look {
-  flex: 0 0 auto;
-  width: 88px;
-  scroll-snap-align: start;
-  background: none;
-  border: 0;
-  padding: 0;
-  text-align: left;
-  color: inherit;
-  cursor: pointer;
-}
-.lineup-img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 2 / 3;
-  overflow: hidden;
-  background-color: var(--ph, #111);
-}
-.lineup-img img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 20%;
-  opacity: 0;
-  transition: opacity 0.35s ease, transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
-}
-.lineup-img img.loaded { opacity: 1; }
-.lineup-look:hover .lineup-img img { transform: scale(1.05); }
-.lineup-cap {
-  display: flex;
-  flex-direction: column;
-  margin-top: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  line-height: 1.3;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-.lineup-brand { color: #ddd; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.lineup-year { color: #8a8a8a; }
-html:not(.dark) .lineup-brand { color: #111; }
-html:not(.dark) .lineup-year { color: #555; }
-.lineup-look:focus-visible { outline: 2px solid #CCFF00; outline-offset: 3px; }
-html:not(.dark) .lineup-look:focus-visible { outline-color: #000; }
-@media (min-width: 1280px) {
-  .lineup-look { width: 96px; }
-}
-@media (max-width: 767px) {
-  .hero-lineup { padding-top: 12px; }
-  .lineup-look { width: 80px; }
-  .hero-ghost { font-size: 8rem; top: -0.12em; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .lineup-img img, .lineup-img img.loaded { transition: none; }
-  .lineup-look:hover .lineup-img img { transform: none; }
-}
 
 /* ── ABOUT POP-UP ──
    Reading styles for the About text (js/modules/about-content.js), in the
@@ -5485,3 +5362,78 @@ html.dark .about-doc .theory { color: #9a9a9a; }
 .about-doc a { text-decoration: underline; text-underline-offset: 3px; }
 .about-doc a:hover { color: #4d6600; }
 html.dark .about-doc a:hover { color: #CCFF00; }
+
+/* Readers who closed the introduction (boot.js sets html.intro-dismissed
+   before the first paint): never show it, so the page doesn't jump. */
+html.intro-dismissed #orientation-panel,
+html.intro-dismissed #how-it-works,
+html.intro-dismissed #featured-strip-head,
+html.intro-dismissed #who-section,
+html.intro-dismissed #axes-browse { display: none !important; }
+
+/* ── FEATURED ROTATION ──
+   Two photo layers inside an isolated stacking context: the back layer sits
+   at z-index -1, the front at 0, the gradient (1) and text (2) above. The
+   incoming photo fades in on top; the old one is dropped once it's covered. */
+.hero-col-right { isolation: isolate; }
+.hero-bg-img { z-index: -1; transition: opacity 1.2s ease; }
+.hero-bg-img.front { z-index: 0; }
+.hero-featured-content { transition: opacity 0.22s ease; }
+.hero-featured-content.is-swapping { opacity: 0; }
+
+a.hero-featured-title { display: block; text-decoration: none; color: #f0ece8; }
+a.hero-featured-title:hover em { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a.hero-featured-title:focus-visible { outline: 2px solid #CCFF00; outline-offset: 4px; }
+
+.hero-controls {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 14px;
+}
+.hero-controls[hidden] { display: none; }
+.hero-ctl {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #f0ece8;
+  cursor: pointer;
+  padding: 0;
+}
+.hero-ctl:hover { border-color: #CCFF00; color: #CCFF00; }
+.hero-ctl:focus-visible { outline: 2px solid #CCFF00; outline-offset: 2px; }
+#hero-pause .i-play { display: none; }
+#hero-pause[aria-pressed="true"] .i-play { display: block; }
+#hero-pause[aria-pressed="true"] .i-pause { display: none; }
+.hero-progress {
+  flex: 1;
+  height: 2px;
+  margin-left: 10px;
+  background: rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+}
+.hero-progress-bar {
+  display: block;
+  height: 100%;
+  background: #CCFF00;
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
+}
+.hero-col-right.is-paused .hero-progress-bar { background: rgba(204, 255, 0, 0.45); }
+
+@media (max-width: 767px) {
+  /* phones: the photo strip grows a little to hold the controls */
+  .hero-col-right { min-height: 230px; height: auto; }
+  a.hero-featured-title { min-height: 44px; display: flex; align-items: center; }
+  .hero-controls { margin-top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-img, .hero-featured-content { transition: none; }
+}

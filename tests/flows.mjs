@@ -435,16 +435,44 @@ async function main() {
       }
     }, { desktop: true });
 
-    await flow('home: the line-up shows every show and opens one', browser, async (page) => {
-      const n = await page.evaluate(() => document.querySelectorAll('#hero-lineup-track .lineup-look').length);
-      const total = await page.evaluate(() => window.__LEXICON_COUNT__ || document.querySelectorAll('.grid-cell').length);
-      expect(n >= 40, `line-up has ${n} looks`);
-      const id = await page.evaluate(() => { const b = document.querySelector('#hero-lineup-track .lineup-look'); b.click(); return b.dataset.lineupEntry; });
-      await page.waitForTimeout(900);
+    await flow('home: the featured show rotates by itself, and Next, Previous, Pause and the title work', browser, async (page) => {
+      const st = () => page.evaluate(() => ({
+        look: document.getElementById('hero-look').textContent,
+        href: document.getElementById('hero-featured-title').getAttribute('href'),
+        front: (document.querySelector('.hero-bg-img.front')?.getAttribute('src') || '').split('/').pop(),
+      }));
+      await page.mouse.move(2, 2); // not hovering the panel (hover pauses it)
+      const a = await st();
+      expect(/^LOOK 01 \/ 0[2-9]$/.test(a.look), `starts on ${a.look}`);
+      expect(a.href === '/entry/' + a.front.replace(/-\d+\.webp$/, ''), `first title link ${a.href} doesn't match photo ${a.front}`);
+      await page.waitForTimeout(6800);
+      const b = await st();
+      expect(b.look.startsWith('LOOK 02'), `after 6.8s still on ${b.look}`);
+      expect(b.front && b.front !== a.front, 'photo did not change with the show');
+      expect(b.href === '/entry/' + b.front.replace(/-\d+\.webp$/, ''), `title link ${b.href} doesn't match photo ${b.front}`);
+      await page.click('#hero-next'); await page.waitForTimeout(500);
+      expect((await st()).look.startsWith('LOOK 03'), 'Next did not move on');
+      await page.click('#hero-prev'); await page.waitForTimeout(500);
+      expect((await st()).look.startsWith('LOOK 02'), 'Previous did not move back');
+      await page.click('#hero-pause'); await page.mouse.move(2, 2);
+      expect(await page.getAttribute('#hero-pause', 'aria-pressed') === 'true', 'Pause not pressed');
+      await page.waitForTimeout(6800);
+      expect((await st()).look.startsWith('LOOK 02'), 'rotation kept going while paused');
+      const want = (await st()).href;
+      await page.click('#hero-featured-title'); await page.waitForTimeout(900);
       const path = await page.evaluate(() => location.pathname);
-      expect(path.startsWith('/entry/' + id), `line-up click went to ${path}, not ${id}`);
-      void total;
-    });
+      expect(path === want, `title opened ${path}, not ${want}`);
+    }, { desktop: true });
+
+    await flow('home: with reduced motion the featured show stays put until Play', browser, async (page) => {
+      await page.mouse.move(2, 2);
+      const look = () => page.$eval('#hero-look', (e) => e.textContent);
+      expect(await page.getAttribute('#hero-pause', 'aria-pressed') === 'true', 'rotation not paused for reduced motion');
+      await page.waitForTimeout(6800);
+      expect((await look()).startsWith('LOOK 01'), 'moved by itself with reduced motion');
+      await page.click('#hero-next'); await page.waitForTimeout(400);
+      expect((await look()).startsWith('LOOK 02'), 'Next did not work with reduced motion');
+    }, { desktop: true, reducedMotion: true });
 
     await flow('database.js stays light: no notes, under 300KB', browser, async (page) => {
       const r = await page.evaluate(async () => {

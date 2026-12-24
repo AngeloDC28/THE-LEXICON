@@ -17,7 +17,7 @@
  * that capitalisation. Exit code 0 means the commit is safe to push.
  */
 import { execSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync, mkdtempSync, rmSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, mkdtempSync, rmSync, existsSync, chmodSync, lstatSync } from 'node:fs';
 import { join, relative, extname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
@@ -40,6 +40,17 @@ if (ref === 'HEAD') {
     console.warn(`verify-deploy: ${dirty.length} uncommitted change(s) are NOT part of this check (it builds ${sha} as committed):`);
     for (const l of dirty.slice(0, 12)) console.warn('  ' + l);
   }
+}
+
+// Delete a folder even when its files are read-only (OneDrive marks them so).
+function forceRemove(p) {
+  try {
+    (function unlock(q) {
+      try { chmodSync(q, 0o777); } catch {}
+      if (lstatSync(q).isDirectory()) for (const n of readdirSync(q)) unlock(join(q, n));
+    })(p);
+  } catch {}
+  try { rmSync(p, { recursive: true, force: true }); } catch (e) { console.warn(`verify-deploy: could not remove ${p}: ${e.code || e.message}`); }
 }
 
 const dir = mkdtempSync(join(tmpdir(), 'lexicon-deploy-'));
@@ -93,6 +104,11 @@ try {
 } catch (e) {
   console.error(`\nverify-deploy FAILED: ${(e.message || String(e)).split('\n')[0]}`);
 } finally {
-  try { sh(`git worktree remove --force "${dir}"`); } catch { rmSync(dir, { recursive: true, force: true }); try { sh('git worktree prune'); } catch {} }
+  try { sh(`git worktree remove --force "${dir}"`); } catch { forceRemove(dir); }
+  // git's own record of the worktree: inside OneDrive its files are marked
+  // read-only, and git can fail to delete them ("Permission denied").
+  const record = join(ROOT, '.git', 'worktrees', dir.split(/[\\/]/).pop());
+  if (existsSync(record)) forceRemove(record);
+  try { sh('git worktree prune'); } catch {}
 }
 process.exit(ok ? 0 : 1);
