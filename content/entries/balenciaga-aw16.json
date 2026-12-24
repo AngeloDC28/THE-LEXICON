@@ -1,0 +1,553 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balenciaga-aw16",
+  "title": "Balenciaga AW 2016",
+  "subtitle": "",
+  "year": 2016,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Demna Gvasalia's first Balenciaga collection, shown in Paris in March 2016, gave everyday clothes such as the puffer jacket, the trench coat and the floral dress the house's tailoring. Collars slipped off the shoulders, and bags were modelled on market shopping bags.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Flannel Jacket",
+          "description": "A grey two-button jacket curves in at the waist and out over the hips."
+        },
+        {
+          "x": 60,
+          "y": 65,
+          "label": "Slit Skirt",
+          "description": "A grey pencil skirt is cut with a slit up one side."
+        },
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Plain Glasses",
+          "description": "The model wears plain clear-framed glasses with the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Black Jacket",
+          "description": "A double-breasted black jacket is cut close with strong, rounded shoulders."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Pleated Skirt",
+          "description": "A long black pleated skirt falls below the hem of the jacket."
+        },
+        {
+          "x": 52,
+          "y": 91,
+          "label": "Pointed Shoes",
+          "description": "Shiny black pointed shoes with thin heels finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Check Dress",
+          "description": "A long grey and black check dress is shaped close at the waist."
+        },
+        {
+          "x": 28,
+          "y": 69,
+          "label": "Burgundy Bag",
+          "description": "A large burgundy leather bag with outside pockets is held by its handles."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "Slouchy Boots",
+          "description": "Black boots crumple around the ankle below the long hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 18,
+          "label": "Green Turtleneck",
+          "description": "A green turtleneck shows at the neck of the check coat."
+        },
+        {
+          "x": 37,
+          "y": 41,
+          "label": "Check Coat",
+          "description": "A long brown check coat has sharp lapels and big flap pockets."
+        },
+        {
+          "x": 51,
+          "y": 82,
+          "label": "Patent Boots",
+          "description": "Shiny black boots reach up under the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 17,
+          "label": "Curved Neckline",
+          "description": "The check dress has a wide neckline that dips in a soft curve."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Fitted Dress",
+          "description": "The long brown check dress is fitted through the body and flares slightly."
+        },
+        {
+          "x": 50,
+          "y": 84,
+          "label": "Black Boots",
+          "description": "Tall black boots show beneath the hem of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Pushed-Back Collar",
+          "description": "The collar of the blue anorak is pulled back to sit behind the neck."
+        },
+        {
+          "x": 31,
+          "y": 40,
+          "label": "Blue Anorak",
+          "description": "A bright blue anorak with black panels swells out at the sleeves."
+        },
+        {
+          "x": 53,
+          "y": 91,
+          "label": "Jewelled Shoes",
+          "description": "Pointed shoes with thin heels are covered in clear crystals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "High Collar",
+          "description": "A tall green collar stands up around the neck of the parka."
+        },
+        {
+          "x": 33,
+          "y": 34,
+          "label": "Two-Colour Parka",
+          "description": "A green parka is set over bright blue sleeves."
+        },
+        {
+          "x": 57,
+          "y": 91,
+          "label": "Pink Shoes",
+          "description": "Bright pink pointed shoes with thin heels are covered in crystals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-08.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 26,
+          "label": "Chain Necklace",
+          "description": "A thick green chain hangs from the sunglasses down the front."
+        },
+        {
+          "x": 44,
+          "y": 41,
+          "label": "Long Knit",
+          "description": "A long grey sweater falls over a matching knitted skirt."
+        },
+        {
+          "x": 51,
+          "y": 80,
+          "label": "Brown Boots",
+          "description": "Tall brown boots slouch in folds around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-09.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 14,
+          "label": "Puffer Collar",
+          "description": "A huge padded collar wraps up around the face."
+        },
+        {
+          "x": 39,
+          "y": 37,
+          "label": "Black Puffer",
+          "description": "A black puffer jacket swells out in thick quilted bands."
+        },
+        {
+          "x": 53,
+          "y": 91,
+          "label": "Jewelled Shoes",
+          "description": "Purple pointed shoes are covered in clear crystals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Crystal Top",
+          "description": "A high-necked top is covered in rows of clear crystals."
+        },
+        {
+          "x": 33,
+          "y": 34,
+          "label": "Slipped Puffer",
+          "description": "A red puffer jacket is pulled back off the shoulders."
+        },
+        {
+          "x": 53,
+          "y": 93,
+          "label": "Blue Shoes",
+          "description": "Blue pointed shoes with thin heels are covered in clear crystals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Pushed-Back Trench",
+          "description": "The trench coat is pulled back to show a grey knit at the neck."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Belted Waist",
+          "description": "A matching belt is buckled tight at the waist of the trench."
+        },
+        {
+          "x": 28,
+          "y": 65,
+          "label": "Grey Bag",
+          "description": "A large grey leather bag hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Slipped Jumper",
+          "description": "A red jumper is pulled back off the shoulders over a blue shirt."
+        },
+        {
+          "x": 61,
+          "y": 45,
+          "label": "Shirt Tails",
+          "description": "The tails of a pale blue shirt hang out below the jumper."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Burgundy Bag",
+          "description": "A burgundy leather bag with a metal buckle hangs from one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Shearling Collar",
+          "description": "A wide shearling collar is pulled back off the shoulders."
+        },
+        {
+          "x": 64,
+          "y": 36,
+          "label": "Leather Jacket",
+          "description": "A dark brown leather flying jacket is cut wide and short."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Pleated Skirt",
+          "description": "A bright red pleated skirt falls below the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-14.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 30,
+          "label": "Striped Shirt",
+          "description": "A blue striped shirt is worn loose and open at the neck."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Check Skirt",
+          "description": "A brown check skirt falls in soft folds to mid-calf."
+        },
+        {
+          "x": 32,
+          "y": 73,
+          "label": "Red Bag",
+          "description": "A red leather bag with a top handle hangs low."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-15.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 17,
+          "label": "Quilted Scarf",
+          "description": "A puffy brown quilted scarf wraps around the neck and shoulder."
+        },
+        {
+          "x": 72,
+          "y": 49,
+          "label": "Black Coat",
+          "description": "A long black coat flares out stiffly at the sides."
+        },
+        {
+          "x": 51,
+          "y": 90,
+          "label": "Platform Boots",
+          "description": "Shiny black boots stand on thick platform soles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-16.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 36,
+          "label": "Collaged Florals",
+          "description": "The dress is pieced together from panels of different floral prints."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Striped Tights",
+          "description": "Red and white striped tights show below the hem."
+        },
+        {
+          "x": 33,
+          "y": 49,
+          "label": "Small Bag",
+          "description": "A small black bag is held close at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Patchwork Prints",
+          "description": "Panels of blue, black and green prints are pieced together down the dress."
+        },
+        {
+          "x": 51,
+          "y": 73,
+          "label": "Striped Tights",
+          "description": "Red and white striped tights show below the uneven hem."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Black Clutch",
+          "description": "A small black clutch is held at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-18.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Ruffled Shoulders",
+          "description": "Ruffles stand up at the shoulders of the floral dress."
+        },
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Bright Florals",
+          "description": "Orange and yellow roses are printed across the whole look."
+        },
+        {
+          "x": 51,
+          "y": 89,
+          "label": "Printed Boots",
+          "description": "The boots are covered in the same floral print as the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-19.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 43,
+          "label": "Check Coat",
+          "description": "A long brown check coat is belted at the waist."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Striped Bag",
+          "description": "A big leather shopping bag is striped in red, white and blue."
+        },
+        {
+          "x": 51,
+          "y": 82,
+          "label": "Blue Boots",
+          "description": "Shiny blue boots show below the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-20.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 41,
+          "label": "Leather Coat",
+          "description": "A long brown leather coat has a pointed collar and a belt."
+        },
+        {
+          "x": 31,
+          "y": 47,
+          "label": "Rainbow Bag",
+          "description": "A big leather shopping bag is striped in bright colours."
+        },
+        {
+          "x": 53,
+          "y": 91,
+          "label": "White Boots",
+          "description": "White ankle boots with pointed toes finish the look."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balenciaga",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Trickle-Down and Bubble-Up Dynamics | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Tailored Rigidity | Displaced Anatomy and Padding",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Demna Gvasalia showed his first collection for Balenciaga in Paris on 6 March 2016, in a television studio. The house had named him to lead its collections in October 2015, replacing Alexander Wang. He trained in Antwerp, had worked at Maison Margiela and Louis Vuitton, and kept running his own label, Vetements, alongside the new job.\n\nThe show opened with tailoring in grey and black. Eliza Douglas, in glasses, wore the first look: a grey flannel jacket and a pencil skirt slit up one side. Then came oversized puffer and ski jackets, long knits, trench coats and leather coats, and a run of floral dresses pieced together from different prints and worn with red-and-white striped tights.\n\nThe accessories were practical: glasses hung on chunky chains, platform boots, and big colourful leather bags modelled on market shopping bags.",
+    "strategy": "Demna has said he started with a list of the garments women actually wear, such as the shirt, the coat, the trench and the floral dress, and then gave each one the house's way of shaping clothes around the body. The opening jackets curve forward at the shoulders and out over the hips.\n\nThe outerwear was pulled back off the shoulders. Puffer jackets, anoraks, trench coats and jumpers were worn slipping down the back, so the collar framed the neck like an evening wrap.\n\nThe floral dresses came from Vetements, where similar dresses had already been a hit, and were remade here from panels of different prints. The bags took the same route, starting from the plain shopping bag.",
+    "critique": "The show made a strong case for an old couture house dressing everyday life, because it started from what women already wear rather than from the archive. A puffer jacket or a trench coat given the house's shaping is still a garment people know how to wear, which made the house's history feel useful rather than precious.\n\nThe same idea is open to argument. Giving a market bag or a ski jacket couture care and a luxury price honours ordinary clothes, but it also turns them into status symbols, because the people who use the originals every day could rarely afford these versions. The show left that tension in plain sight instead of resolving it.\n\nIt also brought the designer's own label into the house. The floral dresses, the oversized outerwear and the list-making method all came from Vetements, which suggests the house hired him for that approach rather than in spite of it."
+  },
+  "photo_credit": "Monica Feudi / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga"
+  },
+  "vibes": [
+    "puffer jackets",
+    "pushed-back collars",
+    "collaged florals",
+    "striped tights",
+    "market bags"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Balenciaga Fall 2016 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2016-03-06",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Balenciaga Fall 2016 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2016-03-06",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the models. Only the opening model is named in the text, because a review also names her."
+    },
+    {
+      "author": "Emma Hope",
+      "title": "Vetements' Demna Gvasalia makes his Balenciaga debut",
+      "publication": "Dazed",
+      "date": "2016-03-06",
+      "url": "https://www.dazeddigital.com/fashion/article/30231/1/vetements-demna-gvasalia-makes-his-balenciaga-debut",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Kenneth Goh's Take On Demna Gvasalia's New Direction For Balenciaga",
+      "publication": "Harper's Bazaar Singapore",
+      "date": "2016-03-06",
+      "url": "https://www.harpersbazaar.com.sg/fashion/kenneth-gohs-take-on-demna-gvasalias-new-direction-for-balenciaga",
+      "type": "review",
+      "note": "The editor-in-chief's view, written the day of the show."
+    },
+    {
+      "author": "AFP",
+      "title": "Balenciaga names 'Vetements' founder new artistic director",
+      "publication": "FashionNetwork",
+      "date": "2015-10-07",
+      "url": "https://in.fashionnetwork.com/news/Balenciaga-names-Vetements-founder-new-artistic-director,652779.html",
+      "type": "article",
+      "note": "A news report on the day of the appointment."
+    },
+    {
+      "title": "Vetements' Demna Gvasalia Named as Balenciaga's New Creative Director",
+      "publication": "Hypebeast",
+      "date": "2015-10-07",
+      "url": "https://hypebeast.com/2015/10/balenciaga-creative-director-vetements-demna-gvasalia",
+      "type": "article",
+      "note": "A news report on the day of the appointment."
+    }
+  ]
+}

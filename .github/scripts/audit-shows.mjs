@@ -103,8 +103,8 @@ const PRESS_TERMS = [
   'Socha', 'Godfrey Deeny', 'Deeny', 'Brampton', 'Patrick McCarthy', 'Anna Wintour', 'Wintour', 'Grace Coddington',
   'Maureen Dowd', 'Alessandra Turra', 'Katie Trotter', 'Victoria L. Valentine',
 ];
-// Proper names that contain a press name but are not attributions (awards).
-const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund'];
+// Proper names that contain a press name but are not attributions (awards, designers).
+const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund', 'Maria Grazia Chiuri'];
 
 function auditShow(e) {
   const issues = [];

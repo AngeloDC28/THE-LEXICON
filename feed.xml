@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 10:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:38:28 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -545,6 +545,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/owens-ss16</guid>
     <description>Rick Owens's spring 2016 show in Paris, called Cyclops, was about women supporting women. In about a quarter of the looks one woman carried another down the runway, strapped to her back or front or hanging upside down.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/owens-ss16/owens-ss16-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Lanvin SS 2016 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/lanvin-ss16</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/lanvin-ss16</guid>
+    <description>Alber Elbaz's spring 2016 show for Lanvin, in Paris in October 2015, ran like a stage show under the house's name in lights. It left stitches and corsets showing, and it turned out to be his last: he left the house four weeks later.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/lanvin-ss16/lanvin-ss16-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Balenciaga AW 2016 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/balenciaga-aw16</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/balenciaga-aw16</guid>
+    <description>Demna Gvasalia's first Balenciaga collection, shown in Paris in March 2016, gave everyday clothes such as the puffer jacket, the trench coat and the floral dress the house's tailoring. Collars slipped off the shoulders, and bags were modelled on market shopping bags.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/balenciaga-aw16/balenciaga-aw16-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Walter Van Beirendonck AW 2016 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/van-beirendonck-aw16</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/van-beirendonck-aw16</guid>
+    <description>Walter Van Beirendonck's men's show for autumn/winter 2016, in Paris in January 2016, was called Woest, Flemish for furious. Bright, toy-like clothes carried his anger at terrorism, the migrant crisis and the leaders he blamed for them.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/van-beirendonck-aw16/van-beirendonck-aw16-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Christian Dior SS 2017 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/dior-ss17</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/dior-ss17</guid>
+    <description>Maria Grazia Chiuri's first Dior collection, shown in Paris in September 2016, was the first by a woman leading the house. It mixed white fencing jackets and trainers with tulle gowns, and one T-shirt read &quot;We Should All Be Feminists&quot;.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/dior-ss17/dior-ss17-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

@@ -4,10 +4,10 @@
  * No Firebase. No SDK. Pure fetch().
  */
 
-import { $ } from './core-utils.js?v=2063761';
-import { AppState } from './core-state.js?v=2063761';
-import { getTranslation } from './translations.js?v=2063761';
-import { invalidateSearchCache } from './search-engine.js?v=2063761';
+import { $ } from './core-utils.js?v=9b5f1e3';
+import { AppState } from './core-state.js?v=9b5f1e3';
+import { getTranslation } from './translations.js?v=9b5f1e3';
+import { invalidateSearchCache } from './search-engine.js?v=9b5f1e3';
 
 export let currentUser = null; // { email } or null
 
