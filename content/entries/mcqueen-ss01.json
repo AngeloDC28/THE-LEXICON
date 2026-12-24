@@ -1,0 +1,460 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-ss01",
+  "title": "Alexander McQueen SS 2001",
+  "subtitle": "Voss",
+  "year": 2001,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "In September 2000 McQueen made his audience stare at their reflections in a mirrored box for an hour before lighting up the bandaged models inside. Shells, feathers, glass and a finale of shattering walls and moths made it one of his most celebrated shows.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 10,
+          "label": "Bandaged Head",
+          "description": "Her head is bound in pale bandages, as every model's was, part of the show's hospital setting."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Ruffled Front Panel",
+          "description": "A band of tight, layered ruffles runs down the front of a pale blush slip dress and bursts into a shaggy, feathery hem."
+        },
+        {
+          "x": 8,
+          "y": 30,
+          "label": "Mirrored Glass Wall",
+          "description": "Behind her, the glass wall of the box and its padded base. From outside, the guests saw only their own reflections in this glass until the lights rose."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-02.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 28,
+          "label": "Shaggy Black Trim",
+          "description": "A thick band of shaggy black trim, like plumage, sits on one shoulder of a plain black slip dress."
+        },
+        {
+          "x": 30,
+          "y": 68,
+          "label": "Slanted Hem",
+          "description": "The skirt is cut on a slant, high on one leg, with the shaggy trim running down the long side to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-03.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 30,
+          "label": "One-Shoulder Ruffle",
+          "description": "A cascade of stiff ruffles climbs over one shoulder of a long, pale pink gown."
+        },
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Diagonal Folds",
+          "description": "Fine diagonal folds wrap the bodice and hips, pulling the gown close to the body."
+        },
+        {
+          "x": 42,
+          "y": 80,
+          "label": "Shaggy Skirt",
+          "description": "Below the knee the gown breaks into rows of shaggy fringe that drag along the white tiled floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 12,
+          "label": "Box Hat with Amaranth",
+          "description": "A flat, box-shaped hat hung with strands of real amaranth, according to both the V&A and McQueen's biographer Andrew Wilson."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Embroidered Coat",
+          "description": "A long coat with side slits, embroidered with pale motifs, over narrow trousers. Wilson describes the cloth as pink and grey bird's-eye. The V&A calls it embroidered grey silk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-05.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 32,
+          "label": "Sharp-Shouldered Jacket",
+          "description": "A short jacket with high, pointed shoulders, its fabric streaked with silver, mauve and dark blue, worn over a high-cut bodysuit."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Ribbed Thigh-High Stockings",
+          "description": "Pale ribbed stockings reach the top of the thigh, in place of a skirt or trousers."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Brown Head Wrap",
+          "description": "Her head is bound in a brown wrap rather than the pale bandages most models wore."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 9,
+          "label": "Headdress of Stuffed Hawks",
+          "description": "Stuffed hawks with spread wings rise from a frame above the head. The V&A describes them hovering as if clawing at her hair through the bandages."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Pale Grey Top",
+          "description": "A loose, pale grey top with a low neck keeps the upper body plain under the birds."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Long Feather Skirt",
+          "description": "A floor-length skirt of long grey-brown feathers, one of the feather skirts the V&A ties to McQueen's love of birds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Fringed Collar",
+          "description": "A ruff of green fringe frames the face beneath the bandaged head."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Shaggy Green Cape",
+          "description": "A cone of shaggy green fringe, like a bird's plumage, hangs from the shoulders to the knee."
+        },
+        {
+          "x": 66,
+          "y": 70,
+          "label": "Olive Coat",
+          "description": "Under the fringe, a long olive coat falls nearly to the ankles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Razor-Clam Shell Dress",
+          "description": "A long dress covered in overlapping razor-clam shells. The V&A and Wilson both say the shells were gathered on a Norfolk beach."
+        },
+        {
+          "x": 20,
+          "y": 45,
+          "label": "Dark Room, Single Light",
+          "description": "The lights are down for this look and a single beam picks out the dress, unlike the bright white of most photos from the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-09.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 18,
+          "label": "Turreted Building on the Shoulder",
+          "description": "A small model of a turreted building rises from one shoulder, beside the bandaged head."
+        },
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Plain Beige Shift",
+          "description": "A short, sleeveless shift in pale beige with a high neck."
+        },
+        {
+          "x": 38,
+          "y": 80,
+          "label": "Wrapped Boots",
+          "description": "Cream boots, creased and wrapped like bandages, climb past the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-10.jpg",
+      "content_note": "Nudity (sheer top)",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Skirt of Dark Shells",
+          "description": "A floor-length skirt covered in overlapping dark shells, trailing at the back. The V&A says the collection used mussel, razor-clam and oyster shells."
+        },
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Sheer Grey Top",
+          "description": "A loose, sheer grey top with cut-away armholes, soft against the hard, glossy skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Loose Charcoal Suit",
+          "description": "A long, loose charcoal jacket over wide trousers, plain tailoring between the showpieces."
+        },
+        {
+          "x": 42,
+          "y": 11,
+          "label": "Bandaged Head",
+          "description": "Even with simple tailoring, the head stays bound in bandages, as it was for every model."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-12.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Chrysanthemum Roundels",
+          "description": "Round chrysanthemum motifs in red, cream and gold cover a long hooded coat, part of the show's Japanese thread."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "Black Column Dress",
+          "description": "Under the open coat, a plain black dress falls straight to the floor."
+        },
+        {
+          "x": 42,
+          "y": 10,
+          "label": "Roundel Hood",
+          "description": "The coat's hood, edged with the same roundels, frames the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Roundels on Nude Net",
+          "description": "Chrysanthemum roundels embroidered in red, gold and black silk on nude net, as the Met describes this dress."
+        },
+        {
+          "x": 40,
+          "y": 86,
+          "label": "Black Ostrich Feathers",
+          "description": "The skirt ends in a spray of black ostrich feathers that spreads across the floor."
+        },
+        {
+          "x": 48,
+          "y": 20,
+          "label": "High Collar",
+          "description": "A close, high collar covered in roundels rises to the bandaged head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Feathery Coat",
+          "description": "A short, bulky coat of pale grey and white feathery tufts swallows the body to mid-thigh."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "Pale Ankle Boots",
+          "description": "Pale ankle boots keep the look in the same soft grey and white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 14,
+          "label": "Silver and Pearl Neckpiece",
+          "description": "Silver branches studded with pearls circle the neck and shoulders. The Met credits the neckpiece to Shaun Leane and the V&A describes clusters of Tahitian pearls."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Panels from a Japanese Screen",
+          "description": "The coat-like overdress is made from panels of a 19th-century Japanese silk screen, its gold and cream flowers still visible on the dark ground."
+        },
+        {
+          "x": 55,
+          "y": 58,
+          "label": "Oyster Shell Underdress",
+          "description": "Through the opening shows an underdress of dark, polished oyster shells. The V&A counts 80 of them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 13,
+          "label": "Silver Cluster at the Shoulder",
+          "description": "A large cluster of silver pieces sits on one shoulder like a corsage, above a crisp white shirt collar."
+        },
+        {
+          "x": 57,
+          "y": 50,
+          "label": "Dark Pinstripe Suit",
+          "description": "A dark suit with faint stripes, a long jacket and full trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss01/mcqueen-ss01-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Bodice of Red Glass Slides",
+          "description": "The bodice is made of glass microscope slides painted red, which the Met and the V&A both read as a hint of the blood beneath the skin."
+        },
+        {
+          "x": 40,
+          "y": 72,
+          "label": "Red and Black Ostrich Feathers",
+          "description": "A full skirt of ostrich feathers dyed red, darkening to black towards the hem."
+        },
+        {
+          "x": 53,
+          "y": 24,
+          "label": "High Red Neck",
+          "description": "The red bodice rises into a high, stiff neck beneath the bandaged head."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Body Politics & Corporeal Interventions | Surveillance & Architectural Shielding | Feminist Theory & The Subverted Gaze",
+    "theories": "Panoptic Surveillance | The Mirror Stage | The Grotesque and Abject",
+    "gender": "Womenswear",
+    "materials": "Biological Ephemera | Animal Protein Fibres | Reflective & Refractive Media | Domestic Found Objects",
+    "geography": "London (BFC) | Industrial / Warehouse Site",
+    "anatomy": "Sartorial Restriction | Clinical Exposure and Nudity | Bodily Obfuscation",
+    "format": "Theatrical Stage Performance | Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Alexander McQueen showed Voss, his spring/summer 2001 collection, in London on 26 September 2000. The venue was a former bus depot, which the V&A names as the Gatliff Road warehouse. Guests faced a huge box walled in surveillance glass, and for about an hour, while a heartbeat played over the speakers, all they could see in it was themselves. Then the lights rose inside. The box held a white-tiled room with padded walls, like a cell in a psychiatric hospital, and the models walked it with their heads bound in bandages, unable to see out. Alongside fabric, the clothes used shells, feathers, glass and found objects: razor-clam, mussel and oyster shells gathered on a Norfolk beach (and, the V&A adds, at Billingsgate fish market), dyed ostrich feathers, microscope slides painted red, stuffed hawks and the panels of a 19th-century Japanese screen. Guido Palau did the hair. At the end, the walls of a smaller box in the middle of the room crashed down and broke. Inside lay the writer Michelle Olley, naked on a chaise, her head in a mask with a breathing tube, as moths she had freed from a net flew around her. The scene restaged Joel-Peter Witkin's 1983 photograph Sanitarium. In her diary, published by the Met, Olley remembered the room gasping and then applauding, and the papers praising the show the next day, some calling it the most spectacular he had staged.",
+    "strategy": "McQueen built Voss around the act of looking. In an interview quoted by the Met, he said he wanted to turn the audience's eyes back on themselves, so that they would wonder how they measured up to what they were watching. The two-way mirror did this twice: first the guests studied their own faces, then they watched models who could not see them. Dazed read the device as the critic's gaze returned to its owner. The set took its look from the asylum, with white tiles, padded walls and bandaged heads. The collection itself drew on nature. The V&A notes that its title is the name of a Norwegian town known for its wildlife. One dress was covered in razor-clam shells, and other bodices and skirts used mussel shells. A headdress of stuffed hawks hovered over one model's bandaged head. Another dress paired a bodice of glass microscope slides, painted red, with a skirt of red and black ostrich feathers. In the Met's audio commentary, Andrew Bolton explains the red as a hint of the blood under the skin. Japanese art was the second thread. Chrysanthemum roundels embroidered in red, gold and black silk covered a nude net dress that ended in black ostrich feathers. One ensemble cut the panels of a 19th-century Japanese silk screen into an overdress, worn over an underdress of oyster shells with a silver and pearl neckpiece by Shaun Leane. A flat, box-shaped hat trailed real amaranth. The finale carried the argument. The Met quotes McQueen telling WWD, two days after the show, that revealing a woman few would call beautiful among the models was meant to show that beauty comes from within. Olley later told Dazed that he had pitched the scene to her as being about beauty, death and rebirth.",
+    "critique": "Voss is counted among McQueen's greatest shows. The V&A calls it one of his most celebrated, and his biographer Andrew Wilson, in an extract Newsweek published in 2015, describes it as closer to an art installation than a fashion show, one that questioned ideas of beauty, sex, death and sanity. Pieces from it appeared in Savage Beauty, the McQueen retrospective shown at the Met and at the V&A. Its staying power comes from the mirror. A fashion show exists so that people can look. Voss made the people who judge clothes for a living study their own reflections first, then watch women shut in a white cell who could not look back. Wilson writes that many guests were already uneasy before the first model appeared. The finale is also where the show is most open to question. Its point depended on the audience seeing Olley's body as the opposite of fashion's ideal. Olley expected exactly that: in her diary, quoted by Dazed, she wrote that her body would be at odds with the thin fashion crowd watching. Even Wilson's admiring account describes her first by her size. The scene was borrowed from Witkin, whose photographs of outsiders, body parts and dead animals Dazed calls highly controversial. Olley herself took the generous view, telling Dazed that McQueen had presented something ugly as something beautiful, and had pulled it off. The show still asks who gets looked at, and who decides what beauty is."
+  },
+  "sources": [
+    {
+      "author": "Kate Bethune",
+      "title": "Encyclopedia of Collections: Voss",
+      "publication": "V&A, The Museum of Savage Beauty (from Alexander McQueen, ed. Claire Wilcox, V&A Publishing)",
+      "date": "2015",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
+      "type": "catalogue"
+    },
+    {
+      "title": "'Mussel' bodice, Voss, Spring/Summer 2001",
+      "publication": "V&A, The Museum of Savage Beauty",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/mcq/mussel-bodice/",
+      "type": "archive"
+    },
+    {
+      "title": "Dress, VOSS, spring/summer 2001",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-voss-1/",
+      "type": "archive",
+      "note": "Nude net dress with chrysanthemum roundels and black ostrich feathers, with McQueen's words from The Fashion, 20/20 Europe and WWD."
+    },
+    {
+      "title": "Dress, VOSS, spring/summer 2001",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-voss-3/",
+      "type": "archive",
+      "note": "Red and black ostrich feathers and painted glass slides, with audio commentary by Andrew Bolton."
+    },
+    {
+      "title": "Ensemble, VOSS, spring/summer 2001",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/ensemble-voss-2/",
+      "type": "archive",
+      "note": "Japanese silk screen overdress, oyster shell underdress and Shaun Leane neckpiece."
+    },
+    {
+      "author": "Michelle Olley",
+      "title": "Diary Entries by Michelle Olley on Appearing in VOSS, spring/summer 2001",
+      "publication": "The Metropolitan Museum of Art, Alexander McQueen: Savage Beauty",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/michelle-olley-voss-diary/",
+      "type": "other",
+      "note": "The diary Olley kept in the weeks around the show, published on the Met's exhibition site."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "If you like McQueen's asylum, you'll like Joel-Peter Witkin",
+      "publication": "Dazed",
+      "date": "2015-08-24",
+      "url": "https://www.dazeddigital.com/fashion/article/26031/1/if-you-like-mcqueen-s-ss01-voss-you-ll-like-joel-peter-witkin",
+      "type": "article"
+    },
+    {
+      "author": "Andrew Wilson",
+      "title": "Alexander McQueen: Fashion as Art Installation",
+      "publication": "Newsweek",
+      "date": "2015-09-05",
+      "url": "https://www.newsweek.com/alexander-mcqueen-fashion-art-installation-368828",
+      "type": "article",
+      "note": "Extract from Wilson's biography Alexander McQueen: Blood Beneath the Skin (Scribner, 2015)."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "Being McQueen's muse",
+      "publication": "Dazed",
+      "date": "2015-09-26",
+      "url": "https://www.dazeddigital.com/fashion/article/26688/1/michelle-olley-mcqueen-muse-voss-ss01",
+      "type": "interview"
+    }
+  ],
+  "photo_credit": "JB Villareal/Shoot Digital for STYLE.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/alexander-mcqueen"
+  },
+  "vibes": [
+    "mirrored asylum box",
+    "bandaged heads",
+    "razor-clam shells",
+    "hawks and ostrich feathers",
+    "moths and shattered glass"
+  ]
+}

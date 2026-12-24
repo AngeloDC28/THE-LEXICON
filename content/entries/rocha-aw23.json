@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rocha-aw23",
+  "title": "Simone Rocha AW 2023",
+  "subtitle": "",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "In February 2023 Simone Rocha took over a domed Methodist hall in Westminster, with an Irish folk band playing live, and packed straw-like raffia into tulle dresses for a show about an Irish harvest festival. One critic called its applause the season's biggest.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Red Jewels at the Chest",
+          "description": "The opening look: a black coat with clusters of dark red jewels on the chest pockets, the detail WWD picked out first."
+        },
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Red Satin Ribbons",
+          "description": "Thin red satin ribbons tied at the neck and trailing from the hair. Red ribbons ran through the whole show."
+        },
+        {
+          "x": 42,
+          "y": 47,
+          "label": "Glimpse of Gold",
+          "description": "A short skirt of crinkled gold shows under the coat, a first hint of the gold looks that followed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Crinkled Gold Jacket",
+          "description": "A short jacket in crinkled gold cloth. FashionNetwork thought the gold looks some of the strongest in the show."
+        },
+        {
+          "x": 68,
+          "y": 30,
+          "label": "Leg-of-Mutton Sleeves",
+          "description": "Sleeves puffed wide at the shoulder and narrowed towards the elbow, the leg-of-mutton shape FashionNetwork named."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Pleated Gold Skirt",
+          "description": "A matching skirt in the same gold, finely pleated and falling below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Gold Coat Dress",
+          "description": "A long coat dress in crinkled gold, buttoned down the front, one of the bold coat dresses FashionNetwork singled out."
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "label": "Ballooning Sleeves",
+          "description": "Huge rounded sleeves that make the shoulders as wide as the hips."
+        },
+        {
+          "x": 49,
+          "y": 21,
+          "label": "Ribbon at the Throat",
+          "description": "A narrow red ribbon tied at the throat over a pale collar, a small repeated note of red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 31,
+          "label": "Embroidered Leather Jacket",
+          "description": "A loose black leather jacket with silver embroidery and crystals on the chest pockets. Hypebeast noted the fine embroidery at the chest of the leather pieces."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Jewelled Knee Socks",
+          "description": "Ribbed beige knee socks decorated with jewels, worn with pale platform shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 38,
+          "label": "Raffia Bundle Bag",
+          "description": "A loose bundle of knotted raffia carried under the arm. AnOther compared the show's bags to hay bales."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Sheer Lace Slip Dress",
+          "description": "A sheer slip dress embroidered with pale bows and edged with lace, the lingerie side of the collection."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Red Ribbon Bow",
+          "description": "A thin red ribbon bow with long streamers at the bust."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 25,
+          "label": "Jewelled Sailor Collar",
+          "description": "A sailor collar made of a lattice of pearls and beads, laid over the shirt. AnOther described detachable sailor collars of gems and beads."
+        },
+        {
+          "x": 46,
+          "y": 52,
+          "label": "Lace Shirt and Trousers",
+          "description": "A baggy white lace shirt over sheer lace trousers, a pairing that several reviews picked out."
+        },
+        {
+          "x": 29,
+          "y": 45,
+          "label": "Printed Undersleeves",
+          "description": "Long red and white printed sleeves showing beneath the short lace sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Sailor Collar and Neckerchief",
+          "description": "A deep sailor collar and a neckerchief caught with a jewelled pin over a black suit, part of the sailor theme WWD described."
+        },
+        {
+          "x": 52,
+          "y": 76,
+          "label": "Wide Long Trousers",
+          "description": "Very wide trousers that pool over the shoes."
+        },
+        {
+          "x": 64,
+          "y": 61,
+          "label": "Strands of Pearls",
+          "description": "Strands of pearls hanging at the hip, one of the house's favourite trimmings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 22,
+          "label": "Beaded Sailor Collar",
+          "description": "A wide sailor collar of white beads, with a chain of beads falling down the front of the coat."
+        },
+        {
+          "x": 34,
+          "y": 46,
+          "label": "Navy Peacoat",
+          "description": "A double-breasted navy peacoat. WWD saw peacoats and sailor details for men and women alike."
+        },
+        {
+          "x": 45,
+          "y": 67,
+          "label": "Pleated Navy Skirt",
+          "description": "A knee-length pleated navy skirt worn with heavy boots, one of the ways the menswear crossed gendered lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Beaded Collar Panel",
+          "description": "A panel of white beads running down the front from the collar."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Long White Smock",
+          "description": "A long, loose white shirt dress with full sleeves. WWD described models in long white smocks who seemed to be sleepwalking."
+        },
+        {
+          "x": 40,
+          "y": 64,
+          "label": "Printed Lines Near the Hem",
+          "description": "Small lines of printed text and a little drawing near the hem of the smock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Straw Under Black Tulle",
+          "description": "Raffia that looks like straw is packed inside the sheer black tulle skirt and puffed sleeves, the idea every review mentioned."
+        },
+        {
+          "x": 46,
+          "y": 92,
+          "label": "Glittering Fuzzy Slippers",
+          "description": "Fuzzy black slippers sparkling with tiny jewels and tied with laces. WWD noted jewels set into fuzzy slippers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Straw Inside Organza",
+          "description": "Pale raffia shows through the white organza skirt, as if the dress had been stuffed with the harvest."
+        },
+        {
+          "x": 30,
+          "y": 64,
+          "label": "Embroidered Teacup Skirt",
+          "description": "A full, round skirt of white organza embroidered with flowers and bows, like the teacup skirts WWD described."
+        },
+        {
+          "x": 24,
+          "y": 26,
+          "label": "Puffed Organza Sleeve",
+          "description": "A short puffed sleeve of sheer organza, gathered at the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Bomber Jacket as Dress",
+          "description": "A black bomber jacket stretched into a full, flared dress. The Zoe Report described a nylon bomber turned into a formal frock."
+        },
+        {
+          "x": 46,
+          "y": 77,
+          "label": "Jewelled Monogram Socks",
+          "description": "Black socks embroidered with a jewelled SR monogram, worn with chunky patent boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Bow-Covered Tulle Skirt",
+          "description": "A full, round skirt of pale tulle covered in white bow appliqués over green embroidered bows."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Red Bow at the Bust",
+          "description": "A red ribbon bow at the neckline of a sheer, corseted bodice."
+        },
+        {
+          "x": 30,
+          "y": 42,
+          "label": "Sheer Glove Sleeves",
+          "description": "Long sheer sleeves pulled over the arms like gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 42,
+          "label": "Crumpled Gold Bundle",
+          "description": "A crumpled bundle of gold fabric carried under the arm like a sheaf."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Sheer Pale Bodysuit",
+          "description": "A sheer pale pink bodysuit with a red ribbon bow. Hypebeast picked out sheer bodysuits trimmed with lace and ribbon."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Red Sparkling Shoes",
+          "description": "Red sparkling shoes with ankle straps, worn under slouched knee socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 32,
+          "label": "Open-Knit Black Vest",
+          "description": "A black open-knit vest like a net, the kind of cobweb knit WWD noted among the menswear."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Leather Trousers",
+          "description": "Loose black leather trousers worn with heavy black shoes."
+        },
+        {
+          "x": 31,
+          "y": 45,
+          "label": "Knotted Black Bag",
+          "description": "A black knotted bag tucked under the arm, like the rough bundles of twine WWD described."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Straw Under Sheer Tulle",
+          "description": "Pale raffia packed under a sheer skirt and inside the puffed sleeves, so the dress seems to overflow with straw."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Crystal Flower Neckline",
+          "description": "Crystal flowers set along a wide, scooped neckline."
+        },
+        {
+          "x": 50,
+          "y": 89,
+          "label": "Deep Lace Hem",
+          "description": "A deep band of pale lace finishing the hem of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Knotted Raffia Dress",
+          "description": "A whole dress knotted from pale yellow raffia, one of two raffia dresses that AnOther compared to the hooped raffia skirts in Simone Leigh's sculptures."
+        },
+        {
+          "x": 45,
+          "y": 20,
+          "label": "Red Ribbon Tears",
+          "description": "Red ribbons fixed under the eyes and running down the cheeks, so the model seems to weep blood, as WWD and AnOther both described."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Black Knotted Raffia Dress",
+          "description": "The black twin of the pale raffia dress, knotted into a loose net over a pale slip, with a fringed hem."
+        },
+        {
+          "x": 63,
+          "y": 62,
+          "label": "Loose Trailing Strands",
+          "description": "Loose pale strands trail from the hands to below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-19.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 60,
+          "label": "Straw Under the Finale Skirt",
+          "description": "The last look in the gallery: a black tulle dress with raffia showing through the lace-trimmed skirt, closing the show on its main idea."
+        },
+        {
+          "x": 27,
+          "y": 36,
+          "label": "Straw-Filled Puff Sleeves",
+          "description": "Puffed sleeves of sheer black tulle filled with pale raffia."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Sequinned Sheer Bodice",
+          "description": "A sheer black bodice scattered with sequins and lace."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Simone Rocha",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Gender Deconstruction & Fluidity | Feminist Theory & The Subverted Gaze",
+    "theories": "Radical Romanticism | Hauntology (Fisher) | Mythology and Contemporary Lore (Barthes)",
+    "gender": "Womenswear | Menswear",
+    "materials": "Plant-Based Cellulose | Animal Protein Fibres | Bovine & Exotic Skins | Reflective & Refractive Media",
+    "geography": "London (BFC) | Site-Specific Intervention",
+    "anatomy": "Displaced Anatomy and Padding | Membrane and Transparency | Topographic Layering",
+    "format": "Traditional Runway | Site-Specific Intervention"
+  },
+  "notes": {
+    "provenance": "Simone Rocha showed her Autumn/Winter 2023 collection on the evening of Saturday 18 February 2023, during London Fashion Week, at Central Hall Westminster, a Methodist church and conference centre with a vast dome, balconies around the hall and a towering organ. The Irish folk band Lankum played live, their uilleann pipes droning through the space. Rocha said backstage that her starting point was Lughnasadh, the Irish harvest festival, and that she wanted the clothes to feel grounded, as if they came from the earth. AnOther also named Perry Ogden's Pony Kids, his 1999 photographs of Dublin children with their ponies, as a key reference, and Ogden himself walked in the show. Men and women came out together, in only her second season of menswear, and AnOther counted several actors, most of them Irish, in the cast. The show opened with a black coat studded with dark red jewels at the chest. Then came crinkled gold suits and coat dresses, sheer slip dresses trimmed with lace and ribbon, lace shirts and trousers under jewelled sailor collars, suits and peacoats with sailor collars, leather bombers and open-knit sweaters. The detail everyone wrote about was the straw. Raffia that looked like straw was packed into tulle skirts and puffed sleeves, knotted into two whole dresses, one pale yellow and one black, and bundled into bags carried under the arm. Small red ribbons were tied to thumbs and fixed under the eyes, so that some models seemed to weep blood. FashionNetwork's Godfrey Deeny called the applause easily the biggest of the season.",
+    "strategy": "Rocha's world is usually described as dreamlike, built from tulle, pearls and bows, and this collection deliberately pulled it down to the ground. She talked about earth and dryness: as AnOther reported, she had been thinking of the west of Ireland and of being on the water, which explains why sailor collars and neckerchiefs sat beside farmyard straw. The method was contrast. Raffia was pushed into the most delicate things she makes, organza skirts and tulle sleeves, so that the dresses seemed to overflow with the harvest. AnOther read it as a tie to the land. Jewelled collars and strings of pearls were laid over wool and leather, knitwear hung open like netting, and bags looked like rough bundles of twine. The festival gave the show its rituals and Lankum gave it its mood, which was closer to a lament than a celebration. FashionNetwork quotes her show notes calling it a twisted lullaby. The red ribbons under the eyes put the idea into one gesture, turning a pretty trimming into a sign of grief. The casting worked the same way as the clothes. Men and women shared sailor collars, lace and soft volumes, so the menswear she had launched the season before read as part of one world rather than a separate line, and AnOther saw a gentle push against gendered rules of dress. With Irish actors, an Irish band and the photographer Perry Ogden on the runway, the show became a portrait of the culture Rocha comes from as much as a collection.",
+    "critique": "Critics were warm, but they valued different things. For Godfrey Deeny the roughness was the point: Rocha's style could drift into the ethereal and the saccharine, he wrote, and the straw and leather pulled it back. Miles Socha of WWD admired how the collection held its own in such a vast hall, yet found it more glitzy than earthy, strongest in party dresses and eveningwear despite the talk of soil. Both readings hold. The straw is what people remember, but it lived inside very refined clothes, and the collection's real subject was the friction between the two: a harvest ritual told in silk, crystals and lace. That friction is Rocha's signature, and this show made it unusually clear. Folk references can easily turn into costume. Here the music, the cast and the precise references to an Irish festival and to Ogden's photographs kept the idea specific rather than vaguely rustic. The show also settled a question from the season before, when she first showed menswear. The men's clothes were no longer a side line. Sailor collars, lace and pearls passed between men and women without fuss, which made her soft approach to masculinity look like part of the house rather than a novelty. If there is a weakness, it is the one WWD named: the earthiness was more image than substance, and away from the hall the clothes read as beautiful eveningwear with a story attached. But the story, the red ribbon tears and the dresses bursting with straw, is what lifts the show above beautiful clothes."
+  },
+  "sources": [
+    {
+      "author": "Andrea Sacal",
+      "title": "Simone Rocha Built Her Own Sinister Dollhouse for FW23",
+      "publication": "Hypebeast",
+      "date": "2023-02-18",
+      "url": "https://hypebeast.com/2023/2/simone-rocha-fall-winter-2023-london-fashion-week-runway",
+      "type": "review"
+    },
+    {
+      "author": "Angela Melero",
+      "title": "Simone Rocha's Fall/Winter 2023 Collection Featured Straw-Stuffed Ball Gowns",
+      "publication": "The Zoe Report",
+      "date": "2023-02-18",
+      "url": "https://www.thezoereport.com/fashion/simone-rocha-fall-winter-2023-review",
+      "type": "review"
+    },
+    {
+      "author": "Godfrey Deeny",
+      "title": "LFW Saturday: Simone Rocha, Robyn Lynch, Roksanda and David Koma",
+      "publication": "FashionNetwork",
+      "date": "2023-02-19",
+      "url": "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html",
+      "type": "review"
+    },
+    {
+      "author": "Miles Socha",
+      "title": "Simone Rocha Staged a Harvest Celebration for Fall 2023",
+      "publication": "WWD",
+      "date": "2023-02-19",
+      "url": "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
+      "type": "review"
+    },
+    {
+      "author": "Violet Conroy",
+      "title": "Love, Lust and Ritual: Photos of Simone Rocha's Intoxicating New Collection",
+      "publication": "AnOther",
+      "date": "2023-02-21",
+      "url": "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
+      "type": "review"
+    }
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/simone-rocha"
+  },
+  "vibes": [
+    "irish harvest ritual",
+    "straw-stuffed tulle",
+    "red ribbon tears",
+    "folk band under a dome",
+    "pearl sailor collars"
+  ]
+}

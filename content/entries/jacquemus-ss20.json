@@ -1,0 +1,440 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "jacquemus-ss20",
+  "title": "Jacquemus SS 2020",
+  "subtitle": "Le Coup de Soleil",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "For his label's tenth anniversary, Simon Porte Jacquemus laid a hot pink runway through a lavender field in Provence, near where he grew up, and sent men and women out together for the first time. Critics called it a show made for Instagram.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Peach Lace Layer",
+          "description": "The opening look: filmy, laser-cut peach lace layered under a white trouser suit, which Grazia found a clear break from the brand's earlier micro dresses."
+        },
+        {
+          "x": 28,
+          "y": 30,
+          "label": "Oversized White Blazer",
+          "description": "A long, loose white blazer with wide shoulders, the soft tailoring that ran through the show."
+        },
+        {
+          "x": 66,
+          "y": 61,
+          "label": "Tiny White Bag",
+          "description": "A miniature white bag swinging from a long strap, one of the house's famously small bags."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Pale Yellow Long Dress",
+          "description": "A long pale yellow dress on thin straps, with separate sleeves pulled over the arms, hanging straight to the ankle."
+        },
+        {
+          "x": 57,
+          "y": 61,
+          "label": "Small Gathered Bag",
+          "description": "A small, pale metallic bag with a gathered top, carried by a long handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 10,
+          "label": "Giant Pink Straw Hat",
+          "description": "An enormous pink straw hat whose brim falls past the shoulders, the kind of oversized hat Harper's Bazaar Arabia said was on every magazine page and feed."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Utility Shirt-Jacket",
+          "description": "A pale yellow short-sleeved jacket with big patch pockets: workwear in a summer colour."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Ombré Pleated Skirt",
+          "description": "Fine pleats fading from yellow to orange at the hem, the saturated, sunburnt colours the title refers to."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 47,
+          "label": "Light Grey Suit",
+          "description": "A loose light grey suit, one of the relaxed takes on tailoring that Hypebeast singled out."
+        },
+        {
+          "x": 48,
+          "y": 27,
+          "label": "Printed Shirt",
+          "description": "An orange and white printed shirt open at the neck under the jacket, one of the collection's many prints."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Leather Bustier Dress",
+          "description": "A dark brown leather bustier dress with moulded cups and a wrapped belt, worn short over trousers."
+        },
+        {
+          "x": 50,
+          "y": 74,
+          "label": "Wide White Trousers",
+          "description": "Loose white trousers under the leather, with sheer sleeves pulled up the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Pastoral Print Shirt",
+          "description": "An oversized shirt printed with a country landscape, pale sky above and fields below. Sotheby's called it a painting within a painting."
+        },
+        {
+          "x": 80,
+          "y": 72,
+          "label": "Lime Straw Hat",
+          "description": "A huge lime green straw hat, carried in the hand like a bag."
+        },
+        {
+          "x": 61,
+          "y": 38,
+          "label": "Tiny Green Bag",
+          "description": "A tiny bright green bag worn on a cord across the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 38,
+          "label": "Artichoke Print Shirt",
+          "description": "A short-sleeved shirt printed with green artichokes, the artichoke shirts Grazia picked out among the prints."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Bag on a Neck Cord",
+          "description": "A tiny lime bag hung round the neck like a pendant, the house's small bag turned into a necklace."
+        },
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Pink Bucket Hat",
+          "description": "A pale pink bucket hat, worn with checked shorts and pink sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Oversized White Poncho",
+          "description": "An oversized white poncho with snap fastenings, one of the workwear pieces Hypebeast named."
+        },
+        {
+          "x": 72,
+          "y": 72,
+          "label": "Soft Pink Bag",
+          "description": "A soft pink bag hanging low at the hip, the one strong colour against the white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Blue Tie-Dye Maxi Dress",
+          "description": "A long, airy blue dress in a watery dyed print, the psychedelic side of the collection that Harper's Bazaar Arabia described."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Knotted V Neckline",
+          "description": "A deep V neckline on thin straps, caught with a small knot at the centre."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 10,
+          "label": "Conical Straw Hat",
+          "description": "A wide, conical straw hat that shades the face and shoulders."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Sheer Peach Shirt",
+          "description": "A sheer peach shirt with short sleeves, worn over pleated trousers fading from cream to orange."
+        },
+        {
+          "x": 32,
+          "y": 52,
+          "label": "Straw Basket Bag",
+          "description": "A woven straw basket bag. L'Officiel noted the accessories made in straw and crochet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Fuchsia Maxi Dress",
+          "description": "A floor-length fuchsia dress with a full, flared skirt, almost the colour of the runway."
+        },
+        {
+          "x": 61,
+          "y": 15,
+          "label": "Single Yellow Earring",
+          "description": "One large yellow earring on one ear only. Harper's Bazaar Arabia noted the show's mismatched earrings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 58,
+          "label": "Striped Button Dress",
+          "description": "A red and white striped dress worn open down the front, with a long slit."
+        },
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Cropped Grey Jacket",
+          "description": "A cropped grey jacket slipping off the shoulders, a utility piece over a summer dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 40,
+          "label": "Lime Green Blazer",
+          "description": "A loose lime green blazer, the green blazer that Hypebeast picked out among the soft tailoring."
+        },
+        {
+          "x": 45,
+          "y": 56,
+          "label": "Leaf Print Shorts",
+          "description": "Short shorts printed with big black leaves on yellow, worn with a pink T-shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Peach Flower Chore Jacket",
+          "description": "A peach chore jacket covered in big drawn flowers, one of the workwear pieces Hypebeast described."
+        },
+        {
+          "x": 50,
+          "y": 74,
+          "label": "Washed Blue Utility Jeans",
+          "description": "Soft blue dyed utility jeans, cut wide and worn long over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Blue Flowered Jacket",
+          "description": "A pale blue jacket printed with large dark blue flowers, crossed by the strap of a bag."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Long Printed Shorts",
+          "description": "Knee-length shorts in a black and gold leaf print, worn with black sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Gathered Yellow Mini",
+          "description": "A pale yellow shirt dress with puffed sleeves, gathered at the waist into a short, ruched skirt."
+        },
+        {
+          "x": 63,
+          "y": 76,
+          "label": "Metallic Mini Bag",
+          "description": "A small metallic bag on a top handle, like the tiny bags with heavy handles that Grazia counted among the house's signatures."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-17.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Khaki Puffball Skirt",
+          "description": "A short khaki skirt gathered into a balloon shape, worn with a small bikini top."
+        },
+        {
+          "x": 30,
+          "y": 28,
+          "label": "Checked Blazer",
+          "description": "A checked blazer worn open and pushed back off the shoulders."
+        },
+        {
+          "x": 72,
+          "y": 55,
+          "label": "Straw Basket",
+          "description": "A large woven straw basket carried at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/jacquemus-ss20/jacquemus-ss20-18.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Orange Work Jacket",
+          "description": "The last look in the gallery: an orange work jacket with a chest pocket, over a black and yellow printed shirt."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Faded Dyed Trousers",
+          "description": "Cropped trousers dyed unevenly in orange and pink, like cloth left out in the sun."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Jacquemus",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Techno-Politics & Digital Identities | Globalisation & Cultural Hybridity",
+    "theories": "The Society of the Spectacle (Debord) | Mythology and Contemporary Lore (Barthes) | Camp and Kitsch Subversion",
+    "gender": "Womenswear | Menswear",
+    "materials": "Plant-Based Cellulose | Reflective & Refractive Media",
+    "geography": "Non-Capital Site | Mediterranean Vernacular | Site-Specific Intervention",
+    "anatomy": "Monolithic Massing | Suspended Drape",
+    "format": "Site-Specific Intervention | Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Simon Porte Jacquemus showed his Spring/Summer 2020 collection, Le Coup de Soleil, on Monday 24 June 2019, between the end of the Paris men's shows and the start of couture week, and far from Paris. He was celebrating ten years of his label and took his guests to a lavender field in full bloom at Valensole, in Provence, a few miles from where he grew up. A single hot pink runway cut straight through the purple rows. The title is French for sunburn, and it was the first show in which the house sent men and women out together. It opened with filmy peach lace layered under a white trouser suit, and went on through soft tailoring, such as a lime green blazer and a light grey suit, workwear like an oversized white poncho and a peach chore jacket covered in flowers, and thirty-five prints, from artichokes to painted landscapes. The house signatures came back at full volume: straw hats so wide they shaded the shoulders, and bags so small that one was worn on a cord round the neck. The show also brought a first collaboration with Swarovski, including a crystal mesh polo shirt and crystal-studded heels. The response was immediate. Writers at Grazia and Harper's Bazaar Arabia called it a show made for Instagram, and Grazia judged it arguably his strongest collection yet. Jacquemus was 29.",
+    "strategy": "Jacquemus had always sold a picture of the South of France, and here he set out to push the cliché so far that it became something else. According to Grazia, he told WWD that he wanted a place that looked almost too much like a postcard, made artistic by a pink line through the middle in the spirit of a Christo installation or a David Hockney painting. L'Officiel and Sotheby's both name Hockney's The Arrival of Spring in Woldgate as a reference. The runway put the whole idea in one stroke: a strip of artificial colour laid across a natural one, as easy to read from a distance as on a phone screen. The clothes followed the same logic. The title set a palette of saturated pinks, yellows and oranges, and the prints went further than the house had gone before, with field flowers, artichokes and country scenes painted into the cloth like pictures inside pictures. He also insisted, in the same WWD interview quoted by Grazia, that the collection was not really about Provence but about the house's codes and the people who had inspired him: women from elsewhere who arrived overdressed, and men in too many prints who still looked cool. Workwear shapes, chore jackets, cargo details and utility trousers, kept the clothes loose and wearable, while the accessories carried the jokes, with hats too big and bags too small. Putting men and women on the same runway for the first time made the show read as a whole summer population rather than a single collection.",
+    "critique": "The lavender show is remembered as an image before it is remembered as clothes, and that was the point. When critics said it was made for Instagram they meant it as praise: Jacquemus had found a way to make a runway show travel on its own, far from the Paris venues, by turning the setting into the message. For a small independent house it was a lesson in how to command attention. The clothes were better than the spectacle let them look. Grazia thought it his strongest collection yet, and the menswear in particular, the soft tailoring and printed shirts, showed a designer moving beyond the tiny bags and giant hats that had made his name. The risk was plain too. A collection about a postcard can end up as one, and the accessories that drew the most attention, the giant hats and the tiny bags, were exactly the pieces built to be photographed. A year later, in July 2020, Jacquemus staged another show in a wheat field outside Paris, on a long wooden runway in front of about a hundred guests, and nss magazine compared the two, finding the lavender show grand and triumphant and the wheat field hushed. Together they made the open-air landscape show part of his identity. The first remains the clearest example of a destination show as a brand's main message: one strong colour laid across a famous view, with the clothes sized to fit inside the frame."
+  },
+  "sources": [
+    {
+      "author": "Eric Brain",
+      "title": "Jacquemus Visits South of France for SS20 \"Le Coup de Soleil\"",
+      "publication": "Hypebeast",
+      "date": "2019-06-25",
+      "url": "https://hypebeast.com/2019/6/jacquemus-spring-summer-2020-paris-fashion-week-mens-runway-le-coup-de-soleil",
+      "type": "review"
+    },
+    {
+      "author": "Katie Ascher",
+      "title": "See Jacquemus' Spring/Summer 2020 Collection",
+      "publication": "L'Officiel USA",
+      "date": "2019-06-25",
+      "url": "https://www.lofficielusa.com/fashion/jacquemus-spring-2020",
+      "type": "review"
+    },
+    {
+      "author": "Milli Midwood",
+      "title": "Jacquemus' Pink Catwalk In A Lavender Field Is The Runway To End All Runways",
+      "publication": "Harper's Bazaar Arabia",
+      "date": "2019-06-25",
+      "url": "https://www.harpersbazaararabia.com/fashion/fashion-runway/jacquemus-pink-catwalk-10th-anniversary-show-ss20",
+      "type": "article"
+    },
+    {
+      "author": "Chrisanthi Kaliviotis",
+      "title": "For The Dreamers. Simon Porte Jacquemus Delivers A 10 Year Anniversary Show To Remember",
+      "publication": "Grazia",
+      "date": "2019-06-26",
+      "url": "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/",
+      "type": "review"
+    },
+    {
+      "author": "Brynn Wallner",
+      "title": "We Guessed Which Artists Inspired Jacquemus's 10th Anniversary Show",
+      "publication": "Sotheby's",
+      "date": "2019-06-28",
+      "url": "https://www.sothebys.com/en/articles/we-guessed-which-artists-inspired-jacquemuss-10th-anniversary-show",
+      "type": "article"
+    },
+    {
+      "author": "Pauline De Leon",
+      "title": "Jacquemus Set Its \"L'Amour\" SS21 Runway Show in a Giant Wheat Field in Paris",
+      "publication": "Hypebae",
+      "date": "2020-07-17",
+      "url": "https://hypebae.com/2020/7/simon-porte-jacquemus-spring-summer-2021-womens-mens-collection-runway-show-paris",
+      "type": "article"
+    },
+    {
+      "author": "Lorenzo Salamone",
+      "title": "Jacquemus' show through the wheatfields",
+      "publication": "nss magazine",
+      "date": "2020-07-17",
+      "url": "https://www.nssmag.com/en/fashion/23086/acquemus-ss21-show",
+      "type": "review"
+    }
+  ],
+  "photo_credit": "Alessandro Viero / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/jacquemus"
+  },
+  "vibes": [
+    "lavender field",
+    "hot pink runway",
+    "giant straw hats",
+    "tiny bags",
+    "provençal postcard"
+  ]
+}

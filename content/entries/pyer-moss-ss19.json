@@ -1,0 +1,391 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "pyer-moss-ss19",
+  "title": "Pyer Moss SS 2019",
+  "subtitle": "American, Also. Lesson 2",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Kerby Jean-Raymond showed Pyer Moss in the rain at Weeksville, one of America's first free Black communities, with a gospel choir and Derrick Adams's paintings of everyday Black life on the clothes. It put Black leisure, not trauma, on the runway.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Opening Silk Gown",
+          "description": "The opening look: a fluid white silk gown with a high neck and huge sleeves that fall like a cape. The model walked out holding a child's hand."
+        },
+        {
+          "x": 20,
+          "y": 45,
+          "label": "FUBU Badge Sweatshirt",
+          "description": "The child wears a white sweatshirt with a round red FUBU badge, a first sight of the capsule made with the 1990s label FUBU."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 30,
+          "label": "Pink Wrap Tuxedo Jacket",
+          "description": "The second look, and the first for men: a boxy pale pink tuxedo jacket with black lapels, wrapped across the body and buckled at the waist."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Matching Wide Trousers",
+          "description": "Loose trousers in the same pink, worn long over white sneakers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Open-Mesh Dress",
+          "description": "A long dress of coarse white open netting worn over white briefs, so the body shows through the holes."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Fringed Hem",
+          "description": "The netting ends in a loose fringe that swings around the ankles."
+        },
+        {
+          "x": 71,
+          "y": 32,
+          "label": "Sheer Pink Coat",
+          "description": "A long, sheer pale pink coat worn open over the net dress, one of several soft pinks in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Barbecue Painting T-Shirt",
+          "description": "A white T-shirt printed with a Derrick Adams painting of a man at a barbecue grill with a small boy beside him, one of ten works the artist made for the collection."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Red Trousers",
+          "description": "Loose red trousers with a soft sheen, worn with white slides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 39,
+          "label": "See Us Now? Cummerbund",
+          "description": "A wide white cummerbund stitched with the question 'See Us Now?', one of the collection's lines about being seen."
+        },
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Full-Sleeved White Shirt",
+          "description": "A white button-down shirt with full sleeves, worn open at the neck over high-waisted white silk trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Keyhole Bell-Sleeve Blouse",
+          "description": "A black high-necked blouse with a keyhole opening and full bell sleeves, one of the high-neck, bell-sleeved shapes the reviews picked out."
+        },
+        {
+          "x": 46,
+          "y": 66,
+          "label": "Handkerchief-Hem Print Skirt",
+          "description": "A silk skirt cut to fall in handkerchief points, printed with a painterly image in orange, red and blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Family Portrait Camp Shirt",
+          "description": "A green short-sleeved camp shirt printed all over with a Derrick Adams family portrait, the faces painted in flat, bright colour."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Matching Printed Trousers",
+          "description": "Trousers in the same print, so the painting runs from the shoulders to the ankles like a suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "FUBU Cropped Vest",
+          "description": "A cropped, glossy yellow vest lettered FUBU and Pyer Moss across the chest, from the collaboration with the 1990s label FUBU."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Pleated White Maxi Skirt",
+          "description": "A long white skirt in fine pleats that flare towards the hem, an evening skirt under a streetwear vest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Wedding Portrait Tunic",
+          "description": "An oversized silk tunic printed with Derrick Adams's painting of a flower girl, in a big pink bow, and a page boy at a wedding."
+        },
+        {
+          "x": 46,
+          "y": 76,
+          "label": "Asymmetric Pleated Skirt",
+          "description": "A pale blue skirt of fine pleats, longer on one side, the kind of pleated skirt WWD saw worn with printed tunics."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 24,
+          "label": "Stop Calling 911 T-Shirt",
+          "description": "A white T-shirt embroidered 'Stop Calling 911 On The Culture', aimed at the white people who called the police on Black people going about their everyday lives."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Red Quilted Wrap Skirt",
+          "description": "A blood-red wrap skirt quilted into deep, puffy squares, worn with heeled sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "FUBU Badge Gown",
+          "description": "A floor-length black gown with puffed shoulders and a red FUBU badge on the chest: a streetwear logo set on an evening dress."
+        },
+        {
+          "x": 58,
+          "y": 22,
+          "label": "Striped Rib Collar",
+          "description": "A sporty ribbed collar striped in red and grey at the neck of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Draped Yellow Silk Dress",
+          "description": "An evening dress in deep yellow silk, draped and wrapped around the body from one shoulder, which WWD picked out among the women's pieces."
+        },
+        {
+          "x": 74,
+          "y": 80,
+          "label": "Trailing Uneven Hem",
+          "description": "The skirt splits and trails in long, uneven panels, longest on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 50,
+          "label": "Beaded Father and Child",
+          "description": "A sleeveless sheath covered in beads that reproduce a Derrick Adams painting of a bearded father cradling a child. Fashionista described it as made with Swarovski crystals."
+        },
+        {
+          "x": 60,
+          "y": 34,
+          "label": "Lilac Beaded Ground",
+          "description": "Around the figures the dress is beaded in lilac, with flicks of yellow like brushstrokes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 35,
+          "label": "Colour-Blocked Track Jacket",
+          "description": "A red, white and blue track jacket from the second Reebok by Pyer Moss collection, shown in the last part of the show."
+        },
+        {
+          "x": 48,
+          "y": 21,
+          "label": "Logo High Collar",
+          "description": "A black high collar printed with the Pyer Moss name, as on the jersey tops in the Reebok section."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Purple Track Trousers",
+          "description": "Loose, glossy purple trousers gathered at the ankle over white sneakers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Colour-Block Chest Panel",
+          "description": "A diagonal panel of red, white, blue and yellow blocks across the chest of a royal blue jersey look."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Long Blue Jersey",
+          "description": "Royal blue jersey cut long and loose from shoulder to ankle, sportswear given the length of the evening pieces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Headscarf and Logo Collar",
+          "description": "A blue and white headscarf worn over a black high collar printed with the Pyer Moss name."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Long Drawstring Skirt",
+          "description": "A long black skirt with a drawstring waist and white topstitching, worn with a short white jacket and pink sneakers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-ss19/pyer-moss-ss19-17.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Printed Hooded Poncho",
+          "description": "An oversized hooded poncho in the Reebok capsule's multicoloured block print, a palette Culture Type likened to the painter Jacob Lawrence's."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Matching Print Trousers",
+          "description": "Trousers in the same block print, worn with sneakers from the Reebok collaboration."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Pyer Moss",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Racial Identity & Representation | Activism & Crisis Response | Class Dynamics & Anti-Elitism",
+    "theories": "Narrative Curation | Trickle-Down and Bubble-Up Dynamics | Visual Rhetoric",
+    "gender": "Womenswear | Menswear",
+    "materials": "Animal Protein Fibres | Plant-Based Cellulose | Petroleum-Based Polymers | Reflective & Refractive Media",
+    "geography": "New York (CFDA/NYFW) | Site-Specific Intervention",
+    "anatomy": "Suspended Drape | Pleat and Fold Architecture | Radical Asymmetry",
+    "format": "Site-Specific Intervention | Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Kerby Jean-Raymond showed the Spring/Summer 2019 Pyer Moss collection, American, Also. Lesson 2, on the evening of Saturday 8 September 2018, during New York Fashion Week. He took the audience out of Manhattan to the Weeksville Heritage Center in Crown Heights, Brooklyn, which keeps the history of Weeksville, founded by James Weeks in 1838, a little over a decade after New York ended slavery, as one of the country's first free Black communities. The runway was outdoors on the grounds, and a gospel choir dressed in white sang in front of the site's restored houses as rain began to fall, with guests on wet benches under umbrellas. The show marked the label's fifth anniversary and came about a year after Jean-Raymond had bought back full ownership of his company. The clothes moved between two worlds. On one side were evening pieces: a white silk gown with cape-like sleeves that opened the show, a pink and black tuxedo, pleated handkerchief-hem skirts and a draped yellow silk dress. On the other were a capsule with the 1990s label FUBU and the second collection of his Reebok partnership, with track jackets, jersey tops and printed ponchos. Ten new works by the artist Derrick Adams ran through the collection. Reviews were warm: WWD's Alessandra Turra called the night magical and Jean-Raymond the most promising face of American fashion, and in November he won the 2018 CFDA/Vogue Fashion Fund.",
+    "strategy": "Jean-Raymond was telling a story across seasons. The first lesson of American, Also had looked at the overlooked history of Black cowboys; this one took its cue from The Negro Motorist Green Book, the guide published from 1936 to 1966 that told Black travellers where they would be welcome under segregation. From there the collection asked what Black American life looks like at leisure, when it is simply left alone, and the show notes imagined a world untouched by racism. That idea led him to the artist Derrick Adams, who painted ten new pictures of ordinary moments for the clothes: a man at a grill with a boy beside him on a white T-shirt, a family portrait over a camp shirt and matching trousers, a flower girl and page boy on an oversized silk tunic, and a father holding a child, reproduced in beads on a sheath dress. The anger was kept to text. A cummerbund was stitched 'See Us Now?' and a T-shirt read 'Stop Calling 911 On The Culture', a reply to the recent cases of white people calling the police on Black people barbecuing or napping. The FUBU pieces, a cropped yellow vest and a black gown with the logo badge, made a point about history: Jean-Raymond said he wanted to honour 1990s labels that sold in huge numbers but were filed as urban rather than as fashion. The cast was entirely Black, and the choir's songs, from Stevie Wonder to 'Swag Surfin'', kept the evening rooted in Black culture as it is lived.",
+    "critique": "Weeksville changed how the clothes were read. Holding a runway show at a site that remembers a free Black community made the setting part of the argument, and the critics at the time stressed that the clothes held up under the message instead of merely carrying it. Culture Type's Victoria L. Valentine wrote that the collection blended art and politics around the importance of being seen while staying beautiful and wearable. WWD praised the cut and finish of the women's pieces. The tone mattered as much as the content. The strongest images were of rest and family, a man at a grill or a father with his child, and the anger was kept to two lines of embroidered text, which made the show feel generous rather than accusing. It also redrew who counts as an American designer. Putting FUBU next to silk gowns, and Reebok tracksuits next to a gospel choir, treated streetwear by Black founders as part of fashion history, not a footnote to it. WWD's profile later that year argued that Jean-Raymond's ideas had come together at Weeksville for the first time, and that the provocations that once cost him stores had become selling points. That is also where the collection is weakest. It ran three stories at once, a designer line, a revived 1990s label and a sportswear deal, and the closing Reebok section read more as product than as part of the argument. But as a picture of Black life as ordinary, joyful and worth dressing up for, it was one of the clearest statements a New York runway made in the decade."
+  },
+  "sources": [
+    {
+      "author": "Maria Bobila",
+      "title": "The Pyer Moss Spring 2019 Collection Was a Powerful Celebration of Black Culture",
+      "publication": "Fashionista",
+      "date": "2018-09-09",
+      "url": "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
+      "type": "review"
+    },
+    {
+      "author": "Alessandra Turra",
+      "title": "Pyer Moss RTW Spring 2019",
+      "publication": "WWD",
+      "date": "2018-09-09",
+      "url": "https://wwd.com/runway/spring-ready-to-wear-2019/new-york/pyer-moss/review/",
+      "type": "review"
+    },
+    {
+      "author": "Channing Hargrove",
+      "title": "6 Things To Know About Pyer Moss's Spring 2019 Show",
+      "publication": "Refinery29",
+      "date": "2018-09-09",
+      "url": "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection",
+      "type": "article"
+    },
+    {
+      "author": "Victoria L. Valentine",
+      "title": "Pyer Moss Staged a Powerful, Art-Inspired Runway Show at Historic Black Heritage Site",
+      "publication": "Culture Type",
+      "date": "2018-09-12",
+      "url": "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
+      "type": "article"
+    },
+    {
+      "author": "Aria Hughes",
+      "title": "40 of Tomorrow: Kerby Jean-Raymond of Pyer Moss",
+      "publication": "WWD",
+      "date": "2018-11-29",
+      "url": "https://wwd.com/fashion-news/fashion-features/40-of-tomorrow-kerby-jean-raymond-of-pyer-moss-1202914551/",
+      "type": "article"
+    },
+    {
+      "author": "Marc Karimzadeh and Nicky Campbell",
+      "title": "Kerby Jean-Raymond Wins Fashion Fund",
+      "publication": "CFDA",
+      "date": "2018-12-21",
+      "url": "https://cfda.com/news/kerby-jean-raymond-wins-fashion-fund/",
+      "type": "article"
+    }
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-ready-to-wear/pyer-moss"
+  },
+  "vibes": [
+    "black leisure",
+    "gospel choir",
+    "painted portraits",
+    "rainy brooklyn night",
+    "streetwear meets evening"
+  ]
+}
