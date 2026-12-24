@@ -10,7 +10,8 @@ the `theories` tag: 73 of the first 81 shows named no thinker in their text.
 - **120–300 words**, in the site's own plain voice.
 - **One or two thinkers**, chosen because their ideas genuinely explain
   *this* show, not because they are famous. Name the work in the text with
-  its year: "Dick Hebdige's *Subculture: The Meaning of Style* (1979)".
+  its year, in plain text (show text has no italics): "Dick Hebdige's
+  Subculture: The Meaning of Style (1979)".
 - **The idea in plain words**, then **tied to specific looks** ("look 14's
   safety-pinned seams…") with the reasoning: "…, because …".
 - **Say where the idea stops fitting** when it does. A theory that explains
