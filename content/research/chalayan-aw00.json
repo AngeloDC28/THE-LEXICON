@@ -1,0 +1,33 @@
+{
+  "id": "chalayan-aw00",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Arendt fled Germany in 1933, lived in Paris for the next eight years working for Jewish refugee organisations, and emigrated to the United States in 1941. The Origins of Totalitarianism was published in 1951 and The Human Condition, her most important philosophical work, in 1958",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/arendt/"
+      ]
+    },
+    {
+      "claim": "In The Origins of Totalitarianism Arendt counts masses of uprooted people, who had lost their orientation and sense of reality in a world of socio-economic transformation, revolution and war, among the factors that made totalitarianism possible, and her concluding remarks warn that with homelessness everywhere on the increase masses of people are rendered superfluous",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/arendt/"
+      ]
+    },
+    {
+      "claim": "The entry describes Arendt's common world as a shared and public world of human artifacts, institutions and settings that separates us from nature and provides a relatively permanent and durable context for our activities, and names permanence, stability and durability as the values of the world of fabrication",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/arendt/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

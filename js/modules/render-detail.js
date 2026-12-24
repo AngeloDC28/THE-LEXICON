@@ -2,15 +2,15 @@
  * render-detail.js
  * Logic for Detail View, Brutalist Nodes, and Geometric Hotspots.
  */
-import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, viewportAtLeast } from './core-utils.js?v=b557a55';
-import { AppState, updateHash } from './core-state.js?v=b557a55';
-import { getFilteredEntries } from './search-engine.js?v=b557a55';
-import { getTranslation } from './translations.js?v=b557a55';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=b557a55';
-import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=b557a55';
-import { placePayload, hidePayloadLeader } from './hotspots.js?v=b557a55';
-import { safeCover } from './categories.js?v=b557a55';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=b557a55';
+import { $, pad, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET, withViewTransition, splitSentences, seasonLong, pageScroller, scrollMotion, focusRegion, viewportAtLeast } from './core-utils.js?v=26b4220';
+import { AppState, updateHash } from './core-state.js?v=26b4220';
+import { getFilteredEntries } from './search-engine.js?v=26b4220';
+import { getTranslation } from './translations.js?v=26b4220';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=26b4220';
+import { initGlossaryTooltips, renderGlossaryModal } from './glossary.js?v=26b4220';
+import { placePayload, hidePayloadLeader } from './hotspots.js?v=26b4220';
+import { safeCover } from './categories.js?v=26b4220';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=26b4220';
 
 export function updateStatusBar(archiveData) {
   const entry = archiveData.find(e => e.id === AppState.selectedEntryId);

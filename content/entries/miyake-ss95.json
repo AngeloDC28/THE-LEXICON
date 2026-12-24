@@ -267,7 +267,8 @@
   "notes": {
     "provenance": "Issey Miyake showed his Spring/Summer 1995 collection in Paris in October 1994. By then pleats were his signature. He began experimenting with machine pleating in 1988 and launched the lighter Pleats Please Issey Miyake line in 1993. The show was mostly pastel, and the music was live: the Liu Ensemble played 8th-century Asian music, dressed in pleats like the models. Miyake said this was to show \"that there is just one world for everyone\".\n\nThe Powerhouse Museum in Sydney holds a Minaret dress from the collection (95/143/1-1), acquired in June 1995. It is a sleeveless, round-necked pleated polyester dress with seven metal hoops sewn inside, from the waist to mid-calf, in wide stripes of greens, orange and grey. The museum's notes date Pleats Please to the late 1980s, which fits 1988 for the first experiments and 1993 for the line.",
     "strategy": "The technique reverses the usual order. Fabric is normally pleated first and then cut and sewn. Miyake's garments were cut and sewn first from polyester two to three times larger than the finished size, then folded, wrapped in paper and fed through a heat press that set the pleats for good. The pleats belong to the garment rather than the cloth: they shrink it to size, hold their shape and let it move.\n\nThe silhouettes stage a meeting of East and West, drawn from Noh theatre and from bikers, and the photos show both: long robes and a veiled hood next to a crushed, glossy cap and a cropped jacket. The Minaret dresses referenced paper lanterns and Paul Poiret's lampshade dress. The range ran from formal A-lines to disc shapes, like pastel petals.",
-    "critique": "The famous moment came about halfway through. A group of barefoot models stood still while their hooped Minaret dresses bounced up and down around them, like a Slinky, the show's most magical and uplifting moment, because the clothes moved on their own while the bodies inside them stayed still. It showed what the pleats are for: the dress moves on its own, and the body inside barely has to.\n\nNot everything was pleated. The photos also show tailoring in crinkled and shiny fabrics, a plaid suit, a polka-dot shift, a sheer white coat and soft hats crushed into shape. The collection set the new technique beside Miyake's existing wardrobe rather than replacing it."
+    "critique": "The famous moment came about halfway through. A group of barefoot models stood still while their hooped Minaret dresses bounced up and down around them, like a Slinky, the show's most magical and uplifting moment, because the clothes moved on their own while the bodies inside them stayed still. It showed what the pleats are for: the dress moves on its own, and the body inside barely has to.\n\nNot everything was pleated. The photos also show tailoring in crinkled and shiny fabrics, a plaid suit, a polka-dot shift, a sheer white coat and soft hats crushed into shape. The collection set the new technique beside Miyake's existing wardrobe rather than replacing it.",
+    "theory": "Tim Ingold is a social anthropologist based in Scotland, who studies how people perceive and make things. In his essay 'The Textility of Making' (2010) he argues against the hylomorphic model, from the Greek words for matter and form, in which a maker starts with a design in mind and imposes it on passive material, like stamping a shape into clay. Ingold says things are really made by following the material: forms arise from forces and flows, and the maker works with the grain of the stuff. He calls this textility, because for him making is more like weaving than building to a fixed plan.\n\nHis own example is woodwork. A carpenter has a shape in mind, but the plane must follow the grain, and pushing against it tears the surface. The board comes from that exchange between plan and material.\n\nDressmaking usually looks hylomorphic: a pattern is drawn, cloth is cut to it, and the garment is the plan made real. Ingold's idea asks how much of a garment's shape comes instead from the cloth, from how it hangs, stretches, shrinks and holds a fold.\n\nMiyake's pleating reverses the usual order in a way Ingold would recognise. The garments were cut and sewn first, two to three times larger than their final size, then folded, wrapped in paper and fed through a heat press. The pleats shrink each garment to size, so its final shape arrives at the end of the process, from heat working on polyester, not from the scissors. The Minaret dresses in looks 2 and 3 show what that means in motion. Their rings of pleated fabric, held out by hoops, bounced around models who stood still, because the shape lives in the material and keeps moving after the body stops.\n\nThe fit breaks down at the machine. Ingold praises improvised, hand-led making, and links the turn to straight lines and fixed plans with the rise of technology. Miyake's pleats are an industrial process, developed through experiments from 1988 and repeated exactly in garment after garment, so the material leads along a path designed in advance. Nor does the idea reach the show's unpleated tailoring, such as the plaid suit in look 10."
   },
   "sources": [
     {
@@ -291,6 +292,22 @@
       "url": "https://www.primadonnazine.com/issue-03/pleat-it",
       "type": "article",
       "author": "Hillary Zager"
+    },
+    {
+      "author": "Tim Ingold",
+      "title": "The Textility of Making",
+      "publication": "Cambridge Journal of Economics",
+      "date": "2010-01",
+      "url": "https://ideas.repec.org/a/oup/cambje/v34y2010i1p91-102.html",
+      "type": "article",
+      "note": "Vol. 34, no. 1, pages 91–102. Read: the author's abstract."
+    },
+    {
+      "title": "Professor Timothy Ingold",
+      "publication": "University of Aberdeen",
+      "url": "https://www.abdn.ac.uk/people/tim.ingold/",
+      "type": "other",
+      "note": "The university's staff profile, read for Ingold's field and post."
     }
   ],
   "photo_credit": "Condé Nast Archive",
