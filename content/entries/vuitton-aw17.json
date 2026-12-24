@@ -1,0 +1,572 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-aw17",
+  "title": "Louis Vuitton AW 2017",
+  "subtitle": "Friends and Heroes",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Kim Jones's men's show for Louis Vuitton in Paris in January 2017 brought in Supreme, the New York skate brand the house had once told to stop copying its monogram. Red Supreme bags and logo denim walked beside loose coats and wide trousers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Red Waist Bag",
+          "description": "A red waist bag printed with the Supreme name is strapped across the chest."
+        },
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Navy Jacket",
+          "description": "A soft navy jacket hangs open and loose over a white shirt."
+        },
+        {
+          "x": 43,
+          "y": 76,
+          "label": "Wide Trousers",
+          "description": "Wide navy trousers gather over white trainers at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Camel Coat",
+          "description": "A long camel coat falls open almost to the ankle."
+        },
+        {
+          "x": 63,
+          "y": 63,
+          "label": "Red Holdall",
+          "description": "A red leather holdall with a long strap is carried in one hand."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Long Knit",
+          "description": "A dark knitted top with a deep V neck hangs down over the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Waffle Knit",
+          "description": "A navy jumper in a chunky waffle knit has a deep V neck."
+        },
+        {
+          "x": 69,
+          "y": 63,
+          "label": "Red Trunk",
+          "description": "A small hard trunk is covered in the monogram printed in red."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Rust Trousers",
+          "description": "Loose rust-coloured trousers fall in soft folds over white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 32,
+          "label": "Black Waist Bag",
+          "description": "A black waist bag with the Supreme logo is worn across the chest."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Cream Knit",
+          "description": "A cream cable-knit jumper shows under the open coat."
+        },
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Long Coat",
+          "description": "A long navy coat in a speckled wool falls below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 44,
+          "label": "Scaled Leather",
+          "description": "A glossy brown jacket is made of leather with a scaled surface."
+        },
+        {
+          "x": 57,
+          "y": 19,
+          "label": "Shearling Collar",
+          "description": "A wide cream shearling collar is folded down over the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Neck Pouch",
+          "description": "A small card holder hangs from a thin cord around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 48,
+          "label": "Long Tan Coat",
+          "description": "A long tan coat hangs open from the shoulders to the shins."
+        },
+        {
+          "x": 63,
+          "y": 59,
+          "label": "Red Pouch",
+          "description": "A red pouch printed with the Supreme name is held at the hip."
+        },
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Cream Knit",
+          "description": "A cream knitted top shows under the open coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Baseball Shirt",
+          "description": "A denim baseball shirt is woven with the monogram and the Supreme name."
+        },
+        {
+          "x": 64,
+          "y": 28,
+          "label": "Red Strap",
+          "description": "A wide red strap runs over the shoulder to a bag at the back."
+        },
+        {
+          "x": 31,
+          "y": 45,
+          "label": "White Sleeves",
+          "description": "Long white shirt sleeves show below the short sleeves of the denim shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Monogram Denim",
+          "description": "A denim jacket is woven all over with the monogram and the Supreme name."
+        },
+        {
+          "x": 57,
+          "y": 42,
+          "label": "Red Bag",
+          "description": "A small red shoulder bag with the Supreme logo hangs at the waist."
+        },
+        {
+          "x": 72,
+          "y": 62,
+          "label": "Red Bandana",
+          "description": "A red patterned bandana hangs from the waist of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Cable Knit",
+          "description": "A long grey cable-knit cardigan is tied at the waist."
+        },
+        {
+          "x": 77,
+          "y": 78,
+          "label": "Logo Bag",
+          "description": "A navy holdall carries a large white logo of the house."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Orange Cap",
+          "description": "A rust-orange cap sits low on the forehead."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Printed Silk Shirt",
+          "description": "A pale silk shirt is printed with large lines and shapes like a poster."
+        },
+        {
+          "x": 59,
+          "y": 50,
+          "label": "Wallet Chain",
+          "description": "A silver chain hangs in a loop from the waist of the trousers."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Black Trousers",
+          "description": "Loose black trousers fall straight to white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Patchwork Pyjamas",
+          "description": "A pyjama-style shirt is pieced together from checks and printed patches."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Checked Trousers",
+          "description": "Matching checked trousers make the look into a full pyjama suit."
+        },
+        {
+          "x": 70,
+          "y": 60,
+          "label": "Small Case",
+          "description": "A small brown and red case is carried by its handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 55,
+          "label": "Shaggy Coat",
+          "description": "A long brown coat with a deep, shaggy pile falls below the knee."
+        },
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Knit Cardigan",
+          "description": "A grey knitted cardigan zips up under the open coat."
+        },
+        {
+          "x": 48,
+          "y": 74,
+          "label": "Black Trousers",
+          "description": "Wide black trousers show under the hem of the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Orange Waist Bag",
+          "description": "An orange leather waist bag is strapped high across the chest."
+        },
+        {
+          "x": 32,
+          "y": 55,
+          "label": "Long Brown Coat",
+          "description": "A long brown coat hangs open almost to the ankle."
+        },
+        {
+          "x": 55,
+          "y": 78,
+          "label": "Grey Trousers",
+          "description": "Wide grey trousers gather in folds over white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Camouflage Jacket",
+          "description": "A short jacket is printed with dark green and brown camouflage."
+        },
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Small Waist Bag",
+          "description": "A small camouflage waist bag with brown trim is worn across the chest."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Brown Trousers",
+          "description": "Loose brown trousers with a soft sheen fall to white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Monogram Scarf",
+          "description": "A long brown scarf is covered in the house monogram."
+        },
+        {
+          "x": 22,
+          "y": 62,
+          "label": "Long Trench",
+          "description": "A long beige trench coat hangs open almost to the ankle."
+        },
+        {
+          "x": 48,
+          "y": 10,
+          "label": "Round Sunglasses",
+          "description": "Small round dark sunglasses sit low on the nose."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Printed Jacket",
+          "description": "A blue shirt jacket is printed with a scene of buildings across the chest."
+        },
+        {
+          "x": 55,
+          "y": 51,
+          "label": "Leather Belt",
+          "description": "A tan leather belt with a long loose end is tied at the waist."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Velvet Trousers",
+          "description": "Loose trousers in dark velvet catch the light in soft folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-17.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 40,
+          "label": "Bleached Coat",
+          "description": "A long black coat is marked with bleached white streaks and patches."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Long Knit",
+          "description": "A pale grey knitted top with a deep V neck hangs down over the hips."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Neck Chain",
+          "description": "A thin silver chain with a small pendant is worn at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-18.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Monogram Waist Bag",
+          "description": "A brown waist bag in the monogram canvas is worn across the chest."
+        },
+        {
+          "x": 56,
+          "y": 48,
+          "label": "Leather Belt",
+          "description": "A brown leather belt with a long tail is tied at the waist."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Black Trousers",
+          "description": "Wide black trousers fall in deep folds over white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-19.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Leather Jacket",
+          "description": "A dark brown leather jacket has zipped pockets across the chest."
+        },
+        {
+          "x": 82,
+          "y": 70,
+          "label": "Monogram Case",
+          "description": "A hard case covered in the monogram canvas is carried by its handle."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "White Shirt Hem",
+          "description": "The hem of a long white shirt hangs below the leather jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw17/vuitton-aw17-20.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 55,
+          "label": "Leather Trench",
+          "description": "A long dark brown leather trench coat falls below the knee."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Tied Belt",
+          "description": "A matching leather belt is pulled tight and tied at the waist."
+        },
+        {
+          "x": 57,
+          "y": 85,
+          "label": "Black Trousers",
+          "description": "Black trousers show below the hem of the trench coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Trickle-Down and Bubble-Up Dynamics | Symbolic Exchange",
+    "gender": "Menswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale)",
+    "anatomy": "Suspended Drape | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Kim Jones showed his autumn/winter 2017 men's collection for Louis Vuitton in Paris on 19 January 2017. He called it \"Friends and Heroes\" and based it on New York from the 1970s to the early 1990s, a time when, as he put it, uptown and downtown mixed. He named artists of that period, Jean-Michel Basquiat among them.\n\nThe show also launched a collaboration with Supreme, the skate brand that began as a shop in downtown New York in 1994. The history is what made it news. In 2000 Supreme sold skate decks printed with a version of the Louis Vuitton monogram, and Louis Vuitton sent it a cease-and-desist letter. Jones had known Supreme since his early jobs in the street clothing trade.\n\nThe opening look had a red Supreme waist bag strapped across a navy jacket. Red holdalls and trunks followed, along with denim woven with both brands' logos and a denim baseball shirt. Around these the clothes were loose: long coats in camel, wool and leather, roomy knits, printed silk shirts cut like pyjamas, and wide trousers worn with white trainers.",
+    "strategy": "Jones did not hand the whole collection to the collaboration. On the runway the Supreme name appears mostly on bags, trunks and a few denim pieces, while the clothes underneath come from the house's own luxury workrooms, in cashmere, exotic skins and leather. That split lets the red logo announce the news while the clothes show what a luxury house can make that a skate shop cannot.\n\nThe shape of the clothes carries the New York idea. Coats are long and soft, knits hang low over the hips and trousers are wide and loose at the ankle. It is a clear move away from slim, tight tailoring, and it fits Jones's picture of a city where rich and poor, artists and bankers, wore the same places and borrowed from each other.\n\nThe denim plays with copying. Cloth covered in both logos looks like a market bootleg made official, and it recalls the logo clothes made without permission in Harlem in the 1980s. By putting that look on its own runway, the house turns a kind of copy it once fought into part of its own story.",
+    "critique": "The collaboration was the smartest part of the show, because it turned an old legal fight into a story of making peace that anyone could follow. A house that once told a skate brand to stop using its pattern now sold that pattern with the skate brand's name printed on it. Doing it on a Paris runway said that street clothing had become part of the luxury trade rather than a cheap copy of it.\n\nThe same move made the clothes hard to see. The red logo bags pull the eye in almost every photograph, and the loose coats and knits around them are quieter. This matters because the looser shape was the newer idea in the clothes, and the logos took the attention away from it.\n\nThe show also raises a fair question about who gains. Much of Supreme's appeal came from being small, local and hard to buy. Selling it through a global luxury house at luxury prices risked turning that appeal into a product, because something sold everywhere can no longer feel like a find."
+  },
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton"
+  },
+  "vibes": [
+    "red logo bags",
+    "logo denim",
+    "long soft coats",
+    "wide trousers",
+    "silk pyjama shirts"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Louis Vuitton Fall 2017 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2017-01-19",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Louis Vuitton Fall 2017 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2017-01-19",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give no model names, so no model is named. The designer's bow is not used."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "Why LV x Supreme is a watershed moment for fashion",
+      "publication": "Dazed",
+      "date": "2017-01-20",
+      "url": "https://www.dazeddigital.com/fashion/article/34407/1/why-lv-x-supreme-is-a-watershed-moment-for-fashion",
+      "type": "article",
+      "note": "Written the day after the show, with comments from the designer backstage."
+    },
+    {
+      "author": "Olivia Singer",
+      "title": "Louis Vuitton's New York State of Mind",
+      "publication": "AnOther",
+      "date": "2017-01-23",
+      "url": "https://www.anothermag.com/fashion-beauty/9471/louis-vuittons-new-york-state-of-mind",
+      "type": "interview",
+      "note": "Interview with the designer and his creative consultant a few days after the show."
+    },
+    {
+      "title": "Louis Vuitton's 2017 Fall/Winter Collection Includes Collaboration With Supreme",
+      "publication": "Hypebeast",
+      "date": "2017-01-19",
+      "url": "https://hypebeast.com/2017/1/louis-vuitton-2017-fall-winter-collection-supreme",
+      "type": "article",
+      "note": "Written the day of the show, quoting the house."
+    },
+    {
+      "author": "Thomas Adamson",
+      "title": "Travel meets star power at Louis Vuitton's Paris mens' show",
+      "publication": "The Jakarta Post (Associated Press)",
+      "date": "2017-01-20",
+      "url": "https://www.thejakartapost.com/life/2017/01/20/travel-meets-star-power-at-louis-vuittons-paris-mens-show-.html",
+      "type": "review",
+      "note": "Agency report written the day after the show."
+    },
+    {
+      "author": "Lou Stoppard",
+      "title": "Show Report: Louis Vuitton A/W 17 Menswear",
+      "publication": "SHOWstudio",
+      "date": "2017-01-19",
+      "url": "https://showstudio.com/collections/autumn-winter-2017/louis_vuitton_paris_menswear_a_w_17/lou_stoppard_reports_on_the_louis_vuitton_show",
+      "type": "review",
+      "note": "Written the day of the show. Gives the show its title."
+    },
+    {
+      "author": "Alec Banks",
+      "title": "The True Story of When Louis Vuitton Sued Supreme",
+      "publication": "Highsnobiety",
+      "date": "2017-02-09",
+      "url": "https://www.highsnobiety.com/p/louis-vuitton-supreme-lawsuit",
+      "type": "article",
+      "note": "Despite its headline, it describes a cease-and-desist letter in 2000, not a court case."
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "erdem-aw17",
+  "title": "Erdem AW 2017",
+  "subtitle": "",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Erdem's autumn/winter 2017 show in London brought together the two sides of the designer's family, Turkish and English. Ottoman references, folk details and rich velvets mixed with English florals, lace and long high-necked dresses, ending in dark sequinned gowns.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Keyhole Neckline",
+          "description": "A teardrop-shaped opening is cut into the chest and edged in black."
+        },
+        {
+          "x": 67,
+          "y": 42,
+          "label": "Velvet Cuffs",
+          "description": "Wide cuffs of mustard velvet finish the long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Laced Boots",
+          "description": "Open boots are laced with ribbon up the front of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Keyhole Neckline",
+          "description": "A teardrop opening edged in black is cut into the high neck."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Wide Belt",
+          "description": "A wide belt cinches the grey printed dress at the waist."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Floral Print",
+          "description": "Large flowers and leaves are printed across the grey skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Keyhole Neckline",
+          "description": "A teardrop opening edged in black is cut into the jacket front."
+        },
+        {
+          "x": 40,
+          "y": 52,
+          "label": "Frilled Hem",
+          "description": "A black frill runs around the hem of the long jacket."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Printed Trousers",
+          "description": "Dark trousers printed with flowers match the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Velvet Collar",
+          "description": "A high collar of mustard velvet stands up around the neck."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Patchwork Panels",
+          "description": "Panels of different checks and stripes are pieced together down the dress."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Floral Hem",
+          "description": "A band of flowered fabric runs around the bottom of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Black Bow",
+          "description": "A black ribbon is tied in a bow at the high neck."
+        },
+        {
+          "x": 33,
+          "y": 49,
+          "label": "Lace Cuffs",
+          "description": "Long cuffs of pale lace finish the purple sleeves."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Red Trim",
+          "description": "A band of red velvet trim runs around the long skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Patchwork Coat",
+          "description": "A long coat is pieced together from fur, velvet and printed fabric."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Blue Velvet",
+          "description": "A dress of shiny blue velvet shows under the open coat."
+        },
+        {
+          "x": 47,
+          "y": 88,
+          "label": "Laced Boots",
+          "description": "Open boots are laced with black ribbon up the front of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Ruffled Collar",
+          "description": "A small ruffle stands up around the high neck."
+        },
+        {
+          "x": 57,
+          "y": 23,
+          "label": "Braided Swirls",
+          "description": "Black braid is stitched in swirls across the chest."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Striped Skirt",
+          "description": "Red and blue stripes run down the long, full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "High Collar",
+          "description": "A high collar closes the white dress at the neck."
+        },
+        {
+          "x": 63,
+          "y": 19,
+          "label": "Ruffled Shoulder",
+          "description": "A ruffle stands up along the top of each shoulder."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Long White Skirt",
+          "description": "The white brocade skirt falls full to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Wide Belt",
+          "description": "A wide black belt cinches the patchwork dress at the waist."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Mixed Prints",
+          "description": "Many different prints are pieced together down the long dress."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "Ankle Boots",
+          "description": "Black ankle boots show beneath the hem of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 22,
+          "label": "Puff Sleeves",
+          "description": "Short puffed sleeves stand out at the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Floral Velvet",
+          "description": "Yellow and dark flowers cover the velvet dress."
+        },
+        {
+          "x": 47,
+          "y": 85,
+          "label": "Laced Boots",
+          "description": "Open boots are laced with black ribbon up the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Draped Neck",
+          "description": "Fabric is gathered and draped at the high neck."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Patchwork Velvet",
+          "description": "Many printed velvets are pieced together in the sleeveless dress."
+        },
+        {
+          "x": 65,
+          "y": 85,
+          "label": "Uneven Hem",
+          "description": "The hem dips lower on one side than the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Draped Neck",
+          "description": "Fabric crosses and drapes over the chest of the dress."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Gold Velvet",
+          "description": "Mustard velvet with a faint flower pattern forms the long dress."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "label": "Floor Length",
+          "description": "The sleeveless dress falls all the way to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Wide Lapels",
+          "description": "Big lapels fold back across the chest of the gold coat."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Gold Brocade",
+          "description": "Shiny gold brocade woven with flowers forms the long coat."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "White Frill",
+          "description": "A white frilled skirt shows below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Embroidered Flowers",
+          "description": "Large flowers are embroidered in white on the camel coat."
+        },
+        {
+          "x": 62,
+          "y": 22,
+          "label": "Wide Collar",
+          "description": "A wide collar edged with braid folds over the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 83,
+          "label": "White Trousers",
+          "description": "Loose white trousers show beneath the long camel coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Lilac Lace",
+          "description": "Pale lilac lace forms the whole of the long-sleeved dress."
+        },
+        {
+          "x": 66,
+          "y": 86,
+          "label": "Uneven Hem",
+          "description": "The lace hem falls in points of different lengths."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Laced Shoes",
+          "description": "Black shoes are laced with ribbon around the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Lace Top",
+          "description": "A pale lace top has a high neck and long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Velvet Skirt",
+          "description": "A full pink velvet skirt is patterned with flowers."
+        },
+        {
+          "x": 48,
+          "y": 95,
+          "label": "Platform Shoes",
+          "description": "Tall platform shoes show beneath the hem of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Strapless Bodice",
+          "description": "The pink dress is cut straight across the chest with no straps."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Floral Velvet",
+          "description": "Pink velvet with a flower pattern forms the dress."
+        },
+        {
+          "x": 65,
+          "y": 78,
+          "label": "Plum Panel",
+          "description": "A panel of plain plum velvet is set into the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "High Collar",
+          "description": "A high collar closes the navy dress at the neck."
+        },
+        {
+          "x": 72,
+          "y": 46,
+          "label": "Flared Sleeve",
+          "description": "The long sleeve widens out towards the wrist."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Floral Velvet",
+          "description": "Pale flowers are patterned across the navy velvet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Sequinned Bodice",
+          "description": "Dark purple sequins cover the top of the dress."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Striped Bands",
+          "description": "Bands of pink, white and gold run across the dress."
+        },
+        {
+          "x": 28,
+          "y": 48,
+          "label": "Flared Sleeves",
+          "description": "Wide, thin sleeves flare out from the elbow to the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-20.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 19,
+          "label": "Floral Appliqué",
+          "description": "Silver flowers are sewn onto the shoulder of the dark dress."
+        },
+        {
+          "x": 66,
+          "y": 33,
+          "label": "Puff Sleeves",
+          "description": "Puffed sleeves gather in just above the elbow."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Sequinned Skirt",
+          "description": "The long skirt is covered in dark purple sequins."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Erdem",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "Globalisation and Diaspora | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Plant-Based Cellulose",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Linear Elongation | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Erdem Moralioglu showed his autumn/winter 2017 collection in London in February 2017. The designer was raised in Canada by an English mother and a Turkish father, and this collection set out to bring those two family lines together.\n\nThe Turkish side came from the Ottoman past. Old Ottoman paintings and photographs fed into the clothes, which took folk details and rich Eastern fabrics from them. There were dresses in heavy velvet, and long fur coats pieced together in patchwork or covered in flowers.\n\nThe English side was the more familiar Erdem look: flowered prints, lace and long, high-necked dresses. Some pieces put both sides into a single garment. The colours ran from pale pastels to golden yellows and browns, and the shoes ranged from tall platforms to laced boots and flat slippers. The show ended with long sequinned dresses in deep blue and purple.",
+    "strategy": "Erdem's collections usually look back to an imagined past, and this one did too. What changed was which past. Next to the English florals and lace he is known for, he turned to Ottoman art and folk dress, the side of his family he had the fewest pictures of.\n\nInstead of keeping the two worlds apart, the clothes let them run into each other. A single dress could put English-style flowers and lace beside Eastern velvets and folk trims. The mixing is the message: two cultures that many people now set against each other look natural together on one body.\n\nThe timing gave this weight. The show came during loud arguments about migration in Britain, the United States and the rest of Europe. Erdem is not a designer who makes slogans, so he made the point through beauty and craft rather than words.",
+    "critique": "The collection made a political point without shouting, because the argument was built into the clothes. A show that makes two cultures look beautiful together says more about belonging than a slogan T-shirt would, and it suited a designer whose work has always been gentle.\n\nThat gentleness is also its limit. These are expensive, romantic, escapist clothes, and a velvet gown cannot do much for people forced from their homes, so the politics stay a mood rather than an act.\n\nThe Eastern side was drawn from old paintings and photographs, and it took mostly their rich fabrics, embroidery and grand dress, because that is what such pictures show. Ordinary life in the region his family came from is missing, so the Turkish half can read as a costume of luxury more than a lived heritage. The closing sequinned dresses were the least clearly tied to either side, so the show ended a step outside its own story."
+  },
+  "photo_credit": "Luca Tombolini / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem"
+  },
+  "vibes": [
+    "Ottoman velvet",
+    "English florals",
+    "patchwork fur",
+    "lace",
+    "sequinned finale"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Erdem Fall 2017 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2017-02-20",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer."
+    },
+    {
+      "title": "Erdem Fall 2017 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2017-02-20",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem/slideshow/collection",
+      "type": "archive",
+      "note": "Models are named in the file names, but no model is named in the text. Looks with sheer layers over the body, and the designer's bow, are not used."
+    },
+    {
+      "author": "Lou Stoppard",
+      "title": "Show Report: Erdem A/W 17 Womenswear",
+      "publication": "SHOWstudio",
+      "date": "2017-02-20",
+      "url": "https://showstudio.com/collections/autumn-winter-2017/erdem_london_womenswear_a_w_17/lou_stoppard_reports_on_the_erdem_show",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "author": "Sara Hesikova",
+      "title": "LFW AW17: Erdem",
+      "publication": "The Glass Magazine",
+      "date": "2017-02-21",
+      "url": "https://theglassmagazine.com/lfw-aw17-erdem/",
+      "type": "review",
+      "note": "Written the day after the show."
+    },
+    {
+      "author": "Laura Hawkins",
+      "title": "Erdem A/W 2017",
+      "publication": "Wallpaper*",
+      "date": "2022-07-14",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/womenswear-aw-2017/london/erdem-aw-2017",
+      "type": "review",
+      "note": "Show report on the 2017 collection. The date shown is a later update to the page."
+    }
+  ]
+}

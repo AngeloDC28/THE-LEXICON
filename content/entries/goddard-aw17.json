@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "goddard-aw17",
+  "title": "Molly Goddard AW 2017",
+  "subtitle": "",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Molly Goddard's autumn/winter 2017 show in London turned the runway into a dinner party, with models sitting down to eat and drink after they walked. Her big tulle dresses came back alongside new trousers, sweatshirts and printed floral dresses.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Ruffled Bodice",
+          "description": "Rows of small ruffles run across the chest of the white dress."
+        },
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Ruffled Sleeves",
+          "description": "Long sleeves are gathered into ruffles from shoulder to wrist."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Long White Skirt",
+          "description": "The plain white skirt falls loose and full to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Ruffled Yoke",
+          "description": "Small gathers and ruffles run across the top of the white dress."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Tulle Petticoat",
+          "description": "A white tulle petticoat shows below the hem of the short dress."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Sequin Stockings",
+          "description": "Silver sequinned stockings reach up above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pleated Top",
+          "description": "A pale blue top is pleated finely from the chest to the hem."
+        },
+        {
+          "x": 29,
+          "y": 38,
+          "label": "Balloon Sleeves",
+          "description": "Full sleeves puff out wide and gather tightly at the wrist."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Ruched Trousers",
+          "description": "Red trousers are gathered all the way down each leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Smocked Bodice",
+          "description": "Fine smocking gathers the grey dress across the chest."
+        },
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Puff Sleeves",
+          "description": "Big puffed sleeves are gathered tight below the elbow."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Red Socks",
+          "description": "Bright red socks show under the hem of the long grey dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Satin Jacket",
+          "description": "A short pink satin jacket fastens with a few round buttons."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Red Tutu",
+          "description": "A short red tulle tutu stands out stiffly from the hips."
+        },
+        {
+          "x": 48,
+          "y": 94,
+          "label": "Gold Flats",
+          "description": "Gold ballet flats are worn with sheer black tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Metallic Tiers",
+          "description": "A shiny green dress falls in gathered tiers to the knee."
+        },
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Red Sash",
+          "description": "A red sash crosses the body from the shoulder to the hip."
+        },
+        {
+          "x": 47,
+          "y": 93,
+          "label": "Gold Flats",
+          "description": "Gold ballet flats are worn with plain black leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Striped Jumper",
+          "description": "A red jumper has broad pink stripes all over it."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Ruched Trousers",
+          "description": "Bright blue trousers are gathered all the way down each leg."
+        },
+        {
+          "x": 50,
+          "y": 93,
+          "label": "Red Flats",
+          "description": "Red ballet flats with thin straps finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 28,
+          "label": "Striped Cardigan",
+          "description": "A yellow and black striped cardigan is buttoned up to the neck."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Silver Tiers",
+          "description": "A long silver skirt falls in shiny gathered tiers."
+        },
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Red Strap",
+          "description": "A long red strap crosses the body from the shoulder to the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Tiered Tulle",
+          "description": "The electric blue dress is built from tier after tier of tulle."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Ruffled Neck",
+          "description": "A ruffle of tulle stands up around the neck and shoulders."
+        },
+        {
+          "x": 22,
+          "y": 82,
+          "label": "Full Hem",
+          "description": "The bottom tier of tulle spreads out wide around the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Printed Sweatshirt",
+          "description": "A white sweatshirt is printed with a grid of flower pictures."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Black Tulle",
+          "description": "A wide black tulle skirt stands out in deep layers."
+        },
+        {
+          "x": 28,
+          "y": 33,
+          "label": "Tulle Overlay",
+          "description": "A thin black tulle layer is worn over the sweatshirt and its sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Flower Print",
+          "description": "A white sweatshirt is printed with a large picture of flowers."
+        },
+        {
+          "x": 70,
+          "y": 50,
+          "label": "Red Strap",
+          "description": "A shiny red strap crosses the body to a bag at the hip."
+        },
+        {
+          "x": 40,
+          "y": 68,
+          "label": "Black Tulle",
+          "description": "A long black tulle skirt falls in soft layers over leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Floral Print",
+          "description": "A yellow print of red and orange flowers covers the close-fitting top."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Ruched Skirt",
+          "description": "The matching skirt is gathered into soft folds down the front."
+        },
+        {
+          "x": 50,
+          "y": 93,
+          "label": "Gold Flats",
+          "description": "Gold ballet flats are worn with plain black leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 38,
+          "label": "Puff Sleeves",
+          "description": "Big puffed sleeves are gathered into a frill at the wrist."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Ruffled Hem",
+          "description": "A ruffle finishes the hem of the short floral dress."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Red Flats",
+          "description": "Red ballet flats with straps are worn with black tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Red Top",
+          "description": "A plain red top has long, close-fitting sleeves."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Grey Trousers",
+          "description": "Wide grey trousers are gathered and crumpled down to the floor."
+        },
+        {
+          "x": 28,
+          "y": 62,
+          "label": "Small Bag",
+          "description": "A small grey bag is carried low in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Satin Dress",
+          "description": "A long coral satin dress is cut straight and simple."
+        },
+        {
+          "x": 32,
+          "y": 44,
+          "label": "Tulle Cuffs",
+          "description": "Bands of orange tulle are wrapped around the forearms."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Blue Underlayer",
+          "description": "A blue tulle layer shows below the hem of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Embroidered Jacket",
+          "description": "A short pink jacket is embroidered all over with small flowers."
+        },
+        {
+          "x": 62,
+          "y": 63,
+          "label": "Satin Cargo Trousers",
+          "description": "Wide pink satin trousers have large pockets on the legs."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Wide Legs",
+          "description": "The trouser legs are so wide they almost cover the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Floral Print",
+          "description": "Blue flowers are printed all over the red dress."
+        },
+        {
+          "x": 52,
+          "y": 83,
+          "label": "Tulle Hem",
+          "description": "A ruffle of blue tulle finishes the hem of the dress."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Fitted Shape",
+          "description": "The long dress follows the body closely from shoulder to calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Striped Cardigan",
+          "description": "A yellow and black striped cardigan is worn short and boxy."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Blue Tutu",
+          "description": "A blue tulle tutu stands out in layers below the cardigan."
+        },
+        {
+          "x": 50,
+          "y": 94,
+          "label": "Red Flats",
+          "description": "Red ballet flats are worn with sheer black tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Square Neckline",
+          "description": "The red dress has a wide, square neckline."
+        },
+        {
+          "x": 32,
+          "y": 32,
+          "label": "Puff Sleeves",
+          "description": "Short puffed sleeves are gathered with a band above the elbow."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Gathered Waist",
+          "description": "A gathered seam at the waist lets the skirt fall full below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/goddard-aw17/goddard-aw17-20.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 25,
+          "label": "Ruffled Shoulders",
+          "description": "Huge ruffles stand out wide from the shoulders like wings."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Red Ribbons",
+          "description": "Thin red ribbons run across the gathered chest of the dress."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Long Pink Skirt",
+          "description": "The pale pink skirt falls full and plain to the calf."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Molly Goddard",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "The Subverted Gaze | Affect Theory",
+    "gender": "Womenswear",
+    "materials": "Petroleum-Based Polymers | Reflective & Refractive Media",
+    "geography": "London (BFC) | British Eccentricity",
+    "anatomy": "Monolithic Massing | Pleat and Fold Architecture",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "Molly Goddard showed her autumn/winter 2017 collection in London on 18 February 2017, at Tate Modern. The room was set for a dinner party, with long tables of food and wine at its centre. After walking, the models sat down at the tables to eat, drink and talk, so by the end of the show the tables were full of models in the clothes.\n\nGoddard was known for tulle dresses that stand away from the body, for smocking and for ruffles, and all of these returned. The biggest piece was a huge electric blue dress built from tier after tier of tulle. Models wore ballet flats throughout, some with silver sequinned stockings.\n\nThe collection also added more clothes for the day. There were ruched trousers worn under short dresses, pink satin cargo trousers, striped jumpers, sweatshirts printed with flowers and worn under black tulle, and close-fitting printed floral dresses with ruffled hems.",
+    "strategy": "Goddard's clothes often look like children's clothes made in adult sizes: smocked yokes, puffed sleeves, tutus, ballet flats and bright, simple colours. She takes that look as far as it will go in both directions, from a short tutu to a dress so big it hides the whole body. The giant blue dress is the idea at its most extreme.\n\nThe dinner party gave the clothes a setting. Instead of disappearing backstage, the models sat down and stayed in the room, so the audience saw the dresses worn for something ordinary: eating, drinking and talking. That makes the point that these are party clothes meant to be lived in, not costumes for a single walk.\n\nThe new trousers, jumpers and sweatshirts work the same way. Worn under tulle or beside a tutu, they carry the sweetness of the dresses into everyday clothes and show how the look could be worn by day.",
+    "critique": "The dinner party was a generous idea, because it let the models be people rather than hangers. Seeing them sit, laugh and drink in the clothes showed how the dresses move and sit on a body far better than a walk past the cameras could.\n\nThe day clothes were less sure. Next to the tulle dresses the trousers and jumpers looked charming, but some are plain and less flattering on their own, because the setting and the dresses around them were doing much of the work. They read as a step towards clothes that sell more easily, with less of the designer's own voice.\n\nThe show's picture of fun also had limits. The scene was a dressed-up dinner with wine in a major museum, and the clothes were expensive, so the joy on show was one most people could only watch. The message that dressing up is for every woman sat uneasily with who could actually afford to join in."
+  },
+  "photo_credit": "Marcus Tondo / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard"
+  },
+  "vibes": [
+    "tulle tiers",
+    "smocking",
+    "ballet flats",
+    "dinner party",
+    "satin cargo trousers"
+  ],
+  "sources": [
+    {
+      "author": "Chioma Nnadi",
+      "title": "Molly Goddard Fall 2017 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2017-02-18",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Molly Goddard Fall 2017 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2017-02-18",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give no model names, so no model is named. Looks with sheer skirts or trousers that show the legs, and the designer's bow, are not used."
+    },
+    {
+      "author": "Lou Stoppard",
+      "title": "Show Report: Molly Goddard A/W 17 Womenswear",
+      "publication": "SHOWstudio",
+      "date": "2017-02-19",
+      "url": "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
+      "type": "review",
+      "note": "Written the day after the show, quoting the show notes."
+    },
+    {
+      "author": "Susanne Madsen",
+      "title": "Molly Goddard's girls crash their parents' dinner party",
+      "publication": "Dazed",
+      "date": "2017-02-20",
+      "url": "https://www.dazeddigital.com/fashion/article/34787/1/molly-goddards-girls-crash-their-parents-dinner-party-aw17",
+      "type": "review",
+      "note": "Written two days after the show, with comments from the designer backstage."
+    },
+    {
+      "author": "Poorna Bell",
+      "title": "London Fashion Week 2017: Molly Goddard's Show Was The Goddamn Stuff Of Dreams",
+      "publication": "HuffPost UK",
+      "date": "2017-02-18",
+      "url": "https://huffingtonpost.co.uk/entry/london-fashion-week-2017-molly-goddards-show-was-the-goddamn-stuff-of-dreams_uk_58a85ee8e4b045cd34c219a5",
+      "type": "article",
+      "note": "Written the day of the show."
+    }
+  ]
+}

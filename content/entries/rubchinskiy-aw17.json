@@ -1,0 +1,554 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rubchinskiy-aw17",
+  "title": "Gosha Rubchinskiy AW 2017",
+  "subtitle": "",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Gosha Rubchinskiy, who usually showed in Paris, took his autumn/winter 2017 collection to Kaliningrad, Russia, in January 2017. Boys cast from across Russia walked in suits, track tops and football shirts from his new Adidas line while recordings of their own voices played.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 25,
+          "label": "Blue Shirt",
+          "description": "A loose pale blue shirt has full sleeves gathered at the cuff."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Knitted Tie",
+          "description": "A narrow dark knitted tie is held in place by a silver tie bar."
+        },
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Red Belt",
+          "description": "A thin red belt holds up the plain dark trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 23,
+          "label": "Checked Scarf",
+          "description": "A blue and white checked scarf is knotted loosely around the neck."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Double-Breasted Jacket",
+          "description": "A dark double-breasted jacket hangs straight and loose from the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Wide Trousers",
+          "description": "Wide dark trousers fall straight to black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 45,
+          "label": "White Parka",
+          "description": "A long white parka hangs open over the suit."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pinstripe Suit",
+          "description": "A grey pinstriped double-breasted suit is worn with a blue shirt."
+        },
+        {
+          "x": 35,
+          "y": 24,
+          "label": "Adidas Logo",
+          "description": "A small black Adidas logo is printed on the chest of the parka."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Olive Shirt",
+          "description": "An olive shirt with chest pockets and shoulder tabs looks like a uniform."
+        },
+        {
+          "x": 55,
+          "y": 41,
+          "label": "Blue Belt",
+          "description": "A pale blue belt pulls the olive shirt and trousers in at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Olive Trousers",
+          "description": "Matching olive trousers make the look into a plain uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Knotted Hoodie",
+          "description": "A pale grey hooded top is knotted around the shoulders like a scarf."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Checked Suit",
+          "description": "A small black and white checked suit shows under the open coat."
+        },
+        {
+          "x": 46,
+          "y": 86,
+          "label": "Red Trainers",
+          "description": "Bright red trainers finish the look below the checked trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Russian Lettering",
+          "description": "The Russian word for football is printed across the chest of the shirt."
+        },
+        {
+          "x": 38,
+          "y": 52,
+          "label": "Tied Sweatshirt",
+          "description": "A grey sweatshirt is tied around the waist by its sleeves."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Grey Joggers",
+          "description": "Grey jogging trousers have darker panels across the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 36,
+          "label": "Striped Sleeves",
+          "description": "Red stripes run down the sleeves of the black track top."
+        },
+        {
+          "x": 34,
+          "y": 52,
+          "label": "Knitted Gloves",
+          "description": "Blue knitted gloves in a mottled yarn are worn with the track top."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "White Joggers",
+          "description": "White jogging trousers carry a line of printed lettering down one leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "Green Fleece",
+          "description": "A green fleece top with a short zip at the neck is worn loose."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "Grey Bands",
+          "description": "Grey bands cross the legs of the matching green trousers."
+        },
+        {
+          "x": 52,
+          "y": 92,
+          "label": "Red Trainers",
+          "description": "Red trainers with pale soles finish the green tracksuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Earflap Hat",
+          "description": "A dark hat with earflaps tied up at the sides sits on the head."
+        },
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Checked Jacket",
+          "description": "A dark checked jacket is worn open over a patterned jumper."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Patterned Knit",
+          "description": "A blue jumper is knitted with a pattern of curving lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Tartan Jacket",
+          "description": "A green and red tartan jacket hangs loose over a checked shirt."
+        },
+        {
+          "x": 66,
+          "y": 65,
+          "label": "Lettered Trousers",
+          "description": "Dark red track trousers carry a line of old-style lettering down one leg."
+        },
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Grey Tie",
+          "description": "A plain grey tie is held by a silver tie bar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Orange Beret",
+          "description": "A bright orange beret is pulled down over the forehead."
+        },
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Navy Coat",
+          "description": "A navy coat with a dark corduroy collar hangs open."
+        },
+        {
+          "x": 60,
+          "y": 70,
+          "label": "Lettered Joggers",
+          "description": "Grey jogging trousers carry a line of lettering down one leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 20,
+          "label": "White Collar",
+          "description": "A wide white fleece collar sits around the neck of the black jacket."
+        },
+        {
+          "x": 32,
+          "y": 38,
+          "label": "Black Jacket",
+          "description": "A short black jacket is gathered in at the waist."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Orange Joggers",
+          "description": "Bright orange jogging trousers carry printed lettering down one leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Olive Parka",
+          "description": "A loose olive parka hangs open over a striped jumper."
+        },
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Striped Knit",
+          "description": "A red jumper with fine dark stripes has a high neck."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Tan Trousers",
+          "description": "Loose tan trousers fall straight to dark trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Denim Jacket",
+          "description": "A pale denim jacket zips up the front over a white shirt."
+        },
+        {
+          "x": 68,
+          "y": 33,
+          "label": "Lettered Scarf",
+          "description": "A green scarf is printed with old-style lettering and the word Russia."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Track Trousers",
+          "description": "Black track trousers have white stripes down each leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 32,
+          "label": "Yellow Scarf",
+          "description": "A yellow scarf is printed with old-style black lettering."
+        },
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Burgundy Coat",
+          "description": "A plain dark red coat is buttoned up to the chest."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Pale Jeans",
+          "description": "Loose pale blue jeans fall in folds over dark trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Grey Coat",
+          "description": "A grey wool coat with plain buttons is cut short and square."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Red Track Trousers",
+          "description": "Red track trousers have white stripes down each leg."
+        },
+        {
+          "x": 28,
+          "y": 51,
+          "label": "Denim Cuffs",
+          "description": "Pale denim shirt cuffs are turned back over the coat sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Logo Sweatshirt",
+          "description": "A black sweatshirt carries the Adidas name and the Russian word for football."
+        },
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Checked Jacket",
+          "description": "A black and yellow checked jacket is worn open over the sweatshirt."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Dark Jeans",
+          "description": "Dark blue jeans fall straight to white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Earflap Hat",
+          "description": "A green hat with earflaps sits low on the head."
+        },
+        {
+          "x": 36,
+          "y": 25,
+          "label": "Shoulder Stripes",
+          "description": "Bold black diagonal stripes cross the shoulder of the white track top."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Striped Trousers",
+          "description": "White track trousers carry matching black diagonal stripes on one leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-19.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 40,
+          "label": "Geometric Knit",
+          "description": "A black jumper is knitted with blocks of red, yellow, white and blue."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Orange Track Trousers",
+          "description": "Bright orange track trousers are gathered at the ankle."
+        },
+        {
+          "x": 36,
+          "y": 55,
+          "label": "Grey Gloves",
+          "description": "Grey knitted gloves in a mottled yarn are worn with the jumper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rubchinskiy-aw17/rubchinskiy-aw17-20.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 55,
+          "label": "Long Red Coat",
+          "description": "A long bright red coat with an Adidas logo hangs open to the shins."
+        },
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Geometric Top",
+          "description": "A white top is printed with simple shapes in red, blue and green."
+        },
+        {
+          "x": 50,
+          "y": 5,
+          "label": "Blue Cap",
+          "description": "A round pale blue cap sits on top of the head."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gosha Rubchinskiy",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "Subcultural Resistance Theory | Hauntology (Fisher)",
+    "gender": "Menswear",
+    "materials": "Petroleum-Based Polymers | Animal Protein Fibres",
+    "geography": "Non-Capital Site | Eastern Bloc / Post-Soviet Archive",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Site-Specific Intervention"
+  },
+  "notes": {
+    "provenance": "Gosha Rubchinskiy showed his autumn/winter 2017 men's collection in Kaliningrad on 12 January 2017. He normally showed in Paris, and the season before he had been a guest at Pitti Uomo in Florence. Kaliningrad is a Russian city on the Baltic coast, cut off from the rest of the country, and it was German until the end of the Second World War. The show took place in the city's Regional Centre of Youth Culture, for a small invited audience from Russia and abroad.\n\nThe collection launched a collaboration with Adidas, the German sportswear brand, planned over several seasons up to the 2018 football World Cup in Russia. Kaliningrad was one of the host cities. Some pieces had the Russian word for football printed across the chest.\n\nThe models were all young men from around Russia, cast by the agency Lumpen. As each one walked, a recording of his own voice played, giving his name, where he came from and what he hoped for. The Moscow DJ Buttechno built the soundtrack from these recordings. Rubchinskiy called the show a portrait of Russia now.",
+    "strategy": "Rubchinskiy mixed two kinds of clothes. He had begun adding tailoring the season before, and here suits and shirts sat beside the Adidas sportswear. The show opened with a loose pale blue shirt, a narrow knitted tie and dark trousers, then came a grey pinstriped double-breasted suit under a white Adidas parka and an olive shirt and trousers cut like a uniform. Later came football shirts, fleece track tops, shiny track trousers and jumpers knitted with blocks of red, yellow and blue. Newsboy caps were made with the milliner Stephen Jones.\n\nThe mix matches the way he talked about Russia. He called Adidas a very Russian image, the man in his tracksuit, and remembered how prized the brand was when Russia's markets opened up. Pairing that tracksuit with a plain suit, a checked blazer or a cap makes the looks feel like real people dressed from what they had, rather than a uniform for one group.\n\nThe voices did the same work for the casting. Each boy was heard as well as seen, so the audience met a set of people with their own plans rather than a line of interchangeable models.",
+    "critique": "Letting the models speak was the show's best idea, because a voice makes it much harder to treat a person as a clothes hanger. Hearing each boy name his home town and his hopes gave the clothes a real wearer, and gave a foreign audience something fashion shows rarely offer: young people describing themselves.\n\nThe portrait of Russia was still a narrow one. Every model was a young man, and almost all were the same slim, pale, short-haired type that runs through Rubchinskiy's work. A show that calls itself a picture of a country while casting one body type is really a picture of the designer's taste, because it leaves out the women, older people and many peoples who also make up Russia.\n\nThe setting also carried meanings the show did not spell out. Russia was rarely out of Western news at the time, and the show presented the country to foreign visitors without taking a side. That kept it open, but young men in national football colours could also be read as a patriotic advertisement, especially as the clothes were part of a sales plan aimed at the World Cup, because nothing in the show pushed against that reading."
+  },
+  "photo_credit": "Victor Boyko / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy"
+  },
+  "vibes": [
+    "football shirts",
+    "track tops",
+    "plain suits",
+    "newsboy caps",
+    "boys from across Russia"
+  ],
+  "sources": [
+    {
+      "author": "Nick Remsen",
+      "title": "Gosha Rubchinskiy Fall 2017 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2017-01-12",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
+      "type": "review",
+      "note": "Written the day of the show in Kaliningrad, with comments from the designer."
+    },
+    {
+      "title": "Gosha Rubchinskiy Fall 2017 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2017-01-12",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give no model names, so no model is named. The final group walk is not used."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "Gosha on why he returned to Russia and his image of youth",
+      "publication": "Dazed",
+      "date": "2017-01-13",
+      "url": "https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth",
+      "type": "interview",
+      "note": "Written the day after the show, with comments from the designer."
+    },
+    {
+      "author": "Anya Ziourova",
+      "title": "Gosha Rubchinskiy is Back in the U.S.S.R. for Fall 2017, Channels Sweaty Russian Boys Playing Soccer",
+      "publication": "W",
+      "date": "2017-01-13",
+      "url": "https://www.wmagazine.com/story/gosha-rubchinskiy-kaliningrad-show-fall-2017-sweaty-russian-boys",
+      "type": "review",
+      "note": "Written the day after the show by a journalist who travelled to it, with comments from the designer."
+    },
+    {
+      "author": "Keith Estiler",
+      "title": "A Front Row Look at Gosha Rubchinskiy's 2017 Fall/Winter Runway Show",
+      "publication": "Hypebeast",
+      "date": "2017-01-12",
+      "url": "https://hypebeast.com/2017/1/gosha-rubchinskiy-fw17",
+      "type": "article",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Gosha Rubchinskiy launches collection with Adidas Football",
+      "publication": "FashionNetwork",
+      "date": "2017-01-16",
+      "url": "https://in.fashionnetwork.com/news/Gosha-Rubchinskiy-launches-collection-with-Adidas-Football,780700.html",
+      "type": "article",
+      "note": "Written a few days after the show."
+    }
+  ]
+}
