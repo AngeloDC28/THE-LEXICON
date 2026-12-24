@@ -1,0 +1,106 @@
+# The Theory section
+
+Every show gets a fourth section, **Theory** (`notes.theory`), beside
+Provenance, Critique and Strategy. It explains the show through the ideas of
+one or two culture theorists or academics. Until now theory lived only in
+the `theories` tag: 73 of the first 81 shows named no thinker in their text.
+
+## What a Theory section is
+
+- **120–300 words**, in the site's own plain voice.
+- **One or two thinkers**, chosen because their ideas genuinely explain
+  *this* show, not because they are famous. Name the work in the text with
+  its year: "Dick Hebdige's *Subculture: The Meaning of Style* (1979)".
+- **The idea in plain words**, then **tied to specific looks** ("look 14's
+  safety-pinned seams…") with the reasoning: "…, because …".
+- **Say where the idea stops fitting** when it does. A theory that explains
+  half a show is more honest than one stretched over all of it.
+- No name-dropping, no padding, no "engages with…" formula, no press names
+  (the usual house style, docs/adding-a-show.md).
+- The `theories` tag lists the frameworks the section actually uses.
+
+## Different for every house
+
+Two shows by different designers or brands must not rest on the same
+thinking. The audit fails a show whose set of theorists matches a show by
+another house. Beyond the check, the angle must differ too: if Butler fits
+two shows, each section uses a different part of her work, on what that
+particular show did. The same designer or brand may return to the same
+thinkers, and the section can say so ("as in his 1999 show…").
+
+Starting points by theme (a prompt, not a rule; many shows need someone
+else entirely):
+
+| Theme | Thinkers to consider |
+|---|---|
+| Changing the body | Butler, Grosz, Mary Douglas, Haraway, Bordo, Iris Marion Young, Merleau-Ponty |
+| Who is looking | Mulvey, John Berger, Foucault (the gaze, discipline), Goffman, hooks |
+| Street to runway | Hebdige, Stuart Hall, McRobbie, Polhemus, Thornton, Muñoz |
+| Fashion vs fashion | Barthes, Baudrillard, Debord, Simmel, Lipovetsky, Caroline Evans, Vinken |
+| Class and the market | Bourdieu, Veblen, Simmel, Marx, Sennett, Adorno |
+| Race, place, empire | Fanon, Edward Said, Stuart Hall, Gilroy, Bhabha, Glissant, Mbembe |
+| Technology and the future | Haraway, Walter Benjamin, Virilio, McLuhan, Latour, Braidotti |
+| Time, memory, history | Walter Benjamin, Caroline Evans, Elizabeth Wilson, Warburg, Jameson |
+
+## Research standard
+
+Theory needs the same care as facts:
+
+1. **Read a real source for each idea** before writing it: the book itself
+   where it is readable (Internet Archive, a publisher's preview), or a
+   scholarly account of it (Stanford Encyclopedia of Philosophy, a
+   university press page, a peer-reviewed article). Not a blog summary.
+2. **Add that source** to the show's `sources` with `type: "book"` (or
+   `"article"`), and record **at least 2 claims** in
+   `content/research/<id>.json` with `"in": "theory"`: what the thinker
+   argued, and where you checked it.
+3. **Only claim what the source supports.** If you cannot confirm what a
+   thinker argued, choose another thinker or leave them out.
+4. If no thinker genuinely fits, say so in the research file and choose the
+   closest honest framing. Never force a connection.
+
+`npm run audit` checks: the word count, a theorist from the list
+(`THEORISTS` in `.github/scripts/audit-shows.mjs`; add a name there when a
+show genuinely needs someone new), a cited work with its year, the two
+theory claims, press names, and that no two houses share the same thinkers.
+
+## Before you publish a section: the sense check
+
+Read the section back against the photos and ask:
+
+1. **Does the idea really apply?** Point to the looks it explains. If you
+   can't, the thinker is wrong for this show.
+2. **Is the thinker's idea stated correctly?** Check it against the source
+   you recorded, not memory. Would a student of that thinker recognise it?
+3. **Does it add something** the Critique and Strategy don't already say? A
+   Theory section that restates the Critique with a name attached is not
+   finished.
+4. **Is every link argued?** Each connection has its "because", grounded in
+   what the show actually did (cut, material, casting, staging, timing).
+5. **Is it different** from the other houses' sections, in thinkers and in
+   angle?
+
+If any answer is no, rewrite or choose another thinker.
+
+## Rollout (order agreed with the editor)
+
+1. **Site support (done):** the Theory tab (04) on every show, the show
+   pages, search, labels in all languages, and the audit checks. Shows
+   without the section simply don't show the tab.
+2. **Finish the current round of new shows**, then stop adding shows.
+3. **Backfill every existing show next**, before any new shows. On the day
+   the backfill starts, set `THEORY_REQUIRED_FROM` in
+   `.github/scripts/audit-shows.mjs` to that date, so anything published
+   from then on must have one. Work in batches of about 8, theme by theme,
+   so thinkers are spread deliberately: research, write, sense check,
+   `npm run audit`, `npm run verify-deploy`, push. Log each batch in
+   Progress below.
+4. **When every show has one**, make `theory` required in
+   `content/entry.schema.json`, then **resume the new-show rounds** from
+   docs/show-plan.md, each new show written with its Theory section from
+   the start.
+
+## Progress
+
+| Batch | Shows | Thinkers used |
+|---|---|---|

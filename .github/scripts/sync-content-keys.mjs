@@ -37,6 +37,7 @@ for (const f of files) {
     add(e.notes.provenance);
     add(e.notes.critique);
     add(e.notes.strategy);
+    add(e.notes.theory);
   }
   for (const img of e.images || []) {
     for (const hs of img.hotspots || []) {

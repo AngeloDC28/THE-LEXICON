@@ -38,6 +38,14 @@
  *   - every listed source is used by a claim; none is in "unread"
  *   - at least 3 sources from 2 or more publications, including a museum or
  *     archive record, or a source from the time of the show
+ * Theory (notes.theory, docs/theory-plan.md): checked whenever a show has
+ * one, and required for every show published on or after
+ * THEORY_REQUIRED_FROM (until then, shows without one are only counted):
+ *   - 120–300 words, naming at least one theorist from THEORISTS and citing
+ *     the work with its year
+ *   - at least 2 claims in the research file with "in": "theory"
+ *   - different thinking for different houses: two shows by different
+ *     brands may not rest on the same set of theorists
  * A show can change the photo limits with photo_limits in its research
  * file, with a reason: { "min": 9, "why": "the show had nine looks" }.
  * Keys: min, max, min_long_side, min_short_side, min_ratio, max_ratio.
@@ -105,6 +113,31 @@ const PRESS_TERMS = [
 ];
 // Proper names that contain a press name but are not attributions (awards, designers).
 const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund', 'Maria Grazia Chiuri'];
+
+// ── Theory ────────────────────────────────────────────────────────────────
+// Shows published on or after this date must have notes.theory. Set when the
+// backfill starts (docs/theory-plan.md); null = not yet required.
+const THEORY_REQUIRED_FROM = null;
+// Culture theorists and academics the Theory section may rest on. Ambiguous
+// surnames are listed in full. Add a name here when a show genuinely needs
+// someone new; the list is a check on spelling and variety, not a canon.
+const THEORISTS = [
+  'Adorno', 'Agamben', 'Sara Ahmed', 'Anzaldúa', 'Appadurai', 'Arendt', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
+  'Baudelaire', 'Baudrillard', 'Bauman', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Berlant', 'Bhabha',
+  'Bordo', 'Bourdieu', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Cixous', 'Craik', 'Crenshaw', 'de Beauvoir',
+  'de Certeau', 'Debord', 'Deleuze', 'Derrida', 'Mary Douglas', 'Du Bois', 'Eco', 'Edelman', 'Entwistle',
+  'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Freud', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',
+  'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Stuart Hall', 'Haraway', 'Saidiya Hartman', 'Hebdige', 'Heidegger',
+  'hooks', 'Ingold', 'Irigaray', 'Jameson', 'Karaminas', 'Kawamura', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
+  'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
+  'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Polhemus', 'Preciado', 'Puar', 'Rancière',
+  'Edward Said', 'Sedgwick', 'Sennett', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
+  'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
+  'Iris Marion Young', 'Žižek',
+];
+const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\function auditShow(e) {');
+const theoristsIn = (txt) => THEORISTS.filter((n) => new RegExp('(?<![\\p{L}-])' + escRe(n) + '(?![\\p{L}-])', 'u').test(txt || '')).sort();
+const theoryKey = new Map(entries.filter((x) => x.notes?.theory).map((x) => [x.id, theoristsIn(x.notes.theory).join(' + ')]));
 
 function auditShow(e) {
   const issues = [];
@@ -194,6 +227,19 @@ function auditShow(e) {
   const missingTags = TAGS.filter((t) => !String(e.tags?.[t] || '').trim());
   if (missingTags.length) add(`tags missing: ${missingTags.join(', ')}`);
   if ((e.vibes || []).length !== 5) add(`${(e.vibes || []).length} vibes (exactly 5)`);
+  const theory = e.notes?.theory;
+  if (!theory) {
+    if (THEORY_REQUIRED_FROM && String(e.published || '') >= THEORY_REQUIRED_FROM) add('no Theory section (notes.theory): docs/theory-plan.md');
+  } else {
+    const tw = words(theory);
+    if (tw < 120 || tw > 300) add(`theory ${tw} words (120–300)`);
+    const who = theoristsIn(theory);
+    if (!who.length) add('theory names no theorist from THEORISTS (audit-shows.mjs): add the name there if it is genuinely missing');
+    if (!/\b(1[5-9]\d\d|20[0-2]\d)\b/.test(theory)) add('theory cites no work: give the title and year of the book or essay');
+    const twin = [...theoryKey].find(([id, key]) => id !== e.id && key && key === who.join(' + ')
+      && entries.find((x) => x.id === id)?.tags?.brand !== e.tags?.brand);
+    if (twin) add(`theory rests on the same thinkers as ${twin[0]} (${twin[1]}), a different house: find the ideas specific to this show`);
+  }
 
   // ── Voice: the show text is the site's own analysis. It never names the
   // press, critics or retailers it drew on (they stay in `sources`).
@@ -206,7 +252,7 @@ function auditShow(e) {
   }
   const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const pressRe = new RegExp('(?<![\\w-])(' + [...pressNames].sort((x, y) => y.length - x.length).map(esc).join('|') + ')(?![\\w-])');
-  const voiceTexts = [['summary', e.summary_plain], ...['provenance', 'strategy', 'critique'].map((k) => [k, e.notes?.[k]])];
+  const voiceTexts = [['summary', e.summary_plain], ...['provenance', 'strategy', 'critique', 'theory'].map((k) => [k, e.notes?.[k]])];
   images.forEach((im, i) => (im.hotspots || []).forEach((h, j) => voiceTexts.push([`hotspot ${i + 1}.${j + 1}`, `${h.label || ''} ${h.description || ''}`])));
   for (const [where, txt] of voiceTexts) {
     const m = ALLOWED_PHRASES.reduce((t, p) => t.split(p).join(''), String(txt || '')).match(pressRe);
@@ -244,6 +290,7 @@ function auditShow(e) {
   const urls = new Set(sources.map((s) => s.url).filter(Boolean));
   const claims = research.claims || [];
   if (claims.length < MIN_CLAIMS) add(`${claims.length} claims recorded: at least ${MIN_CLAIMS} (every fact in the text, with its source)`);
+  if (e.notes?.theory && claims.filter((c) => c.in === 'theory').length < 2) add('fewer than 2 claims with "in": "theory": record what each thinker argued and where you checked it');
   const cited = new Set();
   claims.forEach((c, i) => {
     if (String(c.claim || '').length < 15) add(`claim ${i + 1}: write out the fact`);
@@ -299,4 +346,5 @@ if (strictFail) {
   console.error(`LEXICON_AUDIT FAIL (${strictFail} problems in shows held to the standard${tail})`);
   process.exit(1);
 }
-console.log(`LEXICON_AUDIT ok (${shown} show${shown === 1 ? '' : 's'}, ${shown - [...legacy].filter((id) => !only || id === only).length} held to the standard${tail})`);
+const noTheory = only ? '' : `; ${entries.filter((x) => !x.notes?.theory).length} still need a Theory section`;
+console.log(`LEXICON_AUDIT ok (${shown} show${shown === 1 ? '' : 's'}, ${shown - [...legacy].filter((id) => !only || id === only).length} held to the standard${tail}${noTheory})`);

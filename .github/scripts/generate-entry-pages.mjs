@@ -32,7 +32,7 @@ const SPEC_FIELDS = [
   ['era', 'Era'], ['politics', 'Politics'], ['theories', 'Theories'], ['anatomy', 'Form & anatomy'],
   ['materials', 'Materials'], ['geography', 'Geography'], ['gender', 'Gender'], ['format', 'Format & medium'],
 ];
-const NOTE_FIELDS = [['provenance', 'Provenance'], ['critique', 'Critique'], ['strategy', 'Strategy']];
+const NOTE_FIELDS = [['provenance', 'Provenance'], ['critique', 'Critique'], ['strategy', 'Strategy'], ['theory', 'Theory']];
 
 /**
  * The whole entry as a plain HTML article, so the page is complete without

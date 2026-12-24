@@ -198,7 +198,7 @@ export function renderIndexView(archiveData, resetPage = false) {
 
     // STATUS: hotspot count + note completeness
     const hotspotCount = (entry.images || []).reduce((sum, img) => sum + (img?.hotspots?.length || 0), 0);
-    const noteCount = (entry.note_keys || ['provenance', 'critique', 'strategy'].filter(k => entry.notes?.[k])).length;
+    const noteCount = (entry.note_keys || ['provenance', 'critique', 'strategy', 'theory'].filter(k => entry.notes?.[k])).length;
     const statusParts = [];
     if (hotspotCount > 0) statusParts.push(`◉ ${hotspotCount} notes`);
     // Every entry has all three notes, so "✦ FULL" on every row said nothing.

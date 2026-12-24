@@ -546,7 +546,8 @@ function renderBrutalistNodes(entry) {
   const nodeTypes = [
     { id: 'provenance', num: '01', label: t('note_provenance'), class: 'node-provenance' },
     { id: 'critique',   num: '02', label: t('note_critique'),   class: 'node-critique'   },
-    { id: 'strategy',   num: '03', label: t('note_strategy'),   class: 'node-strategy'   }
+    { id: 'strategy',   num: '03', label: t('note_strategy'),   class: 'node-strategy'   },
+    { id: 'theory',     num: '04', label: t('note_theory'),     class: 'node-theory'     }
   ];
 
   nodeTypes.forEach(type => {
@@ -589,7 +590,7 @@ function renderBrutalistNodes(entry) {
   // Show reading time estimate in sidebar header
   const readingEl = document.getElementById('detail-reading-time');
   if (readingEl) {
-    const allText = ['provenance', 'critique', 'strategy']
+    const allText = ['provenance', 'critique', 'strategy', 'theory']
       .map(k => entry.notes?.[k] || '')
       .join(' ');
     const wordCount = allText.trim().split(/\s+/).filter(Boolean).length;
@@ -638,7 +639,8 @@ function renderStickyOverlay(entry) {
   const noteTypes = [
     { id: 'provenance', label: t('note_provenance') || 'AUDIT PROVENANCE',  cls: 'sq-provenance' },
     { id: 'critique',   label: t('note_critique')   || 'FORENSIC CRITIQUE', cls: 'sq-critique'   },
-    { id: 'strategy',   label: t('note_strategy')   || 'ISOLATE STRATEGY',  cls: 'sq-strategy'   }
+    { id: 'strategy',   label: t('note_strategy')   || 'ISOLATE STRATEGY',  cls: 'sq-strategy'   },
+    { id: 'theory',     label: t('note_theory')     || 'THEORY',            cls: 'sq-theory'     }
   ];
 
   let activeId = null;

@@ -52,7 +52,7 @@ const archive = order.map(id => {
   return entry;
 });
 
-const NOTE_KEYS = ['provenance', 'critique', 'strategy'];
+const NOTE_KEYS = ['provenance', 'critique', 'strategy', 'theory'];
 
 function light(entry) {
   const { notes, sources, ...rest } = entry;

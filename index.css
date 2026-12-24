@@ -2376,8 +2376,8 @@ html:not(.dark) .index-mode-tag { background: #000; color: #CCFF00; }
    tiring to read and made Provenance look more important than the other
    two, and pure #FF0000 / #0000FF read as browser defaults next to the
    photographs. Yellow is kept for the main action and the focus ring. */
-:root { --note-prov: #CCFF00; --note-crit: #FF5A47; --note-strat: #6F86FF; }
-.node-provenance, .node-critique, .node-strategy {
+:root { --note-prov: #CCFF00; --note-crit: #FF5A47; --note-strat: #6F86FF; --note-theory: #C9A2F0; }
+.node-provenance, .node-critique, .node-strategy, .node-theory {
   background: #0A0A0A !important;
   color: rgba(255,255,255,0.92) !important;
   border: 1px solid rgba(255,255,255,0.18) !important;
@@ -2387,22 +2387,27 @@ html:not(.dark) .index-mode-tag { background: #000; color: #CCFF00; }
 .node-provenance { border-left-color: var(--note-prov) !important; }
 .node-critique   { border-left-color: var(--note-crit) !important; }
 .node-strategy   { border-left-color: var(--note-strat) !important; }
+.node-theory     { border-left-color: var(--note-theory) !important; }
 .node-provenance .node-label { color: var(--note-prov); }
 .node-critique .node-label   { color: var(--note-crit); }
 .node-strategy .node-label   { color: var(--note-strat); }
+.node-theory .node-label     { color: var(--note-theory); }
+.brutalist-node.node-theory .node-label,
 .brutalist-node.node-provenance .node-label,
 .brutalist-node.node-critique .node-label,
 .brutalist-node.node-strategy .node-label { border-bottom-color: rgba(255,255,255,0.18); }
-.node-provenance:hover, .node-critique:hover, .node-strategy:hover { transform: none; box-shadow: none; }
-html:not(.dark) .node-provenance, html:not(.dark) .node-critique, html:not(.dark) .node-strategy {
+.node-provenance:hover, .node-critique:hover, .node-strategy:hover, .node-theory:hover { transform: none; box-shadow: none; }
+html:not(.dark) .node-provenance, html:not(.dark) .node-critique, html:not(.dark) .node-strategy, html:not(.dark) .node-theory {
   background: #fff !important; color: #111 !important; border-color: rgba(0,0,0,0.18) !important;
 }
 html:not(.dark) .node-provenance { border-left-color: #8FB300 !important; }
 html:not(.dark) .node-critique   { border-left-color: #D62B17 !important; }
 html:not(.dark) .node-strategy   { border-left-color: #2F49D1 !important; }
+html:not(.dark) .node-theory     { border-left-color: #6A3FA0 !important; }
 html:not(.dark) .node-provenance .node-label { color: #4d6600; }
 html:not(.dark) .node-critique .node-label   { color: #B3200F; }
 html:not(.dark) .node-strategy .node-label   { color: #2F49D1; }
+html:not(.dark) .node-theory .node-label     { color: #6A3FA0; }
 .node-label .node-plain { text-transform: none; letter-spacing: 0.02em; font-weight: 400; opacity: 0.8; }
 
 /* The notes are the archive's main content: set them as reading text in
@@ -2595,6 +2600,7 @@ html:not(.dark) .note-pullquote { color: #111; background: rgba(255,0,0,0.04); }
 #sticky-note-container.reading-mode .node-provenance { background: transparent !important; }
 #sticky-note-container.reading-mode .node-critique   { background: transparent !important; }
 #sticky-note-container.reading-mode .node-strategy   { background: transparent !important; }
+#sticky-note-container.reading-mode .node-theory     { background: transparent !important; }
 
 /* Reading mode toggle button */
 .btn-reading-mode {
@@ -4028,10 +4034,11 @@ html:not(.dark) .img-count { color: rgba(0,0,0,0.7); }
   outline-offset: 3px;
 }
 /* Outlined, on black, so they don't fight the photo they sit on. */
-.sq-provenance, .sq-critique, .sq-strategy { background: rgba(0,0,0,0.82); border: 2px solid currentColor; }
+.sq-provenance, .sq-critique, .sq-strategy, .sq-theory { background: rgba(0,0,0,0.82); border: 2px solid currentColor; }
 .sq-provenance { color: var(--note-prov); }
 .sq-critique   { color: var(--note-crit); }
 .sq-strategy   { color: var(--note-strat); }
+.sq-theory     { color: var(--note-theory); }
 
 /* ── STICKY NOTE PANEL (right-side reveal panel) ── */
 #sticky-note-panel {
