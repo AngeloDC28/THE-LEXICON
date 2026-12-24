@@ -81,7 +81,7 @@ function buildStaticArticle(entry) {
     <section><h2>Looks</h2>${looks}<p class="static-entry-credit">${credit} Reproduced for criticism and review under CDPA 1988 s.30.</p></section>
     ${specs ? `<section><h2>Quick facts</h2><dl class="static-entry-specs">${specs}</dl></section>` : ''}
     ${sources ? `<section><h2>Sources</h2><ol>${sources}</ol></section>` : ''}
-    <p class="static-entry-nav"><a href="/">← All 45 collections</a></p>
+    <p class="static-entry-nav"><a href="/">← All collections</a></p>
   </article>`;
 }
 
@@ -154,7 +154,8 @@ function buildDesc(entry) {
   const html = readFileSync(join(ROOT, 'index.html'), 'utf8');
   const re = /(<noscript>[\s\S]*?)<h2>Archive — \d+ Entries<\/h2>\s*<ul>[\s\S]*?<\/ul>/;
   if (!re.test(html)) throw new Error('index.html: no-JavaScript archive list not found');
-  const next = html.replace(re, (m, head) => `${head}<h2>Archive — ${archiveData.length} Entries</h2>\n      <ul>\n${items.join('\n')}\n      </ul>`);
+  let next = html.replace(re, (m, head) => `${head}<h2>Archive — ${archiveData.length} Entries</h2>\n      <ul>\n${items.join('\n')}\n      </ul>`);
+  next = next.replace(/(id="stat-entries">)\d+(<)/, `$1${archiveData.length}$2`);
   if (next !== html) writeFileSync(join(ROOT, 'index.html'), next, 'utf8');
 }
 

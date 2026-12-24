@@ -10,9 +10,10 @@ import { CATEGORY_PLAIN, CATEGORY_LABELS } from './categories.js?v=2063761';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-/** One-line description, for meta tags. */
-export function aboutDescription(count, span) {
-  return `THE LEXICON explains ${count} famous fashion shows (${span}): what they meant, where the ideas came from, and what they inspired.`;
+/** One-line description, for meta tags. No show count here or in the text:
+ *  the archive keeps growing, so the About page never states a number. */
+export function aboutDescription(_count, span) {
+  return `THE LEXICON explains famous fashion shows (${span}): what they meant, where the ideas came from, and what they inspired.`;
 }
 
 /**
@@ -20,14 +21,14 @@ export function aboutDescription(count, span) {
  * 'h1' on the static page, a paragraph-level element inside the pop-up
  * (which already has its own dialog title).
  */
-export function aboutHtml(count, span, { headingTag = 'h1' } = {}) {
+export function aboutHtml(_count, span, { headingTag = 'h1' } = {}) {
   const ideas = Object.keys(CATEGORY_PLAIN).map((k) =>
     `<li><strong>${esc(CATEGORY_PLAIN[k].title)}</strong> <span class="theory">${esc(CATEGORY_LABELS[k])}</span><br>${esc(CATEGORY_PLAIN[k].blurb)}</li>`).join('\n      ');
   const H = headingTag;
   // the pop-up already has "About" as its title, so the label is page-only
   const label = H === 'h1' ? '<p class="eyebrow">About</p>\n    ' : '';
   return `${label}<${H} class="about-headline">Fashion shows, explained.</${H}>
-    <p class="lede">THE LEXICON explains ${count} famous fashion shows from ${esc(span)}: what happened, why people still talk about them, where the ideas came from and what they went on to inspire.</p>
+    <p class="lede">THE LEXICON explains famous fashion shows from ${esc(span)}: what happened, why people still talk about them, where the ideas came from and what they went on to inspire.</p>
 
     <h2>Who makes it</h2>
     <p>THE LEXICON is researched and written by Angelo Sanchez Dela Cruz, a researcher and cultural analyst based in London. It is independent: no brand pays to appear, there are no ads, and nothing you do on the site is tracked.</p>
