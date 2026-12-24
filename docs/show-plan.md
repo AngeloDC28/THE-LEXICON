@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 69 on the site · 0 in progress · 136
-candidates · 205 in all. 96 candidates have a Vogue Runway gallery; the
+**Status (24 December 2026):** 73 on the site · 0 in progress · 132
+candidates · 205 in all. 92 candidates have a Vogue Runway gallery; the
 other 40 are in the reserve and need photos from somewhere else. Reaching
-150 takes 81 of the 96, or swaps for any that drop out.
+150 takes 77 of the 92, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -38,7 +38,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (69)
+## On the site (73)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -82,16 +82,20 @@ by what has been reviewed since, the same way.
 | 2008 | SS | Louis Vuitton | | vuitton-ss08 |
 | 2008 | SS | Marc Jacobs | | marc-jacobs-ss08 |
 | 2008 | Couture SS | Valentino | | valentino-ss08 |
+| 2009 | Couture AW | Christian Lacroix | | lacroix-aw09 |
+| 2010 | SS | Alexander McQueen | Plato's Atlantis | mcqueen-ss10 |
 | 2010 | SS | Celine | | celine-ss10 |
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
 | 2012 | AW | Thom Browne | | browne-aw12 |
+| 2013 | AW | Proenza Schouler | | proenza-aw13 |
 | 2013 | AW | Saint Laurent | | saint-laurent-aw13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
 | 2014 | AW | Haider Ackermann | | ackermann-aw14 |
 | 2014 | AW | Hood By Air | | hood-by-air-aw14 |
 | 2014 | AW | Moschino | | moschino-aw14 |
+| 2015 | SS | Chanel | Boulevard Chanel | chanel-ss15 |
 | 2015 | SS | Craig Green | | green-ss15 |
 | 2015 | SS | Dries Van Noten | | van-noten-ss15 |
 | 2015 | AW | Givenchy | | givenchy-aw15 |
@@ -119,36 +123,32 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (96)
+## Candidates with a Vogue Runway gallery (92)
 
 ### 1990s (0)
 
 All the 1990s candidates are on the site.
 
-### 2000s (6)
+### 2000s (5)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 15 | Louis Vuitton × Stephen Sprouse (2nd) | The graffiti monogram, SS01 | 60 · JB Villareal/Shoot Digital (only 240×360: skipped in the fourth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/louis-vuitton) |
 | 20 | Dior Homme by Hedi Slimane | His last collection, AW07 | 45 · Marcio Madeira (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2007-menswear/dior-homme) |
 | 21 | Prada (2nd) | The "fairy" collection with James Jean, SS08 | 46 (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/prada) |
-| 24 | Number (N)ine | AW08 | 40 · Marcio Madeira | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
-| 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
-| 26 | Christian Lacroix | His last couture show, AW09 | 25 · Marcio Madeira | [FashionNetwork](https://nl.fashionnetwork.com/news/Models-petites-mains-in-tears-after-last-Lacroix-show,67511.html) |
+| 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
+| 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (34)
+### 2010s (31)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 27 | Alexander McQueen (2nd) | "Plato's Atlantis", SS10 | 46 | [V&A](https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-platos-atlantis/) |
-| 28 | Rodarte | SS10 | 35 · Marcio Madeira | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte) |
-| 29 | Pedro Lourenço | His Paris debut at 19, AW10 | 26 · Marcio Madeira / FirstView.com | [Dazed](https://www.dazeddigital.com/fashion/article/6994/1/pedro-lourenco-womenswear-a-w10) |
-| 30 | Azzedine Alaïa | Couture AW11, his first show in eight years | 25 · Courtesy of Azzedine Alaïa | [AnOther](https://www.anothermag.com/fashion-beauty/1214/haute-couture-highlights-a-w11) |
-| 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
-| 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
-| 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 34 | Proenza Schouler | AW13 | 37 · Marcus Tondo / InDigital \| GoRunway | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2013/proenza_schouler_aw_13_womenswear/show-report) |
-| 35 | Chanel (2nd) | "Boulevard Chanel", the protest finale, SS15 | 88 · Marcus Tondo / Yannis Vlamos, Indigitalimages.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel) |
+| 28 | Rodarte | SS10 | 35 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte) |
+| 29 | Pedro Lourenço | His Paris debut at 19, AW10 | 26 · Marcio Madeira / FirstView.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Dazed](https://www.dazeddigital.com/fashion/article/6994/1/pedro-lourenco-womenswear-a-w10) |
+| 30 | Azzedine Alaïa | Couture AW11, his first show in eight years | 25 · Courtesy of Azzedine Alaïa (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [AnOther](https://www.anothermag.com/fashion-beauty/1214/haute-couture-highlights-a-w11) |
+| 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
+| 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
+| 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
 | 36 | Gucci by Alessandro Michele (2nd) | First womenswear collection, AW15 | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci) |
 | 37 | Yeezy | Season 1, AW15 | 50 · Alessandro Garofalo / Feudiguaineri.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals) |
 | 38 | Dolce & Gabbana | "Viva la Mamma", AW15 | 91 · Yannis Vlamos / Indigitalimages.com | [Grazia](https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report) |
@@ -323,8 +323,8 @@ during research.
 
 ## Coverage: themes, tags and gaps
 
-Counted on the 69 shows on the site on 24 December 2026, after the tag
-fixes and the first twenty-four shows added from this plan. "Candidates" says where a show from this plan would most likely land;
+Counted on the 73 shows on the site on 24 December 2026, after the tag
+fixes and the first twenty-eight shows added from this plan. "Candidates" says where a show from this plan would most likely land;
 its tags are settled when it is researched.
 
 ### The six themes
@@ -338,11 +338,11 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 19 | Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 22 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Fashion vs. fashion | 23 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
 | Street to runway | 7 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 8 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
-| Technology and the future | 4 | McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 9 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
+| Who is looking | 10 | Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
 Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
 land in "Changing the body", because Body Politics is tested first.
@@ -372,8 +372,8 @@ standard.
 
 | Format | On the site | Candidates |
 |---|---|---|
-| Traditional Runway | 54 | most |
-| Theatrical Stage Performance | 10 | Moschino's marionettes #109 |
+| Traditional Runway | 56 | most |
+| Theatrical Stage Performance | 11 | Moschino's marionettes #109 |
 | Site-Specific Intervention | 3 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107 |
 | Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
@@ -381,10 +381,10 @@ standard.
 | Interactive Web Experience | 1 | Balenciaga's video game #111 |
 | Salon / Intimate Appointment | 1 | the New Look R1 |
 | Circular / Arena Format | 0 | Mugler at the Zénith R30 |
-| Immersive Environment | 0 | Balenciaga's snowstorm #69 |
+| Immersive Environment | 1 | Balenciaga's snowstorm #69 |
 | Public / Open-Access Spectacle | 0 | Mugler at the Zénith R30, Cardin in Red Square R34 |
 | Pop-Up / Temporary Structure | 0 | Burberry's Makers House #108 |
-| Live Streamed Event | 0 | McQueen's "Plato's Atlantis" #27, Victoria's Secret R36 (televised) |
+| Live Streamed Event | 1 | Victoria's Secret R36 (televised) |
 | Editorial Exclusive Release | 0 | JW Anderson's show in a box #110 |
 | Social Media Native Campaign | 0 | Hanifa on Instagram Live R37 |
 | 3D Rendered Environment | 0 | Hanifa R37 |
@@ -396,7 +396,7 @@ standard.
 
 ### Geography
 
-The site mostly uses the city values: Paris 31 plus 10 couture, New York 10,
+The site mostly uses the city values: Paris 33 plus 11 couture, New York 11,
 London 10, Milan 7. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
 and Shanghai / Seoul has none (Shushu/Tong #86). The other values describe
 a site, a scene or a lineage, and the newest shows have started to use
@@ -426,7 +426,7 @@ a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
 ### Gender
 
-Womenswear 63, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
+Womenswear 67, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
 Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
 one, as a judgement retag.
 
@@ -496,6 +496,21 @@ one, as a judgement retag.
   looking", Chalayan in "Technology and the future" and Valentino in
   "Fashion vs. fashion". Valentino uses the couture Paris value. The
   Coverage counts include all twenty-four.
+- **Added in the sixth round:** Christian Lacroix's last couture show
+  AW09, Alexander McQueen "Plato's Atlantis" SS10, Proenza Schouler AW13
+  and Chanel "Boulevard Chanel" SS15 (#26, #27, #34, #35). Each has 20
+  photos. **Skipped: Number (N)ine AW08 (#24), Margiela SS09 (#25),
+  Rodarte SS10 (#28), Pedro Lourenço AW10 (#29), Alaïa couture AW11
+  (#30), Manish Arora SS12 (#31), Dior couture AW12 (#32) and Jil Sander
+  menswear SS13 (#33).** Vogue Runway holds Number (N)ine only at 320×480
+  and the other seven only at 683×1024, below the site's 800×1200
+  minimum. They stay candidates and need either the maintainer's choice
+  of a `photo_limits` exception or a larger photo source. Sheer looks and
+  the designers' bows are left out of the photos. Lacroix lands in
+  "Fashion vs. fashion", McQueen and Proenza in "Technology and the
+  future" and Chanel in "Who is looking". McQueen is the site's first
+  "Live Streamed Event" and Chanel its first "Immersive Environment".
+  The Coverage counts include all twenty-eight.
 - **Second round:** 11 controversial or badly received shows, 6 landmark
   shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
   Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
