@@ -1,0 +1,435 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "theyskens-aw98",
+  "title": "Olivier Theyskens AW 1998",
+  "subtitle": "",
+  "year": 1998,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Olivier Theyskens's first Paris show, in 1998, mixed black leather corsets, long trailing gowns and old family linens with red embroidered veins and hearts, mannequin hands gripping models' heads and pale powdered faces. Nothing shown was for sale.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Black Leather Jacket",
+          "description": "A glossy black leather jacket fitted close to the body, with a high round neck."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Full Black Skirt",
+          "description": "A full black skirt falls to the floor and spreads into a wide hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Sharp-Shouldered Leather Jacket",
+          "description": "A black leather jacket with sharp, raised shoulders, fitted to the waist."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Leather Mini Skirt",
+          "description": "A very short black leather skirt worn with bare legs and heels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 6,
+          "label": "Mannequin Hand Headpiece",
+          "description": "A black mannequin hand grips the top of the head and covers part of the face."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Long Leather Coat",
+          "description": "A long black coat in glossy leather, worn closed up to the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Deep V Black Coat",
+          "description": "A long black coat cut in a deep V at the neck and split high at the front."
+        },
+        {
+          "x": 69,
+          "y": 73,
+          "label": "Trailing Hem",
+          "description": "The coat spreads into a long hem that drags on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Embroidered Veins",
+          "description": "Red and dark veins are stitched all over a pale, close-fitting bodysuit, as if the body were turned inside out."
+        },
+        {
+          "x": 57,
+          "y": 10,
+          "label": "Mannequin Hand Headpiece",
+          "description": "A pale mannequin hand rises from the head and covers one eye."
+        },
+        {
+          "x": 79,
+          "y": 62,
+          "label": "Long Black Coat",
+          "description": "A long black coat hangs open behind the bodysuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 43,
+          "label": "Red Gown with Slit",
+          "description": "A long red gown with long sleeves, split at the front to show the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-07.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 10,
+          "label": "Mannequin Hand Headpiece",
+          "description": "A pale mannequin hand rises from the head and grips the face."
+        },
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Buttoned Linen Layers",
+          "description": "A pale linen coat and tunic, fastened with a long row of small buttons."
+        },
+        {
+          "x": 68,
+          "y": 63,
+          "label": "Red Stitched Lines",
+          "description": "Thin red lines run across the pale trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-08.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 12,
+          "label": "Black Face Mask",
+          "description": "A black mask covers the lower half of the face."
+        },
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Raised-Shoulder Jacket",
+          "description": "A pale fitted jacket with sharply raised shoulders and a row of small fastenings."
+        },
+        {
+          "x": 71,
+          "y": 75,
+          "label": "Long Train",
+          "description": "A long pale train falls behind very short shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-09.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Black Gown with Fastenings",
+          "description": "A black gown with raised shoulders and a line of small pale fastenings down the front."
+        },
+        {
+          "x": 64,
+          "y": 78,
+          "label": "Trailing Hem",
+          "description": "The gown is split at the front and drags a long hem across the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Linen Coat Dress",
+          "description": "A long khaki linen coat dress fastened down the front with small buttons."
+        },
+        {
+          "x": 31,
+          "y": 13,
+          "label": "Black Shoulder Piece",
+          "description": "A large glossy black piece rises at the shoulder like an oversized bow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Cropped Khaki Jacket",
+          "description": "A short khaki jacket that stops above the waist, leaving the stomach bare."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Leather Trousers",
+          "description": "Tight black leather trousers tucked into black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-12.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 32,
+          "label": "Leather Corset Top",
+          "description": "A black leather corset top with a high neck and short sleeves."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Wide Linen Trousers",
+          "description": "Loose pale trousers fall to the floor below the corset."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Lace-Trimmed Coat",
+          "description": "A long pale coat edged with wide bands of black lace."
+        },
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Black Leather Top",
+          "description": "A black leather top shows under the open coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Silver Corset",
+          "description": "A shiny silver-grey corset fitted close to the body."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Long Linen Skirt",
+          "description": "A plain pale skirt falls straight to the ankle, with long panels hanging at the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 43,
+          "label": "White Coat Dress",
+          "description": "A long white coat dress with a long row of small fastenings down the front."
+        },
+        {
+          "x": 60,
+          "y": 19,
+          "label": "Black Choker",
+          "description": "A black choker with a hanging tassel sits at the throat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-16.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 51,
+          "label": "Striped Coat Dress",
+          "description": "A pink and red striped coat dress falls to the floor in a long, wide hem."
+        },
+        {
+          "x": 43,
+          "y": 20,
+          "label": "Raised Shoulders",
+          "description": "The shoulders rise into sharp points above the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-17.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 65,
+          "label": "Flowered Skirt",
+          "description": "A full skirt in a red and cream flowered fabric falls to the floor."
+        },
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Dark Glossy Bodice",
+          "description": "A dark red glossy bodice sits above the flowered skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-18.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Red Lace Heart",
+          "description": "A large red heart sits over the chest, with red veins spreading out from it."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "Red Veins on Black",
+          "description": "Red veins branch down the front of the long black gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-19.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Shaggy Black Fur",
+          "description": "A figure covered from head to toe in shaggy black fur."
+        },
+        {
+          "x": 53,
+          "y": 13,
+          "label": "Covered Face",
+          "description": "The face is completely hidden under a smooth black covering."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-20.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 32,
+          "label": "Gold Bodysuit",
+          "description": "A shiny gold bodysuit fitted close to the body, worn with bare legs."
+        },
+        {
+          "x": 44,
+          "y": 23,
+          "label": "Gold Shoulder Piece",
+          "description": "A large folded piece of the same gold material sits on one shoulder."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Olivier Theyskens",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Body Politics & Corporeal Interventions | Feminist Theory & The Subverted Gaze",
+    "theories": "The Grotesque and Abject | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins | Plant-Based Cellulose | Deadstock & Surplus Inventory",
+    "geography": "Paris (Chambre Syndicale) | Historical Revisionist / Period Archive",
+    "anatomy": "Sartorial Restriction | Suspended Drape",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Olivier Theyskens was a young Belgian designer living in Brussels when he showed his first collection in Paris, for autumn/winter 1998. He made every piece himself, at home, from what he had to hand: old French linens and sheets his grandmother had collected, antique lace, other old fabrics and black leather. Nothing in the show was for sale. It was meant to introduce him, not to fill shops.\n\nThe show was held in a grand panelled room in Paris, with the audience pressed close on both sides. The models' faces were powdered almost white, and some wore headpieces shaped like mannequin hands that gripped the head or covered the face.\n\nThe same year, Madonna wore one of his black satin coat dresses on the red carpet. Together with the show, it drew wide attention to a designer few people had heard of.",
+    "strategy": "The collection sets hard against soft. Glossy black leather is cut into close-fitting jackets, corset tops and long coats, while pale, worn-looking linens become long coats, wide trousers and floor-length gowns. Several gowns end in long hems that drag behind the model across the floor, and coat dresses close down the front with long rows of small fastenings.\n\nThe most striking pieces put the inside of the body on the outside. Red veins and arteries are embroidered over a pale bodysuit and across a black gown, and a red lace heart sits over the chest. Together with the hands clutching the models' heads, the effect is of bodies being held, handled and opened up for view.\n\nOther looks borrow from the history of dress: a gown in a red and cream flowered fabric with a dark glossy bodice, a coat dress in pink and red stripes with sharply raised shoulders, and a figure covered head to toe in shaggy black fur, its face hidden.",
+    "critique": "This is one of the strongest first shows of its decade, because the ideas and the making are the same thing. Working alone from home, Theyskens turned his grandmother's linens and black leather into clothes that look both old and new, and the roughness of hand-making becomes part of the mood rather than a flaw.\n\nThe veins and hearts are its boldest idea. They work because they are sewn into real garments rather than painted on as a trick, so the clothes carry a reminder that the body under them is fragile and will not last.\n\nThe weakness is control. With hands gripping faces, furs, corsets, trains and clear plastic all in one show, the collection can feel like a young designer trying every idea at once. Some of the most famous looks are almost transparent and leave the body nearly bare, which turns attention from the clothes to the exposure. The mannequin hands also raise a fair question, because an image of women being held and manipulated can read as a comment on control or simply as a striking picture of it, and the show does not settle which."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens"
+  },
+  "vibes": [
+    "embroidered veins",
+    "black leather",
+    "mannequin hands",
+    "old linens",
+    "powdered faces"
+  ],
+  "sources": [
+    {
+      "author": "Laird Borrelli-Persson",
+      "title": "Olivier Theyskens Fall 1998 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1998-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
+      "type": "review",
+      "note": "The page is dated 1 March 1998, but it quotes the designer looking back, so it was written later."
+    },
+    {
+      "title": "Olivier Theyskens Fall 1998 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1998-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens/slideshow/collection",
+      "type": "archive",
+      "note": "The file names name a model only in two looks, neither of which is used here."
+    },
+    {
+      "author": "Kristen Bateman",
+      "title": "In 1998, Olivier Theyskens Reinvented the Fashion Goth",
+      "publication": "W",
+      "date": "2022-12-28",
+      "url": "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
+      "type": "article",
+      "note": "Interview with the designer about this show."
+    },
+    {
+      "title": "Olivier Theyskens Autumn-Winter 1998-99",
+      "publication": "MoMu - Fashion Museum Antwerp",
+      "url": "https://unlocked.momu.be/en/highlight-tour/olivier-theyskens/",
+      "type": "archive",
+      "note": "Museum description of a dress from this collection, from the museum's highlight tour."
+    },
+    {
+      "author": "Kin Woo",
+      "title": "The Other Side of Olivier Theyskens",
+      "publication": "Dazed",
+      "date": "2010-02-11",
+      "url": "https://www.dazeddigital.com/fashion/article/6500/1/the-other-side-of-olivier-theyskens",
+      "type": "article"
+    }
+  ]
+}

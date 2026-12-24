@@ -1,0 +1,443 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "saab-aw03",
+  "title": "Elie Saab AW 2003 Couture",
+  "subtitle": "",
+  "year": 2003,
+  "season": "Couture-AW",
+  "published": "2026-12-24",
+  "summary_plain": "Elie Saab's first official Paris couture show, in July 2003, after the city's couture body invited him to join its calendar: short glittering dresses, sheer chiffon gowns, coin belts and furs, ending with veiled bridal gowns in silver and ivory.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-01.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 35,
+          "label": "Green Printed Jacket",
+          "description": "Kristina Tsirekidze in a green printed jacket over a matching short outfit."
+        },
+        {
+          "x": 44,
+          "y": 40,
+          "label": "Coin Belt",
+          "description": "A low belt hung with rows of small gold discs, like coins."
+        },
+        {
+          "x": 69,
+          "y": 76,
+          "label": "Trailing Chiffon",
+          "description": "Long panels of green printed chiffon trail to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-02.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 32,
+          "label": "Silver Leather Jacket",
+          "description": "Alek Wek in a silver leather jacket worn open over an embellished top."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Sequined Bodice",
+          "description": "A bodice thickly covered in silver sequins and beads."
+        },
+        {
+          "x": 49,
+          "y": 78,
+          "label": "Long Chiffon Skirt",
+          "description": "A long pale chiffon skirt falls to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Silver Mini Dress",
+          "description": "Eva Riccobono in a short one-shouldered dress covered in silver sequins."
+        },
+        {
+          "x": 19,
+          "y": 82,
+          "label": "Side Train",
+          "description": "A long embellished train hangs from one side of the short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Short Beaded Dress",
+          "description": "Raquel Zimmermann in a short strapless dress thickly covered in beads and sequins."
+        },
+        {
+          "x": 19,
+          "y": 76,
+          "label": "Chiffon Overlayer",
+          "description": "A long layer of brown chiffon trails behind to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-05.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 32,
+          "label": "Coin-Trimmed Bodice",
+          "description": "Inga Savits in a strapless dress banded with rows of small metal discs."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Purple Chiffon Skirt",
+          "description": "A long purple chiffon skirt falls in soft folds to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-06.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 70,
+          "label": "Long Grey Fur Coat",
+          "description": "Diana Gartner in a floor-length grey fur coat worn open."
+        },
+        {
+          "x": 56,
+          "y": 43,
+          "label": "Coin Belt",
+          "description": "A wide belt of gold discs sits low on the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 53,
+          "label": "One-Shoulder Satin Gown",
+          "description": "Margarita Svegzdaite in a bronze satin gown draped over one shoulder."
+        },
+        {
+          "x": 64,
+          "y": 41,
+          "label": "Draped Panel",
+          "description": "A long panel falls from the shoulder and trails behind the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-08.jpg",
+      "hotspots": [
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Long Brown Fur Coat",
+          "description": "Madeleine Hjort in a long brown fur coat over a printed gown."
+        },
+        {
+          "x": 53,
+          "y": 41,
+          "label": "Printed Gown with Slit",
+          "description": "A sparkling printed gown split high up the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-09.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 32,
+          "label": "Sparkling Halter Gown",
+          "description": "Naomi Campbell in a halter-neck gown in shimmering multicoloured fabric."
+        },
+        {
+          "x": 44,
+          "y": 86,
+          "label": "Ragged Chiffon Hem",
+          "description": "The gown breaks into loose, uneven panels of chiffon at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Bronze Corset Top",
+          "description": "Anna Marie Cseh in a glossy bronze top fitted like a corset."
+        },
+        {
+          "x": 44,
+          "y": 71,
+          "label": "Sequined Trousers",
+          "description": "Wide trousers covered in brown sequins fall to the floor."
+        },
+        {
+          "x": 81,
+          "y": 78,
+          "label": "Purple Chiffon Coat",
+          "description": "A sheer purple coat trails behind on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 39,
+          "label": "Dark Printed Coat",
+          "description": "Hana Soukupova in a long dark coat in a swirling print."
+        },
+        {
+          "x": 74,
+          "y": 71,
+          "label": "Blue Satin Lining",
+          "description": "The open coat shows a bright blue satin lining."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Disc-Covered Dress",
+          "description": "Inga Savits in a gown scattered with large gold discs."
+        },
+        {
+          "x": 44,
+          "y": 61,
+          "label": "High Slit",
+          "description": "The gown is split high up the front of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 41,
+          "label": "Gold Fringed Gown",
+          "description": "Alek Wek in a gold halter gown hung with fine fringe across the body."
+        },
+        {
+          "x": 56,
+          "y": 75,
+          "label": "Olive Chiffon Skirt",
+          "description": "The skirt falls in loose olive-gold chiffon to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Chain Fringe Bodice",
+          "description": "Natalia Semanova in a gown hung with layers of fine gold chains."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Jewelled Collar",
+          "description": "A jewelled collar sits at the base of the neck."
+        },
+        {
+          "x": 26,
+          "y": 73,
+          "label": "Flowing Chiffon",
+          "description": "Olive chiffon flows out from the hip to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Floral Embroidered Gown",
+          "description": "Madeleine Hjort in a long gown worked with red and gold flowers on black."
+        },
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Deep V Neckline",
+          "description": "The gown is cut in a deep V at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-16.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 41,
+          "label": "Beaded Diamond Pattern",
+          "description": "Naomi Campbell in a blue gown beaded in a pattern of diamonds."
+        },
+        {
+          "x": 35,
+          "y": 41,
+          "label": "Blue Chiffon Wrap",
+          "description": "A blue chiffon wrap is draped over one shoulder and arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Black Sequined Gown",
+          "description": "Anna Marie Cseh in a strapless black gown covered in sequins."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Tulle Hem",
+          "description": "The gown flares out at the hem in layers of black tulle."
+        },
+        {
+          "x": 25,
+          "y": 32,
+          "label": "Sheer Dotted Sleeves",
+          "description": "Sheer black sleeves with small dots cover the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Ivory Bridal Gown",
+          "description": "Alek Wek in a strapless ivory and gold gown with a full skirt."
+        },
+        {
+          "x": 25,
+          "y": 32,
+          "label": "Long Lace Veil",
+          "description": "A long lace-edged veil covers the head and falls past the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Silver Embroidered Gown",
+          "description": "Naomi Campbell in a silver gown with long sleeves, thickly embroidered all over."
+        },
+        {
+          "x": 21,
+          "y": 71,
+          "label": "Floor-Length Veil",
+          "description": "A sheer veil falls from the head to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saab-aw03/saab-aw03-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Ivory Bridal Gown",
+          "description": "Hana Soukupova closes the show in an ivory gown with a full skirt."
+        },
+        {
+          "x": 21,
+          "y": 41,
+          "label": "Embroidered Veil",
+          "description": "An embroidered veil covers the head and falls over the arms."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Elie Saab",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Globalisation & Cultural Hybridity | Feminist Theory & The Subverted Gaze",
+    "theories": "Class Distinctions and Signalling | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Fine Precious Metallics",
+    "geography": "Paris (Chambre Syndicale) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Membrane and Transparency | Suspended Drape",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Elie Saab grew up in Beirut. After a short spell studying fashion in Paris he returned to Lebanon, and in 1997 he began showing his collections in Italy. His name spread much further in 2002, when Halle Berry wore one of his gowns, a sheer deep red dress, to the Academy Awards, where she won Best Actress.\n\nIn 2003 the body that runs the Paris couture calendar invited him to show among its members. Couture week is the most closely judged stage in fashion, where houses are measured by the skill of their handwork rather than by their sales. This collection, shown in July 2003, was his first on the official schedule.\n\nThe show moved through greens, silvers, purples, golds and browns, in front of curtains lit in changing colours, and ended with a run of veiled bridal gowns.",
+    "strategy": "The collection keeps returning to one formula: a short, glittering dress or bodice, often worn under a long trailing layer of chiffon, a loose coat or a fur. Belts and bodices hung with rows of small metal discs, like coins, recur through the show, along with deep necklines, high slits and sheer skirts.\n\nThere are a few heavier pieces. Long fur coats are thrown over chiffon gowns, one in grey and one in brown, and a dark printed coat opens to show a bright blue satin lining. Gold gowns are hung with fringe and fine chains, and a blue gown is beaded in a pattern of diamonds.\n\nThe ending changes tone. Five bridal gowns in white, ivory, silver, gold and pale blue, each with a long veil over the head, close the show. These long, heavily embroidered gowns, worn under veils, are the most formal pieces in it.",
+    "critique": "As a debut on the official couture calendar, this show is a missed chance, because it repeats one idea rather than proving range. Couture week judges a house on handwork and invention, and most of these looks are variations on the same short, sheer, sparkling dress. Seen one after another, the bareness stops feeling daring and starts feeling routine.\n\nThe decoration is the main problem. Sequins, metal discs and beads are piled on, but in the photos they read as glitter rather than as fine, careful embroidery, which is what couture clients pay for. Next to the most skilled embroidery shown in Paris that week, the surface work here looks heavy-handed.\n\nThe show still tells you something true about the designer. His reputation was made on the red carpet, and these clothes are built to be photographed under lights, which is where they work best. The bridal gowns at the end are the most convincing couture in the show, because they are covered, structured and visibly worked by hand, so the craft can be seen rather than lost under sparkle."
+  },
+  "photo_credit": "Marcio Madeira for Style.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab"
+  },
+  "vibes": [
+    "coin belts",
+    "sheer chiffon",
+    "red carpet glitter",
+    "fur coats",
+    "veiled brides"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Elie Saab Fall 2003 Couture",
+      "publication": "Vogue Runway",
+      "date": "2003-07-09",
+      "url": "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Elie Saab Fall 2003 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2003-07-09",
+      "url": "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in every look used here. The first photo in the gallery is held only at 240×360."
+    },
+    {
+      "title": "Saab, Elie (1964–)",
+      "publication": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/saab-elie-1964",
+      "type": "article",
+      "note": "Reference biography of the designer."
+    },
+    {
+      "title": "Elie Saab",
+      "publication": "SHOWstudio",
+      "url": "https://www.showstudio.com/contributors/elie_saab",
+      "type": "article",
+      "note": "Contributor biography of the designer."
+    }
+  ]
+}

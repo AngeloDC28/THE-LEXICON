@@ -1,0 +1,525 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "armani-prive-ss05",
+  "title": "Giorgio Armani SS 2005 Couture",
+  "subtitle": "Armani Privé",
+  "year": 2005,
+  "season": "Couture-SS",
+  "published": "2026-12-24",
+  "summary_plain": "Giorgio Armani's first haute couture collection, shown in Paris in January 2005 at the age of 70 under the name Armani Privé: 31 evening looks, most cut in a long fishtail line, many beaded with crystal and aimed at the red carpet.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-01.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Embroidered Tulle Jacket",
+          "description": "Julie Thyrum opens the show in a black tulle jacket embroidered with crystals."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Bead Fringe",
+          "description": "Long strands of black beads hang from the neck to below the waist."
+        },
+        {
+          "x": 33,
+          "y": 87,
+          "label": "Petal-Shaped Hem",
+          "description": "The champagne satin skirt breaks into a stiff, petal-shaped hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Beaded White Top",
+          "description": "A sleeveless white top covered in beads, with a black flower at the front."
+        },
+        {
+          "x": 37,
+          "y": 58,
+          "label": "Bag on the Wrist",
+          "description": "A tiny beaded bag swings from a bracelet at the wrist."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Fishtail Skirt",
+          "description": "A long dark skirt that fits close to the knee and flares out at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "White Bustier",
+          "description": "Anna Tokarska in a white bustier top held up by thin halter straps."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Beaded Waistband",
+          "description": "A band of black beads sits at the waist."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Fishtail Skirt",
+          "description": "A long black skirt flares out into a full fishtail at the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Pale Satin Gown",
+          "description": "Nicole Trunfio in a pale blue-grey satin gown that clings to the body."
+        },
+        {
+          "x": 77,
+          "y": 32,
+          "label": "Beaded Shoulder Trim",
+          "description": "Strands of beads hang from the shoulders like short sleeves."
+        },
+        {
+          "x": 20,
+          "y": 68,
+          "label": "Beaded Bag",
+          "description": "A small beaded bag hangs from her hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Silver Bodice Band",
+          "description": "Vianney van Seyen in a black gown with a band of silver across the bust."
+        },
+        {
+          "x": 60,
+          "y": 22,
+          "label": "One-Shoulder Strap",
+          "description": "A wide black strap crosses over one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Black Column Skirt",
+          "description": "The gown falls straight and narrow to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Strapless Fishtail Gown",
+          "description": "Yuliya Stadnik in a strapless black gown fitted to the knee."
+        },
+        {
+          "x": 30,
+          "y": 88,
+          "label": "Flared Hem",
+          "description": "Below the knee the gown flares out into a wide fishtail hem."
+        },
+        {
+          "x": 74,
+          "y": 61,
+          "label": "Bag on the Wrist",
+          "description": "A small round bag hangs from her wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 8,
+          "label": "Sculpted Hat",
+          "description": "Marie Meyer wears a hat of folded pale satin."
+        },
+        {
+          "x": 60,
+          "y": 45,
+          "label": "Asymmetric Satin Top",
+          "description": "A pale pink satin top cut on a slant over the hips."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Long Black Skirt",
+          "description": "A long black skirt, matte against the satin, falls to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Sculpted Hat",
+          "description": "A tall sculpted hat in dark folded fabric."
+        },
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Beaded Ornament",
+          "description": "A large beaded ornament is pinned at the shoulder of the halter gown."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Fishtail Gown",
+          "description": "The long black gown fits close and flares at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Embroidered Bodice",
+          "description": "Marzena Wozniak in a strapless ivory gown embroidered with silver."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Tiered Lace Hem",
+          "description": "The skirt ends in tiers of pale lace."
+        },
+        {
+          "x": 45,
+          "y": 10,
+          "label": "Sculpted Hat",
+          "description": "A large hat of folded metallic fabric sits high on the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Ruffled Off-Shoulder Neckline",
+          "description": "Romina Lanaro in a black gown with a ruffled neckline off the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Horizontal Bands",
+          "description": "The body of the gown is made of narrow horizontal bands."
+        },
+        {
+          "x": 55,
+          "y": 80,
+          "label": "Tiered Fishtail Hem",
+          "description": "The hem flares out in layered black tiers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Embellished Bodice",
+          "description": "Tiiu Kuik in an ivory gown with a bodice covered in dark beaded flowers."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Ivory Satin Skirt",
+          "description": "A full ivory satin skirt falls straight to the floor."
+        },
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Pointed Hat",
+          "description": "A small pointed hat sits on one side of the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Jewelled Neckline",
+          "description": "A strapless brown gown with a jewelled trim along the neckline."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Banded Fishtail",
+          "description": "The flared skirt is marked with wide bands of lighter colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Fringed Beaded Bodice",
+          "description": "Morgane Dubled in a black gown with a bodice hung with bead fringe."
+        },
+        {
+          "x": 65,
+          "y": 20,
+          "label": "Shoulder Brooch",
+          "description": "A jewelled brooch sits on the bare shoulder above the bodice."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Fishtail Train",
+          "description": "The skirt spreads out into a wide fishtail on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Beaded Bustier",
+          "description": "Sena Cech in a white and black beaded bustier."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Satin Bow",
+          "description": "A large black satin bow is tied at the waist."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Embroidered Fishtail Skirt",
+          "description": "A black fishtail skirt scattered with pale embroidered flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Chartreuse Gown",
+          "description": "A sleeveless chartreuse gown, one of the few bright colours in the show."
+        },
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Black Flower Trim",
+          "description": "A black flower and a long black stem run down the front of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pale Mauve Gown",
+          "description": "Natalia Belova in a pale mauve satin gown with thin straps."
+        },
+        {
+          "x": 82,
+          "y": 62,
+          "label": "Organza Wrap",
+          "description": "A wide sheer wrap floats out around the arms."
+        },
+        {
+          "x": 45,
+          "y": 8,
+          "label": "Jewelled Cap",
+          "description": "A dark cap trimmed with a jewelled flower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Black Fishtail Gown",
+          "description": "Davinia Mulimbi in a black gown with a deep V neckline."
+        },
+        {
+          "x": 80,
+          "y": 45,
+          "label": "Beaded Shawl",
+          "description": "A sheer shawl edged with beads hangs from the arm."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Flower at the Waist",
+          "description": "A black fabric flower is pinned at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Beaded Strapless Bodice",
+          "description": "Martina Pavlowska in a strapless gown covered in rows of dark beads."
+        },
+        {
+          "x": 70,
+          "y": 85,
+          "label": "Flared Fishtail Hem",
+          "description": "The hem flares out widely as she walks."
+        },
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Beaded Bag",
+          "description": "A small beaded bag hangs from her wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Off-Shoulder Jacket",
+          "description": "Bianca Klamt in a short silver-grey jacket worn off the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Champagne Fishtail Skirt",
+          "description": "A long champagne satin skirt flares out at the floor."
+        },
+        {
+          "x": 37,
+          "y": 70,
+          "label": "Beaded Bag",
+          "description": "A tiny beaded bag hangs from her hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Bead-Covered Gown",
+          "description": "Michelle Alves closes the show in a strapless gown covered in glittering beads."
+        },
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Beaded Cap",
+          "description": "A close-fitting cap covered in the same beads."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Fishtail Hem",
+          "description": "The narrow gown flares slightly at the hem."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Giorgio Armani",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Class Dynamics & Anti-Elitism | Anti-Consumerism & Institutional Critique",
+    "theories": "Class Distinctions and Signalling | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Reflective & Refractive Media | Animal Protein Fibres",
+    "geography": "Paris (Chambre Syndicale) | Italian Industrial Excellence",
+    "anatomy": "Linear Elongation | Sartorial Restriction",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "In January 2005, at the age of 70, Giorgio Armani showed his first haute couture collection in Paris, under a new name, Armani Privé. Couture is made to measure, by hand, for a small number of private clients, and by then the circle of houses still doing it had been shrinking for years.\n\nArmani was not starting from nothing. He had dressed film stars for the red carpet for a long time, and couture gave those one-off evening gowns a proper home. To make them, he set up an atelier of about twenty seamstresses at his company's base in Milan. The clothes were made in Italy and shown in Paris.\n\nThe timing was pointed. The show took place on 24 January, and the Academy Award nominations were announced the next day. Stylists for nominated actresses were already asking to see the dresses before the show.",
+    "strategy": "The collection is 31 evening looks built almost entirely on one shape: a long, close-fitting line that hugs the body to the knee and then flares out into a fishtail hem. It opens with a black tulle jacket embroidered with crystals and a long champagne satin skirt that breaks into a stiff, petal-shaped hem, a hemline that comes back through the show.\n\nThe variety is in the top half. Necklines are strapless, off the shoulder, halter or cut on one shoulder, and bodices are covered in crystal, beads and bead fringe. Most of the show is black and neutral shades, with a few breaks into pale mauve and a sharp chartreuse.\n\nEvery model wears a close-fitting cap or a sculpted hat, and many carry a tiny beaded bag that swings from the wrist. The show ends with a strapless column covered from top to hem in glittering beads.",
+    "critique": "This is a confident debut because it knows exactly who it is for. Armani does not try to reinvent couture. He applies his own restraint to it, refining one silhouette across 31 looks until each version is precise, and the result is a clear, coherent statement rather than a scattered first attempt.\n\nThe same discipline is also the weakness, because the fishtail line barely changes from the first look to the last. Couture is the one place where a designer can afford to take risks with shape and technique, and this collection rarely does. The new ideas are in the hats and the beadwork, not in the cut, so the show feels more like a showroom of finished orders than an experiment.\n\nIt is also frankly commercial, which explains both its polish and its caution. Timing the show for the day before the award nominations and building an atelier to serve a film-star clientele shows that these dresses were made to be photographed on a red carpet. Judged on that aim, they succeed. Judged as couture, a form meant to push what clothes can be, they play safe."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive"
+  },
+  "vibes": [
+    "fishtail gowns",
+    "crystal beading",
+    "red carpet",
+    "sculpted hats",
+    "black and champagne"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Armani Privé Spring 2005 Couture",
+      "publication": "Vogue Runway",
+      "date": "2005-01-24",
+      "url": "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
+      "type": "review",
+      "note": "Written at the time of the show. The page is dated 23 January in New York time, which is already 24 January in Paris."
+    },
+    {
+      "title": "Armani Privé Spring 2005 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2005-01-24",
+      "url": "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in most looks. The gallery places look 21 after the designer's bow, so it is not used here."
+    },
+    {
+      "author": "Tim Blanks",
+      "title": "Show Time!",
+      "publication": "The New York Times",
+      "date": "2005-02-06",
+      "url": "https://www.nytimes.com/2005/02/06/magazine/show-time.html",
+      "type": "article",
+      "note": "Written two weeks after the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    },
+    {
+      "author": "Jack Moss",
+      "title": "Armani Privé celebrates 20 years with a glittering show",
+      "publication": "Wallpaper*",
+      "date": "2025-01-29",
+      "url": "https://wallpaper.com/fashion-beauty/armani-prive-ss-2025-20th-anniversary-show",
+      "type": "article",
+      "note": "Written twenty years later, at the line's anniversary show. Used only to confirm when the line began."
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 07:34:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:12:33 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -433,6 +433,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/chalayan-ss98</guid>
     <description>Hussein Chalayan's spring/summer 1998 show in London moved from white to red to black and ended with models in black chadors of different lengths, the last one naked beneath a face veil. It asked what covering and uncovering a woman's body means.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Hermès AW 1998 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/hermes-aw98</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/hermes-aw98</guid>
+    <description>Martin Margiela's first collection for Hermès, shown in Paris in March 1998, set aside his radical reputation for quiet, beautifully made clothes in camel, grey, brown and black, worn by older women, many of them former models, in the Hermès shop.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Olivier Theyskens AW 1998 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/theyskens-aw98</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/theyskens-aw98</guid>
+    <description>Olivier Theyskens's first Paris show, in 1998, mixed black leather corsets, long trailing gowns and old family linens with red embroidered veins and hearts, mannequin hands gripping models' heads and pale powdered faces. Nothing shown was for sale.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/theyskens-aw98/theyskens-aw98-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Elie Saab AW 2003 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/saab-aw03</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/saab-aw03</guid>
+    <description>Elie Saab's first official Paris couture show, in July 2003, after the city's couture body invited him to join its calendar: short glittering dresses, sheer chiffon gowns, coin belts and furs, ending with veiled bridal gowns in silver and ivory.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/saab-aw03/saab-aw03-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Giorgio Armani SS 2005 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/armani-prive-ss05</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/armani-prive-ss05</guid>
+    <description>Giorgio Armani's first haute couture collection, shown in Paris in January 2005 at the age of 70 under the name Armani Privé: 31 evening looks, most cut in a long fishtail line, many beaded with crystal and aimed at the red carpet.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

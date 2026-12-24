@@ -1,0 +1,467 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "hermes-aw98",
+  "title": "Hermès AW 1998",
+  "subtitle": "",
+  "year": 1998,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Martin Margiela's first collection for Hermès, shown in Paris in March 1998, set aside his radical reputation for quiet, beautifully made clothes in camel, grey, brown and black, worn by older women, many of them former models, in the Hermès shop.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-01.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Long Open Coat",
+          "description": "A long black coat hangs open almost to the ankle, over a dark top and trousers."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Dark Round-Neck Top",
+          "description": "A plain dark plum top with a round neck under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 55,
+          "label": "Long Camel Coat",
+          "description": "A collarless camel coat falls almost to the ankle and is worn open."
+        },
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Long Pendant",
+          "description": "A long cord carries a small brown pendant down the front of the coat."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Dark Leather Boots",
+          "description": "Flat dark leather boots are worn instead of heels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Short-Sleeved Sweater",
+          "description": "A dark grey sweater with short sleeves and a high neck."
+        },
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Long Gloves",
+          "description": "Long dark gloves reach above the elbow and fill the gap the short sleeves leave."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Black Trousers",
+          "description": "Loose black trousers fall straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Deep V Tunic",
+          "description": "A navy tunic cut in a deep V shows the white high-necked sweater beneath."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Long Navy Coat",
+          "description": "A long navy coat swings open and almost touches the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Long Camel Dress",
+          "description": "A long camel dress with long sleeves falls to mid-calf."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Tall Leather Boots",
+          "description": "Flat dark leather boots show under the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Belted Dark Shirt",
+          "description": "A dark brown shirt with a wide collar, held in by a thin belt over wide trousers."
+        },
+        {
+          "x": 69,
+          "y": 62,
+          "label": "Black Leather Handbag",
+          "description": "She carries a structured black leather handbag at her side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Black Vareuse",
+          "description": "A black tunic with a deep V opening shows a dark grey sweater beneath."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Wide Black Trousers",
+          "description": "Wide black trousers fall to the floor under the long tunic."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Grey V-Neck Tunic",
+          "description": "A pale grey wool tunic with a deep V, worn over a dark sweater."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Dark Skirt and Boots",
+          "description": "A long dark skirt meets tall dark boots below the tunic."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Long Camel Coat",
+          "description": "Gunilla Lindblad in a long camel coat worn open over a camel tunic."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Brown Wide Trousers",
+          "description": "Loose brown trousers fall over flat brown shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-10.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 40,
+          "label": "Double-Breasted Jacket",
+          "description": "A camel double-breasted jacket worn under a matching long coat."
+        },
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Long Camel Coat",
+          "description": "The long camel coat hangs open from the shoulders almost to the floor."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Grey Trousers",
+          "description": "Wide grey trousers are worn under the camel jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Grey V-Neck Tunic",
+          "description": "A pale grey tunic with a deep V and long sleeves, worn over black trousers."
+        },
+        {
+          "x": 67,
+          "y": 48,
+          "label": "Coat Over the Arm",
+          "description": "A dark coat is carried folded over one arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Knitted High-Neck Tunic",
+          "description": "A long grey knitted tunic with a high neck, worn over camel trousers."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Long Camel Coat",
+          "description": "A camel coat worn open, falling almost to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-13.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 43,
+          "label": "Long Pendant",
+          "description": "A long cord hangs a small pendant over a navy dress."
+        },
+        {
+          "x": 30,
+          "y": 62,
+          "label": "Long Navy Coat",
+          "description": "A long navy coat worn open over the dress."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "Tall Black Boots",
+          "description": "Flat black boots show under the long navy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Thin Black Belt",
+          "description": "A thin black belt gathers a soft taupe shirt at the waist."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Wide Taupe Trousers",
+          "description": "Very wide trousers in the same taupe fall to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-15.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 36,
+          "label": "Sleeveless Sweater",
+          "description": "A pale grey sleeveless sweater with a high neck over wide grey trousers."
+        },
+        {
+          "x": 61,
+          "y": 62,
+          "label": "Carried Coat",
+          "description": "A light camel garment is carried rolled over one arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Short-Sleeved Sweater",
+          "description": "A grey sweater with short sleeves and a high neck."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Leather Trousers",
+          "description": "Wide trousers in black leather, worn with the short-sleeved sweater."
+        },
+        {
+          "x": 29,
+          "y": 51,
+          "label": "Long Gloves",
+          "description": "Long brown gloves cover the arms below the short sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-17.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 36,
+          "label": "Leather Vareuse",
+          "description": "A tunic in dark leather with a deep V, worn over a black top."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Long Black Skirt",
+          "description": "A long black skirt falls to mid-calf over brown boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-18.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Long Grey Coat",
+          "description": "A long grey wool coat with wide sleeves falls nearly to the floor."
+        },
+        {
+          "x": 45,
+          "y": 22,
+          "label": "White High Neck",
+          "description": "A white high-necked sweater shows at the top of the coat."
+        },
+        {
+          "x": 53,
+          "y": 94,
+          "label": "Brown Lace-Up Shoes",
+          "description": "Flat brown lace-up shoes instead of heels under the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Long Leather Coat",
+          "description": "A black leather coat cut long and loose, falling to the ankle."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Dark Sweater",
+          "description": "A plain dark sweater under the open leather coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hermes-aw98/hermes-aw98-20.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Sleeveless Dress Over Trousers",
+          "description": "A long sleeveless dress in a soft brown, cut with a V neck and worn over trousers."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Trousers Under the Dress",
+          "description": "Matching trousers show below the hem of the long dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Hermès",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Anti-Consumerism & Institutional Critique | Feminist Theory & The Subverted Gaze",
+    "theories": "Institutional Critique | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale) | French Bourgeois Tradition",
+    "anatomy": "Suspended Drape | Linear Elongation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Martin Margiela, a Belgian designer known for taking clothes apart and for never showing his face, was hired by Hermès in 1997 to design its women's ready-to-wear. The choice surprised people. Hermès was known above all for its leather goods and silk scarves, and Margiela for recycled materials and unfinished seams, so many expected him to shake the house up. Marc Jacobs, hired by Louis Vuitton the same year, also showed his first collection for his new house that season, and the two debuts were judged side by side.\n\nThe first collection was shown in Paris in March 1998, inside the Hermès shop, with handbags on the shelves behind the models. Instead of young professional models, Margiela cast older women, many of them former models, who walked in flat shoes and leather sneakers rather than heels.\n\nHe stayed at Hermès for twelve seasons, until 2003, and came back to the same few pieces each time, adjusting them rather than replacing them.",
+    "strategy": "The clothes are simple in outline and rich in material: camel hair, cashmere, fine wool and soft leather, in camel, grey, brown, navy and black. No prints or logos can be seen anywhere in the photos. Long coats fall almost to the ankle and hang open, usually over a sweater and wide trousers, so each look is built from a few loose layers rather than one striking piece.\n\nThe key new shape is the vareuse, a pullover tunic with a deep V cut down the front, shown here in black, pale grey and leather over a high-necked sweater. Other pieces carry small practical ideas: sweaters with short sleeves worn over long gloves, and a long sleeveless dress worn over matching trousers.\n\nThe casting does as much work as the clothes. By showing older women in the shop where the clothes would be sold, the show presented them as things a client would wear for years, not as a costume for one season.",
+    "critique": "This is one of the most quietly radical debuts of the 1990s, because it refused what everyone expected. At a time when big houses hired young designers to make noise with spectacular shows, Margiela chose to make no noise at all. Plain clothes in fine materials, worn by older women, argued that luxury lies in how long a garment lasts, not in how loudly it is announced.\n\nThe collection also shows that Margiela's own label and his Hermès work came from the same idea. Both push back against the fashion system's demand for constant newness and youth: his own line by recycling clothes and showing how they are made, Hermès by making pieces meant to be kept and worn for years. That link is easy to miss, because the Hermès clothes look so ordinary.\n\nThe weakness is the other side of the strength. Seen as runway photos, many looks are hard to tell apart, and a viewer who does not know the context sees only good camel coats. The ideas sit in the fabric, the fit and the casting, which a photograph cannot fully show. On its own the collection can feel too familiar to count as a statement, because its point only becomes clear across the many seasons that followed."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes"
+  },
+  "vibes": [
+    "quiet luxury",
+    "camel coats",
+    "older models",
+    "deep v tunics",
+    "no logos"
+  ],
+  "sources": [
+    {
+      "author": "Laird Borrelli-Persson",
+      "title": "Hermès Fall 1998 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1998-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes",
+      "type": "review",
+      "note": "The page is dated 1 March 1998, but it looks back on all twelve of his Hermès seasons, so it was written later."
+    },
+    {
+      "title": "Hermès Fall 1998 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1998-03-01",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in one look; Gunilla Lindblad is named from it. The gallery order does not follow the file numbers."
+    },
+    {
+      "author": "Constance C. R. White",
+      "title": "Review/Fashion; At Hermes and Vuitton, the Outsider's Delicate Touch",
+      "publication": "The New York Times",
+      "date": "1998-03-11",
+      "url": "https://www.nytimes.com/1998/03/11/style/review-fashion-at-hermes-and-vuitton-the-outsider-s-delicate-touch.html",
+      "type": "review",
+      "note": "Written at the time. Only the first part could be read."
+    },
+    {
+      "title": "Opening look from Martin Margiela's first collection at Hermès",
+      "publication": "MoMu - Fashion Museum Antwerp",
+      "url": "https://artsandculture.google.com/asset/hQGbL37HPmR8_A",
+      "type": "archive",
+      "note": "Museum record of the opening look, autumn/winter 1998-1999, shown on Google Arts & Culture."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "The untold story of Martin Margiela's time at Hermès",
+      "publication": "Dazed",
+      "date": "2017-03-27",
+      "url": "https://www.dazeddigital.com/fashion/article/35275/1/the-untold-story-of-martin-margielas-time-at-hermes-antwerp-momu-exhibition",
+      "type": "article"
+    },
+    {
+      "author": "Thom Bettridge",
+      "title": "The Philosopher King: Arch-Radical Martin Margiela's Tenure at Hermès 1997-2003",
+      "publication": "032c",
+      "date": "2017-06-07",
+      "url": "https://www.032c.com/blogs/fashion/margiela-hermes",
+      "type": "article"
+    }
+  ]
+}

@@ -3,10 +3,10 @@
  * Logic for bookmarks, recently viewed, and local storage.
  */
 
-import { $, resolveImgSrc, thumbSrc, BROKEN_ASSET } from './core-utils.js?v=7f768ac';
-import { AppState } from './core-state.js?v=7f768ac';
-import { getTranslation } from './translations.js?v=7f768ac';
-import { safeCover } from './categories.js?v=7f768ac';
+import { $, resolveImgSrc, thumbSrc, BROKEN_ASSET } from './core-utils.js?v=985a811';
+import { AppState } from './core-state.js?v=985a811';
+import { getTranslation } from './translations.js?v=985a811';
+import { safeCover } from './categories.js?v=985a811';
 
 export function getBookmarks() {
   try { return JSON.parse(localStorage.getItem('lexicon-bookmarks') || '[]'); } catch(e) { return []; }
