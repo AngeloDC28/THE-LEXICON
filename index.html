@@ -399,6 +399,9 @@
                 <optgroup label="Designer" data-i18n-group="sort_group_designer"><option value="brand-az">Designer A–Z</option><option value="brand-za">Designer Z–A</option></optgroup>
               </select>
             </label>
+            <button id="btn-mobile-filter" class="mobile-filter-btn" type="button" aria-label="Open filter panel">
+              <span>FILTER</span><span class="mf-count hidden" id="mobile-filter-count"></span><span>▾</span>
+            </button>
             <span id="current-view-label" class="hidden lg:inline t-mono-xs font-mono font-bold uppercase tracking-wider opacity-50">VISUAL</span>
           </div>
         </div>
@@ -572,10 +575,6 @@
           </div>
         </div>
 
-        <!-- Mobile filter button (visible only on small screens) -->
-        <button id="btn-mobile-filter" class="mobile-filter-btn" type="button" aria-label="Open filter panel">
-          <span>FILTER</span><span class="mf-count hidden" id="mobile-filter-count"></span><span>▾</span>
-        </button>
 
         <!-- Mobile bottom-sheet filter -->
         <div id="mobile-filter-sheet" class="mobile-sheet hidden" role="dialog" aria-modal="true" aria-label="Filter archive">
@@ -825,10 +824,11 @@
               <span class="t-mono-xs font-bold font-mono uppercase tracking-[0.2em]" id="mobile-notes-title">Forensic Notes</span>
               <button type="button" id="btn-close-mobile-notes" aria-label="Close notes" class="text-lg font-bold leading-none px-2 min-h-[44px] min-w-[44px] flex items-center justify-center">×</button>
             </div>
-            <div class="grid grid-cols-3 gap-px bg-black/20 dark:bg-white/20 shrink-0" role="tablist" aria-label="Forensic note types">
+            <div id="mobile-notes-tabs" class="grid grid-cols-4 gap-px bg-black/20 dark:bg-white/20 shrink-0" role="tablist" aria-label="Note types">
               <button type="button" role="tab" data-mobile-note="provenance" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Provenance</button>
               <button type="button" role="tab" data-mobile-note="critique" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Critique</button>
               <button type="button" role="tab" data-mobile-note="strategy" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Strategy</button>
+              <button type="button" role="tab" data-mobile-note="theory" aria-selected="false" aria-controls="mobile-notes-body" class="mobile-note-tab t-mono-xs font-bold font-mono uppercase tracking-wider py-3 min-h-[44px] bg-bone dark:bg-darkBase">Theory</button>
             </div>
             <div id="mobile-notes-body" role="tabpanel" class="flex-1 overflow-y-auto p-5 t-mono-base leading-relaxed font-mono"></div>
           </div>

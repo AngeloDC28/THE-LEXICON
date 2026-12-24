@@ -2566,13 +2566,22 @@ function showMobileNote(type) {
   const labels = {
     provenance: getTranslation('note_provenance', lang),
     critique:   getTranslation('note_critique', lang),
-    strategy:   getTranslation('note_strategy', lang)
+    strategy:   getTranslation('note_strategy', lang),
+    theory:     getTranslation('note_theory', lang)
   };
+  // The same section colours as the desktop notes (index.css --note-*).
   const colors = {
-    provenance: { bg: '#E6FF00', fg: '#000' },
-    critique:   { bg: '#FF0000', fg: '#fff' },
-    strategy:   { bg: '#0000FF', fg: '#fff' }
+    provenance: { bg: 'var(--note-prov)',   fg: '#000' },
+    critique:   { bg: 'var(--note-crit)',   fg: '#000' },
+    strategy:   { bg: 'var(--note-strat)',  fg: '#000' },
+    theory:     { bg: 'var(--note-theory)', fg: '#000' }
   };
+  // Show a tab only for the sections this show has; four fit one row.
+  const tabs = [...document.querySelectorAll('.mobile-note-tab')];
+  tabs.forEach(t => { t.hidden = !entry.notes[t.dataset.mobileNote]; });
+  const tabRow = $('mobile-notes-tabs');
+  if (tabRow) tabRow.style.gridTemplateColumns = `repeat(${tabs.filter(t => !t.hidden).length || 1}, minmax(0, 1fr))`;
+  if (!entry.notes[type]) type = ['provenance', 'critique', 'strategy', 'theory'].find(k => entry.notes[k]) || type;
   let raw = entry.notes[type] || '';
   let text = getTranslation(raw, lang).replace(/\[cite:\s*\d+\]/g, '').replace(/—/g, ' —').replace(/--/g, ' —').trim();
   const titleEl = $('mobile-notes-title');
@@ -2589,7 +2598,7 @@ function showMobileNote(type) {
   document.querySelectorAll('.mobile-note-tab').forEach(t => {
     const isActive = t.dataset.mobileNote === type;
     t.setAttribute('aria-selected', String(isActive));
-    if (isActive) {
+    if (isActive && colors[type]) {
       t.style.background = colors[type].bg;
       t.style.color      = colors[type].fg;
     } else {
