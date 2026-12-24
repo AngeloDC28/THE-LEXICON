@@ -1,0 +1,26 @@
+{
+  "id": "browne-aw12",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The publisher's description says Fashion at the Edge finds a dark side in experimental fashion, a preoccupation with death, trauma, alienation and decay, and asks what these themes say about consumer culture and contemporary anxieties. It analyses the designers, photographers and spectacular shows of the 1990s and argues that fashion voices some of Western culture's deepest concerns",
+      "in": "theory",
+      "sources": [
+        "https://yalebooks.yale.edu/book/9780300270952/fashion-at-the-edge/"
+      ]
+    },
+    {
+      "claim": "A library record of the book notes that it was originally published in 2003",
+      "in": "theory",
+      "sources": [
+        "https://ci.nii.ac.jp/ncid/BB14526844"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
