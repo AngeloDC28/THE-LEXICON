@@ -8,6 +8,10 @@ import { AppState } from './core-state.js?v=2063761';
 import { getTranslation } from './translations.js?v=2063761';
 import { safeCover } from './categories.js?v=2063761';
 
+// The graph is drawn in white on a dark ground in both themes, so it uses
+// the accent's dark-theme value (oxide lifted to 6.3:1 on black).
+const accent = () => '#C4807A';
+
 // Track active simulation cleanup across re-opens
 let _cancelSim = null;
 let _currentView = 'graph'; // 'graph' | 'list'
@@ -180,15 +184,15 @@ function renderGraph(entry, connections, callbacks, container) {
     const radius = node.isCurrent ? 16 : Math.max(5, 5 + node.degree * 1.2);
     const circle = document.createElementNS(NS, 'circle');
     circle.setAttribute('r', radius);
-    circle.setAttribute('fill', node.isCurrent ? '#CCFF00' : 'rgba(255,255,255,0.85)');
-    circle.setAttribute('stroke', node.isCurrent ? '#CCFF00' : 'rgba(255,255,255,0.2)');
+    circle.setAttribute('fill', node.isCurrent ? accent() : 'rgba(255,255,255,0.85)');
+    circle.setAttribute('stroke', node.isCurrent ? accent() : 'rgba(255,255,255,0.2)');
     circle.setAttribute('stroke-width', node.isCurrent ? '3' : '1');
     g.appendChild(circle);
 
     const label = document.createElementNS(NS, 'text');
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('dy', `${radius + 10}px`);
-    label.setAttribute('fill', node.isCurrent ? '#CCFF00' : 'rgba(255,255,255,0.5)');
+    label.setAttribute('fill', node.isCurrent ? accent() : 'rgba(255,255,255,0.5)');
     label.setAttribute('font-size', '7');
     label.setAttribute('font-family', 'ui-monospace,monospace');
     label.setAttribute('pointer-events', 'none');
@@ -209,8 +213,8 @@ function renderGraph(entry, connections, callbacks, container) {
       });
       // Hover highlight
       g.addEventListener('mouseenter', () => {
-        circle.setAttribute('fill', '#CCFF00');
-        label.setAttribute('fill', '#CCFF00');
+        circle.setAttribute('fill', accent());
+        label.setAttribute('fill', accent());
       });
       g.addEventListener('mouseleave', () => {
         circle.setAttribute('fill', 'rgba(255,255,255,0.85)');

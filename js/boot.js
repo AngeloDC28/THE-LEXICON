@@ -82,10 +82,11 @@ try { if (localStorage.getItem('lexicon-intro-dismissed-v2')) document.documentE
 (function() {
   var saved;
   try { saved = localStorage.getItem('lexicon-theme'); } catch(e) {}
-  if (saved === 'light') {
-    document.documentElement.classList.remove('dark');
-  } else {
+  // Light (bone and graphite) is the default; dark only if the reader chose it.
+  if (saved === 'dark') {
     document.documentElement.classList.add('dark');
+  } else {
+    document.documentElement.classList.remove('dark');
   }
   var overlay = document.getElementById('boot-overlay');
   var root    = document.getElementById('app-root');

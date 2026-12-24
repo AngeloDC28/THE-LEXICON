@@ -1,11 +1,13 @@
 /* Styles for the static pages (/about, /glossary, /privacy, /terms), written
    by .github/scripts/generate-static-pages.mjs. External, not inline: the
    site's CSP (style-src 'self') blocks inline styles. Same language as the
-   app: black, bone, acid yellow #CCFF00, mono labels, serif reading text. */
+   app: bone and graphite (or black in dark mode), oxide red accent, Inter for
+   navigation, IBM Plex Mono for labels, EB Garamond for reading text. */
 :root {
   --bg: #0A0A0A; --fg: #FAF9F6; --muted: rgba(250,249,246,0.72); --line: rgba(250,249,246,0.2);
-  --acid: #CCFF00;
-  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --acid: #C4807A;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --serif: 'EB Garamond', Georgia, 'Times New Roman', serif;
   color-scheme: dark;
 }
@@ -16,10 +18,10 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 a:hover { color: var(--acid); }
 a:focus-visible { outline: 2px solid var(--acid); outline-offset: 2px; }
 .skip { position: absolute; left: -9999px; }
-.skip:focus { left: 16px; top: 16px; background: var(--acid); color: #000; padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 16px; top: 16px; background: var(--acid); color: var(--bg); padding: 8px 12px; z-index: 10; }
 
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px;
-  padding: 12px 16px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 13px;
+  padding: 12px 16px; border-bottom: 1px solid var(--line); font-family: var(--ui); font-size: 13px;
   letter-spacing: 0.14em; text-transform: uppercase; }
 .bar .logo { font-weight: 700; letter-spacing: 0.25em; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .bar nav { display: flex; gap: 20px; }
@@ -44,7 +46,7 @@ strong { color: var(--fg); font-weight: 600; }
 .jump a { min-width: 32px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); text-decoration: none; }
 .gloss { margin: 0; }
 .term { padding: 14px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
-.term:target { background: rgba(204,255,0,0.08); }
+.term:target { background: rgba(196,128,122,0.12); }
 .term dt { font-family: var(--mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acid); margin-bottom: 4px; }
 .term dd { margin: 0; }
 
@@ -55,8 +57,8 @@ strong { color: var(--fg); font-weight: 600; }
 /* Light theme: set by js/page-theme.js from the theme picked in the app
    (it used to follow the device setting, so a reader who chose light in the
    app could land on a dark About page). */
-html.light { --bg: #F5F5F0; --fg: #0A0A0A; --muted: rgba(10,10,10,0.75); --line: rgba(10,10,10,0.2); color-scheme: light; }
-html.light .eyebrow, html.light .term dt, html.light .bar nav a[aria-current="page"] { color: #4d6600; }
-html.light .ideas li { border-left-color: #0A0A0A; }
-html.light .term:target { background: rgba(204,255,0,0.35); }
-html.light a:hover { color: #4d6600; }
+html.light { --bg: #FAF9F6; --fg: #242424; --muted: rgba(36,36,36,0.75); --line: #D9D5CD; --acid: #6B3735; color-scheme: light; }
+html.light .eyebrow, html.light .term dt, html.light .bar nav a[aria-current="page"] { color: var(--acid); }
+html.light .ideas li { border-left-color: #242424; }
+html.light .term:target { background: rgba(107,55,53,0.10); }
+html.light a:hover { color: var(--acid); }

@@ -13,10 +13,13 @@ module.exports = {
         overlay: '#FDFCF0',
         darkBase: '#0A0A0A',
         darkSurface: '#111111',
-        acid: '#CCFF00',
+        // The accent (oxide red), themed by CSS variables in index.css.
+        acid: 'rgb(var(--acid-rgb) / <alpha-value>)',
+        onacid: 'var(--on-acid)',
       },
       fontFamily: {
-        mono: ['"JetBrains Mono"', '"Cascadia Code"', '"Fira Code"', 'monospace'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', '"Cascadia Code"', 'monospace'],
+        ui: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
         serif: ['"EB Garamond"', 'Georgia', 'serif'],
       },
     },
@@ -43,7 +46,7 @@ module.exports = {
     // Opacity steps used in conditional ternaries
     { pattern: /^opacity-(0|10|20|30|40|50|60|70|80|90|100)$/ },
     // Color/opacity combinations for dynamic tag colors
-    { pattern: /^(bg|text|border)-(white|black|acid|bone|darkBase|darkSurface)(\/\d+)?$/ },
+    { pattern: /^(bg|text|border)-(white|black|acid|onacid|bone|darkBase|darkSurface)(\/\d+)?$/ },
     { pattern: /^text-white\/\d+$/ },
     { pattern: /^text-black\/\d+$/ },
     // Animation classes toggled by JS
