@@ -3,10 +3,10 @@
  * Nexus connections panel with force-directed graph and list views.
  */
 
-import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=985a811';
-import { AppState } from './core-state.js?v=985a811';
-import { getTranslation } from './translations.js?v=985a811';
-import { safeCover } from './categories.js?v=985a811';
+import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=1a2784f';
+import { AppState } from './core-state.js?v=1a2784f';
+import { getTranslation } from './translations.js?v=1a2784f';
+import { safeCover } from './categories.js?v=1a2784f';
 
 // Track active simulation cleanup across re-opens
 let _cancelSim = null;

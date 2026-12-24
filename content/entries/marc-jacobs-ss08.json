@@ -1,0 +1,513 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "marc-jacobs-ss08",
+  "title": "Marc Jacobs SS 2008",
+  "subtitle": "",
+  "year": 2008,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Marc Jacobs's spring/summer 2008 show in New York started more than two hours late and then ran backwards, opening with his bow and ending with the first look. The clothes looked half-finished, with linings and underwear left on show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-01.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Fitted Black Bodice",
+          "description": "Lera Sheremata in a fitted black bodice on thin straps."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "White Embroidery",
+          "description": "Fine white embroidery spreads like branches across the skirt."
+        },
+        {
+          "x": 25,
+          "y": 72,
+          "label": "Layered Tulle Skirt",
+          "description": "The skirt is built from uneven layers of black tulle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Draped Black Satin",
+          "description": "Du Juan in black satin draped across the body from one shoulder."
+        },
+        {
+          "x": 37,
+          "y": 72,
+          "label": "High Slit",
+          "description": "The long skirt is slit high up the front of the leg."
+        },
+        {
+          "x": 27,
+          "y": 45,
+          "label": "Long Black Gloves",
+          "description": "Long black gloves reach well above the elbow on both arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Floral Print Dress",
+          "description": "Marina Panova in a long dress printed with bright, scattered flowers."
+        },
+        {
+          "x": 24,
+          "y": 40,
+          "label": "Polka-Dot Gloves",
+          "description": "Black gloves with white dots reach above the elbow."
+        },
+        {
+          "x": 42,
+          "y": 26,
+          "label": "Sheer Black Yoke",
+          "description": "A band of sheer black fabric sits above the sweetheart neckline."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Floral Gown",
+          "description": "Behati Prinsloo in a long navy gown with a bright flower print."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Black Sleeve Panel",
+          "description": "A short black sleeve panel sits on one shoulder."
+        },
+        {
+          "x": 64,
+          "y": 57,
+          "label": "Lifted Skirt",
+          "description": "She lifts the long skirt to one side as she walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Flower Print Dress",
+          "description": "Bruna Sottili in a full navy dress printed with large painted flowers."
+        },
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Orange Gloves",
+          "description": "Long orange gloves add a bright clash of colour."
+        },
+        {
+          "x": 70,
+          "y": 42,
+          "label": "Draped Side Fold",
+          "description": "A large fold of fabric gathers at one hip of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Navy Coat Dress",
+          "description": "Kasia Struss in a long navy coat with a row of buttons down the front."
+        },
+        {
+          "x": 42,
+          "y": 27,
+          "label": "Beaded Necklaces",
+          "description": "Strands of pale blue beads hang over the collar."
+        },
+        {
+          "x": 39,
+          "y": 78,
+          "label": "Pale Blue Trousers",
+          "description": "Pale blue trousers show beneath the long navy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Lilac Tweed Jacket",
+          "description": "Ania Trublaska in a short lilac tweed jacket with three-quarter sleeves."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Lilac Trousers",
+          "description": "Loose lilac trousers in a thin, slightly sheer fabric."
+        },
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Pearl Necklaces",
+          "description": "Several long strands of pearls hang over the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red Sweater",
+          "description": "Laragh McCann in a cropped red sweater with a ribbed hem."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Pale Green Skirt",
+          "description": "A narrow pale green skirt with a long slit at the front."
+        },
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Quilted Red Bag",
+          "description": "A quilted red bag hangs from her hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 55,
+          "label": "Khaki Slip Dress",
+          "description": "Jessica Stam in a plain khaki slip dress on thin straps."
+        },
+        {
+          "x": 40,
+          "y": 39,
+          "label": "Gold Chain Belt",
+          "description": "A thin gold chain belt sits at the waist."
+        },
+        {
+          "x": 42,
+          "y": 12,
+          "label": "Black Fringe Headpiece",
+          "description": "A stiff black fringe headpiece covers the forehead."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-10.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Pink Trench Dress",
+          "description": "Anna-Mariya Urazhevskaya in a short, sleeveless pink trench belted at the waist."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Black Leather Glove",
+          "description": "A long black leather glove covers one arm."
+        },
+        {
+          "x": 58,
+          "y": 70,
+          "label": "Dark Layer Below",
+          "description": "A dark, sheer layer shows below the hem, like a slip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-11.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Navy Jacket",
+          "description": "Snejana Onopka in a navy jacket with a wide collar and pocket flaps."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Cropped Trousers",
+          "description": "Matching navy trousers end just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-12.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 50,
+          "label": "White Printed Panel",
+          "description": "Anna Barsukova in a dress with a panel of white shapes printed on black."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Black Satin Drape",
+          "description": "Black satin drapes over one shoulder and arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Pink Halter Dress",
+          "description": "Lily Donaldson in a long pink dress with a high halter neck."
+        },
+        {
+          "x": 42,
+          "y": 24,
+          "label": "Draped Neck",
+          "description": "The neck is draped high around the throat."
+        },
+        {
+          "x": 22,
+          "y": 60,
+          "label": "Pink Handbag",
+          "description": "A small bright pink bag is held in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-14.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Tulle Skirt",
+          "description": "Magdalena Frackowiak in a full dark tulle skirt over satin."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Turquoise Flowers",
+          "description": "Turquoise fabric flowers trail diagonally across the dress."
+        },
+        {
+          "x": 30,
+          "y": 55,
+          "label": "Turquoise Gloves",
+          "description": "Long turquoise gloves match the colour of the flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Number 10 Jersey Dress",
+          "description": "Nasya Piankouskaya in a lilac T-shirt dress printed with the number 10."
+        },
+        {
+          "x": 43,
+          "y": 85,
+          "label": "Black Ankle Boots",
+          "description": "Short black boots finish the look below bare legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Number 9 Jersey Dress",
+          "description": "Pilar Solchaga in a loose pink T-shirt dress printed with the number 9."
+        },
+        {
+          "x": 28,
+          "y": 57,
+          "label": "Black Clutch",
+          "description": "A small black bag is held in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Brown Shirt",
+          "description": "Cicely Telman in a loose brown shirt, unbuttoned at the neck."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Brown Shorts",
+          "description": "Short brown shorts match the colour of the shirt."
+        },
+        {
+          "x": 25,
+          "y": 68,
+          "label": "Two Bags",
+          "description": "She carries two bags, one with a bright yellow handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Sequined Dress",
+          "description": "Catherine McNeil in a dark red sequined dress with a cowl neck."
+        },
+        {
+          "x": 52,
+          "y": 10,
+          "label": "Novelty Glasses",
+          "description": "A pair of oversized novelty glasses sits on top of the head."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Pink Shoes",
+          "description": "Bright pink shoes add a clash with the dark red sequins."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Sequined Tunic",
+          "description": "Anabela Belikova in a long dark sequined tunic over grey layers."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Lilac Trousers",
+          "description": "Cropped lilac trousers show below the long sequined tunic."
+        },
+        {
+          "x": 33,
+          "y": 30,
+          "label": "Lace Sleeve",
+          "description": "A short black lace sleeve covers one shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-20.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 40,
+          "label": "Turquoise Jacket",
+          "description": "Masha Tyelna in an oversized turquoise jacket worn over the shoulders."
+        },
+        {
+          "x": 35,
+          "y": 80,
+          "label": "Red Sequined Panel",
+          "description": "A long panel of red sequins hangs to the floor."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Sheer Striped Trousers",
+          "description": "Sheer trousers with pale stripes are worn under the sequins."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Marc Jacobs",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Institutional Critique | Deconstructionist Logic (Derrida)",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "New York (CFDA)",
+    "anatomy": "Deconstructed Assembly | Membrane and Transparency",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Marc Jacobs showed his spring/summer 2008 collection in New York in September 2007. It was one of the most anticipated shows of the season, and it began about two hours late.\n\nWhen it did start, it ran backwards. Jacobs came out first and took his bow. Then all the models walked out together, as they normally would at the very end. After that the looks came one at a time in reverse order, evening dresses first and day clothes last, ending with the first look of the collection.\n\nThe clothes were as unusual as the running order. Many looked half-finished, as if the models had been sent out before they were fully dressed.",
+    "strategy": "The collection is about the moment of getting dressed, or undressed. Slips and underwear show beneath dresses, some dresses hang from their visible linings, and printed underwear appears on the outside of slip dresses. Some suits and skirts are slit high up the leg.\n\nThe range is wide. There is a black tulle evening gown with white embroidery, black satin draped from one shoulder, bright flower prints on navy and white, a lilac tweed jacket over lilac trousers, a red sweater over a pale green skirt, plain navy suiting and a khaki slip dress with a gold chain belt. Two loose T-shirt dresses are printed with football numbers, 9 and 10. Dark sequined dresses and tunics come near the end of the gallery.\n\nThe hair is huge and backcombed, with tiny hats, bows and headpieces perched on top. Looks that showed underwear openly or were sheer are left out of the photos here, so this selection looks more covered than the show was.",
+    "critique": "Running the show backwards could easily have been only a stunt. It works because it matches the clothes. A fashion show normally builds from day clothes to evening and ends with the designer's bow, a ritual so fixed that audiences hardly notice it. Reversing it makes the ritual visible, in the same way the clothes make visible the slips, linings and underwear that are usually hidden. Both the show and the clothes are turned inside out.\n\nThe same idea explains why so many looks are awkward. Hems fall at odd lengths, slits sit in unexpected places and layers seem to have been put on in a hurry. That awkwardness is deliberate, because the collection is about the moment before everything is in place, and it is more interesting than polish would have been.\n\nThe weakness is the delay, because starting two hours late turned the evening into a test of the audience's patience. The wait became a story of its own and competed with the clothes, which deserved the full attention."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs"
+  },
+  "vibes": [
+    "backwards show",
+    "half-dressed",
+    "visible linings",
+    "backcombed hair",
+    "football jerseys"
+  ],
+  "sources": [
+    {
+      "author": "Nicole Phelps",
+      "title": "Marc Jacobs Spring 2008 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2007-09-09",
+      "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Marc Jacobs Spring 2008 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2007-09-09",
+      "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in each look. The gallery opens with a photo of the designer."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "A Designer Gives Lessons on What’s Sexy",
+      "publication": "The New York Times",
+      "date": "2007-09-12",
+      "url": "https://www.nytimes.com/2007/09/12/fashion/shows/12FASHION.html",
+      "type": "review",
+      "note": "Written the same week. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    },
+    {
+      "author": "Faran Krentcil",
+      "title": "Marc Jacobs is Out of Order",
+      "publication": "Fashionista",
+      "date": "2007-09-11",
+      "url": "https://fashionista.com/2007/09/marc-jacobs-is-out-of-order",
+      "type": "article",
+      "note": "Written the day after the show by someone in the audience."
+    }
+  ]
+}

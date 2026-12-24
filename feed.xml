@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 08:12:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:48:05 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -461,6 +461,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/armani-prive-ss05</guid>
     <description>Giorgio Armani's first haute couture collection, shown in Paris in January 2005 at the age of 70 under the name Armani Privé: 31 evening looks, most cut in a long fishtail line, many beaded with crystal and aimed at the red carpet.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/armani-prive-ss05/armani-prive-ss05-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Christopher Kane SS 2007 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/kane-ss07</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/kane-ss07</guid>
+    <description>Christopher Kane's first collection at London Fashion Week, in September 2006: tight, short dresses made of stretch bands like elastic bandages, in neon orange, yellow and lime, cinched with clip belts and later covered in lace, ruffles and patchwork.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/kane-ss07/kane-ss07-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Hussein Chalayan SS 2007 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/chalayan-ss07</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/chalayan-ss07</guid>
+    <description>Hussein Chalayan's &quot;One Hundred and Eleven&quot;, shown in Paris in October 2006: light, pieced dresses and wide hats, and a set of motorised dresses that changed shape on their own, moving through a century of fashion history on the runway.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Marc Jacobs SS 2008 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/marc-jacobs-ss08</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/marc-jacobs-ss08</guid>
+    <description>Marc Jacobs's spring/summer 2008 show in New York started more than two hours late and then ran backwards, opening with his bow and ending with the first look. The clothes looked half-finished, with linings and underwear left on show.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/marc-jacobs-ss08/marc-jacobs-ss08-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Valentino SS 2008 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/valentino-ss08</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/valentino-ss08</guid>
+    <description>Valentino Garavani's last couture show, held in Paris in January 2008 after 45 years in fashion: pastel day coats and suits, flower prints, black and white, and long evening gowns, ending with every model in the same red gown.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

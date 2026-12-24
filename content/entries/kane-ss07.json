@@ -1,0 +1,531 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "kane-ss07",
+  "title": "Christopher Kane SS 2007",
+  "subtitle": "",
+  "year": 2007,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Christopher Kane's first collection at London Fashion Week, in September 2006: tight, short dresses made of stretch bands like elastic bandages, in neon orange, yellow and lime, cinched with clip belts and later covered in lace, ruffles and patchwork.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Orange Bandage Dress",
+          "description": "Marina Peres opens the show in a short dress of vivid orange stretch bands."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Clip Belt",
+          "description": "A chunky clip belt fastens at the waist over the bands."
+        },
+        {
+          "x": 45,
+          "y": 56,
+          "label": "Lace Hem",
+          "description": "A narrow edge of pale lace finishes the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Neon Yellow Dress",
+          "description": "Ana Mihajlovic in a tight neon yellow dress cut off the shoulder."
+        },
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Folded White Collar",
+          "description": "A white collar is folded back across the bust."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Neon Belt",
+          "description": "Irina Lazareanu in a brown bandage dress with a neon yellow belt."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Pink Zip",
+          "description": "A bright pink zip runs down the whole front of the dress."
+        },
+        {
+          "x": 37,
+          "y": 23,
+          "label": "Pink Lapels",
+          "description": "Small pink lapels fold out at the neckline."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Green Bandage Dress",
+          "description": "Daiane Conterato in a strapless lime green dress of stretch bands."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Frilled Side Panels",
+          "description": "Panels of pale frills run down both sides of the skirt."
+        },
+        {
+          "x": 45,
+          "y": 17,
+          "label": "Rope Necklace",
+          "description": "A thick twisted necklace sits at the base of the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Red Bandage Dress",
+          "description": "A tight red dress of stretch bands with a pink zip down the front."
+        },
+        {
+          "x": 30,
+          "y": 23,
+          "label": "Strap Shoulders",
+          "description": "Straps cross the shoulders and the tops of the arms."
+        },
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Pink Clip Belt",
+          "description": "A pink clip belt fastens at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 50,
+          "label": "White Bandage Dress",
+          "description": "A tight white dress of stretch bands cut off the shoulder."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Lime Zip",
+          "description": "A lime green zip runs down the front of the white dress."
+        },
+        {
+          "x": 70,
+          "y": 22,
+          "label": "Frilled Shoulders",
+          "description": "Small pale frills sit on top of each shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Royal Blue Dress",
+          "description": "A royal blue bandage dress with a high halter neck."
+        },
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Frilled Armholes",
+          "description": "Pale frills edge the armholes and soften the hard blue."
+        },
+        {
+          "x": 51,
+          "y": 52,
+          "label": "Pink Zip",
+          "description": "A pink zip runs down the front of the blue dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 28,
+          "label": "Off-Shoulder Black Top",
+          "description": "Kim Noorda in a black top cut off the shoulders with puffed sleeves."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Turquoise Skirt",
+          "description": "A short full skirt in turquoise sits over the bands."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Lace Hem",
+          "description": "A deep edge of pale lace hangs below the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Patchwork Skirt",
+          "description": "Vlada Roslyakova in a skirt pieced from bright squares of colour."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Draped Off-Shoulder Top",
+          "description": "A loose brown top is draped across the chest and off one shoulder."
+        },
+        {
+          "x": 44,
+          "y": 17,
+          "label": "Beaded Necklace",
+          "description": "A thick beaded necklace sits at the base of the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Patchwork Top",
+          "description": "Milana Keller in a short top pieced from bright squares and edged with frills."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "White Bandage Skirt",
+          "description": "A tight white skirt of stretch bands sits below the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Turquoise Bandeau",
+          "description": "Tanya Dziahileva in a turquoise band worn across the chest and off the shoulders."
+        },
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Blue Patchwork Skirt",
+          "description": "The skirt is pieced from squares in blues and black."
+        },
+        {
+          "x": 29,
+          "y": 25,
+          "label": "Frilled Edges",
+          "description": "Pale frills trim the ends of the bandeau."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Cut-Out Halter Top",
+          "description": "Alyona Osmanova in a black halter top with cut-outs at the chest."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Pleated Skirt",
+          "description": "A short grey pleated skirt edged with black lace."
+        },
+        {
+          "x": 55,
+          "y": 34,
+          "label": "Neon Belt",
+          "description": "A neon yellow clip belt fastens at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Neon Bow",
+          "description": "Agnes Buzala in a neon yellow top tied with a large bow at the waist."
+        },
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Layered Skirt",
+          "description": "A pale layered skirt sits over a short yellow underskirt."
+        },
+        {
+          "x": 35,
+          "y": 24,
+          "label": "Off-Shoulder Neckline",
+          "description": "The yellow top is cut straight across, off the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Purple Lace Bodice",
+          "description": "Tatyana Usova in a purple dress with lace worked across the bust."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Yellow Belt",
+          "description": "A neon yellow clip belt fastens at the waist."
+        },
+        {
+          "x": 40,
+          "y": 46,
+          "label": "Ruffled Skirt",
+          "description": "The short skirt is covered in purple ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Orange Embellished Dress",
+          "description": "Alana Zimmer in a short orange dress covered in raised decoration."
+        },
+        {
+          "x": 32,
+          "y": 40,
+          "label": "Frilled Cuffs",
+          "description": "Wide pale frills finish the sleeves at the elbow."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Ring Details",
+          "description": "Metal rings and cords are worked across the bodice."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Ruffled Front",
+          "description": "Karmen Pedaru in a pink and lime dress with ruffles down the front."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Red Belt",
+          "description": "A red clip belt fastens at the waist."
+        },
+        {
+          "x": 45,
+          "y": 52,
+          "label": "Pink Patchwork Hem",
+          "description": "The skirt is pieced from patches in pinks and reds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Lime and Beige Dress",
+          "description": "Maryna Linchuk in a dress that pairs neon lime with beige."
+        },
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Embroidered Bodice",
+          "description": "Shell shapes in yellow and beige are embroidered across the bust."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Lace Hem",
+          "description": "A wide band of pale lace finishes the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-18.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Hot Pink Dress",
+          "description": "Ana Mihajlovic in a hot pink dress with pale lace panels."
+        },
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Shell Embroidery",
+          "description": "Pink shell shapes are embroidered over the bust."
+        },
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Coral Belt",
+          "description": "A coral clip belt fastens at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Pink Pleated Skirt",
+          "description": "Marina Peres in a short hot pink pleated skirt with a lace hem."
+        },
+        {
+          "x": 32,
+          "y": 33,
+          "label": "Frilled Sleeves",
+          "description": "The short beige sleeves end in wide, pale frills."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Neon Belt",
+          "description": "A neon yellow clip belt fastens at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kane-ss07/kane-ss07-20.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Blue Ruffles",
+          "description": "Daiane Conterato closes the show in a dress hung with bright blue ruffles."
+        },
+        {
+          "x": 44,
+          "y": 44,
+          "label": "Striped Panels",
+          "description": "Panels of blue, green and yellow run down the front."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Turquoise Belt",
+          "description": "A turquoise clip belt fastens at the waist."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christopher Kane",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Postmodern Pastiche | Camp and Kitsch Subversion",
+    "gender": "Womenswear",
+    "materials": "Elastomeric Compounds | Assembled Non-Textile Hardware",
+    "geography": "London (BFC) | London Underground / Club Culture",
+    "anatomy": "Compressed Proportions | Sartorial Restriction",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Christopher Kane is a Scottish designer who studied at Central Saint Martins in London. His graduation collection, shown in early 2006, won a prize and drew attention at once. Six months later, in September 2006, he showed his first collection at London Fashion Week, for spring/summer 2007.\n\nHe ran the label with his sister Tammy, who had studied textiles and worked with him on the clothes and the business. By the time of the show he already had a reputation, and the audience included people who had come to London that week largely to see what he would do next.",
+    "strategy": "Almost every look is the same short, tight dress, made from bands of stretch fabric that wrap the body like elastic bandages. The show opens with one in vivid orange, followed by neon yellow, lime green and red. Many have a zip running down the front in a contrasting colour, and a chunky clip belt fastens at the waist.\n\nThe interest is in the colour pairings: red with pink, royal blue with pink, lime with beige. As the show goes on, the plain bands give way to decoration. Lace hems, frilled shoulders and cuffs, patchwork panels, metal rings and embroidered shell shapes cover more and more of each dress.\n\nThe length and the fit never change. The last look is a blue and green dress hung with ruffles, cut to the same short, close shape as the first.",
+    "critique": "This is a remarkably sure first show, because it commits completely to one idea and carries it out with real energy. The colours are loud and the pairings are odd, but they are chosen with care, and the steady build-up of decoration gives the show a clear direction from start to finish.\n\nThe shape itself is not new, which limits how original the show can claim to be. The tight, stretchy party dress was a fixture of early nineties glamour, and Kane's version owes a lot to it. What he adds is colour and surface: neon where there had been black, and lace and ruffles where there had been bare bands.\n\nThe repetition is both a strength and a risk. Seen together, the identical silhouette makes the collection look like a single confident statement. But it also means every look depends on one body type and one length, so the show tells you a great deal about how the dresses should be decorated and very little about how they might change."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane"
+  },
+  "vibes": [
+    "neon bandage dresses",
+    "clip belts",
+    "clashing colour",
+    "lace frills",
+    "nineties party"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Christopher Kane Spring 2007 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2006-09-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Christopher Kane Spring 2007 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2006-09-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in most looks."
+    },
+    {
+      "title": "Christopher Kane, Spring / Summer 2007",
+      "publication": "British Fashion Council",
+      "date": "2006",
+      "url": "https://artsandculture.google.com/asset/nAH0tyQ3hOvFHw",
+      "type": "archive",
+      "note": "The British Fashion Council's own record of the show, on Google Arts & Culture. It names Tatyana Usova in the purple dress (photo 14)."
+    },
+    {
+      "title": "Christopher Kane",
+      "publication": "SHOWstudio",
+      "url": "https://www.showstudio.com/contributors/christopher_kane",
+      "type": "article",
+      "note": "Contributor biography of the designer."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "Mad About London",
+      "publication": "The New York Times",
+      "date": "2006-09-24",
+      "url": "https://www.nytimes.com/2006/09/24/fashion/mad-about-london.html",
+      "type": "article",
+      "note": "Written the same week. Partly read: the page stops at a subscription wall, and Kane is mentioned only briefly in the part before it."
+    }
+  ]
+}

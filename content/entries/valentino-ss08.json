@@ -1,0 +1,537 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "valentino-ss08",
+  "title": "Valentino SS 2008 Couture",
+  "subtitle": "",
+  "year": 2008,
+  "season": "Couture-SS",
+  "published": "2026-12-24",
+  "summary_plain": "Valentino Garavani's last couture show, held in Paris in January 2008 after 45 years in fashion: pastel day coats and suits, flower prints, black and white, and long evening gowns, ending with every model in the same red gown.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Satin Top",
+          "description": "Natalia Vodianova opens the show in a pale satin top with a boat neck."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Flower Shapes Skirt",
+          "description": "A short skirt is covered in large pale flower shapes."
+        },
+        {
+          "x": 45,
+          "y": 10,
+          "label": "Sculpted Headpiece",
+          "description": "A sculpted pale pink headpiece curls above the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Pale Pink Coat",
+          "description": "Olga Sherer in a pale pink coat with wide three-quarter sleeves."
+        },
+        {
+          "x": 70,
+          "y": 57,
+          "label": "Short Pale Gloves",
+          "description": "Short pale gloves finish the sleeves of the coat."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Large Buttons",
+          "description": "A few large buttons close the front of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Yellow Swing Coat",
+          "description": "Erin Heatherton in a bright yellow coat that flares out from the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Round Collar",
+          "description": "A small rounded collar sits close to the neck."
+        },
+        {
+          "x": 66,
+          "y": 48,
+          "label": "Cream Gloves",
+          "description": "Cream gloves are pushed down around the wrists."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Fitted Yellow Jacket",
+          "description": "Anna Chyzh in a short, fitted yellow jacket with a high collar."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Pencil Skirt",
+          "description": "A matching yellow skirt narrows to just below the knee."
+        },
+        {
+          "x": 73,
+          "y": 47,
+          "label": "Cream Gloves",
+          "description": "Cream gloves reach up over the wrist to the forearm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 50,
+          "label": "Long White Coat",
+          "description": "Alexandra Tomlinson in a long white coat worn open."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Lace Dress",
+          "description": "A pale lace dress shows under the open coat."
+        },
+        {
+          "x": 35,
+          "y": 13,
+          "label": "Wide White Hat",
+          "description": "A white hat with a very wide brim hides the eyes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "White Trench Coat",
+          "description": "Kim Noorda in a white trench coat with deep pockets."
+        },
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Wide Belt",
+          "description": "A wide belt in the same white cloth cinches the waist."
+        },
+        {
+          "x": 46,
+          "y": 22,
+          "label": "Wrapped Collar",
+          "description": "A wide collar wraps high around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Off-Shoulder Collar",
+          "description": "Elsa Sylvan in a deep white collar that sits off the shoulders."
+        },
+        {
+          "x": 60,
+          "y": 70,
+          "label": "Flower Print Dress",
+          "description": "A loose dress printed with large pale yellow flowers."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Olive Bow",
+          "description": "A soft olive bow hangs below the collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Printed Jacket",
+          "description": "Yana Karpova in a pale gold jacket printed with soft flowers."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Matching Skirt",
+          "description": "A narrow skirt in the same printed cloth."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Matching Belt",
+          "description": "A wide belt in the same cloth sits at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-09.jpg",
+      "hotspots": [
+        {
+          "x": 78,
+          "y": 45,
+          "label": "Pink Swing Coat",
+          "description": "Flavia de Oliveira in a full pink coat with wide sleeves."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Printed Shift",
+          "description": "A white shift printed with pink flowers shows beneath."
+        },
+        {
+          "x": 38,
+          "y": 41,
+          "label": "Pink Gloves",
+          "description": "Bright pink gloves match the colour of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Orange Shift",
+          "description": "Tatyana Usova in a pale orange shift under a pink coat."
+        },
+        {
+          "x": 25,
+          "y": 50,
+          "label": "Pink Trapeze Coat",
+          "description": "A light pink coat flares out wide from the shoulders."
+        },
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Embroidered Panels",
+          "description": "Square embroidered panels decorate the front of the shift."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-11.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 60,
+          "label": "Flower Print Coat",
+          "description": "Natasha Poly in a bright pink and orange flower print coat."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Violet Bow",
+          "description": "A large violet satin bow ties at the waist."
+        },
+        {
+          "x": 28,
+          "y": 30,
+          "label": "Wide Sleeves",
+          "description": "Short, wide sleeves stand out from the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Strapless Black Bodice",
+          "description": "Anna Tokarska in a fitted strapless black dress."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Rosette Skirt",
+          "description": "The skirt is covered in black fabric rosettes."
+        },
+        {
+          "x": 25,
+          "y": 72,
+          "label": "Sheer Black Layer",
+          "description": "A sheer black layer trails out at one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "White Short-Sleeved Top",
+          "description": "Lindsay Ellingson in a crisp white top with short sleeves."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Full Black Skirt",
+          "description": "A full black skirt stands out from the hips."
+        },
+        {
+          "x": 36,
+          "y": 43,
+          "label": "White Inset Blocks",
+          "description": "Blocks of white are set into the top of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Pointed Hem",
+          "description": "Elsa Sylvan in a white dress whose hem is cut into sharp black and white points."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Black Belt",
+          "description": "A narrow black belt marks the waist of the dress."
+        },
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Puffed Sleeves",
+          "description": "Small puffed sleeves are edged in a band of black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-15.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Pink Satin Ballgown",
+          "description": "Magdalena Frackowiak in a full pink satin ball skirt."
+        },
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Embroidered Bodice",
+          "description": "The bodice is covered in pale flower embroidery."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Magenta Sash",
+          "description": "A magenta sash ties at the waist and falls to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Pale Green Satin Gown",
+          "description": "Katarina Ivanovska in a long column of pale green satin."
+        },
+        {
+          "x": 55,
+          "y": 25,
+          "label": "Pale Blue Bodice",
+          "description": "Pale blue panels form a V across the bodice."
+        },
+        {
+          "x": 82,
+          "y": 75,
+          "label": "Long Overskirt",
+          "description": "A long pale overskirt spreads out behind her."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Flowered Hat",
+          "description": "A wide yellow hat is piled with fabric flowers."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Flower Print Gown",
+          "description": "Alexandra Tomlinson in a long yellow gown printed with violet flowers."
+        },
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Violet Sash",
+          "description": "A violet sash wraps around the high waist of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-18.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Pink and Orange Ballgown",
+          "description": "Natasha Poly in a full ballgown printed in orange and pink."
+        },
+        {
+          "x": 55,
+          "y": 20,
+          "label": "Flowered Shoulder",
+          "description": "A spray of pink and orange fabric flowers covers one shoulder."
+        },
+        {
+          "x": 70,
+          "y": 42,
+          "label": "Pink Opera Gloves",
+          "description": "Long bright pink gloves reach above the elbow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "White Dinner Dress",
+          "description": "Anna Tokarska in a long white dinner dress with short sleeves."
+        },
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Beaded Collar",
+          "description": "The collar is outlined in silver crystal beading."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Beaded High Waist",
+          "description": "A band of silver beading marks a raised waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss08/valentino-ss08-20.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 60,
+          "label": "White Satin Gown",
+          "description": "Natalia Vodianova in a long one-shouldered gown of white satin."
+        },
+        {
+          "x": 36,
+          "y": 21,
+          "label": "Knotted Shoulder Strap",
+          "description": "A knot of satin sits on the single shoulder strap."
+        },
+        {
+          "x": 72,
+          "y": 45,
+          "label": "Long White Gloves",
+          "description": "Long white gloves reach well above the elbow."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Valentino",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Class Distinctions and Signalling | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "Paris (Fédération de la Haute Couture) | Italian Industrial Excellence",
+    "anatomy": "Tailored Rigidity | Suspended Drape",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "After 45 years in fashion, Valentino Garavani showed his last couture collection in Paris in January 2008. It was the spring/summer 2008 collection.\n\nThe show was held in a large tent in the grounds of the Rodin Museum. The audience was full of loyal clients, friends and former models, and many of the guests came dressed in his clothes.\n\nThe ending was planned around the colour most closely tied to his name. Images of models in red were projected along the walls of the tent, and then all the models came out together, each in the same red gown. Valentino walked the runway after them and the audience stood to applaud.\n\nThat red finale is not in the gallery used here, which ends with the last single look and a photo of the designer himself.",
+    "strategy": "The collection was not a retrospective, but it covered everything the house was known for.\n\nIt opened with day clothes, which many couturiers no longer showed: wool coats in pale pink, ice blue and yellow with small gloves, neat pastel suits and a long white trench coat. Then came flower prints, on a coat in pink and orange, on a soft gold suit and on loose dresses, often with gloves to match. One light pink coat flares out over an orange shift.\n\nA run of black and white followed, with full skirts, bows and hems cut into sharp points. The evening gowns were long and fluid, in satin and chiffon, draped from one shoulder, wrapped in ruffles or decorated with fabric flowers. One white dinner dress has short sleeves and a collar outlined in crystal beading. The last look in the gallery is a one-shouldered white satin gown.\n\nSheer lace and beaded dresses are left out of the photos here.",
+    "critique": "This farewell does not look back in sorrow, and that is its strength. Rather than restaging old successes, Valentino showed a full collection in his own language, and the clothes make the case for his work better than a retrospective could have. The day coats show particular care, because they are the kind of clothes most couture houses had stopped showing at all.\n\nThe weakness is that the collection belongs to an idea of the polished, correct lady that was already fading, because it dresses a client who wants to look elegant rather than new. Much of it could have been shown ten or twenty years earlier. That is also why it is a fitting end: it shows exactly the kind of fashion that left with him.\n\nThe red finale works because it does in one image what the whole collection does slowly. Every model in the same red gown turns the house's signature into a final statement, and the designer walking alone after them makes it clear whose signature it was."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino"
+  },
+  "vibes": [
+    "red finale",
+    "pastel coats",
+    "matching gloves",
+    "flower prints",
+    "farewell"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Valentino Spring 2008 Couture",
+      "publication": "Vogue Runway",
+      "date": "2008-01-22",
+      "url": "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Valentino Spring 2008 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2008-01-22",
+      "url": "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in each look. The gallery ends with a photo of the designer and does not include the red finale."
+    },
+    {
+      "author": "Sarah Shard",
+      "title": "Valentino saves his signature red until last",
+      "publication": "FashionNetwork",
+      "date": "2008-01-23",
+      "url": "https://au.fashionnetwork.com/news/Valentino-saves-his-signature-red-until-last,27340.html",
+      "type": "article",
+      "note": "News agency report written the day of the show."
+    },
+    {
+      "author": "Suzy Menkes",
+      "title": "Valentino says goodbye with flowers",
+      "publication": "The New York Times",
+      "date": "2008-01-23",
+      "url": "https://www.nytimes.com/2008/01/23/style/23iht-web-0123-rvalen.9450466.html",
+      "type": "review",
+      "note": "Written the day of the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    }
+  ]
+}

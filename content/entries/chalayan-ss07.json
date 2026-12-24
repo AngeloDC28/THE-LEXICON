@@ -1,0 +1,502 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chalayan-ss07",
+  "title": "Hussein Chalayan SS 2007",
+  "subtitle": "One Hundred and Eleven",
+  "year": 2007,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Hussein Chalayan's \"One Hundred and Eleven\", shown in Paris in October 2006: light, pieced dresses and wide hats, and a set of motorised dresses that changed shape on their own, moving through a century of fashion history on the runway.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 10,
+          "label": "Sculpted Wide Hat",
+          "description": "Elise Crombez opens the show under a huge round hat."
+        },
+        {
+          "x": 62,
+          "y": 25,
+          "label": "Fabric from the Brim",
+          "description": "Lengths of printed fabric fall from the brim of the hat."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Draped Printed Dress",
+          "description": "A short dress in a small print, draped and wrapped at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Folded Hat",
+          "description": "Heather Marks wears a wide hat of folded printed fabric."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Printed Smock Dress",
+          "description": "A loose printed dress falls in a rounded shape to the knee."
+        },
+        {
+          "x": 35,
+          "y": 28,
+          "label": "Puffed Sleeves",
+          "description": "Short sleeves are gathered into soft, rounded puffs at the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Wide-Brimmed Hat",
+          "description": "Emina Cunmulaj wears a soft grey hat with a very wide brim."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Grey Parka",
+          "description": "A long grey parka falls straight to the knee."
+        },
+        {
+          "x": 37,
+          "y": 52,
+          "label": "Hands in Pockets",
+          "description": "Her hands rest in pockets set into the sides of the parka."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Floppy Hat",
+          "description": "Caroline Trentini wears a grey hat with a wide, floppy brim."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Grey Hooded Top",
+          "description": "A loose grey hooded top is gathered at the waist."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "White Shorts",
+          "description": "Long white shorts sit below the grey top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Tied White Top",
+          "description": "A sleeveless white top is knotted at the front of the neck."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Tweed Skirt",
+          "description": "A straight skirt in grey tweed ends at the knee."
+        },
+        {
+          "x": 40,
+          "y": 10,
+          "label": "Wide Hat",
+          "description": "A wide dark hat shades the face and shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Navy Halter Top",
+          "description": "Iekeliene Stange in a navy halter top with white trim."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "White Trousers",
+          "description": "Wide white trousers fall straight to the floor."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "White Hat",
+          "description": "A white hat with a wide brim turned up at the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Navy Jacket",
+          "description": "Fabiana Semprebom in a short navy jacket edged with white piping."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "White Shorts",
+          "description": "Full white shorts end just above the knee."
+        },
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Folded Hat",
+          "description": "A black hat folded into points with a white panel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Piped White Dress",
+          "description": "Julia Dunstall in a white dress outlined with fine dark piping."
+        },
+        {
+          "x": 60,
+          "y": 58,
+          "label": "Flared Hem",
+          "description": "The hem flares out in soft white layers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Pale Yellow Dress",
+          "description": "Alison Nix in a short pale yellow dress with a full skirt."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Grey V Panel",
+          "description": "A grey panel forms a deep V at the front."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Tulle Underskirt",
+          "description": "A layer of tulle shows below the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Metallic Dress",
+          "description": "Danijela Dimitrovska in a short dress pieced from metallic panels."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Pale Hem Band",
+          "description": "A wide pale band runs around the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Printed Blue Dress",
+          "description": "Darla Baker in a short dress in a blurred blue print."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Black V Neckline",
+          "description": "A black panel forms a deep V at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-12.jpg",
+      "hotspots": [
+        {
+          "x": 70,
+          "y": 35,
+          "label": "Metallic Trench",
+          "description": "Chanel Iman in a loose silver trench coat over a dark dress."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Tie Belt",
+          "description": "A belt is tied loosely at the waist of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Crossed Halter Straps",
+          "description": "Emanuela de Paula in a dress with dark straps crossed at the neck."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Printed Blue Dress",
+          "description": "The short dress is cut from a blurred blue print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Black Dress",
+          "description": "Anouck Lepere in a simple black dress that ends at the knee."
+        },
+        {
+          "x": 41,
+          "y": 21,
+          "label": "White Straps",
+          "description": "Wide white straps frame the plain black bodice at the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Sparkling Band",
+          "description": "A narrow sparkling band runs across the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Pale Green Skirt",
+          "description": "Lesly Masson in a short dress with a pale green layered skirt."
+        },
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Hooded Collar",
+          "description": "A dark collar rises up behind the neck like a hood."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Pieced Panels",
+          "description": "The bodice is pieced from pale grey and white panels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "High Ruffled Collar",
+          "description": "Eugenia Volodina stands in a long Victorian gown with a high ruffled collar."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Fitted Jacket",
+          "description": "A close-fitting jacket covers the bodice and upper arms."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Long Skirt",
+          "description": "The skirt falls all the way to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-17.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Raised Hemline",
+          "description": "The same gown with the front of its hem lifted above the knee."
+        },
+        {
+          "x": 30,
+          "y": 25,
+          "label": "Opened Collar",
+          "description": "The ruffled collar has opened out over the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Dropped-Waist Dress",
+          "description": "A pale dress with a dropped waist shows underneath the opened gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Metal Plate Dress",
+          "description": "Lindsay Ellingson in a short dress covered in rows of square metal plates."
+        },
+        {
+          "x": 35,
+          "y": 22,
+          "label": "Grey Shoulder Panels",
+          "description": "Plain grey panels cover the shoulders above the rows of plates."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Small Hat",
+          "description": "A small round hat sits high on the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-19.jpg",
+      "hotspots": [
+        {
+          "x": 75,
+          "y": 55,
+          "label": "Plates Spread Outward",
+          "description": "The same dress with its rows of plates lifted out from the body."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Wide Flat Hat",
+          "description": "A wide, flat hat has replaced the small one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss07/chalayan-ss07-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Ruffled Collar",
+          "description": "Milagros Schmoll in a pale dress with a soft ruffled collar."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Pale Trapeze Dress",
+          "description": "The dress widens from the chest to the hem."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Hussein Chalayan",
+    "era": "2000 to 2009; The Global Conglomerate Era",
+    "politics": "Techno-Politics & Digital Identities",
+    "theories": "Techno-Optimism and Accelerationism | Hauntology (Fisher)",
+    "gender": "Womenswear",
+    "materials": "Smart & Kinetic Textiles | Animal Protein Fibres",
+    "geography": "Paris (Chambre Syndicale) | Historical Revisionist / Period Archive",
+    "anatomy": "Adaptive Transformation | Mechanical Fluidity",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "By 2006 Hussein Chalayan had spent about ten years making clothes that carry ideas about technology, history and the body. His spring/summer 2007 collection, \"One Hundred and Eleven\", was shown in Paris in October 2006.\n\nAt its centre was a small set of dresses with motors and microchips hidden inside them, so that they could change shape by themselves while the model stood still. The idea was to show the history of fashion moving on a single body, at speed.\n\nTwo of these mechanical dresses are now held by a museum in Rotterdam, on long-term loan. Its records list them as silk organza, silk damask or crepe, beads or sequins, and mechanics.",
+    "strategy": "Most of the show is light and wearable. It opens with wide hats with fabric falling from the brims, a grey parka, navy and white tops over white shorts and trousers, and short dresses in metallic or printed fabric, cut from many pieced panels.\n\nThen come the mechanical dresses. In one, a model stands in a long, high-necked Victorian gown. The dress begins to move on its own: the collar opens, the jacket pulls back and the hem rises, until she is wearing a short beaded dress of the 1920s. Others move through other decades. One changes between a full-skirted shape of the 1950s and a short shift made of metal plates.\n\nThe photos here show the same model in the Victorian gown and then with its hem lifted, and another in the metal-plated dress before and after its panels spread outward. The show's last look, a model wearing nothing but a wide hat, is left out.",
+    "critique": "This is one of the rare shows where technology serves an idea rather than replacing one. The moving dresses make a point that would be hard to make any other way, because the audience watches decades of fashion pass across one body in a minute. That speed is the comment: fashion keeps recycling its own past, and the show runs the cycle so fast that it becomes visible.\n\nThe mechanical pieces are performances, not clothes anyone could wear, and on their own they could have looked like a magic trick. They avoid that because each change follows a real historical sequence, so the trick always means something.\n\nThe quieter dresses matter as much as the machines. Their pieced, layered panels use the same skill in a form people can actually wear, which shows that the ideas do not depend on motors. The weakness is that the two halves of the show feel far apart. The spectacle is so strong that the wearable clothes, though beautifully made, are easy to overlook."
+  },
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan"
+  },
+  "vibes": [
+    "self-changing dresses",
+    "fashion history at speed",
+    "wide hats",
+    "metal plates",
+    "pieced panels"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Chalayan Spring 2007 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2006-10-03",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan",
+      "type": "review",
+      "note": "Written at the time of the show."
+    },
+    {
+      "title": "Chalayan Spring 2007 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2006-10-03",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection",
+      "type": "archive",
+      "note": "The file names give the model in most looks. The gallery ends with a nude look and a photo of the empty stage, neither used here."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "Shape-Shifters With Microchips Walk the Runway",
+      "publication": "The New York Times",
+      "date": "2006-10-07",
+      "url": "https://www.nytimes.com/2006/10/07/fashion/shows/shapeshifters-with-microchips-walk-the-runway.html",
+      "type": "review",
+      "note": "Written the same week. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    },
+    {
+      "title": "One Hundred and Eleven, Mechanical Dress no. 2",
+      "publication": "Museum Boijmans Van Beuningen",
+      "date": "2007",
+      "url": "https://www.boijmans.nl/en/collection/artworks/142091/one-hundred-and-eleven-mechanical-dress-no-2",
+      "type": "archive",
+      "note": "Museum record: silk organza, silk damask, beads and mechanics, on loan since 2010."
+    },
+    {
+      "title": "One Hundred and Eleven, mechanical dress no. 5",
+      "publication": "Museum Boijmans Van Beuningen",
+      "date": "2007",
+      "url": "https://www.boijmans.nl/en/collection/artworks/144222/one-hundred-and-eleven-mechanical-dress-no-5",
+      "type": "archive",
+      "note": "Museum record: silk organza, silk crepe, linen, bias tape, sequins and mechanics, on loan since 2011."
+    }
+  ]
+}
