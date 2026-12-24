@@ -1,0 +1,20 @@
+{
+  "id": "REPLACE-WITH-ID",
+  "checked": "YYYY-MM-DD",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/<season>/<brand>/slideshow/collection",
+    "credit": "Photographer / Agency, exactly as the gallery prints it",
+    "ids": []
+  },
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Write out one fact the text states, in your own words",
+      "in": "summary | provenance | strategy | critique | hotspot 3.1",
+      "sources": ["https://the-url-of-a-source-listed-on-the-show"]
+    }
+  ],
+  "conflicts": [],
+  "unread": []
+}

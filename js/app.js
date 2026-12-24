@@ -2036,10 +2036,15 @@ function renderHero(archiveData) {
     slot.addEventListener('click', (e) => { if (!e.target.closest('.hero-controls, a, button')) openCurrent(); });
     slot.addEventListener('mouseenter', () => { hover = true; sync(); });
     slot.addEventListener('mouseleave', () => { hover = false; sync(); });
-    // Moving focus into the panel stops the rotation until the reader presses
-    // play (the usual rule for rotating panels). The play button itself is
-    // exempt, or pressing it would pause it again.
-    slot.addEventListener('focusin', (e) => { if (e.target !== pauseBtn && !userPaused) setPaused(true); });
+    // Keyboard focus moving into the panel stops the rotation until the
+    // reader presses play (the usual rule for rotating panels). Only keyboard
+    // focus: a mouse click on Next also focuses the button, and must not
+    // leave the rotation paused (hover already pauses it for mouse users).
+    // The play button itself is exempt, or pressing it would pause it again.
+    slot.addEventListener('focusin', (e) => {
+      const keyboard = e.target.matches?.(':focus-visible');
+      if (keyboard && e.target !== pauseBtn && !userPaused) setPaused(true);
+    });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(([en]) => { offscreen = !en.isIntersecting; sync(); }).observe(slot);
     }

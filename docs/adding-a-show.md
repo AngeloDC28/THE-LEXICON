@@ -1,0 +1,251 @@
+# Adding a show
+
+The standard every show on THE LEXICON meets, and the steps to get there.
+Most of it is checked by `npm run audit`, which runs in every build: a new
+show cannot go live until it passes. The parts a script can't judge
+(is this the right look? does the source really say that?) are marked
+**Check by eye** and are just as required.
+
+The rule behind all of it: **every photo is from the show it says, and
+every fact is from a source that was actually read.**
+
+---
+
+## 1. Before you start
+
+- **Pick the show for a reason.** It should have changed something:
+  how clothes are made, shown, worn or understood. Check it isn't already in
+  the archive, and that enough has been written about it to support three
+  notes (if the only coverage is a gallery and one blog post, pick another).
+- **Downloading photos needs the maintainer's go-ahead**, given in the
+  request (e.g. "you can download their photos from Vogue Runway"). That
+  covers the shows named. List what was saved afterwards.
+- **Rights.** Runway photos remain the photographers' and agencies'
+  copyright. Credit them exactly as the source prints it (step 7). Crediting
+  is not a licence; the maintainer decides what the site uses.
+
+## 2. Scaffold
+
+```
+npm run new-entry <brand>-<ss|aw><yy>      e.g. npm run new-entry rocha-aw23
+```
+
+This creates `content/entries/<id>.json` (dated today), the photo folder,
+`content/research/<id>.json`, and adds the show to `content/order.json`.
+Couture: season `Couture-SS` / `Couture-AW`, title ending `… AW 2011 Couture`.
+
+## 3. Read the gallery
+
+Use the show's own runway gallery, so every photo can be traced to a look
+number. Vogue Runway first:
+`https://www.vogue.com/fashion-shows/<spring-2023-ready-to-wear>/<brand>/slideshow/collection`
+
+**Confirm it is the right show:** designer, season and year on the page, and
+the look count against a review (a review that mentions "the opening look"
+or "the finale" should match look 1 and the last look).
+
+On the gallery page, run this in the browser (Claude's browser tools can run
+it) to read the looks in running order and the photo credit:
+
+```js
+const g = window.__PRELOADED_STATE__?.transformed?.runwayGalleries?.galleries
+  ?.find((x) => /collection/i.test(x.title || ''));
+const strip = (s) => String(s || '').replace(/<[^>]+>/g, '').trim();
+JSON.stringify({
+  url: location.href,
+  credit: [...new Set(g.items.map((i) => strip(i.desktopCredit || i.mobileCredit)))],
+  ids: g.items.map((i) => ((i.image?.sources?.sm?.url || '').split('/photos/')[1] || '').split('/')[0]),
+});
+```
+
+Put `url`, `credit` (one string, exactly as printed) and `ids` into the
+`gallery` block of `content/research/<id>.json`.
+
+**Not on Vogue Runway?** Use the best archive that has the show (a museum,
+the designer's own archive, a photo agency). Give each photo a `ref` link
+in the research file's `photos` instead of a `look` number, and set
+`photo_limits` if the archive can't meet the usual size or count (section 9).
+
+## 4. Choose and fetch the looks
+
+**13 to 20 looks** (a show can change this: section 9). Choose:
+
+- the **opening look** and the **finale**;
+- every look the sources single out (the ones the notes will talk about);
+- the rest so the set shows the collection's range: silhouettes, materials,
+  colours, not ten versions of one idea.
+
+**Check by eye, for every photo:**
+
+- full-length runway shot, head to feet, in the archive's portrait frame
+  (the audit checks the shape: 1.4–1.6 times as tall as wide);
+- the model and garment in focus; no motion blur, no heavy grain or
+  compression blocks;
+- no watermark, caption, logo, border, or screenshot edges;
+- not a backstage, detail, or front-row shot, unless the story needs it
+  (then say why in the research file's `conflicts` or a note);
+- each look once.
+
+Then:
+
+```
+npm run gallery -- fetch <id> 1,4,7,9,12,…     the chosen look numbers
+npm run optimize-images                         sizes, WebP copies, colours, fingerprints
+```
+
+`fetch` saves each look at full size as `<id>-01.jpg`, `<id>-02.jpg`… (within
+1000×1500), points the show's images at them, and records each photo's look
+number and fingerprint. The fingerprints let the audit prove later that the
+photos are still the ones matched to the gallery, that no photo appears twice,
+and that none is shared with another show.
+
+Photos you already have (or an older show): `npm run gallery -- match <id> --write`
+finds each photo among the gallery's looks and records it, or names the
+photos that aren't in this gallery (wrong show, wrong season, or another
+photographer's picture).
+
+## 5. Research
+
+Read before you write. Keep a list of every fact you will use, with where
+it came from: this becomes the `claims` list in step 8.
+
+**Sources, best first:**
+
+1. **Museum and archive records:** the Met, V&A, MoMu, The Museum at FIT,
+   Kyoto Costume Institute, LACMA, NGV, the Powerhouse, Palais Galliera.
+   Object records give dates, materials and makers.
+2. **Reviews from the time of the show:** Vogue Runway's review, the New York
+   Times, WWD, the Guardian, the Independent, the Telegraph, Interview, i-D,
+   Dazed. These say what the show was like on the day.
+3. **The designer's own words:** interviews, show notes, the house's archive.
+4. **Later long reads and books:** AnOther, SHOWstudio, exhibition
+   catalogues, monographs.
+
+**Rules:**
+
+- **Read it or drop it.** List only sources read in full. A paywall, a
+  sign-in, a bot check or a dead link means *unread*: put it in the research
+  file's `unread` list with the reason, never in the show's sources. Don't
+  route around a block.
+- **Two sources for anything checkable:** dates, venues, numbers (looks,
+  guests, kilos, prices), names, and who did what. One museum record is
+  enough for an object's own facts (materials, maker, date).
+- **At least one source from the time of the show, or a museum record.**
+  At least three sources, from at least two publications (the audit checks).
+- **Watch for other seasons.** The most common error in this archive has
+  been famous details borrowed from the designer's *other* shows. Check
+  every striking detail against a source that is about *this* show.
+- **Quotes** only if read in the original source, attributed, and short.
+- **When sources disagree**, say so in the text and record it under
+  `conflicts` (e.g. "maker remembers ash; the Met says elm").
+- **Never a source:** Wikipedia (use it to *find* sources), Pinterest,
+  Tumblr, resale listings, fan sites, AI-written summaries.
+- **People** are named only from captions, credits or sources, never
+  recognised by face.
+
+## 6. Write the entry
+
+Match the rest of the archive (the audit checks the numbers):
+
+| Field | Standard |
+|---|---|
+| `title` | `Brand SS 2023` (season and year must match the show) |
+| `subtitle` | the collection's own name if it has one, else empty |
+| `summary_plain` | 30–45 plain words: what happened and why it mattered |
+| `notes.provenance` | 90–300 words: date, venue, who, what was shown, how it was received at the time |
+| `notes.strategy` | 90–300 words: how it was made and staged, the ideas behind it, in the designer's terms |
+| `notes.critique` | 90–300 words: what it meant then and since, including criticism |
+| `tags` | all nine, using the values other shows use (see `js/modules/core-state.js`) |
+| `vibes` | exactly 5, lowercase, short |
+| `sources` | every source read and used, with `publication`, `date`, `url`, `type` (`archive` for museum records) |
+
+**House style:** plain English. Say what happened and what it meant. No
+theory formula ("engages with…", "it asserts…"), no padding, no film or
+cinema framing: the site is strictly fashion. Materials and techniques only
+when a source names them; otherwise describe what is visible ("a stiff,
+glossy fabric"), not a guess ("PVC").
+
+## 7. Hotspots and credit
+
+**Hotspots:** 1 to 3 per photo. Each has `x`/`y` (percent from the photo's
+left and top), a `label` of up to 7 words, and a `description` of 8 to 70
+words that says what is visible at that spot, with sourced context where it
+helps. Place each one on the thing it names.
+
+```
+npm run show:sheet -- <id>        draws every hotspot on its photo: tests/.sheets/<id>/
+```
+
+**Check by eye, every photo:** the dot sits on what the label names; the
+description matches what is visible *in that photo* (colour, cut, material
+as seen); nothing describes a different look. Whole sets of hotspots on the
+wrong photos have happened here before, and only this check catches it.
+
+**Credit:** `photo_credit` exactly as the gallery prints it (e.g.
+`Filippo Fior / Gorunway.com`), and `image_source` with the gallery's name
+and URL.
+
+## 8. Record the claims
+
+In `content/research/<id>.json`, list every fact the text states:
+
+```json
+{ "claim": "Shown on 30 September 2022 at the Musée des Arts et Métiers",
+  "in": "provenance",
+  "sources": ["https://www.dezeen.com/…", "https://fashionunited.uk/…"] }
+```
+
+At least 10 claims. Each cites URLs from the show's `sources`, and every
+listed source must be used by at least one claim. If a fact has no source,
+it comes out of the text. Set `checked` to the date you finished.
+
+## 9. Exceptions
+
+When a show genuinely can't meet a photo rule, set `photo_limits` in its
+research file, with the reason. The audit then holds it to those limits:
+
+```json
+"photo_limits": { "min": 9, "why": "The show had nine looks; all nine are here." }
+"photo_limits": { "min_long_side": 850, "min_short_side": 560,
+                  "why": "1966 show: the museum's scans are the largest copies that exist." }
+```
+
+Keys: `min`, `max`, `min_long_side`, `min_short_side`, `min_ratio`, `max_ratio`.
+
+## 10. Check and ship
+
+```
+npm run audit -- <id>        every finding for this show (notes marked · are for a person to look at)
+npm run preflight            full build, including the audit
+npm run test:flows
+npm run test:mobile
+npm run verify-deploy        builds the commit in a fresh checkout, as Vercel will
+```
+
+Commit, then push `main` only after `verify-deploy` passes on that commit.
+
+**Audit notes (·)** never fail the build: a photo that looks soft next to the
+rest of the archive, or one with a solid black edge band. Dim shows and dark
+1990s scans trip these too. Look, and use a better copy or crop if there is one.
+
+## Bringing an older show up to standard
+
+The 45 shows written before the audit are listed in
+`content/audit-legacy.json`; their findings are warnings
+(`npm run audit -- --legacy` lists them all). To bring one up to standard:
+read its gallery into a research file (step 3), run
+`npm run gallery -- match <id> --write`, record its claims (step 8), fix every
+finding from `npm run audit -- <id>`, then remove it from
+`content/audit-legacy.json`. From then on it is held to every rule.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run new-entry <id>` | entry, research file, photo folder, order |
+| `npm run gallery -- fetch <id> <looks>` | download chosen looks from the gallery and record them |
+| `npm run gallery -- match <id> [--write]` | find each photo among the gallery's looks |
+| `npm run optimize-images` | sizes, WebP copies, colours, fingerprints, quality scores |
+| `npm run show:sheet -- <id>` | photo sheets with hotspots drawn on, plus the show's text |
+| `npm run audit [-- <id> \| --legacy]` | photo, research and template checks |
+| `npm run verify-deploy` | build a commit as Vercel will, before pushing |

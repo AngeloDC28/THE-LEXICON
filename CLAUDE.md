@@ -8,9 +8,9 @@ classes of dumb suggestions.
 
 THE LEXICON is a static research archive of landmark runway collections,
 annotated for forensic visual / cultural analysis. Each entry has:
-- a stack of images (5–16 per show)
-- per-image **hotspots** with `x/y` percentage coords + label + analytical
-  description (typically 3 per image)
+- a stack of runway photos (13–20 per show; some older shows have fewer)
+- per-image **hotspots** with `x/y` percentage coords + label + description
+  (1–3 per image)
 - three structured **notes** (provenance, critique, strategy) per entry
 - a **tags** object across 9 taxonomy axes (brand, era, politics, theories,
   gender, materials, geography, anatomy, format)
@@ -41,10 +41,15 @@ which runs them all in order.
 |---|---|
 | `npm run check`               | Parse + duplicate-import + schema + asset + translation checks  |
 | `npm run preflight`           | sync-content-keys → build-data → build-translations → measure-images → check (run before every commit) |
-| `npm run new-entry <slug>`    | Scaffold a new entry JSON + folder + order registration         |
+| `npm run new-entry <slug>`    | Scaffold a new entry + research file + folder + order           |
+| `npm run gallery -- fetch/match` | Download chosen looks from the show's gallery / prove each photo is from it |
+| `npm run show:sheet -- <id>`  | Photo sheets with every hotspot drawn on (check them by eye)   |
+| `npm run audit [-- <id>]`     | Photo, research and template checks (runs in `check`)        |
+| `npm run verify-deploy`       | Build the current commit in a fresh checkout, as Vercel will   |
+| `npm run perf`                | Throttled-phone speed measurement of the home page              |
 | `npm run sync-content-keys`   | Walk entries → add new English strings as keys in en.json       |
 | `npm run translate-content`   | Fill missing keys in <lang>.json via Anthropic or Gemini API    |
-| `npm run optimize-images`     | Resize >2400px + write WebP siblings + re-measure dimensions    |
+| `npm run optimize-images`     | Cap at 1000×1500, WebP + small copies, colours, fingerprints, quality scores |
 | `npm run build-data`          | Regenerate database.js + data/ from content/entries/            |
 | `npm run build-translations`  | Regenerate translations.js from content/translations/           |
 | `npm run measure-images`      | Refresh image dimensions cache (header-parse, zero-dep)         |
@@ -74,6 +79,21 @@ which runs them all in order.
   The optimizer writes `.webp` siblings; render code prefers WebP via
   `<picture>` with JPG fallback.
 
+## Adding or rewriting a show
+
+Follow **docs/adding-a-show.md** step by step. What cannot be skipped:
+
+- Every photo comes from the show's own gallery and is matched to its look
+  number (`npm run gallery`); 13–20 photos unless the research file's
+  `photo_limits` says why not.
+- Every fact comes from a source that was read in full, and is recorded with
+  its source in `content/research/<id>.json`. Paywalled or blocked = unread:
+  never listed as a source. Two sources for dates, venues, numbers and names.
+- Check every hotspot on its photo with `npm run show:sheet`.
+- Downloading photos needs the maintainer's go-ahead for those shows.
+- `npm run audit` must pass; new shows are never added to
+  `content/audit-legacy.json`.
+
 ## Never do these
 
 - Hand-edit `database.js`, `js/modules/translations.js`, or
@@ -84,6 +104,12 @@ which runs them all in order.
 - Commit secrets / API keys. The translate-content script reads keys from
   env vars only; never inline them in source or commit messages.
 - Force-push to `main`.
+- Push any commit before `npm run verify-deploy` has passed on it (a failed
+  Vercel build emails the maintainer). Push `main` only: branch pushes make
+  Vercel preview builds.
+- Invent a fact, a quote or a photo credit, or list a source you didn't read.
+- Identify a person in a photo by their face: names come from captions,
+  credits or sources.
 - Bypass git hooks (`--no-verify`) without explaining why.
 - Use `npm run build` (it invokes vite build for the SPA path — only used
   if/when we move to a bundled deploy; not the primary path today).
@@ -130,6 +156,8 @@ The spec lives in docs/mobile-spec.md (sections 4–8 of the maintainer's doc).
 - The site uses brutalist / forensic-archive design language — acid
   yellow `#CCFF00` is the accent, monospace fonts, harsh borders. Don't
   soften the aesthetic without asking.
+- Strictly fashion: no film or cinema framing anywhere in the interface or
+  copy (no film strips, frames, reels, grain, "scenes").
 - Use the existing scripts in `.github/scripts/` as a style template
   when adding new ones — frontmatter comment explaining purpose, zero
   deps when possible, idempotent, resumable.
@@ -170,8 +198,11 @@ THE LEXICON is undergoing a major redesign to position it as a **research termin
 
 ## Where to learn more
 
-- **REPORT.md** — current state of the site, what's done, what's still rough,
-  the full "add a new entry" workflow with every step.
+- **docs/adding-a-show.md** — the full "add a show" workflow and the
+  photo, research and writing standard.
+- **docs/performance.md** — caching, loading order, images, the featured
+  rotation, and `verify-deploy`.
+- **docs/mobile-spec.md** — the phone layout rules.
 - **content/entry.schema.json** — canonical entry shape.
 - **content/translations/en.json** — every translatable string in the app.
 - **.github/scripts/** — all the build/check scripts, each with a header

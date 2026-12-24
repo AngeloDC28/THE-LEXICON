@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "check": "node .github/scripts/check.mjs && node .github/scripts/validate-entries.mjs && node .github/scripts/check-assets.mjs && node .github/scripts/validate-translations.mjs && node .github/scripts/check-punctuation.mjs && node .github/scripts/check-credits.mjs && node .github/scripts/resize-images.mjs --check",
+    "check": "node .github/scripts/check.mjs && node .github/scripts/validate-entries.mjs && node .github/scripts/check-assets.mjs && node .github/scripts/validate-translations.mjs && node .github/scripts/check-punctuation.mjs && node .github/scripts/check-credits.mjs && node .github/scripts/resize-images.mjs --check && node .github/scripts/audit-shows.mjs",
     "build-data": "node .github/scripts/build-data.mjs",
     "build-translations": "node .github/scripts/build-translations.mjs",
     "sync-content-keys": "node .github/scripts/sync-content-keys.mjs",
@@ -14,6 +14,9 @@
     "optimize-images": "node .github/scripts/resize-images.mjs && node .github/scripts/image-extras.mjs && node .github/scripts/measure-images.mjs",
     "new-entry": "node .github/scripts/new-entry.mjs",
     "credit": "node .github/scripts/set-credit.mjs",
+    "audit": "node .github/scripts/audit-shows.mjs",
+    "gallery": "node .github/scripts/gallery.mjs",
+    "show:sheet": "node .github/scripts/show-sheet.mjs",
     "stats": "node .github/scripts/stats.mjs",
     "bust-cache": "node .github/scripts/bust-cache.mjs",
     "generate-sitemap": "node .github/scripts/generate-sitemap.mjs",

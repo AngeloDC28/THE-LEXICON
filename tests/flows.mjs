@@ -458,6 +458,11 @@ async function main() {
       expect(await page.getAttribute('#hero-pause', 'aria-pressed') === 'true', 'Pause not pressed');
       await page.waitForTimeout(6800);
       expect((await st()).look.startsWith('LOOK 02'), 'rotation kept going while paused');
+      // keyboard: tabbing into the panel pauses it until Play is pressed
+      await page.click('#hero-pause'); await page.mouse.move(2, 2); // play again
+      expect(await page.getAttribute('#hero-pause', 'aria-pressed') === 'false', 'Play did not resume');
+      await page.focus('#hero-next'); await page.keyboard.press('Shift+Tab'); await page.keyboard.press('Tab');
+      expect(await page.getAttribute('#hero-pause', 'aria-pressed') === 'true', 'keyboard focus inside did not pause the rotation');
       const want = (await st()).href;
       await page.click('#hero-featured-title'); await page.waitForTimeout(900);
       const path = await page.evaluate(() => location.pathname);

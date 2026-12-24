@@ -4,12 +4,16 @@
  *   npm run new-entry <slug>
  *   npm run new-entry galliano-dior-aw00
  *
- * Does four things, refuses to clobber existing files:
+ * Does five things, refuses to clobber existing files:
  *   1. Copies content/entries/_template.json → content/entries/<slug>.json
  *      with the {{ID}} placeholders replaced by <slug>.
  *   2. Creates public/THE-LEXICON-ASSETS/<slug>/ if it doesn't exist.
  *   3. Appends <slug> to content/order.json if absent.
- *   4. Prints the exact next steps so the user knows what to do.
+ *   4. Copies content/research/_template.json → content/research/<slug>.json
+ *      (the photo matches and fact-by-fact sources: see docs/adding-a-show.md).
+ *   5. Prints the exact next steps so the user knows what to do.
+ * The entry's published date is set to today: audit-shows.mjs holds every
+ * show that is not in content/audit-legacy.json to the full standard.
  *
  * Slug validation matches the entry.schema.json pattern: ^[a-z0-9-]+$
  */
@@ -20,6 +24,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT     = fileURLToPath(new URL('../../', import.meta.url));
 const TEMPLATE = join(ROOT, 'content', 'entries', '_template.json');
 const ORDER    = join(ROOT, 'content', 'order.json');
+const RESEARCH_TEMPLATE = join(ROOT, 'content', 'research', '_template.json');
+const today = new Date().toISOString().slice(0, 10);
 
 const slug = process.argv[2];
 if (!slug) {
@@ -44,7 +50,8 @@ if (existsSync(entryPath)) {
   const tpl = readFileSync(TEMPLATE, 'utf8');
   const populated = tpl
     .replace(/REPLACE-WITH-KEBAB-CASE-ID/g, slug)
-    .replace(/REPLACE-WITH-ID/g, slug);
+    .replace(/REPLACE-WITH-ID/g, slug)
+    .replace(/"published": "\d{4}-\d{2}-\d{2}"/, `"published": "${today}"`);
   writeFileSync(entryPath, populated, 'utf8');
   console.log(`✓ created  content/entries/${slug}.json`);
   created++;
@@ -56,6 +63,16 @@ if (existsSync(assetDir)) {
 } else {
   mkdirSync(assetDir, { recursive: true });
   console.log(`✓ created  public/THE-LEXICON-ASSETS/${slug}/`);
+  created++;
+}
+
+// 2b. Research file
+const researchPath = join(ROOT, 'content', 'research', slug + '.json');
+if (existsSync(researchPath)) {
+  console.log(`✓ research file already exists: content/research/${slug}.json`);
+} else {
+  writeFileSync(researchPath, readFileSync(RESEARCH_TEMPLATE, 'utf8').replace(/REPLACE-WITH-ID/g, slug).replace('"checked": "YYYY-MM-DD"', `"checked": "${today}"`), 'utf8');
+  console.log(`✓ created  content/research/${slug}.json`);
   created++;
 }
 
@@ -75,12 +92,11 @@ console.log('');
 if (created === 0) {
   console.log('Nothing to do — this entry is already scaffolded.');
 } else {
-  console.log('Next steps:');
-  console.log(`  1. Drop your images into public/THE-LEXICON-ASSETS/${slug}/`);
-  console.log(`     Sequential, zero-padded: ${slug}-01.jpg, ${slug}-02.jpg, ...`);
-  console.log(`  2. Edit content/entries/${slug}.json: title, published date, summary_plain (25–40 plain words), tags, notes, hotspots per image`);
-  console.log(`  3. npm run optimize-images     # resize >2400px + generate WebP siblings`);
-  console.log(`  4. npm run sync-content-keys   # register new editorial strings`);
-  console.log(`  5. npm run build-data && npm run build-translations`);
-  console.log(`  6. npm run check               # validate before commit`);
+  console.log('Next steps (docs/adding-a-show.md has the detail):');
+  console.log(`  1. Read the gallery into content/research/${slug}.json (url, credit, look ids)`);
+  console.log(`  2. npm run gallery -- fetch ${slug} <look numbers>   # 13–20 looks, with the go-ahead to download`);
+  console.log(`  3. npm run optimize-images`);
+  console.log(`  4. Research, then write content/entries/${slug}.json and the claims in the research file`);
+  console.log(`  5. npm run show:sheet -- ${slug}   # check every hotspot on its photo`);
+  console.log(`  6. npm run audit -- ${slug}, then npm run preflight, test:flows, test:mobile, verify-deploy`);
 }

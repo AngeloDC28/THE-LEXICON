@@ -2,6 +2,7 @@ node_modules/
 .firebase/
 
 # Build & scratch
+tests/.sheets/
 dist/
 scratch/
 

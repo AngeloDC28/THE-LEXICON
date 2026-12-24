@@ -254,23 +254,6 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-14.jpg",
-      "hotspots": [
-        {
-          "x": 49,
-          "y": 6,
-          "label": "Hands on Head",
-          "description": "Hands raised to the head in time with the stepping."
-        },
-        {
-          "x": 50,
-          "y": 48,
-          "label": "Sand Shift Dress",
-          "description": "A sand-coloured shift with side vents."
-        }
-      ]
-    },
-    {
       "src": "THE-LEXICON-ASSETS/owens-ss14/owens-ss14-15.jpg",
       "hotspots": [
         {
