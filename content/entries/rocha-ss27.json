@@ -1,0 +1,500 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rocha-ss27",
+  "title": "Simone Rocha SS 2027",
+  "subtitle": "",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Simone Rocha showed her spring 2027 collection in London's Old Bailey court, starting from a lost Caravaggio found in a Dublin dining room. Everyday jackets grew huge and sprouted roses, and taffeta cocoons wrapped the head like veils in old paintings.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Beaded Collar",
+          "description": "Black beaded flowers run along the wide collar of the coat, the first sign of the show's ornament."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Navy Cocoon Chore Coat",
+          "description": "A workman's chore coat in navy cotton gabardine, cut wide and rounded like a cocoon. This was the opening look."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Feathered Fishtail Hem",
+          "description": "A black organza dress falls below the coat and flares into a fishtail hem thick with feathers made of organza."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Black Rose Neckline",
+          "description": "Black fabric roses crowd the neckline of the navy jacket and frame the face."
+        },
+        {
+          "x": 55,
+          "y": 56,
+          "label": "Navy Pencil Skirt",
+          "description": "A plain navy skirt to below the knee keeps the attention on the roses above."
+        },
+        {
+          "x": 33,
+          "y": 51,
+          "label": "Leather Gloves",
+          "description": "Black leather gloves, which Rocha treated as intimate objects because they sit so close to the skin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 26,
+          "label": "Rose-Edged Neckline",
+          "description": "Velvet roses edge a deep, rounded neckline, set into the dress rather than sewn on top."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Deep Blue Velvet Dress",
+          "description": "A loose velvet dress in an intense blue, a colour taken from the robes in Old Master paintings."
+        },
+        {
+          "x": 50,
+          "y": 89,
+          "label": "Jewelled Sandals",
+          "description": "Flat sandals with jewelled straps add a small sparkle under the heavy velvet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Black Ruffled Collar",
+          "description": "A black ruffle circles the neck above the jacket, like the collar of an old portrait."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Oversized Check Jacket",
+          "description": "A large, soft jacket in a brown check suiting cloth, cut far too big on purpose."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Tailored Shorts",
+          "description": "Matching shorts to the knee turn the suit into something closer to a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Ruffled Collar",
+          "description": "A gathered ruffle rises at the neck of an otherwise plain anorak."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Black Anorak",
+          "description": "A plain black anorak with a zip and gathered cuffs, the kind of jacket worn for work or bad weather."
+        },
+        {
+          "x": 52,
+          "y": 64,
+          "label": "Black Shorts",
+          "description": "Long black shorts keep the look practical under the anorak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 19,
+          "label": "Rose at the Collar",
+          "description": "A red fabric rose is pinned at the collar, turning an everyday jacket into something ceremonial."
+        },
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Scarlet Harrington Jacket",
+          "description": "A Harrington, a short zipped jacket long worn for sport and work, made huge in shiny scarlet."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Lace-Trimmed Satin Skirt",
+          "description": "A long pale pink satin skirt with lace at the hem, like a slip worn as a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Diamond-Print Cardigan",
+          "description": "A short cardigan printed with large black, cream and gold diamonds, a twist on argyle."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Printed Slip Skirt",
+          "description": "A long skirt in a pale print with black swirls and pink flowers, cut like a slip."
+        },
+        {
+          "x": 60,
+          "y": 77,
+          "label": "Black Lace Hem",
+          "description": "Black lace edges the hem so it falls unevenly at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Ruffled Neckline",
+          "description": "A black ruffle frames the neckline under the collar of the coat."
+        },
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Black Coat",
+          "description": "A loose black coat worn open, held closed by one hand."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Lace-Hemmed Slip Dress",
+          "description": "A black slip dress with a lace hem shows below the coat, the private layer brought outside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Gathered White Top",
+          "description": "A loose white top gathered at the neck, cut with short sleeves."
+        },
+        {
+          "x": 43,
+          "y": 48,
+          "label": "Rose Band at the Hips",
+          "description": "White fabric roses cluster at a waist dropped to the hips."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Red Shoes",
+          "description": "Red shoes give the only colour in an all-white look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Cream Bodice",
+          "description": "A plain sleeveless cream bodice, cut loose and straight."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Band of Red Roses",
+          "description": "A band of red and white roses marks a waist dropped low on the hips."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Puffed Cream Skirt",
+          "description": "A cream skirt gathered so it puffs out below the roses."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 14,
+          "label": "Hooded Cocoon",
+          "description": "A white taffeta cocoon of ruffles wraps the head like the veil of a figure in an old painting."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Ruffled Tiers",
+          "description": "Rows of puffed ruffles circle the body at the waist, hiding its outline."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Gathered Trousers",
+          "description": "Full white trousers gathered into a puffed cuff at the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Beaded Detail",
+          "description": "A small cluster of gold beading sits at the gathered chest of the dress."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Khaki Taffeta Skirt",
+          "description": "A full khaki taffeta skirt woven with fine metallic thread, so it can be bent and keep its shape."
+        },
+        {
+          "x": 30,
+          "y": 55,
+          "label": "Lifted Hem",
+          "description": "One side of the skirt is caught up, as if pushed by a hand and left that way."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Lace-Trimmed Neckline",
+          "description": "Thin straps and a lace edge give the lilac dress the look of a slip."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Lilac Taffeta Skirt",
+          "description": "A lilac taffeta skirt starting low on the hips, bent and crumpled into shape."
+        },
+        {
+          "x": 70,
+          "y": 80,
+          "label": "Khaki Underlayer",
+          "description": "A khaki layer shows under the lilac hem, adding a second colour where the skirt lifts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 18,
+          "label": "White Rose Collar",
+          "description": "A huge collar of white fabric roses sits across the shoulders of a black coat."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Black Ruched Coat",
+          "description": "A black coat gathered and ruched into soft folds, closed with a long zip."
+        },
+        {
+          "x": 48,
+          "y": 90,
+          "label": "Woven Sandals",
+          "description": "Black woven sandals keep the look grounded under the heavy collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pink Trapeze Dress",
+          "description": "A strapless pink dress that widens from the chest into a tent shape, called a trapeze."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Boa Hem",
+          "description": "A thick pink boa runs round the hem, an idea brought over from her menswear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Black Trapeze Dress",
+          "description": "A strapless black dress that falls wide from the chest in a single tent shape."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Black Boa Hem",
+          "description": "A heavy black boa edges the hem and drags close to the floor."
+        },
+        {
+          "x": 47,
+          "y": 88,
+          "label": "Trousers and Loafers",
+          "description": "Black trousers and patent loafers show under the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 22,
+          "label": "Red Rose Hood",
+          "description": "Large red roses cover a black hood that wraps the head and shoulders."
+        },
+        {
+          "x": 45,
+          "y": 47,
+          "label": "Puffed Black Peplum",
+          "description": "A black taffeta top puffs out over the hips like a balloon."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Puffed Black Trousers",
+          "description": "Full black trousers gathered into puffed cuffs at the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rocha-ss27/rocha-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 36,
+          "label": "Leather Rose Neckline",
+          "description": "Leather roses run down the deep neckline of the jacket, in the same pale colour."
+        },
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Pale Leather Jacket",
+          "description": "A canvas-coloured leather jacket, long and loose, closing the show."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Feathered Ivory Hem",
+          "description": "An ivory skirt ends in a thick, fluffy hem of feathers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Simone Rocha",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Narrative Curation | The Subverted Gaze",
+    "gender": "Womenswear",
+    "materials": "Plant-Based Cellulose | Animal Protein Fibres | Bovine & Exotic Skins | Reflective & Refractive Media",
+    "geography": "London (BFC) | Site-Specific Intervention | Neoclassical / Sacred Iconography",
+    "anatomy": "Bodily Obfuscation | Suspended Drape | Topographic Layering",
+    "format": "Traditional Runway | Site-Specific Intervention"
+  },
+  "notes": {
+    "provenance": "Simone Rocha showed her Spring/Summer 2027 collection on Sunday 20 September 2026 at the Old Bailey, London's central criminal court, during London Fashion Week. It was her third spring show in the building, where she now shows every other year, and it was womenswear only, because her menswear now has shows of its own. Rocha said she wanted a pure, focused show in which every woman looked like the best version of herself, and that she cared less about telling a story this time. The starting point was still a story: Caravaggio's painting The Taking of Christ, which hung unrecognised in the dining room of the Jesuit community on Leeson Street in Dublin for more than fifty years before it was identified in 1990. From it Rocha took the idea of something extraordinary hidden in an ordinary place. The 44 looks opened with a cocoon-shaped chore coat in navy cotton gabardine with beaded flowers, worn over a black organza fishtail dress. Workwear and Harrington jackets were blown up to great volume, leather jackets had necklines ringed with leather roses, and taffeta dresses in khaki, lilac and black were woven with fine metallic thread.",
+    "strategy": "The plan was to put the grand next to the everyday and to push private things out into the open. Rocha framed necklines with hand-furled roses on a velvet dress in a deep painter's blue, a navy jacket and a pale leather jacket (looks 2, 3 and 18), so flowers that usually trim a hem became a frame for the face. Familiar outerwear, a chore coat, a scarlet Harrington and a plain black anorak (looks 1, 6 and 5), was made bigger and finished with beading, roses or ruffles, which turns clothes for work into clothes for ceremony. Satin and organza slips were cut to slide away from the body, and taffeta cocoons wrapped the head like the veils in old paintings (looks 11 and 17), though Rocha said she wanted to avoid a religious reading. Fine metallic thread in the taffeta let each skirt be bent and held in shape (looks 12 and 13), and she said she wanted every piece to feel touched and pushed. She also treated short leather gloves as intimate objects because they sit so close to the skin (look 2).",
+    "critique": "This is one of Rocha's strongest collections because the cuts carry the ideas instead of the trimmings. Her earlier shows leaned heavily on pearls, bows and ribbons, and here she held most of that back, so a single band of red roses at a dropped waist (look 10) or a white rose collar on a black coat (look 14) has real force. The workwear is the cleverest part, because a Harrington or a chore coat is a garment almost everyone knows, and scaling it up with roses turns the Caravaggio story of the extraordinary hidden in the ordinary into something a wearer can own. The cocoons (looks 11 and 17) are the most memorable images, but they are also the least wearable, and they pull the show back towards the storytelling Rocha said she wanted to move away from. The flashes of bare skin, more than in any of her earlier shows, sit less easily with the rest, because the idea of private things made public is already carried by the slips and the gloves. The venue suited the theme, because a courtroom is a place where hidden things are brought into the open.",
+    "theory": "Aby Warburg (1866 to 1929) was a German art historian whose library became the Warburg Institute in London. He asked why symbols first made in ancient, pagan times came back with new life in the art of fifteenth-century Italy. His answer was what he called the afterlife of images: a picture, a pose or a sign survives in a culture's memory and returns, centuries later, in a new setting. At the end of his life he arranged images side by side on a series of panels, the Mnemosyne Atlas, to show these returns at a glance.\n\nA wedding shows the idea at work. The white dress, the veil and the bouquet are old images that come back at every ceremony, and they still carry meaning for people who know nothing of their history.\n\nFor clothes, the idea explains how a garment can call up a painting or a ritual without copying it, because a shape or a gesture can outlive its first meaning.\n\nRocha's starting point was itself an image coming back: a Caravaggio that hung unrecognised in a Dublin dining room until 1990. The collection carries images from old painting into modern dress. The taffeta cocoons that wrap the head (looks 11 and 17) recall the veils of Renaissance pictures, and the velvet dress (look 3) uses the deep blue of Old Master robes. Because these images return on a Harrington jacket and a chore coat (looks 6 and 1), the old pictures come back inside everyday clothes, which is Warburg's afterlife in practice rather than a costume copied from a museum.\n\nThe reading has limits. Rocha said she wanted to avoid religious meanings, so it goes further than her stated aim. Warburg traced returns across whole cultures over many centuries, while a designer's starting point is one person's choice for one season. And he studied art, not dress, so applying him to a runway is an extension of his idea, not a use he made of it."
+  },
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha"
+  },
+  "vibes": [
+    "Old Bailey courtroom",
+    "hand-furled roses",
+    "taffeta cocoons",
+    "oversized workwear",
+    "Caravaggio blue"
+  ],
+  "sources": [
+    {
+      "author": "Luke Leitch",
+      "title": "Simone Rocha Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber page, read in full."
+    },
+    {
+      "title": "Simone Rocha Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha/slideshow/collection",
+      "type": "archive",
+      "note": "44 photos, every one credited Isidore Montag / Gorunway.com. The file names carry no model names."
+    },
+    {
+      "author": "Alexander Fury",
+      "title": "Simone Rocha: Revelations of the Everyday",
+      "publication": "AnOther",
+      "date": "2026-09-23",
+      "url": "https://www.anothermag.com/fashion-beauty/17499/simone-rocha-spring-summer-2027-ss27-review-interview-womenswear",
+      "type": "review",
+      "note": "Review with comments from the designer. Read in full."
+    },
+    {
+      "author": "Paul McLauchlan",
+      "title": "Ireland's Simone Rocha rocks London Fashion Week with show inspired by 17th century painting",
+      "publication": "Irish Examiner",
+      "date": "2026-09-21",
+      "url": "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html",
+      "type": "article",
+      "note": "Show report with the opening look and the fabrics. Read in full."
+    },
+    {
+      "title": "History of the Warburg Institute",
+      "publication": "The Warburg Institute, University of London",
+      "url": "https://warburg.sas.ac.uk/about-us/history-warburg-institute",
+      "type": "article",
+      "note": "The Institute's account of Aby Warburg and his question about the afterlife of antiquity."
+    },
+    {
+      "title": "Mnemosyne Atlas",
+      "publication": "The Warburg Institute, University of London",
+      "url": "https://warburg.sas.ac.uk/library-collections/warburg-institute-archive/archive-collections/verknupfungszwang/mnemosyne-atlas",
+      "type": "archive",
+      "note": "The Institute's archive page on the atlas panels of 1928 and 1929."
+    }
+  ]
+}
