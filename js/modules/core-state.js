@@ -103,7 +103,7 @@ export const taxonomyData = {
     'Coperni','Courrèges','Craig Green','Diesel','Dolce & Gabbana','Donna Karan',
     'Dries Van Noten','Dsquared2','Elie Saab','Erdem','Ermenegildo Zegna','Etro','Fear of God',
     'Fendi','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
-    'Haider Ackermann','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Issey Miyake',
+    'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Issey Miyake',
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Maison Margiela','Marc Jacobs','Marine Serre','Max Mara',
