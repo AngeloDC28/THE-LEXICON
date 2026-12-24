@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 45 on the site · 4 in progress · 156
-candidates · 205 in all. 116 candidates have a Vogue Runway gallery; the
+**Status (24 December 2026):** 53 on the site · 0 in progress · 152
+candidates · 205 in all. 112 candidates have a Vogue Runway gallery; the
 other 40 are in the reserve and need photos from somewhere else. Reaching
-150 takes 101 of the 116, or swaps for any that drop out.
+150 takes 97 of the 112, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -38,11 +38,15 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (45)
+## On the site (53)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
 | 1981 | AW | Vivienne Westwood | Pirate | westwood-aw81 |
+| 1990 | SS | Romeo Gigli | | gigli-ss90 |
+| 1991 | AW | Versace | | versace-aw91 |
+| 1993 | SS | Perry Ellis | Grunge, by Marc Jacobs | perry-ellis-ss93 |
+| 1993 | AW | Vivienne Westwood | Anglomania | westwood-aw93 |
 | 1994 | SS | Jean Paul Gaultier | Les Tatouages | gaultier-ss94 |
 | 1995 | SS | Issey Miyake | | miyake-ss95 |
 | 1995 | AW | Thierry Mugler | Anniversaire | mugler-aw95 |
@@ -56,6 +60,7 @@ by what has been reviewed since, the same way.
 | 2000 | AW | Hussein Chalayan | Afterwords | chalayan-aw00 |
 | 2000 | AW | Maison Margiela | Oversized | margiela-aw00 |
 | 2000 | AW | Miguel Adrover | Midtown | adrover-aw00 |
+| 2001 | SS | Alexander McQueen | VOSS | mcqueen-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
 | 2003 | SS | Undercover | Scab | undercover-ss03 |
 | 2006 | AW | Gareth Pugh | Solo Debut | pugh-aw06 |
@@ -79,36 +84,31 @@ by what has been reviewed since, the same way.
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
+| 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
+| 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
+| 2023 | AW | Simone Rocha | | rocha-aw23 |
 
-## In progress (4)
+## In progress (0)
 
-| Brand | Show | id |
-|---|---|---|
-| Alexander McQueen (2nd) | VOSS, SS01 | mcqueen-ss01 |
-| Pyer Moss | SS19 | pyer-moss-ss19 |
-| Jacquemus | Le Coup de Soleil, the lavender field, SS20 | jacquemus-ss20 |
-| Simone Rocha | AW23 | rocha-aw23 |
+None. The four shows listed here before (McQueen VOSS SS01, Pyer Moss
+SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (116)
+## Candidates with a Vogue Runway gallery (112)
 
-### 1990s (14)
+### 1990s (10)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 1 | Romeo Gigli | SS90 | 73 · Condé Nast Archive | [BoF, Tim Blanks](https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-romeo-gigli-spring-summer-1990) |
-| 2 | Gianni Versace | AW91, the supermodel finale | 97 · Condé Nast Archive | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/versace) |
-| 3 | Perry Ellis by Marc Jacobs | The grunge collection, SS93 | 71 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis) |
-| 4 | Vivienne Westwood (2nd) | "Anglomania", AW93: Naomi Campbell's fall in the platform shoes | 49 · Condé Nast Archive | [V&A](https://www.vam.ac.uk/articles/unboxing-naomi-campbells-platform-shoes) |
 | 5 | Calvin Klein (2nd) | The slip dresses, SS94 | 89 · Condé Nast Archive | [MoMA, *Items: Is Fashion Modern?*](https://www.moma.org/audio/playlist/43/693) |
 | 6 | John Galliano | AW94, shown in São Schlumberger's Paris house | 19 · Guy Marineau | [BoF, Tim Blanks](https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-john-galliano-ready-to-wear-autumn-winter-1994) |
 | 7 | Xuly Bët | SS95, at Le Palace, Paris | 48 · Condé Nast Archive | [The Museum at FIT](https://fashionmuseum.fitnyc.edu/people/5095/xulybet) |
@@ -255,8 +255,8 @@ by what has been reviewed since, the same way.
 ### Already on the list
 
 Also controversial or badly received: Dior's "Clochard" couture SS00,
-Givenchy AW15 and Gucci AW18 (all on the site); Perry Ellis SS93 (#3),
-after which Marc Jacobs was fired; Givenchy SS97 couture (#11), McQueen's
+Givenchy AW15 and Gucci AW18 (all on the site); Perry Ellis SS93 (on the
+site), after which Marc Jacobs was fired; Givenchy SS97 couture (#11), McQueen's
 badly reviewed first couture collection; Chanel's protest finale SS15
 (#35); Dolce & Gabbana AW15 (#38) and the boycott that followed the
 designers' remarks on IVF; Celine SS19 (#52); Schiaparelli's faux animal
@@ -265,10 +265,10 @@ heads (#71); the New Look (R1), the "Libération" collection (R10) and
 
 Also landmarks: Helmut Lang AW98, shown online and on CD-ROM, and
 Chalayan's "Afterwords" (both on the site); Versace's supermodel finale
-(#2); McQueen's "Plato's Atlantis" (#27), streamed live; Virgil Abloh's
+(on the site); McQueen's "Plato's Atlantis" (#27), streamed live; Virgil Abloh's
 first Louis Vuitton show (#51); the New Look (R1), the Battle of
 Versailles (R11), Gaultier's skirts for men (R20) and Margiela's first
-show (R25); Pyer Moss SS19 and Jacquemus SS20 (in progress).
+show (R25); Pyer Moss SS19 and Jacquemus SS20 (both on the site).
 
 ---
 
@@ -324,8 +324,8 @@ during research.
 
 ## Coverage: themes, tags and gaps
 
-Counted on the 45 shows on the site, after the tag fixes of 24 December
-2026. "Candidates" says where a show from this plan would most likely land;
+Counted on the 53 shows on the site on 24 December 2026, after the tag
+fixes and the first eight shows added from this plan. "Candidates" says where a show from this plan would most likely land;
 its tags are settled when it is researched.
 
 ### The six themes
@@ -338,12 +338,12 @@ tags match none of these lands in "Who is looking" by default.
 
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
-| Changing the body | 15 | Mugler "Les Insectes" #10, Chalayan "Between" #12, Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 17 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
-| Street to runway | 5 | Perry Ellis #3, Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
-| Borders and belonging | 3 | Xuly Bët #7, Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
+| Changing the body | 16 | Mugler "Les Insectes" #10, Chalayan "Between" #12, Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
+| Fashion vs. fashion | 18 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Street to runway | 6 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Borders and belonging | 5 | Xuly Bët #7, Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 3 | Chalayan SS07 #19, McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 2 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Who is looking | 5 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
 Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
 land in "Changing the body", because Body Politics is tested first.
@@ -373,14 +373,14 @@ standard.
 
 | Format | On the site | Candidates |
 |---|---|---|
-| Traditional Runway | 34 | most |
-| Theatrical Stage Performance | 7 | Moschino's marionettes #109 |
+| Traditional Runway | 41 | most |
+| Theatrical Stage Performance | 8 | Moschino's marionettes #109 |
+| Site-Specific Intervention | 3 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107 |
 | Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
-| Performance Art / Live Action | 1 | Rick Owens SS16 #39, Pyer Moss SS19 (in progress) |
+| Performance Art / Live Action | 2 | Rick Owens SS16 #39 |
 | Interactive Web Experience | 1 | Balenciaga's video game #111 |
 | Circular / Arena Format | 0 | Mugler at the Zénith R30 |
-| Site-Specific Intervention | 0 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107, Jacquemus's lavender field (in progress) |
 | Salon / Intimate Appointment | 0 | Galliano in São Schlumberger's house #6, the New Look R1 |
 | Immersive Environment | 0 | Balenciaga's snowstorm #69 |
 | Public / Open-Access Spectacle | 0 | Mugler at the Zénith R30, Cardin in Red Square R34 |
@@ -397,12 +397,16 @@ standard.
 
 ### Geography
 
-The site uses only the city values: Paris 23 plus 5 couture, London 6, New
-York 6, Milan 5. Tokyo (Rakuten Fashion Week) has none (Doublet R40) and
-Shanghai / Seoul has none (Shushu/Tong #86). The other 32 values describe a
-scene or lineage, and no show uses one yet. When a show is added or brought
-up to standard, give it its scene as a second value, for example
-`Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
+The site mostly uses the city values: Paris 25 plus 5 couture, London 8,
+New York 8, Milan 6. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
+and Shanghai / Seoul has none (Shushu/Tong #86). The other values describe
+a site, a scene or a lineage, and the newest shows have started to use
+them: Site-Specific Intervention 3, Industrial / Warehouse Site 2,
+Historical Revisionist / Period Archive 2 (Gigli SS90, Westwood AW93), and
+one each for Non-Capital Site and Mediterranean Vernacular (Jacquemus SS20),
+British Eccentricity (Westwood AW93) and Subcultural Origin (Perry Ellis
+SS93). When a show is added or brought up to standard, give it its scene as
+a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
 - The Antwerp Scene: Dries Van Noten (on the site), Ann Demeulemeester #9, Walter Van Beirendonck #42
 - Tokyo Avant-Garde: Comme des Garçons, Miyake, Yamamoto and Undercover (on the site), Yohji Yamamoto 1981 R13
@@ -411,12 +415,12 @@ up to standard, give it its scene as a second value, for example
 - Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy #45, Vetements (on the site)
 - Latin American Surrealism / Craft: Pedro Lourenço #29, Barragán #115
 - Global South / Indigenous: Lagos Space Programme #116, Hanifa R37, Indigenous New York Fashion Week R39
-- Diasporic Narrative / Hybrid Identity: Xuly Bët #7, Wales Bonner #78, Pyer Moss (in progress)
+- Diasporic Narrative / Hybrid Identity: Xuly Bët #7, Wales Bonner #78, Pyer Moss (on the site)
 - Digital / Meta-Geographic Space: Balenciaga's video game #111, Hanifa R37
 
 ### Gender
 
-Womenswear 39, Menswear 9, Unisex / Neutral 5, Conceptual / Post-Binary
+Womenswear 47, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
 Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
 one, as a judgement retag.
 
@@ -426,12 +430,17 @@ one, as a judgement retag.
   reserve. The list has no value before 1980, so the 12 shows R1–R12 need a
   new era value added to `taxonomyData.era` (and translated) before the
   first of them goes in.
-- **Brands:** about 55 brands in this plan aren't on the site's brand list
-  yet (104 names). Each is added to `taxonomyData.brand` when its first show
+- **Brands:** about 53 brands in this plan aren't on the site's brand list
+  yet (107 names). Each is added to `taxonomyData.brand` when its first show
   goes in.
 
 ## Changed on 24 December 2026
 
+- **Added to the site:** McQueen VOSS SS01, Pyer Moss SS19, Jacquemus SS20
+  and Simone Rocha AW23 (in progress before), then the first four
+  candidates in table order: Romeo Gigli SS90, Versace AW91, Perry Ellis
+  SS93 and Vivienne Westwood AW93 "Anglomania". None was skipped. The
+  Coverage counts now include all eight.
 - **Second round:** 11 controversial or badly received shows, 6 landmark
   shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
   Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
