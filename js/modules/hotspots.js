@@ -5,10 +5,10 @@
  * Click events are handled here via a single delegated listener on #detail-image-view.
  * render-detail.js keeps only mouseenter/mouseleave for the desktop hover preview.
  */
-import { $, escapeHtml, viewportAtLeast } from './core-utils.js?v=3e33013';
-import { AppState } from './core-state.js?v=3e33013';
-import { getTranslation } from './translations.js?v=3e33013';
-import { loadFullEntry, isFullEntry } from './entry-data.js?v=3e33013';
+import { $, escapeHtml, viewportAtLeast } from './core-utils.js?v=20a1ab9';
+import { AppState } from './core-state.js?v=20a1ab9';
+import { getTranslation } from './translations.js?v=20a1ab9';
+import { loadFullEntry, isFullEntry } from './entry-data.js?v=20a1ab9';
 
 let _archiveData = [];
 let _triggerBtn = null;
@@ -200,12 +200,14 @@ export function placePayload(btn) {
     width = Math.min(PAYLOAD_MAX_W, side === 'left' ? leftGutter : rightGutter);
     left = side === 'left' ? img.left - 16 - width : img.right + 16;
   } else {
-    // No usable gutter: sit over the notes column, just past the stage.
-    const sidebar = $('detail-metadata-sidebar');
-    const sb = sidebar ? sidebar.getBoundingClientRect() : null;
-    side = 'sidebar';
-    width = sb ? Math.min(PAYLOAD_MAX_W, sb.width - 32) : PAYLOAD_MIN_W;
-    left = sb ? sb.left + 16 : s.right - width - 16;
+    // No usable gutter: sit just past the stage, over whatever column is
+    // next (the open Provenance/Critique/Strategy panel, or the notes
+    // column), so the card stays close to its hotspot. It used to skip to
+    // the notes column even with a panel open, leaving a long leader line
+    // across the panel's text.
+    side = 'beside-stage';
+    width = Math.max(PAYLOAD_MIN_W, Math.min(PAYLOAD_MAX_W, window.innerWidth - s.right - 32));
+    left = Math.min(s.right + 16, window.innerWidth - width - 16);
   }
 
   payload.style.width = width + 'px';
