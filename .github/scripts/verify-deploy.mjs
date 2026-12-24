@@ -17,7 +17,7 @@
  * that capitalisation. Exit code 0 means the commit is safe to push.
  */
 import { execSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync, mkdtempSync, rmSync, existsSync, chmodSync, lstatSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, mkdtempSync, rmSync, existsSync, chmodSync, lstatSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, relative, extname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
@@ -98,6 +98,13 @@ try {
     for (const e of [...caseErrors].slice(0, 20)) console.error('  ' + e);
   } else {
     ok = true;
+    // Record the pass so .githooks/pre-push doesn't build this commit again.
+    try {
+      const full = sh(`git rev-parse ${sha}`).trim();
+      const marks = join(sh('git rev-parse --path-format=absolute --git-common-dir').trim(), 'lexicon-verified');
+      mkdirSync(marks, { recursive: true });
+      writeFileSync(join(marks, full), '');
+    } catch {}
     console.log(`\nverify-deploy ok: ${sha} installs and builds as on Vercel; ${files.size} files, no capitalisation mismatches` +
       (missing ? ` (${missing} literal paths not found as files: usually built at runtime, e.g. thumbnails)` : ''));
   }

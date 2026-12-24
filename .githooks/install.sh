@@ -11,8 +11,9 @@ set -e
 cd "$(dirname "$0")/.."
 
 git config core.hooksPath .githooks
-chmod +x .githooks/pre-commit 2>/dev/null || true
+chmod +x .githooks/pre-commit .githooks/pre-push 2>/dev/null || true
 
 echo "[githooks] core.hooksPath -> .githooks"
 echo "[githooks] pre-commit hook will now run \`npm run preflight\` on every commit"
-echo "[githooks] to bypass for a single commit:  git commit --no-verify"
+echo "[githooks] pre-push hook blocks a push to main unless npm run verify-deploy passes on it"
+echo "[githooks] to bypass in an emergency:  --no-verify"

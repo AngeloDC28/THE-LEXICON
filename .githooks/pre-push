@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Blocks a push to main unless that exact commit builds the way Vercel
+# builds it (npm run verify-deploy: fresh checkout, vercel.json's install
+# and build commands). A commit already verified on this machine is
+# recorded in .git/lexicon-verified/ and is not built twice.
+#
+# Installed by `bash .githooks/install.sh`. Bypass only in an emergency:
+# git push --no-verify
+
+set -e
+ROOT="$(git rev-parse --show-toplevel)"
+MARKS="$(git rev-parse --git-common-dir)/lexicon-verified"
+ZERO=0000000000000000000000000000000000000000
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+  [ "$local_sha" = "$ZERO" ] && continue   # deleting a branch
+  if [ -f "$MARKS/$local_sha" ]; then
+    echo "[pre-push] ${local_sha:0:7} already verified."
+    continue
+  fi
+  echo "[pre-push] checking that ${local_sha:0:7} builds as on Vercel (a few minutes)..."
+  if ! node "$ROOT/.github/scripts/verify-deploy.mjs" "$local_sha"; then
+    echo "[pre-push] BLOCKED: ${local_sha:0:7} does not build as on Vercel. Fix it and push again." >&2
+    exit 1
+  fi
+  mkdir -p "$MARKS" && : > "$MARKS/$local_sha"
+done
+exit 0
