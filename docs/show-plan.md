@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 81 on the site · 0 in progress · 129
-candidates · 210 in all. 86 candidates have a Vogue Runway gallery; the
+**Status (24 December 2026):** 85 on the site · 0 in progress · 125
+candidates · 210 in all. 82 candidates have a Vogue Runway gallery; the
 other 43 are in the reserve and need photos from somewhere else. Reaching
-150 takes 69 of the 86, or swaps for any that drop out.
+150 takes 65 of the 82, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -38,7 +38,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (81)
+## On the site (85)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -110,6 +110,10 @@ by what has been reviewed since, the same way.
 | 2016 | AW | Walter Van Beirendonck | Woest | van-beirendonck-aw16 |
 | 2017 | SS | Christian Dior | | dior-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
+| 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
+| 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
+| 2017 | AW | Molly Goddard | | goddard-aw17 |
+| 2017 | AW | Erdem | | erdem-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
@@ -131,7 +135,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (86)
+## Candidates with a Vogue Runway gallery (82)
 
 ### 1990s (0)
 
@@ -147,7 +151,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (23)
+### 2010s (19)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -157,10 +161,6 @@ All the 1990s candidates are on the site.
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 44 | Louis Vuitton × Supreme (2nd) | Kim Jones, menswear AW17 | 41 | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton) |
-| 45 | Gosha Rubchinskiy | Menswear AW17, Kaliningrad | 27 · Victor Boyko / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth) |
-| 46 | Molly Goddard | AW17 | 32 · Marcus Tondo / Indigital.tv | [Refinery29](https://refinery29.com/en-gb/2017/02/141661/molly-goddard-lfw-aw17) |
-| 47 | Erdem | AW17 | 41 · Luca Tombolini / Indigital.tv | [Wallpaper](https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2017/london/erdem-aw-2017) |
 | 48 | Off-White | The Princess Diana collection, SS18 | 38 · Luca Tombolini / Indigital.tv | [W](https://wmagazine.com/story/how-virgil-abloh-off-white-paid-tribute-princess-diana-paris) |
 | 49 | Y/Project | Menswear SS18 | 33 · Alessandro Garofalo / Indigital.tv | [Hypebeast](https://hypebeast.com/2017/6/y-project-shows-off-sewing-skills-for-2018-spring-summer-collection) |
 | 50 | Richard Quinn | AW18, with Queen Elizabeth II in the front row | 29 · Courtesy of Richard Quinn | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn) |
@@ -336,8 +336,8 @@ during research.
 
 ## Coverage: themes, tags and gaps
 
-Counted on the 81 shows on the site on 24 December 2026, after the tag
-fixes and the first thirty-six shows added from this plan. "Candidates" says where a show from this plan would most likely land;
+Counted on the 85 shows on the site on 24 December 2026, after the tag
+fixes and the first forty shows added from this plan. "Candidates" says where a show from this plan would most likely land;
 its tags are settled when it is researched.
 
 ### The six themes
@@ -351,11 +351,11 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 25 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
-| Street to runway | 8 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
-| Borders and belonging | 8 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
+| Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Street to runway | 8 | Number (N)ine #24, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 13 | Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Who is looking | 14 | Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
 Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
 land in "Changing the body", because Body Politics is tested first.
@@ -385,9 +385,9 @@ standard.
 
 | Format | On the site | Candidates |
 |---|---|---|
-| Traditional Runway | 60 | most |
-| Theatrical Stage Performance | 13 | Moschino's marionettes #109 |
-| Site-Specific Intervention | 3 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107 |
+| Traditional Runway | 62 | most |
+| Theatrical Stage Performance | 14 | Moschino's marionettes #109 |
+| Site-Specific Intervention | 4 | Fendi on the Trevi Fountain #107 |
 | Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
 | Performance Art / Live Action | 5 | |
@@ -409,8 +409,8 @@ standard.
 
 ### Geography
 
-The site mostly uses the city values: Paris 38 plus 11 couture, New York 12,
-London 10, Milan 9. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
+The site mostly uses the city values: Paris 39 plus 11 couture, New York 12,
+London 12, Milan 9. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
 and Shanghai / Seoul has none (Shushu/Tong #86). The other values describe
 a site, a scene or a lineage, and the newest shows have started to use
 them: Site-Specific Intervention 3, Industrial / Warehouse Site 2,
@@ -419,28 +419,30 @@ Theyskens AW98, Chalayan SS07), Italian Industrial Excellence 2 (Armani
 Privé SS05, Valentino SS08), The Antwerp Scene 2 (Demeulemeester SS97,
 Van Beirendonck AW16), Neoclassical / Sacred Iconography 2 (Givenchy
 SS97, Dolce & Gabbana AW15), and
-one each for Non-Capital Site and Mediterranean Vernacular (Jacquemus SS20),
-British Eccentricity (Westwood AW93), Subcultural Origin (Perry Ellis
+Non-Capital Site 2 (Jacquemus SS20, Gosha Rubchinskiy AW17), British
+Eccentricity 2 (Westwood AW93, Molly Goddard AW17), and one each for
+Mediterranean Vernacular (Jacquemus SS20), Eastern Bloc / Post-Soviet
+Archive (Gosha Rubchinskiy AW17), Subcultural Origin (Perry Ellis
 SS93), American Minimalist (Nineties) (Calvin Klein SS94), Private / Salon
 Presentation (Galliano AW94), Pan-European Luxury Hegemony (Gucci AW95),
 French Bourgeois Tradition (Hermès AW98) and
 London Underground / Club Culture (Kane SS07). Diasporic Narrative /
-Hybrid Identity has three (Xuly Bët SS95, Chalayan SS98, Elie Saab AW03). When a show is added or brought up to standard, give it its scene as
+Hybrid Identity has four (Xuly Bët SS95, Chalayan SS98, Elie Saab AW03, Erdem AW17). When a show is added or brought up to standard, give it its scene as
 a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
 - The Antwerp Scene: Dries Van Noten, Ann Demeulemeester and Walter Van Beirendonck (on the site)
 - Tokyo Avant-Garde: Comme des Garçons, Miyake, Yamamoto and Undercover (on the site), Yohji Yamamoto 1981 R13
 - NYC Ballroom: Hood By Air (on the site), Luar #76
 - Nordic / Scandinavian Functionalism: Cecilie Bahnsen #113
-- Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy #45, Vetements (on the site)
+- Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy and Vetements (on the site)
 - Latin American Surrealism / Craft: Pedro Lourenço #29, Barragán #115
 - Global South / Indigenous: Lagos Space Programme #116, Hanifa R37, Indigenous New York Fashion Week R39
-- Diasporic Narrative / Hybrid Identity: Xuly Bët, Pyer Moss, Chalayan and Elie Saab (on the site), Wales Bonner #78
+- Diasporic Narrative / Hybrid Identity: Xuly Bët, Pyer Moss, Chalayan, Elie Saab and Erdem (on the site), Wales Bonner #78
 - Digital / Meta-Geographic Space: Balenciaga's video game #111, Hanifa R37
 
 ### Gender
 
-Womenswear 73, Menswear 13, Unisex / Neutral 6, Conceptual / Post-Binary
+Womenswear 75, Menswear 15, Unisex / Neutral 6, Conceptual / Post-Binary
 Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
 one, as a judgement retag.
 
