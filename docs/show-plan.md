@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 65 on the site · 0 in progress · 140
-candidates · 205 in all. 100 candidates have a Vogue Runway gallery; the
+**Status (24 December 2026):** 69 on the site · 0 in progress · 136
+candidates · 205 in all. 96 candidates have a Vogue Runway gallery; the
 other 40 are in the reserve and need photos from somewhere else. Reaching
-150 takes 85 of the 100, or swaps for any that drop out.
+150 takes 81 of the 96, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -38,7 +38,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (65)
+## On the site (69)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -77,7 +77,11 @@ by what has been reviewed since, the same way.
 | 2005 | Couture SS | Giorgio Armani | Armani Privé | armani-prive-ss05 |
 | 2006 | AW | Gareth Pugh | Solo Debut | pugh-aw06 |
 | 2007 | SS | Balenciaga | | balenciaga-ss07 |
+| 2007 | SS | Christopher Kane | | kane-ss07 |
+| 2007 | SS | Hussein Chalayan | One Hundred and Eleven | chalayan-ss07 |
 | 2008 | SS | Louis Vuitton | | vuitton-ss08 |
+| 2008 | SS | Marc Jacobs | | marc-jacobs-ss08 |
+| 2008 | Couture SS | Valentino | | valentino-ss08 |
 | 2010 | SS | Celine | | celine-ss10 |
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
@@ -115,23 +119,19 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (100)
+## Candidates with a Vogue Runway gallery (96)
 
 ### 1990s (0)
 
 All the 1990s candidates are on the site.
 
-### 2000s (10)
+### 2000s (6)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 15 | Louis Vuitton × Stephen Sprouse (2nd) | The graffiti monogram, SS01 | 60 · JB Villareal/Shoot Digital (only 240×360: skipped in the fourth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/louis-vuitton) |
-| 18 | Christopher Kane | The neon bandage dresses, SS07 | 33 · Marcio Madeira | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane) |
-| 19 | Hussein Chalayan (2nd) | "One Hundred and Eleven", SS07 | 37 · Marcio Madeira | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan) |
-| 20 | Dior Homme by Hedi Slimane | His last collection, AW07 | 45 · Marcio Madeira | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2007-menswear/dior-homme) |
-| 21 | Prada (2nd) | The "fairy" collection with James Jean, SS08 | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/prada) |
-| 22 | Marc Jacobs | SS08, two hours late and shown backwards | 57 · Marcio Madeira | [Fashionista](https://fashionista.com/2007/09/marc-jacobs-is-out-of-order) |
-| 23 | Valentino (2nd) | Valentino Garavani's last couture show, SS08, Musée Rodin | 75 · Marcio Madeira | [FashionNetwork](https://au.fashionnetwork.com/news/Valentino-saves-his-signature-red-until-last,27340.html) |
+| 20 | Dior Homme by Hedi Slimane | His last collection, AW07 | 45 · Marcio Madeira (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2007-menswear/dior-homme) |
+| 21 | Prada (2nd) | The "fairy" collection with James Jean, SS08 | 46 (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/prada) |
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 | 26 | Christian Lacroix | His last couture show, AW09 | 25 · Marcio Madeira | [FashionNetwork](https://nl.fashionnetwork.com/news/Models-petites-mains-in-tears-after-last-Lacroix-show,67511.html) |
@@ -323,8 +323,8 @@ during research.
 
 ## Coverage: themes, tags and gaps
 
-Counted on the 65 shows on the site on 24 December 2026, after the tag
-fixes and the first twenty shows added from this plan. "Candidates" says where a show from this plan would most likely land;
+Counted on the 69 shows on the site on 24 December 2026, after the tag
+fixes and the first twenty-four shows added from this plan. "Candidates" says where a show from this plan would most likely land;
 its tags are settled when it is researched.
 
 ### The six themes
@@ -338,11 +338,11 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 19 | Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 21 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Fashion vs. fashion | 22 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
 | Street to runway | 7 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 8 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
-| Technology and the future | 3 | Chalayan SS07 #19, McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 7 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Technology and the future | 4 | McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
+| Who is looking | 9 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
 Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
 land in "Changing the body", because Body Politics is tested first.
@@ -372,8 +372,8 @@ standard.
 
 | Format | On the site | Candidates |
 |---|---|---|
-| Traditional Runway | 51 | most |
-| Theatrical Stage Performance | 9 | Moschino's marionettes #109 |
+| Traditional Runway | 54 | most |
+| Theatrical Stage Performance | 10 | Moschino's marionettes #109 |
 | Site-Specific Intervention | 3 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107 |
 | Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
@@ -396,20 +396,21 @@ standard.
 
 ### Geography
 
-The site mostly uses the city values: Paris 30 plus 9 couture, New York 9,
-London 9, Milan 7. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
+The site mostly uses the city values: Paris 31 plus 10 couture, New York 10,
+London 10, Milan 7. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
 and Shanghai / Seoul has none (Shushu/Tong #86). The other values describe
 a site, a scene or a lineage, and the newest shows have started to use
 them: Site-Specific Intervention 3, Industrial / Warehouse Site 2,
-Historical Revisionist / Period Archive 3 (Gigli SS90, Westwood AW93,
-Theyskens AW98), and
+Historical Revisionist / Period Archive 4 (Gigli SS90, Westwood AW93,
+Theyskens AW98, Chalayan SS07), Italian Industrial Excellence 2 (Armani
+Privé SS05, Valentino SS08), and
 one each for Non-Capital Site and Mediterranean Vernacular (Jacquemus SS20),
 British Eccentricity (Westwood AW93), Subcultural Origin (Perry Ellis
 SS93), American Minimalist (Nineties) (Calvin Klein SS94), Private / Salon
 Presentation (Galliano AW94), Pan-European Luxury Hegemony (Gucci AW95),
 The Antwerp Scene (Demeulemeester SS97), Neoclassical / Sacred
 Iconography (Givenchy SS97), French Bourgeois Tradition (Hermès AW98) and
-Italian Industrial Excellence (Armani Privé SS05). Diasporic Narrative /
+London Underground / Club Culture (Kane SS07). Diasporic Narrative /
 Hybrid Identity has three (Xuly Bët SS95, Chalayan SS98, Elie Saab AW03). When a show is added or brought up to standard, give it its scene as
 a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
@@ -425,7 +426,7 @@ a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
 ### Gender
 
-Womenswear 59, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
+Womenswear 63, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
 Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
 one, as a judgement retag.
 
@@ -481,6 +482,20 @@ one, as a judgement retag.
   Theyskens were added to the brand list. Saab and Armani use the couture
   Paris value, like the other couture shows. The Coverage counts include
   all twenty.
+- **Added in the fifth round:** Christopher Kane SS07, Hussein Chalayan
+  "One Hundred and Eleven" SS07, Marc Jacobs SS08 and Valentino Garavani's
+  last couture show SS08 (#18, #19, #22, #23). Each has 20 photos.
+  **Skipped: Dior Homme AW07 (#20) and Prada SS08 (#21).** Vogue Runway
+  holds their photos only at 320×480, far below the site's minimum. They
+  stay candidates, like Louis Vuitton SS01 (#15), and need either the
+  maintainer's choice of a `photo_limits` exception or a larger photo
+  source. Sheer looks, and looks that show underwear openly, are left out
+  of the photos. Chalayan's gallery ends with a nude look and Marc
+  Jacobs's opens with the designer, and neither is used. Valentino's red
+  finale is not in its gallery. Kane and Marc Jacobs land in "Who is
+  looking", Chalayan in "Technology and the future" and Valentino in
+  "Fashion vs. fashion". Valentino uses the couture Paris value. The
+  Coverage counts include all twenty-four.
 - **Second round:** 11 controversial or badly received shows, 6 landmark
   shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
   Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
