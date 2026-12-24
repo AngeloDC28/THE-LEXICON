@@ -50,12 +50,12 @@ export function withViewTransition(updateDOM) {
 }
 
 /**
- * The element that scrolls the archive. On phones (below 768px) the whole
- * page scrolls (index.css "M1"); on wider screens the image panel does.
+ * The element that scrolls the archive. On phones (below 768px, or held
+ * sideways: under 1024px wide and 540px tall) the whole page scrolls (index.css "M1"); on wider screens the image panel does.
  * Save and restore scroll positions through this, never a fixed element.
  */
 export function pageScroller() {
-  return window.matchMedia('(max-width: 767px)').matches
+  return window.matchMedia('(max-width: 767px), (max-width: 1023px) and (max-height: 540px)').matches
     ? (document.scrollingElement || document.documentElement)
     : (document.getElementById('image-panel') || document.scrollingElement);
 }
