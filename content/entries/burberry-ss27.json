@@ -1,0 +1,482 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "burberry-ss27",
+  "title": "Burberry SS 2027",
+  "subtitle": "Daniel Lee with Celia Birtwell",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Daniel Lee's Burberry show closed London Fashion Week with trench coats made light, crumpled and covered in the prints of the textile designer Celia Birtwell, whose cheerful flowers and drawn faces loosened the house's usually strict and polished look.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Pink Taffeta Trench",
+          "description": "A trench coat in light, crumpled pink taffeta, the opening look of the show."
+        },
+        {
+          "x": 30,
+          "y": 58,
+          "label": "Puffed Hem",
+          "description": "The hem of the coat is gathered so it puffs out like a balloon."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Brown Clutch",
+          "description": "A small brown leather bag is held under the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 32,
+          "label": "Beige Taffeta Trench",
+          "description": "A beige trench coat in thin taffeta, crumpled on purpose."
+        },
+        {
+          "x": 38,
+          "y": 37,
+          "label": "Green Clutch",
+          "description": "A dark green leather bag is held against the coat."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Gathered Hem",
+          "description": "The hem is gathered and puffed rather than cut straight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 30,
+          "label": "Yellow Trench",
+          "description": "A pale yellow trench coat in a light, shiny fabric."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Tied Belt",
+          "description": "The belt of the trench is knotted loosely at the waist."
+        },
+        {
+          "x": 47,
+          "y": 89,
+          "label": "Pale Blue Shoes",
+          "description": "Pale blue shoes pick up a colour seen elsewhere in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 38,
+          "label": "Pale Trench",
+          "description": "A pale trench coat worn open over a short dress."
+        },
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Suede Dress",
+          "description": "A short brown suede dress with a belt at the hips."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Slouched Boots",
+          "description": "Brown suede boots pushed down so they gather at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Large Check Jacket",
+          "description": "A jacket in a large black and white check, redrawn in a looser hand."
+        },
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Floral Shirt",
+          "description": "A shirt printed with pale flowers shows under the check jacket."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Khaki Trousers",
+          "description": "Loose khaki trousers worn long over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Cream Jumper",
+          "description": "A plain cream jumper with olive patches on the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Check Skirt",
+          "description": "A knee-length skirt in a brown and cream check."
+        },
+        {
+          "x": 73,
+          "y": 48,
+          "label": "Olive Bag",
+          "description": "A large olive leather bag hangs from a shoulder strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Oversized Check Coat",
+          "description": "A loose coat in a large blue and white check that looks hand-drawn."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Dark Trousers",
+          "description": "Dark green trousers worn under the check coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 12,
+          "label": "Blue Hood",
+          "description": "A hood in the same blue fabric is pulled up over the head."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Two-Tone Jacket",
+          "description": "A sporty jacket in black and blue nylon panels."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Baggy Washed Jeans",
+          "description": "Very wide, washed grey jeans worn low and pooling at the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Face Badge Coat",
+          "description": "A long black coat covered in round badges with drawn faces and flowers."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Brown Shorts",
+          "description": "Short brown shorts show under the open coat."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Slouched Black Boots",
+          "description": "Black leather boots pushed down so they gather at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Face Print Jumper",
+          "description": "A black jumper printed all over with cheerful drawn faces in green, yellow and white."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Black Trousers",
+          "description": "Plain black trousers keep the focus on the printed jumper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Blue Parka",
+          "description": "A bright blue parka worn open, in a crinkled fabric."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Face Print T-Shirt",
+          "description": "A white T-shirt printed with drawn faces shows under the parka."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Wide Washed Trousers",
+          "description": "Wide, loose trousers in a washed grey-green fabric fall over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Green Floral Trench",
+          "description": "A lime green trench coat covered in dark embroidered flowers and leaves."
+        },
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Knotted Belt",
+          "description": "The belt of the coat is tied in a loose knot."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Grey Trousers",
+          "description": "Grey trousers worn long under the embroidered coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Orange Embroidered Trench",
+          "description": "An orange trench coat embroidered with large dark blue and green flowers."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Blue Shirt Collar",
+          "description": "A pale blue shirt collar shows at the neck of the coat."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Check Trousers",
+          "description": "Brown check trousers worn under the orange coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Washed Pink Denim Jacket",
+          "description": "A boxy denim jacket washed to a faded, uneven pink."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Pink Sequin Skirt",
+          "description": "A knee-length skirt covered in pale pink sequins."
+        },
+        {
+          "x": 45,
+          "y": 88,
+          "label": "Dark Loafers",
+          "description": "Dark brown loafers worn with the sequin skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Beaded Flower Dress",
+          "description": "A pink dress covered in raised yellow and brown flowers made with beading."
+        },
+        {
+          "x": 29,
+          "y": 40,
+          "label": "Striped Sleeves",
+          "description": "Striped knitted sleeves show under the sleeveless dress."
+        },
+        {
+          "x": 75,
+          "y": 50,
+          "label": "Pale Blue Bag",
+          "description": "A large pale blue bag hangs from the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Washed Denim Jacket",
+          "description": "A khaki denim jacket washed and rubbed so it looks worn."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Matching Jeans",
+          "description": "Loose jeans in the same washed khaki denim as the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Grey Embroidered Trench",
+          "description": "A grey trench coat embroidered with small pale flowers and branches."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Grey Trousers",
+          "description": "Grey trousers worn under the coat in the same tone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-ss27/burberry-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Cream Floral Trench",
+          "description": "A cream trench coat covered in yellow flowers, the closing look of the show."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Tied Belt",
+          "description": "The belt is knotted at the waist of the floral trench."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Check Trousers",
+          "description": "Pale check trousers worn under the cream coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Burberry",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Narrative Curation | Postmodern Pastiche",
+    "gender": "Womenswear | Menswear",
+    "materials": "Plant-Based Cellulose | Animal Protein Fibres | Artificially Degraded Textiles",
+    "geography": "London (BFC) | British Eccentricity | Historical Revisionist / Period Archive",
+    "anatomy": "Topographic Layering | Surface Erosion and Degradation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Daniel Lee showed Burberry's Spring/Summer 2027 collection on the evening of 21 September 2026, the last show of London Fashion Week, at Chelsea College of Arts. The setting had a personal link to the season's partner. Celia Birtwell, the textile designer whose prints, made with Ossie Clark, helped define the look of London in the late 1960s and early 1970s, once taught at the college, and she is close to the painter David Hockney, who painted her many times. Lee worked with her on the prints, and her hand runs through the 61 looks. The house check was redrawn in her looser style, with flowers growing over it on coats and skirts (looks 5, 6 and 7). Her drawn faces appear as a print on knitwear (look 10) and as badges covering a coat (look 9). Trench coats, the house's best-known garment, came in light taffeta with puffed, crumpled hems (looks 1 and 2) and in bright colours embroidered with flowers (looks 12, 13 and 18). Denim was washed and roughened so that it looked worn (looks 14 and 16), and beading and raised flowers covered dresses (look 15). The rapper Central Cee walked in the show.",
+    "strategy": "Lee's stated aim was imperfection. He said he likes things that feel cool and youthful rather than perfect, and he described the crumpled, smudged and washed finishes as an intentional imperfection, the idea of owning a piece and living in it. His reasoning was about feeling. People buy luxury, he argued, because they want an emotional attachment to an object, not because they need it, and ruffles and flaws make clothes feel human. Bringing in Birtwell served that goal. Her prints give the brand colour and warmth that its recent, more severe seasons lacked, and choosing a designer so tied to the London of the 1960s and 1970s keeps the story British while moving it away from rain and gabardine. Holding the show at the college where she taught joins the two names in one place. The trench remained at the centre, which kept the clothes recognisable as Burberry, while the prints, faces and badges added things people can collect. Casting a famous London rapper alongside models carried the same message to a younger audience, because it showed the house as part of the city's present, not only its heritage.",
+    "critique": "The collection is Lee's most convincing Burberry because it finally lets the house relax. Earlier seasons leaned on the trench and the check so heavily that they felt strict, and here the same two codes carry flowers, faces and crumpled taffeta without losing their shape. The trenches are the proof. A pink coat with a puffed hem (look 1) and an orange one covered in embroidery (look 13) are still clearly trenches, which shows how far the garment can stretch. The face print (looks 9, 10 and 11) is the freshest idea, because it is playful and does not depend on looking back at the archive. The weaker side is how planned the imperfection is. Washed denim and crumpled hems are finishes applied before sale, so the lived-in look is bought new, which sits awkwardly with Lee's talk of owning a piece over time. The heavy embroidery on several coats also makes them precious rather than easy to wear every day, so the message of relaxed British summer clothes does not always match the objects. There are many trenches and many prints, and the show sometimes reads as a well-stocked range. Even so, it gives Burberry warmth and a sense of humour, and the Birtwell partnership feels earned rather than borrowed.",
+    "theory": "James Laver (1899 to 1975) was a dress historian and curator at London's Victoria and Albert Museum, who first studied clothes to date the pictures in his care. In 'Taste and Fashion' (1937) he set out what is now called Laver's Law, a timeline of how people feel about a style as the years pass. Taste here means a group's shared sense of what looks right. Ten years before its moment a style looks indecent, in its moment it looks smart, a year later dowdy and ten years later hideous. After that it slowly turns amusing at thirty years, quaint at fifty, charming at seventy and romantic at a hundred.\n\nMusic shows the same pattern. A hit from ten years ago can sound embarrassing, while a song from your grandparents' youth sounds sweet and new.\n\nFor clothes, the timeline explains why designers return to the distant past rather than the recent one. A style has to wait out its ugly years before it can come back.\n\nCelia Birtwell's prints shaped the look of the late 1960s and early 1970s, more than fifty years before this show, so on Laver's clock her style sits between quaint and charming. That distance explains why the face print (look 10) and the flowered trenches (looks 13 and 18) read as warm rather than dated. Lee called her prints timeless, but Laver would say they have simply reached the right age.\n\nThe law has clear limits. Its stages are a rough rule of thumb, not a measurement, and a famous name can speed a revival as much as the passing years. It also assumes that time does the ageing. Here the factory does it, with crumpled taffeta and washed denim (looks 1 and 16) that look worn on the first day, which jumps the clock instead of waiting for it. Laver studied how a style ages, not how a brand can sell the look of age."
+  },
+  "photo_credit": "Courtesy of Burberry",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum"
+  },
+  "vibes": [
+    "Birtwell prints",
+    "crumpled taffeta",
+    "drawn faces",
+    "redrawn check",
+    "lived-in trench"
+  ],
+  "sources": [
+    {
+      "author": "Luke Leitch",
+      "title": "Burberry Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
+      "type": "review",
+      "note": "Review with comments from the designer backstage. Subscriber page, read in full."
+    },
+    {
+      "title": "Burberry Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum/slideshow/collection",
+      "type": "archive",
+      "note": "61 photos, every one credited Courtesy of Burberry. The file names carry no model names."
+    },
+    {
+      "author": "Angela Baidoo",
+      "title": "Putting the Heart and Soul into Summer: Review of Burberry Spring 2027 Fashion Show",
+      "publication": "The Impression",
+      "url": "https://theimpression.com/burberry-spring-2027-fashion-show-review/",
+      "type": "review",
+      "note": "Review with designer comments and the venue history. No date shown on the page."
+    },
+    {
+      "author": "Ava Gilchrist",
+      "title": "Daniel Lee's \"Intentional Imperfection\" of Great British Dressing at Burberry S/S 27",
+      "publication": "Who What Wear UK",
+      "date": "2026-09-22",
+      "url": "https://www.whowhatwear.com/fashion/runway/burberry-spring-summer-27-review",
+      "type": "article",
+      "note": "Show report with the look count and the closing slot."
+    },
+    {
+      "author": "Michael Carter",
+      "title": "Laver, James",
+      "publication": "Encyclopedia of Clothing and Fashion (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/laver-james",
+      "type": "article",
+      "note": "Reference entry on Laver's career and the stages from Taste and Fashion."
+    },
+    {
+      "title": "Laver's Law",
+      "publication": "R / D (Reading Design)",
+      "url": "https://www.readingdesign.org/lavers-law",
+      "type": "archive",
+      "note": "The full list of stages, with the 1937 source."
+    }
+  ]
+}
