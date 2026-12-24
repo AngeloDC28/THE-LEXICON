@@ -1,0 +1,514 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gucci-aw95",
+  "title": "Gucci AW 1995",
+  "subtitle": "",
+  "year": 1995,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Tom Ford's autumn/winter 1995 show for Gucci, held in Milan in March 1995, sent out low-slung velvet trousers, satin shirts open to the chest and glossy horsebit loafers under single spotlights. It revived a struggling house and made Ford famous.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Green Satin Shirt",
+          "description": "Amber Valletta opens the show in a lime satin shirt, open at the neck, in the same colour as her coat."
+        },
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Shaggy Green Coat",
+          "description": "A long, shaggy coat in lime green, worn open over the shirt."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Dark Velvet Trousers",
+          "description": "Long, dark velvet trousers that sit low and cover the shoes, the shape the whole show was built on."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-02.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Blue Satin Shirt",
+          "description": "Shalom Harlow in a bright blue satin shirt unbuttoned down the chest."
+        },
+        {
+          "x": 68,
+          "y": 45,
+          "label": "Shaggy Blue Coat",
+          "description": "A shaggy blue coat slipping off one shoulder, matched to the shirt underneath."
+        },
+        {
+          "x": 52,
+          "y": 78,
+          "label": "Velvet Hip-Huggers",
+          "description": "Velvet trousers sit low on the hips and fall straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Satin Shirt and Belt",
+          "description": "Kate Moss in a blue satin shirt, open at the neck, tucked into low velvet trousers with a narrow belt."
+        },
+        {
+          "x": 64,
+          "y": 45,
+          "label": "Rainbow Bag",
+          "description": "A small bag in shiny, rainbow-coloured material carried on the shoulder."
+        },
+        {
+          "x": 45,
+          "y": 95,
+          "label": "Horsebit Loafer",
+          "description": "A glossy black loafer with the metal horsebit across the front, a Gucci classic brought back."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Belted Blue Coat",
+          "description": "Meghan Douglas in a long, shaggy blue coat, double-breasted and belted at the waist."
+        },
+        {
+          "x": 57,
+          "y": 84,
+          "label": "Black Patent Boots",
+          "description": "Glossy black boots with a high heel under the knee-length coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-05.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Shaggy Orange Jacket",
+          "description": "Anna Klevhag in a short, shaggy orange jacket with large buttons."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Short Dark Dress",
+          "description": "A short, plain dark dress worn under the jacket."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "Red Patent Boots",
+          "description": "Knee-high boots in shiny red patent with a low heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Orange Velvet Suit",
+          "description": "A man's suit in bright orange velvet, shown alongside the women's clothes in the same colours."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Red Belt, Open Shirt",
+          "description": "A red belt and a black shirt open at the neck under the jacket."
+        },
+        {
+          "x": 55,
+          "y": 86,
+          "label": "Red Horsebit Loafers",
+          "description": "Red patent loafers with the metal horsebit, worn under long trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-07.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Grey Satin Suit",
+          "description": "A trouser suit in shiny grey satin, cut close to the body."
+        },
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Wide Shirt Collar",
+          "description": "A grey shirt with a wide collar spread over the jacket lapels."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Low, Long Trousers",
+          "description": "Satin trousers sit low on the hips and fall to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Navy Satin Suit",
+          "description": "Chrystèle Saint Louis Augustin in a navy satin trouser suit with sharp shoulders."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Low-Cut Top",
+          "description": "A plain top cut low at the neck under the open jacket."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Shiny Trousers",
+          "description": "Glossy satin trousers, slim through the leg and long to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Shirt Open to the Waist",
+          "description": "Helena Christensen in a black shirt unbuttoned almost to the waist."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Black Hip-Huggers",
+          "description": "Black trousers worn low on the hips, long enough to cover the heel."
+        },
+        {
+          "x": 55,
+          "y": 96,
+          "label": "Red Horsebit Loafers",
+          "description": "Shiny red loafers with the horsebit, the one flash of colour in an all-black look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Black Shirt Dress",
+          "description": "Anna Klevhag in a short black dress with a collar and a deep V at the neck."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Chain Belt at the Hip",
+          "description": "A thin chain slung around the hips with a small charm hanging from it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "White Double-Breasted Coat",
+          "description": "A short white double-breasted coat with a wide collar, worn over matching trousers."
+        },
+        {
+          "x": 45,
+          "y": 12,
+          "label": "Dark Sunglasses",
+          "description": "Large, round dark sunglasses worn on the runway."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Long White Trousers",
+          "description": "White trousers, slim to the knee and long over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-12.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Glossy Long Coat",
+          "description": "Nadja Auermann in a long, glossy dark coat worn open."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Plunging Short Dress",
+          "description": "A short dark dress with a neckline cut deep down the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Brown Knit Dress",
+          "description": "Michele Hicks in a fine brown knit dress, long-sleeved and close to the body."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Deep V-Neck",
+          "description": "The neckline is cut in a deep V down towards the waist."
+        },
+        {
+          "x": 36,
+          "y": 37,
+          "label": "Red Patent Bag",
+          "description": "A shiny red bag held at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-14.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 50,
+          "label": "Burgundy Coat",
+          "description": "Anna Klevhag in a long burgundy coat with a glossy finish, worn open."
+        },
+        {
+          "x": 40,
+          "y": 52,
+          "label": "Brown Shift Dress",
+          "description": "A short, plain brown dress underneath, in a quieter shade of the same warm colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-15.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Long Purple Coat",
+          "description": "A long, glossy purple coat that reaches below the knee."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Plunging Brown Top",
+          "description": "A brown top cut in a deep V under the coat."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Belt at the Hip",
+          "description": "A narrow tan belt worn low on the hips over brown trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Shiny Purple Trousers",
+          "description": "Chrystèle Saint Louis Augustin in glossy purple trousers that hug the leg and sit low on the hips."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Open Brown Shirt",
+          "description": "A brown shirt with long sleeves, unbuttoned down the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-17.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Purple Satin Shirt",
+          "description": "Kate Moss in a purple satin shirt open at the neck."
+        },
+        {
+          "x": 66,
+          "y": 45,
+          "label": "Shiny Black Jacket",
+          "description": "A black jacket with a deep sheen, worn open over the shirt."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Blue Low-Rise Trousers",
+          "description": "Blue trousers worn low with a narrow belt, long over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Velvet Double-Breasted Jacket",
+          "description": "Meghan Douglas in a black velvet jacket with two rows of buttons."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Velvet Trousers",
+          "description": "Matching velvet trousers, long and slim, cover most of the shoe."
+        },
+        {
+          "x": 57,
+          "y": 84,
+          "label": "Red Horsebit Loafers",
+          "description": "Red patent loafers with the gold horsebit, bright against the black suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-19.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Dark Plush Collar",
+          "description": "Shalom Harlow, in the last look, wears a coat with a deep, dark plush collar."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Black Double-Breasted Coat",
+          "description": "A long black coat with two rows of silver buttons, closing the show in black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Designer's Bow",
+          "description": "Tom Ford walks out at the end in a plain black T-shirt and dark trousers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gucci",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Class Distinctions and Signalling | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Milan (Camera Nazionale) | Pan-European Luxury Hegemony",
+    "anatomy": "Linear Elongation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "By 1994 Gucci was in trouble. The house still had a famous name, but its clothes had lost their pull, and at one point it could not even meet its payroll. Tom Ford showed his first women's collection for Gucci in Milan in October 1994. That spring/summer 1995 show, with ladylike knits, full skirts and print dresses in soft colours, made little impression. Ford later said that because nobody was paying attention to Gucci, he felt free to do exactly what he wanted next.\n\nThe autumn/winter 1995 collection was shown in Milan in March 1995. The room was dark and each model walked through a single spotlight, with the Gucci name lit on the wall behind. Amber Valletta opened the show, and the cast included Shalom Harlow, Kate Moss, Helena Christensen, Nadja Auermann, Meghan Douglas, Anna Klevhag, Trish Goff, Michele Hicks, Kirsty Hume and Chrystèle Saint Louis Augustin. Men's suits in the same velvets and colours were shown alongside the women's clothes. At the end Ford walked out himself, in a plain black T-shirt.",
+    "strategy": "Ford built the collection on a new line for the body. Several seasons of retro clothes had stressed the waist, with fitted jackets and corsets, and at the time Ford said that this had started to look old to him and that showing off the hip looked new. He called it \"a very anti-retro collection.\"\n\nSo the weight of the look moved down to the hip. Trousers sat low, close through the thigh and a little looser at the calf, long enough to cover the heel of the shoe so the leg looked longer. Shirts in satin and silk jersey were left unbuttoned far down the chest. There were few skirts, and the dresses had low waists, belts slung on the hips and deep necklines. A thin chain belt with a small charm sometimes hung at the hip.\n\nThe colours were strong: lime green and bright blue at the start, then orange, purple and burgundy, ending in black. Velvet, satin and glossy finishes caught the spotlight, so the fabrics shone against the dark room. The accessories drew on Gucci's own past. The horsebit loafer, a house classic, came back with a glossy patent finish in black and red, worn under the long trousers.",
+    "critique": "The show is remembered as the moment Gucci came back to life, and the claim holds, because the clothes changed what the name meant. A house known mostly for loafers and bags became, within a year, the label for sexy, modern clothes, and Ford became famous with it. Later in 1995 Madonna wore a blue satin shirt and hip-huggers from the collection to the MTV Video Music Awards, which shows how quickly the look left the runway.\n\nIt is usually called a return to the 1970s, while Ford called it anti-retro, and both are partly right. Velvet hip-huggers and satin shirts point straight to the seventies, but the lean, long proportions and the move from waist to hip answered the corseted retro clothes of the seasons before. The collection took what felt fresh from that decade and left out the costume.\n\nIts great strength was clarity. A few pieces, a low trouser, an open shirt and a loafer, were repeated in many colours and fabrics, so the audience left with one clear image, and that kind of repetition is as much a commercial skill as a design one. The cost was a narrow idea of desire. Shirts open to the waist, trousers cut close to the thigh and a single spotlight on each body made the show about being looked at, and the clothes work best on a very slim, long-legged body. That approach, selling luxury through a sexual image, set the tone for Gucci in the years that followed."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci"
+  },
+  "vibes": [
+    "velvet hip-huggers",
+    "satin shirts",
+    "single spotlight",
+    "horsebit loafers",
+    "seventies glamour"
+  ],
+  "sources": [
+    {
+      "title": "Gucci Fall 1995 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1995-03-15",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci",
+      "type": "review",
+      "note": "Unsigned. The page is dated 15 March 1995, but its text mentions events from later that year, so it was written or revised afterwards."
+    },
+    {
+      "title": "Gucci Fall 1995 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1995-03-15",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them. The men's looks are not named."
+    },
+    {
+      "author": "Amy M. Spindler",
+      "title": "Review/Fashion; A Retreat From Retro Glamour",
+      "publication": "The New York Times",
+      "date": "1995-03-07",
+      "url": "https://www.nytimes.com/1995/03/07/style/review-fashion-a-retreat-from-retro-glamour.html",
+      "type": "review",
+      "note": "Written at the time of the show. Only the first part of the article could be read; the rest needs a subscription."
+    },
+    {
+      "author": "Cathy Horyn",
+      "title": "Tom Ford Gets Candid About His Years at Gucci",
+      "publication": "The Cut",
+      "date": "2015-04-20",
+      "url": "https://www.thecut.com/2015/04/tom-ford-gets-candid-about-his-years-at-gucci.html",
+      "type": "article",
+      "note": "Only the opening paragraphs loaded; the interview with Ford that follows could not be read."
+    },
+    {
+      "author": "Belinda Luscombe",
+      "title": "Fashion Designer: Tom Ford",
+      "publication": "Time",
+      "date": "2001-07-09",
+      "url": "https://time.com/archive/6664297/fashion-designer-tom-ford/",
+      "type": "article"
+    },
+    {
+      "author": "Natalie Turco-Williams",
+      "title": "Tom Ford opens up about his landmark Gucci AW95 collection",
+      "publication": "Dazed",
+      "date": "2015-04-21",
+      "url": "https://www.dazeddigital.com/fashion/article/24492/1/tom-ford-opens-up-about-his-landmark-gucci-aw95-collection",
+      "type": "article",
+      "note": "Retells Ford's 2015 interview about the show."
+    },
+    {
+      "author": "Skylar Bergl",
+      "title": "Tom Ford Talks About His Gucci Years",
+      "publication": "Complex",
+      "date": "2015-04-20",
+      "url": "https://www.complex.com/style/a/skylar-bergl/tom-ford-cathy-horyn-gucci-interview-the-cut",
+      "type": "article",
+      "note": "Also retells Ford's 2015 interview."
+    }
+  ]
+}

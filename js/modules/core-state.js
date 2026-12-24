@@ -91,7 +91,7 @@ export const taxonomyData = {
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha','Stella McCartney','Telfar',
     'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tom Ford','Trussardi',
     'Undercover','Valentino','Versace','Vetements','Viktor & Rolf','Vivienne Westwood',
-    'Wales Bonner','Walter Van Beirendonck','Y/Project','Yohji Yamamoto'
+    'Wales Bonner','Walter Van Beirendonck','Xuly Bët','Y/Project','Yohji Yamamoto'
   ],
   era: [
     '1980 to 1989; The Post-Modern Shift',

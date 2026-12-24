@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "xuly-bet-ss95",
+  "title": "Xuly Bët SS 1995",
+  "subtitle": "",
+  "year": 1995,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Lamine Badian Kouyaté's spring/summer 1995 show for Xuly Bët, held in Paris in September 1994, remade football shirts and track clothes into tight, bright clothes for women, in recycled stretch fabrics, with artists' prints and an early collaboration with Puma.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Striped Stretch Dress",
+          "description": "The opening look, a tight purple-and-black striped stretch dress cut like a long football shirt."
+        },
+        {
+          "x": 62,
+          "y": 46,
+          "label": "Puma Logo",
+          "description": "A small Puma logo on the chest, from the label's collaboration with the sportswear brand that season."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Tag on a Cord",
+          "description": "A pale tag and a ring hang on a cord at the neck, worn like a pendant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Funkin' Club Top",
+          "description": "Debra Shaw in a tank printed with the words Xuly Bët Funkin' Club Catalog, the label's motto worn as a logo."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Colour-Block Tube Skirt",
+          "description": "A long, tight skirt pieced from bands of green and white stretch fabric."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Stretch Top Over Shirt",
+          "description": "Kiara Kabukuru in a shiny blue stretch top pulled over a short-sleeved navy shirt."
+        },
+        {
+          "x": 44,
+          "y": 54,
+          "label": "Tight Khaki Shorts",
+          "description": "Short, tight khaki shorts with a split at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Black Zip Top",
+          "description": "Astrid in a black zip-neck sports top with a white logo on the chest."
+        },
+        {
+          "x": 42,
+          "y": 68,
+          "label": "Shiny Red Flares",
+          "description": "Glossy red stretch trousers, tight to the knee and flared to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-05.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Cropped White Top",
+          "description": "Michelle Elie in a tiny white zip top that stops above the ribs, like the top half of a track jacket."
+        },
+        {
+          "x": 42,
+          "y": 65,
+          "label": "Patched Track Trousers",
+          "description": "Navy track trousers patched with blocks of yellow and grey, reworked from sportswear."
+        },
+        {
+          "x": 42,
+          "y": 93,
+          "label": "Red Platform Shoes",
+          "description": "Bright red platform shoes under the track trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-06.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 44,
+          "label": "Baby-Head Print",
+          "description": "Lisette in a red stretch dress printed with a baby's head, the symbol of the funk band FFF, made with them."
+        },
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Polo Collar",
+          "description": "A polo shirt collar and short sleeves, a sports shirt stretched into a long, tight dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Football-Shirt Dress",
+          "description": "Jacintha in a red-and-black striped football shirt stretched into a short dress."
+        },
+        {
+          "x": 49,
+          "y": 82,
+          "label": "Striped Football Socks",
+          "description": "Yellow-and-black striped socks pulled up to the knee, worn with high heels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-08.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Lettered Yellow Trousers",
+          "description": "Bright yellow trousers printed with huge black letters that wrap around the legs."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Cropped Sports Top",
+          "description": "A cropped red-and-white top that leaves the stomach bare."
+        },
+        {
+          "x": 44,
+          "y": 90,
+          "label": "White Boots",
+          "description": "White boots banded in red, like sports socks turned into footwear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Dictionary Skirt",
+          "description": "Sibyl Buck in a skirt printed with the French dictionary definitions of chien, dog, made with an artist whose symbol is a dog."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Sheer Crop Top",
+          "description": "A sheer grey crop top with short sleeves, crossed by a thin cord around the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Puma Tube Dress",
+          "description": "Debra Shaw in a long yellow tube dress printed with PUMA in big black letters down the front."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Floral Sleeves",
+          "description": "A floral long-sleeved top under the dress, a soft print set against the sports logo."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 65,
+          "label": "Red Satin Dress",
+          "description": "A long red satin dress, close to the body, with a band of embroidery at the hem."
+        },
+        {
+          "x": 44,
+          "y": 32,
+          "label": "Embroidered Neckline",
+          "description": "Pale embroidery edges the deep V of the neckline."
+        },
+        {
+          "x": 24,
+          "y": 42,
+          "label": "Satin Jacket",
+          "description": "A shiny pink-and-purple jacket worn slipping off the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 70,
+          "label": "Patchwork Leggings",
+          "description": "Michelle Elie in leggings printed with a patchwork of bright squares in pink, blue, yellow and green."
+        },
+        {
+          "x": 35,
+          "y": 37,
+          "label": "Colour-Block Tank",
+          "description": "A tank top pieced from bands of red, white and grey, like a sports vest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Football Top as Blouse",
+          "description": "Lisette in a blue, white and red zip football top with a Puma logo, worn as a fitted blouse."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Long Shiny Skirt",
+          "description": "A long, glossy red skirt, tight all the way to the ankle."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Platform Shoes",
+          "description": "Chunky yellow-and-black platform shoes in the colours of sports gear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Sheer Knit Catsuit",
+          "description": "Fatime in a black catsuit in an open, sheer knit, covering her from neck to ankle."
+        },
+        {
+          "x": 44,
+          "y": 40,
+          "label": "Red Seams on Show",
+          "description": "Red stitching runs along the seams, left on show as the label liked to do."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-15.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 42,
+          "label": "Red Utility Suit",
+          "description": "Astrid in a red utility suit with a zipped jacket and cropped trousers."
+        },
+        {
+          "x": 40,
+          "y": 67,
+          "label": "Knee Patches",
+          "description": "Panels of a lighter red sewn over the knees, like reinforced workwear."
+        },
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Long Pendant Necklace",
+          "description": "A long necklace of pale pendants hangs over the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 48,
+          "label": "Dress Turned Jumpsuit",
+          "description": "Jacintha in a blue jumpsuit, a design that Kouyaté says began as a dress and was reworked into a jumpsuit."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Yellow Socks and Heels",
+          "description": "Bright yellow socks pulled over the ankles, worn with high heels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-17.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 32,
+          "label": "N'Doumbelane T-Shirt",
+          "description": "Lisette in a cropped white T-shirt printed with N'Doumbelane, the city of animals in West African stories."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Yellow Tube Skirt",
+          "description": "A tight yellow tube skirt that Kouyaté says was made from a T-shirt."
+        },
+        {
+          "x": 44,
+          "y": 50,
+          "label": "Dog at the Waist",
+          "description": "A small white dog printed at the waistband, the symbol of the artist Aurèle Ricard."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-18.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 45,
+          "label": "Graphic Long Coat",
+          "description": "Debra Shaw in a long coat in yellow and black graphic blocks, swinging open over the body."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Black Leggings",
+          "description": "Plain black leggings and sandals under the loud coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-19.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 28,
+          "label": "Puma Crop Sweatshirt",
+          "description": "A cropped green-and-black sweatshirt with PUMA across the chest."
+        },
+        {
+          "x": 44,
+          "y": 45,
+          "label": "Orange Mini Skirt",
+          "description": "A short, tight orange skirt worn with the sports top."
+        },
+        {
+          "x": 42,
+          "y": 78,
+          "label": "Striped Knee Socks",
+          "description": "White knee socks with red stripes, straight from the sports field."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/xuly-bet-ss95/xuly-bet-ss95-20.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Long Jersey Dress",
+          "description": "A long red jersey dress with a V-neck trimmed in yellow and dark stripes, like a football shirt."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Tag at the Neck",
+          "description": "A white tag hangs from the neckline, left on show."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Xuly Bët",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Ecological Politics & Resource Extraction",
+    "theories": "Post-Colonial Critique | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Womenswear",
+    "materials": "Petroleum-Based Polymers | Elastomeric Compounds | Deadstock & Surplus Inventory",
+    "geography": "Paris (Chambre Syndicale) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Deconstructed Assembly | Linear Elongation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Lamine Badian Kouyaté was born in Bamako, Mali, and came to France to study architecture, but making clothes for his musician friends drew him into fashion. He started Xuly Bët in Paris in the early 1990s, working from a studio in the Hôpital Éphémère, a disused hospital turned art space, and staged his first shows as guerrilla pop-ups outside other designers' shows. By 1994 he had moved into a large loft in Pantin, on the edge of Paris, which he called his Funkin' Fashion Factory.\n\nBy his own account, the spring/summer 1995 collection was shown in September 1994 at Le Palace, the Paris nightclub. The models walked in front of a stage set up with drums, amplifiers and microphones, and after the show Kouyaté, who played bass, jammed there with his band.\n\nThe cast included Debra Shaw, Kiara Kabukuru, Michelle Elie, Sibyl Buck, Rachel Williams and Eve Salvail, along with models listed only by first name, such as Astrid, Lisette, Jacintha and Fatime.",
+    "strategy": "Kouyaté has said that he had become fascinated by recycling sports fabrics. These were modern synthetics that do not biodegrade, and he wanted to reinvent them instead of leaving them to rot. He also saw that the big sportswear brands made almost nothing for women, so he set out to make a sports wardrobe for girls. Track tops, football shirts and stretch jersey were recut tight to the body in bright colours. A football shirt became a blouse or a jacket, a dress was reworked into a jumpsuit, and a T-shirt became a tube skirt. He prized stretch for its comfort and freedom of movement. That season he also worked with Puma, and the brand's name and cat logo run through the show.\n\nThe method came from African habits of reuse and alteration, in which clothes made elsewhere are cut down, mended and changed to suit the person who wears them. Kouyaté built his work from flea-market and thrift-shop clothing, so many pieces were one of a kind. Seams were left on show and labels were worn on the outside, which became trademarks of the label.\n\nThe prints came from friends. A baby's head was the symbol of FFF, the French funk band of the moment, and was made with them. A dog belongs to the artist Aurèle Ricard, and one skirt is printed with the dictionary definitions of chien, the French word for dog. A crop top names N'Doumbelane, the city of animals in West African stories, and another skirt carries the name of 100 Dakar, a group of Senegalese graphic artists. The label's motto was Funkin' Fashion. Kouyaté links funk to music that Black people made for themselves, not to white standards, and calls that a freeing energy.",
+    "critique": "The collection looks ahead of its time, and the claim holds, because almost everything it does became ordinary later: sportswear worn as fashion, a designer collaborating with a sports brand, new clothes made from old ones. In 1994 none of this was a trend to follow. Kouyaté reached it from his own life and work, which is why the clothes still look direct rather than borrowed.\n\nAt the time his work was grouped with grunge and with the deconstruction of Martin Margiela and Ann Demeulemeester, and neither label fits. Margiela took clothes apart as a comment on fashion itself, while Kouyaté's reworking comes from everyday practice in West Africa, where altering what arrives from abroad is a way of making it your own. Reading the work only as an echo of Paris deconstruction treats an African way of making as a European idea, and that misreading was easy to make because he was one of very few African designers working in the fashion system then.\n\nThe clothes are not polite, and that is part of their point. Skin-tight stretch, loud prints and logos, worn by models with painted faces in a nightclub, ask a fashion audience to accept an aesthetic built on reuse, speed and energy rather than finish and refinement. The cost was that the work stayed at the edge of the industry for years, and the rest of fashion has only caught up with it much later."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet"
+  },
+  "vibes": [
+    "football shirts as dresses",
+    "recycled stretch",
+    "funkin fashion",
+    "nightclub runway",
+    "puma logos"
+  ],
+  "sources": [
+    {
+      "author": "Lamine Badian Kouyaté, as told to Laird Borrelli-Persson",
+      "title": "Xuly.Bët Spring 1995 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2020-12-24",
+      "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
+      "type": "interview",
+      "note": "Written in 2020: a short introduction and the designer's own account of the show, look by look."
+    },
+    {
+      "title": "Xuly.Bët Spring 1995 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2020-12-24",
+      "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them. Several are listed by first name only, with varying spellings."
+    },
+    {
+      "title": "Is the World Ready to Listen to Designer Lamine Kouyaté?",
+      "publication": "Interview Magazine",
+      "date": "2020-09-10",
+      "url": "https://www.interviewmagazine.com/fashion/keke-palmer-talks-to-designer-lamine-kouyate-about-his-prophetic-label",
+      "type": "interview"
+    },
+    {
+      "title": "XULY BËT (fellowship winner, 1996)",
+      "publication": "ANDAM",
+      "url": "https://andam.fr/en/laureats/xuly-bet/",
+      "type": "other",
+      "note": "The award body's page on the designer."
+    },
+    {
+      "author": "Richard Martin; updated by Karen Raugust",
+      "title": "Kouyaté, Lamine",
+      "publication": "Contemporary Fashion",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/kouyate-lamine",
+      "type": "book",
+      "note": "Reference book entry, read on Encyclopedia.com."
+    },
+    {
+      "title": "XULY.Bët: artist information",
+      "publication": "The Museum at FIT",
+      "url": "https://fashionmuseum.fitnyc.edu/people/5095/xulybet/objects",
+      "type": "archive"
+    },
+    {
+      "title": "XULY.Bët, Ensemble, fall 1994 (95.7.1)",
+      "publication": "The Museum at FIT",
+      "url": "https://fashionmuseum.fitnyc.edu/objects/22195/coordinates-dress-crop-jacket-wrap-jacket",
+      "type": "archive",
+      "note": "An earlier collection, autumn/winter 1994, not this one."
+    },
+    {
+      "title": "Xuly Bët, Dress, 1993 (1995.391.5)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/79996",
+      "type": "archive",
+      "note": "An earlier piece, from 1993, not this collection."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "galliano-aw94",
+  "title": "John Galliano AW 1994",
+  "subtitle": "",
+  "year": 1994,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "John Galliano's autumn/winter 1994 show, staged in March 1994 in the Paris house of the patron São Schlumberger, was a collection mostly in black that crossed Japanese kimonos with 1940s tailoring. It revived his career and led to Givenchy.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-01.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 62,
+          "label": "Short Black Kimono",
+          "description": "Linda Evangelista in the first look, a short black kimono with a wrapped front and wide, hanging sleeves."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Embroidered Flowers",
+          "description": "White flowers and stems embroidered across the waist, where the obi sash would sit on a kimono."
+        },
+        {
+          "x": 45,
+          "y": 14,
+          "label": "Hat with Roses",
+          "description": "A small black hat trimmed with two pink roses and black strips standing out like blades."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-02.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Off-Shoulder Jacket",
+          "description": "Naomi Campbell in a short black jacket worn off the shoulders, its wide sleeves puffed out around the arms."
+        },
+        {
+          "x": 41,
+          "y": 13,
+          "label": "Black Looped Headpiece",
+          "description": "A tall cluster of black looped strips on the head, one of the sculptural headpieces of the show."
+        },
+        {
+          "x": 36,
+          "y": 68,
+          "label": "Dark Stockings",
+          "description": "Dark stockings and high heels under a very short hem, so the legs make the long line of the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Swinging Black Jacket",
+          "description": "A short black jacket with long tails that swing out behind as the model turns through the doorway."
+        },
+        {
+          "x": 42,
+          "y": 25,
+          "label": "Blue Plastic Headpiece",
+          "description": "A loop of bright blue plastic pinned into the hair, one of the few touches of colour in the room."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Upturned Shearling Jacket",
+          "description": "Nadja Auermann in a black shearling jacket worn upside down, so that it puffs out around her shoulders and arms."
+        },
+        {
+          "x": 37,
+          "y": 18,
+          "label": "Cloche and Brooch",
+          "description": "A felt cloche pulled low over the face and pinned with a jewelled sprig."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-05.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 48,
+          "label": "Short Black Slip",
+          "description": "A short black slip dress on thin straps, worn with a black ribbon tied at the throat and left to hang."
+        },
+        {
+          "x": 57,
+          "y": 38,
+          "label": "Hidden Face",
+          "description": "The second model hides her face behind her raised arm at the door frame, in a big black jacket and hat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 55,
+          "label": "Long Black Slip Dress",
+          "description": "Niki Taylor in a long black slip dress with a draped neckline, close to the body and falling to the ankle."
+        },
+        {
+          "x": 41,
+          "y": 16,
+          "label": "Red Plastic Bow",
+          "description": "A big red bow of glossy plastic in the hair, the only colour in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 36,
+          "label": "Jacket with Obi Sash",
+          "description": "Lucie de la Falaise in a fitted black jacket bound at the waist with an embroidered sash, like an obi."
+        },
+        {
+          "x": 36,
+          "y": 77,
+          "label": "Socks with Heels",
+          "description": "White ankle socks worn with black strappy high heels, a playful detail under a long, sleek line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Satin-Lapel Jacket",
+          "description": "Shalom Harlow in a long black jacket with shiny lapels and strong shoulders, cut like a 1940s evening jacket."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Wide Black Trousers",
+          "description": "Wide black trousers falling straight to the floor, a man's evening suit cut for a woman."
+        },
+        {
+          "x": 42,
+          "y": 11,
+          "label": "Red Plastic Headpiece",
+          "description": "Red plastic strips folded into a bow and pinned high on the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Pink Mermaid Skirt",
+          "description": "Christy Turlington in a long, narrow pink skirt that hugs the hips and legs, one of the few colours in the show."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Cloud at the Hem",
+          "description": "At the hem the skirt bursts into a cloud of pale pink and yellow, like the base of a cake."
+        },
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Short Black Jacket",
+          "description": "A short black jacket with a high collar, pulled up to cover the lower half of her face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/galliano-aw94/galliano-aw94-10.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 55,
+          "label": "Galliano's Bow",
+          "description": "John Galliano comes out at the end in a black T-shirt and jeans, among the models."
+        },
+        {
+          "x": 44,
+          "y": 30,
+          "label": "Models Applauding",
+          "description": "Shalom Harlow, in the red headpiece she wore earlier, claps with the other models behind him."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "John Galliano",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Cellulosic Semi-Synthetics",
+    "geography": "Paris (Chambre Syndicale) | Private / Salon Presentation",
+    "anatomy": "Compressed Proportions | Suspended Drape",
+    "format": "Salon / Intimate Appointment"
+  },
+  "notes": {
+    "provenance": "By early 1994 John Galliano had no money and no studio, and was sleeping on the floor of a friend's flat. Two senior fashion-magazine editors stepped in. They found him new backers and persuaded São Schlumberger, a Paris hostess and patron of art and fashion, to lend him her house on the Left Bank, a hôtel particulier, for the show.\n\nIt took place there in March 1994. There was no runway. The models walked through the rooms of the house, past guests on upholstered chairs and through tall panelled doors, so close that they almost brushed the audience. Friends did much of the work: the milliner Stephen Jones made hats, and Galliano's muse Amanda Harlech was at his side.\n\nThe cast was drawn from the most famous models of the day. Linda Evangelista wore the first look, and Naomi Campbell, Kate Moss, Christy Turlington, Helena Christensen, Nadja Auermann, Shalom Harlow, Carla Bruni and Lucie de la Falaise were among those who followed. Galliano came out at the end in a black T-shirt and jeans.",
+    "strategy": "The collection crossed East and West. Galliano took the kimono, with its wrapped front, wide sleeves and sash, and cut it short and close, like a 1940s jacket. The Met's example is a mini dress tailored like a man's double-breasted jacket but with batwing kimono sleeves. The National Gallery of Victoria holds a wool mini kimono from the collection, catalogued as Look 1, the Minimono. On the runway these pieces were tied with vintage obi sashes, and a report from the Paris shows that season described a black organza jacket bound with a wide obi, worn with sheer seamed stockings and high heels.\n\nBlack ran through almost everything, and the National Gallery of Victoria calls it the Black collection. Against the black came a few flashes of colour: Kate Moss in pink, and Christy Turlington in a long pink skirt that bursts into a cloud of pale pink and yellow at the hem. Around the kimono shapes were narrow slip dresses, a black trouser suit, and short, puffed jackets worn over very short slips. The Fine Arts Museums of San Francisco hold a satin evening dress from the collection, trimmed with an applied flower.\n\nThe heads did as much as the clothes. Stephen Jones's black hats sat beside headpieces of coloured plastic strips, red, blue and yellow, looped and pinned into the hair, which gave the dark clothes a sharp, modern edge.\n\nThe idea itself was old in Paris. Paul Poiret brought kimono shapes into French dress early in the twentieth century, and both the Met and the National Gallery of Victoria read Galliano's pieces as a mix of Poiret's Orientalism and 1940s glamour.",
+    "critique": "The show is remembered as a rescue, and the drama of that story can hide what made the clothes good. With little money, everything rested on cut and styling, and the cut held up, because a kimono that behaves like a tailored jacket is hard to make and the museum pieces show how close and exact it was. The setting helped rather than hurt. The models passed within arm's length of the guests, so the work was seen as clothes, at the distance of a fitting, not as images at the end of a runway.\n\nIt is also a story of patronage, and that deserves saying plainly. The show happened because two powerful editors found the money and the house, and soon afterwards Galliano was running Givenchy. Talent was necessary, but it was not enough on its own, because the show existed only once the right people had decided that it should.\n\nThe weaker side is the borrowing. The kimono here is less a Japanese garment than a European fantasy of one, the same fantasy Poiret worked with before the First World War: cut short and tight, worn with seamed stockings and treated as erotic dress for a Paris night. Both museums trace the pieces to Poiret's Orientalism, and the label fits, because the East in this collection is a mood and a costume rather than a culture taken on its own terms. It is a beautifully made fantasy, and it is still a fantasy."
+  },
+  "photo_credit": "Guy Marineau",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano"
+  },
+  "vibes": [
+    "micro-kimonos",
+    "obi sashes",
+    "seamed stockings",
+    "salon in a private house",
+    "black with flashes of pink"
+  ],
+  "sources": [
+    {
+      "title": "John Galliano Fall 1994 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1994-03-16",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano",
+      "type": "review",
+      "note": "Unsigned review on a page dated March 1994; it mentions later events, so it was written long after the show."
+    },
+    {
+      "title": "John Galliano Fall 1994 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1994-03-16",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them. File 16 is missing, so gallery photos 16 to 19 are files 17 to 20."
+    },
+    {
+      "author": "Osman Ahmed",
+      "title": "The Impact of John Galliano's A/W94 Japonisme Collection",
+      "publication": "AnOther",
+      "date": "2016-05-16",
+      "url": "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection",
+      "type": "article"
+    },
+    {
+      "author": "Marylou Luther",
+      "title": "Designers Blend Opposites",
+      "publication": "The Christian Science Monitor",
+      "date": "1994-03-17",
+      "url": "https://www.csmonitor.com/1994/0317/17101.html",
+      "type": "review",
+      "note": "Report from the time, on the Paris autumn/winter 1994–95 shows."
+    },
+    {
+      "title": "John Galliano, Dress, fall/winter 1994–95 (2020.190a, b)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/839643",
+      "type": "archive"
+    },
+    {
+      "title": "John Galliano, Look 1, Minimono, Black collection, autumn-winter 1994–95 (2020.706)",
+      "publication": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/144883",
+      "type": "archive"
+    },
+    {
+      "title": "John Galliano, Evening dress, Autumn/Winter 1994 Ready-to-Wear (2018.28.51.2)",
+      "publication": "Fine Arts Museums of San Francisco",
+      "url": "https://www.famsf.org/artworks/evening-dress-42617",
+      "type": "archive"
+    }
+  ]
+}

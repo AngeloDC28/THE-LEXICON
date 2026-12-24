@@ -84,7 +84,7 @@ for (const e of entries) (e.images || []).forEach((im, i) => {
 // each show's own non-archive source publications.
 // Names that may appear even when a source comes from them: companies that
 // took part in a show (made it, or are its subject), award bodies, and museums.
-const PARTICIPANTS = new Set(['Materialise', 'DHL', 'CFDA', 'National Gallery of Victoria']);
+const PARTICIPANTS = new Set(['Materialise', 'DHL', 'CFDA', 'National Gallery of Victoria', 'Vivienne Westwood']);
 
 const PRESS_TERMS = [
   'critic', 'critics', 'Critic', 'Critics', 'reviewer', 'reviewers', 'Reviewers', 'journalist', 'journalists',

@@ -1,0 +1,464 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "klein-ss94",
+  "title": "Calvin Klein SS 1994",
+  "subtitle": "",
+  "year": 1994,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Calvin Klein's spring/summer 1994 show, held in New York's new Bryant Park tents in 1993, was built almost entirely on slip dresses and tank tops layered like underwear, in black, grey and ivory. It became the defining image of 1990s minimalism.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-01.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 35,
+          "label": "Loose Black Jacket",
+          "description": "A long black jacket with a faint stripe hangs open and soft, the kind of jacket worn over slips all through the show."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Tank Over Tank",
+          "description": "A black tank worn over a white one, the white edge showing at the hip, the layering that runs through the collection."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Plain Black Trousers",
+          "description": "Plain, loose black trousers falling straight to black shoes, with nothing to break the line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Slip Over a Vest",
+          "description": "A long black slip dress on thin straps worn over a white vest, which shows at the neckline and under the arms."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Ankle-Length Slip",
+          "description": "The slip falls straight to the ankle with no seam or detail to stop the eye."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-03.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Open Coat-Dress",
+          "description": "A long black dress with short sleeves, open down the front so that it swings like a coat."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "White Layer Beneath",
+          "description": "A white vest and a short white slip show through the opening, the pale layer under the dark one."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Black Ankle Boots",
+          "description": "Black ankle boots, a heavy shoe that keeps the long, light dress grounded."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Sheer Black Tank",
+          "description": "Kate Moss in a sheer black tank worn over a pale one, the lower layer showing at the hem."
+        },
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Soft Black Jacket",
+          "description": "A soft black jacket worn open, long and loose, with soft shoulders and long sleeves."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Loose Black Trousers",
+          "description": "Loose black trousers with black sandals, keeping the whole look in one dark colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Double-Strap Tank Dress",
+          "description": "Kiara Kabukuru in a short black tank dress with two sets of straps, one layer worn over another."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Mid-Thigh Hem",
+          "description": "The hem stops at mid-thigh, a short version of the long tank dresses seen elsewhere in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Black Satin Slip",
+          "description": "A long black slip dress in satin with a soft shine, cut close and falling to the floor."
+        },
+        {
+          "x": 27,
+          "y": 45,
+          "label": "Sheer Black Overshirt",
+          "description": "A sheer black shirt worn open over the slip, so the dress shows through its long sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 35,
+          "label": "Open-Knit Sweater",
+          "description": "A loose, sheer black sweater in an open knit, the tank underneath visible through it."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Sheer Grey Layer",
+          "description": "A long, sheer grey layer below the sweater, with darker fabric showing through it, grey laid over black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 35,
+          "label": "Check Jacket",
+          "description": "A soft grey check jacket worn open, a rare pattern in a collection mostly of plain colour."
+        },
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Satin Tank Over White",
+          "description": "A black satin tank over a white one, the white showing at the neck and the hem."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "Matching Check Shorts",
+          "description": "Short shorts in the same check as the jacket, worn with black ankle boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Long Black Coat",
+          "description": "Bridget Hall in a long black coat worn open, falling almost to the floor."
+        },
+        {
+          "x": 62,
+          "y": 50,
+          "label": "White Maxi Slip",
+          "description": "A long white slip dress under the coat, a sharp black-and-white contrast in a mostly soft palette."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Woven Mini Dress",
+          "description": "Kate Moss in a short, loosely woven beige tank dress with a rough, visible texture."
+        },
+        {
+          "x": 43,
+          "y": 23,
+          "label": "Black Straps Beneath",
+          "description": "Black straps show at the neckline and shoulders from a dark tank worn under the pale dress."
+        },
+        {
+          "x": 45,
+          "y": 88,
+          "label": "Socks and Sandals",
+          "description": "Black ankle socks worn with black sandals, an offhand finish to a delicate dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Sheer Grey Tank Dress",
+          "description": "A long grey tank dress in a fine, sheer fabric, with a paler slip showing at the neckline."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Black Platform Sandals",
+          "description": "Black sandals with a thick sole, worn under the long, sheer hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Cream Mini Slip",
+          "description": "Emma Balfour in a short cream slip dress, close to a piece of underwear in shape and length."
+        },
+        {
+          "x": 57,
+          "y": 25,
+          "label": "Black Tank Beneath",
+          "description": "A black tank underneath shows at the neckline and straps, dark against the pale fabric."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Long Black Tank Dress",
+          "description": "Jenny Shimizu in a long black tank dress in a light, crinkled fabric that hangs loose to the ankle."
+        },
+        {
+          "x": 53,
+          "y": 22,
+          "label": "Pale Layer at the Neck",
+          "description": "A pale tank shows at the neckline under the black, the dark-over-light layering seen all through the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-14.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 55,
+          "label": "Floral Print Jumpsuit",
+          "description": "Bridget Hall in a loose, sleeveless jumpsuit printed with pale flowers on taupe, one of the few prints in the show."
+        },
+        {
+          "x": 53,
+          "y": 20,
+          "label": "White Vest Beneath",
+          "description": "A white vest worn under the jumpsuit, its straps showing at the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 55,
+          "label": "Sheer Floral Slip",
+          "description": "Rosemary Ferguson in a long, sheer slip dress printed with grey flowers and leaves."
+        },
+        {
+          "x": 55,
+          "y": 18,
+          "label": "Black Tank Underneath",
+          "description": "A black tank beneath shows at the neckline, a dark line under the pale print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Sheer Long Coat",
+          "description": "A long, sheer pale grey coat worn open over everything, light enough to move as she walks."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Satin Tank and Skirt",
+          "description": "Under it, a pale satin tank over a long skirt in the same colour, one soft layer on another."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Lingerie-Cut Satin",
+          "description": "A short piece in pale satin with a deep scoop neck, cut and coloured like lingerie."
+        },
+        {
+          "x": 52,
+          "y": 88,
+          "label": "Black Strappy Sandals",
+          "description": "Black sandals with ankle straps, the dark shoe used under most of the pale looks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-18.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Charcoal Sheer Dress",
+          "description": "Michele Hicks in a long charcoal tank dress, sheer enough below the knee to show the legs."
+        },
+        {
+          "x": 43,
+          "y": 20,
+          "label": "Black-Edged Neckline",
+          "description": "A black band edges the scoop neck and armholes, the only trim on the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-19.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 50,
+          "label": "Long Satin Slip",
+          "description": "Emma Balfour in a long, pale satin slip dress that clings and falls in loose folds to the ankle."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "label": "White Sandals",
+          "description": "White sandals with a low block heel, keeping the whole look pale from top to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/klein-ss94/klein-ss94-20.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 55,
+          "label": "Final Ivory Slip",
+          "description": "Kate Moss in the final look, a long ivory satin slip dress that falls to the ankle."
+        },
+        {
+          "x": 72,
+          "y": 45,
+          "label": "Long Ivory Cardigan",
+          "description": "A long, fine cardigan in the same ivory hangs open over the slip and reaches the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Calvin Klein",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Class Distinctions and Signalling | The Subverted Gaze",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Cellulosic Semi-Synthetics",
+    "geography": "New York (CFDA) | American Minimalist (Nineties)",
+    "anatomy": "Topographic Layering | Membrane and Transparency",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Calvin Klein showed his spring/summer 1994 collection in New York in the autumn of 1993. It was the first season in which the city's designers showed together in tents put up in Bryant Park, and Klein was among the first to show there, alongside Donna Karan, Ralph Lauren and others.\n\nThe collection was pale and spare. Nearly every look was built on a tank top or a tank dress, often two worn one over the other, with long slip dresses, sheer knits and loose jackets layered on top. The colours moved from black through grey to ivory and oyster, with a few soft floral prints towards the end.\n\nKate Moss walked five times, and the last photograph of the show is of her in a long ivory slip under a long cardigan. Bridget Hall, Emma Balfour, Jenny Shimizu, Kiara Kabukuru, Rosemary Ferguson and Michele Hicks were also in the cast.",
+    "strategy": "Klein said of the collection that \"nothing is stiff\". These were clothes for lounging, meant for any place and any time of day, and their shapes came from underwear: the slip, the vest, the camisole. He said at the time that the 1990s would be about private life, about staying in, and about not showing off what you wear.\n\nWith tailoring gone, the layering did the work. A sheer tank over an opaque one, a slip over a vest, a white edge showing under a black hem: the interest lay in the lines where one layer stopped and the next began, not in cut or decoration. Jackets were long and soft and hung open over the slips instead of shaping the body.\n\nThe slip dress itself was not new. It had been around as a fashion idea for a few years, worn out at night by young women and rock performers. What Klein did was put it at the centre of a designer collection and present it as day and evening wear at once, in neutral colours that kept the link to underclothes plain.\n\nTwo slip dresses from the show, lent by the company's archive, were later shown in MoMA's exhibition Items: Is Fashion Modern?, one of them in silk matte jersey. The RISD Museum holds a rayon dress from the same season, given by Calvin Klein Inc.",
+    "critique": "The show is remembered as the end of 1980s power dressing, and that reading holds, because the clothes turn down everything the power suit stood for. There is no structure, no strong colour and no display, and the jackets hang open over what is in effect underwear. Klein's own words about staying in made the change explicit: the confident public woman of the previous decade gives way to a quieter, private one.\n\nThe cost of that softness is the body it assumed. The figure replacing the power woman was the waif, slight and very young, with Kate Moss as its model, and clothes this close to underwear only fall the way they do on the runway over a very thin frame.\n\nThe commercial doubt was raised at the time and is fair. Almost every look was a tank or a slip, and a designer slip can look much like one already in a drawer or a mail-order catalogue, so it was reasonable to ask what the customer was paying for. The answer lies in fabric and proportion, which photographs flatten: the weight of the silk, the length of each layer, the exact line where one hem shows below another. That is real skill, but a quiet kind, and the collection only works if the wearer can feel the difference.\n\nThe look outlasted the doubt. The slip dress settled into the ordinary wardrobe, and when MoMA chose examples to stand for it in its survey of modern fashion items, it chose dresses from this show, which says more about the collection's reach than any first-night verdict."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection"
+  },
+  "vibes": [
+    "slip dresses",
+    "tank over tank",
+    "black to ivory",
+    "lounge-ready",
+    "nineties minimalism"
+  ],
+  "sources": [
+    {
+      "title": "Calvin Klein Collection Spring 1994 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1993-11-02",
+      "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection",
+      "type": "review",
+      "note": "Unsigned review on a page dated November 1993; it reads as written later, looking back."
+    },
+    {
+      "title": "Calvin Klein Collection Spring 1994 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1993-11-02",
+      "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them."
+    },
+    {
+      "author": "Stephanie Kramer",
+      "title": "Calvin Klein. Slip Dress. 1994 (audio, Items: Is Fashion Modern?)",
+      "publication": "The Museum of Modern Art",
+      "url": "https://www.moma.org/audio/playlist/43/693",
+      "type": "archive"
+    },
+    {
+      "author": "Marylou Luther",
+      "title": "New York Runways Hardly Inspire Praise",
+      "publication": "The Christian Science Monitor",
+      "date": "1993-11-18",
+      "url": "https://www.csmonitor.com/1993/1118/18141.html",
+      "type": "review",
+      "note": "Report from the time, on the first season in the Bryant Park tents."
+    },
+    {
+      "title": "CFDA Decades: Fashion in the Nineties",
+      "publication": "CFDA",
+      "date": "2022-06-08",
+      "url": "https://cfda.com/news/cfda-decades-fashion-in-the-nineties/",
+      "type": "article"
+    },
+    {
+      "title": "Fashion Week & How 7th on Sixth Brought Shows To Bryant Park",
+      "publication": "CFDA",
+      "date": "2022-06-29",
+      "url": "https://cfda.com/news/fashion-week-how-7th-on-sixth-brought-shows-to-bryant-park/",
+      "type": "article"
+    },
+    {
+      "title": "Calvin Klein, dress, spring 1994 (1998.8.10)",
+      "publication": "RISD Museum",
+      "url": "https://risdmuseum.org/art-design/collection/dress-1998810",
+      "type": "archive"
+    }
+  ]
+}
