@@ -90,6 +90,11 @@ Follow **docs/adding-a-show.md** step by step. What cannot be skipped:
   its source in `content/research/<id>.json`. Paywalled or blocked = unread:
   never listed as a source. Two sources for dates, venues, numbers and names.
 - Check every hotspot on its photo with `npm run show:sheet`.
+- Show text is written in the site's own voice: never name the press,
+  critics or retailers behind a fact (no "WWD reported", "one critic
+  called"); only the people involved, museums and archives, and culture
+  theorists or academics where relevant. Every criticism or judgement
+  explains its reasoning. See House style in the guide.
 - Downloading photos needs the maintainer's go-ahead for those shows.
 - `npm run audit` must pass; new shows are never added to
   `content/audit-legacy.json`.

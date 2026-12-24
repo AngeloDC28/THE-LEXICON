@@ -80,6 +80,32 @@ for (const e of entries) (e.images || []).forEach((im, i) => {
   if (h) allPhotos.push({ id: e.id, n: i + 1, h });
 });
 
+// Press, critics and retail names that never appear in show text, on top of
+// each show's own non-archive source publications.
+// Names that may appear even when a source comes from them: companies that
+// took part in a show (made it, or are its subject), award bodies, and museums.
+const PARTICIPANTS = new Set(['Materialise', 'DHL', 'CFDA', 'National Gallery of Victoria']);
+
+const PRESS_TERMS = [
+  'critic', 'critics', 'Critic', 'Critics', 'reviewer', 'reviewers', 'Reviewers', 'journalist', 'journalists',
+  'one review', 'the reviews', 'The reviews', 'reviews said', 'Reviews',
+  'Vogue Runway', 'WWD', "Women's Wear Daily", 'Business of Fashion', 'BoF', 'Dazed', 'AnOther', 'i-D',
+  'Hypebeast', 'Highsnobiety', 'Grazia', "Harper's Bazaar", 'Elle', 'GQ', 'Esquire', 'Vanity Fair',
+  'FashionNetwork', 'FashionUnited', 'Fashionista', 'Refinery29', 'The Cut', 'SHOWstudio', 'Dezeen',
+  'Wallpaper', 'The New York Times', 'New York Times', 'The Guardian', 'The Telegraph', 'The Independent',
+  'Lyst', 'Cathy Horyn', 'Suzy Menkes', 'Sarah Mower', 'Tim Blanks', 'Nicole Phelps',
+  'Robin Givhan', 'Vanessa Friedman', 'Guy Trebay', 'Amy Spindler', 'Hilary Alexander', 'Alexander Fury',
+  'Anders Christian Madsen', 'Luke Leitch', 'Jo Ellison', 'Sally Brampton', 'Rachel Tashjian', 'Angelo Flaccavento',
+  'Vogue', 'Telegraph', 'Daily Telegraph', 'Marie Claire', 'nss', 'Designboom', "L'Officiel", 'Newsweek', 'PAPER', 'TIME',
+  'The Wall Street Journal', 'The Gentlewoman', 'The Impression', 'Cool Hunting', 'Style Bubble', 'Primadonna Zine',
+  'Irenebrination', 'Archive PDF', 'Daily Front Row', 'The Zoe Report', 'Culture Type', 'The FADER',
+  'Horyn', 'Menkes', 'Mower', 'Blanks', 'Givhan', 'Fury', 'Frankel', 'Susannah Frankel', 'Maya Singer', 'Miles Socha',
+  'Socha', 'Godfrey Deeny', 'Deeny', 'Brampton', 'Patrick McCarthy', 'Anna Wintour', 'Wintour', 'Grace Coddington',
+  'Maureen Dowd', 'Alessandra Turra', 'Katie Trotter', 'Victoria L. Valentine',
+];
+// Proper names that contain a press name but are not attributions (awards).
+const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund'];
+
 function auditShow(e) {
   const issues = [];
   const notes = [];
@@ -168,6 +194,24 @@ function auditShow(e) {
   const missingTags = TAGS.filter((t) => !String(e.tags?.[t] || '').trim());
   if (missingTags.length) add(`tags missing: ${missingTags.join(', ')}`);
   if ((e.vibes || []).length !== 5) add(`${(e.vibes || []).length} vibes (exactly 5)`);
+
+  // ── Voice: the show text is the site's own analysis. It never names the
+  // press, critics or retailers it drew on (they stay in `sources`).
+  // Museums and archives (type "archive"/"catalogue"/"book") may be named.
+  const pressNames = new Set(PRESS_TERMS);
+  for (const src of e.sources || []) {
+    if (!['archive', 'catalogue', 'book'].includes(src.type) && src.publication && !PARTICIPANTS.has(src.publication)) {
+      for (const part of String(src.publication).split(/\s+via\s+|\s*[/,]\s*/)) if (part.trim().length > 2) pressNames.add(part.trim());
+    }
+  }
+  const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const pressRe = new RegExp('(?<![\\w-])(' + [...pressNames].sort((x, y) => y.length - x.length).map(esc).join('|') + ')(?![\\w-])');
+  const voiceTexts = [['summary', e.summary_plain], ...['provenance', 'strategy', 'critique'].map((k) => [k, e.notes?.[k]])];
+  images.forEach((im, i) => (im.hotspots || []).forEach((h, j) => voiceTexts.push([`hotspot ${i + 1}.${j + 1}`, `${h.label || ''} ${h.description || ''}`])));
+  for (const [where, txt] of voiceTexts) {
+    const m = ALLOWED_PHRASES.reduce((t, p) => t.split(p).join(''), String(txt || '')).match(pressRe);
+    if (m) add(`${where}: names "${m[1]}": write it in the site's own voice (docs/adding-a-show.md, House style)`);
+  }
 
   // ── Research ──
   if (!research) {

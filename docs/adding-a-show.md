@@ -165,6 +165,22 @@ cinema framing: the site is strictly fashion. Materials and techniques only
 when a source names them; otherwise describe what is visible ("a stiff,
 glossy fabric"), not a guess ("PVC").
 
+**Own voice, no press names:** the summary, notes and hotspots are THE
+LEXICON's own analysis. They never name the publications, critics,
+journalists, retailers or social accounts the facts came from: no "WWD
+reported", "one critic called", "AnOther named", "reviews said". Keep the
+fact or idea and say it directly; the source stays in `sources` and the
+research file. Keep the critics' thoughts too, rewritten as the site's own
+judgement in its own words (an argued view, not a borrowed line or a
+claim of fact). Every judgement says why: give the reasoning behind each
+criticism or piece of praise ("…, because …"), grounded in what the show
+actually did. Never invent a fact to replace an attribution. What may be named: the designer and the people who made or
+took part in the show (models only when a source names them); museums and
+archives that hold the work; and culture theorists and academics (Barthes,
+Bourdieu, Butler, Haraway, Hebdige, hooks, Baudrillard, Benjamin and so on)
+where the connection genuinely explains the show. `npm run audit` flags any
+press name in show text.
+
 ## 7. Hotspots and credit
 
 **Hotspots:** 1 to 3 per photo. Each has `x`/`y` (percent from the photo's
