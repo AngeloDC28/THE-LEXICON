@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="/js/boot.js?v=bc59d83"></script>
+  <script src="/js/boot.js?v=8610c07"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>THE LEXICON — fashion history, indexed analytically</title>
@@ -77,7 +77,7 @@
   <link rel="preload" href="/public/fonts/eb-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/public/fonts/fonts.css" />
 
-  <link rel="stylesheet" href="/index.css?v=bc59d83" />
+  <link rel="stylesheet" href="/index.css?v=8610c07" />
 </head>
 
 <body>
@@ -118,7 +118,7 @@
         <li><a href="/entry/van-herpen-aw11">Iris van Herpen Couture-AW 2011</a></li>
         <li><a href="/entry/pugh-aw06">Gareth Pugh AW 2006</a></li>
         <li><a href="/entry/vetements-aw15">Vetements AW 2015</a></li>
-        <li><a href="/entry/hood-by-air-aw14">Hood By Air (HBA) AW 2014</a></li>
+        <li><a href="/entry/hood-by-air-aw14">Hood By Air AW 2014</a></li>
         <li><a href="/entry/watanabe-aw15">Junya Watanabe AW 2015</a></li>
         <li><a href="/entry/green-ss15">Craig Green SS 2015</a></li>
         <li><a href="/entry/gucci-aw18">Gucci AW 2018</a></li>
@@ -378,7 +378,16 @@
             <button type="button" id="btn-toggle-timeline" class="t-mono-xs font-bold font-mono uppercase tracking-[0.08em] lg:tracking-[0.15em] opacity-40 hover:opacity-100 whitespace-nowrap shrink-0 min-h-[44px] inline-flex items-center" aria-label="Switch to Timeline" aria-pressed="false">Timeline</button>
           </div>
           <div class="flex items-center gap-3 lg:gap-4 shrink-0">
-            <button type="button" id="btn-sort-cycle" class="t-mono-xs font-mono uppercase tracking-[0.08em] lg:tracking-[0.15em] opacity-50 hover:opacity-100 transition-opacity border border-current px-2 py-2 whitespace-nowrap shrink-0 min-h-[44px] inline-flex items-center" aria-label="Cycle sort order">Sort: Newest</button>
+            <button type="button" id="btn-surprise" class="t-mono-xs font-mono uppercase tracking-[0.08em] lg:tracking-[0.15em] opacity-50 hover:opacity-100 transition-opacity border border-current px-2 py-2 whitespace-nowrap shrink-0 min-h-[44px] inline-flex items-center focus-ring" aria-label="Surprise me: open a random show" title="Open a random show"><span aria-hidden="true">⤨</span><span class="tb-wide ml-1">Surprise me</span></button>
+            <label class="sort-select-wrap t-mono-xs font-mono uppercase tracking-[0.08em] lg:tracking-[0.15em] opacity-50 hover:opacity-100 focus-within:opacity-100 transition-opacity border border-current shrink-0 min-h-[44px] inline-flex items-center">
+              <span id="sort-select-label" class="tb-wide pl-2">Sort:</span>
+              <select id="sort-select" class="sort-select bg-transparent font-mono uppercase t-mono-xs tracking-[inherit] pl-1 pr-2 py-2 min-h-[44px] cursor-pointer focus-ring" aria-label="Sort the shows">
+                <optgroup label="Editorial" data-i18n-group="sort_group_editorial"><option value="default">Editor's selection</option></optgroup>
+                <optgroup label="Added to the archive" data-i18n-group="sort_group_added"><option value="added-desc">Recently added</option><option value="added-asc">First added</option></optgroup>
+                <optgroup label="Collection date" data-i18n-group="sort_group_collection"><option value="year-desc">Newest collection</option><option value="year-asc">Oldest collection</option></optgroup>
+                <optgroup label="Designer" data-i18n-group="sort_group_designer"><option value="brand-az">Designer A–Z</option><option value="brand-za">Designer Z–A</option></optgroup>
+              </select>
+            </label>
             <span id="current-view-label" class="hidden lg:inline t-mono-xs font-mono font-bold uppercase tracking-wider opacity-50">VISUAL</span>
           </div>
         </div>
@@ -594,6 +603,17 @@
                 <input type="range" id="mbs-year-max" class="mbs-range" min="1980" max="2025" step="1" value="2025" aria-label="Maximum year">
               </div>
               <div class="mbs-range-bounds"><span>1980</span><span>2025</span></div>
+            </div>
+
+            <div class="mobile-sheet-section">
+              <h4 id="mbs-sort-heading">SORT</h4>
+              <select id="mbs-sort-select" class="mbs-sort-select sort-select" aria-labelledby="mbs-sort-heading">
+                <optgroup label="Editorial" data-i18n-group="sort_group_editorial"><option value="default">Editor's selection</option></optgroup>
+                <optgroup label="Added to the archive" data-i18n-group="sort_group_added"><option value="added-desc">Recently added</option><option value="added-asc">First added</option></optgroup>
+                <optgroup label="Collection date" data-i18n-group="sort_group_collection"><option value="year-desc">Newest collection</option><option value="year-asc">Oldest collection</option></optgroup>
+                <optgroup label="Designer" data-i18n-group="sort_group_designer"><option value="brand-az">Designer A–Z</option><option value="brand-za">Designer Z–A</option></optgroup>
+              </select>
+              <button type="button" class="mbs-chip mbs-surprise" id="btn-mbs-surprise" aria-label="Surprise me: open a random show"><span aria-hidden="true">⤨</span> <span>Surprise me</span></button>
             </div>
 
             <div class="mobile-sheet-section">
@@ -1134,7 +1154,7 @@
     </div>
 
     <!-- MAIN ENTRY POINT -->
-    <script type="module" src="/js/app.js?v=bc59d83"></script>
+    <script type="module" src="/js/app.js?v=8610c07"></script>
 
   </div>
 

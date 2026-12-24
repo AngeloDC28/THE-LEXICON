@@ -10,31 +10,31 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=bc59d83';
+import { imageDimensions } from './modules/image-dimensions.js?v=8610c07';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=bc59d83';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=8610c07';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=bc59d83';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=bc59d83';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=bc59d83';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=bc59d83';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=bc59d83';
+import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=8610c07';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=8610c07';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=8610c07';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=8610c07';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=8610c07';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=bc59d83';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=bc59d83';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=bc59d83';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=bc59d83';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=bc59d83';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=bc59d83';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=bc59d83';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=bc59d83';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=bc59d83';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=bc59d83';
-import { renderGlossaryModal } from './modules/glossary.js?v=bc59d83';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=bc59d83';
-import { pickHeroEntries } from './modules/hero-picks.js?v=bc59d83';
-import { safeCover } from './modules/categories.js?v=bc59d83';
+import { switchView } from './modules/navigation.js?v=8610c07';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=8610c07';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=8610c07';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=8610c07';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=8610c07';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=8610c07';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=8610c07';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=8610c07';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=8610c07';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=8610c07';
+import { renderGlossaryModal } from './modules/glossary.js?v=8610c07';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=8610c07';
+import { pickHeroEntries } from './modules/hero-picks.js?v=8610c07';
+import { safeCover } from './modules/categories.js?v=8610c07';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,13 +83,15 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=bc59d83');
+  const { archiveData: staticData } = await import('../database.js?v=8610c07');
   archiveData = staticData;
   setYearBounds(archiveData);
   for (const id of ['mbs-year-min', 'mbs-year-max']) {
     const el = document.getElementById(id);
     if (el) { el.min = YEAR_BOUNDS.min; el.max = YEAR_BOUNDS.max; }
   }
+  const bounds = document.querySelectorAll('.mbs-range-bounds span');
+  if (bounds.length === 2) { bounds[0].textContent = YEAR_BOUNDS.min; bounds[1].textContent = YEAR_BOUNDS.max; }
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
 
@@ -520,20 +522,8 @@ function refreshChrome() {
     termsBody.innerHTML = (Array.isArray(v) ? v : [v]).map(p => `<p>${p}</p>`).join('');
   }
 
-  // --- Sort Button label (the active sort value is content, but the
-  //     "SORT:" prefix is chrome — including it here keeps the
-  //     translation in one place; rebuilding is trivial).
-  const sortBtn = $('btn-sort-cycle');
-  if (sortBtn) {
-    const sortLabels = {
-      'default':   t('sort_default'),
-      'year-asc':  t('sort_year_asc'),
-      'year-desc': t('sort_year_desc'),
-      'brand-az':  t('sort_brand_az')
-    };
-    const currentSortLabel = sortLabels[AppState.sortMode || 'default'] || t('sort_default');
-    sortBtn.textContent = `${t('sort_label')}: ${currentSortLabel}`;
-  }
+  // --- Sort menu and Surprise me labels
+  refreshSortLabel();
 
   // --- ARIA attribute translations (static HTML elements) ---
   // These are not picked up by the DOM text-node translator, so we
@@ -562,19 +552,30 @@ function refreshTaxonomy() {
   renderTaxonomySub(callbacks, archiveData);
 }
 
+const SORT_LABEL_KEYS = {
+  'default': 'sort_editor', 'year-desc': 'sort_year_desc', 'year-asc': 'sort_year_asc',
+  'added-desc': 'sort_added_desc', 'added-asc': 'sort_added_asc',
+  'brand-az': 'sort_brand_az', 'brand-za': 'sort_brand_za',
+};
 function refreshSortLabel() {
   const lang = AppState.language;
   const t = (key) => getTranslation(key, lang);
-  const sortBtn = $('btn-sort-cycle');
-  if (!sortBtn) return;
-  const sortLabels = {
-    'default':   t('sort_default'),
-    'year-asc':  t('sort_year_asc'),
-    'year-desc': t('sort_year_desc'),
-    'brand-az':  t('sort_brand_az')
-  };
-  const currentSortLabel = sortLabels[AppState.sortMode || 'default'] || t('sort_default');
-  sortBtn.textContent = `${t('sort_label')}: ${currentSortLabel}`;
+  for (const sel of [$('sort-select'), $('mbs-sort-select')]) {
+    if (!sel) continue;
+    for (const opt of sel.options) if (SORT_LABEL_KEYS[opt.value]) opt.textContent = t(SORT_LABEL_KEYS[opt.value]);
+    for (const g of sel.querySelectorAll('optgroup[data-i18n-group]')) g.label = t(g.dataset.i18nGroup);
+    if (sel.id === 'sort-select') sel.setAttribute('aria-label', t('sort_aria'));
+    sel.value = SORT_LABEL_KEYS[AppState.sortMode] ? AppState.sortMode : 'added-desc';
+  }
+  const lbl = $('sort-select-label');
+  if (lbl) lbl.textContent = `${t('sort_label')}:`;
+  for (const sur of [$('btn-surprise'), $('btn-mbs-surprise')]) {
+    if (!sur) continue;
+    sur.setAttribute('aria-label', t('surprise_aria'));
+    sur.title = t('surprise_aria');
+    const txt = sur.querySelector('span:last-child');
+    if (txt) txt.textContent = t('surprise_me');
+  }
 }
 
 function refreshContent() {
@@ -697,7 +698,7 @@ function refreshUI() {
 
 let _suppressHashSync = false;
 
-const SORT_MODES = ['year-desc', 'year-asc', 'brand-az', 'default'];
+const SORT_MODES = ['added-desc', 'added-asc', 'year-desc', 'year-asc', 'brand-az', 'brand-za', 'default'];
 
 // The hash is the source of truth for filter state, so this is a full
 // restore: a parameter that is absent means "not set", not "leave whatever
@@ -736,7 +737,7 @@ export function syncHashFromState() {
   if (AppState.selectedEntryId) return;
   if (window.location.pathname.startsWith('/entry/')) return;
   const params = new URLSearchParams();
-  if (AppState.sortMode && AppState.sortMode !== 'default') params.set('sort', AppState.sortMode);
+  if (AppState.sortMode && AppState.sortMode !== 'added-desc') params.set('sort', AppState.sortMode);
   if (AppState.searchQuery) params.set('q', AppState.searchQuery);
   for (const [k, v] of Object.entries(AppState.filters)) {
     if (v) params.set(k, v);
@@ -777,7 +778,7 @@ async function fillAboutModal() {
   if (!body || _aboutFilled) return;
   _aboutFilled = true;
   try {
-    const { aboutHtml } = await import('./modules/about-content.js?v=bc59d83');
+    const { aboutHtml } = await import('./modules/about-content.js?v=8610c07');
     const years = archiveData.map(e => e.year).filter(Boolean);
     const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
     body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });
@@ -1338,13 +1339,32 @@ function setupEventListeners() {
   });
   document.addEventListener('lexicon-kbd-help', showKeyboardHelp);
 
-  // Sort cycle — content-only (sort label is rebuilt inside refreshContent)
-  $('btn-sort-cycle')?.addEventListener('click', () => {
-    const modes = ['year-desc', 'year-asc', 'brand-az', 'default'];
-    const idx = modes.indexOf(AppState.sortMode || 'year-desc');
-    AppState.sortMode = modes[(idx + 1) % modes.length];
-    try { localStorage.setItem('lexicon.sort-mode', AppState.sortMode); } catch(e) {}
+  // Sort menu: content-only, the order is part of the shareable URL
+  for (const id of ['sort-select', 'mbs-sort-select']) $(id)?.addEventListener('change', (e) => {
+    const v = e.target.value;
+    if (!SORT_MODES.includes(v)) return;
+    AppState.sortMode = v;
+    try { localStorage.setItem('lexicon.sort', v); } catch(e) {}
     refreshContent();
+    syncHashFromState();
+  });
+
+  // Surprise me: a random show from the current results (filters are kept),
+  // skipping ones already opened this way until every show has had a turn.
+  for (const id of ['btn-surprise', 'btn-mbs-surprise']) $(id)?.addEventListener('click', () => {
+    if (id === 'btn-mbs-surprise') $('btn-mobile-filter-close')?.click();
+    const pool = getFilteredEntries(archiveData);
+    const list = pool.length ? pool : archiveData;
+    if (!list.length) return;
+    let seen = [];
+    try { seen = JSON.parse(sessionStorage.getItem('lexicon.surprise-seen') || '[]'); } catch(e) {}
+    let fresh = list.filter((x) => !seen.includes(x.id) && x.id !== AppState.selectedEntryId);
+    if (!fresh.length) { seen = []; fresh = list.filter((x) => x.id !== AppState.selectedEntryId); }
+    if (!fresh.length) fresh = list;
+    const pick = fresh[Math.floor(Math.random() * fresh.length)];
+    seen.push(pick.id);
+    try { sessionStorage.setItem('lexicon.surprise-seen', JSON.stringify(seen)); } catch(e) {}
+    openDetail(pick.id, 0, archiveData, callbacks);
   });
 
   // Detail

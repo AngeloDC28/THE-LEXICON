@@ -36,7 +36,9 @@ export const AppState = {
   activeFolderId: null,
   previousView: 'grid',
   activeHotspot: null,
-  sortMode: safeLocalGet('lexicon.sort-mode', 'year-desc'),
+  // Default: the newest additions to the archive first. (New storage key:
+  // the old one could hold 'default', which the old button mislabelled "Newest".)
+  sortMode: safeLocalGet('lexicon.sort', 'added-desc'),
   yearRange: { min: 1980, max: 2025 },
 };
 

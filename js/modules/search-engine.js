@@ -164,10 +164,22 @@ export function getFilteredEntries(archiveData) {
   }
 
   // 4. Sort
+  // Ties fall back to the editor's order (the order the entries arrive in;
+  // Array.prototype.sort is stable), so equal dates never jump around.
+  // Within one year a Spring/Summer collection comes before Autumn/Winter:
+  // SS shows are held the September before, AW shows in February/March.
   const mode = AppState.sortMode || 'default';
-  if (mode === 'year-asc')  entries = [...entries].sort((a, b) => (a.year || 0) - (b.year || 0));
-  else if (mode === 'year-desc') entries = [...entries].sort((a, b) => (b.year || 0) - (a.year || 0));
-  else if (mode === 'brand-az')  entries = [...entries].sort((a, b) => (a.tags?.brand || '').localeCompare(b.tags?.brand || ''));
+  const seasonRank = (e) => /^SS/i.test(e.season || '') ? 0 : /^(AW|FW)/i.test(e.season || '') ? 1 : 2;
+  const brand = (e) => e.tags?.brand || e.title || '';
+  const pos = new Map(entries.map((e, i) => [e.id, i]));
+  const byYear = (a, b) => (a.year || 0) - (b.year || 0) || seasonRank(a) - seasonRank(b);
+  const byAdded = (a, b) => String(a.published || '').localeCompare(String(b.published || '')) || pos.get(a.id) - pos.get(b.id);
+  if (mode === 'year-asc')        entries = [...entries].sort(byYear);
+  else if (mode === 'year-desc')  entries = [...entries].sort((a, b) => byYear(b, a));
+  else if (mode === 'added-asc')  entries = [...entries].sort(byAdded);
+  else if (mode === 'added-desc') entries = [...entries].sort((a, b) => byAdded(b, a));
+  else if (mode === 'brand-az')   entries = [...entries].sort((a, b) => brand(a).localeCompare(brand(b)) || byYear(a, b));
+  else if (mode === 'brand-za')   entries = [...entries].sort((a, b) => brand(b).localeCompare(brand(a)) || byYear(a, b));
 
   searchCache.set(cacheKey, entries);
   if (searchCache.size > 20) searchCache.delete(searchCache.keys().next().value);

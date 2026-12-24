@@ -5446,3 +5446,19 @@ a.hero-featured-title:focus-visible { outline: 2px solid #CCFF00; outline-offset
 @media (prefers-reduced-motion: reduce) {
   .hero-bg-img, .hero-featured-content { transition: none; }
 }
+
+/* Sort menu: a native select (keyboard, screen readers and phones all get
+   the system picker), dressed to match the other toolbar controls. */
+.sort-select { appearance: none; -webkit-appearance: none; border: 0; color: inherit; background: transparent; letter-spacing: inherit; }
+.sort-select:focus { outline: none; }
+.sort-select-wrap:focus-within { outline: 2px solid currentColor; outline-offset: 2px; }
+.sort-select-wrap::after { content: '▾'; padding-right: 0.5rem; opacity: 0.7; pointer-events: none; }
+.sort-select option, .sort-select optgroup { color: #111; background: #faf9f6; text-transform: none; }
+
+/* Phone filter panel: sort menu and Surprise me */
+.mbs-sort-select { width: 100%; min-height: 44px; border: 1px solid currentColor; padding: 0 0.75rem; font-family: inherit; font-size: 13px; text-transform: uppercase; margin-bottom: 0.75rem; }
+.mbs-surprise { min-height: 44px; }
+/* Toolbar words that only fit on wider screens (the global .hidden is
+   !important, so a responsive utility can't undo it) */
+.tb-wide { display: none; }
+@media (min-width: 640px) { .tb-wide { display: inline; } }

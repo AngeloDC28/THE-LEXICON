@@ -242,7 +242,7 @@ export function splitSentences(text) {
 // Short names for tight labels (Nexus graph nodes). Cutting at a fixed
 // length gave "UNDERCOVE", "BALENCIAG", "ALEXANDER MCQU".
 const SHORT_BRAND = {
-  'Comme des Garçons': 'CDG', 'Hood By Air (HBA)': 'HBA', 'Viktor & Rolf': 'V&R',
+  'Comme des Garçons': 'CDG', 'Hood By Air': 'HBA', 'Viktor & Rolf': 'V&R',
   'Iris van Herpen': 'Van Herpen', 'Dries Van Noten': 'Van Noten', 'Bottega Veneta': 'Bottega',
   'Christian Dior': 'Dior', 'Maison Margiela': 'Margiela', 'Louis Vuitton': 'Vuitton',
   'Saint Laurent': 'Saint Laurent', 'Calvin Klein': 'Calvin Klein', 'Miu Miu': 'Miu Miu',

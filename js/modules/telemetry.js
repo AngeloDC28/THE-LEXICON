@@ -12,11 +12,18 @@
 
 import { $ } from './core-utils.js?v=2063761';
 
+// Last year the archive's scope covers, shown in the header.
+export const ARCHIVE_SCOPE_END = 2027;
+
 export function initHeaderTypewriter(archiveData) {
   const textEl = $('telemetry-text');
   if (!textEl || !archiveData || !archiveData.length) return;
   // One brand per show, so "45 ENTRIES · 45 BRANDS" read like a placeholder.
   const years = archiveData.map(e => e.year).filter(Boolean);
-  textEl.textContent = `${archiveData.length} SHOWS · ${Math.min(...years)}–${Math.max(...years)}`;
+  // The span is the archive's scope: from its earliest show up to the
+  // current fashion year (2027 collections were first shown in autumn 2026),
+  // or later if a newer show is ever added.
+  const end = Math.max(ARCHIVE_SCOPE_END, ...years);
+  textEl.textContent = `${archiveData.length} SHOWS · ${Math.min(...years)}–${end}`;
 }
 
