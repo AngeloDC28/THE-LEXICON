@@ -8,10 +8,10 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 73 on the site · 0 in progress · 132
-candidates · 205 in all. 92 candidates have a Vogue Runway gallery; the
+**Status (24 December 2026):** 77 on the site · 0 in progress · 128
+candidates · 205 in all. 88 candidates have a Vogue Runway gallery; the
 other 40 are in the reserve and need photos from somewhere else. Reaching
-150 takes 77 of the 92, or swaps for any that drop out.
+150 takes 73 of the 88, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -38,7 +38,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (73)
+## On the site (77)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -98,9 +98,13 @@ by what has been reviewed since, the same way.
 | 2015 | SS | Chanel | Boulevard Chanel | chanel-ss15 |
 | 2015 | SS | Craig Green | | green-ss15 |
 | 2015 | SS | Dries Van Noten | | van-noten-ss15 |
+| 2015 | AW | Dolce & Gabbana | Viva la Mamma | dolce-gabbana-aw15 |
 | 2015 | AW | Givenchy | | givenchy-aw15 |
+| 2015 | AW | Gucci | | gucci-aw15 |
 | 2015 | AW | Junya Watanabe | | watanabe-aw15 |
 | 2015 | AW | Vetements | The Breakout Era | vetements-aw15 |
+| 2015 | AW | Yeezy | Season 1 | yeezy-aw15 |
+| 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
@@ -123,7 +127,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (92)
+## Candidates with a Vogue Runway gallery (88)
 
 ### 1990s (0)
 
@@ -139,7 +143,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (31)
+### 2010s (27)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -149,10 +153,6 @@ All the 1990s candidates are on the site.
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 36 | Gucci by Alessandro Michele (2nd) | First womenswear collection, AW15 | 46 | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci) |
-| 37 | Yeezy | Season 1, AW15 | 50 · Alessandro Garofalo / Feudiguaineri.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals) |
-| 38 | Dolce & Gabbana | "Viva la Mamma", AW15 | 91 · Yannis Vlamos / Indigitalimages.com | [Grazia](https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report) |
-| 39 | Rick Owens (2nd) | "Cyclops", models carrying models, SS16 | 43 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens) |
 | 40 | Lanvin by Alber Elbaz | His last collection, SS16 | 69 · Marcus Tondo / Indigitalimages.com | [Fashionista](https://fashionista.com/2015/10/lanvin-spring-2016) |
 | 41 | Balenciaga by Demna (2nd) | First collection, AW16 | 44 · Monica Feudi / Indigital.tv | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga) |
 | 42 | Walter Van Beirendonck | Menswear AW16 | 42 · Kim Weston Arnold / Indigitalimages.com | [BoF, Tim Blanks](https://www.businessoffashion.com/reviews/fashion-week/a-mans-identity-redefined-in-paris) |
@@ -257,7 +257,7 @@ Also controversial or badly received: Dior's "Clochard" couture SS00,
 Givenchy AW15 and Gucci AW18 (all on the site); Perry Ellis SS93 (on the
 site), after which Marc Jacobs was fired; Givenchy SS97 couture (#11), McQueen's
 badly reviewed first couture collection; Chanel's protest finale SS15
-(#35); Dolce & Gabbana AW15 (#38) and the boycott that followed the
+(on the site); Dolce & Gabbana AW15 (on the site) and the boycott that followed the
 designers' remarks on IVF; Celine SS19 (#52); Schiaparelli's faux animal
 heads (#71); the New Look (R1), the "Libération" collection (R10) and
 "Highland Rape" (R27).
@@ -323,8 +323,8 @@ during research.
 
 ## Coverage: themes, tags and gaps
 
-Counted on the 73 shows on the site on 24 December 2026, after the tag
-fixes and the first twenty-eight shows added from this plan. "Candidates" says where a show from this plan would most likely land;
+Counted on the 77 shows on the site on 24 December 2026, after the tag
+fixes and the first thirty-two shows added from this plan. "Candidates" says where a show from this plan would most likely land;
 its tags are settled when it is researched.
 
 ### The six themes
@@ -337,12 +337,12 @@ tags match none of these lands in "Who is looking" by default.
 
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
-| Changing the body | 19 | Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
+| Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
 | Fashion vs. fashion | 23 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
-| Street to runway | 7 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Street to runway | 8 | Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 8 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
-| Who is looking | 10 | Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+| Who is looking | 11 | Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
 Coperni SS23 and Gaultier SS94 carry technology and globalisation tags but
 land in "Changing the body", because Body Politics is tested first.
@@ -372,12 +372,12 @@ standard.
 
 | Format | On the site | Candidates |
 |---|---|---|
-| Traditional Runway | 56 | most |
-| Theatrical Stage Performance | 11 | Moschino's marionettes #109 |
+| Traditional Runway | 57 | most |
+| Theatrical Stage Performance | 12 | Moschino's marionettes #109 |
 | Site-Specific Intervention | 3 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107 |
 | Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
-| Performance Art / Live Action | 3 | Rick Owens SS16 #39 |
+| Performance Art / Live Action | 5 | |
 | Interactive Web Experience | 1 | Balenciaga's video game #111 |
 | Salon / Intimate Appointment | 1 | the New Look R1 |
 | Circular / Arena Format | 0 | Mugler at the Zénith R30 |
@@ -396,8 +396,8 @@ standard.
 
 ### Geography
 
-The site mostly uses the city values: Paris 33 plus 11 couture, New York 11,
-London 10, Milan 7. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
+The site mostly uses the city values: Paris 34 plus 11 couture, New York 12,
+London 10, Milan 9. Tokyo (Rakuten Fashion Week) has none (Doublet R40)
 and Shanghai / Seoul has none (Shushu/Tong #86). The other values describe
 a site, a scene or a lineage, and the newest shows have started to use
 them: Site-Specific Intervention 3, Industrial / Warehouse Site 2,
@@ -426,7 +426,7 @@ a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 
 ### Gender
 
-Womenswear 67, Menswear 12, Unisex / Neutral 5, Conceptual / Post-Binary
+Womenswear 70, Menswear 12, Unisex / Neutral 6, Conceptual / Post-Binary
 Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
 one, as a judgement retag.
 
@@ -437,7 +437,7 @@ one, as a judgement retag.
   new era value added to `taxonomyData.era` (and translated) before the
   first of them goes in.
 - **Brands:** about 50 brands in this plan aren't on the site's brand list
-  yet (109 names, Elie Saab and Olivier Theyskens the latest added). Each is added to `taxonomyData.brand` when its first show
+  yet (110 names, Yeezy the latest added). Each is added to `taxonomyData.brand` when its first show
   goes in.
 
 ## Changed on 24 December 2026
@@ -511,6 +511,15 @@ one, as a judgement retag.
   future" and Chanel in "Who is looking". McQueen is the site's first
   "Live Streamed Event" and Chanel its first "Immersive Environment".
   The Coverage counts include all twenty-eight.
+- **Added in the seventh round:** Gucci AW15, Alessandro Michele's first
+  women's show; Yeezy Season 1 AW15; Dolce & Gabbana "Viva la Mamma"
+  AW15; and Rick Owens "Cyclops" SS16 (#36–#39). Each has 20 photos and
+  none was skipped. Yeezy is added to the brand list. Sheer looks, the
+  designers' bows and the Dolce & Gabbana photos of models walking with
+  children are left out; the Dolce & Gabbana critique covers the IVF
+  boycott. Gucci lands in "Street to runway", Yeezy and Rick Owens in
+  "Changing the body" and Dolce & Gabbana in "Who is looking". The
+  Coverage counts include all thirty-two.
 - **Second round:** 11 controversial or badly received shows, 6 landmark
   shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
   Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
