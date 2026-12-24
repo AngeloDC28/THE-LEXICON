@@ -1,0 +1,515 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "westwood-aw93",
+  "title": "Vivienne Westwood AW 1993",
+  "subtitle": "Anglomania",
+  "year": 1993,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Vivienne Westwood's autumn/winter 1993 collection, Anglomania, shown in Paris in March 1993, mixed English tailoring, clashing Scottish tartans and eighteenth-century ball gowns. It is remembered for Naomi Campbell's fall in towering blue platform shoes, which the V&A acquired that year.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-01.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 55,
+          "label": "Shaggy Grey Coat",
+          "description": "The opening look: a huge shaggy grey-and-white coat, worn open and falling almost to the floor."
+        },
+        {
+          "x": 72,
+          "y": 58,
+          "label": "Open 24 Hrs Bag",
+          "description": "A black tote bag lettered \"Open 24 hrs\", a shop sign carried with a grand coat."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Checked Trousers",
+          "description": "Under the coat, loose cream trousers in a fine check."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Floral Shirt Dress",
+          "description": "Yasmin Le Bon in a lilac shirt dress with a tiny flower print, belted at the waist."
+        },
+        {
+          "x": 28,
+          "y": 42,
+          "label": "Checked Coat Over the Arm",
+          "description": "A long checked coat carried over one arm rather than worn."
+        },
+        {
+          "x": 55,
+          "y": 82,
+          "label": "Red Tights",
+          "description": "Bright red tights and flat black shoes under the short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Double-Breasted Suit",
+          "description": "Linda Evangelista in a pale grey double-breasted jacket and wide trousers, cut like a gentleman's suit."
+        },
+        {
+          "x": 24,
+          "y": 78,
+          "label": "Gold-Lined Coat",
+          "description": "A floor-length grey coat worn open to show a shiny gold lining."
+        },
+        {
+          "x": 46,
+          "y": 9,
+          "label": "Tall Black Hat",
+          "description": "A tall black hat with a wide brim, worn high on the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Charcoal Trouser Suit",
+          "description": "Christy Turlington in a long charcoal jacket and wide trousers, with chains hanging over the shirt."
+        },
+        {
+          "x": 33,
+          "y": 46,
+          "label": "Glossy Bags",
+          "description": "Shiny bags in silver and amber, carried like shopping."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Wine-Red Shaggy Coat",
+          "description": "A long wine-red coat with a shaggy grey collar and hem, wrapped close."
+        },
+        {
+          "x": 27,
+          "y": 69,
+          "label": "Amber Patent Bag",
+          "description": "A large glossy amber bag held low at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-06.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Camel Cape",
+          "description": "A wide camel cape over a cream waistcoat, with a white scarf at the neck."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Full Camel Skirt",
+          "description": "A full, swinging camel skirt to the knee, the same colour as the cape."
+        },
+        {
+          "x": 45,
+          "y": 88,
+          "label": "Brown Ankle Boots",
+          "description": "Brown lace-up ankle boots with chunky heels, worn with the full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Red Wrap Coat",
+          "description": "A red coat with a huge shawl collar, wrapped and tied at the waist."
+        },
+        {
+          "x": 58,
+          "y": 86,
+          "label": "Red Tights",
+          "description": "Red tights and red shoes, so the look is red from head to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Long Purple Dress",
+          "description": "A long violet dress falling straight to the ankle under a navy coat."
+        },
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Navy Coat",
+          "description": "A navy coat edged in white piping, worn open over the dress."
+        },
+        {
+          "x": 45,
+          "y": 24,
+          "label": "Orb Emblem",
+          "description": "The Westwood orb, the label's logo, in gold on the front of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Puffball Mini Dress",
+          "description": "A short off-the-shoulder dress in black and silver, its skirt puffed out like a ball."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Black Tights",
+          "description": "Sheer black tights and pumps under the tiny skirt."
+        },
+        {
+          "x": 48,
+          "y": 13,
+          "label": "Towering Headpiece",
+          "description": "A tall black headpiece piled high above the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Tartan on Tartan",
+          "description": "A tartan jacket with a second, clashing tartan wrapped over the shoulders."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Kilt and Sporran",
+          "description": "A tartan kilt with a white sporran hanging at the front, as in Highland dress."
+        },
+        {
+          "x": 45,
+          "y": 73,
+          "label": "Diamond-Pattern Tights",
+          "description": "Harlequin tights in a bright diamond pattern, worn with black lace-up shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Shaggy Grey Stole",
+          "description": "A huge shaggy grey stole wrapped round the shoulders like a cape."
+        },
+        {
+          "x": 48,
+          "y": 54,
+          "label": "Tartan Mini Kilt",
+          "description": "A short pink-and-green tartan kilt, cut far above the knee."
+        },
+        {
+          "x": 42,
+          "y": 81,
+          "label": "Platform Ankle Boots",
+          "description": "Brown ankle boots on high platform soles, under the short kilt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 26,
+          "label": "Velvet Jacket",
+          "description": "Naomi Campbell in a navy velvet jacket over a white lace blouse, the outfit she was wearing when she fell."
+        },
+        {
+          "x": 23,
+          "y": 60,
+          "label": "Pink Feather Boa",
+          "description": "A bright pink feather boa held out in long loops on either side."
+        },
+        {
+          "x": 36,
+          "y": 84,
+          "label": "Blue Platform Shoes",
+          "description": "The blue mock-croc platforms tied with ribbons, the shoes she fell in, now in the V&A."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Ruffled Blouse",
+          "description": "A white blouse with a ruffle at the throat, in eighteenth-century style, under a long tailcoat."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Argyle Trousers",
+          "description": "Narrow trousers in a large red-and-white diamond pattern."
+        },
+        {
+          "x": 32,
+          "y": 77,
+          "label": "Walking Cane",
+          "description": "A long walking cane, carried like a dandy's accessory."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Tartan Jacket",
+          "description": "A short, fitted jacket in a bright yellow and green tartan, belted at the waist."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Matching Pencil Skirt",
+          "description": "A narrow knee-length skirt in the same tartan."
+        },
+        {
+          "x": 52,
+          "y": 18,
+          "label": "Tartan Tam o'Shanter",
+          "description": "A tartan tam o'shanter cap worn tilted on the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Tartan Cape and Skirt",
+          "description": "A full tartan skirt and cape held up and out to show the layers underneath."
+        },
+        {
+          "x": 52,
+          "y": 61,
+          "label": "White Petticoats",
+          "description": "White petticoats with lace edging spill out under the tartan."
+        },
+        {
+          "x": 42,
+          "y": 79,
+          "label": "White Lace-Up Boots",
+          "description": "Tall white boots laced up the front to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-16.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Black Corset",
+          "description": "A black boned corset worn over a lace body, under a black satin coat."
+        },
+        {
+          "x": 15,
+          "y": 75,
+          "label": "Sheer Black Net",
+          "description": "A wide skirt of sheer black net, open at the front to show the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Boned Bodice",
+          "description": "An off-the-shoulder bodice with visible boning, shaped like an eighteenth-century corset."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Gold Tulle Skirt",
+          "description": "A huge skirt of glittering gold tulle in tiers, sweeping the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Silver Taffeta Drape",
+          "description": "Silver taffeta wrapped and knotted over the body in big folds."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "White Tulle Skirt",
+          "description": "A wide white tulle petticoat flares out beneath the silver."
+        },
+        {
+          "x": 70,
+          "y": 12,
+          "label": "Feathered Collar",
+          "description": "A high ruff of grey and white feathers frames the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-aw93/westwood-aw93-19.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 60,
+          "label": "Tartan Wedding Dress",
+          "description": "Kate Moss as a bride, in a draped wedding gown of lilac tartan."
+        },
+        {
+          "x": 80,
+          "y": 45,
+          "label": "Tartan Veil",
+          "description": "A long veil in the same tartan, falling from the head to the floor."
+        },
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Wedding Bouquet",
+          "description": "A loose bouquet of flowers with trailing ribbons, held at the hip."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Vivienne Westwood",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Postmodern Pastiche | Class Distinctions and Signalling | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale) | British Eccentricity | Historical Revisionist / Period Archive",
+    "anatomy": "Tailored Rigidity | Scaffolding and Internal Frameworks",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Anglomania was Vivienne Westwood's collection for autumn/winter 1993, shown in Paris in March 1993. The name points to England, and the starting point was the eighteenth-century French craze for English dress. Westwood, whose work had long drawn on the history of British dress, turned the idea round: a British designer showing in Paris, setting French couture technique beside English tailoring and Scottish tartan.\n\nFor the collection she worked with the Scottish weavers Lochcarron on a tartan of her own, the MacAndreas, named after her husband and design partner Andreas Kronthaler. Tartans were clashed against each other on purpose, and double-breasted suits were shown next to tartan mini kilts and oversized tam o'shanters.\n\nThe cast came from the top of the supermodel era, among them Linda Evangelista, Christy Turlington, Kate Moss, Yasmin Le Bon and Naomi Campbell. During the show Campbell fell on the runway in a pair of bright blue mock-croc platform shoes. She laughed it off, and when she came out again in much the same outfit she had been handed a walking stick, which she held in front of her instead of leaning on it. The fall caused a media sensation, and the V&A acquired the shoes, with her name written inside, that same year.",
+    "strategy": "The collection set two national wardrobes against each other. From England came tailoring: long double-breasted coats and trouser suits cut like a nineteenth-century gentleman's, waistcoats, and velvet. From Scotland came tartan, used as kilts, wraps, capes, jackets and skirts, often with several tartans in one outfit so that the patterns clash instead of match. Museum pieces show the same mix: a suit in mixed tartans and black velvet, cut off-centre, and an ensemble of tartan jacket, waistcoat, kilt, shawl and leg warmers trimmed with velvet and metallic thread.\n\nThe proportions were pushed throughout. Hats were tall or wide, coats swept the floor, stoles and capes widened the shoulders, and the evening looks were eighteenth-century ball gowns with boned bodices and huge skirts over tulle. Among them was a bride in a tartan wedding dress.\n\nThe shoes made the idea most plainly. Westwood's 'Super Elevated Gillie' platform, in bright blue imitation crocodile leather tied with silk ribbons, took a style of raised shoe from the eighteenth and nineteenth centuries to an extreme, with a heel of more than 20 centimetres. A V&A curator has described platforms as Westwood's way of literally putting women on a pedestal. They needed a confident walker, and both Campbell and Westwood later blamed the rubber stockings she wore that day, more than the heels, for her fall.",
+    "critique": "Anglomania tends to be remembered for one accident, and that undersells it, because the fall has crowded out what the collection actually did. Westwood took the most traditional British garments, the kilt, the gentleman's suit, the clan tartan, and treated them as raw material for high fashion on a Paris runway. Clashing several tartans in one outfit turned patterns that stand for family and belonging into pure decoration, which is a sharper idea than it first looks.\n\nThe weakness is that the joke about class can be read both ways. Because the collection borrowed so freely from aristocratic and Highland dress, it can look like a send-up of the landed gentry or like a celebration of it, sold at designer prices. The opening look, a huge shaggy coat carried with a shopping bag that reads 'Open 24 hrs', suggests she meant the send-up, but much of the evening wear plays it straight, so the show never quite decides.\n\nThe fall became the defining image because it fitted the collection so well. The shoes were built to raise women up and make them impossible to ignore, and they did that even in failure. Campbell's choice to laugh and walk again, holding the stick like a prop, turned a mishap into a performance. The V&A's decision to buy the shoes within the year shows how quickly a runway accident was accepted as part of fashion history."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1993-ready-to-wear/vivienne-westwood"
+  },
+  "vibes": [
+    "clashing tartans",
+    "tartan mini kilts",
+    "sky-high platforms",
+    "eighteenth-century ball gowns",
+    "english tailoring"
+  ],
+  "sources": [
+    {
+      "author": "Laird Borrelli-Persson",
+      "title": "Vivienne Westwood Fall 1993 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2021-04-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-1993-ready-to-wear/vivienne-westwood",
+      "type": "review",
+      "note": "A single line: the collection was presented on 16 March 1993 in Paris."
+    },
+    {
+      "title": "Vivienne Westwood Fall 1993 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2021-04-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-1993-ready-to-wear/vivienne-westwood/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them."
+    },
+    {
+      "title": "'Super Elevated Gillie', pair of platform shoes, Vivienne Westwood, 1993 (T.225:1, 2-1993)",
+      "publication": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O85360/super-elevated-gillie-pair-of-platform-vivienne-westwood",
+      "type": "archive"
+    },
+    {
+      "title": "Unboxing Naomi Campbell's platform shoes",
+      "publication": "Victoria and Albert Museum",
+      "date": "2024-06-14",
+      "url": "https://www.vam.ac.uk/articles/unboxing-naomi-campbells-platform-shoes",
+      "type": "article"
+    },
+    {
+      "author": "Rosa Rahimi",
+      "title": "Towering heels, epic fall: Remember when Naomi Campbell turned a catwalk catastrophe into career gold?",
+      "publication": "CNN",
+      "date": "2025-06-19",
+      "url": "https://krdo.com/news/2025/06/19/towering-heels-epic-fall-remember-when-naomi-campbell-turned-a-catwalk-catastrophe-into-career-gold/",
+      "type": "article",
+      "note": "Read in a syndicated copy; the original address returned an error."
+    },
+    {
+      "title": "Westwood Heritage: Tartan",
+      "publication": "Vivienne Westwood",
+      "date": "2022-03-11",
+      "url": "https://www.viviennewestwood.com/westwood-world/heritage/westwood-heritage--tartan/",
+      "type": "archive",
+      "note": "The house's own heritage archive page. It quotes press reviews; none of them are used here."
+    },
+    {
+      "title": "Jacket, waistcoat, kilt, shawl, leg warmers and shoes, Anglomania collection, autumn-winter 1993-94 (2024.1069.a-h)",
+      "publication": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/155688",
+      "type": "archive"
+    },
+    {
+      "title": "Vivienne Westwood, Suit, Anglomania collection, Fall 1993 (2001.79.1)",
+      "publication": "The Museum at FIT",
+      "url": "https://sites.fitnyc.edu/depts/museum/Arbitersofstyle/westwood.htm",
+      "type": "archive"
+    },
+    {
+      "title": "Vivienne Westwood, 'Anglomania' collection, autumn-winter 1993/94, a wool MacAndreas tartan suit (lot 12)",
+      "publication": "Christie's",
+      "date": "2024-06-25",
+      "url": "https://www.christies.com.cn/en/lot/lot-6489817",
+      "type": "archive"
+    }
+  ]
+}

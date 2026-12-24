@@ -1,0 +1,487 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "versace-aw91",
+  "title": "Versace AW 1991",
+  "subtitle": "",
+  "year": 1991,
+  "season": "AW",
+  "published": "2026-12-24",
+  "summary_plain": "Gianni Versace's autumn/winter 1991 show, held in Milan in March 1991, set bright colour against black, with cropped jackets, baroque prints and thigh-high boots. Its finale, four supermodels mouthing George Michael's \"Freedom! '90\", became the defining image of the supermodel era.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Short Black Dress",
+          "description": "Linda Evangelista wears a short, sleeveless black dress with a small notch at the neck. Black runs through the whole collection, set against bright colour."
+        },
+        {
+          "x": 41,
+          "y": 43,
+          "label": "Gold Buckle Belt",
+          "description": "A black belt with a large gold buckle pulls the dress in at the waist, one of the big belts used across the collection."
+        },
+        {
+          "x": 44,
+          "y": 72,
+          "label": "Black Thigh-High Boots",
+          "description": "Glossy black boots climb above the knee to meet dark stockings. Thigh-high boots, plain, patent or trimmed with gold, appear in look after look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Plunging Halter Neck",
+          "description": "Claudia Schiffer in a black jumpsuit with a halter neck cut in a deep V almost to the waist."
+        },
+        {
+          "x": 55,
+          "y": 41,
+          "label": "Jewelled Buckle",
+          "description": "A narrow black belt with a large, jewelled buckle sits at the point of the V."
+        },
+        {
+          "x": 56,
+          "y": 75,
+          "label": "One Black Line",
+          "description": "The legs stay black all the way to the floor, so the body reads as one unbroken line from neck to foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Orange Sleeveless Bodice",
+          "description": "Christy Turlington, one of the four finale models, in a bright orange dress, fitted and sleeveless, with a high round neck."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Short Flared Skirt",
+          "description": "The skirt flares from the waist into a short, stiff A-line that stops at mid-thigh."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Black Patent Boots",
+          "description": "Black patent boots reach over the knee, the black that Versace paired with every bright colour in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Cropped Magenta Jacket",
+          "description": "A boxy magenta jacket, cropped short and closed at the neck with a single round button."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Ruffled Short Skirt",
+          "description": "Below it, a short skirt in the same colour stands out in deep, stiff ruffles."
+        },
+        {
+          "x": 52,
+          "y": 78,
+          "label": "Matching Magenta Boots",
+          "description": "Thigh-high boots in the same magenta carry one colour from shoulder to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 38,
+          "label": "Gold Medallion Belt",
+          "description": "A gold belt with an ornate buckle marks the waist of a short-sleeved yellow dress."
+        },
+        {
+          "x": 47,
+          "y": 52,
+          "label": "Stiff Flounced Skirt",
+          "description": "The skirt flares into stiff, layered flounces that stop well above the knee."
+        },
+        {
+          "x": 47,
+          "y": 80,
+          "label": "Yellow Boots",
+          "description": "Glossy yellow boots above the knee match the dress exactly, as the red and pink looks behind her match theirs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Yellow-Piped Jacket",
+          "description": "A fitted black jacket edged in yellow piping that curves down the front and loops around a pocket."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Yellow Ruffle Hem",
+          "description": "A short black skirt finished with a narrow yellow ruffle at the hem, the same yellow as the piping."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-07.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 30,
+          "label": "Houndstooth Jacket",
+          "description": "Cindy Crawford in a black-and-white houndstooth jacket edged in yellow, worn open over a black top."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Baroque Scroll Leggings",
+          "description": "Black leggings printed with large yellow scrolls, the baroque pattern Versace also used on catsuits and shirts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Yellow Check Coat",
+          "description": "Stephanie Seymour in a loose yellow-and-black check coat, edged in black and worn open."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "Scroll-Print Legs",
+          "description": "Under the coat, yellow scrolls on black leggings run down into black patent shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-09.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Baroque Print Catsuit",
+          "description": "A long-sleeved catsuit covered in big scrolls and leaves, close to the body from wrist to ankle. Lycra catsuits in baroque prints were one of the collection's signatures."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Narrow Belt",
+          "description": "A narrow dark belt at the waist splits the print into two halves."
+        },
+        {
+          "x": 20,
+          "y": 85,
+          "label": "Blue Stage Light",
+          "description": "Blue light floods the floor and tints the clothes in the later photos, so their true colours are hard to judge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Clashing Tartans",
+          "description": "A red tartan jacket worn over a skirt in a different tartan, plaid layered against plaid."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Red Tights",
+          "description": "Opaque red tights and red shoes keep the legs in one block of colour."
+        },
+        {
+          "x": 85,
+          "y": 35,
+          "label": "Purple Plaid Suit",
+          "description": "Behind, a second model in a purple and green plaid suit. The pair are Nadège du Bospertus and Heather Stewart-Whyte."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 18,
+          "label": "Gold Jewels at Neck",
+          "description": "Gold jewellery clusters at the collar of a short black jacket closed with gold buttons."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Gold Boot Tops",
+          "description": "Black boots end above the knee in a crumpled band of gold, the decorated version of the thigh-high boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-12.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 35,
+          "label": "Black Leather Jacket",
+          "description": "Karen Mulder in a loose black leather jacket over a black top and a gold-buckled belt."
+        },
+        {
+          "x": 42,
+          "y": 52,
+          "label": "Yellow and Red Pleats",
+          "description": "A short pleated skirt, half yellow and half red and edged in black, like a tennis skirt in blocks of colour."
+        },
+        {
+          "x": 40,
+          "y": 75,
+          "label": "Yellow Legs, Red Shoes",
+          "description": "Yellow legs over the knee end in red shoes, repeating the skirt's two colours down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-13.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 30,
+          "label": "Decorated Black Jacket",
+          "description": "Linda Evangelista in a cropped black jacket traced with pale, shiny ornament, worn open over a white top."
+        },
+        {
+          "x": 45,
+          "y": 52,
+          "label": "Pink Pleated Skirt",
+          "description": "A short skirt in soft pink pleats swings out below the jacket."
+        },
+        {
+          "x": 44,
+          "y": 80,
+          "label": "Black Patent Boots",
+          "description": "Glossy black patent boots rise above the knee, catching the stage light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Scroll-Print Coat",
+          "description": "A loose coat covered in bright scrolls on a dark ground, belted at the waist and cut to mid-thigh."
+        },
+        {
+          "x": 38,
+          "y": 78,
+          "label": "Black Patent Boots",
+          "description": "Black patent boots meet the hem of the coat, the dark legs anchoring the busy print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-15.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Print on Print",
+          "description": "Yasmeen Ghauri in a shirt and trousers of the same busy baroque print, from collar to ankle. Donatella Versace brought back scarf-print shirts like this one for autumn 2016."
+        },
+        {
+          "x": 43,
+          "y": 9,
+          "label": "Dark Sunglasses",
+          "description": "Dark sunglasses hide the eyes above the high, buttoned collar of the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-16.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Arm in Arm",
+          "description": "Naomi Campbell, Cindy Crawford and Linda Evangelista, three of the four finale models, walk arm in arm and mouth along to the music."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Short Full-Skirted Dresses",
+          "description": "Simple sleeveless dresses with full, pleated skirts to mid-thigh. Under the blue light they read as cream, navy and pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-17.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Beaded Black Catsuit",
+          "description": "Helena Christensen in a black catsuit scattered with clusters of shiny beads, belted at the waist."
+        },
+        {
+          "x": 72,
+          "y": 48,
+          "label": "Jewelled Cuff",
+          "description": "A chunky jewelled cuff circles one wrist, adding weight to the slim line."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Pale Pointed Shoes",
+          "description": "Pale, pointed shoes catch the light at the ankle, the only light colour in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Diamond Cut-Out",
+          "description": "A long halter gown with a diamond-shaped opening from the collarbone to the waist."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Floor-Length Skirt",
+          "description": "The skirt falls straight and close to the floor, where it pools slightly at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw91/versace-aw91-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Deep V Gown",
+          "description": "A long dark gown with thin straps and a V neck cut deep towards the waist."
+        },
+        {
+          "x": 67,
+          "y": 56,
+          "label": "Thigh-High Slit",
+          "description": "A slit to the top of the thigh shows a leg in sheer, patterned tights."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Versace",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "The Society of the Spectacle (Debord) | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Elastomeric Compounds | Bovine & Exotic Skins",
+    "geography": "Milan (Camera Nazionale)",
+    "anatomy": "Linear Elongation | Compressed Proportions",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Gianni Versace showed his autumn/winter 1991 women's collection in Milan in March 1991. A few months earlier, in 1990, George Michael had released the video for \"Freedom! '90\", directed by David Fincher, with Linda Evangelista, Cindy Crawford, Naomi Campbell and Christy Turlington among its cast. Versace already used these women in his advertising, usually photographed by Richard Avedon, and for this show he brought his campaign faces onto the runway for the first time. Accounts differ on whose idea that was. One credits the advice of a leading fashion editor. Donatella Versace has said that her brother asked for it after seeing Avedon's pictures of Crawford and Evangelista.\n\nThe cast also included Claudia Schiffer, Helena Christensen, Karen Mulder, Stephanie Seymour, Yasmeen Ghauri and Carla Bruni, walking alone or in small groups. The finale is what people remember. Evangelista, Crawford, Campbell and Turlington came out together, arm in arm, mouthing the words of \"Freedom! '90\" as it played: the video's cast, performing it live. It caused an instant sensation, and much of the talk afterwards was about rumours of what the models had been paid rather than about the clothes.",
+    "strategy": "The set was plain and dark: a long white catwalk through a darkened hall, seats on three sides, and the name Gianni Versace in giant script on the back wall. Lights behind the catwalk turned the models' blow-dried hair into halos.\n\nThe clothes set bright colour against a great deal of black. Versace said after the show that every colour goes with black, and called the result \"a very, very happy black\". The pieces were short and close to the body: boxy and bolero jackets cropped at the waist, Lycra catsuits in baroque scroll prints, layered tartans, pleated tennis and skater skirts, studded leather, short dresses laced up or pulled in with big belts, tights in single bright colours, and thigh-high boots, some patent and some trimmed with gold. The scroll prints also turned up on shirts and leggings. Against all this came long, plain evening gowns with halter necks and deep openings. The Met holds a Versace evening dress from the same season, in silk and metal, that carries the line of a corset down into a full-length gown.\n\nVersace described the mood as happiness: modern, alive, a gift to women. The casting carried the idea. Instead of anonymous runway models he sent out women the public already knew from magazine covers, so the show felt less like a trade presentation than a gathering of stars.",
+    "critique": "No show did more to fix the idea of the supermodel, because it made the models' fame the subject of the show rather than a backdrop to the clothes. Models had been famous before, from covers and campaigns, but here the finale replayed a music video the audience already knew, with its own cast, so the four women walked on as stars and walked off as icons. That turned a trade event into entertainment for people far beyond the front row. Famous faces and pop soundtracks have been routine at the big houses ever since, which is why this finale is still the picture people reach for when the supermodel era comes up.\n\nThe same success shows the cost. Because the finale worked so well as publicity, from a designer who loved the press and knew how to command it, the talk afterwards was of faces and fees rather than cut or cloth. Retellings describe the finale in detail and the collection hardly at all. The clothes deserve better: cropped jackets over short flared skirts, and single colours carried down into matching boots, gave the women a strong, athletic line that made the glamour look easy rather than formal. The baroque scarf-print shirts were still worth reviving a quarter of a century later, in Donatella Versace's autumn 2016 collection.\n\nIn September 2017, twenty years after Gianni Versace was murdered, Donatella Versace restaged the moment for him. At the end of her spring/summer 2018 show, Carla Bruni, Claudia Schiffer, Naomi Campbell, Cindy Crawford and Helena Christensen appeared in gold dresses as \"Freedom! '90\" played."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/versace"
+  },
+  "vibes": [
+    "supermodel finale",
+    "happy black",
+    "thigh-high boots",
+    "baroque scroll prints",
+    "cropped jackets"
+  ],
+  "sources": [
+    {
+      "title": "Versace Fall 1991 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1991-03-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/versace",
+      "type": "review",
+      "note": "Undated review on a page that carries the show date; it mentions Instagram, so it was written long after the show."
+    },
+    {
+      "title": "Versace Fall 1991 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1991-03-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/versace/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them."
+    },
+    {
+      "author": "Helena Fletcher",
+      "title": "The Gianni Versace Spectacle That Revolutionised the Runway",
+      "publication": "AnOther",
+      "date": "2017-08-03",
+      "url": "https://www.anothermag.com/fashion-beauty/10063/the-gianni-versace-spectacle-that-revolutionised-the-runway",
+      "type": "article"
+    },
+    {
+      "author": "Léa Zetlaoui",
+      "title": "How Gianni Versace shaped 1990s supermodels",
+      "publication": "Numéro",
+      "date": "2020-09-04",
+      "url": "https://numero.com/en/fashion/how-gianni-versace-shaped-fashion-supermodels/",
+      "type": "article"
+    },
+    {
+      "author": "Lou Stoppard",
+      "title": "Show Report: Versace S/S 18 Womenswear",
+      "publication": "SHOWstudio",
+      "date": "2017-09-23",
+      "url": "https://www.showstudio.com/collections/spring-summer-2018/versace_milan_womenswear_s_s_18/lou_stoppard_reports_on_the_versace_show",
+      "type": "review"
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "The OG supermodels just reunited to sing Freedom at Versace",
+      "publication": "Dazed",
+      "date": "2017-09-22",
+      "url": "https://www.dazeddigital.com/fashion/article/37510/1/the-og-supermodels-just-reunited-to-sing-freedom-at-versace",
+      "type": "review"
+    },
+    {
+      "author": "Francesca Fearon",
+      "title": "Versace show a flashback to supermodel days of 1990s",
+      "publication": "South China Morning Post",
+      "date": "2016-03-01",
+      "url": "https://www.scmp.com/lifestyle/fashion-luxury/article/1919016/versace-show-flashback-supermodel-days-1990s",
+      "type": "review"
+    },
+    {
+      "title": "Gianni Versace, Evening dress, fall/winter 1991–92 (1993.52.3)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/81106",
+      "type": "archive"
+    }
+  ]
+}

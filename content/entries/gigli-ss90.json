@@ -1,0 +1,438 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gigli-ss90",
+  "title": "Romeo Gigli SS 1990",
+  "subtitle": "",
+  "year": 1990,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Romeo Gigli's second Paris show, in October 1989, offered soft cocoon coats, bubble skirts and flat slippers in rust, red and gold, with fringes of Venetian glass. It set a gentle, romantic mood against the power suits of the 1980s.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Pale Jacket",
+          "description": "The opening look: a long, pale lilac-grey jacket with a high button stance, its front edges curving away below the waist like tails."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Glossy Gold Trousers",
+          "description": "Glossy gold trousers, cut close and stopping above the ankle, show the jewel colours the rest of the collection builds on."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Gold Shirt Collar",
+          "description": "A gold shirt buttoned to the neck under the jacket, its collar standing up against the throat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-02.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Olive Cape",
+          "description": "A wide olive cape falls from a tall standing collar to the hips, hiding the shape of the body beneath it."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Red Ruffled Front",
+          "description": "A cascade of red ruffles fills the opening of the cape, from the chin down to the waist."
+        },
+        {
+          "x": 52,
+          "y": 76,
+          "label": "Cropped Trousers",
+          "description": "Narrow trousers in a muted stripe stop above the ankle, over flat brown shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-03.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 30,
+          "label": "Glass Chandelier Earrings",
+          "description": "Huge clear and amber drops hang to the shoulders. Gigli made earrings like these from rejected Venetian chandelier glass."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Orange Bubble Skirt",
+          "description": "A glossy orange skirt gathered into a rounded bubble, wrapped high on the waist with a wide orange sash."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Sheer Net Underskirt",
+          "description": "A long, sheer net skirt shows beneath the bubble and falls to the floor, one of the gauzy layers that ran through the collection."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Green Cocoon Wrap",
+          "description": "A shot green and bronze jacket wraps loosely round the shoulders in a rounded cocoon shape, its collar pulled up high."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Wrapped Olive Skirt",
+          "description": "A striped olive and gold skirt wraps across the body and narrows to the ankle, worn with grey tights."
+        },
+        {
+          "x": 44,
+          "y": 93,
+          "label": "Flat Yellow Slippers",
+          "description": "Flat yellow slippers. Flat slippers like these were worn with every look, for a soft, silent step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 35,
+          "label": "Yellow Knit Wrap Jacket",
+          "description": "A thick, ribbed yellow knit jacket with a deep shawl collar, wrapped and tied at the waist with a long sash."
+        },
+        {
+          "x": 38,
+          "y": 75,
+          "label": "Striped Rust Trousers",
+          "description": "Wide trousers in rust and gold stripes, loose to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Ruffled Blue Collar",
+          "description": "A crumpled blue jacket with a huge ruffled collar that frames the face and rises to the ears."
+        },
+        {
+          "x": 40,
+          "y": 83,
+          "label": "Bobble Fringe Belt",
+          "description": "A low belt hung with a fringe of dark bobbles sits over pale, shiny trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-07.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 70,
+          "label": "Red Crochet Shawl",
+          "description": "A red crochet shawl with a long knotted fringe hangs from the arms, a light, open piece in a heavy, baroque collection."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Wrapped Copper Top",
+          "description": "A glossy copper top wraps across the chest and over one shoulder, leaving a strip of midriff bare."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Russet Bubble Skirt",
+          "description": "A russet skirt gathered into soft puffs, narrowing toward the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Embroidered Off-Shoulder Top",
+          "description": "An off-the-shoulder top in green with blue embroidery, sitting above a bare midriff."
+        },
+        {
+          "x": 32,
+          "y": 72,
+          "label": "Grey Balloon Skirt",
+          "description": "A grey, glossy skirt swells into a balloon and parts at the front to show a brightly printed lining."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Wine-Red Off-Shoulder Top",
+          "description": "A wine-red top with a soft sheen, gathered across the bust and pushed off the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Faded Print Trousers",
+          "description": "Loose grey trousers printed with faded flowers, gathered at the ankle over flat shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-10.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 30,
+          "label": "Rust Bandeau Top",
+          "description": "A rust bandeau top with a soft sheen, gathered at the centre and worn off the shoulders."
+        },
+        {
+          "x": 46,
+          "y": 66,
+          "label": "Gold Tulip Skirt",
+          "description": "A gold patterned skirt wrapped into a tulip shape that narrows to a point below the knee, one of the collection's signature skirt shapes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Rust Corset With Peplum",
+          "description": "A rust corset top buttoned down the front, with a frilled peplum flaring over the hips."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wide Red Trousers",
+          "description": "Wide, deep red trousers with a soft pile and a deep turn-up at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Cutaway Jacket",
+          "description": "A long brown jacket with a soft shawl collar and a front that falls away toward the back, in the cutaway line the collection used."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "Narrow Matching Trousers",
+          "description": "Trousers in the same brown cloth, as narrow as leggings, worn with flat gold slippers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-13.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 34,
+          "label": "Red Bolero And Knot",
+          "description": "A short red jacket with long sleeves open over a red bandeau knotted at the front."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Red Leggings Trousers",
+          "description": "Tight red trousers that run high on the waist and close to the leg, as narrow as leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Silver Bow Top",
+          "description": "A silver bandeau top with a large stiff bow rising at one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Tiered Metallic Skirt",
+          "description": "A skirt of many crushed, dark metallic tiers, full to the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Gold Wrap Top",
+          "description": "A crinkled gold top wrapped round the shoulders and twisted across the bust."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Bronze Bubble Skirt",
+          "description": "A glossy bronze skirt gathered into a rounded bubble at the hip, a swaddling shape that wraps the body rather than fitting it."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Dark Green Trousers",
+          "description": "Narrow, dark green trousers with a high shine under the bubble skirt, worn with flat shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Long Camel Coat",
+          "description": "A long, glossy camel coat with a soft collar, cut loose and straight."
+        },
+        {
+          "x": 45,
+          "y": 76,
+          "label": "Gold Bead Fringe Hem",
+          "description": "A deep fringe of gold beads hangs from the coat hem to the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-17.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Knotted Grey Bandeau",
+          "description": "A grey knotted bandeau top held up by twisted straps over the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Strung Bead Fringe",
+          "description": "Strands of beads fall from the bust to the knee. Garments strung with glass like this were made as show pieces."
+        },
+        {
+          "x": 45,
+          "y": 82,
+          "label": "Silver Trousers",
+          "description": "Shiny silver trousers, narrow to the ankle, with flat gold slippers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gigli-ss90/gigli-ss90-18.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 30,
+          "label": "Gold Wrapped Bandeau",
+          "description": "A gold bandeau wrapped round the bust under a mass of long beaded earrings and a headpiece."
+        },
+        {
+          "x": 30,
+          "y": 58,
+          "label": "Gold And Clear Bead Fringes",
+          "description": "Long strands of gold and clear beads hang from the bust to below the knee. Fringes of Venetian glass like these were the talking point of the show."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Romeo Gigli",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Radical Romanticism | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Reflective & Refractive Media",
+    "geography": "Paris (Chambre Syndicale) | Historical Revisionist / Period Archive",
+    "anatomy": "Suspended Drape | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Romeo Gigli, a Milan designer, showed his spring/summer 1990 collection in Paris in October 1989. He had moved his shows to Paris that year, one of several Italian designers, with Valentino and Gianfranco Ferré, who came to the city in 1989. This was his second Paris show: his debut there had been the autumn 1989 collection. Some later accounts remember October 1989 as the debut, staged in the Cour Carrée of the Louvre, but photographs date a Gigli show in that courtyard to March 1989, so the setting belongs to the earlier season.\n\nThe reception was rapturous. Buyers and the fashion crowd packed the alleyways for a glimpse, and photographers fought for room. The look everyone talked about was a fringe of Venetian glass baubles hanging from bust to floor, worn with a crown of shells, and Kirsten Owen walked in a fringe of large Murano glass beads that chimed as she moved. The show looked like a signpost for the new decade, because its softness and richness pointed away from the hard tailoring that had defined the 1980s.",
+    "strategy": "The starting point was Venice. Gigli took rejected pieces of chandelier glass and made them into earrings that hung below the shoulder, and into garments strung with glass that were meant as show pieces. The earrings were later remade in lighter, tougher Pyrex.\n\nGigli has said he designed piece by piece rather than in outfits, so that a woman could combine a coat, a shirt or a skirt as she liked, and that his cocoon shape came from wrapping a length of fabric around a model, not from thinking of Poiret's cocoon coats. The shapes on the runway were cocoon coats, cutaway jackets with shawl collars and soft shoulders, high-waisted trousers as narrow as leggings, and skirts in a tulip or heart shape. The fabrics were jewel-toned silks, velvets, crochet, chiffon and gilded gauze, many of them elasticised so that seams and linings could be left out. There were glossy riding jackets over slacks in red, green and orange, and figure-hugging catsuits covered in dull sequins. The models wore flat slippers throughout, which gave the soft, silent step Gigli liked.",
+    "critique": "The show mattered because it offered a clear alternative at the turn of a decade, when power suits and big shoulders had fallen from favour. Against the Milan rivalry of Armani and Versace, Gigli made clothes that wrapped and draped instead of squaring the body off, and he looked like the designer the 1990s would follow. His idea of femininity suited a time when women's roles were changing, because the clothes were cut for a particular woman's body and the way she moved, not for the hanger or the photo shoot.\n\nThe Met calls the draped cocoon coat Gigli's most emblematic design, and credits him with a more romantic, ethereal mood that Alexander McQueen and John Galliano carried further later in the decade. The link is direct: Gigli hired the young McQueen as an assistant right after this Paris show. The glass garments caused some confusion, because they were show pieces and some took them as clothes to wear, which made the collection look less practical than it was. The success did not last: within a couple of years the business had dissolved into legal disputes. Three decades on, in 2021, Gigli's cocoon shapes were everywhere again, in established and new labels and in student portfolios, which shows how lasting the shape has been."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1990-ready-to-wear/romeo-gigli"
+  },
+  "vibes": [
+    "venetian glass fringes",
+    "cocoon wraps",
+    "rust and gold silks",
+    "flat slippers",
+    "chandelier earrings"
+  ],
+  "sources": [
+    {
+      "author": "Tim Blanks",
+      "title": "Tim Blanks' Top Fashion Shows of All-Time: Romeo Gigli Spring/Summer 1990",
+      "publication": "The Business of Fashion",
+      "date": "2020-08-21",
+      "url": "https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-romeo-gigli-spring-summer-1990",
+      "type": "review"
+    },
+    {
+      "author": "NZPA-Reuter",
+      "title": "Opulence a hit on Paris catwalk",
+      "publication": "The Press (Christchurch), via Papers Past",
+      "date": "1989-10-23",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19891023.2.55.9",
+      "type": "review"
+    },
+    {
+      "author": "NZPA",
+      "title": "Designers desert London",
+      "publication": "The Press (Christchurch), via Papers Past",
+      "date": "1989-10-31",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19891031.2.129.19",
+      "type": "article"
+    },
+    {
+      "author": "Laird Borrelli-Persson",
+      "title": "Romeo Gigli Spring 1990 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2021-07-23",
+      "url": "https://www.vogue.com/fashion-shows/spring-1990-ready-to-wear/romeo-gigli",
+      "type": "review"
+    },
+    {
+      "author": "Paul van Riel",
+      "title": "Fashion show Romeo Gigli, Paris, 18 March 1989",
+      "publication": "Europeana Fashion (Paul van Riel archive)",
+      "date": "1989-03-18",
+      "url": "https://www.europeana.eu/item/2048232/europeana_fashion_56988000_jpg",
+      "type": "archive",
+      "note": "About the autumn/winter 1989 show; used only to date it."
+    },
+    {
+      "title": "Romeo Gigli, Coat, fall/winter 1991–92 (2018.116)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/771120",
+      "type": "archive",
+      "note": "A later season's coat; used only for the Met's view of Gigli's cocoon coat and influence."
+    }
+  ]
+}

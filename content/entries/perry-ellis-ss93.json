@@ -1,0 +1,473 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "perry-ellis-ss93",
+  "title": "Perry Ellis SS 1993",
+  "subtitle": "",
+  "year": 1993,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Marc Jacobs's spring/summer 1993 show for Perry Ellis, shown in New York in 1992, put the street look of grunge on a designer runway: plaid shirts, slip dresses, knitted caps and Dr. Martens. It got him fired and later made his name.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-01.jpg",
+      "hotspots": [
+        {
+          "x": 76,
+          "y": 78,
+          "label": "Long Tan Coat",
+          "description": "Christy Turlington opened the show in a long, loose tan coat worn open over everything else."
+        },
+        {
+          "x": 34,
+          "y": 60,
+          "label": "Plaid Shirt Underneath",
+          "description": "A checked shirt hangs loose under the coat, the plaid shirt that turns up all through the collection."
+        },
+        {
+          "x": 43,
+          "y": 90,
+          "label": "Black Ankle Boots",
+          "description": "Black ankle boots, the heavy, plain kind that grounded nearly every look in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Black Cardigan",
+          "description": "Helena Christensen in a small, fitted black cardigan with a row of tiny buttons."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Plaid Midi Skirt",
+          "description": "A soft black-and-white plaid skirt falls to mid-calf, loose and unpressed, like something found in a thrift store."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Lace-Up Boots",
+          "description": "Black lace-up boots with ankle socks, worn under a soft skirt rather than with jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-03.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 38,
+          "label": "Cropped Brown Jacket",
+          "description": "Naomi Campbell in a short brown jacket with a soft, brushed surface, cropped at the ribs."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Long Slip Dress",
+          "description": "A long, narrow checked slip dress, slit high up the leg, swings loose to the ankle."
+        },
+        {
+          "x": 52,
+          "y": 5,
+          "label": "Knitted Cap",
+          "description": "A striped knitted skullcap pulled low, one of the woolly hats seen throughout the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Pale Slip Dress",
+          "description": "Kate Moss in a pale slip dress that falls straight to mid-calf, like a nightdress worn in the street."
+        },
+        {
+          "x": 28,
+          "y": 35,
+          "label": "Loose Pale Jacket",
+          "description": "A soft pale jacket hangs open off the shoulders, its sleeves pushed back."
+        },
+        {
+          "x": 42,
+          "y": 88,
+          "label": "Cream Combat Boots",
+          "description": "Chunky cream lace-up boots with socks, a heavy shoe under a delicate dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Check Tea Dress",
+          "description": "Carla Bruni in a short check dress with fluttering sleeves, worn over a white long-sleeved top."
+        },
+        {
+          "x": 42,
+          "y": 88,
+          "label": "Black Combat Boots",
+          "description": "Heavy black combat boots with white socks, set against bare legs and a girlish dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Cropped Waistcoat",
+          "description": "Meghan Douglas in a short buttoned waistcoat over a striped long-sleeved top."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Narrow Skirt",
+          "description": "A long, narrow mauve skirt runs from the waist to the ankle, plain and close to the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Cream Jacket",
+          "description": "Marie-Sophie Wilson-Carr in a cream jacket thrown over a black-and-white striped top."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Black Leggings",
+          "description": "Plain black leggings and boots, the off-duty uniform of the early 1990s brought onto the runway."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-08.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 25,
+          "label": "Cropped Print Jacket",
+          "description": "Tyra Banks in a short purple jacket in a blurred, ikat-like print, over a lilac crop top."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Tied Sarong",
+          "description": "A length of purple printed cloth knotted at the hip like a sarong, over patterned trousers."
+        },
+        {
+          "x": 51,
+          "y": 12,
+          "label": "Round Sunglasses",
+          "description": "Small round sunglasses with purple lenses, a hippie touch on a 1990s face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-09.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Long Ikat Robe",
+          "description": "Claudia Mason in a long, sheer purple robe in a blurred ikat pattern, open down the front."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Diamond-Print Slip",
+          "description": "Under it, a short slip in a diamond print, a clash of patterns made on purpose."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Diamond-Print Mini",
+          "description": "Helena Christensen in a short strapless dress printed with yellow diamonds on black."
+        },
+        {
+          "x": 12,
+          "y": 70,
+          "label": "Long Patterned Coat",
+          "description": "A long grey coat in a small woven pattern sweeps to the floor behind her."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Knee-High Lace-Ups",
+          "description": "Brown boots laced all the way up to the knee, tough footwear under a tiny dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-11.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 35,
+          "label": "Long Black Jacket",
+          "description": "Meghan Douglas in a long black jacket over a short, patterned top that bares the stomach."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Flared Trousers",
+          "description": "Black flared trousers worn long over flat purple sandals, a 1970s line in a 1990s show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Long Black Jersey Dress",
+          "description": "Naomi Campbell in a plain, long-sleeved black dress that clings from neck to ankle."
+        },
+        {
+          "x": 47,
+          "y": 85,
+          "label": "Side Slit and Boots",
+          "description": "A long slit up the side opens over heavy black lace-up boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Sheer Black Tunic",
+          "description": "Angelika Kallio in a sheer, open-worked black tunic over black leggings."
+        },
+        {
+          "x": 15,
+          "y": 72,
+          "label": "Trailing Plaid Shirt",
+          "description": "A plaid shirt trails from one hand, the shirt that is tied at the waist or carried in look after look."
+        },
+        {
+          "x": 45,
+          "y": 93,
+          "label": "Tie-Up Flats",
+          "description": "Black ballet flats with ribbons tied around the ankles, a soft shoe for once."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Black Slip Dress",
+          "description": "Yasmin Le Bon in a plain black slip dress on thin straps, cut straight to mid-calf."
+        },
+        {
+          "x": 60,
+          "y": 90,
+          "label": "Combat Boots",
+          "description": "Black combat boots under the slip dress, the pairing that came to stand for grunge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Pear-Print Coat",
+          "description": "Shalom Harlow in a long coat printed with yellow pears on black, with puffed shoulders."
+        },
+        {
+          "x": 42,
+          "y": 52,
+          "label": "Plaid at the Waist",
+          "description": "A green plaid shirt tied around the waist hangs over the print, pattern piled on pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Long Floral Coat",
+          "description": "A long coat in a dark floral print, worn open so that it trails to the floor."
+        },
+        {
+          "x": 48,
+          "y": 90,
+          "label": "Boots and Green Socks",
+          "description": "Black combat boots with green socks under the long floral hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-17.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 30,
+          "label": "Floral Jacket",
+          "description": "Marie-Sophie Wilson-Carr in a dark jacket printed with purple fruit and leaves, over a plain grey top."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Shiny Buttoned Skirt",
+          "description": "A long grey skirt with a glossy surface and white topstitching, buttoned down the front and open at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-18.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Plaid Over Floral",
+          "description": "A red plaid shirt pulled over a floral jacket, one print piled on another."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pear-Print Trousers",
+          "description": "Loose trousers printed with yellow pears, the pear print seen elsewhere in the show."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Bikini Top",
+          "description": "A small printed bikini top worn under the jacket instead of a shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/perry-ellis-ss93/perry-ellis-ss93-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Sheer Floral Dress",
+          "description": "Cecilia Chancellor in a sheer black dress scattered with small flowers, the legs showing through the fabric."
+        },
+        {
+          "x": 30,
+          "y": 25,
+          "label": "Crochet Cardigan",
+          "description": "A loose white crochet cardigan worn over the shoulders, soft and homemade-looking."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Black Ankle Boots",
+          "description": "Black ankle boots worn under the sheer dress instead of delicate shoes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Perry Ellis",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Queer Theory & Subcultural Systems",
+    "theories": "Subcultural Resistance Theory | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Cellulosic Semi-Synthetics",
+    "geography": "New York (CFDA) | Subcultural Origin",
+    "anatomy": "Topographic Layering | Suspended Drape",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Marc Jacobs, then 29 and designing the women's collection at Perry Ellis, showed the house's spring/summer 1993 collection in New York in 1992. Perry Ellis was an American sportswear company, and for this collection Jacobs took his cue from the grunge scene coming out of Seattle, whose bands were all over the radio and MTV.\n\nThe cast was drawn from the most famous models of the day. Christy Turlington opened the show, and Kate Moss and Kristen McMenamy closed it together. In between came Naomi Campbell, Helena Christensen, Carla Bruni, Tyra Banks, Shalom Harlow, Yasmin Le Bon and others, in plaid shirts, printed granny dresses, knitted skullcaps and Dr. Martens.\n\nThe reaction was close to horror. To buyers and editors it looked like an insult: designer prices for clothes that seemed to come from a thrift store. Jacobs was fired soon afterwards. Within a short time, though, a leading fashion magazine had given the look a major editorial, and grunge was briefly everywhere.",
+    "strategy": "Jacobs wanted the models to look the way they did walking down the street, not dolled up, and said that beautiful girls of the time looked a little unconcerned about fashion. So the clothes borrowed the layering of the grunge scene, which had grown out of working-class practicality: checked shirts worn open or tied around the waist, thermal tops under slip dresses, long cardigans, baggy nightdress shapes, knitted caps pulled low, and heavy boots under floating chiffon. Hair was left loose and undone.\n\nNone of it was cheap. The thermal tops were made in cashmere, and the dresses in printed chiffon, scattered with flowers and pears. The Met holds a dress from the collection in rayon and Lycra, given by Perry Ellis in 1993. The effect depended on the gap between how the clothes looked and what they were made of, which is exactly what offended the people expected to pay for them.\n\nJacobs has since called it the first time in his career that he followed his own instincts against instructions and saw his idea through on the runway without compromise.",
+    "critique": "The show was hated at first because it looked like a joke at the customer's expense, scruffiness sold at a luxury price. That reading missed what Jacobs had done. He had noticed that the way young people actually dressed had moved far from the hard glamour still filling the runways, and he made that look again in fine fabrics, with real care over every layer. Seen that way, it was not careless at all but exact.\n\nThe verdict has since turned round completely. The collection became a badge of cool and set the pattern for Jacobs's later work, at the label he ran with Robert Duffy and at Louis Vuitton, where both were hired in 1997. In 2018, twenty-five years on, he reissued it in its original prints and fabrics, and Perry Ellis itself described it as a collection that changed the direction of contemporary womenswear.\n\nThe fair objection is appropriation. Grunge came from a scene with little money, built on practical, secondhand clothes, and this show sold its look back at designer prices on the most glamorous women of the era. Dressed down, the supermodels made grunge a costume rather than a way of life, which is why the collection can be read both as a sharp record of its moment and as a raid on it."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis"
+  },
+  "vibes": [
+    "plaid shirts",
+    "slip dresses and boots",
+    "knitted skullcaps",
+    "thrift-store layering",
+    "seattle grunge"
+  ],
+  "sources": [
+    {
+      "title": "Perry Ellis Spring 1993 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1992-11-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis",
+      "type": "review",
+      "note": "Undated review on a page dated November 1992; it describes later events, so it was written long after the show."
+    },
+    {
+      "title": "Perry Ellis Spring 1993 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1992-11-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them."
+    },
+    {
+      "author": "Olivia Singer",
+      "title": "Marc Jacobs' S/S93 Nirvana Tribute at Perry Ellis",
+      "publication": "AnOther",
+      "date": "2015-06-04",
+      "url": "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis",
+      "type": "article"
+    },
+    {
+      "author": "Ted Stansfield",
+      "title": "Marc Jacobs on the show that got him fired",
+      "publication": "Dazed",
+      "date": "2015-08-21",
+      "url": "https://www.dazeddigital.com/fashion/article/26016/1/marc-jacobs-on-the-show-that-got-him-fired",
+      "type": "article"
+    },
+    {
+      "author": "Dominic Cadogan",
+      "title": "Marc Jacobs is reissuing his controversial 'grunge' collection",
+      "publication": "Dazed",
+      "date": "2018-11-07",
+      "url": "https://www.dazeddigital.com/fashion/article/42130/1/marc-jacobs-grunge-redux-perry-ellis-ss93-resort-2019",
+      "type": "article"
+    },
+    {
+      "author": "Laurel Pantin",
+      "title": "How Is it That These Clothes From 1993 Are Exactly What We Need Right Now?",
+      "publication": "Yahoo Lifestyle",
+      "date": "2018-11-09",
+      "url": "https://www.yahoo.com/lifestyle/clothes-1993-exactly-now-203000883.html",
+      "type": "article"
+    },
+    {
+      "title": "Marc Jacobs for Perry Ellis, Dress, spring/summer 1993 (1993.97)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/86737",
+      "type": "archive"
+    }
+  ]
+}
