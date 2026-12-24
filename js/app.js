@@ -10,31 +10,31 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=29add66';
+import { imageDimensions } from './modules/image-dimensions.js?v=7f768ac';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=29add66';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=7f768ac';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=29add66';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=29add66';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=29add66';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=29add66';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=29add66';
+import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=7f768ac';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=7f768ac';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=7f768ac';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=7f768ac';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=7f768ac';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=29add66';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=29add66';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=29add66';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=29add66';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=29add66';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=29add66';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=29add66';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=29add66';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=29add66';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=29add66';
-import { renderGlossaryModal } from './modules/glossary.js?v=29add66';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=29add66';
-import { pickHeroEntries } from './modules/hero-picks.js?v=29add66';
-import { safeCover } from './modules/categories.js?v=29add66';
+import { switchView } from './modules/navigation.js?v=7f768ac';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=7f768ac';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=7f768ac';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=7f768ac';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=7f768ac';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=7f768ac';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=7f768ac';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=7f768ac';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=7f768ac';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=7f768ac';
+import { renderGlossaryModal } from './modules/glossary.js?v=7f768ac';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=7f768ac';
+import { pickHeroEntries } from './modules/hero-picks.js?v=7f768ac';
+import { safeCover } from './modules/categories.js?v=7f768ac';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,7 +83,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=29add66');
+  const { archiveData: staticData } = await import('../database.js?v=7f768ac');
   archiveData = staticData;
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
@@ -772,7 +772,7 @@ async function fillAboutModal() {
   if (!body || _aboutFilled) return;
   _aboutFilled = true;
   try {
-    const { aboutHtml } = await import('./modules/about-content.js?v=29add66');
+    const { aboutHtml } = await import('./modules/about-content.js?v=7f768ac');
     const years = archiveData.map(e => e.year).filter(Boolean);
     const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
     body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });

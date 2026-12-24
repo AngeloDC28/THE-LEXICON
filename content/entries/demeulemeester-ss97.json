@@ -1,0 +1,418 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "demeulemeester-ss97",
+  "title": "Ann Demeulemeester SS 1997",
+  "subtitle": "",
+  "year": 1997,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Ann Demeulemeester's spring/summer 1997 show in Paris sent out shirts slipping off one shoulder, long jersey dresses pulled to one side and loose men's trousers, mostly in black and white. Its relaxed, lopsided cut won over the fashion crowd and entered a major museum.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Shirt Off One Shoulder",
+          "description": "Sierra Huisman opens the show in a white shirt cut on the diagonal, so it slides off one shoulder."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Loose Black Trousers",
+          "description": "Wide black trousers, long and loose like a man's, under the lopsided shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Strap Across the Chest",
+          "description": "Milla Jovovich in a black shirt slipped off one shoulder and held in place by a thin strap."
+        },
+        {
+          "x": 43,
+          "y": 27,
+          "label": "White Vest Beneath",
+          "description": "A plain white vest shows where the black shirt falls away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Lopsided White Shirt",
+          "description": "Amber Valletta in a loose white shirt that hangs lower on one side, with a thin strap over the bare shoulder."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Wide Black Trousers",
+          "description": "Black trousers cut wide and long, pooling over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Long White Jersey Dress",
+          "description": "Kirsty Hume in a long white dress that drops off one shoulder and falls to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-05.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Long Grey Jacket",
+          "description": "A long, loose grey jacket worn open over a black top."
+        },
+        {
+          "x": 45,
+          "y": 40,
+          "label": "One-Shoulder Black Top",
+          "description": "A black top cut across the body on a diagonal, leaving one shoulder bare."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Wide Grey Trousers",
+          "description": "Wide grey trousers that fall straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Top With Curved Hem",
+          "description": "Emma Balfour in a thin black top whose hem curves up over one hip."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Tweed Trousers",
+          "description": "Loose trousers in a speckled brown tweed, cut like menswear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-07.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Oversized Jacket",
+          "description": "Rosemary Ferguson in a big, loose jacket in a grey-brown suiting over a black top."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Matching Wide Trousers",
+          "description": "Wide trousers in the same cloth, long enough to cover the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Jacket Slipping Off",
+          "description": "Debbie Deitering in a white jacket slipping off the shoulders, as if half taken off."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "White Trousers",
+          "description": "Loose white trousers to the floor, in the same white as the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Long White Tank Dress",
+          "description": "A long white dress cut like a vest, falling straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Sand-Coloured Long Dress",
+          "description": "Kirsten Owen in a long sand-coloured dress, cut loose and falling to the ankle."
+        },
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Draped Shoulder",
+          "description": "Fabric is gathered over one shoulder, and the other side is cut away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Long Cream Coat",
+          "description": "Jade Parfitt in a long, double-breasted cream coat worn open."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Cream Trousers",
+          "description": "Loose cream trousers under the coat, in the same pale shade."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Draped Knit Panel",
+          "description": "A loose grey knit panel hangs across the body from one shoulder."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Sand Shift Dress",
+          "description": "A short sand-coloured dress beneath the knit, ending above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Draped One-Shoulder Dress",
+          "description": "A sand-coloured dress gathered over one shoulder and falling in loose folds, like classical drapery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-14.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Black Leather Jacket",
+          "description": "Erin O'Connor in a fitted black leather jacket over a black shirt."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Black Trousers",
+          "description": "Slim black trousers to the floor, keeping the look all in black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Sheer One-Shoulder Knit",
+          "description": "Milla Jovovich in a sheer grey knit top that leaves one shoulder bare."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Shiny Black Skirt",
+          "description": "A glossy black skirt to the knee beneath the knit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Black Slip Dress",
+          "description": "Esther de Jong in a plain black slip dress on thin straps, with a hem that dips on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Draped Leather Dress",
+          "description": "Stella Tennant in a black leather dress draped across the body, soft enough to fall in folds."
+        },
+        {
+          "x": 46,
+          "y": 26,
+          "label": "Strap Over the Shoulder",
+          "description": "A thin strap runs over the bare shoulder, the detail repeated all through the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-18.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Long Black Jersey Dress",
+          "description": "A long black dress pulled to one side, so the hem hangs unevenly."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Thin Neck Strap",
+          "description": "A thin strap crosses from the neck to the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "One-Shoulder Black Dress",
+          "description": "Esther de Jong in a long black dress cut across one shoulder, with the other arm bare."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Flat Black Sandals",
+          "description": "Simple flat black sandals show under the long hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-20.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Black Vest",
+          "description": "The last look: a man in a plain black sleeveless top, one of the men who walked alongside the women."
+        },
+        {
+          "x": 35,
+          "y": 75,
+          "label": "Loose Black Trousers",
+          "description": "Loose black trousers, the same shape the women wore."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Ann Demeulemeester",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Gender Deconstruction & Fluidity | Feminist Theory & The Subverted Gaze",
+    "theories": "Gender Deconstruction | The Subverted Gaze",
+    "gender": "Womenswear",
+    "materials": "Cellulosic Semi-Synthetics | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale) | The Antwerp Scene",
+    "anatomy": "Radical Asymmetry | Suspended Drape",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Ann Demeulemeester is one of the Antwerp Six, the group of Belgian designers who came out of Antwerp in the 1980s. By the mid-1990s she was known for slim, boyish tailoring and quiet clothes that did not shout about status. Her autumn/winter 1996 collection, full of tricky fastenings and pieces with a single sleeve, had felt stiff, and she later said it had been too strict.\n\nFor spring/summer 1997, shown in Paris in October 1996, she wanted a new silhouette. She was tired, she said, of seeing women in clothes that clung to the body. Her muse was Patti Smith, the rock singer and poet, and the models wore their hair tousled, as Smith does. Men walked in the show too, in the same black jackets, vests and loose trousers.\n\nThe cast included Sierra Huisman, who opened the show, Milla Jovovich, Amber Valletta, Kirsty Hume, Emma Balfour, Rosemary Ferguson, Debbie Deitering, Kirsten Owen, Jade Parfitt, Erin O'Connor, Esther de Jong and Stella Tennant. The Metropolitan Museum of Art later acquired pieces from the collection, among them a leather dress, a rayon dress and a suit.",
+    "strategy": "The idea was ease. Instead of buttons and fastenings, Demeulemeester used diagonal cuts, so everything leaned and slouched comfortably. Shirts slid off one shoulder and were held up by a thin strap of cloth. Long jersey dresses were pulled to one side, and even crisp white shirts were wrapped and tucked off-centre. Jackets were loose and trousers were cut wide, like men's trousers.\n\nThe colours were mostly black and white, with sand, grey and tweed in the middle of the show. A man's necktie, one of Patti Smith's signatures, was knotted at the neck and worn under a sheer T-shirt. Leather came as soft, draped dresses as well as fitted jackets.\n\nThe asymmetry had been the problem the season before, when it looked laboured. Here the same tool did the opposite job: the off-centre cuts made the clothes look as if they had been thrown on, and the thin strap across a bare shoulder came back again and again through the show.",
+    "critique": "This was the season Demeulemeester found her line, and the claim holds, because the asymmetry that had looked fussy six months earlier now looked effortless. She did not drop the idea of cutting on the diagonal. She used it to loosen the clothes instead of complicating them, which is a designer correcting herself in public.\n\nThe show also went against the mood of the moment. Much of mid-1990s fashion sold glamour through tight, revealing clothes, and Demeulemeester offered close to the opposite: clothes that hang away from the body, look borrowed from a man's wardrobe and seem about to slip off rather than cling. That keeps the sensuality with the wearer instead of putting it on show for the audience, and it is why the collection still reads as a case for women dressing for themselves.\n\nThe Patti Smith reference could have become a costume, but it does not, because it borrows an attitude rather than an outfit: tousled hair, a tie, a white shirt worn crooked. The weakness is repetition. Across 65 looks the lean to one side comes so often, in so narrow a range of colours, that some looks blur into each other, and the best of them, the long dresses pulled off the shoulder, carry the show."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/ann-demeulemeester"
+  },
+  "vibes": [
+    "off-the-shoulder shirts",
+    "black and white",
+    "diagonal cuts",
+    "borrowed menswear",
+    "tousled hair"
+  ],
+  "sources": [
+    {
+      "title": "Ann Demeulemeester Spring 1997 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1996-10-15",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/ann-demeulemeester",
+      "type": "review",
+      "note": "Unsigned. The page is dated 15 October 1996, but it mentions the designer's retirement and the museum purchase, so it was written or revised later."
+    },
+    {
+      "title": "Ann Demeulemeester Spring 1997 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1996-10-15",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/ann-demeulemeester/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in each look; the models named in this entry come from them. Some looks, including the last, are not named."
+    },
+    {
+      "author": "Amy M. Spindler",
+      "title": "The Look: Tough, Maybe Tattered",
+      "publication": "The New York Times",
+      "date": "1996-10-11",
+      "url": "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
+      "type": "review",
+      "note": "Written at the time of the show. Only the first part of the article could be read."
+    },
+    {
+      "author": "Osman Ahmed",
+      "title": "Ann Demeulemeester's Fiercely Independent S/S97 Collection",
+      "publication": "AnOther",
+      "date": "2016-11-15",
+      "url": "https://www.anothermag.com/fashion-beauty/9242/ann-demeulemeesters-fiercely-independent-ss97-collection",
+      "type": "article"
+    },
+    {
+      "title": "Ann Demeulemeester, Dress, spring/summer 1997 (1998.513.5)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/81088",
+      "type": "archive",
+      "note": "Leather. Gift of the designer, 1998."
+    },
+    {
+      "title": "Ann Demeulemeester, Suit, spring/summer 1997 (1998.513.4a–d)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/81087",
+      "type": "archive",
+      "note": "Synthetic fibre and rayon. Gift of the designer, 1998."
+    },
+    {
+      "title": "Ann Demeulemeester, Dress, spring/summer 1997 (1997.456.1)",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/79640",
+      "type": "archive",
+      "note": "Rayon."
+    }
+  ]
+}

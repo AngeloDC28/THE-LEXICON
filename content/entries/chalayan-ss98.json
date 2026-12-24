@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chalayan-ss98",
+  "title": "Hussein Chalayan SS 1998",
+  "subtitle": "Between",
+  "year": 1998,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Hussein Chalayan's spring/summer 1998 show in London moved from white to red to black and ended with models in black chadors of different lengths, the last one naked beneath a face veil. It asked what covering and uncovering a woman's body means.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 20,
+          "label": "Black Board Headpiece",
+          "description": "The opening look: a flat black board rises behind the head and frames the face like a sign."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Crisp White Shirt",
+          "description": "A plain white shirt with a small stand collar, buttoned to the neck."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Black Skirt",
+          "description": "A straight black skirt to the knee under the white shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-02.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 15,
+          "label": "Black Board Headpiece",
+          "description": "Maggie Rizer walks under a black board that rises from behind her head."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "White Shirt",
+          "description": "A loose white shirt with long sleeves over a black skirt."
+        },
+        {
+          "x": 18,
+          "y": 42,
+          "label": "Musicians on Stage",
+          "description": "String players dressed in white sit on the runway itself, playing live during the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 12,
+          "label": "White Face Mask",
+          "description": "Stella Tennant wears a small white mask across the eyes and nose."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Long White Dress",
+          "description": "A long white dress cut straight and plain, falling below the knee."
+        },
+        {
+          "x": 20,
+          "y": 58,
+          "label": "Overlong Sleeves",
+          "description": "The sleeves hang far past the hands and flare out at the ends."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 10,
+          "label": "Blue Forehead Band",
+          "description": "Aurélie Claudel wears a small blue band across the forehead."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Open White Jacket",
+          "description": "A white jacket worn open over a matching white skirt."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Pleated Skirt",
+          "description": "A short white skirt in fine pleats, worn with flat black sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-05.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 45,
+          "label": "Side Cut-Out",
+          "description": "Georgina Cooper in a white dress with a large oval cut away at the side."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Red Line Pattern",
+          "description": "Fine red lines fan out across the front of the white dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-06.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Open-Sided Top",
+          "description": "Shirley Mallmann in a white top cut open down one side."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "White Trousers",
+          "description": "Loose white trousers to the ankle, worn with black sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "White Head Covering",
+          "description": "A white hood covers the head and lower face, leaving only the eyes."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Floor-Length White Dress",
+          "description": "The covering falls in one piece to the floor and hides the whole body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Red Long-Sleeved Top",
+          "description": "Audrey Marnay in a red top with long sleeves over a red skirt."
+        },
+        {
+          "x": 51,
+          "y": 13,
+          "label": "White Face Mask",
+          "description": "A white mask covers the middle of her face."
+        },
+        {
+          "x": 30,
+          "y": 76,
+          "label": "Pointed Hem",
+          "description": "The skirt hem flares out into points at the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Long Red Dress",
+          "description": "Stella Tennant in a long red dress with long sleeves, falling below the knee."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Radiating Lines",
+          "description": "Fine raised lines spread out from the centre of the chest like rays."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Red Shift Dress",
+          "description": "Erin O'Connor in a plain red dress with long sleeves."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Oval Hole",
+          "description": "A small oval hole is cut right through the dress at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Dark Shell Over the Head",
+          "description": "A smooth dark shell hides the whole head."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Navy Knit Dress",
+          "description": "A plain navy dress with long sleeves, ending above the knee."
+        },
+        {
+          "x": 25,
+          "y": 45,
+          "label": "Cellist on Stage",
+          "description": "A cellist plays on the runway right behind the model."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Boxed Face",
+          "description": "Audrey Marnay's head is set inside a box that frames her face like a picture."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Navy Column Dress",
+          "description": "A long, narrow navy dress with short sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Leaf-Shaped Cut-Outs",
+          "description": "Angela Lindvall in a navy dress with leaf-shaped holes cut across the chest, edged in fine lines."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Plain Navy Skirt",
+          "description": "Below the cut-outs the dress falls plainly to mid-calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Wide Black Tunic",
+          "description": "Devon Aoki in a wide black tunic with a high collar over a black skirt."
+        },
+        {
+          "x": 48,
+          "y": 12,
+          "label": "Painted Face Stripe",
+          "description": "A purple stripe is painted down the forehead and nose."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 12,
+          "label": "Red Painted Stripe",
+          "description": "A red stripe is painted down the centre of Frankie Rayder's face."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Sleeveless Navy Top",
+          "description": "A long sleeveless navy top with a high neck."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Navy Trousers",
+          "description": "Straight navy trousers fall to the floor under the long top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-16.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 45,
+          "label": "Open Side",
+          "description": "Maggie Rizer in a navy dress cut open at the side from the arm to the hip."
+        },
+        {
+          "x": 55,
+          "y": 82,
+          "label": "Split Hem",
+          "description": "The dress is split up one side and hangs down in a long point."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-17.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Plain Black Dress",
+          "description": "Missy Rayder in a plain sleeveless black dress to below the knee."
+        },
+        {
+          "x": 42,
+          "y": 15,
+          "label": "White Face Paint",
+          "description": "White paint is brushed across her face and chin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-18.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Line Pattern",
+          "description": "Fine coloured lines sweep across a long black dress like the lines on a map."
+        },
+        {
+          "x": 50,
+          "y": 12,
+          "label": "Red Forehead Mark",
+          "description": "Maggie Rizer has a red shape painted across her forehead."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Black Chador",
+          "description": "A black chador covers the head and body, leaving only the eyes uncovered."
+        },
+        {
+          "x": 55,
+          "y": 60,
+          "label": "Gold Line Pattern",
+          "description": "Fine gold lines curve across the lower half of the chador."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Bare Feet",
+          "description": "Below the long chador the model walks barefoot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Knee-Length Chador",
+          "description": "The last chador in the gallery stops at the knee, showing the legs beneath."
+        },
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Eye Slit",
+          "description": "Only a narrow slit is left open for the eyes."
+        },
+        {
+          "x": 75,
+          "y": 40,
+          "label": "String Players",
+          "description": "Violinists in white play live on the stage behind her."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Hussein Chalayan",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Body Politics & Corporeal Interventions | Post-Colonialism & Diasporic Narratives | Feminist Theory & The Subverted Gaze",
+    "theories": "The Subverted Gaze | Post-Colonial Critique",
+    "gender": "Womenswear",
+    "materials": "Assembled Non-Textile Hardware",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Bodily Obfuscation | Clinical Exposure and Nudity",
+    "format": "Traditional Runway | Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Hussein Chalayan was born in Nicosia, Cyprus, in 1970 and grew up moving between Cyprus and London. That upbringing fed his lasting interest in cultural identity, migration and nation states. He launched his own label in 1994, and by 1997 he was one of the young London designers showing calm, grown-up clothes rather than stunts.\n\nHe showed Between, his spring/summer 1998 collection, in London in September 1997. The show moved from white to red to deep navy and black, with string players performing on the runway itself. Many models wore something over or on their faces: flat black boards rising behind the head, a box framing the face, a smooth dark shell over the whole head, small masks and painted stripes.\n\nThe finale is the part that is remembered. A line of models walked out in black chadors of different lengths, the first reaching the floor and each one shorter than the last, until the final model wore only a veil over her face and nothing else. The photo gallery of the show stops before the shortest chadors, so the photos here end with the two longest.",
+    "strategy": "Most of the clothes are simple: white shirts, pleated skirts and long, plain dresses in red, navy and black. The plainness makes the details stand out. Some dresses have oval holes cut into the side or the hip, others are cut open down one side, and some carry fine lines that sweep across the body like the contour lines on a map.\n\nThe faces carry most of the message. Some models walk under tall black boards that rise behind the head and frame the face like a sign. One has her head set inside a box, another has her whole head hidden in a dark shell, and others wear small masks or painted stripes down the nose and forehead. Each one covers or marks the face in a different way, so the face stops showing the person and becomes a place for a label.\n\nThe chador sequence turns this into a single image. By cutting the same garment shorter step by step, Chalayan used one piece of clothing to show how a hemline decides what counts as covered and what counts as exposed. Long white veiled dresses earlier in the show, covering the head and falling to the floor, prepare the eye for it.",
+    "critique": "Between is Chalayan's sharpest show, because it says something complicated with very little. The chador sequence works like a scale: as the garment gets shorter, the audience has to notice the point at which a body stops being modest and starts being exposed, and to admit that the line is drawn by culture, not by nature. Western fashion moves that line every season with hemlines and necklines, and the show quietly sets those choices next to a religious garment.\n\nThe risk is that the image says more than the designer can control. Putting naked models under a garment tied to a faith can be read as using Muslim women's dress for shock. The show survives that charge better than most, because it does not mock the chador and does not present bare skin as freedom either. Both are shown as rules about a woman's body made by someone else, which is a harder and more honest point.\n\nThe rest of the collection is quieter than its ending, and that is a strength. The plain dresses, the boards and shells over the face and the move from white to black all build towards the finale, so the closing image reads as a conclusion rather than a stunt. The weakness is that the clothes themselves are easy to forget next to it, because the ideas sit mostly on the head and in the staging rather than in the cut."
+  },
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan"
+  },
+  "vibes": [
+    "chadors",
+    "covered faces",
+    "white to black",
+    "live strings",
+    "cultural borders"
+  ],
+  "sources": [
+    {
+      "title": "Chalayan Spring 1998 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "1997-09-17",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan",
+      "type": "review",
+      "note": "Unsigned. The page is dated 17 September 1997, but it compares the show with later Chalayan shows, so it was written later."
+    },
+    {
+      "title": "Chalayan Spring 1998 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1997-09-17",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan/slideshow/collection",
+      "type": "archive",
+      "note": "The photo file names give the model in some looks; the models named in this entry come from them. The gallery ends before the shortest chadors."
+    },
+    {
+      "author": "Amy M. Spindler",
+      "title": "Review/Fashion; In London, a Newfound Maturity",
+      "publication": "The New York Times",
+      "date": "1997-09-30",
+      "url": "https://www.nytimes.com/1997/09/30/style/review-fashion-in-london-a-newfound-maturity.html",
+      "type": "review",
+      "note": "Written at the time, about the London shows that season. Only the first part could be read, and it mentions Chalayan in passing."
+    },
+    {
+      "title": "Let's get spiritual! Five times religion inspired the runway",
+      "publication": "Dazed",
+      "date": "2017-08-14",
+      "url": "https://www.dazeddigital.com/fashion/article/36995/1/lets-get-spiritual-five-times-religion-inspired-the-runway",
+      "type": "article"
+    },
+    {
+      "title": "Hussein Chalayan",
+      "publication": "Design Museum",
+      "url": "https://designmuseum.org/designers/hussein-chalayan",
+      "type": "archive",
+      "note": "Museum profile of the designer, with a timeline."
+    },
+    {
+      "title": "Hussein Chalayan, dress (T.56:1, 2-2012)",
+      "publication": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1247150/dress-hussein-chalayan/",
+      "type": "archive",
+      "note": "A later dress. Used only for the designer's background."
+    },
+    {
+      "title": "Hussein Chalayan, ensemble (T.236:1 to 3-2001)",
+      "publication": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O63148/dress-chalayan-hussein",
+      "type": "archive",
+      "note": "A 1995 ensemble. Used only for the year the label was launched."
+    }
+  ]
+}

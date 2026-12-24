@@ -1,0 +1,460 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "givenchy-ss97",
+  "title": "Givenchy SS 1997 Couture",
+  "subtitle": "The Search for the Golden Fleece",
+  "year": 1997,
+  "season": "Couture-SS",
+  "published": "2026-12-24",
+  "summary_plain": "Alexander McQueen's first haute couture show for Givenchy, shown in Paris in January 1997, dressed models in white and gold, with sharp tailoring, gold corsets and horned headdresses. Made in about three months, it baffled the couture audience.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 13,
+          "label": "Gold Spiked Headdress",
+          "description": "Jodie Kidd opens the show in a tall gold headdress of spikes rising from the head."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "White Embroidered Jacket",
+          "description": "A white jacket with a high collar and embroidered panels, with a long white train behind."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Gold Lace Trousers",
+          "description": "Narrow gold trousers in an open, lacy pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Feathered Headpiece",
+          "description": "A headpiece of white feathers and dark plumes sweeping back from the head."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Gold Jacket and Skirt",
+          "description": "Shalom Harlow in a gold silk jacket with big curved hips over a matching skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 12,
+          "label": "Gold Mask Headpiece",
+          "description": "A tall gold headpiece covers Debra Shaw's face like a mask."
+        },
+        {
+          "x": 20,
+          "y": 58,
+          "label": "Stiff Winged Sleeves",
+          "description": "Huge stiff white sleeves open out from the arms like wings."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "White Sheath Dress",
+          "description": "A narrow white dress with a deep V neck under the winged sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 13,
+          "label": "Gilded Ram Horns",
+          "description": "Naomi Campbell wears curling gold ram's horns in her hair."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Gold Draped Dress",
+          "description": "A short strapless dress in shiny gold, gathered and knotted at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "White Coat Dress",
+          "description": "Anneliese Seubert in a white coat dress with a high collar and two rows of gold buttons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Trouser Suit",
+          "description": "Christina Kruse in a sharp white jacket with a deep V and wide white trousers."
+        },
+        {
+          "x": 50,
+          "y": 14,
+          "label": "White Fedora",
+          "description": "A white hat with a wide brim, worn low over the eyes."
+        },
+        {
+          "x": 32,
+          "y": 46,
+          "label": "Gold Box Bag",
+          "description": "A small gold bag held at the hip, the only gold in this look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Off-Shoulder White Dress",
+          "description": "Carolyn Murphy in a white dress that leaves the shoulders bare, fastened with gold buttons."
+        },
+        {
+          "x": 53,
+          "y": 78,
+          "label": "High Front Slit",
+          "description": "The skirt is slit high up the front, showing white net tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-08.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 52,
+          "label": "Gold Embroidered Vine",
+          "description": "Gold embroidery winds round a white column gown like a climbing vine."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Gilded Hair Piece",
+          "description": "Hair piled high and studded with gold leaves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Gold Corset",
+          "description": "Naomi Campbell in a sculpted gold corset over draped white fabric."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Draped White Skirt",
+          "description": "White fabric falls in folds from the hips, short at the front and long behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Gold Embroidered Bodice",
+          "description": "Tatiana Sorokko in a bodice covered in heavy gold embroidery."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Draped White Skirt",
+          "description": "A white skirt wrapped and draped like a Greek robe, falling to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Horn-Shaped Hair",
+          "description": "Debra Shaw's hair is shaped into two huge black curves like horns."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Gold Beaded Top",
+          "description": "A gold top covered in beads, cut close to the body with sharp shoulders."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "White Trousers",
+          "description": "Straight white trousers fall to the floor below the gold top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Horned Fur Headpiece",
+          "description": "A white fur headpiece with curled ram's horns on each side."
+        },
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Gold Neckpiece",
+          "description": "A large gold collar piece hangs down over the chest."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Reptile-Print Coat",
+          "description": "A long coat in a pale reptile-skin pattern worn over a white trouser suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-13.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Ruffled White Cape",
+          "description": "Huge stiff white ruffles frame the body and trail along the floor behind."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Sheath Dress",
+          "description": "A plain white dress under the ruffles, ending at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Beaded Spotted Catsuit",
+          "description": "Chrystèle Saint Louis Augustin in a catsuit covered in spotted beading from neck to ankle."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Fanned Hair Headpiece",
+          "description": "Hair is fanned out above the head into two large flat shapes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Moulded Gold Bodice",
+          "description": "Alek Wek in a gold top moulded to the shape of a torso, like a statue."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Gold Strip Skirt",
+          "description": "A short skirt of stiff gold strips that swings as she walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "High Standing Collar",
+          "description": "Michele Hicks in an ivory dress with a tall stand-up collar."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Gold Embroidered Front",
+          "description": "Heavy gold embroidery runs down the front and over the shoulders, a detail repeated across the collection."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Saucer Hat With Horn",
+          "description": "A huge white saucer hat pierced by a long black horn."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "White Skirt Suit",
+          "description": "Ines Rivero in a white jacket with a deep V neck and a narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red Military Jacket",
+          "description": "Shalom Harlow in a red jacket covered in rows of gold braid, like a soldier's uniform."
+        },
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Gold Helmet",
+          "description": "A gold helmet topped with a tall white plume."
+        },
+        {
+          "x": 52,
+          "y": 88,
+          "label": "Fur-Trimmed White Boots",
+          "description": "White boots trimmed with fluffy white fur at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-19.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Quilted White Cape",
+          "description": "Jodie Kidd in a long padded white cape, quilted in squares."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Gold Embroidered Front",
+          "description": "Gold embroidery spreads across the front of a white top with a tall collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pinstripe Jacket",
+          "description": "McQueen takes his bow in a dark pinstripe jacket over a white top."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "White Trainers",
+          "description": "He walks out in loose trousers and white trainers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Givenchy",
+    "era": "1990 to 1999; The Deconstructionist Decade",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Habitus and Field (Bourdieu) | Institutional Critique",
+    "gender": "Womenswear",
+    "materials": "Fine Precious Metallics | Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Fédération de la Haute Couture) | Neoclassical / Sacred Iconography",
+    "anatomy": "Tailored Rigidity | Architectural Shielding and Armour",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "In 1996 the house of Givenchy in Paris changed hands again. John Galliano, who had succeeded its founder Hubert de Givenchy, moved on to Christian Dior, and in October 1996 Givenchy appointed Alexander McQueen, then 27, in his place. McQueen was a young London designer known for provocative shows, and the arrival of two British outsiders at two of the grandest French houses was a clash of cultures as well as of styles.\n\nHe had about three months to make his first couture collection. He called it The Search for the Golden Fleece, after the Greek myth of Jason and the Argonauts, and showed it in Paris on 19 January 1997, in the same week as Galliano's debut at Dior. Shortly before the show he told a French newspaper that he had \"no respect for Hubert de Givenchy\".\n\nThe models included Jodie Kidd, who opened the show, Shalom Harlow, Debra Shaw, Naomi Campbell, Carolyn Murphy, Tatiana Sorokko, Alek Wek, Michele Hicks and Ines Rivero. Pieces from the collection are now in museums: the V&A in London holds an ivory silk dress with a high collar and heavy gold embroidery, and a leather dress made by Whitaker Malem is on loan to the Metropolitan Museum of Art in New York.",
+    "strategy": "McQueen worked almost entirely in white and gold. Against the white he used gold in every form: embroidery climbing up gowns like a vine, a sculpted gold corset, a gold top moulded to the shape of a torso, and heavy gold work with a military feel. One look was a red soldier's jacket covered in gold braid.\n\nThe tailoring was strict, with sharp shoulders, narrow waists and long trouser suits, and there was corsetry as well. Next to it came softer pieces that looked back to ancient Greece, such as white fabric draped off one shoulder and falling in folds like the robes of a statue, which suited the Golden Fleece theme.\n\nThe styling pushed hardest. Models wore ram's horns, some gilded, towering shapes of hair and feathers, and a gold mask. McQueen had used shock in his London shows, and here he brought it into a couture house, so the clean, elegant clothes kept being interrupted by animal horns. The show was staged in a grand hall of classical statues and gilded panels, which framed the clothes like objects in a museum.",
+    "critique": "The collection is a failure, but a useful one, because the problem is easy to see. McQueen set two forces against each other, the refined craft of a Paris couture house and the shock tactics of his own shows, and never made them work together. A beautifully cut white dress turns into a joke once the model wears ram's horns, and the joke is aimed at the very clients the house depended on.\n\nThe craft, though, is real. The gold embroidery, the moulded gold bodices and the draped dresses show that the workrooms were pushed hard and delivered, and the best pieces are good enough to sit in museums today. McQueen respected the people who made the clothes even while he mocked the founder of the house, which explains why the clothes on their own look so much better than the show as a whole.\n\nThe deeper mistake was time. About three months is too short to understand a house, so he fell back on a theme, a myth about a quest for gold, that fitted the occasion a little too neatly. The show reads as a young designer proving he can make couture rather than saying what couture could become, and that is why it baffled the audience on the day. It matters most as the moment two young British designers took over two great French houses in the same week."
+  },
+  "photo_credit": "Guy Marineau",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1997-couture/givenchy"
+  },
+  "vibes": [
+    "white and gold",
+    "ram horns",
+    "greek myth",
+    "couture clash",
+    "gilded corsets"
+  ],
+  "sources": [
+    {
+      "author": "Amy M. Spindler",
+      "title": "Among Couture Debuts, Galliano's Is the Standout",
+      "publication": "The New York Times",
+      "date": "1997-01-21",
+      "url": "https://www.nytimes.com/1997/01/21/style/among-couture-debuts-galliano-s-is-the-standout.html",
+      "type": "review",
+      "note": "Written at the time. Only the first part could be read; it covers McQueen's debut in a few lines."
+    },
+    {
+      "author": "Laird Borrelli-Persson",
+      "title": "Givenchy Spring 1997 Couture",
+      "publication": "Vogue Runway",
+      "date": "1997-01-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-couture/givenchy",
+      "type": "review",
+      "note": "The page is dated 19 January 1997 but was written in 2020, when the archive collection was posted."
+    },
+    {
+      "title": "Givenchy Spring 1997 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "1997-01-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-couture/givenchy/slideshow/collection",
+      "type": "archive",
+      "note": "Only photos credited to Guy Marineau are used. The photo file names give the model in each look; the models named in this entry come from them."
+    },
+    {
+      "title": "The Search for the Golden Fleece, dress (T.44-2022)",
+      "publication": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O1457291",
+      "type": "archive",
+      "note": "Ivory silk with metal embroidery, given in 2022."
+    },
+    {
+      "title": "Dress, spring/summer 1997 haute couture",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/931292",
+      "type": "archive",
+      "note": "Leather, made by Whitaker Malem. On loan to the museum, courtesy of Givenchy."
+    },
+    {
+      "title": "Big Bang: the 365 explosive days that changed fashion forever",
+      "publication": "Dazed",
+      "date": "2023-03-20",
+      "url": "https://www.dazeddigital.com/fashion/article/58468/1/big-bang-1997-palais-galliera-paris-exhibition-gaultier-margiela-mcqueen",
+      "type": "article",
+      "note": "About a 2023 exhibition at the Palais Galliera that showed pieces from this collection."
+    }
+  ]
+}

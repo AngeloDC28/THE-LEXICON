@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 04:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:34:13 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -405,6 +405,34 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/gucci-aw95</guid>
     <description>Tom Ford's autumn/winter 1995 show for Gucci, held in Milan in March 1995, sent out low-slung velvet trousers, satin shirts open to the chest and glossy horsebit loafers under single spotlights. It revived a struggling house and made Ford famous.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/gucci-aw95/gucci-aw95-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Ann Demeulemeester SS 1997 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/demeulemeester-ss97</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/demeulemeester-ss97</guid>
+    <description>Ann Demeulemeester's spring/summer 1997 show in Paris sent out shirts slipping off one shoulder, long jersey dresses pulled to one side and loose men's trousers, mostly in black and white. Its relaxed, lopsided cut won over the fashion crowd and entered a major museum.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/demeulemeester-ss97/demeulemeester-ss97-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Thierry Mugler SS 1997 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/mugler-ss97</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/mugler-ss97</guid>
+    <description>Thierry Mugler's haute couture show for spring/summer 1997, shown in Paris in January 1997, turned women into insects. Shiny black suits came with fly-eye glasses and antennae, dresses were ribbed like insect bodies, and the show closed with butterfly wings.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/mugler-ss97/mugler-ss97-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Givenchy SS 1997 Couture — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/givenchy-ss97</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/givenchy-ss97</guid>
+    <description>Alexander McQueen's first haute couture show for Givenchy, shown in Paris in January 1997, dressed models in white and gold, with sharp tailoring, gold corsets and horned headdresses. Made in about three months, it baffled the couture audience.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/givenchy-ss97/givenchy-ss97-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Hussein Chalayan SS 1998 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/chalayan-ss98</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/chalayan-ss98</guid>
+    <description>Hussein Chalayan's spring/summer 1998 show in London moved from white to red to black and ended with models in black chadors of different lengths, the last one naked beneath a face veil. It asked what covering and uncovering a woman's body means.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/chalayan-ss98/chalayan-ss98-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>
