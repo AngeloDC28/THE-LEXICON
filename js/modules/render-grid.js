@@ -6,7 +6,7 @@
  * resolved incorrectly depending on the current URL.
  */
 import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=2063761';
-import { AppState, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=2063761';
+import { AppState, isYearFiltered, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=2063761';
 import { getFilteredEntries } from './search-engine.js?v=2063761';
 import { getTranslation } from './translations.js?v=2063761';
 import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=2063761';
@@ -201,7 +201,7 @@ export function renderEntryList(archiveData, callbacks) {
     const t = (key) => getTranslation(key, AppState.language);
     const hasActiveFilters = Object.values(AppState.filters || {}).some(Boolean) ||
                              AppState.searchQuery ||
-                             (AppState.yearRange && (AppState.yearRange.min > 1980 || AppState.yearRange.max < 2025));
+                             isYearFiltered();
     let emptyMsg;
     if (AppState.bookmarksOnly) {
       emptyMsg = t('no_results_bookmarks') || 'No saved entries yet. Use ★ on any entry to bookmark it.';

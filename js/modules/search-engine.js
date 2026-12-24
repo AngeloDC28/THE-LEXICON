@@ -4,7 +4,7 @@
  */
 
 import { $, scrollMotion } from './core-utils.js?v=2063761';
-import { AppState, taxonomyData } from './core-state.js?v=2063761';
+import { AppState, taxonomyData, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=2063761';
 import { getTranslation } from './translations.js?v=2063761';
 import { getTagCategory } from './render-index-view.js?v=2063761';
 import { searchTextFor, searchTextLoaded } from './entry-data.js?v=2063761';
@@ -78,7 +78,7 @@ export function getFilteredEntries(archiveData) {
   const folRev = folId
     ? (AppState.archivalFolders.find(f => f.id === folId)?.lookIds || []).length
     : 0;
-  const yr = AppState.yearRange || { min: 1980, max: 2025 };
+  const yr = AppState.yearRange || { ...YEAR_BOUNDS };
   const bookmarksOnly = !!AppState.bookmarksOnly;
   const cacheKey = `${q}|${folId}|${folRev}|${filterKey}|${AppState.analyticalCat}|${AppState.sortMode}|${yr.min}-${yr.max}|bm:${bookmarksOnly}`;
 
@@ -108,7 +108,7 @@ export function getFilteredEntries(archiveData) {
   }
 
   // 2a. Filter by year range (if narrowed from defaults)
-  if (yr.min > 1980 || yr.max < 2025) {
+  if (isYearFiltered(yr)) {
     entries = entries.filter(e => {
       const y = e.year;
       return y && y >= yr.min && y <= yr.max;

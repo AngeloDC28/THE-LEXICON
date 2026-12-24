@@ -11,7 +11,7 @@
  * Toggle persists in localStorage as 'lexicon.view-mode' (visual | index).
  */
 import { $, pad, withViewTransition, escapeHtml, excerpt, scrollMotion } from './core-utils.js?v=2063761';
-import { AppState } from './core-state.js?v=2063761';
+import { AppState, isYearFiltered } from './core-state.js?v=2063761';
 import { getFilteredEntries } from './search-engine.js?v=2063761';
 import { getTranslation } from './translations.js?v=2063761';
 
@@ -159,7 +159,7 @@ export function renderIndexView(archiveData, resetPage = false) {
   if (sortedEntries.length === 0) {
     const hasActiveFilters = Object.values(AppState.filters || {}).some(Boolean) ||
                              AppState.searchQuery ||
-                             (AppState.yearRange && (AppState.yearRange.min > 1980 || AppState.yearRange.max < 2025));
+                             isYearFiltered();
     container.innerHTML = `
       <div class="index-empty" role="status" aria-live="polite">
         <div class="index-empty-title">${getTranslation('null_set', lang)}</div>

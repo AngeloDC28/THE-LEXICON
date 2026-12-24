@@ -10,31 +10,31 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=2063761';
+import { imageDimensions } from './modules/image-dimensions.js?v=ed8cd2e';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=2063761';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=ed8cd2e';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS } from './modules/core-state.js?v=2063761';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=2063761';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=2063761';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=2063761';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=2063761';
+import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=ed8cd2e';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=ed8cd2e';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=ed8cd2e';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=ed8cd2e';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=ed8cd2e';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=2063761';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=2063761';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=2063761';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=2063761';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=2063761';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=2063761';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=2063761';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=2063761';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=2063761';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=2063761';
-import { renderGlossaryModal } from './modules/glossary.js?v=2063761';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=2063761';
-import { pickHeroEntries } from './modules/hero-picks.js?v=2063761';
-import { safeCover } from './modules/categories.js?v=2063761';
+import { switchView } from './modules/navigation.js?v=ed8cd2e';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=ed8cd2e';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=ed8cd2e';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=ed8cd2e';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=ed8cd2e';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=ed8cd2e';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=ed8cd2e';
+import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=ed8cd2e';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=ed8cd2e';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=ed8cd2e';
+import { renderGlossaryModal } from './modules/glossary.js?v=ed8cd2e';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=ed8cd2e';
+import { pickHeroEntries } from './modules/hero-picks.js?v=ed8cd2e';
+import { safeCover } from './modules/categories.js?v=ed8cd2e';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,8 +83,13 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=2063761');
+  const { archiveData: staticData } = await import('../database.js?v=ed8cd2e');
   archiveData = staticData;
+  setYearBounds(archiveData);
+  for (const id of ['mbs-year-min', 'mbs-year-max']) {
+    const el = document.getElementById(id);
+    if (el) { el.min = YEAR_BOUNDS.min; el.max = YEAR_BOUNDS.max; }
+  }
   console.log(`[LEXICON] Loaded ${archiveData.length} entries from database.js.`);
 }
 
@@ -623,7 +628,7 @@ function captureSearchState() {
     searchQuery: AppState.searchQuery || '',
     filters: { ...AppState.filters },
     analyticalCat: AppState.analyticalCat || null,
-    yearRange: { ...(AppState.yearRange || { min: 1980, max: 2025 }) },
+    yearRange: { ...(AppState.yearRange || { ...YEAR_BOUNDS }) },
     sortMode: AppState.sortMode || 'default',
     bookmarksOnly: !!AppState.bookmarksOnly,
   };
@@ -634,7 +639,7 @@ function isSearchActive(s) {
     || s.analyticalCat
     || s.bookmarksOnly
     || Object.values(s.filters).some(Boolean)
-    || s.yearRange.min > 1980 || s.yearRange.max < 2025);
+    || isYearFiltered(s.yearRange));
 }
 
 function buildSearchName(s) {
@@ -645,7 +650,7 @@ function buildSearchName(s) {
     if (v) v.split('|').filter(Boolean).forEach(x => parts.push(getTranslation(x, AppState.language)));
   }
   if (s.bookmarksOnly) parts.push('saved');
-  if (s.yearRange.min > 1980 || s.yearRange.max < 2025) parts.push(`${s.yearRange.min}–${s.yearRange.max}`);
+  if (isYearFiltered(s.yearRange)) parts.push(`${s.yearRange.min}–${s.yearRange.max}`);
   const name = parts.slice(0, 3).join(' · ');
   return name.length > 42 ? name.slice(0, 41) + '…' : (name || 'Custom search');
 }
@@ -654,7 +659,7 @@ function applySearchState(s) {
   AppState.searchQuery   = s.searchQuery || '';
   AppState.filters       = { ...emptyFilters(), ...(s.filters || {}) };
   AppState.analyticalCat = s.analyticalCat || null;
-  AppState.yearRange     = { ...(s.yearRange || { min: 1980, max: 2025 }) };
+  AppState.yearRange     = { ...(s.yearRange || { ...YEAR_BOUNDS }) };
   AppState.sortMode      = s.sortMode || 'default';
   AppState.bookmarksOnly = !!s.bookmarksOnly;
   AppState.activeFolderId = null;
@@ -710,8 +715,8 @@ function applyStateFromQuery(params) {
     AppState.filters[key] = params.get(key) || null;
   }
   // Year range from URL (y_min / y_max)
-  const yMin = params.has('y_min') ? parseInt(params.get('y_min')) : 1980;
-  const yMax = params.has('y_max') ? parseInt(params.get('y_max')) : 2025;
+  const yMin = params.has('y_min') ? parseInt(params.get('y_min')) : YEAR_BOUNDS.min;
+  const yMax = params.has('y_max') ? parseInt(params.get('y_max')) : YEAR_BOUNDS.max;
   if (!isNaN(yMin) && !isNaN(yMax)) AppState.yearRange = { min: yMin, max: yMax };
 
   AppState.bookmarksOnly = params.get('saved') === '1';
@@ -736,9 +741,9 @@ export function syncHashFromState() {
   for (const [k, v] of Object.entries(AppState.filters)) {
     if (v) params.set(k, v);
   }
-  const yr = AppState.yearRange || { min: 1980, max: 2025 };
-  if (yr.min > 1980) params.set('y_min', yr.min);
-  if (yr.max < 2025) params.set('y_max', yr.max);
+  const yr = AppState.yearRange || { ...YEAR_BOUNDS };
+  if (yr.min > YEAR_BOUNDS.min) params.set('y_min', yr.min);
+  if (yr.max < YEAR_BOUNDS.max) params.set('y_max', yr.max);
   if (AppState.bookmarksOnly) params.set('saved', '1');
   if (AppState.analyticalCat) params.set('cat', AppState.analyticalCat);
   // Phase 2: encode view mode (only if non-default)
@@ -772,7 +777,7 @@ async function fillAboutModal() {
   if (!body || _aboutFilled) return;
   _aboutFilled = true;
   try {
-    const { aboutHtml } = await import('./modules/about-content.js?v=2063761');
+    const { aboutHtml } = await import('./modules/about-content.js?v=ed8cd2e');
     const years = archiveData.map(e => e.year).filter(Boolean);
     const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
     body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });
@@ -1189,7 +1194,7 @@ function setupEventListeners() {
     AppState.analyticalCat = null;
     AppState.searchQuery = '';
     AppState.activeFolderId = null;
-    AppState.yearRange = { min: 1980, max: 2025 };
+    AppState.yearRange = { ...YEAR_BOUNDS };
     AppState.bookmarksOnly = false;
     if ($('search-input')) $('search-input').value = '';
     const bmBtn = $('btn-show-bookmarks');
@@ -1737,7 +1742,7 @@ function setupEventListeners() {
 
   $('btn-mbs-clear')?.addEventListener('click', () => {
     AppState.filters = emptyFilters();
-    AppState.yearRange = { min: 1980, max: 2025 };
+    AppState.yearRange = { ...YEAR_BOUNDS };
     syncMobileSheetChips();
     syncYearRangeSlider();
     updateMobileSheetUrl();
@@ -1753,14 +1758,14 @@ function setupEventListeners() {
     if (!minInput || !maxInput) return;
     const mn = parseInt(minInput.value);
     const mx = parseInt(maxInput.value);
-    const span = 2025 - 1980;
+    const span = Math.max(1, YEAR_BOUNDS.max - YEAR_BOUNDS.min);
     const fill = $('mbs-year-fill');
     if (fill) {
-      fill.style.left  = ((mn - 1980) / span * 100) + '%';
-      fill.style.right = ((2025 - mx)  / span * 100) + '%';
+      fill.style.left  = ((mn - YEAR_BOUNDS.min) / span * 100) + '%';
+      fill.style.right = ((YEAR_BOUNDS.max - mx) / span * 100) + '%';
     }
     const label = $('mbs-year-label');
-    if (label) label.textContent = (mn === 1980 && mx === 2025) ? 'ALL' : `${mn}–${mx}`;
+    if (label) label.textContent = (mn <= YEAR_BOUNDS.min && mx >= YEAR_BOUNDS.max) ? 'ALL' : `${mn}–${mx}`;
     AppState.yearRange = { min: mn, max: mx };
     invalidateSearchCache();
     updateMobileSheetUrl();
@@ -1790,8 +1795,8 @@ function syncMobileSheetChips() {
   // Update the mobile filter badge count (includes year range if active)
   const tagTotal = Object.values(AppState.filters).filter(Boolean)
     .flatMap(v => v.split('|').filter(Boolean)).length;
-  const yr = AppState.yearRange || { min: 1980, max: 2025 };
-  const yearActive = yr.min > 1980 || yr.max < 2025 ? 1 : 0;
+  const yr = AppState.yearRange || { ...YEAR_BOUNDS };
+  const yearActive = yr.min > YEAR_BOUNDS.min || yr.max < YEAR_BOUNDS.max ? 1 : 0;
   const total = tagTotal + yearActive;
   const badge = $('mobile-filter-count');
   if (badge) {
@@ -1804,17 +1809,17 @@ function syncYearRangeSlider() {
   const minInput = $('mbs-year-min');
   const maxInput = $('mbs-year-max');
   if (!minInput || !maxInput) return;
-  const { min, max } = AppState.yearRange || { min: 1980, max: 2025 };
+  const { min, max } = AppState.yearRange || { ...YEAR_BOUNDS };
   minInput.value = min;
   maxInput.value = max;
-  const span = 2025 - 1980;
+  const span = Math.max(1, YEAR_BOUNDS.max - YEAR_BOUNDS.min);
   const fill = $('mbs-year-fill');
   if (fill) {
-    fill.style.left  = ((min - 1980) / span * 100) + '%';
-    fill.style.right = ((2025 - max)  / span * 100) + '%';
+    fill.style.left  = ((min - YEAR_BOUNDS.min) / span * 100) + '%';
+    fill.style.right = ((YEAR_BOUNDS.max - max) / span * 100) + '%';
   }
   const label = $('mbs-year-label');
-  if (label) label.textContent = (min === 1980 && max === 2025) ? 'ALL' : `${min}–${max}`;
+  if (label) label.textContent = (min <= YEAR_BOUNDS.min && max >= YEAR_BOUNDS.max) ? 'ALL' : `${min}–${max}`;
 }
 
 function updateMobileSheetUrl() {
@@ -1824,9 +1829,9 @@ function updateMobileSheetUrl() {
   for (const [k, v] of Object.entries(AppState.filters)) {
     if (v) params.set(k, v);
   }
-  const yr = AppState.yearRange || { min: 1980, max: 2025 };
-  if (yr.min > 1980) params.set('y_min', yr.min);
-  if (yr.max < 2025) params.set('y_max', yr.max);
+  const yr = AppState.yearRange || { ...YEAR_BOUNDS };
+  if (yr.min > YEAR_BOUNDS.min) params.set('y_min', yr.min);
+  if (yr.max < YEAR_BOUNDS.max) params.set('y_max', yr.max);
   const qs = params.toString();
   urlEl.textContent = qs ? `${window.location.origin}/#grid?${qs}` : '—';
 }

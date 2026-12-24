@@ -132,7 +132,7 @@ const privacy = page({
     <p class="lede">You can read everything on THE LEXICON without an account. There is no tracking, no advertising and no analytics.</p>
 
     <h2>If you just browse</h2>
-    <p>Nothing about you is sent to us. A few settings are kept in your own browser so the site remembers them: your theme, your language, shows you have bookmarked or recently opened, reading mode, and whether you have seen the cookie notice. They never leave your device. Clearing your browser's site data removes them.</p>
+    <p>We don't collect anything about you. Like every website, our host (Vercel) handles the standard technical details of each visit, such as your IP address and browser type, to deliver the pages and keep the site secure. We don't use them to identify or track you. A few settings are kept in your own browser so the site remembers them: your theme, your language, shows you have bookmarked or recently opened, reading mode, and whether you have seen the cookie notice. They never leave your device. Clearing your browser's site data removes them.</p>
 
     <h2>If you sign in</h2>
     <ul>
@@ -140,7 +140,7 @@ const privacy = page({
       <li><strong>Your folders.</strong> The names of the folders you create, the shows you save into them and any notes you add, so they appear on every device you sign in on.</li>
       <li><strong>A sign-in cookie.</strong> One secure cookie that keeps you signed in for up to 30 days. It is essential for signing in and is not used for anything else.</li>
     </ul>
-    <p>Sign-in emails are sent through our email provider (Resend). Accounts and folders are stored in our database host (Neon). Both process it only on our behalf.</p>
+    <p>Sign-in emails are sent through our email provider (Resend). Accounts and folders are stored in our database host (Neon). Both, like Vercel, process it only on our behalf.</p>
 
     <h2>How long we keep it</h2>
     <p>Until you delete your account. You can do that at any time from the sign-in menu (Delete account): your email, your folders and everything in them are deleted at once.</p>
@@ -168,7 +168,7 @@ const terms = page({
     <p>The archive is researched carefully and every show lists its sources, but it is provided as it is, without warranty. If you spot a mistake, email <a href="mailto:info@thelexicon.xyz?subject=Correction">info@thelexicon.xyz</a> and it will be corrected.</p>
 
     <h2>Images and copyright</h2>
-    <p>The runway images are editorial and press photographs from publicly available archives, press releases and published fashion media. They appear in direct support of written commentary (the notes, critique and analysis on each page) and are used under the fair dealing exception for criticism and review in sections 30 and 30A of the Copyright, Designs and Patents Act 1988.</p>
+    <p>The runway images are editorial and press photographs from publicly available archives, press releases and published fashion media. They appear in direct support of written commentary (the notes, critique and analysis on each page) and are used under the fair dealing exception for criticism and review in section 30(1) of the Copyright, Designs and Patents Act 1988.</p>
     <p>Copyright in every image stays with its rights holders: photographers, fashion houses and agencies. No commercial use is made of them. They are reproduced at a size suited to analysis, not as a replacement for licensed copies.</p>
     <p>Where the photographer and source are known, they are credited under each image. Rights holders who want to be credited, or who object to their work being included, should email <a href="mailto:info@thelexicon.xyz?subject=Image%20rights">info@thelexicon.xyz</a>. Requests are dealt with within 14 days.</p>
 

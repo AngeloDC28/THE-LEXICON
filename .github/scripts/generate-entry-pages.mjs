@@ -2,7 +2,7 @@
 /**
  * generate-entry-pages.mjs
  *
- * For each of the 45 entries, writes /entry/{slug}/index.html — a full copy
+ * For each entry, writes /entry/{slug}/index.html — a full copy
  * of index.html with entry-specific <head> meta (title, description, og:*, twitter:*,
  * canonical). Vercel serves these as static files, so social crawlers (Twitter card
  * validator, Facebook OG debugger, WhatsApp link preview) see unique meta per entry.
@@ -143,6 +143,19 @@ function buildDesc(entry) {
   let d = parts.join('. ');
   if (d.length > 220) d = d.slice(0, 217) + '...';
   return d || `${entry.title} — forensic visual analysis. A landmark collection annotated for visual and cultural research.`;
+}
+
+// The no-JavaScript fallback on the home page (what search engines and
+// script-less browsers see) lists every show. Rebuild it from the shows on
+// each build so its count and links never fall behind the archive.
+{
+  const { archiveData } = await import(new URL('../../database.js', import.meta.url).href);
+  const items = archiveData.map(e => `        <li><a href="/entry/${e.id}">${esc(e.tags?.brand || e.title)} ${esc([e.season, e.year].filter(Boolean).join(" "))}</a></li>`);
+  const html = readFileSync(join(ROOT, 'index.html'), 'utf8');
+  const re = /(<noscript>[\s\S]*?)<h2>Archive — \d+ Entries<\/h2>\s*<ul>[\s\S]*?<\/ul>/;
+  if (!re.test(html)) throw new Error('index.html: no-JavaScript archive list not found');
+  const next = html.replace(re, (m, head) => `${head}<h2>Archive — ${archiveData.length} Entries</h2>\n      <ul>\n${items.join('\n')}\n      </ul>`);
+  if (next !== html) writeFileSync(join(ROOT, 'index.html'), next, 'utf8');
 }
 
 const template = readFileSync(join(ROOT, 'index.html'), 'utf8');

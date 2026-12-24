@@ -4,7 +4,7 @@
  */
 
 import { $, resolveImgSrc, imgAttrs, webpSrc, thumbSrc, escapeHtml, BROKEN_ASSET } from './core-utils.js?v=2063761';
-import { AppState } from './core-state.js?v=2063761';
+import { AppState, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=2063761';
 import { getTranslation } from './translations.js?v=2063761';
 import { invalidateSearchCache } from './search-engine.js?v=2063761';
 import { safeCover } from './categories.js?v=2063761';
@@ -98,8 +98,8 @@ export function renderFilterChips(callbacks) {
     chips.push({ label: `${getTranslation('search_prefix', AppState.language)}: ${AppState.searchQuery}`, type: 'search', value: '' });
   }
 
-  const yr = AppState.yearRange || { min: 1980, max: 2025 };
-  if (yr.min > 1980 || yr.max < 2025) {
+  const yr = AppState.yearRange || { ...YEAR_BOUNDS };
+  if (isYearFiltered(yr)) {
     chips.push({ label: `YEAR: ${yr.min}–${yr.max}`, type: 'yearRange', value: '' });
   }
 
@@ -135,7 +135,7 @@ export function renderFilterChips(callbacks) {
         AppState.searchQuery = '';
         if ($('search-input')) $('search-input').value = '';
       } else if (type === 'yearRange') {
-        AppState.yearRange = { min: 1980, max: 2025 };
+        AppState.yearRange = { ...YEAR_BOUNDS };
         invalidateSearchCache();
       } else {
         const removedVal = btn.dataset.value;

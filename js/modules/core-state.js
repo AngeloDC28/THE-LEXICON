@@ -40,6 +40,26 @@ export const AppState = {
   yearRange: { min: 1980, max: 2025 },
 };
 
+// The year filter's limits: the earliest and latest show in the archive.
+// Start wide, then setYearBounds() narrows them once the shows have loaded,
+// so the slider never offers years with no shows in them.
+export const YEAR_BOUNDS = { min: 1980, max: 2025 };
+export function setYearBounds(entries) {
+  const ys = (entries || []).map(e => parseInt(e.year, 10)).filter(Number.isFinite);
+  if (!ys.length) return;
+  const wasAll = !isYearFiltered();
+  YEAR_BOUNDS.min = Math.min(...ys);
+  YEAR_BOUNDS.max = Math.max(...ys);
+  const yr = AppState.yearRange;
+  AppState.yearRange = wasAll ? { ...YEAR_BOUNDS } : {
+    min: Math.max(YEAR_BOUNDS.min, Math.min(yr.min, YEAR_BOUNDS.max)),
+    max: Math.min(YEAR_BOUNDS.max, Math.max(yr.max, YEAR_BOUNDS.min)),
+  };
+}
+export function isYearFiltered(yr = AppState.yearRange) {
+  return !!yr && (yr.min > YEAR_BOUNDS.min || yr.max < YEAR_BOUNDS.max);
+}
+
 export let gridIntersectionObserver = null;
 export function setGridIntersectionObserver(observer) {
   gridIntersectionObserver = observer;
