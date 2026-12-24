@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mulberry-ss27",
+  "title": "Mulberry SS 2027",
+  "subtitle": "Mulberry by Christopher Kane",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Christopher Kane's first Mulberry collection, shown in London, turned the notched flap of the house's best-known bag into tiers, hems and fastenings on leather clothes, and brought back archive pieces such as a logo top once worn by football fans.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Notched Fastening",
+          "description": "The coat closes with rounded notches taken from the flap of the Bayswater bag."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Grey Leather Coat",
+          "description": "The opening look, a long grey leather coat cut straight and loose."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Top-Handle Bag",
+          "description": "A grey leather bag carried by its handle, matching the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Slotted Jacket",
+          "description": "A boxy pale grey jacket fastened with leather tabs pushed through slots."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Notched Skirt",
+          "description": "The skirt is cut away at the hem in the stepped shape of the bag flap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Logo Top",
+          "description": "A loose white top with MULBERRY printed across the chest, remade from an archive piece."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Grey Trousers",
+          "description": "Wide grey trousers fall to the floor under the white top."
+        },
+        {
+          "x": 68,
+          "y": 50,
+          "label": "White Bag",
+          "description": "A small white leather bag hangs from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Notched Armholes",
+          "description": "The armholes of the grey leather dress are cut in stepped notches."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Cut-Out Hem",
+          "description": "Slots are cut into the hem of the dress, echoing the bag flap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 12,
+          "label": "Lined Hood",
+          "description": "The hood of the bright orange anorak is lined with pale fur."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Orange Anorak",
+          "description": "A bright orange hooded anorak with patch pockets, a sporty piece in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Tiered Leather Dress",
+          "description": "A short white dress built from rows of tiers shaped like the Bayswater flap."
+        },
+        {
+          "x": 70,
+          "y": 35,
+          "label": "White Bag",
+          "description": "A white leather bag worn on the shoulder with the white dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Grey Blazer",
+          "description": "A long grey blazer with strong shoulders, worn as a short dress."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Black Belt",
+          "description": "A wide black leather belt pulls the blazer in at the waist."
+        },
+        {
+          "x": 72,
+          "y": 44,
+          "label": "Shoulder Bag",
+          "description": "A soft grey leather bag hangs from the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Burgundy Jumper",
+          "description": "A burgundy V-neck jumper with a notched hem, worn over a pale collar."
+        },
+        {
+          "x": 57,
+          "y": 50,
+          "label": "Tiered Skirt",
+          "description": "A short skirt made of layered pale tiers shows below the jumper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Camel Leather Coat",
+          "description": "A long camel leather coat with the notched fastening of the bag flap."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Slit Hem",
+          "description": "The coat is cut open at the hem in a stepped slot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Check Shirt",
+          "description": "A loose shirt in the house country check of brown, green and pink."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Pale Trousers",
+          "description": "Wide pale yellow trousers worn long over the shoes."
+        },
+        {
+          "x": 68,
+          "y": 60,
+          "label": "Burgundy Bag",
+          "description": "A small burgundy leather bag carried in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Strapless Leather Dress",
+          "description": "A chocolate-brown leather dress cut straight across the chest with no straps."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Slit Hem",
+          "description": "The skirt splits open at the front in a stepped notch."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Clear Check Raincoat",
+          "description": "A long raincoat in a see-through material printed with the house check, worn over white clothes."
+        },
+        {
+          "x": 73,
+          "y": 58,
+          "label": "Pale Blue Bag",
+          "description": "A pale blue leather bag carried by its handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Eyelet Collar",
+          "description": "A white shirt with a wide collar trimmed in eyelet lace."
+        },
+        {
+          "x": 40,
+          "y": 55,
+          "label": "Tiered Eyelet Skirt",
+          "description": "A short, uneven skirt in white eyelet lace with a ruffled hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Strapless Bodice",
+          "description": "The dress is cut straight across the chest with no straps."
+        },
+        {
+          "x": 42,
+          "y": 58,
+          "label": "Floral Print",
+          "description": "A print of large flowers on a pale ground, taken from the house's old home furnishings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Black Jumper",
+          "description": "A loose black jumper worn over a short skirt."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Pale Blue Tiers",
+          "description": "Rows of pale blue tiers in the bag-flap shape make a short skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Long Check Coat",
+          "description": "A long, loose coat in the house country check."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Greige Lining",
+          "description": "A plain greige layer shows at the front edge of the check coat."
+        },
+        {
+          "x": 72,
+          "y": 45,
+          "label": "Silver Bag",
+          "description": "A shiny silver bag hangs from the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Crocodile-Effect Jacket",
+          "description": "A black jacket in leather embossed to look like crocodile skin."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Leather Skirt",
+          "description": "A knee-length skirt in the same crocodile-effect black leather."
+        },
+        {
+          "x": 65,
+          "y": 58,
+          "label": "Black Bag",
+          "description": "A black leather bag with a long strap carried at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mulberry-ss27/mulberry-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Pale Blue Shirt",
+          "description": "A pale blue shirt shows at the neck of the dark coat."
+        },
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Crocodile-Effect Coat",
+          "description": "A long black coat in leather embossed to look like crocodile skin."
+        },
+        {
+          "x": 72,
+          "y": 45,
+          "label": "Black Shoulder Bag",
+          "description": "A black leather bag worn on the shoulder over the coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Mulberry",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Trickle-Down and Bubble-Up Dynamics | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins | Plant-Based Cellulose",
+    "geography": "London (BFC) | Historical Revisionist / Period Archive",
+    "anatomy": "Geometric Abstraction | Negative Space and Void",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Christopher Kane showed his first collection for Mulberry in London on the afternoon of 20 September 2026, at the concrete Queen Elizabeth II Centre in Westminster. Mulberry, started by Roger Saul in Somerset in the 1970s, is best known for leather bags, and the show brought back its clothing after several years without a line. Kane, who founded his own label about 20 years ago and closed it in 2023, was appointed in March and works, as he always has, with his sister Tammy. The collection was built on one shape. The rounded, notched flap of the house's Bayswater bag appears as the fastening on the grey leather coat that opened the show (look 1), then in stacked tiers on short dresses and skirts (looks 6 and 15), in notched hems and cut-outs (looks 2, 4 and 11) and on knitwear (look 8). Leather in grey, white, camel, chocolate and crocodile-effect black was the main material. Archive pieces returned in new form: a white top with MULBERRY across the chest (look 3), a country check on long coats and shirts (looks 10, 12 and 16), and a floral print first used for the house's 1980s home line, here on a strapless dress (look 14). New bags followed the theme, among them one named the Chop.",
+    "strategy": "Kane's own account starts with a tree. A brand named after the mulberry tree made him think of a tree surgeon cutting branches back so that new growth can come, and the axe became the collection's working symbol, turning up as narrow bags shaped like an axe blade and closed with the house's Postman's Lock clasp. The notched Bayswater flap does the work of a logo without spelling out the name, which Kane describes as saying Mulberry without a logo. The archive was used with care. The logo top recalls sweatshirts that football fans wore on the terraces in Glasgow when Kane and his sister were growing up, and it was remade almost unchanged. A long raincoat with the house check goes back to Roger Saul's own designs of the 1980s. The Kanes describe women who move between city, town and country and dress differently in each, which explains why a sharp grey blazer (look 7), an orange anorak (look 5) and a floral dress share the same show. Kane calls the result streamlined and modern, and he treats the house's past as a foundation to build on rather than a limit.",
+    "critique": "The debut works because it picks one idea and follows it all the way through. Turning the Bayswater flap into tiers, notches and fastenings gives a bag company a clothing language that is clearly its own, and it lets people recognise the brand without reading its name. The leather is the strongest part. Cut thin and boxy in grey, white and camel, it looks modern and expensive, which suits a house whose reputation rests on leather. The archive pieces are chosen with feeling rather than nostalgia, because the logo top and the check coat carry a story about who actually wore Mulberry, not only who sold it. The weaker side is caution. Many looks repeat the same notched hem on a short skirt, so the show sometimes reads like a careful range plan rather than a statement. That is understandable for a first season put together in a few months, but it leaves little room for the strangeness that made Kane's own label memorable. The sporty pieces, such as the orange anorak, feel added rather than worked into the idea. Even so, the collection gives Mulberry something it has lacked, a clear point of view on clothes, and it does so with materials and references that belong to the house.",
+    "theory": "Ted Polhemus is a social anthropologist, a scholar who studies how groups of people live, who helped curate the exhibition Streetstyle: From Sidewalk to Catwalk at London's Victoria and Albert Museum in 1994 and 1995 and wrote its companion book, 'Street Style' (1994). He described post-war youth groups, such as teddy boys, punks and ravers, as style tribes, groups whose members share a look the way a family shares a name. For many teenagers, he argued, these tribes took the place of older loyalties to class, region or religion. The exhibition traced how such looks bubble up from streets and clubs into high fashion, the opposite of the older idea that fashion trickles down from the rich to everyone else. It also argued that street style was never only working-class, because dressing well on the street often cost money.\n\nSlang moves the same way. A phrase starts among a small group of friends and, a few years later, turns up in advertisements and speeches.\n\nFor clothes, the idea means that ordinary people help shape fashion and are not only its last customers.\n\nKane's Mulberry turns this into a loop. The white top with MULBERRY across the chest (look 3) recalls sweatshirts that football fans in Glasgow adopted when the Kanes were young, a luxury name taken up by a terrace tribe as a badge. Bringing it back to the runway almost unchanged lets the house borrow the tribe's version of itself, and it explains why the top feels more alive than a new logo would.\n\nThe limit is that the fans did not invent the sweatshirt. They chose a luxury label to show they could afford it, so the style moved down, then sideways and then up again, which is messier than Polhemus's bubbling up. His clear-cut tribes also fit the terraces of the past better than the way people mix looks today. And once the company sells the top again, the tribe's meaning becomes part of the brand's story, owned by the house rather than the fans."
+  },
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry"
+  },
+  "vibes": [
+    "Bayswater flap",
+    "notched leather",
+    "terrace logo",
+    "country check",
+    "axe and tree"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Mulberry Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber page, read in full."
+    },
+    {
+      "title": "Mulberry Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry/slideshow/collection",
+      "type": "archive",
+      "note": "46 photos, every one credited Daniele Oberrauch / Gorunway.com. The file names carry no model names."
+    },
+    {
+      "author": "Sophie Smith",
+      "title": "LFW SS27: Mulberry returns to runway with Christopher Kane's leather-led debut",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-09-20",
+      "url": "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/",
+      "type": "article",
+      "note": "Show report with the brand history and business background."
+    },
+    {
+      "author": "Alexander Fury",
+      "title": "At Mulberry, the Axe Was Fundamental",
+      "publication": "AnOther",
+      "date": "2026-09-22",
+      "url": "https://www.anothermag.com/fashion-beauty/17492/mulberry-christopher-kane-tammy-kane-show-review-spring-summer-2027-lfw",
+      "type": "review",
+      "note": "Preview visit and interview with Christopher and Tammy Kane."
+    },
+    {
+      "author": "Jack Moss",
+      "title": "Christopher Kane debuts his 'modern, streamlined' vision for Mulberry",
+      "publication": "Wallpaper*",
+      "date": "2026-09-20",
+      "url": "https://www.wallpaper.com/fashion-beauty/christopher-kane-mulberry-debut-show-review-london-fashion-week",
+      "type": "review",
+      "note": "Written the day of the show."
+    },
+    {
+      "title": "Streetstyle: From Sidewalk to Catwalk, 1940 to Tomorrow",
+      "publication": "Exhibiting Fashion, University of the Arts London",
+      "url": "https://fashionexhibitionmaking.arts.ac.uk/streetstyle-from-sidewalk-to-catwalk/",
+      "type": "archive",
+      "note": "Record of the 1994 to 1995 exhibition and its curators."
+    },
+    {
+      "author": "Jane Mulvagh",
+      "title": "Zooties, Flygirls and Cyberpunks: Street fashion exhibition at the V&A",
+      "publication": "The Art Newspaper",
+      "date": "1994-11-01",
+      "url": "https://www.theartnewspaper.com/1994/11/01/zooties-flygirls-and-cyberpunks-street-fashion-exhibition-at-the-vanda",
+      "type": "review",
+      "note": "Review of the exhibition, with Polhemus's own explanation of style tribes. Its judgement of his book is not used."
+    }
+  ]
+}

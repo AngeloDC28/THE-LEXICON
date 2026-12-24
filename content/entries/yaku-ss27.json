@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "yaku-ss27",
+  "title": "Yaku SS 2027",
+  "subtitle": "Chapter 8: Can't Rush Cooked Food",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Yaku's spring/summer 2027 show in London, the eighth chapter of a running story, turned a family barbecue into a fantasy. Baggy tracksuits, scale prints and video-game props retold memories of parents and grandparents, a young label building its own world from family history.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Striped Hooded Jacket",
+          "description": "The opening look: a roomy zip jacket with a hood, printed all over in wavy green and black stripes, worn with the hood pulled up."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Matching Wide Trousers",
+          "description": "Wide trousers in the same green stripe fall in folds to the floor, making one baggy set from hood to hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Number 7 Jersey",
+          "description": "A pale mesh sports jersey with a big green number 7, worn over a lime T-shirt."
+        },
+        {
+          "x": 37,
+          "y": 51,
+          "label": "Banknotes at the Waist",
+          "description": "Fake banknotes spill out of the waistband, the joke of the cousin's jeans that burst with money."
+        },
+        {
+          "x": 50,
+          "y": 74,
+          "label": "Frayed Wide Jeans",
+          "description": "Very wide, pale denim jeans with frayed patches, ending over bright pink trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Hooded Top",
+          "description": "A slate-blue hooded top with the hood pulled low over the face, crossed by neon yellow straps."
+        },
+        {
+          "x": 40,
+          "y": 76,
+          "label": "Printed Wide Trousers",
+          "description": "Black trousers cut very wide, with white drawings running down the legs."
+        },
+        {
+          "x": 67,
+          "y": 57,
+          "label": "Neon Prop",
+          "description": "A chunky neon yellow prop carried in one hand, one of the many objects the cast brought on."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Layered Khaki Hood",
+          "description": "A khaki hooded top layered over another, with a faded, washed surface."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Wide Khaki Trousers",
+          "description": "Loose khaki trousers that pool over the shoes, with faint stitched lines on the legs."
+        },
+        {
+          "x": 23,
+          "y": 63,
+          "label": "Box-Shaped Prop",
+          "description": "A blue box-shaped prop carried by its handle, part of the show's set of oversized everyday objects."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 35,
+          "label": "Scale-Print Jacket",
+          "description": "A green hooded jacket covered in a scale print, worn open over a printed T-shirt."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Scale-Print Shorts",
+          "description": "Long, loose shorts in the same green scales, one of the baggy sets covered in scales."
+        },
+        {
+          "x": 20,
+          "y": 70,
+          "label": "Printed Holdall",
+          "description": "A large sports holdall in a matching reptile-like print, carried at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 12,
+          "label": "Pointed Hood",
+          "description": "A hood with two small points like ears, pulled tight around the face."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Pale Blue Scales",
+          "description": "A pale blue zip jacket printed with large scales, worn for a playful, dancing walk."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Matching Trousers",
+          "description": "Loose trousers in the same pale blue scale print, gathered at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Padded Muscle Top",
+          "description": "A purple sleeveless hooded top padded into the shape of big muscles, one of the padded forms that exaggerate the body."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Shiny Red Shorts",
+          "description": "Short shorts in shiny red, worn like wrestling trunks."
+        },
+        {
+          "x": 56,
+          "y": 88,
+          "label": "Red Lace-Up Boots",
+          "description": "Red high-top lace-up boots and black knee pads finish the sporty look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Championship-Belt Print",
+          "description": "A white short-sleeved shirt printed with a silver championship belt, which reads UNC instead of UFC."
+        },
+        {
+          "x": 72,
+          "y": 30,
+          "label": "Silver Prop",
+          "description": "A large, shiny silver prop held up against the shoulder as the model walks."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Wide Pale Trousers",
+          "description": "Very wide pale blue trousers with deep pleats, ending over white trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Tall Dark Hat",
+          "description": "A tall, crumpled dark hat over a headscarf, part of a heavily layered look."
+        },
+        {
+          "x": 25,
+          "y": 35,
+          "label": "Fur Stole",
+          "description": "A big grey fur stole carried over one arm."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Layered Printed Skirts",
+          "description": "Several printed skirts and long scarves worn one over another, in orange, green and pale blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Furry Headband",
+          "description": "A shaggy pale fur band worn high on the head."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Camouflage Jacket",
+          "description": "A zip jacket in green and brown camouflage, worn with black backpack straps."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Camouflage Skirt",
+          "description": "A long camouflage skirt in the same print, worn over boots with grey ankle wraps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Dark Cap",
+          "description": "A dark cap pulled down on the head."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Black Bomber",
+          "description": "A loose black zip bomber jacket with a small mark embroidered on the chest."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Denim Skirt",
+          "description": "A long dark denim skirt over trousers, with pale stitching left visible down the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Shirt and Tie",
+          "description": "A white shirt and a narrow black tie under the collar of the coat."
+        },
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Belted Trench",
+          "description": "A long beige trench coat, belted at the waist, with a crumpled cap of the same colour."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "Wide Beige Trousers",
+          "description": "Wide beige trousers that spread over the shoes, making the coat and trousers one long shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 7,
+          "label": "Stacked Caps",
+          "description": "Caps stacked on top of one another on the head, printed with photographs from the designer's childhood."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Printed Bag",
+          "description": "A printed bag carried on the arm, one of the shopping bags the mum character brings on."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Brown Leather Trousers",
+          "description": "Baggy brown leather trousers that narrow at the ankle, on the mum caught smoking for the first time."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Cream Hooded Jacket",
+          "description": "A cream hooded jacket cropped above the waist, with the hood pulled over long pale braids."
+        },
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Music-Player Shield",
+          "description": "A shield shaped like an outsize portable music player, a new version of the shield that recurs in Yaku's work."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Marked Cream Trousers",
+          "description": "Very wide cream trousers marked with thin black lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Splashed Hooded Top",
+          "description": "A black hooded top splashed across the chest with a shiny pale blue pattern."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Textured Wide Trousers",
+          "description": "Black trousers cut very wide in a crinkled, textured fabric that drags on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 7,
+          "label": "Leather Cap",
+          "description": "A navy leather cap worn tilted on the head."
+        },
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Navy Leather Mini",
+          "description": "A short navy leather dress with a zip front, worn with fingerless gloves."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "Snakeskin Boots",
+          "description": "Knee-high boots in a grey snakeskin print, with fluffy cuffs on the arms above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Navy Leather Jacket",
+          "description": "A navy leather jacket with small stars on the chest, worn open over a white mesh vest."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Wide Leather Trousers",
+          "description": "Wide navy leather trousers that fall in deep folds to blue boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Striped Hooded Set",
+          "description": "A hooded top in a brown and beige stripe, like an animal pattern, the print also worn by the characters seated beside the runway."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Matching Trousers",
+          "description": "Wide trousers in the same stripe, making a loose tracksuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 14,
+          "label": "Felt Axe",
+          "description": "A large felt axe carried over the shoulder, one of the game-style weapons in the show."
+        },
+        {
+          "x": 54,
+          "y": 50,
+          "label": "Varrock Dress",
+          "description": "A pink dress printed in black with a line about going back to Varrock, a nod to the online game RuneScape, worn by the character Steph."
+        },
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Purple Hat and Top",
+          "description": "A purple hat and long-sleeved purple top under the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-20.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Worn Grey Jacket",
+          "description": "The older model playing Grandad in a grey jacket with a worn, scuffed surface, over a white mesh top."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Matching Grey Trousers",
+          "description": "Wide grey trousers in the same worn fabric, making a suit that looks as if it has lived through the stories."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Yaku",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Post-Colonialism & Diasporic Narratives | Techno-Politics & Digital Identities",
+    "theories": "Globalisation and Diaspora | Narrative Curation",
+    "gender": "Womenswear | Menswear",
+    "materials": "Bovine & Exotic Skins | Plant-Based Cellulose | 3D Printed Polymers",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Displaced Anatomy and Padding | Monolithic Massing",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "Yaku Stapleton showed his spring/summer 2027 collection in London on 20 September 2026, the second-to-last day of London Fashion Week, as one of the designers in the British Fashion Council's NewGen programme. He runs the label with his partner, Nas Kuzmich, and it also has the support of the Paul Smith Foundation. The collection is Chapter 8, titled Can't Rush Cooked Food, of a running series called The ImPossible Family Reunion in RPG Space, and its setting was a family barbecue. Three characters came in first and sat beside the runway, Grandad in grey, Steph in a printed dress with a felt axe over the shoulder and Karis in a patterned tracksuit, so the cast watched the show from inside it. The clothes were mostly baggy tracksuits, shorts and wide trousers, many covered in scale prints, with padded tops that exaggerated the muscles. Props were everywhere: 3D-printed foam amplifiers, game controllers, oversized tablets and an outsize music player used as a shield. The collection read as the label's most focused so far, because a family story is easier to follow than the fighter tribes and game worlds of earlier seasons. The staging had a cost, though: with the cast entering slowly, the far side of the room waited about five minutes before it saw any clothes.",
+    "strategy": "The show notes describe the collection as a tribute to storytelling and to the fantasy hidden in ordinary family memories. The barbecue is really many barbecues run together, where Grandad, a recurring character, and his two grandchildren swap half-remembered stories of meals, talk and games. Stapleton and Kuzmich said earlier seasons had looked to distant history or the far future and skipped the last hundred years, so this time they asked what their grandparents' lives were like before they became grandparents. The notes call parents and grandparents living libraries, whose stories grow stranger, almost like folklore, the further back they go. The cast list names each model as a character from those stories. The character of a mum caught smoking for the first time wears baggy brown leather trousers narrowed at the ankle and carries shopping bags, with baseball caps stacked on the head and printed with photographs from the designer's childhood (look 13). A cousin's jeans burst at the waist with fake banknotes (look 2), and a white shirt carries a championship-belt print that reads UNC instead of UFC (look 8). The references mix early-2000s fashion, video games and British-Caribbean culture, and the scale pattern on several pieces is one the designer calls Zilla-skin. The show notes credit the set to Sookyung Kim, performance direction to Dermot Daly, movement to Gabi Wolosik, hair to Richard Phillipart and make-up to Michelle Dacillo.",
+    "critique": "The story gives the clothes a reason to exist, and that is the show's strength. Every odd detail, from the stacked caps to the banknotes, belongs to a character, so the collection reads as a cast rather than a rail of separate ideas. The jokes land because most people know these figures from their own families: the uncle who teaches self-defence, the older cousin whose room was off limits, the parent seen for the first time as a person. The best pieces are the plainest. The grandfather's worn grey suit (look 20) and the navy leather jacket with wide leather trousers (look 17) keep the house's character, but they are cut like a real jacket and real trousers, so many different people could wear them. That matters for a young label, which has to sell clothes as well as tell stories. The weakness is the same theatre that makes the show charming. A slow staged entrance left part of the room without clothes to look at for minutes, and props such as the foam amplifiers and giant tablets can pull attention away from what is being worn. The gaming references also speak most clearly to people who grew up with the same games. Even so, the show turned one family's private memories into a world strangers could enter without losing their warmth, because the characters are specific enough to feel real and familiar enough to recognise.",
+    "theory": "Stuart Hall was a cultural theorist who moved from colonial Jamaica to Britain in 1951, at the age of 19, and later directed the Centre for Cultural Studies at Birmingham University. In 'Cultural Identity and Diaspora' (1990) he argued that cultural identity is not a fixed essence handed down from the past. It is a matter of becoming as well as being, and it belongs to the future as much as to the past. A diaspora is a people scattered from its homeland, and Hall suggested that its identities are best understood as a production, never finished and always in process, made through the stories and images people create rather than simply recovered from history.\n\nFamily recipes work like this. No two cousins cook a grandmother's dish in quite the same way, and it changes a little each time it is passed on, yet everyone feels it belongs to them.\n\nFor clothes, Hall's idea means that dressing is one of the ways an identity is made, not only a way of showing one that already exists.\n\nYaku's show is a production in exactly this sense. Its subject is a family whose stories have grown strange in the retelling, and the clothes rebuild those stories rather than record them. The mum caught smoking wears caps printed with photographs from the designer's childhood (look 13), and Steph's pink dress, printed with a line about going back to Varrock, a reference to the online game RuneScape, comes with a felt axe over the shoulder (look 19), so a parent's past and a child's game world share one outfit. British-Caribbean references sit beside early-2000s fashion, and the grandfather's grey suit (look 20) looks worn by the years his stories cover.\n\nHall's theory fits the method more than the stakes. He was writing about whole peoples, about Caribbean cinema and about who gets to represent black lives. Yaku's story is one family's, told with jokes, and much of what it draws on, game controllers, music players and online worlds, belongs to a generation as much as to a diaspora. That widens the show's appeal, but it means the identity being made here is as much about growing up online in the 2000s as about the Caribbean."
+  },
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku"
+  },
+  "vibes": [
+    "family barbecue",
+    "scale prints",
+    "video-game props",
+    "baggy tracksuits",
+    "grandad's stories"
+  ],
+  "sources": [
+    {
+      "author": "Elektra Kotsoni",
+      "title": "Yaku Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
+      "type": "review",
+      "note": "Written the day of the show, with comments from the designer and his partner at a preview. Subscriber page, read in full."
+    },
+    {
+      "title": "Yaku Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku/slideshow/collection",
+      "type": "archive",
+      "note": "23 looks, every photo credited Daniele Oberrauch / Gorunway.com. The file names carry no model names."
+    },
+    {
+      "title": "Ten's LFW Daily Digest: Tolu Coker, Di Petsa, Selasi And More!",
+      "publication": "10 Magazine",
+      "url": "https://10magazine.com/london-fashion-week-ss27/",
+      "type": "review",
+      "note": "Read the Yaku section. The page carries no date. Written during the September 2026 shows."
+    },
+    {
+      "author": "Irina Rusinovich",
+      "title": "YAKU SS27: Can't Rush Cooked Food",
+      "publication": "Purple Haze Mag",
+      "date": "2026-09-21",
+      "url": "https://purplehazemag.com/2026/09/21/yaku-ss27-cant-rush-cooked-food/",
+      "type": "review",
+      "note": "Written the day after the show."
+    },
+    {
+      "author": "Saxon Stacey",
+      "title": "Yaku Takes Us Back to Varrock for SS27",
+      "publication": "Noctis",
+      "url": "https://noctismag.com/fashion/yaku-takes-us-back-to-varrock-for-ss27/",
+      "type": "review",
+      "note": "Show report. The page carries no date."
+    },
+    {
+      "title": "SS27 Chapter 8: Can't Rush Cooked Food",
+      "publication": "Yaku",
+      "url": "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food",
+      "type": "press-release",
+      "note": "The house's show notes and full credits on its own site, signed by Yaku and Nas. Used only for the house's own account and its credits."
+    },
+    {
+      "title": "The British Fashion Council announces provisional schedule for London Fashion Week September 2026",
+      "publication": "British Fashion Council",
+      "date": "2026-07-20",
+      "url": "https://britishfashioncouncil.co.uk/BFCNEWS/5094/THE-BRITISH-FASHION-COUNCIL-ANNOUNCES-PROVISIONAL-SCHEDULE-FOR-LONDON-FASHION-WEEK-SEPTEMBER-2026",
+      "type": "press-release",
+      "note": "Dates of the week (17 to 21 September 2026) and the list of NewGen designers showing."
+    },
+    {
+      "author": "Osei Bonsu",
+      "title": "Osei Bonsu on Stuart Hall",
+      "publication": "frieze",
+      "date": "2019-01-16",
+      "url": "https://frieze.com/article/osei-bonsu-stuart-hall",
+      "type": "article",
+      "note": "Read in full, for Hall's life and his 1990 essay."
+    },
+    {
+      "author": "Stuart Hall",
+      "title": "Cultural Identity and Diaspora [1990]",
+      "publication": "Duke University Press",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781478021223-016/html",
+      "type": "book",
+      "note": "Chapter 13 of Selected Writings on Race and Difference. Read: the first page, shown publicly. The rest needs an institutional sign-in."
+    }
+  ]
+}

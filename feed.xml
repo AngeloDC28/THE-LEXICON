@@ -6,7 +6,7 @@
     <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="https://thelexicon.xyz/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 18:15:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:54:53 GMT</lastBuildDate>
   <item>
     <title>Alexander McQueen SS 1999 — THE LEXICON</title>
     <link>https://thelexicon.xyz/entry/mcqueen-ss99</link>
@@ -601,6 +601,13 @@
     <guid isPermaLink="true">https://thelexicon.xyz/entry/erdem-aw17</guid>
     <description>Erdem's autumn/winter 2017 show in London brought together the two sides of the designer's family, Turkish and English. Ottoman references, folk details and rich velvets mixed with English florals, lace and long high-necked dresses, ending in dark sequinned gowns.</description>
     <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/erdem-aw17/erdem-aw17-01.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Yaku SS 2027 — THE LEXICON</title>
+    <link>https://thelexicon.xyz/entry/yaku-ss27</link>
+    <guid isPermaLink="true">https://thelexicon.xyz/entry/yaku-ss27</guid>
+    <description>Yaku's spring/summer 2027 show in London, the eighth chapter of a running story, turned a family barbecue into a fantasy. Baggy tracksuits, scale prints and video-game props retold memories of parents and grandparents, a young label building its own world from family history.</description>
+    <enclosure url="https://thelexicon.xyz/public/THE-LEXICON-ASSETS/yaku-ss27/yaku-ss27-01.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>
