@@ -130,7 +130,7 @@ const THEORISTS = [
   'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Stuart Hall', 'Haraway', 'Saidiya Hartman', 'Hebdige', 'Heidegger',
   'hooks', 'Ingold', 'Irigaray', 'Jameson', 'Karaminas', 'Kawamura', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
-  'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Polhemus', 'Preciado', 'Puar', 'Rancière',
+  'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere',
   'Edward Said', 'Sedgwick', 'Sennett', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
   'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
   'Iris Marion Young', 'Žižek',
