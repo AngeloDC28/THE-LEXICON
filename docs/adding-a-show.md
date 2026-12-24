@@ -155,7 +155,7 @@ Match the rest of the archive (the audit checks the numbers):
 | `notes.provenance` | 90–300 words: date, venue, who, what was shown, how it was received at the time |
 | `notes.strategy` | 90–300 words: how it was made and staged, the ideas behind it, in the designer's terms |
 | `notes.critique` | 90–300 words: what it meant then and since, including criticism |
-| `tags` | all nine, using the values other shows use (see `js/modules/core-state.js`) |
+| `tags` | all nine. `brand`, `era`, `politics`, `gender`, `geography` and `format` must use the exact wording in `taxonomyData` (`js/modules/core-state.js`): the filters match whole values, so "New York (CFDA/NYFW)" never shows under "New York (CFDA)". Separate several values with ` \| `. A new brand is added to the `brand` list first; a value the list lacks is added there, not invented in the entry. The theme comes from `politics`, tested in a fixed order (`js/modules/categories.js`): any Body Politics value puts a show in "Changing the body" whatever else is listed, then class or institutional critique, then queer or subculture, then globalisation or race, then technology or ecology. Check which theme the show lands in |
 | `vibes` | exactly 5, lowercase, short |
 | `sources` | every source read and used, with `publication`, `date`, `url`, `type` (`archive` for museum records) |
 

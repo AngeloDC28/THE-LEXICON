@@ -8,13 +8,20 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (24 December 2026):** 45 on the site · 4 in progress · 123
-candidates · 172 in all. 94 candidates have a Vogue Runway gallery; the
-other 29 are in the reserve and need photos from somewhere else. Reaching
-150 takes all 94 plus 7 from the reserve, or swaps for any that drop out.
+**Status (24 December 2026):** 45 on the site · 4 in progress · 156
+candidates · 205 in all. 116 candidates have a Vogue Runway gallery; the
+other 40 are in the reserve and need photos from somewhere else. Reaching
+150 takes 101 of the 116, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
+
+**Controversial and landmark shows:** shows that drew protest, apologies
+or very bad reviews have their own table, and so do shows that changed how
+collections are shown or sold. Those already elsewhere in the plan are
+listed under "Already on the list". A controversial show goes in for what
+it shows about fashion, with the criticism in its notes and sourced, never
+to repeat the offence.
 
 **Photos column:** the number of looks in the show's Vogue Runway
 gallery, opened on 24 December 2026, then the first photo credit Vogue
@@ -92,7 +99,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## Candidates with a Vogue Runway gallery (94)
+## Candidates with a Vogue Runway gallery (116)
 
 ### 1990s (14)
 
@@ -208,9 +215,64 @@ by what has been reviewed since, the same way.
 | 93 | Willy Chavarria | "Huron", menswear SS26 | 74 · Umberto Fratini / Gorunway.com | [V Magazine](https://vmagazine.com/article/an-inalienable-summons-to-belong-willy-chavarria-spring-summer-2026/) |
 | 94 | Matières Fécales | "The One Percent", AW26, Palais Brongniart | 56 · Filippo Fior / Gorunway.com | [Numéro](https://numero.com/en/fashion/fashion-week-en/matieres-fecales-showcases-the-power-of-money/) |
 
+### Controversial and badly received (11)
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 95 | Christian Dior (2nd) | The collection shown days after John Galliano's dismissal, AW11 | 63 · Yannis Vlamos / GoRunway.com | [CBS News](https://www.cbsnews.com/news/dior-presents-last-collection-by-disgraced-designer-john-galliano) |
+| 96 | Kanye West | DW, his womenswear debut, panned by the critics, SS12 | 24 · Gianni Pucci / GoRunway.com | [The Week](https://theweek.com/articles/481318/kanye-wests-painful-fashion-debut) |
+| 97 | Saint Laurent by Hedi Slimane (2nd) | First collection, which split the critics, SS13 | 67 · Monica Feudi / Feudiguaineri.com | [BoF](https://www.businessoffashion.com/news/fashion-week/slimane-divides-with-anti-style-saint-laurent-show/) |
+| 98 | Dsquared2 | "#Dsquaw", AW15, named with a slur against Indigenous women | 32 · Monica Feudi / Feudiguaineri.com | [CBC](https://amp.cbc.ca/news/indigenous/dsquared2-under-fire-for-dsquaw-women-s-fashion-collection-1.2980136) |
+| 99 | Rick Owens (2nd) | "Sphinx", menswear AW15, with the models' genitals on show | 41 · Yannis Vlamos / Indigitalimages.com | [Wallpaper](https://www.wallpaper.com/fashion/fashionweeks/menswear-aw-2015/paris/rick-owens-aw-2015) |
+| 100 | Valentino (2nd) | The "wild, tribal Africa" collection on a mostly white cast, SS16 | 90 · Yannis Vlamos / Indigitalimages.com | [Dazed](https://www.dazeddigital.com/fashion/article/26895/1/valentino-show-inspired-by-wild-africa-sparks-controversy) |
+| 101 | Marc Jacobs | Faux dreadlocks on a mostly white cast, SS17 | 53 · Umberto Fratini / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/37002/1/marc-jacobs-admits-ss17-dreadlocks-were-insensitive-cultural-appropriation) |
+| 102 | Yeezy | Season 4, Roosevelt Island, SS17: hours in the heat, models fainting | 38 · Jackie Nickerson | [Dazed](https://www.dazeddigital.com/fashion/article/32723/1/kanye-west-yeezy-season-4-show-fainting-controversy) |
+| 103 | Burberry by Riccardo Tisci | The hoodie with drawstrings tied as a noose, AW19 | 101 · Alessandro Lucioni / Gorunway.com | [Dezeen](https://www.dezeen.com/2019/02/21/noose-hoodie-burberry-london-fashion-week/) |
+| 104 | Gucci (2nd) | The straitjackets, and Ayesha Tan-Jones's protest on the runway, SS20 | 110 · Filippo Fior / Gorunway.com | [W](https://www.wmagazine.com/story/model-protests-straightjackets-at-gucci-show) |
+| 105 | Comme des Garçons Homme Plus (2nd) | The cornrow wigs, menswear AW20 | 32 · Filippo Fior / Gorunway.com | [Dazed](https://www.dazeddigital.com/fashion/article/47544/1/comme-des-garcons-apologise-wigs-cultural-appropriation-paris-fashion-week) |
+
+### Landmark shows (6)
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 106 | Alexander McQueen (2nd) | "The Widows of Culloden", AW06, ending with the Kate Moss illusion | 53 · Marcio Madeira | [V&A](https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-the-widows-of-culloden/) |
+| 107 | Fendi | "Legends and Fairy Tales", couture on a glass runway over the Trevi Fountain, AW16 | 47 · Monica Feudi / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/31978/1/models-walk-on-water-at-fendi-s-trevi-fountain-show) |
+| 108 | Burberry | The first "see now, buy now" show, September 2016 (SS17) | 79 · Yannis Vlamos / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/32972/1/what-went-down-at-burberrys-september-2016-show) |
+| 109 | Moschino (2nd) | "No Strings Attached", the collection on marionettes, SS21 | 41 · Courtesy of Moschino | [V&A Dundee](https://www.vam.ac.uk/dundee/articles/puppet-on-a-string-fashion-shows-in-covid) |
+| 110 | JW Anderson (2nd) | The "show in a box" posted to editors and buyers, menswear SS21 | 35 · Courtesy of JW Anderson | [BoF](https://www.businessoffashion.com/articles/fashion-week/inside-jw-andersons-pandemic-proof-show-in-a-box) |
+| 111 | Balenciaga (2nd) | "Afterworld: The Age of Tomorrow", shown as a video game, AW21 | 50 · Courtesy of Balenciaga | [Dezeen](https://www.dezeen.com/2020/12/09/balenciaga-afterworld-the-age-of-tomorrow-video-game/amp/) |
+
+### Filling the gaps (5)
+
+| # | Brand | Show | Photos | Source |
+|---|---|---|---|---|
+| 112 | Wooyoungmi | Menswear AW23 (South Korea) | 48 · Daniele Oberrauch / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/1/wooyoungmi-fall-winter-2023-collection-mens-paris-fashion-week-runway) |
+| 113 | Cecilie Bahnsen | "Hana-Bi", the tenth-anniversary show, Copenhagen, SS26 | 33 · Daniele Schiavello / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/8/cecilie-bahnsen-10-year-anniversary-collection-runway-copenhagen-fashion-week-info) |
+| 114 | Ashi Studio | "Ink Sculpture", couture SS24 (Saudi Arabia) | 21 · no credit on the first photo | [The National](https://www.thenationalnews.com/lifestyle/luxury/2024/01/25/saudi-fashion-label-ashi-studio-presents-ink-sculpture-haute-couture-show-in-paris) |
+| 115 | Barragán | SS23 (Mexico) | 27 · Daniele Oberrauch / Gorunway.com | [Remezcla](https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/) |
+| 116 | Lagos Space Programme | "Rock & Roll Consciousness", menswear AW25 (Nigeria) | 16 · Courtesy of Lagos Space Programme | [WWD via Yahoo](https://uk.style.yahoo.com/lagos-space-programme-hits-reset-152556230.html) |
+
+### Already on the list
+
+Also controversial or badly received: Dior's "Clochard" couture SS00,
+Givenchy AW15 and Gucci AW18 (all on the site); Perry Ellis SS93 (#3),
+after which Marc Jacobs was fired; Givenchy SS97 couture (#11), McQueen's
+badly reviewed first couture collection; Chanel's protest finale SS15
+(#35); Dolce & Gabbana AW15 (#38) and the boycott that followed the
+designers' remarks on IVF; Celine SS19 (#52); Schiaparelli's faux animal
+heads (#71); the New Look (R1), the "Libération" collection (R10) and
+"Highland Rape" (R27).
+
+Also landmarks: Helmut Lang AW98, shown online and on CD-ROM, and
+Chalayan's "Afterwords" (both on the site); Versace's supermodel finale
+(#2); McQueen's "Plato's Atlantis" (#27), streamed live; Virgil Abloh's
+first Louis Vuitton show (#51); the New Look (R1), the Battle of
+Versailles (R11), Gaultier's skirts for men (R20) and Margiela's first
+show (R25); Pyer Moss SS19 and Jacquemus SS20 (in progress).
+
 ---
 
-## Reserve: needs another photo source (29)
+## Reserve: needs another photo source (40)
 
 | # | Brand | Show | Source |
 |---|---|---|---|
@@ -243,14 +305,147 @@ by what has been reviewed since, the same way.
 | R27 | Alexander McQueen (2nd) | "Highland Rape", AW95 | |
 | R28 | Yves Saint Laurent (2nd) | The farewell retrospective, couture SS02, Centre Pompidou | [Musée Yves Saint Laurent Paris](https://museeyslparis.com/en/biography/retrospective-au-centre-pompidou) |
 | R29 | Imane Ayissi | Paris couture debut, SS20 | |
+| R30 | Thierry Mugler (2nd) | The Zénith show, 1984: the first fashion show with tickets on public sale | |
+| R31 | Maison Margiela (2nd) | The playground show in the 20th arrondissement, SS90 | |
+| R32 | Comme des Garçons Homme Plus (2nd) | "Sleep", menswear AW95: striped pyjamas compared to concentration-camp uniforms, then withdrawn | [JTA](https://www.jta.org/archive/designer-pulls-pajamas-called-similar-to-death-camp-uniforms) |
+| R33 | Vivienne Tam | The "Mao" collection, with the artist Zhang Hongtu, 1995 | [FIT, Fashion History Timeline](https://fashionhistory.fitnyc.edu/1995-tam-mao-collection-dress/) |
+| R34 | Pierre Cardin | The Red Square show, Moscow, 1991 | [Russia Beyond](https://www.rbth.com/arts/333239-pierre-cardin-ussr-russia) |
+| R35 | Savage X Fenty | Vol. 1, Brooklyn Navy Yard, September 2018 | [Vice](https://vice.com/en/article/savage-x-fenty-rihanna-nyfw-fall-2018) |
+| R36 | Victoria's Secret | The 2018 show: record-low ratings, then no show the next year | [Dazed](https://www.dazeddigital.com/fashion/article/42469/1/victorias-secret-lowest-tv-ratings-ever-halsey-lgbtq-plus-size-ed-razek) |
+| R37 | Hanifa | "Pink Label Congo", 3D models on Instagram Live, May 2020 | [Dezeen](https://www.dezeen.com/2020/06/05/hanifa-pink-label-congo-fashion-collection-3d-models/amp/) |
+| R38 | Yeezy | Season 9, Paris, October 2022: the "White Lives Matter" shirts | [Variety](https://variety.com/2022/music/news/kanye-west-white-lives-matter-shirt-runway-show-1235391709) |
+| R39 | Indigenous New York Fashion Week | The first edition, September 2025 | [W](https://www.wmagazine.com/culture/indigenous-new-york-fashion-week-photos) |
+| R40 | Doublet | The SS21 runway at Rakuten Fashion Week Tokyo, October 2020 (Vogue's SS21 menswear gallery isn't this show) | [Hypebeast](https://hypebeast.com/2020/10/doublet-ss21-tokyo-fashion-week-runway-show) |
 
 Reserve shows without a link are well documented; their sources are found
 during research.
 
 ---
 
+## Coverage: themes, tags and gaps
+
+Counted on the 45 shows on the site, after the tag fixes of 24 December
+2026. "Candidates" says where a show from this plan would most likely land;
+its tags are settled when it is researched.
+
+### The six themes
+
+A show's theme comes from its `politics` tags, tested in a fixed order
+(`js/modules/categories.js`): Body Politics first, then class or
+institutional critique, then queer or subculture, then globalisation or
+race, then technology or ecology, then feminism or activism. A show whose
+tags match none of these lands in "Who is looking" by default.
+
+| Theme | On the site | Candidates most likely to land here |
+|---|---|---|
+| Changing the body | 15 | Mugler "Les Insectes" #10, Chalayan "Between" #12, Rick Owens #39 and #99, Schiaparelli SS23 #71, Robert Wun #80 |
+| Fashion vs. fashion | 16 | Margiela's 20th anniversary #25, Lacroix's last show #26, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
+| Street to runway | 4 | Perry Ellis #3, Number (N)ine #24, Gosha Rubchinskiy #45, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Borders and belonging | 2 | Xuly Bët #7, Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
+| Technology and the future | 1 | Chalayan SS07 #19, McQueen's live-streamed SS10 #27, Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
+| Who is looking | 7 | Chanel SS15 #35, Dior SS17 #43, Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
+
+Six of the seven "Who is looking" shows are there only by default: their
+`politics` tags match no theme. Only Prada SS96 is there for a reason
+(feminist theory). Coperni SS23 and Gaultier SS94 carry technology and
+globalisation tags but land in "Changing the body", because Body Politics
+is tested first.
+
+### Tags that need a judgement (not yet changed)
+
+These `politics` tags aren't on the official list. Each needs a decision
+against the show's notes before it changes, because it moves the show to
+another theme on the site.
+
+| Show | Politics now | Suggested | Theme now → after |
+|---|---|---|---|
+| browne-aw12 | The Macabre \| Subversion of Traditional Femininity | Feminist Theory & The Subverted Gaze | Who is looking (default) → Who is looking |
+| green-ss15 | Gender Transgression & Fluidity | Gender Deconstruction & Fluidity | Who is looking (default) → Street to runway |
+| gucci-aw18 | Post-Humanism \| Identity Fluidity & Hybridity \| Anti-Essentialism | Techno-Politics & Digital Identities | Who is looking (default) → Technology and the future |
+| klein-aw17 | American Identity & Nationalism \| Class Dynamics & Anti-Elitism \| Gender Fluidity & Americana | Globalisation & Cultural Hybridity \| Class Dynamics & Anti-Elitism | Fashion vs. fashion → Fashion vs. fashion (without Class Dynamics: Borders and belonging) |
+| loewe-ss23 | Post-Digital Reality \| The Absurd and Hyper-Surrealism \| Natural Artifice | Techno-Politics & Digital Identities \| Ecological Politics & Resource Extraction | Who is looking (default) → Technology and the future |
+| miyake-ss95 | Industrial Production \| East and West | Globalisation & Cultural Hybridity | Who is looking (default) → Borders and belonging (with Labour Politics: Fashion vs. fashion) |
+| serre-ss20 | Eco-Futurism & Climate Anxiety \| Upcycling as Institutional Critique | Ecological Politics & Resource Extraction \| Anti-Consumerism & Institutional Critique | Fashion vs. fashion → Fashion vs. fashion (ecology alone: Technology and the future) |
+| vuitton-ss08 | Art and Commerce | Anti-Consumerism & Institutional Critique | Who is looking (default) → Fashion vs. fashion |
+
+`materials`, `anatomy` and `theories` are mostly free text on the older
+shows. They are brought onto the lists when each show is brought up to
+standard.
+
+### Formats
+
+| Format | On the site | Candidates |
+|---|---|---|
+| Traditional Runway | 34 | most |
+| Theatrical Stage Performance | 7 | Moschino's marionettes #109 |
+| Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
+| Lookbook / Still Photography | 2 | |
+| Performance Art / Live Action | 1 | Rick Owens SS16 #39, Pyer Moss SS19 (in progress) |
+| Interactive Web Experience | 1 | Balenciaga's video game #111 |
+| Circular / Arena Format | 0 | Mugler at the Zénith R30 |
+| Site-Specific Intervention | 0 | Gosha Rubchinskiy in Kaliningrad #45, Fendi on the Trevi Fountain #107, Jacquemus's lavender field (in progress) |
+| Salon / Intimate Appointment | 0 | Galliano in São Schlumberger's house #6, the New Look R1 |
+| Immersive Environment | 0 | Balenciaga's snowstorm #69 |
+| Public / Open-Access Spectacle | 0 | Mugler at the Zénith R30, Cardin in Red Square R34 |
+| Pop-Up / Temporary Structure | 0 | Burberry's Makers House #108 |
+| Live Streamed Event | 0 | McQueen's "Plato's Atlantis" #27, Victoria's Secret R36 (televised) |
+| Editorial Exclusive Release | 0 | JW Anderson's show in a box #110 |
+| Social Media Native Campaign | 0 | Hanifa on Instagram Live R37 |
+| 3D Rendered Environment | 0 | Hanifa R37 |
+| Gallery / Museum Installation | 0 | none chosen yet |
+| Static Presentation | 0 | none chosen yet |
+| Kinetic / Mechanical Runway | 0 | none chosen yet (Louis Vuitton's SS13 escalators would fit) |
+| Augmented Reality (AR) | 0 | none found yet |
+| Virtual Showroom / Portal | 0 | none found yet |
+
+### Geography
+
+The site uses only the city values: Paris 23 plus 5 couture, London 6, New
+York 6, Milan 5. Tokyo (Rakuten Fashion Week) has none (Doublet R40) and
+Shanghai / Seoul has none (Shushu/Tong #86). The other 32 values describe a
+scene or lineage, and no show uses one yet. When a show is added or brought
+up to standard, give it its scene as a second value, for example
+`Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
+
+- The Antwerp Scene: Dries Van Noten (on the site), Ann Demeulemeester #9, Walter Van Beirendonck #42
+- Tokyo Avant-Garde: Comme des Garçons, Miyake, Yamamoto and Undercover (on the site), Yohji Yamamoto 1981 R13
+- NYC Ballroom: Hood By Air (on the site), Luar #76
+- Nordic / Scandinavian Functionalism: Cecilie Bahnsen #113
+- Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy #45, Vetements (on the site)
+- Latin American Surrealism / Craft: Pedro Lourenço #29, Barragán #115
+- Global South / Indigenous: Lagos Space Programme #116, Hanifa R37, Indigenous New York Fashion Week R39
+- Diasporic Narrative / Hybrid Identity: Xuly Bët #7, Wales Bonner #78, Pyer Moss (in progress)
+- Digital / Meta-Geographic Space: Balenciaga's video game #111, Hanifa R37
+
+### Gender
+
+Womenswear 39, Menswear 9, Unisex / Neutral 5, Conceptual / Post-Binary
+Form 0. Comme des Garçons SS97 on the site is the clearest case for the last
+one, as a judgement retag.
+
+### Era and brands
+
+- **Era:** the site has one 1980s show (Westwood AW81); 14 more are in the
+  reserve. The list has no value before 1980, so the 12 shows R1–R12 need a
+  new era value added to `taxonomyData.era` (and translated) before the
+  first of them goes in.
+- **Brands:** about 55 brands in this plan aren't on the site's brand list
+  yet (104 names). Each is added to `taxonomyData.brand` when its first show
+  goes in.
+
 ## Changed on 24 December 2026
 
+- **Second round:** 11 controversial or badly received shows, 6 landmark
+  shows, and 5 shows from South Korea, Denmark, Saudi Arabia, Mexico and
+  Nigeria, all with a Vogue Runway gallery, plus 11 more in the reserve.
+  Nothing was removed.
+- **Tags fixed on the site:** 25 shows had tags worded slightly off the
+  official lists, so the filters missed them (see Coverage).
+- **Considered, not added:** Chanel's Paris-Dallas show (Chanel already
+  has four), Balenciaga's SS23 mud show (it already has five), Louis
+  Vuitton's SS13 escalators (it already has four), and Juun.J, whose
+  best-reviewed recent season (SS25) has no Vogue gallery. Any can replace
+  a candidate that drops out.
 - **Every candidate checked:** each one now has a readable source and a
   Vogue Runway gallery that was opened, or sits in the reserve.
 - **Added:** Matières Fécales, plus 25 shows that fill the archive's
@@ -291,6 +486,9 @@ during research.
 ## Balance
 
 With every candidate in, the archive would hold 12 shows from before
-1981, 14 from the 1980s, 25 from the 1990s, 23 from the 2000s, 53 from
-the 2010s and 45 from the 2020s. Still thin: Korea (no show yet), Latin
-America (Pedro Lourenço only) and the Middle East (Elie Saab only).
+1981, 15 from the 1980s, 29 from the 1990s, 24 from the 2000s, 66 from
+the 2010s and 59 from the 2020s. The 2010s are the heaviest decade, so
+prefer older shows when choosing between candidates. Still thin: South
+Korea (Wooyoungmi only), Japan shown in Tokyo (Doublet, in the reserve),
+Latin America (Pedro Lourenço and Barragán), the Middle East (Elie Saab
+and Ashi Studio) and the Nordic countries (Cecilie Bahnsen).
