@@ -1,0 +1,26 @@
+{
+  "id": "prada-ss96",
+  "checked": "2026-12-24",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "A review of On Ugliness, edited by Umberto Eco and published in October 2007, says it followed his book on beauty of 2004 and presents an essay together with pictures and quotations",
+      "in": "theory",
+      "sources": [
+        "https://www.lrb.co.uk/the-paper/v30/n02/jenny-diski/not-a-pretty-sight"
+      ]
+    },
+    {
+      "claim": "The review reports that Eco treats ugliness as more visceral than beauty, follows how it was made more relative and human over time, and ends with kitsch as his modern example, in which high culture takes pleasure in the bad taste and imitation art of those below it",
+      "in": "theory",
+      "sources": [
+        "https://www.lrb.co.uk/the-paper/v30/n02/jenny-diski/not-a-pretty-sight"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
