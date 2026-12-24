@@ -50,7 +50,7 @@ it) to read the looks in running order and the photo credit:
 ```js
 const g = window.__PRELOADED_STATE__?.transformed?.runwayGalleries?.galleries
   ?.find((x) => /collection/i.test(x.title || ''));
-const strip = (s) => String(s || '').replace(/<[^>]+>/g, '').trim();
+const strip = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/^Photo:\s*/i, '').trim();
 JSON.stringify({
   url: location.href,
   credit: [...new Set(g.items.map((i) => strip(i.desktopCredit || i.mobileCredit)))],

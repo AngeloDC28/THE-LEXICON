@@ -118,14 +118,23 @@ if (cmd === 'match') {
   }));
   const photos = [];
   let missing = 0;
+  let unclear = 0;
   ours.forEach((h, i) => {
-    let best = { d: 999, look: 0 };
-    theirs.forEach((t, j) => { if (t) { const d = hamming(h, t); if (d < best.d) best = { d, look: j + 1 }; } });
+    let best = { d: 999, look: 0 }, second = 999;
+    theirs.forEach((t, j) => {
+      if (!t) return;
+      const d = hamming(h, t);
+      if (d < best.d) { second = best.d; best = { d, look: j + 1 }; } else if (d < second) second = d;
+    });
     const ok = best.d <= SAME_PHOTO;
-    if (!ok) missing++;
+    // a clear match: the next-closest look is nowhere near (another photo of
+    // the same look, e.g. a second angle, would be close: check it by eye)
+    const clear = second > SAME_PHOTO;
+    if (!ok) missing++; else if (!clear) unclear++;
     photos.push({ look: best.look, h });
-    console.log(`  photo ${String(i + 1).padStart(2)}  ${ok ? `look ${best.look}` : 'NOT IN THIS GALLERY'}  (distance ${best.d})`);
+    console.log(`  photo ${String(i + 1).padStart(2)}  ${ok ? `look ${String(best.look).padEnd(3)}` : 'NOT IN THIS GALLERY'}  distance ${best.d}, next closest ${second}${ok && !clear ? '  ← two looks are close: check by eye' : ''}`);
   });
+  if (unclear) console.log(`gallery: ${unclear} photo${unclear > 1 ? 's match' : ' matches'} two looks closely; open the gallery and confirm which`);
   const looks = photos.map((p) => p.look);
   const dup = looks.find((l, i) => looks.indexOf(l) !== i);
   if (missing) die(`${missing} photo${missing > 1 ? 's are' : ' is'} not in this gallery: wrong show or season, or a different photographer's picture`);
