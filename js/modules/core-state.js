@@ -86,7 +86,7 @@ export const taxonomyData = {
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Maison Margiela','Marc Jacobs','Marine Serre','Max Mara',
     'Michael Kors','Miguel Adrover','Missoni','Miu Miu','Moschino','Noir Kei Ninomiya','Off-White',
-    'Oscar de la Renta','Paco Rabanne','Prada','Proenza Schouler','Raf Simons','Ralph Lauren',
+    'Oscar de la Renta','Paco Rabanne','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
     'Richard Quinn','Rick Owens','Roberto Cavalli','Roksanda','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha','Stella McCartney','Telfar',
     'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tom Ford','Trussardi',

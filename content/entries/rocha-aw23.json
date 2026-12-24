@@ -79,7 +79,26 @@
     },
     {
       "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-04.jpg",
-      "hotspots": []
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Long Textured Black Coat",
+          "description": "A long black coat with a rough, textured surface, fastened high and falling below the knee."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Glossy Black Layer",
+          "description": "Where the coat opens below the waist, a glossy black layer shows underneath, smooth against the rough coat."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "White Shirt Collar",
+          "description": "A crisp white shirt collar at the neck, the only light note in an all-black look."
+        }
+      ]
     },
     {
       "src": "THE-LEXICON-ASSETS/rocha-aw23/rocha-aw23-05.jpg",
@@ -423,7 +442,7 @@
   "tags": {
     "brand": "Simone Rocha",
     "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
-    "politics": "Gender Deconstruction & Fluidity | Feminist Theory & The Subverted Gaze",
+    "politics": "Feminist Theory & The Subverted Gaze",
     "theories": "Radical Romanticism | Hauntology (Fisher) | Mythology and Contemporary Lore (Barthes)",
     "gender": "Womenswear | Menswear",
     "materials": "Plant-Based Cellulose | Animal Protein Fibres | Bovine & Exotic Skins | Reflective & Refractive Media",
