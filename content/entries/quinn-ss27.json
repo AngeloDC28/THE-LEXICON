@@ -1,0 +1,501 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "quinn-ss27",
+  "title": "Richard Quinn SS 2027",
+  "subtitle": "",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-24",
+  "summary_plain": "Richard Quinn's spring 2027 show in London turned the runway into a mirrored, chandelier-lit dressing room. Every look was eveningwear, heavy with crystals, feathers and embroidery, and much of the audience were clients dressed in his gowns.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Crystal Brooch at the Neck",
+          "description": "A crystal brooch joins the ivory halter straps at the neckline."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Sequinned Bodice",
+          "description": "The fitted bodice is worked in rows of ivory sequins and pleats."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Ostrich-Feather Tiers",
+          "description": "Tiers of ivory ostrich feathers make the skirt sway and float as she walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "White Flower at the Neck",
+          "description": "A large white fabric flower sits at the throat like a corsage."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Black Corset Top",
+          "description": "A fitted black top shaped with seams like a corset, catching the light."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Velvet Column Skirt",
+          "description": "A long black velvet skirt ends in a small train on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Brooch on the Neckline",
+          "description": "A crystal brooch is pinned at the centre of the black velvet neckline."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Black Velvet Bodice",
+          "description": "A close-fitting black velvet bodice with long matching gloves."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "White Satin Skirt",
+          "description": "A huge white satin skirt puffs out from the hip in deep folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Large White Flower",
+          "description": "A big white fabric flower is pinned where the lapels meet."
+        },
+        {
+          "x": 56,
+          "y": 26,
+          "label": "Velvet Lapels",
+          "description": "Wide black velvet lapels frame the deep neckline of the jumpsuit."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Diamond-Pattern Jumpsuit",
+          "description": "A long jumpsuit covered in a black and white diamond pattern, an evening look without a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Velvet Shawl Collar",
+          "description": "A black velvet collar wraps the shoulders above the beaded bodice."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "White Flower Corsage",
+          "description": "A large white flower is pinned at the chest, bright against the black."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Crystal-Strewn Tulle Skirt",
+          "description": "A full black tulle ball skirt scattered with crystals like stars."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Halter Brooch",
+          "description": "A crystal brooch holds the halter straps together at the neck."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Lattice Belt",
+          "description": "A wide band of open lattice work marks the waist."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Velvet Mermaid Skirt",
+          "description": "A black velvet skirt hugs the hips and flares out at the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Strapless Striped Bodice",
+          "description": "A strapless bodice in bands of black, silver and yellow embroidery."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Brooch at the Waist",
+          "description": "A crystal brooch is set into a black band at the waist."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Embroidered Ball Skirt",
+          "description": "A full skirt of zigzag stripes studded with small yellow flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Yellow Rose",
+          "description": "A single yellow fabric rose is pinned at the waist of the black dress."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Long-Sleeved Black Dress",
+          "description": "A plain black dress with long sleeves and a high round neck."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Black Feather Panel",
+          "description": "A long panel of black ostrich feathers runs down the front to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Halter Brooch",
+          "description": "A crystal brooch sits where the black halter straps cross."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Embroidered Peplum Jacket",
+          "description": "A pale embroidered bodice that flares into a long peplum over the hips."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Black Tulle Skirt",
+          "description": "A full black tulle skirt spreads to the floor beneath the peplum."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Brooch at the Throat",
+          "description": "A crystal brooch fastens the halter neck of the gown."
+        },
+        {
+          "x": 32,
+          "y": 48,
+          "label": "White Satin Gloves",
+          "description": "Long white satin gloves stand out against the dark velvet."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Navy Velvet Gown",
+          "description": "A long navy velvet gown falling straight from the neck to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Halter Brooch",
+          "description": "A crystal brooch is pinned at the top of the navy velvet bodice."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Navy Velvet Bodice",
+          "description": "A fitted navy velvet bodice, gathered softly across the chest."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Tiered White Tulle",
+          "description": "Tiers of white tulle ruffles widen into a full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Red Rose at the Throat",
+          "description": "A red fabric rose with green leaves sits at the halter neck."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Beaded Black Dress",
+          "description": "A full black dress covered in fine beading that catches the light."
+        },
+        {
+          "x": 45,
+          "y": 86,
+          "label": "Beaded Fringe Hem",
+          "description": "Loops of black beads hang from the hem like a fringe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Pink Rose at the Neck",
+          "description": "A bright pink fabric rose is pinned at the halter neck."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Sequinned Mini Dress",
+          "description": "A short black dress covered in sequins, cut close to the body."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Feathered Skirt",
+          "description": "A short skirt of black feathers flares out at the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Halter Brooch",
+          "description": "A crystal brooch joins the black halter straps at the neck."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Striped Floral Bodice",
+          "description": "A bodice wrapped in stripes of white and green flower embroidery."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Crystal-Strewn Tulle",
+          "description": "A full black tulle skirt scattered with white crystals and flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Buttoned Gold Bodice",
+          "description": "A gold lace bodice fastened with a line of black buttons."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Gold Lace Overskirt",
+          "description": "Gold lace falls open from the waist like the front of a coat."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Black Tulle Panel",
+          "description": "A panel of black tulle fills the opening of the gold lace skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 21,
+          "label": "Halter Brooch",
+          "description": "A crystal brooch is pinned at the neck of the pale beaded gown."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Beaded Bodice",
+          "description": "A bodice covered in raised beads, like quilted ice."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Beaded Tiered Skirt",
+          "description": "Tiers of beaded pale ruffles fall to the floor, one under the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Velvet Bolero",
+          "description": "A black velvet bolero with puffed shoulders and long sleeves."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Brooch at the Neckline",
+          "description": "A crystal brooch pins the bolero together at the neckline."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Ice-Blue Mermaid Gown",
+          "description": "An ice-blue satin gown embroidered with pale flowers, fitted to the knee and flared at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-ss27/quinn-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Embroidered Striped Bodice",
+          "description": "A black bodice embroidered with stripes of blue and white flowers."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "White Tulle Panel",
+          "description": "White tulle fills the front opening of the skirt like a petticoat."
+        },
+        {
+          "x": 25,
+          "y": 42,
+          "label": "Black Velvet Gloves",
+          "description": "Long black velvet gloves reach above the elbow, as at a formal ball."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Richard Quinn",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Class Distinctions and Signalling | Symbolic Exchange",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Reflective & Refractive Media",
+    "geography": "London (BFC)",
+    "anatomy": "Scaffolding and Internal Frameworks | Topographic Layering",
+    "format": "Traditional Runway | Immersive Environment"
+  },
+  "notes": {
+    "provenance": "Richard Quinn showed his Spring/Summer 2027 collection in September 2026 during London Fashion Week, at six in the evening. His shows have become a social occasion, because many of his clients, a lot of whom are based in London, come dressed in his evening wear. Quinn, who was 35, runs his atelier, couture salon and fabric printing business in Peckham, south London, and has built the label on wedding dresses and gowns for grand events, with loyal clients around the world. After a season about outer space, he turned inward to the private world of the people who wear his clothes. The show notes named the theme as the ritual of dressing, and the set acted it out: a room lined with mirrors, like a walk-in wardrobe that shows you from every side, and hung with chandeliers to recall the ballrooms where the gowns would be worn. Quinn said the mood was a heightened 1980s glamour. The slideshow shows 45 looks, and the closing look was worn by Helena Christensen. The show also brought back his ready-to-wear, sold on a new website and in a shop inside Liberty in London.",
+    "strategy": "The plan was to give his clients more of what they already buy, shown in the kind of setting where they would wear it. Quinn has said that a lasting label comes from being steeped in one thing, and every look was eveningwear. His signatures are couture shapes, embroidery and ostrich trims, and each season he makes them a little sleeker and easier to wear. Black and white ran through the show: a black velvet bodice above a vast white satin skirt (look 3), a navy velvet top over tiers of white tulle (look 11), and a large white flower pinned on black (looks 2, 4 and 5). Long gloves in black velvet or white satin (looks 6, 10 and 12) finished many looks, as at a formal ball. Brooches pinned where halter straps meet (looks 9, 14 and 15) and roses at the throat (looks 12 and 13) worked like jewellery built into the dress. Some looks pushed further into 1980s excess, such as a sequinned mini dress with a feathered skirt worn with glossy black boots (look 13). The closing look (look 18) set a black bodice embroidered with stripes of flowers over a skirt that opened onto white tulle.",
+    "critique": "This is a well-made but cautious collection, because it repeats what Quinn's clients already love instead of moving the label forward. The craft is outstanding, because the embroidery, beading and feather work (looks 1, 7 and 16) is done to a level close to couture, and few London labels can match it. The black-and-white looks (looks 3, 4 and 11) are the strongest, because the sharp contrast shows off the cut and keeps the decoration from becoming fussy. Where the show stumbles is variety, because so many gowns in one mood start to blur together, and the 1980s touches, such as the feathered mini dress (look 13), feel added on rather than thought through. The ritual of dressing works well as a business story, because the set shows clients the experience they are paying for, but it barely changes the clothes themselves. The most original thing about the show is its audience, because filling the room with people dressed in his gowns turns a fashion show into a party for the people who already buy, which suits a label that lives on loyal customers more than on headlines.",
+    "theory": "Georges Bataille was a French writer and thinker who worked at the edges of the Surrealist movement. In a 1933 essay, The Notion of Expenditure, he argued that judging human activity only by what it is useful for leaves out a great deal. Expenditure here simply means spending. Bataille listed kinds of spending that produce nothing and are not meant to: luxury, mourning, war, worship, grand monuments, games, shows and the arts. For him such waste was not a mistake. It was where much of a society's sense of value and glory came from. He drew on accounts of the potlatch, a ceremony among peoples of the north-west coast of America at which wealth was given away or destroyed in front of rivals, so that loss itself became a sign of power.\n\nA wedding is an everyday example. Couples often spend far more on one day than any practical need requires, and the extravagance is the point, because it shows how much the day matters.\n\nFor clothes, the idea explains why the most admired garments are often the least useful. A hand-embroidered ball gown that takes weeks to make and may be worn only a few times is valued because of what has been spent on it, not in spite of it.\n\nQuinn's show fits this closely. Every look was eveningwear, made for balls, weddings and grand events, and the mirrored, chandelier-lit room staged the private ritual of dressing for them. Crystal-strewn tulle (looks 5 and 14), ostrich feathers (looks 1 and 8) and tiers of beaded ruffles (look 16) pile up hours of handwork, so the gowns show their cost openly. And because many clients came dressed in his clothes, the audience took part in the spending as well as watching it.\n\nThe reading has limits. Bataille wrote about whole societies and about loss that could be sacred or violent, while a gown is still a purchase that earns the house a profit. The same show launched ready-to-wear on a new website, which turns spending straight back into business. And his picture of the potlatch came from earlier anthropologists, not from his own fieldwork."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
+  },
+  "vibes": [
+    "mirrored dressing room",
+    "chandeliers",
+    "crystal-strewn tulle",
+    "long evening gloves",
+    "1980s glamour"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Richard Quinn Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber page, read in full."
+    },
+    {
+      "title": "Richard Quinn Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn/slideshow/collection",
+      "type": "archive",
+      "note": "46 photos, every one credited Umberto Fratini / Gorunway.com: 45 looks and the finale. The file names carry no model names."
+    },
+    {
+      "author": "Angela Baidoo",
+      "title": "An Aspirational Kind of Excess: Review of Richard Quinn Spring 2027 Fashion Show",
+      "publication": "The Impression",
+      "date": "2026-09-17",
+      "url": "https://theimpression.com/richard-quinn-spring-2027-fashion-show-review/",
+      "type": "review",
+      "note": "Review drawing on the show notes. Read in full."
+    },
+    {
+      "author": "Matt Waggoner",
+      "title": "George Bataille's On Ethnographic Surrealism and The Limit of the Useful: Review Essay",
+      "publication": "The Journal for Cultural and Religious Theory",
+      "date": "2023-08-20",
+      "url": "https://jcrt.org/religioustheory/posts/george-batailles-on-the-limits-of-the-useful/",
+      "type": "review",
+      "note": "Review essay on Bataille's idea of nonproductive expenditure and its 1933 origin."
+    },
+    {
+      "author": "Lauro Eusébio",
+      "title": "The emergence of expenditure: on Georges Bataille's first economic essay",
+      "publication": "Nova Economia",
+      "date": "2025",
+      "url": "https://www.scielo.br/j/neco/a/s3fJrTY7Xq8x86xbs5Vm6gr/?lang=en",
+      "type": "article",
+      "note": "Peer-reviewed article on The Notion of Expenditure (1933). Read in full."
+    }
+  ]
+}
