@@ -1,0 +1,407 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mowalola-ss27",
+  "title": "Mowalola SS 2027",
+  "subtitle": "The Hunger",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Mowalola Ogunlesi returned after two years with The Hunger, shown off-schedule in a Neoclassical building near Parliament. She dropped her logos and the theatrics to focus on the clothes: glossy leather tailoring, snakeskin suits and sequin gowns for the club.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 18,
+          "label": "Red-Lined Collar",
+          "description": "A brown leather shirt with a red snakeskin lining showing under the collar."
+        },
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Red Snakeskin Cuffs",
+          "description": "Deep cuffs in red snakeskin turn back over the leather sleeves."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Glossy Leather Trousers",
+          "description": "Straight trousers in glossy brown leather, cut to match the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Dark Waxed Shirt",
+          "description": "A dark shirt in a glossy coated fabric, buttoned to the neck."
+        },
+        {
+          "x": 68,
+          "y": 45,
+          "label": "Gold Snakeskin Cuffs",
+          "description": "Wide cuffs in gold snakeskin flash at both wrists."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Matching Trousers",
+          "description": "Trousers in the same dark coated fabric, worn with brown boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Grey Shirt Jumpsuit",
+          "description": "A grey jumpsuit cut like a shirt, with a pointed collar."
+        },
+        {
+          "x": 62,
+          "y": 47,
+          "label": "Blue Snakeskin Cuffs",
+          "description": "Cuffs in blue snakeskin turn back over the grey sleeves."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Slim Legs",
+          "description": "The jumpsuit narrows through the legs to slim black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Snakeskin Tie",
+          "description": "A slim dark tie in snakeskin, set against a snakeskin shirt."
+        },
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Snakeskin Shirt",
+          "description": "A pale snakeskin shirt with a pointed collar and long cuffs."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Snakeskin Trousers",
+          "description": "Matching snakeskin trousers complete the suit, worn with black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Leather Vest Top",
+          "description": "A close-fitting black leather vest top with a high round neck."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Silver Belt Buckle",
+          "description": "A wide black belt with a square silver buckle sits low on the hips."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Black Leather Trousers",
+          "description": "Loose black leather trousers, creased and gathered at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Black Tank Top",
+          "description": "A plain close-fitting black tank top with a high round neck."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Patent Trousers",
+          "description": "Straight black patent trousers that catch the light."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Black Boots",
+          "description": "Chunky black boots worn under the glossy patent trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Dark Sunglasses",
+          "description": "Narrow wraparound sunglasses with dark lenses, worn with a plain leather top."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Leather Tank",
+          "description": "A black leather tank top, close to the body."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Burgundy Glossy Trousers",
+          "description": "Low-slung trousers in a glossy burgundy finish with panel seams."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Burgundy Leather Shirt",
+          "description": "A burgundy leather shirt, fitted and buttoned high."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Square-Buckle Belt",
+          "description": "A black belt with a square silver buckle at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Sequin Trousers",
+          "description": "Slim trousers covered all over in burgundy sequins that glint as the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Cut-Out Bodice",
+          "description": "A strapless navy bodice with open cut-outs at the chest and waist."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Navy Sequin Gown",
+          "description": "A long column gown covered in navy sequins."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Floor-Length Hem",
+          "description": "The sequinned skirt falls straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Short-Sleeve Blouson",
+          "description": "A black leather blouson with short sleeves and a high zipped collar."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Elastic Hem",
+          "description": "The blouson gathers into an elastic band above a low belt."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Brown Leather Trousers",
+          "description": "Straight trousers in creased brown leather, falling to black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Gold Leather Blouson",
+          "description": "A gold leather blouson with short sleeves, worn as a short dress."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Gathered Hem",
+          "description": "An elastic hem gathers the blouson at the top of the thighs."
+        },
+        {
+          "x": 55,
+          "y": 92,
+          "label": "Barely-There Sandals",
+          "description": "Pale sandals that almost disappear against the skin, keeping the long line of the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Black Sunglasses",
+          "description": "Narrow black sunglasses worn with a plain leather look."
+        },
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Black Leather Tank",
+          "description": "A close-fitting black leather tank top with a belt below."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Bronze Leather Trousers",
+          "description": "Loose trousers in a creased bronze leather that shines under the lights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Metallic Snakeskin Tank",
+          "description": "A tank top in a metallic snakeskin finish."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Low Belt",
+          "description": "A dark belt sits low on the hips between tank and trousers."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Metallic Snakeskin Trousers",
+          "description": "Loose trousers in the same metallic snakeskin, creased at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mowalola-ss27/mowalola-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Red Leather Tie",
+          "description": "A bright red tie against a black patent shirt."
+        },
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Black Patent Shirt",
+          "description": "A black patent shirt with a pointed collar, buttoned to the neck."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Patent Trousers",
+          "description": "Straight black patent trousers, as glossy as the shirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Mowalola",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Body Politics & Corporeal Interventions | Feminist Theory & The Subverted Gaze",
+    "theories": "Subcultural Resistance Theory | Bodily Autonomy and Transgression",
+    "gender": "Womenswear | Menswear",
+    "materials": "Bovine & Exotic Skins | Industrial Coatings",
+    "geography": "London (BFC)",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Site-Specific Intervention"
+  },
+  "notes": {
+    "provenance": "Mowalola is the label of Mowalola Ogunlesi, a designer from Lagos who works in London. Her shows usually happen off the official schedule, close to midnight, in warehouses and nightclubs on the industrial edges of the city, and have featured models with fake car-crash bruises and wounds, and Ogunlesi herself performing a live set of her own music before an all-night party. The Spring/Summer 2027 collection, The Hunger, was her first runway show in two years, and the invitations went out only a week before, in September 2026. She chose a grand Neoclassical office building in Westminster, close to the Houses of Parliament, on purpose. After years of collaborations that pulled her in different directions, she said, she now knew where she wanted to go, and after ten years she wanted to return to what first made her design. She sums up the label as sex, glamour, decay, rawness, the party and the club. Her show notes spoke of women like her, who run their own companies without dressing like executives and find power in their sensuality. The season also launched her first fragrance, which the label says smells of sweat, smoke and dark berries, and included a small Air Jordan 14 collaboration. The finale dress, made of smashed plastic plates, was a collaboration with the costume jeweller Tô Genesis. The slideshow holds 35 photos, and 14 appear here.",
+    "strategy": "The collection strips away the staging and the logos and lets the cut carry the ideas. Guests walked over blood-red floors smeared with black and pooled with resin made to look like spilled drinks, while a rave anthem played, so the decay was built into the set rather than the clothes. Womenswear is the core of the collection, with mesh and satin slip dresses, bra and skirt sets in glitter-coated canvas, sheer chiffon shirts and organza bumsters, but these looks show underwear or bare skin and are not shown here. What appears is mostly the tailoring the review singles out. Shirts and trousers in glossy brown leather and waxed cotton have cuffs in red or gold snakeskin (looks 1 and 2), a grey jumpsuit has blue snakeskin cuffs (look 3), and a full snakeskin suit comes with a matching shirt and tie (look 4). Close-fitting leather tops sit over low-slung glossy trousers with wide belts, in black, burgundy and bronze (looks 5, 6, 7 and 12). Sequins cover burgundy trousers (look 8) and a long navy gown with cut-outs at the chest and waist (look 9), while metallic snakeskin makes a tank and trousers (look 13). A gold leather blouson worn as a short dress (look 11) and a black patent shirt with a red tie (look 14) carry the character of an office worker into the night.",
+    "critique": "The decision to strip back the staging pays off, because without the theatre the cut has to do the work, and it does. The tailoring is the strongest part of what can be shown here (looks 1, 3 and 14), because shirts and trousers in glossy leather and waxed cotton keep a sharp office line while still looking made for a club. The snakeskin cuffs are a clever detail (looks 1, 2 and 3), because a small flash of skin-like texture hints at the wilder looks without repeating them. The setting works as a frame, because a stately building near Parliament makes the club crowd look more confident, not less, and the resin pools add decay without real damage. Dropping the logos was brave, because branding has been one of the label's strengths, and the clothes hold up without it. The weakness is repetition in the menswear, because several looks pair a close leather top with low glossy trousers (looks 5, 6, 7 and 12). The collection's sexual frankness is its point, so a selection that leaves out the sheer and bare looks, as this one must, can show only part of it.",
+    "theory": "Friedrich Nietzsche was a German philosopher who began as a professor of ancient Greek. In his first book, The Birth of Tragedy (1872), he named two drives in art after Greek gods. The Apollonian, after Apollo, is the drive towards order, clear form and the separate individual, and it rules the arts of shape such as sculpture and painting. The Dionysian, after Dionysus, the god of wine, is the drive towards chaos and intoxication, in which the edges of the self dissolve, and its art is music. Nietzsche argued that Greek tragedy was great because it held both at once, with ordered speech on stage and a chorus carried by music. Later he praised the Dionysian for saying yes even to the dark and difficult parts of life.\n\nA wedding shows the two drives in turn. The ceremony is all order, with set words, rows of chairs and everyone in place. By midnight the music is loud, the ties are off and the guests have become one dancing crowd.\n\nFor clothes the idea matters because dress usually sides with Apollo. It gives the body a clear outline and marks out who the wearer is. Clothes made for the club also have to survive the other drive, the heat, the sweat and the loss of self in a crowd.\n\nOgunlesi built her label on the club, which she sums up as sex, glamour, decay and the party. This season she moved that spirit into a Neoclassical building near Parliament, whose columns line every photograph, with blood-red floors pooled with fake spilled drinks and a rave anthem playing. The clothes, by her own account, were refined so the shapes could speak. Sharp shirts and trousers in glossy leather (looks 1, 3 and 14) and a snakeskin suit with a tie (look 4) keep Apollonian order. Sequins and metallic snakeskin (looks 8, 9 and 13) catch the light like a dance floor, and the finale dress of smashed plates, not shown here, turned breakage into ornament.\n\nThe reading has limits. Nietzsche wrote about ancient drama and music, not nightlife or fashion. The designer speaks of her own growth as a woman and of the power of sensuality, which this reading leaves aside."
+  },
+  "photo_credit": "Carlo Scarpato / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola"
+  },
+  "vibes": [
+    "off-schedule return",
+    "Westminster colonnade",
+    "blood-red floors",
+    "glossy leather",
+    "snakeskin cuffs"
+  ],
+  "sources": [
+    {
+      "author": "Liam Hess",
+      "title": "Mowalola Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola",
+      "type": "review",
+      "note": "Review with comments from the designer after the show. Subscriber page, read in full."
+    },
+    {
+      "title": "Mowalola Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola/slideshow/collection",
+      "type": "archive",
+      "note": "35 runway photos, every one credited Carlo Scarpato / Gorunway.com."
+    },
+    {
+      "title": "Mowalola SS27 Went Off Piste and Off Schedule",
+      "publication": "Hypebae",
+      "date": "2026-09-19",
+      "url": "https://hypebae.com/2026/9/mowalola-london-fashion-week-spring-summer-off-schedule-runway",
+      "type": "article",
+      "note": "Report quoting the show notes and press release, with the title, the fragrance and the collaborations. Read in full."
+    },
+    {
+      "author": "Timothy Stoll",
+      "title": "Nietzsche's Aesthetics",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-02-14",
+      "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/",
+      "type": "article",
+      "note": "Read: the account of The Birth of Tragedy (1872) and its distinction between the Apollonian and Dionysian art drives."
+    },
+    {
+      "author": "Dale Wilkerson",
+      "title": "Friedrich Nietzsche",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/nietzsch/",
+      "type": "article",
+      "note": "Read for its summary of the Apollo and Dionysus dualism of order and chaos, and the later Dionysian affirmation of life."
+    }
+  ]
+}

@@ -107,7 +107,7 @@ export const taxonomyData = {
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Maison Margiela','Marc Jacobs','Marine Serre','Max Mara',
-    'Michael Kors','Miguel Adrover','Missoni','Miu Miu','Molly Goddard','Moschino','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
+    'Michael Kors','Miguel Adrover','Missoni','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
     'Oscar de la Renta','Paco Rabanne','Perry Ellis','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
     'Richard Quinn','Rick Owens','Roberto Cavalli','Roksanda','Romeo Gigli','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha', 'Stefan Cooke','Stella McCartney','Telfar',

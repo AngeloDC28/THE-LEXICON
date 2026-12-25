@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (25 December 2026):** 96 on the site · 0 in progress · 157
-candidates · 253 in all. 109 candidates have a Vogue Runway gallery (27 of
+**Status (25 December 2026):** 97 on the site · 0 in progress · 156
+candidates · 253 in all. 108 candidates have a Vogue Runway gallery (26 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 54 of the 109, or swaps for any that drop out.
+150 takes 53 of the 108, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -39,7 +39,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (96)
+## On the site (97)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -139,6 +139,7 @@ by what has been reviewed since, the same way.
 | 2027 | SS | Chopova Lowena | Lucky Spirit Lost Strike, Slavic folklore in a bowling alley | chopova-ss27 |
 | 2027 | SS | Stefan Cooke | Oh Vienna!, a lookbook shot in a school gym | cooke-ss27 |
 | 2027 | SS | Labrum London | Hands of Osmosis, the end of an osmosis trilogy | labrum-ss27 |
+| 2027 | SS | Mowalola | The Hunger, an off-schedule return near Parliament | mowalola-ss27 |
 
 ## In progress (0)
 
@@ -147,7 +148,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (109)
+## Candidates with a Vogue Runway gallery (108)
 
 ### 1990s (0)
 
@@ -273,7 +274,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
 | 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
-### London Fashion Week (27)
+### London Fashion Week (26)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -291,7 +292,6 @@ Autumn/Winter 2027 shows the same way, starting with this list.
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 130 | Mowalola | SS27 | 35 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola) |
 | 131 | Bora Aksu | SS27 | 31 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu) |
 | 132 | Di Petsa | SS27 | 40 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa) |
 | 133 | Emilia Wickstead | SS27 | 42 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead) |
