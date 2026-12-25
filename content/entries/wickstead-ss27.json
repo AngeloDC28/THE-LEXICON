@@ -1,0 +1,531 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wickstead-ss27",
+  "title": "Emilia Wickstead SS 2027",
+  "subtitle": "",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Emilia Wickstead swapped her runway for a film shot in pastel rooms, made with the restaurateur Jeremy King. Her muse was the painter Lee Krasner, and the collection reworked house dresses with frayed tweed, feathers, daisy prints and necklines that change.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 45,
+          "label": "Dark Gilet",
+          "description": "A dark, boxy gilet buttons down the front over a long shirt."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Daisy-Print Pockets",
+          "description": "Patch pockets printed with field daisies, a print the designer tied to Krasner's love of nature."
+        },
+        {
+          "x": 80,
+          "y": 58,
+          "label": "Striped Artist Shirt",
+          "description": "A loose striped cotton shirt with long cuffs, cut like a painter's work shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Tweed on Black Chiffon",
+          "description": "A V-neck shell in tweed, set on black chiffon to keep it light."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Feather Hem",
+          "description": "A thick fringe of feathers runs around the bottom of the shell."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Daisy Chiffon Skirt",
+          "description": "A pleated chiffon skirt printed with brown and yellow daisies on pale blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Tweed Bucket Hat",
+          "description": "A soft bucket hat in the same tweed as the dress."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Tweed Shift Bodice",
+          "description": "The light cotton tweed is cut close and sleeveless through the body."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Flounced Hem",
+          "description": "Below the hip the tweed opens into a deep flounce that swings as the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Draped Neckline",
+          "description": "The fabric is gathered in soft folds across one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Daisy Print",
+          "description": "Hand-painted daisies in brown and ochre are scattered over pale blue."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Gathered Skirt",
+          "description": "The skirt is gathered from a fitted waist and falls to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Pink-Edged Tweed Jacket",
+          "description": "A short tweed jacket in beige and pink, edged with a pink border and buttons."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Pleated Tweed Skirt",
+          "description": "A long skirt in the same tweed, opened into deep pleats."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Black Chiffon Underlayer",
+          "description": "Black chiffon shows at the hem and inside the pleats, keeping the tweed light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Cropped Tweed Jacket",
+          "description": "A short jacket in a multicoloured tweed with frayed edges."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Striped Knit Polo",
+          "description": "A striped knit polo with a pointed collar is worn under the jacket."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Tweed Mini Skirt",
+          "description": "A short skirt in the same tweed completes the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Feathered Hat",
+          "description": "A raffia-like bucket hat trimmed with loose fronds that hide the eyes."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Bias-Cut Tweed Tunic",
+          "description": "A sleeveless tunic in tweed, cut on the bias and set on black chiffon at the neck."
+        },
+        {
+          "x": 52,
+          "y": 73,
+          "label": "Removable Feather Trim",
+          "description": "A thick band of feathers at the hem can be taken off, so the tunic can be worn two ways."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Pink Knit Polo",
+          "description": "A fitted pink knit polo with a buttoned placket."
+        },
+        {
+          "x": 41,
+          "y": 47,
+          "label": "Mint Cuffs",
+          "description": "Long mint-green cuffs extend below the pink sleeves."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Tweed Trousers",
+          "description": "Wide trousers in a pale speckled tweed fall straight to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 35,
+          "label": "Folded Bib Panel",
+          "description": "A brown panel of fabric is folded down across the bust like a wrap, leaving one shoulder bare."
+        },
+        {
+          "x": 61,
+          "y": 67,
+          "label": "Striped Fit-and-Flare",
+          "description": "Coral and pink stripes run down a skirt that flares from the waist."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Uneven Hem",
+          "description": "The hem dips lower at the back than at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Draped Neckline",
+          "description": "A wide neckline is gathered and draped across the shoulders."
+        },
+        {
+          "x": 26,
+          "y": 62,
+          "label": "Shoulder Ties",
+          "description": "Long ties hang loose from the shoulders, so the dress can be pulled in."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Hand-Painted Daisies",
+          "description": "White daisies with yellow centres are painted over an olive ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Black Turtleneck",
+          "description": "A black turtleneck is worn under the slip, like a layer for the studio."
+        },
+        {
+          "x": 67,
+          "y": 33,
+          "label": "Shoulder Bow",
+          "description": "Black bows tie the straps of the slip at the shoulder."
+        },
+        {
+          "x": 51,
+          "y": 67,
+          "label": "Daisy Slip Dress",
+          "description": "A long slip dress printed with large brown daisies on pale blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 25,
+          "label": "High Neck",
+          "description": "A plain mint dress rises to a small high neck with short sleeves."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Fitted Bodice",
+          "description": "The bodice is cut close to the waist, the start of the house's fit-and-flare shape."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Full Circle Skirt",
+          "description": "The skirt flares into a full circle that swings as the model turns."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Mint Scarf Collar",
+          "description": "A pale mint scarf is knotted at the neck above the knit."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Oversized Brown Knit",
+          "description": "A loose chocolate-brown sweater hangs over the hips."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Pleated Mint Skirt",
+          "description": "A long pleated skirt in pale mint moves under the knit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 26,
+          "label": "Ruffled Straps",
+          "description": "Thin straps edged with small ruffles hold up the dress."
+        },
+        {
+          "x": 56,
+          "y": 46,
+          "label": "Embroidered Flowers",
+          "description": "Pale flowers are embroidered all over a short yellow dress."
+        },
+        {
+          "x": 57,
+          "y": 63,
+          "label": "A-Line Skirt",
+          "description": "The skirt widens gently from the waist and stops at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 71,
+          "y": 42,
+          "label": "Collar Tie",
+          "description": "A wide collar falls at the back and ties in a long bow."
+        },
+        {
+          "x": 61,
+          "y": 55,
+          "label": "Dropped Waist",
+          "description": "The bodice runs long and fitted down to the hip."
+        },
+        {
+          "x": 58,
+          "y": 73,
+          "label": "Full Striped Skirt",
+          "description": "A full skirt in coral stripes spreads out over the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Square Neckline",
+          "description": "A square neckline edged in frayed tweed opens the apron dress."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Patch Pockets",
+          "description": "Large patch pockets sit at the hips, as on a work apron."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Frayed Tweed Hem",
+          "description": "The tweed is left loose and frayed at the hem over a printed layer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Tulle Overlay",
+          "description": "A fine layer of tulle veils the shoulders above a strapless bodice."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "Floral Bodice",
+          "description": "A delicate floral print runs over the fitted peppermint bodice."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Flared Hem",
+          "description": "The skirt flares out below the knee into a wide, stiff hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Folded Blue Panel",
+          "description": "A pale blue panel is folded down over the bust of a yellow dress."
+        },
+        {
+          "x": 49,
+          "y": 53,
+          "label": "Yellow Column Dress",
+          "description": "A long yellow column dress falls straight from the bust."
+        },
+        {
+          "x": 47,
+          "y": 74,
+          "label": "Feather Hem",
+          "description": "A deep border of pale yellow feathers trims the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wickstead-ss27/wickstead-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 29,
+          "label": "Draped High Neck",
+          "description": "The black fabric is draped up around the neck like a scarf."
+        },
+        {
+          "x": 64,
+          "y": 40,
+          "label": "Flutter Sleeve",
+          "description": "A short sheer sleeve flutters loose from the shoulder."
+        },
+        {
+          "x": 42,
+          "y": 61,
+          "label": "Flower Outlines",
+          "description": "Flower shapes in pale thread and cord are worked all over the long black gown."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Emilia Wickstead",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Plant-Based Cellulose | Cellulosic Semi-Synthetics",
+    "geography": "London (BFC) | Private / Salon Presentation | Historical Revisionist / Period Archive",
+    "anatomy": "Bias-Cut Fluidity | Tailored Rigidity | Pleat and Fold Architecture",
+    "format": "Lookbook / Still Photography | Salon / Intimate Appointment"
+  },
+  "notes": {
+    "provenance": "Emilia Wickstead did not stage a runway for Spring/Summer 2027. During her previous show she had told her daughter that she wanted a change, and for London Fashion Week in September 2026 she presented a collection film instead. It was screened at her usual show venue, the brand's shop on Sloane Street, and made with the London restaurateur Jeremy King, whose way of running a room she admires. Guests watched with snacks and martinis from his new restaurant, Simpsons on the Strand. The film opens as decorators finish painting a set of pastel rooms and seamstresses finish a mint gown, then follows the models as they walk briskly from room to room. The walls shift from lavender to pale blue, pale green and lemon, which changes how the colours of the clothes read. The photographs on this page are the house's own pictures from that set. Wickstead likes to pick one reference and hold to it, and this time she chose the painter Lee Krasner (1908 to 1984), born Lena Krassner in Brooklyn, who worked in styles from realism and cubism to Abstract Expressionism and in forms from painting to collage and mosaic. Krasner was married to Jackson Pollock, but Wickstead said she wanted to talk only about Krasner, and to celebrate women who should have been talked about more. What drew her most was Krasner's habit of reinvention. Krasner made collages from torn pieces of canvases she had rejected, turning old work into new.",
+    "strategy": "The clothes take the house signatures, fit-and-flare dresses and sculpted necklines, and loosen them. A light cotton tweed appears in a Wickstead spring collection for the first time, woven in beige, pink and yellow that recall Krasner's painting Prophecy (1956). It makes a pink-edged jacket over a pleated skirt (look 5), a flounced dress (look 3) and a short suit (look 6). To keep it cool, panels of tweed sit on black chiffon at the front of tops, as in the V-neck shell above a feathered hem (look 2), and chiffon pleats are set into tweed skirts. Edges are left frayed, a nod to Krasner's liking for things a little unravelled. Feathers appear for the first time too, as a removable trim on a bias-cut tweed tunic (look 7) and at the hem of a long yellow dress (look 18). Hand-painted daisies and leaves refer to Krasner's love of nature rather than to her paintings, as in the daisy-print dress (look 4) and the olive dress tied at the shoulder (look 10). Some dresses carry a loose panel of fabric folded down at the bust, as in the striped dress (look 9) and the yellow column (look 18), and the review describes a bib on several long dresses that can be folded down or tied up to change the neckline. The fit-and-flare gowns in pink stripes or florals (looks 15 and 17) have pockets the designer joked were for paintbrushes. Casual pieces suggest a studio: a dark gilet with daisy pockets over a striped artist shirt (look 1), an oversized knit over a pleated skirt (look 13) and a tweed apron dress with patch pockets (look 16).",
+    "critique": "The film suits this collection better than a runway would have, because the clothes are designed to be worn in more than one way, and a walk through rooms shows them in use rather than in one pose. The link to Krasner is strongest in the making. Frayed edges, tweed laid over chiffon and a bib that changes the neckline all treat a finished dress as something that can still be reworked, which is close to Krasner cutting up her own canvases. It is weakest on the surface. The daisy prints are pretty, but by the designer's own account they come from Krasner's love of nature rather than her art, so they say little about the painter. The joke about paintbrush pockets also shows the gap between the muse and the customer. These are clothes for the house's clients, not for a studio, and the review's point that customers will get plenty of wear from them is the more honest measure of the season.",
+    "theory": "Henri Lefebvre was a French philosopher whose work, over some sixty years, ran from dialectical materialism, a Marxist way of thinking about change, to architecture, cities and the experience of everyday life. In The Production of Space (1974) he tried to bring two kinds of space together. Mental space is space as philosophers and planners think about it, a world of plans and ideas. Real space is the physical and social world in which people actually live. His title names the claim that space is produced, made by people and their routines, and not simply given.\n\nA new office shows the gap. On the plan it has neat zones for meetings and quiet work. Within a month people eat lunch on the stairs and meet by the coffee machine, and the building they really use is the one their habits made.\n\nClothes have the same double life. A dress begins as a sketch and a sample on a rail, but it becomes a real garment only through being worn, on a commute, at lunch, across a long day. Dressing is one of the core activities of daily life, which is why the study of everyday aesthetics takes it as seriously as art.\n\nWickstead's film sits right in Lefebvre's gap. She said she wanted to show how clothes are lived in and enjoyed in real life, yet she built a set of pastel rooms to do it, so the film stages lived space inside a space that was designed down to the paint. The clothes lean towards use. The panel that folds down at the bust (look 9) and the removable feather trim (look 7) let the wearer finish the design, and the gilet with pockets (look 1) and the apron dress (look 16) borrow from work clothes.\n\nThe reading has limits. Lefebvre wrote about homes and cities, not fashion films, and a set can only stand in for lived space. The real test of the idea comes later, when the clothes leave the film."
+  },
+  "photo_credit": "Courtesy of Emilia Wickstead",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
+  },
+  "vibes": [
+    "Lee Krasner",
+    "collection film",
+    "pastel rooms",
+    "frayed tweed",
+    "field daisies"
+  ],
+  "sources": [
+    {
+      "author": "Lucy Maguire",
+      "title": "Emilia Wickstead Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead",
+      "type": "review",
+      "note": "Review with comments from the designer after the screening. Subscriber access."
+    },
+    {
+      "title": "Emilia Wickstead Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead/slideshow/collection",
+      "type": "archive",
+      "note": "42 lookbook photos, every one credited Courtesy of Emilia Wickstead. The collection was shown as a film, not on a runway."
+    },
+    {
+      "title": "Spring Summer 2027: Between Structure and Expression",
+      "publication": "Emilia Wickstead",
+      "date": "2026-09-22",
+      "url": "https://emiliawickstead.com/blogs/news/spring-summer-2027",
+      "type": "press-release",
+      "note": "The house's own account of the collection, with the film and the credits."
+    },
+    {
+      "author": "Sarah Pawlicki",
+      "title": "Self-Expressionism: Lee Krasner's Jewish Heritage in Art",
+      "publication": "U.S. National Park Service",
+      "date": "2025-03-19",
+      "url": "https://www.nps.gov/articles/000/lee_krasner.htm",
+      "type": "article",
+      "note": "Biography of Krasner, last updated 19 March 2025. Read for her dates, her styles and her collages."
+    },
+    {
+      "title": "Henri Lefebvre: The Production of Space",
+      "publication": "Iberian Connections, Yale University",
+      "date": "2020-04-16",
+      "url": "https://iberian-connections.yale.edu/workshop/henri-lefebvre",
+      "type": "article",
+      "note": "Workshop page that reprints Blackwell's publisher's introduction to the 1991 English translation."
+    },
+    {
+      "author": "Yuriko Saito",
+      "title": "Aesthetics of the Everyday",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-11-29",
+      "url": "https://plato.stanford.edu/entries/aesthetics-of-everyday/",
+      "type": "article",
+      "note": "First published 30 September 2015, revised 29 November 2025. Read for dressing as a core everyday activity."
+    }
+  ]
+}
