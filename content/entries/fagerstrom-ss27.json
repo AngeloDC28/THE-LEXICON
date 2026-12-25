@@ -1,0 +1,405 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fagerstrom-ss27",
+  "title": "Petra Fagerström SS 2027",
+  "subtitle": "Swedish Summer",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Petra Fagerström's Spring/Summer 2027 collection, Swedish Summer, was the label's first runway show on the official London schedule. It took the neat 1950s housewife look and made it strange, with floral black leather, furry hooded parkas, sharp pleats and prints that trick the eye.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 17,
+          "label": "Standing Collar",
+          "description": "A stiff black collar stands away from the neck above the zip."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Fitted Leather Jacket",
+          "description": "The short-sleeved black jacket follows the waist and flares a little over the hips."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Floral Black Trousers",
+          "description": "Small white and yellow flowers are scattered down the black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 11,
+          "label": "Furry Hood",
+          "description": "A thick white hood frames the whole face."
+        },
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Cropped Green Parka",
+          "description": "The green parka is cut short and gathered into full, rounded sleeves."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Landscape Print",
+          "description": "Blurred greens and yellows cover the dress like a painted landscape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Standing Collar",
+          "description": "A tall collar in the floral fabric opens around the neck."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Zipped Floral Jacket",
+          "description": "A long zip closes the fitted jacket, which flares over the hips."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "Pointed Hem",
+          "description": "The pleated skirt ends in uneven points around the calves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 22,
+          "label": "Strong Shoulder",
+          "description": "The shoulder is wide and squared above a narrow sleeve."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Dark Front Panel",
+          "description": "A dark blue-green shape runs from the collar down the front, like a scarf made part of the dress."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Printed Pencil Skirt",
+          "description": "A faded pattern in cream and green covers the narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 75,
+          "y": 52,
+          "label": "Open Trench Coat",
+          "description": "A camel trench coat falls open and swings out to the sides."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Floral Bodice",
+          "description": "Pink and white flowers cover the fitted black bodice."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Pleated Floral Skirt",
+          "description": "Narrow pleats open from the hip and end in an uneven hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Shirt Collar",
+          "description": "A small shirt collar sits open at the neck."
+        },
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Fading Print",
+          "description": "A soft brown pattern fades into black as it reaches the waist."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Pleated Black Skirt",
+          "description": "Sharp narrow pleats spread out from a thin belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Standing Collar",
+          "description": "A high black collar stands up around the neck."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Black Leather Top",
+          "description": "The black top is cut like a short jacket with flaps at the hip."
+        },
+        {
+          "x": 74,
+          "y": 36,
+          "label": "White Coat Behind",
+          "description": "A white coat hangs from the back of the shoulders as if it had been attached there."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 19,
+          "label": "Funnel Neck",
+          "description": "A wide funnel neck folds around the throat."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Small Waist",
+          "description": "Seams pull the black coat in tightly at the waist."
+        },
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Flared Pleats",
+          "description": "Pleats open out below the waist and make the coat swing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 32,
+          "label": "Olive Bomber",
+          "description": "A padded olive bomber hangs open with full sleeves."
+        },
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Pleated Printed Top",
+          "description": "A pale top is pressed into fine pleats with a faded lilac print."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Lace Hem",
+          "description": "White lace edges the bottom of the pleated black skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 10,
+          "label": "Frayed White Hat",
+          "description": "A wide white hat with rough edges tilts over the eyes."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Tall Collar",
+          "description": "A stiff collar rises to hide the neck and chin."
+        },
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Hip Flaps",
+          "description": "Pointed flaps stand out at the hips of the short black dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Leather Shirt Collar",
+          "description": "A neat shirt collar finishes the black leather top."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Cape Sleeve",
+          "description": "The sleeve is open like a short cape, so the arm comes out from under it."
+        },
+        {
+          "x": 52,
+          "y": 57,
+          "label": "Checked Pencil Skirt",
+          "description": "A broken check pattern covers the narrow knee-length skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Black Neck Tie",
+          "description": "A thin black ribbon edges the wide neckline and hangs down the front."
+        },
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Oversized White Sleeve",
+          "description": "The sleeve is far longer than the arm and hides the hand."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Lace on Black",
+          "description": "White lace shapes are laid over the black skirt and trail below the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Rough White Hat",
+          "description": "A white hat with torn edges sits low on one side."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Ribbed Bodice",
+          "description": "Fine vertical lines run through the high-necked bodice."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Meadow Print",
+          "description": "Greens, creams and small flowers cover the skirt like a photograph of a meadow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fagerstrom-ss27/fagerstrom-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 50,
+          "label": "Silver Surface",
+          "description": "The silver fabric is crumpled and catches the light in many directions."
+        },
+        {
+          "x": 68,
+          "y": 60,
+          "label": "Uneven Full Skirt",
+          "description": "The skirt flares out widely and drops to different lengths."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Torn Black Jeans",
+          "description": "Worn black jeans with ripped knees show below the dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Petra Fagerström",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Feminist Theory & The Subverted Gaze | Techno-Politics & Digital Identities",
+    "theories": "Cyborg Manifestos (Haraway) | Gender Deconstruction",
+    "gender": "Womenswear",
+    "materials": "Bovine & Exotic Skins",
+    "geography": "London (BFC) | Historical Revisionist / Period Archive",
+    "anatomy": "Pleat and Fold Architecture | Tailored Rigidity",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Petra Fagerström is a Swedish designer who took an MA at Central Saint Martins in London. This show opened the second day of London Fashion Week on 18 September 2026, in the NEWGEN space at 180 Strand. The label had held a presentation the season before, built around winter and the designer's past as an ice dancer. The new title, Swedish Summer, is half a joke. The team was making black leather and hooded parkas during London heatwaves, and decided that so many clothes could only suit a summer in Sweden. While studying, Fagerström asked an AI tool to combine 1950s ladylike dress with practical streetwear. The mistakes it made became ideas for tailoring and embroidery done by hand.",
+    "strategy": "Fagerström begins with shapes from the 1940s and 1950s: small waists, full pleated skirts and a new version of Dior's Bar jacket, the fitted jacket that flares over the hips. Then the shapes are put into materials and pairings that do not belong to them. Black leather covered in small flowers is cut into trousers (look 1), a zipped jacket and skirt (look 3) and a dress worn under a trench coat (look 5). Sharp pleats are pressed into dark, leather-like skirts (looks 6 and 9). A green parka with a furry hood sits over a dress printed with a landscape (look 2), and an olive bomber tops a pleated skirt edged with lace (look 9). The AI theme shows in clothes that seem badly joined or not quite real. In look 7 a white coat hangs behind a black leather top as if it had been pasted on. Lenticular prints, which change as the viewer moves, also featured in the show, and some flashed an image of underwear. Those looks are not included here. The printed dresses in looks 4 and 13 show the quieter side of the same interest in surface.",
+    "critique": "This is a convincing first runway show, because its idea is built into the clothes and does not depend on the story around them. Look 7 is the clearest case. A coat that appears stuck to the back of a jacket is funny and slightly wrong, and it makes a digital error into something a pattern cutter had to solve. The floral leather also works well. Flowers are the expected sign of sweetness, and putting them on a tough black surface (looks 1 and 3) keeps the sweetness from settling. The parkas give the title its humour and stop the collection from turning into a costume drama. It is less sharp when only one half of the contrast is present. The leather cape top and neat pencil skirt in look 11 are well made, but they come close to the polished retro image the show wants to disturb. The prints are also hard to judge here, since an effect that depends on movement is mostly lost in a photograph.",
+    "theory": "Donna Haraway is an American thinker who writes about science and feminism. Joan Riviere was a British psychoanalyst who wrote about how women present themselves.\n\nIn A Cyborg Manifesto (1985), Haraway uses the cyborg, a creature that is both animal and machine, as a picture of how we live now. Her aim is to challenge the belief that there is a pure, natural body underneath everything, which could tell us how women ought to be. In Womanliness as a Masquerade (1929), Riviere described women whose femininity worked like a mask, put on to hide their rivalry with men.\n\nThink of a photo filter that smooths skin and enlarges the eyes. After a while the edited face starts to look normal and the real one looks like a mistake. When the filter slips for a second, you suddenly see that it was there.\n\nClothes can work like that filter. A tight waist and a wide skirt can look like natural femininity, but they are a shape made by cutting and sewing.\n\nFagerström takes the shape now popular in tradwife posts, which present the 1950s housewife as a natural ideal, and lets the filter slip. The pasted-on coat (look 7) looks like an error in a generated image. That is close to Haraway, because the machine's mistake shows the ideal was constructed all along. Riviere helps with the leather. In looks 3 and 8 a nipped waist and full pleats are made from something closer to armour, so the ladylike outline becomes a mask that protects the person behind it.\n\nBoth ideas need care. Haraway was making a political argument about technology and power, and a coat that looks like a glitch is a much smaller gesture. Riviere was writing about particular patients, not every woman who likes a full skirt. Fagerström also openly enjoys pretty clothes, so the show is not a simple attack on them. It asks whether they can be worn without the rules that used to come with them."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom"
+  },
+  "vibes": [
+    "Swedish Summer",
+    "floral black leather",
+    "pasted-on coat",
+    "furry hooded parka",
+    "tradwife glitch"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Petra Fagerström Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom",
+      "type": "review",
+      "note": "Review quoting the press notes. Subscriber access."
+    },
+    {
+      "title": "Petra Fagerström Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom/slideshow/collection",
+      "type": "archive",
+      "note": "22 runway photos, credited Umberto Fratini / Gorunway.com."
+    },
+    {
+      "author": "Isobel Van Dyke",
+      "title": "Petra Fagerström takes on trad wives and AI for SS27",
+      "publication": "Dazed",
+      "date": "2026-09-19",
+      "url": "https://www.dazeddigital.com/fashion/article/70995/1/petra-fagerstrom-ss27-london-fashion-week-lfw-ai-trad-wives",
+      "type": "article",
+      "note": "Show report. Gives the venue and dates the show to the day before publication."
+    },
+    {
+      "title": "Feminist Perspectives on the Body",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2024-04-11",
+      "url": "https://plato.stanford.edu/entries/feminist-body/",
+      "type": "article",
+      "note": "Substantive revision of the 2010 entry. Read for Donna Haraway's Cyborg Manifesto (1985)."
+    },
+    {
+      "title": "Joan Riviere",
+      "publication": "British Psychoanalytical Society",
+      "url": "https://psychoanalysis.org.uk/joan-riviere",
+      "type": "article",
+      "note": "Biographical page. Read for Womanliness as a Masquerade (1929)."
+    }
+  ]
+}
