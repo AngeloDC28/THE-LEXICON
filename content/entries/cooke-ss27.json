@@ -1,0 +1,440 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "cooke-ss27",
+  "title": "Stefan Cooke SS 2027",
+  "subtitle": "Oh Vienna!",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Stefan Cooke and Jake Burt showed their spring 2027 collection, Oh Vienna!, as a lookbook shot in a London primary school gym. Track jackets, split skirts and patched denim mix sportswear with memories of Cooke's Viennese family, down to a toy train-track necklace.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Train-Track Pendant",
+          "description": "A pendant of crossing bars on a black cord, like the painted toy train-track necklace that hints at the label's argyle."
+        },
+        {
+          "x": 30,
+          "y": 32,
+          "label": "Chevron Track Jacket",
+          "description": "A green track jacket with a broad white chevron across the chest and sleeves."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Long Split Skirt",
+          "description": "A long shiny black skirt split up the front, with a yellow stripe down one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 35,
+          "label": "Teal Blouson Jacket",
+          "description": "A loose teal jacket with a hood, gathered at the waist like a sports blouson."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Checked Shirt Collar",
+          "description": "A pale checked shirt with its collar spread over the jacket."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "label": "Low Shoes, White Socks",
+          "description": "Dark low shoes worn with short white socks, a pairing the label also built into its opera shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 35,
+          "label": "Blue Blouson Bomber",
+          "description": "A bright blue bomber with a ribbed collar, loose and blousy like a 1980s shell suit."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Blocked Leggings",
+          "description": "Shiny black leggings with white blocks at the hips and knees."
+        },
+        {
+          "x": 68,
+          "y": 45,
+          "label": "White Shoulder Bag",
+          "description": "A soft white shoulder bag hung with a beaded strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 25,
+          "label": "Yellow Shoulder Panels",
+          "description": "A taupe sweater with pale yellow panels on the shoulders and striped cuffs, like a sports jersey."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Thin Red Belt",
+          "description": "A thin red belt cinches the jeans at the waist."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Patchwork Denim",
+          "description": "Jeans pieced from pale denim panels with curling stitched lines, turned up at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 30,
+          "label": "Grey Chevron Track Jacket",
+          "description": "A grey track jacket with black chevrons across the chest and sleeves."
+        },
+        {
+          "x": 40,
+          "y": 60,
+          "label": "Red Split Skirt",
+          "description": "A long red skirt in a shiny fabric, split up the front."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Lattice Bag Charm",
+          "description": "A white lattice charm of crossing bars hangs from a small black bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Contrast Shoulder Panels",
+          "description": "A grey sweatshirt with pale panels across the shoulders and a white roll neck."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Printed Panel Leggings",
+          "description": "Black leggings with pale panels printed with flowers at the hips."
+        },
+        {
+          "x": 30,
+          "y": 70,
+          "label": "Red and White Tote",
+          "description": "A large red and white tote hung on a gold chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Light Denim Jacket",
+          "description": "A light blue denim jacket, zipped halfway, with faded patches."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Short White Shorts",
+          "description": "Short white shorts worn high on the leg, in the style of gym kit."
+        },
+        {
+          "x": 72,
+          "y": 48,
+          "label": "Striped Bag Strips",
+          "description": "Strips of pink, red and blue hang from a navy shoulder bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Striped Shoulder Panels",
+          "description": "A black sweater with red and pink stripes running over the shoulders."
+        },
+        {
+          "x": 38,
+          "y": 47,
+          "label": "Striped Rib Cuffs",
+          "description": "Ribbed cuffs with thin white stripes, like the trim of a sports jersey."
+        },
+        {
+          "x": 40,
+          "y": 65,
+          "label": "Stitched Patchwork Jeans",
+          "description": "Pale patchwork jeans with curling stitched panels on the thighs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Yellow Tape Strip",
+          "description": "A strip of yellow tape runs across the chest of the black vest."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Shiny Black Vest",
+          "description": "A shiny black vest top with a zip down the front."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "White Socks, Black Shoes",
+          "description": "Black shoes over white socks, close to the spat-like opera shoes in the collection."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Checked Shirt Jacket",
+          "description": "A grey and white checked shirt jacket with a striped band at the hem."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Long Green Wrap Skirt",
+          "description": "A long green wrap skirt split up the front."
+        },
+        {
+          "x": 68,
+          "y": 63,
+          "label": "Lattice Bag Charm",
+          "description": "A black lattice charm of crossing bars hangs from a tan bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Panelled Jersey Top",
+          "description": "A taupe top with white shoulder panels, edged in green at the sleeves and hem."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Green Banded Hem",
+          "description": "A green band gathers the hem of the top at the hip."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Blocked Leggings",
+          "description": "Shiny black leggings with white blocks at the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 19,
+          "label": "Red Shoulder Patches",
+          "description": "Red patches sit on both shoulders of a navy top, like the shoulder panels of a sports shirt."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Navy Panelled Top",
+          "description": "A navy top with pale sleeves and an orange band at the hem."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Blocked Leggings",
+          "description": "Shiny black leggings with white blocks at the hips, as in looks 3 and 11."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Floral Tank Top",
+          "description": "A tank top printed with blue and green flowers."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Straight Black Trousers",
+          "description": "Straight black trousers with a belt, turned up at the hem."
+        },
+        {
+          "x": 38,
+          "y": 70,
+          "label": "Beaded Strap Bag",
+          "description": "A white bag with a beaded strap, carried by the handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Cream Satin Top",
+          "description": "A cream satin top with short printed sleeves."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Black Front Panel",
+          "description": "A black panel runs down the front of the cream top."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Loose Black Trousers",
+          "description": "Loose black trousers fall in a straight line onto burgundy boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss27/cooke-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Ribbed White Vest",
+          "description": "A plain white ribbed vest, close-fitting and long."
+        },
+        {
+          "x": 58,
+          "y": 52,
+          "label": "Floral Pocket Linings",
+          "description": "Floral pocket linings show at the front of the black trousers."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Shiny Black Trousers",
+          "description": "Slim shiny black trousers falling to black shoes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Stefan Cooke",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "Biopolitics and Bio-Power (Foucault) | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Womenswear | Menswear",
+    "materials": "Petroleum-Based Polymers | Domestic Found Objects",
+    "geography": "London (BFC)",
+    "anatomy": "Modular Componentry | Deconstructed Assembly",
+    "format": "Lookbook / Still Photography"
+  },
+  "notes": {
+    "provenance": "Stefan Cooke and Jake Burt presented their Spring/Summer 2027 collection, Oh Vienna!, in September 2026 during the London season, as a lookbook rather than a show. The photographs were taken in a primary school gym in London. The label has not staged a physical show since before the pandemic, and it was during lockdown that buyers found it and ordered through Instagram from as far away as Japan, South Korea and the United States. The title points to Cooke's mother, who is Viennese. He said he last stayed in Vienna at about 15, spending two months with an aunt, and remembers playing with train sets there, and that his family were always making things from a box of craft supplies. Those memories became a painted wooden piece of toy train-track worn on a cord as a necklace, and black patent opera shoes with a fake white sock in elastic built into the upper, like a spat. The label's cross-hatched argyle, first a hit as a sweater with the argyle cut out of it in autumn 2020, returns as suede cut-outs on shoulder bags and on the toes of shoes. Half the collection is now designed for women. Cooke said he was seriously thinking about opening a shop in east London. The slideshow shows 27 looks, all credited to the label, and 15 appear here.",
+    "strategy": "The collection moves the label's look forward instead of changing it, and most of its ideas come from sport and school. Track jackets with bold chevrons and loose blouson bombers, close to 1980s shell suits (looks 1, 3 and 5), sit over long shiny skirts split up the front (looks 1 and 5) and a long green wrap skirt (look 10). The review describes a vinyl skirt that fastens with Velcro and might echo the shape of a folk dirndl, the clearest trace of Austrian dress. The label's flippy skirt has also become a zip-through dress. Denim is cut into patchwork with pale panels and curling stitched lines (looks 4, 8 and 9), and leggings are blocked in black and white (looks 3, 6 and 11). Knitwear carries contrast panels on the shoulders, like the stripes of a sports jersey (looks 4, 6 and 8). The Vienna memories appear as objects: the train-track necklace (look 1), and lattice charms of crossing bars hanging from bags (looks 5 and 10). Sports headbands are worn by most models, and the painted court lines of the gym floor run through every picture, so the setting becomes part of the clothes. Basics such as a floral tank top and a ribbed white vest (looks 13 and 15) fill out the wardrobe.",
+    "critique": "This is a confident season, because the label refines its own codes instead of chasing a theme, which is what keeps its followers loyal. The Vienna story is thin on the clothes, because apart from the necklace, the opera shoes and perhaps one skirt, nothing reads as Austrian, so the title promises more than the looks deliver. The strongest pieces are the track jackets over long split skirts (looks 1 and 5), because they cross sportswear with something formal and slightly severe, and the result looks new without losing the label's boyish freshness. The patched denim (looks 4, 8 and 9) is skilful but quieter than the rest, because the pale panels and stitching are hard to read from a distance. The gym setting is smart, because the court lines and headbands give a lookbook the energy of a show at very little cost. Designing half the collection for women works, because the jackets, knits and skirts carry over without needing new shapes, which suggests the label is ready for the shop it is planning.",
+    "theory": "Michel Foucault was a French philosopher who studied how power works through institutions such as prisons and schools. In Discipline and Punish (1975) he described disciplinary power. This is power that does not mainly punish but trains people, by setting strict rules for how bodies behave, sorting them into ranks and keeping them under watch until the rules feel normal. School uniforms are one of its tools. A recent study of Scottish school dress codes found that they still make pupils look alike while dividing and ranking them. The fashion scholar Jennifer Craik took the idea further in Uniforms Exposed (2005). She showed that uniforms, from armies and schools to fetish clubs, both control bodies and give people a way to play with or break the rules, so one garment can carry obedience and rebellion at once.\n\nA school sports day is an everyday example. Everyone wears the same kit and lines up along painted lines, yet pupils still roll their socks down, tie their headbands their own way, or wear the team shirt to a party later.\n\nFor clothes the idea matters because so much fashion borrows from uniforms, from blazers to track jackets. Craik's point is that the borrowing has force because uniforms already carry rules, so bending them says something.\n\nCooke and Burt photographed this collection in a primary school gym, among court lines that tell bodies where to stand. Track jackets with chevrons and bombers (looks 1, 3 and 5) and sports headbands bring in the kit of school sport. Then the rules slip. The same jackets go over long split skirts (looks 1 and 5), leggings are cut into blocks of black and white (looks 3, 6 and 11), and a toy train-track becomes a necklace (look 1). The argyle returns every season like a school crest, which is how the label marks out its club of followers, a uniform people choose for themselves.\n\nThe reading has limits. Foucault was writing about prisons and schools that force rules on people, while nobody has to buy these clothes. The designers speak of childhood in Vienna, toy trains and craft, not of discipline, and the gym may simply have been a good place to shoot."
+  },
+  "photo_credit": "Courtesy of Stefan Cooke",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
+  },
+  "vibes": [
+    "school gym",
+    "track jackets",
+    "toy train-track",
+    "argyle code",
+    "split skirts"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Stefan Cooke Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke",
+      "type": "review",
+      "note": "Review with comments from the designer, written at the lookbook shoot. Subscriber page, read in full."
+    },
+    {
+      "title": "Stefan Cooke Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke/slideshow/collection",
+      "type": "archive",
+      "note": "27 lookbook photos, every one credited Courtesy of Stefan Cooke."
+    },
+    {
+      "author": "Stefan Cooke and Jake Burt",
+      "title": "SS27 'Oh Vienna!' collection",
+      "publication": "Stefan Cooke",
+      "date": "2026",
+      "url": "https://www.stefancooke.co.uk/pages/ss27-collection",
+      "type": "press-release",
+      "note": "The label's own collection page. It gives the title and the lookbook images, with no text."
+    },
+    {
+      "author": "Jasper Friedrich and Rachel Shanks",
+      "title": "'The prison of the body': school uniforms between discipline and governmentality",
+      "publication": "Discourse: Studies in the Cultural Politics of Education",
+      "date": "2021",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/01596306.2021.1931813",
+      "type": "article",
+      "note": "Open-access, peer-reviewed article. Read the abstract and its account of Foucault's disciplinary power and school uniforms."
+    },
+    {
+      "author": "Jennifer Craik",
+      "title": "Uniforms Exposed: From Conformity to Transgression",
+      "publication": "Berg (Dress, Body, Culture)",
+      "date": "2005",
+      "url": "https://www.bloomsbury.com/uk/uniforms-exposed-9781859738047/",
+      "type": "book",
+      "note": "Publisher's page, read for its description and contents, which include chapters on body techniques and on school uniforms and docile bodies."
+    },
+    {
+      "title": "Michel Foucault",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2026-04-21",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "type": "article",
+      "note": "First published 2 April 2003, revised 21 April 2026. Read: the passages on Discipline and Punish (1975) and docile bodies."
+    }
+  ]
+}
