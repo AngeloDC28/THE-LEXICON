@@ -97,7 +97,7 @@ export function updateHash(id, replace = false) {
 export const taxonomyData = {
   brand: [
     'Acne Studios','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
-    'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bottega Veneta',
+    'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel',
     'Chloé', 'Chopova Lowena','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Diesel','Dolce & Gabbana','Donna Karan',
