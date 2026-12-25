@@ -458,6 +458,20 @@
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/"
       ]
+    },
+    {
+      "claim": "Foucault's History of Madness (1961) argues that the nineteenth-century medical treatment of madness that followed the reforms of Pinel and the Tukes was no clear liberation, and that its claimed scientific neutrality covered the control of challenges to conventional bourgeois morality",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/foucault/"
+      ]
+    },
+    {
+      "claim": "Lacan's mirror stage paper, delivered in 1949, holds that children between six and eighteen months learn to recognise their own image in a mirror and, though physically helpless, identify with its image of bodily wholeness, which becomes the core of the ego and its partly fictional sense of self",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/lacan/"
+      ]
     }
   ],
   "conflicts": [
