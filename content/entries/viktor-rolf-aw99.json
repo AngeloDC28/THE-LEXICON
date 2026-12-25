@@ -34,8 +34,8 @@
       "src": "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-03.jpg",
       "hotspots": [
         {
-          "x": 50,
-          "y": 50,
+          "x": 40,
+          "y": 46,
           "label": "Crystal Paisley Dress",
           "description": "A long-sleeved jute dress embroidered with large paisleys outlined in crystals and coloured stones, its hem cut in uneven points. A designer's hands are visible at her shoulders."
         }
@@ -45,8 +45,8 @@
       "src": "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-04.jpg",
       "hotspots": [
         {
-          "x": 50,
-          "y": 50,
+          "x": 38,
+          "y": 55,
           "label": "Printed Taffeta Dress",
           "description": "A dress in silk taffeta printed with soft pink, yellow and blue flowers, with full puffed sleeves and tied bows, worn under an open jute coat edged in crystals."
         }
@@ -73,8 +73,8 @@
       "src": "THE-LEXICON-ASSETS/viktor-rolf-aw99/viktor-rolf-aw99-06.jpg",
       "hotspots": [
         {
-          "x": 50,
-          "y": 50,
+          "x": 52,
+          "y": 62,
           "label": "Crystal-Covered Coat",
           "description": "A vast jute coat thick with crystals, its shoulders raised into a stiff frame around the face so that only her head remains visible."
         }
@@ -85,7 +85,7 @@
       "hotspots": [
         {
           "x": 50,
-          "y": 50,
+          "y": 60,
           "label": "Final Jute Cocoon",
           "description": "The ninth and last preparation: an enormous plain jute coat that swallows every layer beneath it, decorated only with a single large jute rose at the shoulder."
         }

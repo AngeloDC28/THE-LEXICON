@@ -100,6 +100,7 @@ const PRESS_TERMS = [
   'Vogue Runway', 'WWD', "Women's Wear Daily", 'Business of Fashion', 'BoF', 'Dazed', 'AnOther', 'i-D',
   'Hypebeast', 'Highsnobiety', 'Grazia', "Harper's Bazaar", 'Elle', 'GQ', 'Esquire', 'Vanity Fair',
   'FashionNetwork', 'FashionUnited', 'Fashionista', 'Refinery29', 'The Cut', 'SHOWstudio', 'Dezeen',
+  'Associated Press', 'Reuters', 'Agence France-Presse', 'AFP',
   'Wallpaper', 'The New York Times', 'New York Times', 'The Guardian', 'The Telegraph', 'The Independent',
   'Lyst', 'Cathy Horyn', 'Suzy Menkes', 'Sarah Mower', 'Tim Blanks', 'Nicole Phelps',
   'Robin Givhan', 'Vanessa Friedman', 'Guy Trebay', 'Amy Spindler', 'Hilary Alexander', 'Alexander Fury',
@@ -244,10 +245,11 @@ function auditShow(e) {
   // ── Voice: the show text is the site's own analysis. It never names the
   // press, critics or retailers it drew on (they stay in `sources`).
   // Museums and archives (type "archive"/"catalogue"/"book") may be named.
+  // "Associated Press (via KSAT)" counts as both names.
   const pressNames = new Set(PRESS_TERMS);
   for (const src of e.sources || []) {
     if (!['archive', 'catalogue', 'book', 'press-release'].includes(src.type) && src.publication && !PARTICIPANTS.has(src.publication)) {
-      for (const part of String(src.publication).split(/\s+via\s+|\s*[/,]\s*/)) if (part.trim().length > 2) pressNames.add(part.trim());
+      for (const part of String(src.publication).replace(/\s*\(via\s+([^)]*)\)/, ' via $1').split(/\s+via\s+|\s*[/,]\s*/)) if (part.trim().length > 2) pressNames.add(part.trim());
     }
   }
   const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

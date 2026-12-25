@@ -18,8 +18,8 @@
           "description": "A loose, short-sleeved tunic dress in a lustrous silk banded in broad horizontal stripes of plum, gold, black and magenta, worn with round sunglasses and chunky white wedge sandals."
         },
         {
-          "x": 50,
-          "y": 65,
+          "x": 49,
+          "y": 68,
           "label": "Blue Hem Band",
           "description": "The stripes end in a band of electric blue at the hem, the strongest colour in the look, one of the collection's stripes blocked in strong colours."
         }
@@ -46,8 +46,8 @@
           "description": "A long-sleeved, high-necked blouse in a fluid silk printed with gold medallions on dark brown."
         },
         {
-          "x": 50,
-          "y": 65,
+          "x": 52,
+          "y": 61,
           "label": "Sarong over Striped Trousers",
           "description": "A striped sarong skirt tied at the hip over navy trousers with bands of colour at the knee, three patterns layered in one look, worn with tan wedges."
         }
@@ -63,8 +63,8 @@
           "description": "A sleeveless V-neck dress in the same gold-on-brown medallion print, cut straight and loose."
         },
         {
-          "x": 50,
-          "y": 65,
+          "x": 53,
+          "y": 68,
           "label": "Striped Underskirt",
           "description": "A navy skirt in fine diagonal stripes shows beneath the dress, falling longer at one side, print against stripe."
         }
@@ -80,8 +80,8 @@
           "description": "A long, collarless jacket in a shimmering metallic blue, worn open over a printed tunic."
         },
         {
-          "x": 50,
-          "y": 65,
+          "x": 52,
+          "y": 70,
           "label": "Printed Pyjama Trousers",
           "description": "Loose trousers in a dark printed silk, the collection's silk pyjama trousers, gathered at the ankle over wedge sandals."
         }
@@ -97,8 +97,8 @@
           "description": "A sheer black blouse worked with clusters of dark green and gold embellishment across the chest and sleeves, an evening piece over everyday trousers."
         },
         {
-          "x": 50,
-          "y": 65,
+          "x": 47,
+          "y": 72,
           "label": "Printed Trousers",
           "description": "Wide printed trousers with a contrasting panel running down one leg, worn with white wedge sandals."
         }
