@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Demna Gvasalia showed his first collection for Balenciaga in Paris on 6 March 2016, in a television studio. The house had named him to lead its collections in October 2015, replacing Alexander Wang. He trained in Antwerp, had worked at Maison Margiela and Louis Vuitton, and kept running his own label, Vetements, alongside the new job.\n\nThe show opened with tailoring in grey and black. Eliza Douglas, in glasses, wore the first look: a grey flannel jacket and a pencil skirt slit up one side. Then came oversized puffer and ski jackets, long knits, trench coats and leather coats, and a run of floral dresses pieced together from different prints and worn with red-and-white striped tights.\n\nThe accessories were practical: glasses hung on chunky chains, platform boots, and big colourful leather bags modelled on market shopping bags.",
     "strategy": "Demna has said he started with a list of the garments women actually wear, such as the shirt, the coat, the trench and the floral dress, and then gave each one the house's way of shaping clothes around the body. The opening jackets curve forward at the shoulders and out over the hips.\n\nThe outerwear was pulled back off the shoulders. Puffer jackets, anoraks, trench coats and jumpers were worn slipping down the back, so the collar framed the neck like an evening wrap.\n\nThe floral dresses came from Vetements, where similar dresses had already been a hit, and were remade here from panels of different prints. The bags took the same route, starting from the plain shopping bag.",
-    "critique": "The show made a strong case for an old couture house dressing everyday life, because it started from what women already wear rather than from the archive. A puffer jacket or a trench coat given the house's shaping is still a garment people know how to wear, which made the house's history feel useful rather than precious.\n\nThe same idea is open to argument. Giving a market bag or a ski jacket couture care and a luxury price honours ordinary clothes, but it also turns them into status symbols, because the people who use the originals every day could rarely afford these versions. The show left that tension in plain sight instead of resolving it.\n\nIt also brought the designer's own label into the house. The floral dresses, the oversized outerwear and the list-making method all came from Vetements, which suggests the house hired him for that approach rather than in spite of it."
+    "critique": "The show made a strong case for an old couture house dressing everyday life, because it started from what women already wear rather than from the archive. A puffer jacket or a trench coat given the house's shaping is still a garment people know how to wear, which made the house's history feel useful rather than precious.\n\nThe same idea is open to argument. Giving a market bag or a ski jacket couture care and a luxury price honours ordinary clothes, but it also turns them into status symbols, because the people who use the originals every day could rarely afford these versions. The show left that tension in plain sight instead of resolving it.\n\nIt also brought the designer's own label into the house. The floral dresses, the oversized outerwear and the list-making method all came from Vetements, which suggests the house hired him for that approach rather than in spite of it.",
+    "theory": "Georg Simmel was a German sociologist of the early 1900s, and Ted Polhemus is a social anthropologist. In his essay 'Fashion' (1904) Simmel set out a model that runs from the top down, later called trickle-down. The elite start a fashion, the classes below copy it, and the elite drop it for something new. Polhemus helped curate the exhibition Streetstyle: From Sidewalk to Catwalk at London's Victoria and Albert Museum in 1994 and 1995, which traced the opposite movement, looks bubbling up from streets and clubs into high fashion. This is often called bubble-up.\n\nFood moves both ways. A street taco becomes a dish at an expensive restaurant, which is bubble-up. A famous chef's dish turns up a few years later as a supermarket ready meal, which is trickle-down.\n\nFor clothes these two models ask which way style is flowing, and who copies whom.\n\nDemna's first Balenciaga collection started from a list of garments women actually wear, so its raw material came from below. There is the puffer jacket (looks 9 and 10), the anorak (look 6), the parka (look 7), the trench (look 11) and a jumper worn slipping down the back (look 12). Each was given the house's way of shaping clothes, with collars pushed back off the shoulders to frame the neck (looks 6 and 11), and the floral dresses were pieced from different prints (looks 16 and 17). In Polhemus's terms the street rises into a couture house. In Simmel's terms the elite are now copying the crowd, which reverses his model. Yet the price and the name turn the puffer back into a mark of the elite, which the high street then copies, so the two directions meet in one garment.\n\nThe reading has limits. Simmel wrote before mass street styles existed. Polhemus's exhibition was about style tribes, groups with their own codes, while a puffer jacket or a trench coat belongs to no tribe. They are the ordinary clothes of almost everyone, which is neither the top nor a subculture."
   },
   "photo_credit": "Monica Feudi / Indigital.tv",
   "image_source": {
@@ -548,6 +549,31 @@
       "url": "https://hypebeast.com/2015/10/balenciaga-creative-director-vetements-demna-gvasalia",
       "type": "article",
       "note": "A news report on the day of the appointment."
+    },
+    {
+      "author": "Georg Simmel",
+      "title": "Fashion",
+      "publication": "Fox, Duffield and Company",
+      "date": "1904",
+      "url": "https://cuny.manifoldapp.org/read/georg-simmel-some-collected-works/section/a63bc5ba-6117-4583-8bdd-4f16f04ca00d",
+      "type": "book",
+      "note": "Read in the public-domain transcription on Manifold at CUNY (Georg Simmel: Some Collected Works): the passages on imitation and class."
+    },
+    {
+      "author": "Georg Simmel",
+      "title": "Fashion",
+      "publication": "American Journal of Sociology",
+      "date": "1957-05",
+      "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Readings/SimmelFashion.htm",
+      "type": "article",
+      "note": "Vol. 62, no. 6, pages 541–558, a reprint of the 1904 essay. Read: the abstract on its citation page."
+    },
+    {
+      "title": "Streetstyle: From Sidewalk to Catwalk, 1940 to Tomorrow",
+      "publication": "Exhibiting Fashion, University of the Arts London",
+      "url": "https://fashionexhibitionmaking.arts.ac.uk/streetstyle-from-sidewalk-to-catwalk/",
+      "type": "archive",
+      "note": "Record of the 1994 to 1995 exhibition at the Victoria and Albert Museum and its curators, among them Ted Polhemus."
     }
   ]
 }

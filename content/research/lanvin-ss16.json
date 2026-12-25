@@ -249,6 +249,27 @@
         "https://uk.fashionnetwork.com/news/Alber-elbaz-leaving-lanvin,588541.html",
         "https://www.dazeddigital.com/fashion/article/27191/1/alber-elbaz-was-forced-out-of-lanvin-by-shareholders"
       ]
+    },
+    {
+      "claim": "The publisher's description says craftsmanship, for Sennett, names the basic human impulse to do a job well for its own sake, and that good craftsmanship means developing skills and focusing on the work rather than ourselves",
+      "in": "theory",
+      "sources": [
+        "https://yalebooks.yale.edu/book/9780300151190/the-craftsman/"
+      ]
+    },
+    {
+      "claim": "A review of the book calls Sennett a sociologist and says that, in his account, craftsmanship builds a close relationship between head and hand",
+      "in": "theory",
+      "sources": [
+        "https://www.publishersweekly.com/9780300119091"
+      ]
+    },
+    {
+      "claim": "Baudrillard published The System of Objects in 1968 and The Consumer Society in 1970, describing the meanings invested in everyday objects and the sign-value, such as the prestige of a new sports car, that organises them into a system",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/baudrillard/"
+      ]
     }
   ],
   "conflicts": [

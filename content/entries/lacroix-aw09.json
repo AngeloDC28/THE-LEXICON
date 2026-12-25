@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Christian Lacroix opened his couture house in 1987. In 2009 its owners put the business into administration, and most of the people who worked there faced losing their jobs. His autumn/winter 2009 couture show, in Paris in July, might have been his last.\n\nThe collection was made at the last minute and on very little money. Embroiderers, milliners, shoemakers and seamstresses loyal to the house gave their work for nothing so that the show could go ahead.\n\nAt the end the bride came out and Lacroix led her down the runway. The audience stood to applaud him, and the designer and many of the models were in tears.",
     "strategy": "Without the money for the rich colours and decoration he usually used, Lacroix kept almost everything to black and midnight blue and put the effort into shape. There were short caped coats and coat-dresses, bell-shaped skirts, jackets with peplums and bunched taffeta party dresses.\n\nThe detail went into ruffles, frills and bows, often placed at the back of plain dark dresses. A navy one-shouldered dress falls straight to the floor. Some colour still came through: gold embroidery on a black cape, a gold top, a violet jacket and a ball skirt of blue satin tiers.\n\nThe last look was a wedding dress in pale satin and gold, worn with a tall gilded headdress shaped like a halo, so that the bride looked like a saint in a church painting.\n\nA few looks with sheer tulle or lace are left out of the photos here.",
-    "critique": "The collection works because it turns a shortage into a discipline. With no budget for his usual colour and ornament, Lacroix showed how much of his skill lay in cut. The dark coats and dresses look like clothes a client could actually wear, which is exactly what a possible new owner of the house needed to see.\n\nIts weakness is that the restraint was forced rather than chosen, because the show was shaped by what the house could no longer afford. Without the bold colour and decoration he was known for, some of the looks could have come from any good couture house of the time.\n\nThe bride is where the old Lacroix returns, because it is the one look made with his full love of ornament and religious imagery. Ending on it turned a sales pitch into a farewell, and the image of the designer leading her out, with the workshops' unpaid work behind every seam, is why the show is remembered."
+    "critique": "The collection works because it turns a shortage into a discipline. With no budget for his usual colour and ornament, Lacroix showed how much of his skill lay in cut. The dark coats and dresses look like clothes a client could actually wear, which is exactly what a possible new owner of the house needed to see.\n\nIts weakness is that the restraint was forced rather than chosen, because the show was shaped by what the house could no longer afford. Without the bold colour and decoration he was known for, some of the looks could have come from any good couture house of the time.\n\nThe bride is where the old Lacroix returns, because it is the one look made with his full love of ornament and religious imagery. Ending on it turned a sales pitch into a farewell, and the image of the designer leading her out, with the workshops' unpaid work behind every seam, is why the show is remembered.",
+    "theory": "Karl Marx was a German philosopher and economist, and Marcel Mauss was a French sociologist and anthropologist. In Capital (volume one, 1867) Marx described a commodity as a useful thing made to be sold, and named commodity fetishism, the way a relation between people, the work that made a thing, appears instead as a relation between things, such as prices. The labour disappears from view. In his essay The Gift (1925) Mauss showed that gifts look voluntary but are in fact binding. Giving creates an obligation to receive and to return, and so ties people together. He called such exchanges total, because they are economic, legal, moral and aesthetic all at once, and he wrote partly to dispute the sharp line between free gifts and selfish markets.\n\nA birthday cake shows the difference. A shop cake carries a price label and nothing more. A cake baked by a neighbour carries the neighbour with it. You remember who made it, and you feel you owe something back.\n\nFor clothes this matters because luxury usually hides its makers behind a label, although couture depends on many hands.\n\nLacroix's collection reversed that. With the house in administration, embroiderers, milliners, shoemakers and seamstresses gave their work for nothing so that the show could go on. The price that normally hides labour was gone, and the labour became the story. Their work is in every look: an embroidered stocking (look 2), gold embroidery beside a fur collar (look 4), a beaded bodice with embroidered pockets (look 11), silver embroidery on a black dress (look 12) and the milliners' flat and wide black hats (looks 1 and 10). The bride, crowned with a gilded halo and carrying posies (look 20), was the last gift. In Mauss's terms the show passed from the workers to the house and from the house to its audience, and the standing ovation was the gift returned.\n\nThe reading has limits. Marx analysed goods made in quantity by wage labour, while couture is made in tiny numbers for the very rich. Mauss studied societies organised around exchange rather than modern markets, and this show was also a sales pitch to possible buyers of the house."
   },
   "photo_credit": "Marcio Madeira",
   "image_source": {
@@ -531,6 +532,40 @@
       "url": "https://www.nytimes.com/2009/07/08/fashion/08iht-rchris.html",
       "type": "review",
       "note": "Written the day of the show. Partly read: the page stops at a subscription wall, and only the part before it is used."
+    },
+    {
+      "title": "Karl Marx",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-03-27",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "type": "article",
+      "note": "First published 26 August 2003, revised 27 March 2025. Read: the sections on alienation, fetishism and the commodity."
+    },
+    {
+      "author": "Karl Marx",
+      "title": "Capital, Volume One, Chapter One: Commodities",
+      "publication": "Marxists Internet Archive",
+      "date": "1867",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+      "type": "book",
+      "note": "The text of the chapter in English. Read: section 4, 'The Fetishism of Commodities and the Secret Thereof'."
+    },
+    {
+      "author": "Marcel Mauss",
+      "title": "Essay on the Gift: Forms and Motives of Exchange in Archaic Societies (excerpts)",
+      "publication": "Stanford University, IHUM 54 course reader",
+      "url": "https://web.stanford.edu/class/ihum54/odyssey/mauss_gift.htm",
+      "type": "book",
+      "note": "Excerpts translated from Sociologie et anthropologie (1950). Read in full: the passages on total prestations, gifts that are voluntary in appearance but obligatory in fact, and phenomena that are at once legal, economic, religious and aesthetic."
+    },
+    {
+      "author": "Marcel Mauss, translated by Jane I. Guyer",
+      "title": "The Gift: Expanded Edition",
+      "publication": "HAU Books",
+      "date": "2016",
+      "url": "https://haubooks.org/the-gift/",
+      "type": "book",
+      "note": "First published in L'Année Sociologique, 1923–24 (issued 1925). Read: the publisher's description and the endorsements printed with it."
     }
   ]
 }
