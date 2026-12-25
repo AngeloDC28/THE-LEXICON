@@ -78,3 +78,9 @@ easiest to find), then the most famous older shows, then the rest.
 ## Progress
 
 - 2026-12-25: format agreed; balenciaga-aw16 rewritten as the model.
+- 2026-12-25: batch 1, the eight newest shows (Aaron Esh, Alessandra Rich,
+  Tolu Coker, Patrick McDowell, Eudon Choi, Petra Fagerström, Oscar Ouyang
+  and Charlie Constantinou, all SS27). None of the eight labels publishes
+  sales figures, so each Strategy says so and reasons from awards, grants,
+  stockists, prices and partners. The one reported figure is the AllSaints
+  Group's revenue. 9 shows on the new format.

@@ -140,7 +140,7 @@
     },
     {
       "claim": "The show opened with a silk-wool skirt suit in the green stripe with hand-painted roses, the Sylvia jacket, structured with a peplum waist. The stripe returned in a sleeveless midi dress and a set of separates without appliqués",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell",
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
@@ -169,14 +169,14 @@
     },
     {
       "claim": "McDowell wanted the collection to feel fresher. Returning signatures included flower-shaped buttons, ribbon and freesia appliqués, freesia being their mother's favourite flower",
-      "in": "provenance, strategy, theory",
+      "in": "provenance, provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell"
       ]
     },
     {
       "claim": "Pandora earrings and charms were embroidered onto silk-wool jackets and onto the black gown second from last. Other collaborators were Aspinal of London, Jane Taylor London and Certilogo, which made digital product passports",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell"
       ]
@@ -198,35 +198,35 @@
     },
     {
       "claim": "The palette moved from green to sky blue with black accents, and powder pink recurred",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
       ]
     },
     {
       "claim": "Waists were drawn in with a nod to Dior's post-war New Look, with structured shoulders and skirts just below the knee, recalling the 1930s and 1940s",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
       ]
     },
     {
       "claim": "A powder-pink skirt suit had an asymmetric collar, jewelled buttons and a sharply pleated midi skirt. A pale blue shirt dress was worn with a wide flat-brimmed black hat",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
       ]
     },
     {
       "claim": "A high-low skirt combined a busy floral print with a pale blue hem and layers of black tulle, worn with a sleeveless black top, and McDowell said the 2010s are back",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
       ]
     },
     {
       "claim": "The finale wedding dress was strapless with a dropped waist and a bubble hem, in silk crepe de chine, silk georgette and tulle, with a close-fitting headpiece instead of a veil, and was the least structured garment McDowell has shown",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell",
         "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/"
@@ -234,7 +234,7 @@
     },
     {
       "claim": "The collection slideshow holds 30 runway photos, all credited Isidore Montag / Gorunway.com",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell/slideshow/collection"
       ]
@@ -259,6 +259,41 @@
       "sources": [
         "https://reaktionbooks.co.uk/work/fashion"
       ]
+    },
+    {
+      "claim": "McDowell launched ready-to-wear at the Spring 2026 show after seven years of made-to-measure and couture, in runs of 5 to 60 units, with tailored flared trousers from around £500",
+      "in": "strategy",
+      "sources": [
+        "https://www.glossy.co/fashion/london-fashion-week-briefing-patrick-mcdowell-turned-fashions-next-regulation-into-a-storytelling-tool/"
+      ]
+    },
+    {
+      "claim": "The label received the Queen Elizabeth II Award for British Design in 2025 and lists Harvey Nichols UK and Joyce as stockists",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/patrick-mcdowell"
+      ]
+    },
+    {
+      "claim": "It is one of six recipients of the 2026 BFC Fashion Trust, announced on 4 June 2026",
+      "in": "strategy",
+      "sources": [
+        "https://britishfashioncouncil.co.uk/BFCNEWS/5090/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF-BFC-FASHION-TRUST-2026"
+      ]
+    },
+    {
+      "claim": "The digital passports made with Certilogo give an owner the story and materials of a piece and can be updated later to keep in touch",
+      "in": "strategy",
+      "sources": [
+        "https://www.glossy.co/fashion/london-fashion-week-briefing-patrick-mcdowell-turned-fashions-next-regulation-into-a-storytelling-tool/"
+      ]
+    },
+    {
+      "claim": "This season's partners were Pandora, Aspinal of London, Jane Taylor London and Certilogo",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell"
+      ]
     }
   ],
   "conflicts": [
@@ -268,7 +303,8 @@
     "The brand lists 29 looks. The slideshow holds 30 photos, the last being the designer's bow, so the black gown is the 28th photo and second from last among the looks.",
     "The slideshow holds 30 photos. A look with a sheer cape over a bralette, a look with a very high slit, a look under a sheer tulle overlay, the designer's bow and some near-duplicate florals are left out, leaving 20.",
     "No source read gives the exact show date. Both reports are dated 19 September 2026.",
-    "The sources name silk-wool, satin, silk crepe de chine, silk georgette and tulle. The materials tag rests on the silk and wool."
+    "The sources name silk-wool, satin, silk crepe de chine, silk georgette and tulle. The materials tag rests on the silk and wool.",
+    "The review says the label launched wholesale the season before, while the 2025 business report has the ready-to-wear line starting with trunk shows and fewer than 10 wholesale partners from the Spring 2026 show. The Strategy dates the ready-to-wear launch to September 2025."
   ],
   "unread": [
     "Sara Ahmed's The Promise of Happiness (2010): read through the publisher's page only, not in full. A university journal review was behind a bot check and was not read.",

@@ -170,7 +170,7 @@
     },
     {
       "claim": "The georgette was turned into a floral print on a red mini dress with an off-the-shoulder neckline and a large bow at the back",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich",
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-alexander-mcqueen-roksanda-labrum-and-more/"
@@ -178,7 +178,7 @@
     },
     {
       "claim": "More than 100 pieces were shown to buyers, including black, white and pink bouclé skirt suits with micro-sequins and bandera embroidery in mini, midi and maxi lengths, a black velvet dress with a lace neckline, a poplin tea dress like a nurse's uniform and a turquoise silk cocktail dress with a sweetheart neckline",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich",
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-alexander-mcqueen-roksanda-labrum-and-more/"
@@ -218,6 +218,35 @@
       "sources": [
         "https://www.penguin.co.uk/books/56465/ways-of-seeing-by-berger-john/9780141035796",
         "https://theconversation.com/ways-of-seeing-at-50-an-icy-blast-of-a-book-about-male-voyeurism-art-capitalism-and-so-much-more-182285"
+      ]
+    },
+    {
+      "claim": "The label was founded in 2010, has offices in London and Milan, is made entirely in Italy and is sold worldwide",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/alessandra-rich"
+      ]
+    },
+    {
+      "claim": "It grew for ten years through selected wholesale partners and opened its first online store in September 2020, by when the range included knitwear, tailoring, shoes and accessories",
+      "in": "strategy",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/alessandra-rich-marks-10-years-040126968.html"
+      ]
+    },
+    {
+      "claim": "More than 100 pieces were shown to buyers in the Mayfair apartment, and Rich has gone back from two collections a year to four",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich"
+      ]
+    },
+    {
+      "claim": "No sales figures were found, so the verdict reasons from the business model and what the presentation shows",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich",
+        "https://www.yahoo.com/lifestyle/alessandra-rich-marks-10-years-040126968.html"
       ]
     }
   ],

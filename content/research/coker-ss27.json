@@ -145,7 +145,7 @@
     },
     {
       "claim": "Coker's structured tailoring returned in a looser form, with barrel-leg jeans and panelled jackets cut a little roomier",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker",
         "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/"
@@ -153,7 +153,7 @@
     },
     {
       "claim": "The palette ran through browns and ecru, read as a sign of staying grounded, with flashes of cobalt and coral",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker",
         "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/"
@@ -161,7 +161,7 @@
     },
     {
       "claim": "The collection introduced a floaty femininity, with chiffon blouses, some with cascading ruffles, and a panelled poplin shirt lengthened into a dress whose hem swings on godet inserts. Coker described her woman stepping into a more institutional idea of femininity and how to perform it",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker",
         "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/"
@@ -216,6 +216,34 @@
       "sources": [
         "https://www.dukeupress.edu/Cruel-Optimism/",
         "https://artshumanities.uchicago.edu/news/excerpt-cruel-optimism-2"
+      ]
+    },
+    {
+      "claim": "Coker was a finalist for the 2025 LVMH Prize. Topshop announced an 18-piece collection with her on 19 February 2026, previewed at her London show with King Charles III present, and Topshop was her first job at 16",
+      "in": "strategy",
+      "sources": [
+        "https://www.asosplc.com/news-and-media/latest-news/topshop-announces-capsule-collection-with-designer-tolu-coker-with-preview-revealed-during-tolu-coker-s-defining-london-fashion-week-show/"
+      ]
+    },
+    {
+      "claim": "She is one of six recipients of the 2026 BFC Fashion Trust, whose grants help businesses scale merchandising, e-commerce, production and sampling",
+      "in": "strategy",
+      "sources": [
+        "https://britishfashioncouncil.co.uk/BFCNEWS/5090/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF-BFC-FASHION-TRUST-2026"
+      ]
+    },
+    {
+      "claim": "In October 2026 a cotton blouse was listed at $935 and a cotton maxi dress at $1,695",
+      "in": "strategy",
+      "sources": [
+        "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/"
+      ]
+    },
+    {
+      "claim": "The presentation had a chamber orchestra and a furnished hotel suite, and the review asks whether that scale can be sustained by a brand this size",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker"
       ]
     }
   ],

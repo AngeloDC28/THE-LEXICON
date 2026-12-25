@@ -146,42 +146,42 @@
     },
     {
       "claim": "Men in the archive wore pleated linen vraka with tailored wool jackets and poplin shirts, which became the template for the collection",
-      "in": "summary, provenance, strategy, critique, theory",
+      "in": "summary, provenance, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou"
       ]
     },
     {
       "claim": "The opening look is a coffee-coloured blazer with a notched sailor collar over knife-pleated Bermuda shorts in light charcoal linen",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou"
       ]
     },
     {
       "claim": "The designer says the clothes are for anyone, but recut pieces for women to follow body proportion",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou"
       ]
     },
     {
       "claim": "A second idea was what the traditional dress of the future will be",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou"
       ]
     },
     {
       "claim": "The label's technical, modular and protective clothes were loosened for a warmer climate, with adjustable fastenings, dyed surfaces and heavy shoes",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://culted.com/fashion/charlie-constantinou-lightens-up-for-ss27/"
       ]
     },
     {
       "claim": "The slideshow holds 31 photos, credited Umberto Fratini / Gorunway.com",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou/slideshow/collection"
       ]
@@ -205,6 +205,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/aesthetics-race/"
+      ]
+    },
+    {
+      "claim": "The label was founded in 2022, reached the LVMH Prize semi-final in 2023, worked with 66°North in 2023 and 2024, with Demon Footwear, and with Chilly's for AW26. It joined the London schedule under NEWGEN for the 2024/25 season, and the listing gives Constantinou as the sales contact",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/charlie-constantinou"
+      ]
+    },
+    {
+      "claim": "It was chosen for BFC NEWGEN again for 2026/27",
+      "in": "strategy",
+      "sources": [
+        "https://www.britishfashioncouncil.co.uk/BFCNEWS/5088/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF--BFC-NEWGEN-IN-PARTNERSHIP-WITH-PULLBEAR-FOR-202627-"
       ]
     }
   ],

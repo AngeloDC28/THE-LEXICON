@@ -148,28 +148,28 @@
     },
     {
       "claim": "The collection used queasy colours and strange surfaces, including a nude leather blazer cut close like skin and a Harrington jacket printed all over with tiny dots",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh"
       ]
     },
     {
       "claim": "Proportions were skewed, with long lapels, exaggerated ribbing, small jackets over big trousers and tailoring in soft, slouchy fabrics, and Esh said he likes things to look a bit grubby but to feel finely crafted up close",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh"
       ]
     },
     {
       "claim": "Leather came as croc, flesh-toned, quilted and cut-away, and as bootcut jeans, while satins showed under the tailoring in odd colours such as a sickly yellow and grey-violet",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh"
       ]
     },
     {
       "claim": "A hot pink feathered mini was worn under a grey jersey zip-up, with a leather hood",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh",
         "https://www.dazeddigital.com/fashion/article/70997/1/aaron-esh-ss27-london-fashion-week-lfw"
@@ -198,7 +198,7 @@
     },
     {
       "claim": "Esh, known for a moody, mostly monochrome palette, built the collection on blues, blacks and greys and added crimson, purple, teal and shocking pink, to very loud electronic music",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, provenance, critique",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/70997/1/aaron-esh-ss27-london-fashion-week-lfw"
       ]
@@ -212,7 +212,7 @@
     },
     {
       "claim": "Black tights with a crackled leather effect were worn with a hoodie, and striped skirts and clashing colours recalled the colour-blocking of the late 2000s",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/70997/1/aaron-esh-ss27-london-fashion-week-lfw"
       ]
@@ -236,6 +236,41 @@
       "in": "theory",
       "sources": [
         "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu.htm"
+      ]
+    },
+    {
+      "claim": "The label launched in 2022 and was a finalist for the 2023 LVMH Prize",
+      "in": "strategy",
+      "sources": [
+        "https://www.lvmhprize.com/en/aaron-esh"
+      ]
+    },
+    {
+      "claim": "Esh became chief creative officer of AllSaints on 3 November 2025 and keeps running his own label independently",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/east-london-talent-aaron-esh-joins-allsaints-as-chief-creative-officer/"
+      ]
+    },
+    {
+      "claim": "The AllSaints Group, which also owns John Varvatos, had last reported revenue of £458 million, up 36% on the year before, when Esh was hired",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/east-london-talent-aaron-esh-joins-allsaints-as-chief-creative-officer/"
+      ]
+    },
+    {
+      "claim": "AllSaints has more than 300 stores, and his first collection for it launched in September 2026",
+      "in": "strategy",
+      "sources": [
+        "https://www.dazeddigital.com/fashion/article/71569/1/can-aaron-esh-make-allsaints-the-uniform-of-british-youth-culture-interview"
+      ]
+    },
+    {
+      "claim": "Footwear from a forthcoming collaboration with On appeared in the collection",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh"
       ]
     }
   ],

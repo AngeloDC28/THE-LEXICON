@@ -139,7 +139,7 @@
     },
     {
       "claim": "The opening look is a white dress with an asymmetric fall and gathered fabric, compared with carved marble",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -147,7 +147,7 @@
     },
     {
       "claim": "Draping is built with drawstrings, moved button placements, ruching and adjustable construction so the fabric follows the body",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -155,7 +155,7 @@
     },
     {
       "claim": "Tiered dresses by Madame Grès inspired the layered, elongated silhouettes, with long dresses in black, white, blue and tobacco",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -163,7 +163,7 @@
     },
     {
       "claim": "Tailoring is softened, with little internal structure and some unlined sleeves",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -171,7 +171,7 @@
     },
     {
       "claim": "A striped shirt is twisted into a draped midi skirt, and a sleeveless striped dress ends in a dark satin hem",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -179,7 +179,7 @@
     },
     {
       "claim": "Grounding pieces include cropped and cargo trousers, bombers, a pale trench with layered lapels and a navy pinstripe suit with culottes",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -187,7 +187,7 @@
     },
     {
       "claim": "The palette sets ivory and espresso against lemon yellow and sea blue",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi",
         "https://www.otsmagazine.com/2026/10/eudonchoi.html"
@@ -213,6 +213,28 @@
       "sources": [
         "https://plato.stanford.edu/entries/merleau-ponty/"
       ]
+    },
+    {
+      "claim": "Choi launched the label in 2009 and has had Fashion Trust support twice. The official listing shows resort and pre-fall as well as main collections, and names Harvey Nichols, Fenwick, Farfetch and Rent the Runway as stockists",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/eudon-choi"
+      ]
+    },
+    {
+      "claim": "In July 2019 the label had 38 stockists worldwide, with wholesale prices from £115 for bags to £770 for coats",
+      "in": "strategy",
+      "sources": [
+        "https://www.drapersjobs.com/news/eudon-chois-elegant-approach-womenswear"
+      ]
+    },
+    {
+      "claim": "No sales figures, venue or front row were found, so the verdict reasons from the listing and the lookbook",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/eudon-choi",
+        "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi"
+      ]
     }
   ],
   "conflicts": [
@@ -220,7 +242,8 @@
     "Neither source gives a venue or a show date, and the photos are studio portraits. The format tag is therefore Lookbook / Still Photography.",
     "No source names the fibres. The materials tag rests on the crisp shirting seen in the photos.",
     "The review mentions a striped shirt twisted into a skirt. Look 5 is the closest match among the kept photos, so the text describes only what is visible there.",
-    "Two black-and-white portraits, a cropped top that bares the midriff, several seated poses that hide the garment and near-duplicate stripes are left out, leaving 20 of 30 photos."
+    "Two black-and-white portraits, a cropped top that bares the midriff, several seated poses that hide the garment and near-duplicate stripes are left out, leaving 20 of 30 photos.",
+    "The house and its official listing date the label to 2009. The 2019 trade profile says 2010. The text uses 2009."
   ],
   "unread": [
     "Heidegger's essay and Merleau-Ponty's book were read through encyclopedia entries, not in full. The date of Heidegger's essay was not confirmed in the entry, so the text gives none."

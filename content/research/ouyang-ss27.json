@@ -120,7 +120,7 @@
     },
     {
       "claim": "The mood was the morning after a prom, with teenagers cutting up clothes in a grandparents' attic",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang",
         "https://www.dazeddigital.com/fashion/article/70994/1/oscar-ouyang-pull-and-bear-ss27-bfc-newgen-london-fashion-week-lfw"
@@ -150,28 +150,28 @@
     },
     {
       "claim": "Named pieces include pleated bloomers, formal waistcoats, ribbon ties and satin hybrids of safari jacket, bomber and pyjamas",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang"
       ]
     },
     {
       "claim": "Fair Isle was reworked with swans around knitted running shorts and banded on a cardigan that looks like a denim jacket",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang"
       ]
     },
     {
       "claim": "Ouyang said knitwear is not only for winter and used silk and linen blends as well as wool",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang"
       ]
     },
     {
       "claim": "Satin and silver embellishment were inspired by antique silverware, and dress was described as a social language",
-      "in": "summary, strategy, theory",
+      "in": "summary, provenance, theory",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/70994/1/oscar-ouyang-pull-and-bear-ss27-bfc-newgen-london-fashion-week-lfw"
       ]
@@ -185,7 +185,7 @@
     },
     {
       "claim": "The slideshow holds 28 photos, credited Daniele Oberrauch / Gorunway.com",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang/slideshow/collection"
       ]
@@ -202,6 +202,27 @@
       "in": "theory",
       "sources": [
         "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html"
+      ]
+    },
+    {
+      "claim": "Ouyang founded the label with Yibo Chen and first showed at London Fashion Week in September 2025 under NEWGEN. The listing names Selfridges and Dover Street Market London, Beijing and Ginza as stockists",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/oscar-ouyang"
+      ]
+    },
+    {
+      "claim": "Pull&Bear is the partner of BFC NEWGEN for 2026/27, and Ouyang is one of 16 recipients",
+      "in": "strategy",
+      "sources": [
+        "https://www.britishfashioncouncil.co.uk/BFCNEWS/5088/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF--BFC-NEWGEN-IN-PARTNERSHIP-WITH-PULLBEAR-FOR-202627-"
+      ]
+    },
+    {
+      "claim": "The collection was made with Pull&Bear through Canvas for Creativity, to bring his world to a wider audience, and the two sets of pieces were hard to tell apart in the show",
+      "in": "strategy",
+      "sources": [
+        "https://www.dazeddigital.com/fashion/article/70994/1/oscar-ouyang-pull-and-bear-ss27-bfc-newgen-london-fashion-week-lfw"
       ]
     }
   ],

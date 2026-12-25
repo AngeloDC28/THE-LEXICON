@@ -121,7 +121,7 @@
     },
     {
       "claim": "The collection used 1940s and 1950s silhouettes, including a version of Dior's Bar jacket",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/70995/1/petra-fagerstrom-ss27-london-fashion-week-lfw-ai-trad-wives",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom"
@@ -129,14 +129,14 @@
     },
     {
       "claim": "Trompe l'oeil prints and garments unnaturally stuck together commented on AI-generated imagery",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/70995/1/petra-fagerstrom-ss27-london-fashion-week-lfw-ai-trad-wives"
       ]
     },
     {
       "claim": "Lenticular prints flashed images of underwear or a pussy-bow as the wearer moved",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom"
       ]
@@ -151,7 +151,7 @@
     },
     {
       "claim": "The slideshow holds 22 photos, credited Umberto Fratini / Gorunway.com",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom/slideshow/collection"
       ]
@@ -169,6 +169,34 @@
       "sources": [
         "https://psychoanalysis.org.uk/joan-riviere"
       ]
+    },
+    {
+      "claim": "Fagerström graduated from Central Saint Martins in 2025",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/petra-fagerstrom"
+      ]
+    },
+    {
+      "claim": "She was a finalist for the 2026 LVMH Prize",
+      "in": "strategy",
+      "sources": [
+        "https://www.lvmhprize.com/en/edition-2026"
+      ]
+    },
+    {
+      "claim": "She was one of three new recipients of BFC NEWGEN for 2026/27, announced on 21 May 2026",
+      "in": "strategy",
+      "sources": [
+        "https://www.britishfashioncouncil.co.uk/BFCNEWS/5088/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF--BFC-NEWGEN-IN-PARTNERSHIP-WITH-PULLBEAR-FOR-202627-"
+      ]
+    },
+    {
+      "claim": "In February 2026 stockists in Paris, Milan and Los Angeles were starting to carry the label, including Dover Street Market Paris, and she said she made everything in the collection herself",
+      "in": "strategy",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/17013/petra-fagerstrom-the-designer-rethinking-figure-skating-glamour"
+      ]
     }
   ],
   "conflicts": [
@@ -176,7 +204,8 @@
     "The review describes a trench coat that opens onto a black leather suit with a knife-pleated skirt, all fused in one piece. Look 5 may be that piece, but the photo does not prove it, so the text only calls it a dress worn under a trench coat.",
     "The review speaks of embroidered black leather. The photos do not show whether the flowers in looks 1, 3 and 5 are embroidered or printed, so the text says covered in small flowers.",
     "It is not certain which photographed dresses carry the lenticular prints, so looks 4 and 13 are described only as printed.",
-    "Looks with sheer panels, bare chests or midriffs, a lace slip dress, a top falling off one shoulder and the designer's bow are left out, leaving 14 of 22 photos."
+    "Looks with sheer panels, bare chests or midriffs, a lace slip dress, a top falling off one shoulder and the designer's bow are left out, leaving 14 of 22 photos.",
+    "Some reports call Fagerström a semi-finalist for the 2026 LVMH Prize. The prize's own page lists the label among the finalists, and the text follows it."
   ],
   "unread": [
     "Haraway's manifesto was read through an encyclopedia entry, and Riviere's paper through a biographical page, not in full."
