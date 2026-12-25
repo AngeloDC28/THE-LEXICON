@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "constantinou-ss27",
+  "title": "Charlie Constantinou SS 2027",
+  "subtitle": "Vraka and Tailoring",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Charlie Constantinou's Spring/Summer 2027 collection looked at Cyprus between Ottoman and British rule, when men wore loose pleated trousers called vraka with tailored jackets. That mix became pleated shorts, light utility jackets and dip-dyed coats made for anyone to wear.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 20,
+          "label": "Notched Sailor Collar",
+          "description": "A wide collar with a small notch lies flat over the shoulders of the brown blazer."
+        },
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Coffee Blazer",
+          "description": "The light brown-black blazer is cut close to the body with small buttons."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Pleated Linen Shorts",
+          "description": "Narrow pleats run down the full charcoal shorts to a gathered hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Pleated Jacket Front",
+          "description": "Fine pleats cover the front of the zipped grey jacket."
+        },
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Flared Jacket Hem",
+          "description": "The pleats open below the waist into a short flare."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Skirt Over Trousers",
+          "description": "A dark brown skirt layer is worn over slim grey trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Shaped Pocket Flap",
+          "description": "A curved flap is fastened with a snap on the chest."
+        },
+        {
+          "x": 57,
+          "y": 34,
+          "label": "Folded Panels",
+          "description": "Rows of flat folds cross the front of the grey-blue shirt."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "Cargo Pocket",
+          "description": "Large pockets stand out from the side of the dark shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 25,
+          "label": "Layered Shoulder",
+          "description": "A short extra layer covers the shoulder like a small cape."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Front Zip",
+          "description": "A pale zip runs down the full length of the coat."
+        },
+        {
+          "x": 43,
+          "y": 55,
+          "label": "Blue to Black Dye",
+          "description": "Bright blue darkens to near black towards the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 26,
+          "label": "Shaped Chest Flap",
+          "description": "Curved flaps with pale snaps sit across the chest of the blue shirt."
+        },
+        {
+          "x": 58,
+          "y": 34,
+          "label": "Folded Panels",
+          "description": "Flat folds run across the front and add depth to the plain fabric."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Pleated Brown Shorts",
+          "description": "Full pleated shorts gather in at the calf with a cord."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 25,
+          "label": "Layered Shoulder",
+          "description": "A second layer of cloth stands out over the top of the sleeve."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Tie Belt",
+          "description": "A belt in the same blue cloth ties at the waist."
+        },
+        {
+          "x": 38,
+          "y": 66,
+          "label": "Long Coat Skirt",
+          "description": "The coat opens below the belt and moves over olive trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Short Purple Cape",
+          "description": "A short purple cape covers the shoulders and closes at the front."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Gathered Blue Top",
+          "description": "The close-fitting blue top is gathered along its sides."
+        },
+        {
+          "x": 47,
+          "y": 57,
+          "label": "Pleated Skirt",
+          "description": "Narrow pleats run down the deep blue knee-length skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 21,
+          "label": "Wide Lapel",
+          "description": "A wide lapel opens over the collarbone on the mint jacket."
+        },
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Mint Blazer",
+          "description": "The blazer is shaped at the waist and curves away at the front."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Pleated Brown Shorts",
+          "description": "Dark brown pleats swell out and gather again below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 26,
+          "label": "Shaped Chest Flap",
+          "description": "Curved flaps with snaps sit high on the olive shirt."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Folded Panels",
+          "description": "Flat folds cross the middle of the shirt in even rows."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Cargo Pocket",
+          "description": "Large pockets hang at the side of the brown shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 27,
+          "label": "Slanting Zips",
+          "description": "Pale zips cross the chest of the olive bomber at different angles."
+        },
+        {
+          "x": 64,
+          "y": 35,
+          "label": "Padded Sleeve",
+          "description": "The sleeve is full and soft and ends in a ribbed cuff."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Olive Shorts",
+          "description": "Wide olive shorts show a thin dark layer below the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 26,
+          "label": "Layered Shoulder",
+          "description": "An extra layer of brown cloth covers the top of the arm."
+        },
+        {
+          "x": 45,
+          "y": 43,
+          "label": "Tie Belt",
+          "description": "A long belt ties at the waist and hangs down the front."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Long Shirt Coat",
+          "description": "The coat falls past the knee over slim dark trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Swirling Pattern",
+          "description": "Curling lines in brown and cream cover the whole shirt."
+        },
+        {
+          "x": 60,
+          "y": 24,
+          "label": "Small Chest Opening",
+          "description": "A narrow opening is set into the chest near the shoulder."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Dark Layered Shorts",
+          "description": "Loose dark shorts have a cord at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Red Chest Panel",
+          "description": "A red panel is fixed over the front of the grey shirt, like part of a waistcoat."
+        },
+        {
+          "x": 35,
+          "y": 24,
+          "label": "Corded Shoulder",
+          "description": "Cords run along the shoulder and hang beside the panel."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Zipped Trousers",
+          "description": "Curved zips cross the knees of the pale olive trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Shirt Collar",
+          "description": "A pointed collar closes with small snaps at the neck."
+        },
+        {
+          "x": 42,
+          "y": 38,
+          "label": "Crinkled Pink Cloth",
+          "description": "The pink fabric is creased all over, so its surface looks like bark."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Wine Red Skirt",
+          "description": "A dark red wrap skirt opens at the front as the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 32,
+          "label": "Swirling Pattern",
+          "description": "Curling lines in two pinks cover the short bomber."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Front Zip",
+          "description": "A pale zip divides the pattern down the centre."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Dyed Hem",
+          "description": "Bright pink shorts darken to brown towards the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Leaf Embroidery",
+          "description": "A line of brown leaves curves down the side of the pink jacket."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Front Zip",
+          "description": "A long zip closes the jacket up to a pointed collar."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Pleated Brown Shorts",
+          "description": "Full pleated shorts gather at the knee with a hanging cord."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Short Wine Cape",
+          "description": "A short hooded cape in dark red covers the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pale Pink Top",
+          "description": "A fitted pink top has a line of small openwork across it."
+        },
+        {
+          "x": 49,
+          "y": 58,
+          "label": "Pleated Red Skirt",
+          "description": "Fine pleats run down the narrow dark red skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 25,
+          "label": "Folded Shoulder",
+          "description": "Three flat folds stand out over the top of the sleeve."
+        },
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Three-Colour Dye",
+          "description": "Yellow turns to pink and then to dark brown down the shirt."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Cargo Pocket",
+          "description": "Large pockets sit at the side of the dark shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 25,
+          "label": "Soft Lapel",
+          "description": "A soft lapel folds back at the neck of the yellow jacket."
+        },
+        {
+          "x": 42,
+          "y": 36,
+          "label": "Light Yellow Blazer",
+          "description": "The blazer is cut from thin, slightly creased cloth."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Pleated Grey Shorts",
+          "description": "Full grey pleats puff out and gather below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/constantinou-ss27/constantinou-ss27-20.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Short Yellow Cape",
+          "description": "A light cape covers the shoulders, with dark cords hanging from it."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Openwork Lines",
+          "description": "Two bands of small openwork cross the gathered yellow top."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Pleated Short Skirt",
+          "description": "A short brown pleated skirt shows below the top, over grey tights."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Charlie Constantinou",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Post-Colonialism & Diasporic Narratives | Globalisation & Cultural Hybridity",
+    "theories": "Post-Colonial Critique | Globalisation and Diaspora",
+    "gender": "Unisex / Neutral",
+    "materials": "Plant-Based Cellulose",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity | Mediterranean Vernacular",
+    "anatomy": "Pleat and Fold Architecture | Adaptive Transformation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Charlie Constantinou was born and raised in London in a family from Cyprus, and started the label in 2022. A summer holiday planned on the island led to the digital archives of the Cyprus Museum. The research settled on about thirty years between the end of Ottoman rule in the late nineteenth century and 1925, when British colonial rule became formal. Constantinou described it as a time when Ottoman traditions were becoming Westernised. In the archive, men wore vraka, loose pleated trousers in linen, with tailored wool jackets and poplin shirts. That pairing became the model for the collection, which was shown in London in September 2026 with the support of the British Fashion Council's NEWGEN scheme.",
+    "strategy": "The first look states the idea: a neat coffee-coloured blazer with a notched sailor collar, worn over pleated shorts in light charcoal linen (look 1). The same balance, fitted above and loose below, returns through the show. Full pleated shorts gathered at the hem appear with a blue shirt (look 5), a mint blazer (look 8), a pink zipped jacket (look 16) and a yellow blazer (look 19). Around them Constantinou places the technical clothes the label is known for, made lighter for summer. Shirts have shaped flaps, folded panels and snap fastenings (looks 3, 5 and 9), an olive bomber is crossed with zips (look 10), and long coats have layered shoulders (looks 4, 6 and 11). Colour is often dyed so that it changes along the garment, from blue to near black (look 4) or from yellow through pink to brown (look 18). The label does not design around gender, but this season some pieces were recut to follow a woman's proportions, including pleated jackets and short capes over close-fitting tops (looks 2, 7, 17 and 20). A last question runs beneath it all, about what the traditional dress of the future might be.",
+    "critique": "The research is used well here, because it changes the shape of the clothes and is not simply printed on them. The full pleated short is the proof. It comes from a historical garment, but with a gathered hem and heavy shoes it looks like something the label might have reached anyway, so the past feels useful and not like costume. Repeating the shape in several colours helps too, because a viewer learns to recognise it by the end. The pieces recut for women are a real step forward. The small cape over a ruched top and pleated skirt (look 7) keeps the label's practical character while giving it a softer line. Other parts are less connected to the story. The olive bomber (look 10) and the swirling prints (looks 12 and 15) are attractive, but nothing in them leads back to Cyprus. A visitor without the notes would see strong outdoor clothing and miss the history, which suggests the archive is clearest in the trousers and fades elsewhere.",
+    "theory": "Homi Bhabha is a writer on colonialism and culture. Édouard Glissant was a philosopher and writer who studied how new cultures form when peoples are brought together.\n\nIn The Location of Culture (1994), Bhabha looks at in-between spaces, where different cultures meet and neither stays the same. The friction there can hurt, but it also gives people room to act, because they have to translate one way of life into another. Glissant, whose Poetics of Relation appeared in 1990, called the mixing of cultures creolization. He separated cultures that trace themselves to a single origin story from composite cultures, which are born out of history and keep changing in ways no one can predict.\n\nThink of a family recipe that has moved country. One ingredient cannot be found, so another takes its place, and the children grow up thinking the new version is the original. Nobody has made a mistake. The dish has a longer story than before.\n\nClothes hold on to this kind of change. People may put on a new jacket while keeping the trousers they know, and the outfit then shows two worlds on one body.\n\nThat is what Constantinou found in the archive. The men in vraka and tailored jackets were dressed in Bhabha's in-between space, as one empire's customs gave way to another's. Look 1 brings the pairing back, and looks 8 and 19 move it on, with a coloured blazer over full pleated shorts and heavy black shoes. Glissant helps with the designer's question about future traditional dress. If a tradition is already a mixture, it can go on mixing, and a London sports shoe has as much right to join it as a wool jacket once did.\n\nThere are limits. Glissant's thinking grew out of the history of slavery, and Cyprus has a different past, so his terms should not be carried across without care. Bhabha also reminds us that such meetings happen under unequal power. A graceful runway outfit shows the mixture but says little about who held that power, or whether the men in the photographs chose their jackets freely."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou"
+  },
+  "vibes": [
+    "Cypriot vraka",
+    "museum archive",
+    "pleated linen",
+    "dip-dyed coats",
+    "clothes for anyone"
+  ],
+  "sources": [
+    {
+      "author": "Mahoro Seward",
+      "title": "Charlie Constantinou Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou",
+      "type": "review",
+      "note": "Review with comments from the designer at a preview. Subscriber access."
+    },
+    {
+      "title": "Charlie Constantinou Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/charlie-constantinou/slideshow/collection",
+      "type": "archive",
+      "note": "31 runway photos, credited Umberto Fratini / Gorunway.com."
+    },
+    {
+      "author": "Jack Lynch",
+      "title": "Charlie Constantinou lightens up for SS27",
+      "publication": "Culted",
+      "date": "2026-09-21",
+      "url": "https://culted.com/fashion/charlie-constantinou-lightens-up-for-ss27/",
+      "type": "review",
+      "note": "Short review of the cut, finish and footwear."
+    },
+    {
+      "author": "Monique Roelofs",
+      "title": "Aesthetics and Race",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2026-09-22",
+      "url": "https://plato.stanford.edu/entries/aesthetics-race/",
+      "type": "article",
+      "note": "Read for Homi Bhabha's The Location of Culture (1994) on in-between spaces and cultural translation."
+    },
+    {
+      "author": "Souleymane Bachir Diagne",
+      "title": "Négritude",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2023-01-24",
+      "url": "https://plato.stanford.edu/entries/negritude/",
+      "type": "article",
+      "note": "Substantive revision of the 2010 entry. Read for Édouard Glissant on creolization and composite cultures."
+    }
+  ]
+}

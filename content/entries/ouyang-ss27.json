@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ouyang-ss27",
+  "title": "Oscar Ouyang SS 2027",
+  "subtitle": "Cygnet",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Oscar Ouyang's Spring/Summer 2027 collection, Cygnet, imagined teenagers the morning after a prom, dressed in clothes found in a grandparent's attic. Shown in a former school, it mixed swan-patterned knits, frilled bloomers, cut-up formalwear and old silver for men and women.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Black Neck Ruffle",
+          "description": "A large black ruffle ties at the neck and ends in a tassel."
+        },
+        {
+          "x": 64,
+          "y": 25,
+          "label": "Cream Frills",
+          "description": "Small cream frills edge the front of the short-sleeved blouse."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "Black Bloomers",
+          "description": "Short black bloomers are gathered into rows of fine pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 29,
+          "label": "Satin Chest Pocket",
+          "description": "A buttoned pocket gives the pale blue satin shirt a practical, military look."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Frilled Front",
+          "description": "Soft frills run down the open front of a second shirt underneath."
+        },
+        {
+          "x": 32,
+          "y": 60,
+          "label": "Hanging Tassel",
+          "description": "A long tassel hangs from the cuff and swings as the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 18,
+          "label": "Yellow Collar Lining",
+          "description": "A yellow lining shows inside the raised collar."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Black Leather Bomber",
+          "description": "The black leather bomber is cut very full in the body and sleeves."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Patterned Knit Shorts",
+          "description": "Black and cream patterns circle the short knitted shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Folded Shirt Front",
+          "description": "The white fabric is pulled into folds across the chest."
+        },
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Decorated Pocket",
+          "description": "Pale decoration is fixed to the pocket at the hem."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Navy Track Trousers",
+          "description": "Loose navy trousers with a drawstring are tucked into brown boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Crossed Straps",
+          "description": "One pale and one black strap cross over the chest."
+        },
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Draped Blue Top",
+          "description": "Light blue fabric falls from the neck in loose folds."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Pleated Green Skirt",
+          "description": "A short skirt in pale green is pressed into fine pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Pink Cap",
+          "description": "A pink baseball cap with a dark emblem makes the formal pieces look casual."
+        },
+        {
+          "x": 43,
+          "y": 31,
+          "label": "Grey Waistcoat",
+          "description": "A grey waistcoat with pointed lapels is buttoned over a loose shirt."
+        },
+        {
+          "x": 36,
+          "y": 47,
+          "label": "Black Bag",
+          "description": "A soft black bag with buckles and long straps is carried in one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Ribbed Dark Jumper",
+          "description": "A dark ribbed jumper has a wide open collar and full sleeves."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Long Tassel Cord",
+          "description": "A cord hangs from the neck and ends in two silver-grey tassels."
+        },
+        {
+          "x": 58,
+          "y": 59,
+          "label": "Beaded Flower",
+          "description": "A dark flower decorates the leg of the pink satin shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "White Satin Bomber",
+          "description": "A white satin bomber zips up to a pointed shirt collar."
+        },
+        {
+          "x": 44,
+          "y": 52,
+          "label": "Swan Motif",
+          "description": "A white swan with a red beak is knitted into the dark shorts."
+        },
+        {
+          "x": 60,
+          "y": 54,
+          "label": "Pale Edging",
+          "description": "A pale edge follows the curved side of the shorts, like old running kit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Patterned Bands",
+          "description": "Dark patterned bands circle the sleeves of the blue cardigan."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Frilled Blouse",
+          "description": "Cream frills fall down the front of a light blouse."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Matching Shorts",
+          "description": "The short shorts repeat the blue and the dark patterned bands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Pocketed Vest",
+          "description": "A sleeveless cream vest has large chest pockets and a raised collar."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Drawstring Waist",
+          "description": "A cord pulls the loose vest in at the waist."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Worn Blue Jeans",
+          "description": "Faded jeans with a torn knee are tucked into brown boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Zipped Grey Knit",
+          "description": "A grey knitted jacket has a zip and four pockets."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Peach Bloomers",
+          "description": "Peach fabric is gathered into short, puffed bloomers."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Hanging Black Ribbon",
+          "description": "A black ribbon ties around the leg and hangs almost to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 22,
+          "label": "Black Ruff",
+          "description": "A huge black ruff spreads from the neck over both shoulders."
+        },
+        {
+          "x": 37,
+          "y": 32,
+          "label": "White Jacket",
+          "description": "A white tailored jacket hangs open over a black shirt."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "White Track Trousers",
+          "description": "White trousers have a drawstring waist and gathered ankles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Cable-Knit Jacket",
+          "description": "Cables run beside the zip of the dark knitted jacket."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Green Bloomers",
+          "description": "Pale green bloomers are gathered at the legs into small frills."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Long Tie",
+          "description": "A wide tie in the same green hangs down between the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Caped Trench",
+          "description": "A satin cape layer covers the shoulders of a short beige trench coat."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Wide Satin Belt",
+          "description": "A wide beige band wraps the waist over a white vest."
+        },
+        {
+          "x": 53,
+          "y": 56,
+          "label": "Black Frilled Shorts",
+          "description": "Soft black shorts end in frills with long ribbons at the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 12,
+          "label": "Black Net Veil",
+          "description": "Stiff black net rises from the hair and covers part of the face."
+        },
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Cape Sleeve",
+          "description": "The sparkling sleeve is open and falls behind the arm like a cape."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Gathered Skirt",
+          "description": "The short skirt is pulled into folds across the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 29,
+          "label": "Chest Pocket",
+          "description": "A large flap pocket sits on the chest of the black satin jacket."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Drawn Waist",
+          "description": "A drawstring gathers the jacket at the waist."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Cream Trousers",
+          "description": "Wide cream trousers fall straight to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 26,
+          "label": "Gathered Shoulder",
+          "description": "The satin is gathered into thick folds on one side of the chest."
+        },
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Black Satin Bomber",
+          "description": "The bomber is short and full, with a zip down the front."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Black Frilled Bloomers",
+          "description": "Short black bloomers end in rough frills with ribbons hanging below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ouyang-ss27/ouyang-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "White Neck Scarf",
+          "description": "A thin white scarf is wrapped at the neck and hangs down the front."
+        },
+        {
+          "x": 42,
+          "y": 34,
+          "label": "White Waistcoat",
+          "description": "A white waistcoat is worn over a shirt and fastened low."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "White Bloomers",
+          "description": "Cream bloomers end in frills, with long white ties at the front."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Oscar Ouyang",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Queer Theory & Subcultural Systems",
+    "theories": "Subcultural Resistance Theory | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Menswear | Womenswear",
+    "materials": "Animal Protein Fibres | Plant-Based Cellulose",
+    "geography": "London (BFC) | Subcultural Origin",
+    "anatomy": "Deconstructed Assembly | Compressed Proportions",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Oscar Ouyang started out in men's knitwear after an MA at Central Saint Martins. Cygnet was shown in London on 18 September 2026 at Rochelle, a building that used to be a school. That suited the story. The season before had imagined young people throwing a last party at their parents' house, and this one sent them back to school for a prom or homecoming. A cygnet is a young swan, no longer the ugly duckling and not yet grown, and Ouyang chose the word as a picture of coming of age. The film The Virgin Suicides was another reference. The show was made with the high-street brand Pull&Bear, through a project with the British Fashion Council's NEWGEN scheme, and the shared pieces were mixed in with Ouyang's own.",
+    "strategy": "The clothes look as if someone has raided a wardrobe and changed what they found. Formal pieces are cut up or worn in the wrong company. A grey waistcoat goes over a pale pink shirt with a baseball cap (look 6), a white jacket meets an enormous black ruff (look 12), and a white waistcoat is worn with frilled bloomers (look 18). The bloomers are the running joke of the show. They come in peach, green, black and white, often with long ribbons left hanging (looks 11, 13, 14 and 18), and they are worn with practical jackets and heavy boots. Satin gives sporty and military shapes an evening finish, as in the pocketed shirt in look 2, the white bomber in look 8 and the black jacket tied at the waist in look 16. Knitwear remains the base. A swan swims across knitted running shorts (look 8), and a cardigan that looks like a denim jacket carries patterned bands (look 9). Ouyang wanted to show that knitwear belongs in summer too, and used silk and linen blends as well as wool. Tassels and silver details, inspired by old silverware, link the looks.",
+    "critique": "Cygnet works because the story can be read straight from the clothes. Frilled bloomers under a zipped cardigan (look 13) look like two generations dressed in one hurry, which is exactly the mood of a night that has gone on too long. The knitwear is the strongest part. The swan shorts and the denim-look cardigan (looks 8 and 9) are witty and technically clever, and they could not easily come from another label. The show also treats its men and women alike. Both wear frills and short shorts, so softness is shared and nobody is made the joke. The newer eveningwear is less distinctive. The sparkling mini dress in look 15 has a striking veil, but without it the dress could belong to many labels. The partnership raises a fair question as well. Blending the high-street pieces in made the show feel whole, but it leaves viewers unsure which ideas belong to a young label that needs its own signature to be recognised.",
+    "theory": "Dick Hebdige is a British writer on culture who studied punks and other youth groups. Sarah Thornton is a sociologist who studied clubs and the people who go to them.\n\nIn Subculture: The Meaning of Style (1979), Hebdige treated clothes as a language. A subculture is a smaller group with its own codes inside a wider culture. Its members take ordinary goods and combine them in new ways so that they mean something else, which he called bricolage. In Club Cultures (1995), Thornton added the idea of subcultural capital, the status that comes from being in the know. Thornton also argued that the media help to make subcultures, and do not simply spoil them.\n\nThink of a school uniform. Everyone has the same tie, but one group wears it short and another wears it loose. A teacher sees untidiness, while the pupils see exactly who belongs with whom.\n\nClothes suit this kind of message because they are public and easy to change. The meaning lies less in the item than in how it is worn and who can read it.\n\nOuyang describes dressing in similar terms, as a social language that helps people find each other. A grandfather's waistcoat with a cap (look 6) and a formal ruff with track trousers (look 12) are bricolage, because old signs of respectability are made to say something younger. The swans (look 8) work like subcultural capital, since they mean more to someone who knows the title. Thornton is also useful on the partnership. A high-street brand was part of this show from the start, so the insider code and its wider sale arrived together.\n\nThe theory fits only partly. Hebdige was writing about young people who made a style for themselves, often in tension with the world around them. Cygnet is a designer's story about youth, presented to an industry audience. It borrows the way a subculture dresses, but there is no evidence of an actual group behind it, and a prom is a very accepted kind of rebellion."
+  },
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang"
+  },
+  "vibes": [
+    "Cygnet",
+    "morning after the prom",
+    "swan knits",
+    "frilled bloomers",
+    "grandparents' attic"
+  ],
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Oscar Ouyang Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang",
+      "type": "review",
+      "note": "Review with comments from the designer backstage. Subscriber access."
+    },
+    {
+      "title": "Oscar Ouyang Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang/slideshow/collection",
+      "type": "archive",
+      "note": "28 runway photos, credited Daniele Oberrauch / Gorunway.com."
+    },
+    {
+      "title": "Gossip Girl meets The Virgin Suicides at Oscar Ouyang SS27",
+      "publication": "Dazed",
+      "date": "2026-09-23",
+      "url": "https://www.dazeddigital.com/fashion/article/70994/1/oscar-ouyang-pull-and-bear-ss27-bfc-newgen-london-fashion-week-lfw",
+      "type": "article",
+      "note": "Published in partnership with Pull&Bear, so used for facts and the designer's own explanations, not for judgement."
+    },
+    {
+      "author": "Geoff Stahl",
+      "title": "Still 'Winning Space?': Updating Subcultural Theory",
+      "publication": "In[]Visible Culture, University of Rochester",
+      "url": "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html",
+      "type": "article",
+      "note": "Issue 2, Interrogating Subcultures. Read for Dick Hebdige on style and bricolage and for Sarah Thornton on subcultural capital and the media."
+    }
+  ]
+}
