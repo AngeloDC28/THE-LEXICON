@@ -5554,3 +5554,10 @@ h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus { outline: none; box-shadow: no
   #detail-breadcrumb::-webkit-scrollbar { display: none; }
   #detail-breadcrumb > * { flex: none; }
 }
+
+/* While the next look's photo loads (render-detail.js renderImage): no
+   hotspots, and the old photo fades out if loading takes more than a beat,
+   so a photo is never shown with another look's hotspots. */
+#detail-image { transition: opacity 0.12s ease; }
+#detail-image-wrapper.img-swapping #detail-image { opacity: 0; transition: opacity 0.12s ease 0.08s; }
+#detail-image-wrapper.img-swapping .hotspot-btn { visibility: hidden; pointer-events: none; }

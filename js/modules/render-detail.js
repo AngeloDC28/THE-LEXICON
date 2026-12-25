@@ -442,6 +442,7 @@ function describeImage(entry) {
   imgEl.alt = `${imgEl.dataset.baseAlt || entry.title || entry.id}, look ${(AppState.currentImageIndex || 0) + 1} of ${imgs.length}${described}`;
 }
 
+let swapToken = 0;
 function renderImage(entry, callbacks) {
   const imgs = entry.images;
   const currentImgObj = imgs[AppState.currentImageIndex];
@@ -474,7 +475,19 @@ function renderImage(entry, callbacks) {
       if (w) imgEl.setAttribute('width', w[1]);
       if (h) imgEl.setAttribute('height', h[1]);
     }
+    // Browsers keep showing the previous photo until the next one has
+    // downloaded, while the new look's hotspots appear at once: on a slow
+    // connection readers saw look 2's photo under look 3's hotspots. Hide
+    // the hotspots (and, after a beat, the old photo) until the new photo
+    // is decoded.
+    const wrap = $('detail-image-wrapper');
+    const token = (swapToken += 1);
+    const reveal = () => { if (token === swapToken) wrap?.classList.remove('img-swapping'); };
+    wrap?.classList.add('img-swapping');
     imgEl.src = currentImgSrc;
+    if (typeof imgEl.decode === 'function') imgEl.decode().then(reveal, reveal);
+    else imgEl.addEventListener('load', reveal, { once: true });
+    setTimeout(reveal, 10000);
     const baseAlt = entry.title
       || [entry.tags?.brand, entry.season, entry.year].filter(Boolean).join(' ')
       || entry.id;
