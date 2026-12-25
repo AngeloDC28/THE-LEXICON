@@ -1,0 +1,26 @@
+{
+  "id": "serre-ss20",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In Vibrant Matter (2010) Bennett theorises a vital materiality running through human and nonhuman bodies, argues that agency emerges from ad hoc configurations of human and nonhuman forces, and hopes this recognition will spur a more ecological politics less devoted to blaming individuals",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/vibrant-matter"
+      ]
+    },
+    {
+      "claim": "Bennett discusses commonplace things including stem cells, fish oils, electricity, metal and trash, and the vital power of landfills, which generate lively streams of chemicals",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/vibrant-matter"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

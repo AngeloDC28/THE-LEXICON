@@ -1,0 +1,26 @@
+{
+  "id": "hood-by-air-aw14",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In Disidentifications (1999) Muñoz describes how those outside the racial and sexual mainstream negotiate majority culture not by aligning with or against exclusionary works but by transforming them for their own cultural purposes, working on, with and against dominant ideology",
+      "in": "theory",
+      "sources": [
+        "https://www.upress.umn.edu/9780816630158/disidentifications/"
+      ]
+    },
+    {
+      "claim": "Muñoz (1967 to 2013) was assistant professor of performance studies at the Tisch School of the Arts, New York University, and Disidentifications examines camp, drag and the world-making properties of performances by queers of color",
+      "in": "theory",
+      "sources": [
+        "https://www.upress.umn.edu/9780816630158/disidentifications/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

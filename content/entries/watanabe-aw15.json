@@ -232,7 +232,8 @@
   "notes": {
     "provenance": "Junya Watanabe showed his Autumn/Winter 2015-16 women's collection at the Palais de Tokyo in Paris in March 2015. It was built from folds and mathematical patterns. Connected pyramid shapes made black dresses, tops and scarves, then grew into longer spikes across the chest and shoulders, some based on the paper fortune-teller of origami. Diamond patterns were formed with the golden section, and repeating curved profiles in a shiny pleated fabric built sculptural coats and skirts. The most striking pieces were nets: horizontal bands of material stacked and joined at offset intervals, so that they opened into honeycomb holes when pulled, first in black and grey, then tighter in red, blue and camel. Laser-cut capes and jackets reproduced the trellis of packaging cardboard. Hats in domed, spherical and lampshade shapes, cut from stiff black wool felt with fins repeated all the way round, topped the looks, and the models' hands, legs and chests were scrawled with algebraic equations.",
     "strategy": "Watanabe treated the collection as an exercise in geometry, turning flat material into three dimensions by folding, cutting and stretching. Each technique changes how the cloth behaves. The pyramid folds make a stiff, spiky surface that stands off the body. The honeycomb nets are elastic, so a poncho or a dress expands and moves as the model walks. The laser-cut leather opens into slits like a cardboard trellis. To keep the experiments wearable, they sit over the plainest of foundations: crisp white shirts, loose black trousers and simple jersey, with studded lace-up shoes on every model. The felt hats echo the same construction at a larger scale, the fins radiating like the cells of a paper lantern, and the equations drawn on the skin make the method behind the clothes visible.",
-    "critique": "The collection shows Watanabe's particular gift, the ability to make technical construction look both rigorous and playful. Its ideas sit close to fractals and computational design, because each shape repeats smaller versions of itself across the body. A bulbous dress cut from black python petals is the best in show, and the headgear could almost belong at Milan's furniture fair. What stands out now is how directly the clothes explain themselves. The folds, nets and cuts are not hidden structure but the whole surface of the garment, and the equations on the skin make a joke of the calculation behind them. This was fashion as pattern-making, and it remains one of the clearest examples of Watanabe using technique as his subject."
+    "critique": "The collection shows Watanabe's particular gift, the ability to make technical construction look both rigorous and playful. Its ideas sit close to fractals and computational design, because each shape repeats smaller versions of itself across the body. A bulbous dress cut from black python petals is the best in show, and the headgear could almost belong at Milan's furniture fair. What stands out now is how directly the clothes explain themselves. The folds, nets and cuts are not hidden structure but the whole surface of the garment, and the equations on the skin make a joke of the calculation behind them. This was fashion as pattern-making, and it remains one of the clearest examples of Watanabe using technique as his subject.",
+    "theory": "Gilles Deleuze was a French philosopher. In The Fold (1988), a book about the seventeenth-century thinker Leibniz and about Baroque art, he made the fold his central idea. He argued that folding, not the solid particle, is the basic unit of existence. Following Leibniz's view that the whole universe is contained in each being, he pictured each thing as the world folded up inside it, like the crowded interior of a Baroque church. He used the same image for the self, a person being the outside world folded in.\n\nA paper map is an everyday fold. Opened out, it is one flat sheet. Folded, the same sheet becomes a thick little block with edges and pockets, and nothing has been added or cut away.\n\nClothes are folds almost by definition. A flat length of cloth becomes a garment through pleats, darts, gathers and drape, so folding is not decoration added to fashion but one of its basic ways of making form.\n\nWatanabe made that visible. The pyramid-folded skirt (look 1) and jacket (look 5) are flat fabric creased into points that stand off the body. The honeycomb nets are bands of material joined at offset intervals, so one folded surface opens into cells as the model moves, in the black poncho (look 8), the camel cape (look 9) and the red poncho (look 10). The finned felt hats repeat the idea at a larger scale, and the equations drawn on the models' hands (look 3) point to the rule behind each fold.\n\nThe reading has limits. Deleuze's fold is a philosophical concept about matter and the soul, not a pattern-cutting technique, and Watanabe's folds follow geometry, the golden section and origami rather than Baroque excess. The link is a shared image, not a shared method."
   },
   "sources": [
     {
@@ -257,6 +258,22 @@
       "date": "2015-04-22",
       "url": "https://www.irenebrination.com/2015/04/22/honeycombs-geometries-aw15-collections/",
       "type": "article"
+    },
+    {
+      "title": "Gilles Deleuze",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/gilles-deleuze/",
+      "type": "article",
+      "note": "Unsigned entry. Read: the passage on The Fold: Leibniz and the Baroque."
+    },
+    {
+      "author": "Daniel Smith",
+      "title": "Gilles Deleuze",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2022-06-03",
+      "url": "https://plato.stanford.edu/entries/deleuze/",
+      "type": "article",
+      "note": "First published 23 May 2008, revised 3 June 2022. Read: the bibliography entry for Le Pli (1988), translated as The Fold (1993)."
     }
   ],
   "photo_credit": "Yannis Vlamos / Indigitalimages.com",

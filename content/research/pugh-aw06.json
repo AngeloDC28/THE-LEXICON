@@ -1,0 +1,33 @@
+{
+  "id": "pugh-aw06",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In 'De l'essence du rire' (1855) Baudelaire calls the grotesque the absolute comic, a creation rather than an imitation, against the ordinary or significative comic, and says the laughter caused by the grotesque is profound, primitive and close to innocent life and absolute joy",
+      "in": "theory",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Curiosit%C3%A9s_esth%C3%A9tiques/De_l%E2%80%99essence_du_rire"
+      ]
+    },
+    {
+      "claim": "Baudelaire describes an English Pierrot who arrived like a storm, robbed those around him and was finally guillotined, unlike the pale, mysterious Pierrot of the French stage",
+      "in": "theory",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Curiosit%C3%A9s_esth%C3%A9tiques/De_l%E2%80%99essence_du_rire"
+      ]
+    },
+    {
+      "claim": "On the Essence of Laughter argues that laughter at someone falling in the street comes from a sense of superiority",
+      "in": "theory",
+      "sources": [
+        "https://shakespeare-navigators.ewu.edu/courses/Dramatic_Comedy/Baudelaire_Essence_of_Laughter.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

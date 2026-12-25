@@ -1,0 +1,33 @@
+{
+  "id": "chanel-aw14",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Baudrillard published The System of Objects in 1968 and The Consumer Society in 1970 (English 1998), describing the meanings invested in everyday objects and the sign-value, such as the prestige of a new sports car, that organises them into a system",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/baudrillard/"
+      ]
+    },
+    {
+      "claim": "The Consumer Society ends by praising forms of refusal of social convention, conspicuous consumption and conformist behaviour",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/baudrillard/"
+      ]
+    },
+    {
+      "claim": "Chapter Four of Veblen's The Theory of the Leisure Class (1899) is titled Conspicuous Consumption",
+      "in": "theory",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/833"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

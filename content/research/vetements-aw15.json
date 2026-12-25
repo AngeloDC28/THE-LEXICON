@@ -1,0 +1,26 @@
+{
+  "id": "vetements-aw15",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Rancière's aesthetic regime of art finds its basic configuration in realist literature, Flaubert's dry description of the world, in which every object is as significant as any other and there are no useless details",
+      "in": "theory",
+      "sources": [
+        "https://doi.org/10.1590/0100-512X2017n13916yl"
+      ]
+    },
+    {
+      "claim": "In the aesthetic regime what appears in art is both common and extraordinary, and the banal must still be read as a trace of its own history",
+      "in": "theory",
+      "sources": [
+        "https://doi.org/10.1590/0100-512X2017n13916yl"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

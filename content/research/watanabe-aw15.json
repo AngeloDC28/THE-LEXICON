@@ -1,0 +1,26 @@
+{
+  "id": "watanabe-aw15",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In The Fold: Leibniz and the Baroque Deleuze reads Leibniz and the Baroque through a new concept, the fold, arguing, in keeping with the theory that the whole universe is contained within each being, that folding is the basic unit of existence, and he uses the fold for the subject as the outside folded in",
+      "in": "theory",
+      "sources": [
+        "https://iep.utm.edu/gilles-deleuze/"
+      ]
+    },
+    {
+      "claim": "Deleuze's Le Pli: Leibniz et le Baroque was published in Paris in 1988 and translated by Tom Conley as The Fold (University of Minnesota Press, 1993)",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/deleuze/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

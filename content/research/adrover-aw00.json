@@ -1,0 +1,26 @@
+{
+  "id": "adrover-aw00",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "In 'Surrealism: The Last Snapshot of the European Intelligentsia' (1929) Benjamin describes the latent energy in the most destitute and outmoded things being turned, through new political constellations, into an intoxicating, revolutionary experience",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    },
+    {
+      "claim": "Hebdige's Subculture: The Meaning of Style borrows bricolage from Lévi-Strauss to describe how a subculture reconfigures the naturalised meaning of an object, which then gains new symbolic resonance within the group",
+      "in": "theory",
+      "sources": [
+        "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
