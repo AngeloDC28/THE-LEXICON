@@ -1,0 +1,595 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "matieres-fecales-aw25",
+  "title": "Matières Fécales AW 2025",
+  "subtitle": "The Other",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-25",
+  "summary_plain": "Two designers known online for bald heads, white faces and blacked-out eyes gave their first runway show in a Paris mansion in March 2025. People expected a stunt. What they saw was sharp tailoring, leather and knitwear made to be sold and worn.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 21,
+          "label": "Square Shoulder",
+          "description": "The shoulder line is cut straight and hard, so the jacket holds its shape away from the body."
+        },
+        {
+          "x": 30,
+          "y": 54,
+          "label": "Long Flared Cuff",
+          "description": "The sleeve widens below the elbow and falls over the hand, which makes the arm look longer than it is."
+        },
+        {
+          "x": 46,
+          "y": 90,
+          "label": "Platform Boots",
+          "description": "Very high black platform boots lift the whole figure and change how the model can walk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 19,
+          "label": "High Closed Collar",
+          "description": "The black dress closes tightly at the neck, leaving only the painted face and hands of glove leather on view."
+        },
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Long Leather Gloves",
+          "description": "Black gloves run up the arm and join the sleeve, so no skin breaks the dark outline."
+        },
+        {
+          "x": 63,
+          "y": 64,
+          "label": "Grey Angular Bag",
+          "description": "The stiff grey bag has pointed upper corners that repeat the hard shoulder of the tailoring."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 21,
+          "label": "Wrapped Scarf Collar",
+          "description": "A band of the same cloth wraps the throat and turns an ordinary trench collar into a neck brace."
+        },
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Cape Flap",
+          "description": "The loose storm flap of a classic trench is kept and enlarged over the chest."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Floor-Length Skirt",
+          "description": "The black coat continues to the ground, giving a practical garment the scale of an evening dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 23,
+          "label": "Raised Shoulder",
+          "description": "The shoulder lifts under the shaggy surface, so the coat seems to shrug by itself."
+        },
+        {
+          "x": 77,
+          "y": 47,
+          "label": "Shaggy Sleeve",
+          "description": "Long white strands hide the edge of the arm and make the outline look alive."
+        },
+        {
+          "x": 49,
+          "y": 94,
+          "label": "White Pumps",
+          "description": "Pointed white shoes bring the pale colour back below dark tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 18,
+          "label": "Funnel Collar",
+          "description": "The leather collar stands up around the jaw and frames the white face like a socket."
+        },
+        {
+          "x": 31,
+          "y": 51,
+          "label": "Strapped Cuff",
+          "description": "Small straps close the cuff, a working detail borrowed from motorcycle and military coats."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Buckled Hem Band",
+          "description": "A buckled band circles the hem and gives the long leather coat a tight lower edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 18,
+          "label": "Scarf Collar",
+          "description": "The high wrapped neck returns in dark navy, which shows how the label repeats a shape across cloths."
+        },
+        {
+          "x": 47,
+          "y": 39,
+          "label": "Pulled-In Belt",
+          "description": "The belt narrows the waist and gives the plain trench its hourglass shape."
+        },
+        {
+          "x": 49,
+          "y": 77,
+          "label": "Straight Long Hem",
+          "description": "The hem falls cleanly to the calf, close to the length of a classic raincoat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 27,
+          "label": "Red Slogan",
+          "description": "The word UNCENSORED is printed in red across the chest, the most direct statement in the collection."
+        },
+        {
+          "x": 46,
+          "y": 36,
+          "label": "Printed Face",
+          "description": "A face stares out from the T-shirt, bringing the look of the label to its easiest garment."
+        },
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Ringed Long Gloves",
+          "description": "The gloves are covered in small metal pieces, so a simple T-shirt outfit still looks armoured."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 10,
+          "label": "Horned Headpiece",
+          "description": "Two dark horns rise from the head and give a strict black suit the outline of a creature."
+        },
+        {
+          "x": 72,
+          "y": 52,
+          "label": "Flared Sleeve",
+          "description": "The sleeve opens wide at the wrist, softening a jacket that is otherwise sharp and narrow."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Seamed Tights",
+          "description": "A line runs down the tights and extends the straight, formal drawing of the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 18,
+          "label": "Leather Scarf Collar",
+          "description": "The wrapped collar is repeated in black leather, where it looks heavier and more protective."
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Belt Buckle",
+          "description": "A plain buckle marks the waist and holds the weight of the long coat."
+        },
+        {
+          "x": 62,
+          "y": 64,
+          "label": "Angular Leather Bag",
+          "description": "The bag has the same raised points as the shoulders, so the accessory belongs to the cut."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Centre Zip",
+          "description": "A single zip divides the black bomber and keeps the front almost bare of detail."
+        },
+        {
+          "x": 66,
+          "y": 31,
+          "label": "Rounded Sleeve",
+          "description": "The sleeve swells out from the shoulder in a smooth curve, unlike the square jackets around it."
+        },
+        {
+          "x": 47,
+          "y": 76,
+          "label": "Wide Black Trousers",
+          "description": "Loose trousers fall straight to the floor and hide the height of the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 19,
+          "label": "Funnel Neck",
+          "description": "The slate leather stands up at the neck and gives a sporty jacket a formal posture."
+        },
+        {
+          "x": 67,
+          "y": 41,
+          "label": "Balloon Sleeve",
+          "description": "The leather sleeve is cut full and gathered, so a tough material looks soft and round."
+        },
+        {
+          "x": 39,
+          "y": 77,
+          "label": "Pointed Hem",
+          "description": "The matching skirt drops to a point on one side, which breaks the neat line of the set."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 19,
+          "label": "Rolled Collar",
+          "description": "A thick soft collar surrounds the neck and starts a look made almost entirely of white knit."
+        },
+        {
+          "x": 46,
+          "y": 49,
+          "label": "Torn Jumper Hem",
+          "description": "The lower edge is left ragged, as if the jumper had been pulled apart by hand."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Knitted Trousers",
+          "description": "Trousers in the same white knit turn a jumper into a complete suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Buckled Hem",
+          "description": "Buckles pull the white jacket in at the hip and give a light garment a hard finish."
+        },
+        {
+          "x": 28,
+          "y": 55,
+          "label": "Shaggy Cuffs",
+          "description": "Shaggy white trim bursts out at the wrist and softens a very plain jacket."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Black Leather Trousers",
+          "description": "Black leather cuts the look in two, so the white jacket stands out like a shell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 21,
+          "label": "Neat Shoulder",
+          "description": "The jacket keeps the tidy proportions of a bourgeois bouclé suit at the shoulder and waist."
+        },
+        {
+          "x": 31,
+          "y": 58,
+          "label": "Frayed Cuff",
+          "description": "Loose threads hang from the cuff, so the polite suit seems to be coming undone."
+        },
+        {
+          "x": 43,
+          "y": 77,
+          "label": "Frayed Skirt Hem",
+          "description": "The skirt ends in the same broken edge, which makes the damage look planned and even elegant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 22,
+          "label": "Strong Grey Shoulder",
+          "description": "A broad shoulder gives the plain grey suit its authority before the face is noticed."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Close Jacket Front",
+          "description": "The jacket closes smoothly at the waist with very little decoration."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Pooling Trousers",
+          "description": "The trousers gather over the shoes, so the strict upper half ends in a soft puddle of cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 18,
+          "label": "High White Collar",
+          "description": "The wrapped collar appears in white, where it recalls a bandage as much as a raincoat."
+        },
+        {
+          "x": 72,
+          "y": 30,
+          "label": "Sleeve Strap",
+          "description": "A strap circles the upper arm, moving a detail usually found at the wrist."
+        },
+        {
+          "x": 46,
+          "y": 84,
+          "label": "Trailing Belt End",
+          "description": "One end of the belt hangs almost to the floor and draws a long line down the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-17.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 22,
+          "label": "Tailored Shoulder",
+          "description": "The black jacket has a clear square shoulder that sets up the narrow waist below."
+        },
+        {
+          "x": 46,
+          "y": 38,
+          "label": "Leather Waist Wrap",
+          "description": "A band of leather wraps the middle over the suit and works like a corset worn outside."
+        },
+        {
+          "x": 60,
+          "y": 77,
+          "label": "Hanging Side Panels",
+          "description": "Long strips of cloth fall beside the leg and move separately from the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-18.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 18,
+          "label": "Soft Cowl Neck",
+          "description": "Loose grey mohair gathers at the neck, a gentle answer to the stiff leather collars."
+        },
+        {
+          "x": 28,
+          "y": 57,
+          "label": "Oversized Cuff",
+          "description": "The cuff hangs open well past the hand, so the jumper seems to be slipping away."
+        },
+        {
+          "x": 46,
+          "y": 74,
+          "label": "Ragged Skirt Hem",
+          "description": "The hem is broken into uneven threads, matching the torn knitwear in white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-19.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 22,
+          "label": "Straight Shoulder Line",
+          "description": "The blue-grey jacket holds a flat, wide shoulder that makes the head look small."
+        },
+        {
+          "x": 30,
+          "y": 53,
+          "label": "Extended Sleeve",
+          "description": "The sleeve runs past the wrist and covers part of the hand."
+        },
+        {
+          "x": 47,
+          "y": 77,
+          "label": "Long Matching Trousers",
+          "description": "Trousers in the same cloth reach the floor and complete one of the plainest suits in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw25/matieres-fecales-aw25-20.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 10,
+          "label": "Feathered Horns",
+          "description": "White feathered horns spread from the head, turning a monster shape into something close to a halo."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Wrapped White Dress",
+          "description": "Bands of white cloth cross and wrap the body, somewhere between a bandage and a gown."
+        },
+        {
+          "x": 47,
+          "y": 77,
+          "label": "Tulle Hem",
+          "description": "Layers of tulle spill out below the wrapping and bring in the idea of a bride."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Matières Fécales",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Body Politics & Corporeal Interventions | Gender Deconstruction & Fluidity",
+    "theories": "Bodily Autonomy and Transgression | The Grotesque and Abject",
+    "gender": "Womenswear | Menswear",
+    "materials": "Bovine & Exotic Skins | Animal Protein Fibres",
+    "geography": "Paris (Chambre Syndicale) | Private / Salon Presentation",
+    "anatomy": "Tailored Rigidity | Architectural Shielding and Armour",
+    "format": "Salon / Intimate Appointment"
+  },
+  "notes": {
+    "provenance": "Hannah Rose Dalton and Steven Raj Bhaskaran met while studying fashion in Montreal and have worked together for about ten years. They became known through images of themselves, with shaved heads, painted faces and dark eyes, and sold small runs of clothes online under the name Fecal Matter. A small collection for Selfridges followed in 2019. In 2024 they joined the brand development arm of Dover Street Market Paris, and the French version of the name was used for this debut.\n\nThe collection, called The Other, was their first runway show and the first they designed for mass production. It was presented twice on the afternoon of 7 March 2025 in the gilded rooms of the Hôtel Le Marois, a nineteenth-century mansion near the Champs-Élysées. The cast included people from the designers' own circle, and the make-up carried their look to everyone: white paint, black eyes and smeared red lipstick.\n\nThe clothes were built on cutting. Black wool jackets had darts, square shoulders and long flared sleeves that open with zips (looks 1 and 8). Trench coats came in black, white and leather, closed high at the neck with a wrapped scarf collar (looks 3, 6, 9 and 16). Knitwear was finished with torn edges (looks 12 and 18), and a bouclé suit was left to fray at the cuffs and hem (look 14). Christian Louboutin made the shoes, including a pump with a curved heel and a very high platform boot. The designers named Alexander McQueen, Rick Owens and the image maker Nick Knight as influences. Dalton closed the show in a winged wedding dress.",
+    "strategy": "The pair arrived with something most new labels have to buy, which is attention. They had about 716,000 followers on Instagram, had modelled for Rick Owens and Converse, designed costumes for a Berlin revue directed by Jean Paul Gaultier and dressed dancers for Madonna. What they did not have was proof that they could run a clothing business.\n\nDover Street Market Paris supplied the missing half. Its brand development arm handles production, sales and distribution for small labels, and its head, Adrian Joffe, said there were no fixed commercial targets for this collection. That gave the designers time, and a route into shops, without asking them to be more polite.\n\nThe show was planned to change the subject from faces to clothes. A salon setting kept guests close enough to see seams. The range covered what a shop needs, from trench coats, bombers and suits to knitwear, bags, T-shirts and shoes, so a customer could enter through one jacket without taking on the whole look. The Louboutin partnership gave a young label a shoe it could not have developed alone, and tied it to one of the best-known names in Paris.\n\nNo sales figures have been published. The visible results are strong. The collection went on sale at Dover Street Market and other shops, the label kept its place on the Paris calendar, and in 2026 Zendaya wore the closing look to a New York premiere. As a launch, it worked, because it turned a following into a wardrobe. The cost is dependence. The label's production, selling and showroom sit with one partner, and its founders' faces are still its strongest advertisement.",
+    "critique": "This is one of the more convincing debuts of its decade, and the reason is restraint. Two people who could have shocked the room chose to show that they can cut a coat.\n\nThe wool jacket and skirt at the start (look 1) carry the argument. The shoulder is hard, the waist is close and the flared cuff falls over the hand like a second skirt. It looks severe, but it would fit a client who has never heard of the designers. The white bouclé suit (look 14) is cleverer still, because it takes the uniform of the Paris bourgeoisie and lets it come apart at the edges without turning it into a joke.\n\nThe received view is that the clothes were a surprise after the faces. That is only half fair. The debt to McQueen and Owens is heavy, and it is most visible in the funnel collars and long leather coats (looks 5 and 9), which are handsome but could belong to either of them. The label's own handwriting is clearer in the knits and in the curved heel, where the body seems to have grown the garment.\n\nThere are weaker moments. The T-shirt printed with a face and a red slogan (look 7) says aloud what the tailoring had already made clear. Three trench coats with the same collar also feel like a product range being laid out.\n\nIts legacy is likely to be useful. The show separated a frightening appearance from bad manners or bad work, and gave people who dress outside the rules a serious wardrobe. It asks the industry to admit that taste and conformity are different things.",
+    "theory": "Susan Stryker is an American historian who helped to found transgender studies, the academic field that looks at gender from the point of view of trans people.\n\nHer best-known essay, \"My Words to Victor Frankenstein above the Village of Chamounix\", began as a performance in 1993 and was printed in 1994. Trans people had often been insulted as unnatural, like the creature in Mary Shelley's novel. Stryker did not answer that they were natural after all. She accepted the comparison and spoke as the creature. Her point is that a hurtful word loses force when the person it was aimed at picks it up and uses it. She also asks who decided what counts as natural, since every body is shaped by care, medicine, habit and clothes.\n\nThink of a school nickname meant to wound. Denying it can keep it alive. When the person signs their own drawings with it, the joke stops working, because it now belongs to somebody else.\n\nClothes can do this in public. An outfit may hide what others mock, or it may show it so calmly that the mockery looks foolish.\n\nThe designers' whole method follows that second path. Their name is an insult they gave themselves. The horned headpiece worn with a strict black suit (look 8) puts a monster's outline on office clothes, and the painted face above a plain grey suit (look 15) does the same with less. In the white look with feathered horns (look 20), the strange figure is dressed almost as a bride, so she is honoured where a story would usually chase her away.\n\nThe match has limits. Stryker wrote about trans lives and about real danger, and the make-up here can be washed off. The designers speak about anyone treated as an outsider, which is a wider and safer group. A costly coat also protects its wearer in ways that most people called monsters have never had."
+  },
+  "vibes": [
+    "post-human glamour",
+    "white face paint",
+    "raised shoulders",
+    "curved heels",
+    "bourgeois tailoring"
+  ],
+  "photo_credit": "Courtesy of Matières Fécales",
+  "sources": [
+    {
+      "author": "Luke Leitch",
+      "title": "Matières Fécales Fall 2025 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2025-03-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/matieres-fecales",
+      "type": "review",
+      "note": "Review with comments from the designers. Subscriber access."
+    },
+    {
+      "title": "Matières Fécales Fall 2025 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/matieres-fecales/slideshow/collection",
+      "type": "archive",
+      "note": "38 runway photos, credited Courtesy of Matières Fécales."
+    },
+    {
+      "author": "Jake Silbert",
+      "title": "Matières Fécales on the runway",
+      "publication": "Highsnobiety",
+      "url": "https://www.highsnobiety.com/p/matieres-fecales-runway/",
+      "type": "article",
+      "note": "Undated on the page. Report on the first runway show and the move to Dover Street Market Paris."
+    },
+    {
+      "title": "Matières Fécales makes a splash at Paris Fashion Week",
+      "publication": "AFP (via FashionUnited)",
+      "date": "2025-03-10",
+      "url": "https://fashionunited.com/news/fashion/matieres-fecales-makes-a-splash-at-paris-fashion-week/2025031064899",
+      "type": "article",
+      "note": "Agency report on the show, the venue and the first collection for mass production."
+    },
+    {
+      "author": "Miles Socha",
+      "title": "Matières Fécales Is Joining Dover Street Market Paris' Brand Development Roster",
+      "publication": "WWD (via Yahoo)",
+      "date": "2025-02-18",
+      "url": "https://au.lifestyle.yahoo.com/exclusive-mati-res-f-cales-060000347.html",
+      "type": "interview",
+      "note": "Interview with the designers and Adrian Joffe on what the partnership covers."
+    },
+    {
+      "author": "Diane Pernet",
+      "title": "Matières Fécales: From Provocation to Precision",
+      "publication": "A Shaded View on Fashion",
+      "date": "2025-08-22",
+      "url": "https://ashadedviewonfashion.com/2025/08/22/matieres-fecales-from-provocation-to-precision/",
+      "type": "interview",
+      "note": "Carries the designers' statement on The Other, where it was sold and who made the shoes."
+    },
+    {
+      "author": "Elliot Hoste",
+      "title": "Matières Fécales holiday campaign, first look",
+      "publication": "Dazed",
+      "date": "2026-12-23",
+      "url": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent",
+      "type": "article",
+      "note": "Looks back on the label's 2026."
+    },
+    {
+      "author": "Ella O'Keeffe",
+      "title": "Matières Fecales Refuses To Cave To Pressure",
+      "publication": "Coveteur",
+      "date": "2026-08-17",
+      "url": "https://coveteur.com/matieres-fecales-interview",
+      "type": "interview",
+      "note": "On the label's history and custom work."
+    },
+    {
+      "title": "A Radical Transformation: Susan Stryker's Fight for Trans Visibility",
+      "publication": "Cal Alumni Association",
+      "url": "https://alumni.berkeley.edu/susan-stryker/",
+      "type": "article",
+      "note": "Undated. University of California, Berkeley alumni history, read for the 1993 performance and the argument of the essay."
+    },
+    {
+      "title": "When Monsters Speak: A Susan Stryker Reader",
+      "publication": "Duke University Press",
+      "date": "2024-07-30",
+      "url": "https://dukeupress.edu/when-monsters-speak",
+      "type": "book",
+      "note": "Publisher's page for the collected essays, edited by McKenzie Wark."
+    },
+    {
+      "author": "Perry Zurn",
+      "title": "Trans Philosophy",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2024-10-08",
+      "url": "https://plato.stanford.edu/entries/trans/",
+      "type": "article",
+      "note": "Read for the monster as a figure in early trans writing, and for the 1994 citation."
+    }
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/matieres-fecales/slideshow/collection"
+  }
+}

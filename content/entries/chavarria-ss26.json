@@ -1,0 +1,611 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chavarria-ss26",
+  "title": "Willy Chavarria SS 2026",
+  "subtitle": "Huron",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Willy Chavarria named this Paris show after Huron, the small Californian farming town where he grew up. It opened with men kneeling in white T-shirts, a protest about the treatment of migrants, then filled the room with bright, generous suits and dresses.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Green Draped Suit",
+          "description": "The green jacket is very wide but soft at the shoulder, so the size looks relaxed and not aggressive."
+        },
+        {
+          "x": 51,
+          "y": 9,
+          "label": "Wide-Brimmed Hat",
+          "description": "A flat black hat with a pale flower gives the suit the ceremony of a portrait."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Pink Tie",
+          "description": "A pale pink tie over a lilac shirt sets three gentle colours against the strong green."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Gold Satin Trench",
+          "description": "The trench shines like metal and slips off a sober grey suit, joining workwear shape and evening cloth."
+        },
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Grey Suit Underneath",
+          "description": "The plain grey tailoring keeps the shiny coat from becoming a costume."
+        },
+        {
+          "x": 64,
+          "y": 70,
+          "label": "Long Coat Panel",
+          "description": "One side of the coat hangs low and swings behind the leg as the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Soft Grey Jacket",
+          "description": "The long grey jacket drops from a broad shoulder and leaves plenty of air around the body."
+        },
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Bright Blue Shirt",
+          "description": "Shirt and tie in the same blue make a single block of colour inside the grey."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Wide Pink Trousers",
+          "description": "High pink trousers with deep folds fall straight to the shoe and carry the zoot suit line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Raised Collar",
+          "description": "The collar of the pink trench dress stands up around the neck like protection from weather."
+        },
+        {
+          "x": 49,
+          "y": 43,
+          "label": "Matching Belt",
+          "description": "A narrow belt in the same cloth draws the waist in without breaking the colour."
+        },
+        {
+          "x": 69,
+          "y": 66,
+          "label": "Dark Handbag",
+          "description": "A stiff dark handbag shows that accessories were part of the offer in this show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Pointed Shirt Collar",
+          "description": "The long pointed collar brings a 1970s work shirt into a very precise dress."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Gathered Waist",
+          "description": "Fine gathers at the waist let the blouse move while the skirt stays narrow."
+        },
+        {
+          "x": 47,
+          "y": 87,
+          "label": "Blue Tights and Pumps",
+          "description": "Bright blue legs and shoes cut the soft yellow and make the outfit graphic."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Open Pink Shirt",
+          "description": "A pink shirt spreads its collar over the jacket and softens the formal suit."
+        },
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Pinstriped Pale Jacket",
+          "description": "Fine stripes run down a pale jacket that is long, light and loose."
+        },
+        {
+          "x": 51,
+          "y": 74,
+          "label": "Full Pleated Trousers",
+          "description": "The trousers are wide from the hip and gather slightly at the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 32,
+          "label": "Large Pink Blazer",
+          "description": "The pink blazer is wide enough to hold a second jacket underneath."
+        },
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Striped Under-Jacket",
+          "description": "A dark striped jacket shows inside the pink one, so two suits are worn as one."
+        },
+        {
+          "x": 51,
+          "y": 64,
+          "label": "Wide Cropped Bottoms",
+          "description": "Dark cloth falls wide and straight to the knee, somewhere between shorts and a skirt, above long socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Pinstripe Jacket",
+          "description": "The dark jacket with bold stripes recalls the dressed-up city suits of the 1940s."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Orange Shirt",
+          "description": "An orange shirt opens over a white vest and brings heat to the dark cloth."
+        },
+        {
+          "x": 68,
+          "y": 46,
+          "label": "Folded Shirt Cuff",
+          "description": "Orange and white cuffs are turned back over the sleeve like a small celebration."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Buttoned Collar",
+          "description": "A neat collar with small buttons gives the red satin dress the start of a work shirt."
+        },
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Fitted Waist Seam",
+          "description": "The seam pulls the satin in and sets off a long narrow skirt."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Red Satin Column",
+          "description": "The skirt drops in one shining line below the knee, strict in cut and rich in surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Blue Satin Trench",
+          "description": "A dark blue satin coat hangs from the shoulders and catches the light at each fold."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Striped Tie",
+          "description": "A wide striped tie sits on a white shirt and keeps the look close to office dress."
+        },
+        {
+          "x": 59,
+          "y": 47,
+          "label": "Hanging Keys",
+          "description": "A chain of keys at the belt points to caretakers, drivers and other people who open doors for work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "Navy Blazer",
+          "description": "The short navy blazer has a square shoulder and is left open over a patterned collar."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Green Pleated Shorts",
+          "description": "Very full green shorts reach the knee and turn formal cloth into summer clothing."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Long Dark Socks",
+          "description": "High socks and polished loafers give the shorts a school or uniform feeling."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Yellow Leather Trench",
+          "description": "The leather is a soft butter yellow and is cut like a dress with short full sleeves."
+        },
+        {
+          "x": 54,
+          "y": 40,
+          "label": "Buckled Leather Belt",
+          "description": "The belt gathers the thick leather and gives a protective coat a clear waist."
+        },
+        {
+          "x": 67,
+          "y": 69,
+          "label": "Matching Yellow Bag",
+          "description": "A large bag in the same yellow leather turns one colour into a full set to buy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Grey Double-Breasted Trench",
+          "description": "A grey trench wraps deeply across the chest and has a strong shoulder."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Tied Fabric Belt",
+          "description": "The belt is knotted instead of buckled, which loosens a very formal coat."
+        },
+        {
+          "x": 65,
+          "y": 49,
+          "label": "Blue Folded Bag",
+          "description": "A bright blue bag held under the arm is the only colour in the outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Green Zipped Jacket",
+          "description": "A light green jacket with a zip comes straight from everyday workwear and sport."
+        },
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Red and Pink Collars",
+          "description": "A red polo and a pink shirt show at the neck, so small layers do the decorating."
+        },
+        {
+          "x": 58,
+          "y": 50,
+          "label": "Key Chain",
+          "description": "Keys hang from the waistband and keep the idea of labour visible on clean dark trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-15.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Green Leather Jacket",
+          "description": "Shiny green leather gives a simple coach jacket the weight of a luxury garment."
+        },
+        {
+          "x": 51,
+          "y": 8,
+          "label": "White Trucker Cap",
+          "description": "The printed white cap brings in farm and factory dress above a shirt and tie."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Purple Tie",
+          "description": "A dark shiny tie runs down the bright blue shirt and formalises a casual jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Blue Leather Shirt Dress",
+          "description": "The dress has the pockets and collar of a work shirt but is made in glossy blue leather."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Seamed Waist",
+          "description": "Seams bring the leather close to the waist and hips without a belt."
+        },
+        {
+          "x": 65,
+          "y": 49,
+          "label": "Brown Folded Bag",
+          "description": "A soft brown bag held at the side adds an old, handled look to the shiny dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-17.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 36,
+          "label": "WILLY Sweatshirt",
+          "description": "The designer's first name takes the place of a team name on a red and white sports top."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Double Waistbands",
+          "description": "Two waistbands printed with the surname are shown one above the other, as in 1990s street style."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Red Sports Trousers",
+          "description": "Loose red trousers with white stripes stop above the ankle and show the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-18.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Los Angeles Star Print",
+          "description": "A star graphic with the two brand names links the sweatshirt to souvenir shops and team shirts."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Pale Long Shorts",
+          "description": "Wide shorts fall below the knee, a familiar shape in Mexican-American street dress."
+        },
+        {
+          "x": 49,
+          "y": 90,
+          "label": "Black Rounded Shoes",
+          "description": "Heavy black shoes with a smooth rounded front close the outfit with a futuristic note."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-19.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Rose-Printed Shirt",
+          "description": "Large pink and red flowers cover the shirt and continue without a break into the trousers."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Closed Jacket Front",
+          "description": "The jacket fastens neatly, so a loud print keeps the discipline of a suit."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Straight Printed Trousers",
+          "description": "The flowers run to the floor and turn the whole body into one pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chavarria-ss26/chavarria-ss26-20.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 27,
+          "label": "Off-the-Shoulder Neckline",
+          "description": "A wide neckline sits below the shoulders and recalls dresses worn for family parties."
+        },
+        {
+          "x": 29,
+          "y": 42,
+          "label": "Balloon Sleeves",
+          "description": "Huge gathered sleeves give the yellow dress its volume and its sense of celebration."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Textured Yellow Skirt",
+          "description": "The crinkled cloth falls in a full bell and catches the light all over its surface."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Willy Chavarria",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Post-Colonialism & Diasporic Narratives | Activism & Crisis Response",
+    "theories": "Identity and Subjectivity | Globalisation and Diaspora",
+    "gender": "Menswear | Womenswear",
+    "materials": "Animal Protein Fibres | Bovine & Exotic Skins",
+    "geography": "Paris (Chambre Syndicale) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Oversized Silhouettes | Suspended Drape",
+    "format": "Traditional Runway | Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Willy Chavarria is a Mexican-American designer who founded his New York label in 2015. Huron, his second runway show in Paris, was held at the Salle Pleyel concert hall on Friday 27 June 2025. It carries the name of the farming town in Fresno County, California, where he grew up. The invitation copied the look of an immigration summons, but its text affirmed a right to belong.\n\nThe opening had no fashion display in the usual sense. Thirty-five men in white T-shirts, made with the American Civil Liberties Union, walked in and knelt, a reference to images of deported migrants in prisons in El Salvador. The singer and activist Vivir Quintana performed live. Chavarria said backstage that immigration raids were taking place in Huron at that moment, and that members of his family were watching one of his Paris shows for the first time. These photos begin after that scene.\n\nThen came colour. Its shades were taken from factory uniforms around the world, among them green, pink, yellow and bright blue. Men wore large draped suits with wide hats, linked by the designer's Mexican-American background to the zoot suit and Pachuco style of the 1940s (looks 1, 3, 6 and 8). Women's clothes were a bigger part than before, developed with his head of design, Rebeca Mendoza, and cut to follow the body in shirt dresses, leather trench coats and pencil skirts (looks 4, 5, 9, 12 and 16). The shoes revived styles from the French maker Charles Jourdan. A sportswear section with adidas was made with Los Angeles in mind, with graphics by the tattoo artist Sal Preciado (looks 17 and 18).",
+    "strategy": "Chavarria came to this show with momentum. He had won the main American menswear award twice, moved his shows to Paris that January and taken early investment from FAE Fashion Ventures in 2024. The next task was to prove that a designer loved for big suits and politics could run a wider business.\n\nThe show did both jobs at once. The kneeling men guaranteed serious news coverage. What followed was a sales presentation in the best sense, with womenswear, leather, handbags and heels placed beside the tailoring, and adidas pieces at a price more people could reach. Working with Charles Jourdan gave him elegant shoes with a French history at the moment he was asking Paris to accept him.\n\nThe money followed. In October 2025 the Chalhoub Group, a large luxury retailer in the Middle East, bought a minority share alongside FAE. In December 2026 it became known that Kering had also bought a minority share, with Chavarria and his co-founder David Ramirez still the majority owners. The number of shops stocking the label had tripled in about two years. The sums and the sales have not been published.\n\nThere was also a clear failure. In August 2025 Chavarria and adidas apologised for a shoe based on the huarache sandal of a Zapotec community in Oaxaca, made without that community as a partner. For a label that sells respect, this was the most expensive kind of mistake.\n\nThe strategy worked, because it turned conviction into a reason to invest. The risk has grown with it. Every new partner makes the message louder and the standard higher, and customers will notice when the business does not behave like the show.",
+    "critique": "Huron is a powerful show and a very good collection, although the two do not always touch.\n\nThe best clothes make dignity visible. The green suit with a pink tie and a wide black hat (look 1) is enormous, yet it is calm, because the shoulder is soft and the trousers fall in one clean line. It takes space without shouting. The grey jacket over pink trousers (look 3) has the same ease, and it proves that this designer uses colour as well as anyone working in menswear.\n\nThe womenswear is the real advance. The yellow dress with blue tights (look 5) and the red satin column (look 9) are strict, almost severe, and the strictness gives the women authority. The leather trench in butter yellow (look 12) is luxurious without being shy about it.\n\nThe accepted view is that the politics made the show great. It made the opening great. Once the suits arrived, the link to the men on the floor depended on what the audience remembered, since a pink suit does not explain a prison. The designer's answer is that joy resists cruelty, and it is a fair answer, but it asks the clothes to do very little of the arguing.\n\nThe weakest part is the sportswear. Large logos on sweatshirts and shorts (looks 17 and 18) look like any partnership, and they interrupt a collection that had just persuaded us that workers deserve satin.\n\nIts legacy should be good. It reminded a careful industry that a fashion show can name a political event, and that beauty need not be neutral. Whether others follow with the same courage, or only with the same colours, is another question.",
+    "theory": "Gloria Anzaldúa was a Chicana writer from the Texas border. Chicana is a word many Mexican-American women chose for themselves. She was not trained as a philosopher, but her work helped to start Latina feminist philosophy.\n\nBorderlands/La Frontera (1987) begins with the line between the United States and Mexico and then follows it into people's lives. A borderland, for Anzaldúa, is any place where two worlds rub against each other. Someone who grows up there may be told that they are not enough of either. She called this in-between person the new mestiza, using an old Spanish word for mixed ancestry. Living this way hurts, because you are always switching. It also teaches a skill, since you learn to hold two sets of rules in mind and to see what each side cannot see about itself.\n\nThink of a child who translates for a parent at the bank. The task is tiring and unfair. That child also learns more about both languages, and about power, than anybody who only speaks one.\n\nClothes can work as a borderland. A garment may be correct in one place and suspicious in another, and its wearer knows it.\n\nThe suits in this show carry that history. Mexican-American men in the 1940s were attacked for wearing very full suits, which others saw as an insult. In looks 1 and 8 the same generous cut arrives in Paris as elegance, worn with a pocket square and a steady walk. Look 14 goes further in a quieter way, with a green zipped jacket and a bunch of keys at the waist, workwear details that keep the farming town in the room.\n\nThe limits matter. Anzaldúa wrote as a queer woman about pain inside her own culture as well as outside it, and a luxury show cannot hold all of that. Her idea also questions the brand. A borderland is not a style to borrow, and the later quarrel over the Oaxacan sandal showed that a person can stand between two cultures and still have more power than one of them."
+  },
+  "vibes": [
+    "zoot suit volume",
+    "colour as rebellion",
+    "wide-brimmed hats",
+    "factory uniform hues",
+    "Los Angeles sportswear"
+  ],
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Willy Chavarria Spring 2026 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2025-06-27",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-menswear/willy-chavarria",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber access."
+    },
+    {
+      "title": "Willy Chavarria Spring 2026 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-menswear/willy-chavarria/slideshow/collection",
+      "type": "archive",
+      "note": "74 runway photos, credited Umberto Fratini / Gorunway.com."
+    },
+    {
+      "author": "Melquan Ganzy",
+      "title": "Willy Chavarria's Huron evokes the uncertainty of the time",
+      "publication": "CFDA",
+      "date": "2025-06-28",
+      "url": "https://cfda.com/news/willy-chavarrias-huron-evokes-the-uncertainty-of-the-time/",
+      "type": "review",
+      "note": "On the live song, the zoot suit and the adidas pieces."
+    },
+    {
+      "author": "Evan Skovronsky",
+      "title": "An inalienable summons to belong: Willy Chavarria Spring/Summer 2026",
+      "publication": "V Magazine",
+      "date": "2025-06-26",
+      "url": "https://vmagazine.com/article/an-inalienable-summons-to-belong-willy-chavarria-spring-summer-2026/",
+      "type": "review",
+      "note": "On the invitation, the opening and the T-shirts."
+    },
+    {
+      "author": "Angela Baidoo",
+      "title": "Willy Chavarria Spring 2026 Men's Fashion Show Review",
+      "publication": "The Impression",
+      "url": "https://theimpression.com/willy-chavarria-spring-2026-mens-fashion-show-review/",
+      "type": "review",
+      "note": "Undated. Read in part, with comments made backstage."
+    },
+    {
+      "title": "On Willy Chavarria SS26, refined subversion and a menswear succession moment",
+      "publication": "DisneyRollerGirl",
+      "date": "2025-07-04",
+      "url": "https://www.disneyrollergirl.net/willy-chavarria-ss26-menswear-charles-jourdan-omahyra-ralph-lauren-giorgio-armani/",
+      "type": "review",
+      "note": "Fashion blog. The author says they had worked as a consultant for Charles Jourdan."
+    },
+    {
+      "author": "Stephen Garner",
+      "title": "First Look at Willy Chavarria's Fall 2025 Adidas Collab",
+      "publication": "Footwear News (via Yahoo)",
+      "date": "2025-01-24",
+      "url": "https://sg.style.yahoo.com/exclusive-first-look-willy-chavarria-172004775.html",
+      "type": "interview",
+      "note": "On the Paris debut and the adidas partnership."
+    },
+    {
+      "title": "Willy Chavarria Secures Strategic Investment from Chalhoub Group and FAE Fashion Ventures to Accelerate Global Expansion",
+      "publication": "Chalhoub Group",
+      "date": "2025-10-15",
+      "url": "https://www.chalhoubgroup.com/en/media/332/willy-chavarria-secures-strategic-investment-from-chalhoub-group-and-fae-fashion-ventures-to-accelerate-global-expansion",
+      "type": "press-release",
+      "note": "Investor's announcement. Heading and date read."
+    },
+    {
+      "title": "Willy Chavarria Secures Strategic Investment from Chalhoub Group",
+      "publication": "The Impression",
+      "url": "https://theimpression.com/willy-chavarria-secures-strategic-investment-from-chalhoub-group/",
+      "type": "article",
+      "note": "October 2025. On the minority share, the earlier investor and the growth in stockists."
+    },
+    {
+      "title": "Kering Takes Stake in American Fashion Brand Willy Chavarria",
+      "publication": "Modaes",
+      "date": "2026-12-07",
+      "url": "https://www.modaes.com/global/companies/kering-acquires-a-stake-in-the-us-brand-willy-chavarria",
+      "type": "article",
+      "note": "On the Kering share and who controls the label."
+    },
+    {
+      "title": "Mexican-American designer apologizes for sandal design",
+      "publication": "Fortune",
+      "date": "2025-08-14",
+      "url": "https://fortune.com/2025/08/14/mexican-american-designer-adidas-apologizes-huarache-cultural-appropriation/",
+      "type": "article",
+      "note": "On the adidas shoe and the apologies."
+    },
+    {
+      "author": "Manuel Vargas",
+      "title": "Latinx Philosophy",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2018-12-13",
+      "url": "https://plato.stanford.edu/entries/latinx/",
+      "type": "article",
+      "note": "Read for Anzaldúa's place in Latina feminist philosophy."
+    },
+    {
+      "author": "Ellie Anderson, Cynthia Willett and Diana Meyers",
+      "title": "Feminist Perspectives on the Self",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-05-06",
+      "url": "https://plato.stanford.edu/entries/feminism-self/",
+      "type": "article",
+      "note": "Substantive revision of the 1999 entry. Read for the mestiza as an in-between self."
+    }
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-menswear/willy-chavarria/slideshow/collection"
+  }
+}

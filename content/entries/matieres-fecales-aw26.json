@@ -1,0 +1,571 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "matieres-fecales-aw26",
+  "title": "Matières Fécales AW 2026",
+  "subtitle": "The One Percent",
+  "year": 2026,
+  "season": "AW",
+  "published": "2026-12-25",
+  "summary_plain": "In Paris's former stock exchange, Matières Fécales dressed models as the very rich, with pearls, banknotes over their eyes and gloves stained red. The show mocked wealth using clothes that only wealthy people can buy, and it made a small label famous.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 12,
+          "label": "Ribboned Hat and Veil",
+          "description": "A small hat with ribbons and a veil covers the face and sets the tone of an old formal visit."
+        },
+        {
+          "x": 20,
+          "y": 30,
+          "label": "Red-Palmed Glove",
+          "description": "The raised white glove shows a red palm, so a sign of good manners becomes a sign of guilt."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "Tulle Skirt",
+          "description": "A wide black skirt of layered tulle gives the short jacket the outline of a 1950s evening suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-02.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 24,
+          "label": "Capelet Collar",
+          "description": "A wide collar spreads over the shoulders like a small cape, as in post-war couture."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Buttoned Front",
+          "description": "A straight row of buttons keeps the bodice close and proper."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Full Pleated Skirt",
+          "description": "The skirt opens from the waist in deep pleats and ends well below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 19,
+          "label": "Pearl Necklace",
+          "description": "Pearls fill the neckline of the black coat and act as the quickest sign of old money."
+        },
+        {
+          "x": 27,
+          "y": 49,
+          "label": "Stained Opera Gloves",
+          "description": "Long white gloves end in red palms, repeating the accusation made at the start."
+        },
+        {
+          "x": 46,
+          "y": 93,
+          "label": "Bow Pumps",
+          "description": "Large bows on the shoes add a sweet, almost childish finish to a dark outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 18,
+          "label": "Raised Knit Shoulder",
+          "description": "The grey cable knit is built up at the shoulder, so a jumper takes on the posture of a jacket."
+        },
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Diagonal Cables",
+          "description": "Thick cables cross the chest at an angle and lead the eye down to the waist."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Matching Pleated Skirt",
+          "description": "The pleated skirt keeps the outfit in one shade of grey, like a very strict uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Layers of Pearls",
+          "description": "Several strands are piled at the throat until a tasteful gift starts to look like greed."
+        },
+        {
+          "x": 60,
+          "y": 20,
+          "label": "Fluffy Cardigan Shoulder",
+          "description": "The cream cardigan has a soft, hairy surface and a rounded shoulder that recalls a debutante."
+        },
+        {
+          "x": 43,
+          "y": 64,
+          "label": "Pale Tulle Skirt",
+          "description": "Pale tulle spreads below the cardigan and turns daywear into a party dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 38,
+          "label": "CULT Lettering",
+          "description": "The word sits across a grey half-zip jumper, the sort of garment worn in offices and golf clubs."
+        },
+        {
+          "x": 46,
+          "y": 22,
+          "label": "Shirt and Tie",
+          "description": "A neat collar and tie show under the jumper, so the wearer looks ready for a meeting."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Pleated Trousers",
+          "description": "Loose grey trousers complete a banker's weekend outfit with very little change."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 17,
+          "label": "Prosthetic Face",
+          "description": "A moulded face under big blonde hair exaggerates cosmetic surgery until it becomes a mask."
+        },
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Corset Belt",
+          "description": "A stiff white and grey band grips the waist over the shirt and creates the New Look shape."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Wide Tulle Skirt",
+          "description": "The skirt swells far beyond the body, asking for more room than one person needs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 10,
+          "label": "Silver Eye Strip",
+          "description": "A silver strip covers the eyes, so the wearer of the camel coat moves forward without seeing."
+        },
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Tie Belt",
+          "description": "The coat is closed with a loosely knotted belt, a familiar mark of expensive ease."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Cape Panel",
+          "description": "A panel of cloth hangs from the shoulder over the sleeve and turns a classic coat into a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Power Hoodie",
+          "description": "The cream sweatshirt copies the layout of a tourist souvenir and replaces the city with the word POWER."
+        },
+        {
+          "x": 53,
+          "y": 12,
+          "label": "Banknote Mask",
+          "description": "A banknote is fixed over the eyes, linking the cheapest garment here with the richest guests."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Plain Jeans",
+          "description": "Ordinary jeans bring the theme down to street clothes and to a lower price."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-10.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Banknote Jacket",
+          "description": "The jacket is covered with banknotes, so the wearer is dressed directly in cash."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "Black Fringed Skirt",
+          "description": "Dark fringe moves under the stiff paper-like surface and keeps the outfit from becoming a costume."
+        },
+        {
+          "x": 58,
+          "y": 88,
+          "label": "White Bow Shoes",
+          "description": "The large white bows return and connect this look to the pearls and tulle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 13,
+          "label": "Banknote Blindfold",
+          "description": "A note stretched over the eyes turns a perfect businessman into someone who cannot see."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Double-Breasted Front",
+          "description": "Two rows of buttons and a grey cloth give the suit its boardroom manner."
+        },
+        {
+          "x": 34,
+          "y": 55,
+          "label": "Red-Palmed Gloves",
+          "description": "Dark gloves with red palms show below the sleeves and undo the good behaviour of the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 10,
+          "label": "Top Hat",
+          "description": "A tall black hat brings in the cartoon image of a nineteenth-century rich man."
+        },
+        {
+          "x": 47,
+          "y": 40,
+          "label": "White Waistcoat",
+          "description": "A clean white waistcoat divides the tailcoat from the trousers, as in formal evening dress."
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "label": "Coat Tail",
+          "description": "The tail of the coat falls behind the leg and lengthens the figure as it walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 18,
+          "label": "Lowered Hood",
+          "description": "A large hood rests around the neck, ready to cover the painted face."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Seamed Waist",
+          "description": "A seam shapes the black robe at the waist, so a ritual garment still has a tailor's cut."
+        },
+        {
+          "x": 43,
+          "y": 90,
+          "label": "Floor-Length Hem",
+          "description": "The cloth reaches the ground and makes the walk look like a slow glide."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 25,
+          "label": "Red CULT Print",
+          "description": "Red letters mark a black zipped hoodie and turn ordinary sportswear into a membership badge."
+        },
+        {
+          "x": 47,
+          "y": 15,
+          "label": "Covered Mouth",
+          "description": "A black band across the mouth suggests that members of this group are not meant to speak."
+        },
+        {
+          "x": 58,
+          "y": 87,
+          "label": "Red-Soled Heel",
+          "description": "A flash of red under the heel repeats the colour of the gloves in the first part."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 17,
+          "label": "Buckled Collar",
+          "description": "Straps close the cream shearling jacket at the neck like protective clothing."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Hem Straps",
+          "description": "More straps pull the lower edge in and give the soft jacket a firm outline."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "Pale Leather Skirt",
+          "description": "A smooth pale skirt keeps the look close to one colour and lets the shaggy edges stand out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-16.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 22,
+          "label": "Shaggy Sleeves",
+          "description": "Long fibres hang from the sleeves of the charcoal dress and blur the edge of the arms."
+        },
+        {
+          "x": 46,
+          "y": 41,
+          "label": "Plain Knitted Body",
+          "description": "The centre of the dress stays quiet, which makes the wild sleeves look more extreme."
+        },
+        {
+          "x": 70,
+          "y": 76,
+          "label": "Torn Hem",
+          "description": "The hem trails off in ragged pieces, bringing back the damage seen in the first collection."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-17.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Ribbed Grey Knit",
+          "description": "Fine ribs follow the body and turn a simple jumper into something like armour plating."
+        },
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Firm Waistband",
+          "description": "A clear band marks the waist and separates two shades of grey."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "Grey Tailored Trousers",
+          "description": "Straight trousers keep the outfit calm after the masks and slogans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-18.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 21,
+          "label": "Square Cape Shoulder",
+          "description": "The shoulder of the grey coat is wide and flat, so the body beneath almost disappears."
+        },
+        {
+          "x": 66,
+          "y": 41,
+          "label": "Arm Slit",
+          "description": "A slit lets the arm come through the cape and gives a closed garment one practical opening."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Clean Long Hem",
+          "description": "The coat ends in a straight line at the calf with no trimming at all."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-19.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 17,
+          "label": "Tall Open Collar",
+          "description": "The collar of the grey gown rises beside the face and opens in front, like a portrait from an Elizabethan court."
+        },
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Darted Bodice",
+          "description": "Visible darts shape the wool closely around the ribs without decoration."
+        },
+        {
+          "x": 31,
+          "y": 52,
+          "label": "Bell Sleeves",
+          "description": "The sleeves widen toward the hand and balance the great width of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/matieres-fecales-aw26/matieres-fecales-aw26-20.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 18,
+          "label": "Ivory Standing Collar",
+          "description": "In ivory the same collar looks softer and closer to a wedding or a coronation."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Bodice Seams",
+          "description": "Curved seams draw the waist in and show how much of the effect comes from cutting."
+        },
+        {
+          "x": 46,
+          "y": 77,
+          "label": "Full Wool Skirt",
+          "description": "The heavy skirt falls in deep folds and holds its shape as the model moves."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Matières Fécales",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism | Anti-Consumerism & Institutional Critique",
+    "theories": "Class Distinctions and Signalling | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear | Menswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "Paris (Chambre Syndicale) | French Bourgeois Tradition",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Theatrical Stage Performance"
+  },
+  "notes": {
+    "provenance": "The One Percent was the third runway show by Hannah Rose Dalton and Steven Raj Bhaskaran, who work as Matières Fécales. It took place in Paris on 3 March 2026 at the Palais Brongniart, a columned building that once held the city's stock exchange. The title came from an Oxfam report on how much of the world's wealth belongs to the richest one per cent. The designers also had a private reason for the subject, because one of them grew up in a rich family and the other in a modest one.\n\nThe show was arranged in three parts. The first presented a wealthy household in near-couture clothes: capelets, full tulle skirts, pearls and ribboned hats (looks 1 to 5). Banknotes covered eyes and mouths, white opera gloves had red palms (looks 1 and 3), and a businessman wore dark gloves with the same stain (look 11). One model wore a prosthetic face under a cloud of blonde hair (look 7). The middle part was a ceremony, with hooded robes and sweatshirts marked CULT, and the group gathered in a circle (looks 13 and 14). The last part imagined the future through round high shoulders, darted wool dresses and wide gowns with an Elizabethan outline (looks 18 to 20).\n\nThe cast mixed professional models with well-known figures. Michèle Lamy, the tech entrepreneur Bryan Johnson, known for trying to slow his own ageing, and the couture collector Daphne Guinness all walked, and Guinness was helped round the room by guests. The clothes refer openly to earlier fashion, including Christian Dior's New Look, John Galliano, Alexander McQueen and the Balenciaga of Demna.",
+    "strategy": "By its third season the label had a partner, a place on the Paris calendar and a loyal following, but it was still a name for insiders. Dover Street Market Paris handled its production, sales and distribution. What it needed was one idea that people outside fashion could repeat.\n\nThe One Percent was that idea. The title explains itself, the building was a former stock exchange, and a banknote tied over the eyes can be understood in a photograph the size of a stamp. The cast gave each kind of reader somebody to argue about. The hoodies marked CULT and POWER did a quieter job, because they carried the theme on garments that cost less to make and are easier to sell than a gown.\n\nThe label publishes no sales figures, so the outcome has to be read from attention and orders. Both rose. In 2026 it dressed Lady Gaga for the Grammys, Demi Moore for Cannes and Sarah Paulson for the Met Gala, with a banknote mask that quoted this show. A private bridal commission followed, the first the designers had made. In December they returned to The One Percent for a holiday campaign, which suggests the collection was still the clearest thing they had to sell.\n\nThe strategy worked very well, because it gave a difficult name a simple story. The price is a contradiction the label will have to manage. Custom gowns for celebrities and private clients are paid for by the group the show attacks. If the satire softens, customers who came for the anger may leave. If it stays sharp, the next show has to be louder. A business built on outrage has to keep finding new things to be outraged by.",
+    "critique": "The One Percent is a brilliant piece of theatre and a slightly less brilliant collection, because its best joke is told in the first ten minutes.\n\nThat joke is excellent. A polite capelet, a tulle skirt and a string of pearls are finished with a white glove whose palm is red (look 1). Nothing else is needed. The cut is good enough for the client being mocked, which is what makes the insult land. The businessman with a banknote across his eyes (look 11) is as clear as a cartoon in a newspaper, and just as quick.\n\nThe show has been praised as brave. It is worth asking who was at risk. A room of fashion guests can enjoy seeing the rich insulted, since most people in it can decide that the word means somebody else. Satire bites when the audience feels accused, and here it was mostly entertained.\n\nThe middle section is the weakest. Hooded robes and sweatshirts reading CULT (looks 6, 13 and 14) suggest a threat without saying whether these people serve power or resist it. The uncertainty may be deliberate, but the clothes are too familiar to hold the question. The jacket papered with money (look 10) also explains what the masks had already said.\n\nThe end recovers. The grey and ivory wool gowns with open collars and darted waists (looks 19 and 20) need no props. They are severe, strange and beautifully balanced, and they show what this label could be known for when the banknotes are put away.\n\nIts influence was quick, since the mask travelled further than any of the clothes. That is good for the argument and risky for the designers, who deserve to be remembered for the gowns.",
+    "theory": "Antonio Gramsci was an Italian thinker and politician. He was imprisoned by Mussolini's fascist government and filled his Prison Notebooks, written between 1929 and 1935, with ideas about how power lasts.\n\nHis best-known idea is hegemony. The word means leadership that has become so accepted that it hardly looks like power. A ruling group can use police and prisons, but force alone is tiring. It lasts longer if schools, newspapers, churches and customs teach everyone to see its way of life as normal. Gramsci called the result common sense, the everyday beliefs people hold without having examined them. He thought common sense was mixed, with some good sense inside it, so it could be questioned and changed.\n\nThink of the phrase \"dress for the job you want\". It sounds like friendly advice. It also teaches people that the clothes of those in charge are the correct ones, and nobody had to give an order.\n\nFashion is full of such lessons. Pearls, a neat grey suit and white gloves are only objects, yet many people read them as signs of good character.\n\nThe show takes those signs and spoils them. The capelet and veil in look 1 are the picture of respectability until the glove opens and shows a red palm. In look 11 the suit is perfect and the wearer is blinded by money, so authority is shown as something that cannot see. The hoodie declaring love for power (look 9) dresses the same desire in ordinary clothes, which is close to Gramsci's point that people outside the ruling group may carry its values too.\n\nThe idea also turns on the show itself. Gramsci would notice that luxury fashion is one of the places where admiration for the rich is taught. A satire sold as an expensive gown may loosen that lesson, or it may prove that the system can sell even its own mockery. He was writing about whole societies and political parties, so a runway can only illustrate his argument, not test it."
+  },
+  "vibes": [
+    "banknote blindfolds",
+    "red-palmed gloves",
+    "pearls and ribbons",
+    "cult hoodies",
+    "couture satire"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "sources": [
+    {
+      "author": "Luke Leitch",
+      "title": "Matières Fécales Fall 2026 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-03-03",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/matieres-fecales",
+      "type": "review",
+      "note": "Review of the show at the Palais Brongniart. Subscriber access."
+    },
+    {
+      "title": "Matières Fécales Fall 2026 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/matieres-fecales/slideshow/collection",
+      "type": "archive",
+      "note": "56 runway photos, credited Filippo Fior / Gorunway.com."
+    },
+    {
+      "author": "Léa Zetlaoui",
+      "title": "Matières Fécales showcases the power of money",
+      "publication": "Numéro",
+      "date": "2026-03-04",
+      "url": "https://numero.com/en/fashion/fashion-week-en/matieres-fecales-showcases-the-power-of-money/",
+      "type": "review",
+      "note": "On the three acts, the Oxfam report and the cast."
+    },
+    {
+      "author": "Miles Socha",
+      "title": "Matières Fécales Is Joining Dover Street Market Paris' Brand Development Roster",
+      "publication": "WWD (via Yahoo)",
+      "date": "2025-02-18",
+      "url": "https://au.lifestyle.yahoo.com/exclusive-mati-res-f-cales-060000347.html",
+      "type": "interview",
+      "note": "On what the partnership covers."
+    },
+    {
+      "author": "Elliot Hoste",
+      "title": "Matières Fécales holiday campaign, first look",
+      "publication": "Dazed",
+      "date": "2026-12-23",
+      "url": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent",
+      "type": "article",
+      "note": "On the label's 2026 and the campaign that returned to this collection."
+    },
+    {
+      "author": "Ella O'Keeffe",
+      "title": "Matières Fecales Refuses To Cave To Pressure",
+      "publication": "Coveteur",
+      "date": "2026-08-17",
+      "url": "https://coveteur.com/matieres-fecales-interview",
+      "type": "interview",
+      "note": "On custom work and the first bridal commission."
+    },
+    {
+      "title": "Matières Fécales Wants To Be Fashion's Most Extreme Brand",
+      "publication": "W Magazine",
+      "url": "https://www.wmagazine.com/fashion/matieres-fecales-spring-2027-collection-designers-interview",
+      "type": "interview",
+      "note": "Date and author not noted. Read in part, on the origin of The One Percent and what it did for the label."
+    },
+    {
+      "author": "James Martin",
+      "title": "Antonio Gramsci",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2023-01-13",
+      "url": "https://plato.stanford.edu/entries/gramsci/",
+      "type": "article",
+      "note": "Read for hegemony, common sense and the Prison Notebooks."
+    }
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/matieres-fecales/slideshow/collection"
+  }
+}

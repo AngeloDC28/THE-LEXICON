@@ -84,3 +84,8 @@ easiest to find), then the most famous older shows, then the rest.
   sales figures, so each Strategy says so and reasons from awards, grants,
   stockists, prices and partners. The one reported figure is the AllSaints
   Group's revenue. 9 shows on the new format.
+- 2026-12-25: round 16, four new shows written in this format from the
+  start (Matières Fécales AW25 and AW26, Martine Rose SS19, Willy Chavarria
+  SS26). None of the three labels publishes sales, so the outcomes rest on
+  sourced investments, stockist counts, prices, commissions and
+  appointments. 13 shows on the new format.

@@ -1,0 +1,617 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rose-ss19",
+  "title": "Martine Rose SS 2019",
+  "subtitle": "The Street Party",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Martine Rose closed a quiet square in north London on a Sunday evening in June 2018 and held her menswear show in the road, with neighbours in the front row. Rave shirts, leopard print and big leather coats turned local memories into fashion.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Leopard and Satin Jacket",
+          "description": "Leopard panels sit inside black and white sporty sleeves, so a tracksuit top meets a nightclub jacket."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Striped Trousers",
+          "description": "Red and black stripes run down the leg and push the outfit further than good taste would allow."
+        },
+        {
+          "x": 47,
+          "y": 93,
+          "label": "Chained Loafers",
+          "description": "Square-toed black loafers with a chain bring back a smart shoe from an earlier London night out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Large Leather Coat",
+          "description": "The dark leather coat is cut wide and long, like something borrowed from an older relative."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Laced Patterned Top",
+          "description": "A printed top opens along one side with cut strips, showing glimpses of the layer below."
+        },
+        {
+          "x": 54,
+          "y": 68,
+          "label": "Painted Squiggle Jeans",
+          "description": "A loose white line wanders down pale jeans as if somebody had drawn on them for fun."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Rave Flyer Shirt",
+          "description": "The shirt is printed with a patchwork of flyers, turning paper handed out at parties into cloth."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Red Tracksuit Trousers",
+          "description": "Bright red trousers with black inside panels mix sportswear with motorcycle clothing."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "White Trainers",
+          "description": "Plain white trainers keep the busy shirt and trousers grounded in everyday dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Quilted Tailored Jacket",
+          "description": "A formal jacket shape is padded all over, so it sits between a blazer and a winter coat."
+        },
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Striped Red Shirt",
+          "description": "A narrow striped shirt shows at the neck and adds a flash of colour to the brown jacket."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Pale Flared Jeans",
+          "description": "Light jeans widen slightly over the boots and give the heavy jacket a longer line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Oversized Navy Blazer",
+          "description": "The blazer hangs well away from the shoulders, a shape that suggests a borrowed suit."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Zipped Blue Shirt",
+          "description": "A blue striped shirt closes with a zip, which makes office wear feel like sportswear."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Leopard Trousers",
+          "description": "High leopard trousers turn a plain navy jacket into an outfit for being looked at."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Argyle Jumper",
+          "description": "The jumper takes the diamond pattern of golf clubs and enlarges it in green, red and cream."
+        },
+        {
+          "x": 37,
+          "y": 48,
+          "label": "Leopard Side Panel",
+          "description": "A patch of leopard is set into the hip of the black trousers like a hidden pocket."
+        },
+        {
+          "x": 46,
+          "y": 66,
+          "label": "Cropped Black Trousers",
+          "description": "The trousers stop under the knee and show the bright trainers beneath."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Split Sports Top",
+          "description": "Half of the top is a zipped racing shirt and half is a tan knit, joined down the middle."
+        },
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Checked Sleeve",
+          "description": "A blue checked sleeve is attached to a denim jacket, so two garments share one body."
+        },
+        {
+          "x": 46,
+          "y": 63,
+          "label": "Black Sports Trousers",
+          "description": "Loose black trousers gather below the knee and echo clothes made for cycling."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Shiny Orange Lining",
+          "description": "The open jacket shows a satin lining that is brighter than the striped outside."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Checked Shirt",
+          "description": "A dark checked shirt is buttoned to the neck and tucked in with care."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Studded Belt",
+          "description": "The heavy studded belt sits high on the waist and marks where the smart trousers begin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Knitted Animal",
+          "description": "A red jumper carries a knitted animal under a band of linked shapes, close to a homemade family gift."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "High Studded Belt",
+          "description": "The belt is pulled tight over the jumper so its metal details can be seen."
+        },
+        {
+          "x": 63,
+          "y": 68,
+          "label": "Rings Down the Seam",
+          "description": "Metal rings run along the outside seam of the jeans and make a plain pair look pierced."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Stripe and Leather Shirt",
+          "description": "Black leather panels interrupt a red striped shirt and give it the weight of a jacket."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Wide Eyelet Belt",
+          "description": "A belt with rows of metal holes holds the shirt and trousers together at a high waist."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Worn Leather Trousers",
+          "description": "Black leather trousers with a faded surface look as if they have already had a long life."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Garage-Sign Logo",
+          "description": "The designer's name is set out like a sign for a car workshop, with a local address and number."
+        },
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Striped Lower Panel",
+          "description": "Blue and black stripes finish the hoodie and its sleeves, as if a shirt had been sewn on."
+        },
+        {
+          "x": 34,
+          "y": 72,
+          "label": "Long Fringed Bag",
+          "description": "Black fringe falls from a crossbody bag almost to the ground and swings with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Stitched Green Top",
+          "description": "Pale lines of stitching wander over a close green top and draw a second pattern on the body."
+        },
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Fringed Blue Bag",
+          "description": "A small turquoise bag with fringe hangs at the hip like a festival purchase."
+        },
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Striped Knit Sleeve",
+          "description": "A sleeve in multicoloured stripes hangs open from a grey jacket and doubles its volume."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 35,
+          "label": "Patterned Sleeves",
+          "description": "The denim jacket has sleeves made from other patterned cloth, joined in a rough patchwork."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Logo T-Shirt",
+          "description": "The workshop-style logo appears on a pale T-shirt under the jacket, half covered."
+        },
+        {
+          "x": 44,
+          "y": 77,
+          "label": "Joined Trouser Leg",
+          "description": "Denim stops at the knee and tracksuit cloth continues, so one pair of trousers has two lives."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 33,
+          "label": "SPEED Jumper",
+          "description": "The word SPEED is knitted across a cream jumper with bands of blue, red and yellow."
+        },
+        {
+          "x": 44,
+          "y": 44,
+          "label": "Pale Studded Belt",
+          "description": "A white belt with metal details separates the soft knit from the jeans."
+        },
+        {
+          "x": 38,
+          "y": 72,
+          "label": "Ringed Outer Seam",
+          "description": "Small rings follow the seam of the jeans and catch the light down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 36,
+          "label": "White Panelled Jacket",
+          "description": "White denim panels sit on a beige jacket with an orange stripe down the sleeve."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Striped Zip Top",
+          "description": "A thin striped top with a long zip shows under the jacket and recalls 1970s sportswear."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Black Line Trousers",
+          "description": "Curving black lines are drawn on white trousers, a sharper version of the painted jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 25,
+          "label": "Orange Lining",
+          "description": "An orange lining flashes inside the brown leather and black jacket at the front edge."
+        },
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Panelled Leather Jacket",
+          "description": "Worn brown leather is joined with black cloth, so the jacket looks repaired and improved."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Tan Leather Trousers",
+          "description": "Tan leather trousers with paler patches seem to have been faded by use."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-17.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 29,
+          "label": "Blue Logo T-Shirt",
+          "description": "The garage-style logo is printed in blue on a plain white T-shirt, the easiest piece to buy."
+        },
+        {
+          "x": 49,
+          "y": 41,
+          "label": "Brown Studded Belt",
+          "description": "A studded brown belt gives a T-shirt and trousers the care of a dressed-up outfit."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Laced Side Seam",
+          "description": "The black leather trousers are fastened down the side with small metal details."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-18.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Mixed Denim Jacket",
+          "description": "Pale sleeves and a white panel are set into a denim jacket with a camouflage hood beneath."
+        },
+        {
+          "x": 49,
+          "y": 34,
+          "label": "Openwork Brown Top",
+          "description": "A brown top with cut openings shows a pattern of gaps down the front."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Marked Jeans",
+          "description": "White painted lines loop down the jeans and repeat the drawing seen earlier."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-19.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 42,
+          "label": "Leopard Sleeve",
+          "description": "Dark leopard sleeves replace the denim ones and make a simple jacket look dressed for the evening."
+        },
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Bright Printed Shirt",
+          "description": "A shirt covered in feathers and flowers recalls the holiday shirts of an older generation."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Tapered Brown Trousers",
+          "description": "Dark trousers narrow at the ankle and calm the prints above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rose-ss19/rose-ss19-20.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 43,
+          "label": "Long Beige Raincoat",
+          "description": "A beige raincoat hangs open to the knee, the most respectable garment in the outfit."
+        },
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Blue Checked Shirt",
+          "description": "A neat blue checked shirt is tucked in and buttoned almost to the top."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Leopard Jeans",
+          "description": "Leopard trousers with a high studded belt surprise anyone who only noticed the raincoat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Martine Rose",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Queer Theory & Subcultural Systems | Class Dynamics & Anti-Elitism",
+    "theories": "Subcultural Resistance Theory | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Menswear",
+    "materials": "Bovine & Exotic Skins | Plant-Based Cellulose",
+    "geography": "London (BFC) | London Underground / Club Culture",
+    "anatomy": "Deconstructed Assembly | Topographic Layering",
+    "format": "Guerrilla / Street Presentation"
+  },
+  "notes": {
+    "provenance": "Martine Rose founded her London menswear label in 2007 and has often shown it in places where people already meet, including a covered market in Seven Sisters and a climbing gym. On Sunday 10 June 2018 she moved to St Leonard's Square, a residential street in north London. The road was closed to traffic, chairs stood in two rows along the tarmac, and people who lived there watched from the front row, their gates and their windows. Children sat among editors. Local young men were cast as models, and the mother of one was in the audience. Food and a party followed. Rose described the evening as a show of affection for London at a hard time for the city.\n\nThe music moved through jungle, garage and ska, and the clothes came from the same world. Rose had her first rave at fourteen, and an idea from her Autumn/Winter 2014 collection returned here as a shirt covered in rave flyers (look 3). The label's name was printed in the style of a garage sign she had seen on a mechanic's workshop in Tottenham (looks 11, 13 and 17).\n\nThe man she had in mind was a certain London geezer, flashy and careful about his appearance. He wears a leopard and satin jacket with striped trousers (look 1), a long leather coat over marked jeans (look 2) or a tailored jacket padded like a quilt (look 4). Denim jackets have sleeves taken from other garments (looks 7, 13, 18 and 19). Jeans carry metal rings down the outside seam (looks 9 and 14), and several looks end in square-toed loafers with a chain (looks 1 and 2).",
+    "strategy": "In June 2018 Rose was more influential than her business was big. She had been consulting on Balenciaga menswear since 2015, a period when its oversized shapes changed what men wore, while her own label stayed small. A few years earlier she had shown a single look because she could not afford to make more.\n\nThe street party suited those means. A closed road costs less than a hired hall, and it cannot be copied by a rich house, because the value came from people who lived there. It put the designer's own name on ideas that customers had been buying elsewhere. The logo, printed on hoodies and T-shirts like an advertisement for a local garage, gave them something affordable to take away.\n\nThe results arrived in stages. Nike released its first collection with her in January 2019, after a secret early sale on Craigslist, with a swollen version of the Air Monarch shoe at $250. In 2021 the brand developer Tomorrow bought 60 per cent of the label. By 2023 it had 181 stockists in 27 countries, though it did not publish its turnover.\n\nThe later story is less simple. In March 2026 Rose said she would not make the next collection, Tomorrow said it would go ahead, and a dispute over the brand was reported. In November 2026 Balenciaga named her its creative director.\n\nAs a piece of positioning this show was close to perfect. It cost little, belonged to nobody else and made her authorship clear. What it could not solve was scale. The money needed to grow came with a majority owner, and the label that was built on belonging became something its founder no longer fully controlled.",
+    "critique": "This is one of the best London shows of its decade, and it earns that place through accuracy more than spectacle.\n\nMany designers borrow from working-class dress. Few remember it this well. The square-toed loafer, the studded belt worn high and the leather coat a size too large (look 2) are the choices of a man who saved up and wanted people to notice. Rose neither cleans him up nor laughs at him. The leopard jacket with striped trousers (look 1) is loud, and it is also balanced, with the black sleeve and white collar holding the pattern in place.\n\nThe usual praise is for the setting, and the setting was wonderful. It can hide how careful the design is. The denim jackets with foreign sleeves (looks 13 and 19) could have been a tired trick, but the weights are matched so well that they look like something a friend might really own.\n\nSome of it is weaker. The logo appears often enough to feel like merchandise. The jeans with a painted squiggle (looks 2 and 18) make one idea do the work of two. And a street party for visitors with invitations is not quite the same as a street party. The neighbours were generous hosts, but the photographs were the product.\n\nIts legacy is mixed through no fault of the show. Brands learned from it that a community makes a good backdrop, and many have since rented one for an afternoon. Rose had something they lack, which is that she knew what the people on this street would wear. That knowledge is the design, and it is why the clothes still look alive when the setting is forgotten.",
+    "theory": "Paul Gilroy is a British scholar who writes about race, music and the after-effects of empire.\n\nIn After Empire (2004), he argued that Britain had never properly faced the loss of its empire, and that this left a sour nostalgia which blames newcomers for the country's troubles. Against it he set something he saw every day in cities, and called it conviviality. The word means living together. For Gilroy it is the ordinary, untidy mixing of people from different backgrounds who share streets, schools, music and jokes until the mixture stops being remarkable. It is not a government policy, and it does not mean that racism has gone. Later researchers in London have stressed that both exist side by side.\n\nThink of a corner shop where the owner, the teenagers and the pensioner all know the same football scores. Nobody planned a lesson in tolerance. They simply have a place in common.\n\nClothes grow in such places. A style learned in one community is copied next door, changed and passed on, and after some years it belongs to the area.\n\nRose's show put that process on the road. Rose, who has Jamaican and English family, took flyers from raves where different crowds danced together and made a shirt of them (look 3). The logo drawn from a Tottenham garage (look 17) treats a local business as a shared landmark. The denim jacket with patterned sleeves (look 13) is built like the neighbourhood, from parts with different histories that work as one garment.\n\nThere are limits. A fashion show is planned, and conviviality is valuable because it is not. An evening of good feeling can also hide rising rents and the police attention that some young Londoners receive. Gilroy's idea helps us see what the show celebrated. It also reminds us that the street had this life before the chairs arrived, and that the clothes were priced for people who mostly lived elsewhere."
+  },
+  "vibes": [
+    "north London street",
+    "rave flyer shirts",
+    "leopard and denim",
+    "square-toed loafers",
+    "garage-sign logo"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "sources": [
+    {
+      "author": "Nick Remsen",
+      "title": "Martine Rose Spring 2019 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2018-06-10",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/martine-rose",
+      "type": "review",
+      "note": "Review of the show. Subscriber access."
+    },
+    {
+      "title": "Martine Rose Spring 2019 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/martine-rose/slideshow/collection",
+      "type": "archive",
+      "note": "36 runway photos, credited Yannis Vlamos / Indigital.tv apart from one by another photographer."
+    },
+    {
+      "author": "Emma Hope Allwood",
+      "title": "Martine Rose holds a north London street party",
+      "publication": "Dazed",
+      "date": "2018-06-11",
+      "url": "https://www.dazeddigital.com/fashion/article/40327/1/martine-rose-north-london-street-party-fashion-show-ss19",
+      "type": "review",
+      "note": "On the square, the casting, the logo and the designer's reasons."
+    },
+    {
+      "title": "Martine Rose's Love Letter to London",
+      "publication": "The Business of Fashion",
+      "url": "https://www.businessoffashion.com/reviews/fashion-week/martine-roses-love-letter-to-london",
+      "type": "review",
+      "note": "No author or date shown on the page. Written after the June 2018 show."
+    },
+    {
+      "author": "Laura Hawkins",
+      "title": "Martine Rose S/S 2019 London Fashion Week Men's",
+      "publication": "Wallpaper*",
+      "date": "2022-07-17",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2019/london/martine-rose-ss-2019-london-fashion-week-mens",
+      "type": "review",
+      "note": "Date shown is that of a later page update."
+    },
+    {
+      "title": "All killer, no filler: menswear star Martine Rose is ready for growth",
+      "publication": "Vogue Business",
+      "url": "https://tomorrowltd.com/all-killer-no-filler-menswear-star-martine-rose-is-ready-for-growth-vogue-business",
+      "type": "article",
+      "note": "June 2023, read as republished by Tomorrow. Year taken from the Spring/Summer 2024 show it previews."
+    },
+    {
+      "author": "Louis Wise",
+      "title": "Why menswear needs Martine Rose",
+      "publication": "Financial Times",
+      "url": "https://tomorrowltd.com/why-menswear-needs-martine-rose-financial-times",
+      "type": "interview",
+      "note": "September 2023, read as republished by Tomorrow, which owned most of the label."
+    },
+    {
+      "author": "Jennifer Braun",
+      "title": "Nike taps Martine Rose for capsule collection",
+      "publication": "FashionNetwork",
+      "date": "2018-12-13",
+      "url": "https://ae.fashionnetwork.com/news/Nike-taps-Martine-Rose-for-capsule-collection,1044980.html",
+      "type": "article",
+      "note": "On the early release and the design of the collection."
+    },
+    {
+      "title": "Martine Rose x Nike Air Monarch IV release date",
+      "publication": "Hypebeast",
+      "url": "https://hypebeast.com/2019/1/martine-rose-nike-air-monarch-iv-release-date",
+      "type": "article",
+      "note": "January 2019. Gives the price and release date."
+    },
+    {
+      "title": "UK Brand Accelerator Tomorrow Acquires Majority Stake in Martine Rose",
+      "publication": "Hypebeast",
+      "url": "https://hypebeast.com/2021/10/uk-brand-accelerator-tomorrow-acquires-majority-stake-in-martine-rose",
+      "type": "article",
+      "note": "October 2021. On the deal and the designer's background."
+    },
+    {
+      "author": "Catherine Rowe-Kosary",
+      "title": "Martine Rose named Balenciaga Creative Director",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-11-06",
+      "url": "https://www.theindustry.fashion/martine-rose-named-balenciaga-creative-director/",
+      "type": "article",
+      "note": "On the appointment and the reported dispute with Tomorrow."
+    },
+    {
+      "author": "Tommaso Palazzi",
+      "title": "Martine Rose, da outsider a icona street",
+      "publication": "MF Fashion",
+      "url": "https://www.milanofinanza.it/fashion/martine-rose-da-outsider-a-icona-street-202611051940487374",
+      "type": "article",
+      "note": "November 2026, in Italian. Career profile."
+    },
+    {
+      "author": "Paul Gilroy",
+      "title": "After Empire: Melancholia or Convivial Culture?",
+      "publication": "Routledge",
+      "date": "2004-09-23",
+      "url": "https://www.routledge.com/After-Empire-Melancholia-or-Convivial-Culture/Gilroy/p/book/9780415343084",
+      "type": "book",
+      "note": "Publisher's page."
+    },
+    {
+      "author": "Les Back and Shamser Sinha",
+      "title": "Multicultural Conviviality in the Midst of Racism's Ruins",
+      "publication": "Journal of Intercultural Studies",
+      "date": "2016-08-22",
+      "url": "https://research.gold.ac.uk/id/eprint/20064/",
+      "type": "article",
+      "note": "Peer-reviewed article on young migrants in London. Record and abstract read."
+    }
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/martine-rose/slideshow/collection"
+  }
+}

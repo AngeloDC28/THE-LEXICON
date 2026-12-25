@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (25 December 2026):** 109 on the site · 0 in progress · 144
-candidates · 253 in all. 96 candidates have a Vogue Runway gallery (14 of
+**Status (25 December 2026):** 113 on the site · 0 in progress · 141
+candidates · 254 in all. 93 candidates have a Vogue Runway gallery (14 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 41 of the 96, or swaps for any that drop out.
+150 takes 37 of the 93, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -39,7 +39,7 @@ by what has been reviewed since, the same way.
 
 ---
 
-## On the site (97)
+## On the site (113)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -118,6 +118,7 @@ by what has been reviewed since, the same way.
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
+| 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
@@ -128,6 +129,9 @@ by what has been reviewed since, the same way.
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
+| 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
+| 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
+| 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
 | 2027 | SS | Yaku | Chapter 8: Can't Rush Cooked Food | yaku-ss27 |
 | 2027 | SS | Alexander McQueen | Angels in the Dark, the return to London | mcqueen-ss27 |
 | 2027 | SS | Mulberry | Christopher Kane's first collection | mulberry-ss27 |
@@ -160,7 +164,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (108)
+## Candidates with a Vogue Runway gallery (93)
 
 ### 1990s (0)
 
@@ -176,7 +180,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (19)
+### 2010s (18)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -191,7 +195,6 @@ All the 1990s candidates are on the site.
 | 50 | Richard Quinn | AW18, with Queen Elizabeth II in the front row | 29 · Courtesy of Richard Quinn | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn) |
 | 51 | Louis Vuitton by Virgil Abloh (2nd) | First menswear collection, SS19 | 56 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton) |
 | 52 | Celine by Hedi Slimane (2nd) | First collection, SS19 | 96 · Kim Weston-Arnold | [Dazed](https://www.dazeddigital.com/fashion/article/41614/1/hedi-slimane-first-celine-show-paris-fashion-week-review-spring-summer-2019) |
-| 53 | Martine Rose | Menswear SS19, the north London street party | 36 · Yannis Vlamos / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/40327/1/martine-rose-north-london-street-party-fashion-show-ss19) |
 | 54 | Sacai | Menswear SS19, the Nike LDWaffle debut | 57 · Kim WestonArnold / Indigital.tv | [Hypebeast](https://hypebeast.com/2018/6/sacai-ss19-is-free-form-and-whimsical) |
 | 55 | Fendi | Karl Lagerfeld's last Fendi collection, AW19 | 43 · Alessandro Lucioni / Gorunway.com | [W](https://www.wmagazine.com/story/karl-lagerfeld-fendi-final-show) |
 | 56 | Chanel (2nd) | Karl Lagerfeld's last Chanel collection, AW19 | 73 · Alessandro Lucioni / Gorunway.com | [Dezeen](https://www.dezeen.com/2019/03/06/karl-lagerfeld-final-chanel-show-design/) |
@@ -200,7 +203,7 @@ All the 1990s candidates are on the site.
 | 59 | Charles Jeffrey Loverboy | Menswear AW19 | 31 · Filippo Fior / Gorunway.com | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2019/charles_jeffrey_london_a_w_19/live-review-charles-jeffrey-w-19) |
 | 60 | Guo Pei | "Alternate Universe", couture AW19 | 29 · Filippo Fior / Gorunway.com | [SHOWstudio](https://showstudio.com/news/guo-pei-presents-alternate-universe-couture-v-and-a-aw19) |
 
-### 2020s (34)
+### 2020s (32)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -236,8 +239,6 @@ All the 1990s candidates are on the site.
 | 90 | Christian Dior by Jonathan Anderson (2nd) | First womenswear collection, SS26 | 75 · Daniele Oberrauch / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior) |
 | 91 | Balenciaga by Pierpaolo Piccioli (2nd) | First collection, SS26 | 54 · Isidore Montag / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga) |
 | 92 | Loewe by Jack McCollough and Lazaro Hernandez (2nd) | First collection, SS26 | 55 · Umberto Fratini / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe) |
-| 93 | Willy Chavarria | "Huron", menswear SS26 | 74 · Umberto Fratini / Gorunway.com | [V Magazine](https://vmagazine.com/article/an-inalienable-summons-to-belong-willy-chavarria-spring-summer-2026/) |
-| 94 | Matières Fécales | "The One Percent", AW26, Palais Brongniart | 56 · Filippo Fior / Gorunway.com | [Numéro](https://numero.com/en/fashion/fashion-week-en/matieres-fecales-showcases-the-power-of-money/) |
 
 ### Controversial and badly received (11)
 
@@ -441,8 +442,8 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales #94 |
-| Street to runway | 8 | Number (N)ine #24, Martine Rose #53, Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales (on the site) |
+| Street to runway | 8 | Number (N)ine #24, Martine Rose (on the site), Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
 | Who is looking | 14 | Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
@@ -478,7 +479,7 @@ standard.
 | Traditional Runway | 62 | most |
 | Theatrical Stage Performance | 14 | Moschino's marionettes #109 |
 | Site-Specific Intervention | 4 | Fendi on the Trevi Fountain #107 |
-| Guerrilla / Street Presentation | 2 | Martine Rose's street party #53, Margiela's playground R31 |
+| Guerrilla / Street Presentation | 2 | Martine Rose's street party (on the site), Margiela's playground R31 |
 | Lookbook / Still Photography | 2 | |
 | Performance Art / Live Action | 5 | |
 | Interactive Web Experience | 1 | Balenciaga's video game #111 |
@@ -695,11 +696,23 @@ one, as a judgement retag.
   shows have no Vogue gallery). Any of them can come back with better
   sources.
 
+## Changed on 25 December 2026
+
+- **Added in round 16:** Matières Fécales AW25 and AW26, Martine Rose SS19
+  and Willy Chavarria SS26. All four are written in the second format
+  (docs/strategy-critique-plan.md).
+- **Moved up:** these came ahead of the table order to add more menswear
+  and more clothes shown on men and women together, where the archive is
+  thin.
+- **New in the plan:** Matières Fécales AW25, the label's first runway
+  show, was not a candidate before. It is added next to AW26 because the
+  first show explains the second. The total goes from 253 to 254.
+
 ## Balance
 
 With every candidate in, the archive would hold 12 shows from before
 1981, 15 from the 1980s, 29 from the 1990s, 24 from the 2000s, 66 from
-the 2010s and 59 from the 2020s. The 2010s are the heaviest decade, so
+the 2010s and 60 from the 2020s. The 2010s are the heaviest decade, so
 prefer older shows when choosing between candidates. Still thin: South
 Korea (Wooyoungmi only), Japan shown in Tokyo (Doublet, in the reserve),
 Latin America (Pedro Lourenço and Barragán), the Middle East (Elie Saab
