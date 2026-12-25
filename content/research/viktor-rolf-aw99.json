@@ -1,0 +1,26 @@
+{
+  "id": "viktor-rolf-aw99",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Geczy and Karaminas's Fashion and Art (2012) describes fashion and art as rivals in a love-hate relationship lasting at least two centuries, both of which build imaginary worlds and use style to give force to ideas",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/fashion-and-art-9781847887832/"
+      ]
+    },
+    {
+      "claim": "The collection aims to give theory to the overlaps between fashion and art, which had been studied only piecemeal, approaching them through aesthetics, performance, masquerade and media and proposing 'art-fashion' as a field of its own",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/fashion-and-art-9781847887832/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

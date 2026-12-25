@@ -1,0 +1,26 @@
+{
+  "id": "yamamoto-aw98",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Kawamura's The Japanese Revolution in Paris Fashion (2004) presents Paris fashion, ranked into haute couture, demi-couture and ready-to-wear, as a strict gate-keeping system that designers from outside the West found hard to enter",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/japanese-revolution-in-paris-fashion-9781859738153/"
+      ]
+    },
+    {
+      "claim": "Kawamura asks whether the Paris system helps or hinders new creativity, and argues that outsiders such as Kenzo Takada, Issey Miyake, Yohji Yamamoto, Rei Kawakubo and Hanae Mori both unsettled and strengthened French fashion",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/japanese-revolution-in-paris-fashion-9781859738153/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

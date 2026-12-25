@@ -1,0 +1,34 @@
+{
+  "id": "lang-aw98",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Open Sky by Paul Virilio was published in English by Verso in August 1997, in a translation by Julie Rose",
+      "in": "theory",
+      "sources": [
+        "https://www.lrb.co.uk/the-paper/v19/n20/john-kerrigan/when-eyesight-is-fully-industrialised",
+        "https://www.penguinrandomhouse.com/books/232998/open-sky-by-paul-virilio/"
+      ]
+    },
+    {
+      "claim": "In Open Sky Virilio warns that global electronic media are wearing away people's shared and personal sense of time, space and movement, risking what he calls a generalized accident and the loss of real distance and closeness",
+      "in": "theory",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/232998/open-sky-by-paul-virilio/"
+      ]
+    },
+    {
+      "claim": "Open Sky urges resistance to the way electronic media manipulate perception and to the rule of 'real time', and asks for a new ethics of perception",
+      "in": "theory",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/232998/open-sky-by-paul-virilio/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

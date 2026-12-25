@@ -1,0 +1,33 @@
+{
+  "id": "moschino-aw14",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Bauman's Consuming Life (2007) argues that a society of producers has given way to a society of consumers, in which people both promote goods and become goods themselves",
+      "in": "theory",
+      "sources": [
+        "https://www.politybooks.com/bookdetail?book_slug=consuming-life--9780745640020"
+      ]
+    },
+    {
+      "claim": "Bauman sees the pressure to remake oneself as an attention-grabbing product, consumers turning into commodities, as the central and most hidden feature of consumer society",
+      "in": "theory",
+      "sources": [
+        "https://www.politybooks.com/bookdetail?book_slug=consuming-life--9780745640020"
+      ]
+    },
+    {
+      "claim": "Zygmunt Bauman (1925-2017) was Professor Emeritus of Sociology at the Universities of Leeds and Warsaw",
+      "in": "theory",
+      "sources": [
+        "https://www.politybooks.com/bookdetail?book_slug=consuming-life--9780745640020"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

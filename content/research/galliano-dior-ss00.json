@@ -1,0 +1,26 @@
+{
+  "id": "galliano-dior-ss00",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Spivak's 'Can the Subaltern Speak?' (1988) doubts that the oppressed can simply speak for themselves once intermediaries are removed, since experience is already shaped by representation, and ignoring that only hides the problem",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/colonialism/"
+      ]
+    },
+    {
+      "claim": "Spivak's essay is treated as a turning point for postcolonial feminism, and uses the colonial ban on sati in India to argue that the subaltern woman is trapped between imperial and patriarchal ways of speaking, with no place to voice her own experience",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/feminist-power/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

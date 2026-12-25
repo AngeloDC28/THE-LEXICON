@@ -1,0 +1,33 @@
+{
+  "id": "westwood-aw81",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Breward's Fashioning London (Berg, 2004) shifts the story of London fashion away from Savile Row tailoring and art-school experiment towards local clothing cultures, studied with attention to history and place, and their influence on fashion worldwide",
+      "in": "theory",
+      "sources": [
+        "https://ualresearchonline.arts.ac.uk/id/eprint/1575/"
+      ]
+    },
+    {
+      "claim": "Fashioning London treats fashion as a way of remembering that shapes our sense of place and time as strongly as buildings do, and works from fragments such as surviving clothes, memoirs, journalism, trade ephemera and street photographs",
+      "in": "theory",
+      "sources": [
+        "https://ualresearchonline.arts.ac.uk/id/eprint/1575/"
+      ]
+    },
+    {
+      "claim": "Fashioning London is organised around figures and districts, from the dandy in London's new West End (1790-1830) and the Teddy Boy in Lambeth, Soho and Belgravia (1945-1960) to the Dolly Bird in Chelsea and Kensington (1960-1970)",
+      "in": "theory",
+      "sources": [
+        "https://www.bloomsbury.com/uk/fashioning-london-9781350400276/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

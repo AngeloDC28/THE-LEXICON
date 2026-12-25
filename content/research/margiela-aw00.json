@@ -1,0 +1,26 @@
+{
+  "id": "margiela-aw00",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Halberstam's The Queer Art of Failure (2011) looks for alternatives to the standard idea of success in a heteronormative, capitalist society and argues that failing can open more inventive and cooperative ways to live",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/the-queer-art-of-failure"
+      ]
+    },
+    {
+      "claim": "Halberstam proposes 'low theory', thinking that draws on odd archives, accepts the risk of not being taken seriously and of getting lost, and pays close attention to animated films for children",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/the-queer-art-of-failure"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
