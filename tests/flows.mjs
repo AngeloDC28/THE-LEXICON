@@ -440,7 +440,7 @@ async function main() {
       const st = () => page.evaluate(() => ({
         look: document.getElementById('hero-look').textContent,
         href: document.getElementById('hero-featured-title').getAttribute('href'),
-        front: (document.querySelector('.hero-bg-img.front')?.getAttribute('src') || '').split('/').pop(),
+        front: (document.querySelector('.hero-bg-img.front')?.getAttribute('src') || '').split('?')[0].split('/').pop(),
       }));
       await page.mouse.move(2, 2); // not hovering the panel (hover pauses it)
       const a = await st();

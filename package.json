@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "check": "node .github/scripts/check.mjs && node .github/scripts/validate-entries.mjs && node .github/scripts/check-assets.mjs && node .github/scripts/validate-translations.mjs && node .github/scripts/check-punctuation.mjs && node .github/scripts/check-credits.mjs && node .github/scripts/resize-images.mjs --check && node .github/scripts/audit-shows.mjs",
+    "check": "node .github/scripts/check.mjs && node .github/scripts/validate-entries.mjs && node .github/scripts/check-assets.mjs && node .github/scripts/validate-translations.mjs && node .github/scripts/check-punctuation.mjs && node .github/scripts/check-credits.mjs && node .github/scripts/resize-images.mjs --check && node .github/scripts/check-derivatives.mjs && node .github/scripts/audit-shows.mjs",
     "build-data": "node .github/scripts/build-data.mjs",
     "build-translations": "node .github/scripts/build-translations.mjs",
     "sync-content-keys": "node .github/scripts/sync-content-keys.mjs",
@@ -31,7 +31,8 @@
     "test:mobile": "node tests/mobile.mjs",
     "test:flows": "node tests/flows.mjs",
     "verify-deploy": "node .github/scripts/verify-deploy.mjs",
-    "perf": "node tests/perf.mjs"
+    "perf": "node tests/perf.mjs",
+    "check-derivatives": "node .github/scripts/check-derivatives.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^0.9.0",

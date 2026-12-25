@@ -74,6 +74,7 @@ export const BROKEN_ASSET = `data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL
 export const resolveImgSrc = (imgObj, fallback) => {
   let src = (imgObj && imgObj.src) ? imgObj.src : fallback;
   if (!src || typeof src !== 'string') return BROKEN_ASSET;
+  src = withVersion(src);
 
   // Already absolute or data URI
   if (src.startsWith('http') || src.startsWith('data:')) return src;
@@ -143,7 +144,21 @@ export function imgAttrs(srcOrObj) {
 export function webpSrc(srcOrObj) {
   const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
   if (!src) return '';
-  return src.replace(/\.(jpe?g|png)$/i, '.webp');
+  const clean = src.split('?')[0];
+  return withVersion(clean, clean.replace(/\.(jpe?g|png)$/i, '.webp'));
+}
+
+/**
+ * withVersion — add the photo's content version ("?v=", from
+ * measure-images.mjs) to a URL derived from it. Photos are cached for a year
+ * as immutable, so a replaced photo must get a new URL or readers keep
+ * seeing the old picture under the new hotspots.
+ */
+export function withVersion(src, url = src) {
+  if (!url || url.includes('?') || !_imgDimsMap) return url;
+  const key = String(src).replace(/^\/?(public\/)?/, '').split('?')[0];
+  const d = _imgDimsMap[key];
+  return d && d.v ? `${url}?v=${d.v}` : url;
 }
 
 /**
@@ -156,7 +171,8 @@ export function webpSrc(srcOrObj) {
 export function thumbSrc(srcOrObj) {
   const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
   if (!src) return '';
-  return src.replace(/\.(jpe?g|png|webp)$/i, '.t480.webp');
+  const clean = src.split('?')[0];
+  return withVersion(clean, clean.replace(/\.(jpe?g|png|webp)$/i, '.t480.webp'));
 }
 
 /**
@@ -189,7 +205,8 @@ export function applyPlaceholders(root) {
 export function smallSrc(srcOrObj) {
   const src = typeof srcOrObj === 'string' ? srcOrObj : (srcOrObj && srcOrObj.src) || '';
   if (!src) return '';
-  return src.replace(/\.(jpe?g|png|webp)$/i, '.t160.webp');
+  const clean = src.split('?')[0];
+  return withVersion(clean, clean.replace(/\.(jpe?g|png|webp)$/i, '.t160.webp'));
 }
 
 /** Escape text for safe interpolation into innerHTML or a quoted attribute. */

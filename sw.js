@@ -14,7 +14,7 @@
  *   External (Google APIs, Firebase, fonts): passthrough (no cache)
  */
 
-const CACHE_VERSION = 4; // 4: cache-first for versioned files and photos
+const CACHE_VERSION = 5; // 5: photo URLs carry ?v=; drops photos stored before (some were stale copies)
 const CACHE_NAME   = `lexicon-v${CACHE_VERSION}`;
 const IMAGES_CACHE = `lexicon-images-v${CACHE_VERSION}`;
 

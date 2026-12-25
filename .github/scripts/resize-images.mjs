@@ -90,7 +90,9 @@ for (const file of files) {
       writeFileSync(file, out);
       if (!isWebp(file)) writeFileSync(webpOf(file), await sharp(out).webp({ quality: 78, effort: 4 }).toBuffer());
       resized++;
-    } else if (!existsSync(webpOf(file))) {
+    } else if (!existsSync(webpOf(file)) || statSync(webpOf(file)).mtimeMs < statSync(file).mtimeMs) {
+      // A replaced photo needs a fresh copy: the site shows the .webp, and an
+      // old one showed the previous picture under the new hotspots.
       writeFileSync(webpOf(file), await sharp(input, { failOn: 'none' }).webp({ quality: 78, effort: 4 }).toBuffer());
     }
     if (!existsSync(thumb) || statSync(thumb).mtimeMs < statSync(file).mtimeMs) {
