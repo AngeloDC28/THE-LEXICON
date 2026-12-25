@@ -28,7 +28,9 @@
  *   and dark 1990s scans trip these too, so a person looks and decides.
  * Template (the entry is written like every other show):
  *   - title "Brand SS 2023" (season and year matching the show)
- *   - summary 30–45 words; provenance, strategy and critique 90–300 words
+ *   - summary 30–45 words; provenance 90–350 words; strategy and critique
+ *     90–300 words (120–300 once a show is on the second format,
+ *     content/format-v2.json, docs/strategy-critique-plan.md)
  *   - 1–3 hotspots per photo, labels up to 7 words, descriptions 8–70 words
  *   - all nine tags filled, exactly 5 vibes
  * Research (content/research/<id>.json, made by `npm run new-entry`):
@@ -119,6 +121,11 @@ const ALLOWED_PHRASES = ['CFDA/Vogue Fashion Fund', 'Vogue Fashion Fund', 'Maria
 // Shows published on or after this date must have notes.theory. Set when the
 // backfill starts (docs/theory-plan.md); null = not yet required.
 const THEORY_REQUIRED_FROM = '2026-12-25';
+// Strategy as the business case and Critique as the site's opinion
+// (docs/strategy-critique-plan.md). Shows rewritten that way are listed in
+// content/format-v2.json; new shows from this date must be on the list.
+const FORMAT_V2_FROM = '2026-12-26';
+const FORMAT_V2 = new Set(existsSync(join(ROOT, 'content', 'format-v2.json')) ? JSON.parse(readFileSync(join(ROOT, 'content', 'format-v2.json'), 'utf8')) : []);
 // Culture theorists and academics the Theory section may rest on. Ambiguous
 // surnames are listed in full. Add a name here when a show genuinely needs
 // someone new; the list is a check on spelling and variety, not a canon.
@@ -221,10 +228,14 @@ function auditShow(e) {
   if (!String(e.title || '').endsWith(' ' + wantEnd)) add(`title "${e.title}" should end with "${wantEnd}"`);
   const sw = words(e.summary_plain);
   if (sw < 30 || sw > 45) add(`summary ${sw} words (30–45)`);
+  const v2 = FORMAT_V2.has(e.id);
   for (const k of ['provenance', 'strategy', 'critique']) {
     const w = words(e.notes?.[k]);
-    if (w < 90 || w > 300) add(`${k} ${w} words (90–300)`);
+    const lo = v2 && k !== 'provenance' ? 120 : 90, hi = k === 'provenance' ? 350 : 300;
+    if (w < lo || w > hi) add(`${k} ${w} words (${lo}–${hi})`);
   }
+  if (!v2 && String(e.published || '') >= FORMAT_V2_FROM) add('Strategy and Critique not in the second format: docs/strategy-critique-plan.md, then add the id to content/format-v2.json');
+  if (v2 && !research?.claims?.some((c) => /strategy/.test(c.in || ''))) add('second format: no research claim with "in": "strategy" (the business case needs sources, or say in the text that it reasons from what is visible and add a claim for what it reasons from)');
   const missingTags = TAGS.filter((t) => !String(e.tags?.[t] || '').trim());
   if (missingTags.length) add(`tags missing: ${missingTags.join(', ')}`);
   if ((e.vibes || []).length !== 5) add(`${(e.vibes || []).length} vibes (exactly 5)`);
@@ -360,5 +371,5 @@ if (strictFail) {
   console.error(`LEXICON_AUDIT FAIL (${strictFail} problems in shows held to the standard${tail})`);
   process.exit(1);
 }
-const noTheory = only ? '' : `; ${entries.filter((x) => !x.notes?.theory).length} still need a Theory section`;
+const noTheory = only ? '' : `; ${entries.filter((x) => !x.notes?.theory).length} still need a Theory section; ${entries.filter((x) => !FORMAT_V2.has(x.id)).length} still on the old Strategy/Critique format`;
 console.log(`LEXICON_AUDIT ok (${shown} show${shown === 1 ? '' : 's'}, ${shown - [...legacy].filter((id) => !only || id === only).length} held to the standard${tail}${noTheory})`);

@@ -198,7 +198,7 @@
     },
     {
       "claim": "Floral dresses pieced together from different prints, worn with striped tights",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
         "https://www.harpersbazaar.com.sg/fashion/kenneth-gohs-take-on-demna-gvasalias-new-direction-for-balenciaga",
@@ -216,7 +216,7 @@
     },
     {
       "claim": "He began with a list of everyday garments and gave them the house's shaping",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
         "https://www.dazeddigital.com/fashion/article/30231/1/vetements-demna-gvasalia-makes-his-balenciaga-debut"
@@ -224,7 +224,7 @@
     },
     {
       "claim": "Jackets curve forward at the shoulders and out over the hips",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
         "https://www.harpersbazaar.com.sg/fashion/kenneth-gohs-take-on-demna-gvasalias-new-direction-for-balenciaga",
@@ -233,7 +233,7 @@
     },
     {
       "claim": "Outerwear pulled back off the shoulders",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
         "https://www.harpersbazaar.com.sg/fashion/kenneth-gohs-take-on-demna-gvasalias-new-direction-for-balenciaga",
@@ -242,7 +242,7 @@
     },
     {
       "claim": "The floral dresses came from Vetements, where similar dresses had been a hit",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/balenciaga",
         "https://www.dazeddigital.com/fashion/article/30231/1/vetements-demna-gvasalia-makes-his-balenciaga-debut"
@@ -267,6 +267,35 @@
       "in": "theory",
       "sources": [
         "https://fashionexhibitionmaking.arts.ac.uk/streetstyle-from-sidewalk-to-catwalk/"
+      ]
+    },
+    {
+      "claim": "Kering called the first collection under Gvasalia \"enthusiastically acclaimed\" (April 2016)",
+      "in": "strategy",
+      "sources": [
+        "https://www.kering.com/en/news/2016-first-quarter-revenue-solid-organic-growth/"
+      ]
+    },
+    {
+      "claim": "Kering reported a \"sharp acceleration at Balenciaga\" in Q3 2017, with ready-to-wear and shoes faring exceptionally well in all regions, and a new Avenue Montaigne flagship",
+      "in": "strategy",
+      "sources": [
+        "https://www.kering.com/en/news/another-quarter-outstanding-revenue-growth/"
+      ]
+    },
+    {
+      "claim": "Balenciaga's CEO said in May 2018 that growth in some categories topped 100 percent, driven mainly by men and young millennial shoppers",
+      "in": "strategy",
+      "sources": [
+        "https://www.thefashionlaw.com/balenciaga-revenues-will-break-1-billion-euros-this-year-per-kering-ceo/",
+        "https://www.businessoffashion.com/articles/luxury/balenciaga-is-kerings-fastest-growing-brand/"
+      ]
+    },
+    {
+      "claim": "Kering said in April 2019 that Balenciaga would pass one billion euros in revenue for the first time that year",
+      "in": "strategy",
+      "sources": [
+        "https://www.thefashionlaw.com/balenciaga-revenues-will-break-1-billion-euros-this-year-per-kering-ceo/"
       ]
     }
   ],

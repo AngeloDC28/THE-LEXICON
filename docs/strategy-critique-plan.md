@@ -1,0 +1,80 @@
+# Strategy and Critique, second format
+
+From 25 December 2026, **Strategy** is the show's business case and
+**Critique** is the site's own opinion. How the clothes were made and staged
+moves into **Provenance**. Balenciaga AW16 (`balenciaga-aw16`) is the model
+show: read it before writing.
+
+## Provenance: what happened (90–350 words)
+
+The record of the show: date, venue, who made it (designer, set, music,
+makers), what was shown and how, including how the collection was built and
+staged where sources describe it, and how it was received at the time.
+Facts only. The making and staging detail that used to sit in Strategy goes
+here.
+
+## Strategy: the business case (120–300 words)
+
+One question: **what was this show for, and did it work?** Written like a
+consultant's brief, in plain prose (no headings or bullet points in the
+text), roughly in this order:
+
+1. **Position.** Where the house stood going in: a new designer, a
+   turnaround, a heritage reset, an independent label needing attention, a
+   group's growth brand. Who it wanted to reach.
+2. **PR.** How the show was built to be talked about: venue, casting, front
+   row, invitations, the image or moment designed to travel.
+3. **Marketing and product.** What it was selling beyond the runway:
+   accessories, a category push (bags, shoes, fragrance), a collaboration, a
+   logo revival, see-now-buy-now, the campaign or stores that followed.
+4. **Outcome.** What happened next: sales or growth the company or a reliable
+   source reported, a buyout, a hire or departure, stockists, a
+   repositioning, or no visible effect.
+5. **Verdict.** The last paragraph is a short consultant's call: did the
+   strategy work, and what did it cost the brand creatively or
+   commercially, with the reason.
+
+**Sourcing business claims.** Figures, growth, sales, owners and deals need a
+source like any fact: company reports and press releases first (Kering,
+LVMH, Richemont, Prada Group, OTB, Capri, Tapestry, Puig investor pages),
+then business reporting. Record them as claims with `"in": "strategy"`.
+Never invent or round up a number, and never present an analyst's estimate as
+a reported figure. Where no business data exists (most 1980s and 1990s
+shows, most young London labels), reason from what is visible and say so:
+"the bag got three exits and the closing look, which suggests it was the
+product the show was built to sell". A company may be named as the source of
+its own figures ("Kering reported…"): it is a participant, not press.
+
+## Critique: the site's opinion (120–300 words)
+
+The site's own critic, not a digest of reviews.
+
+1. **Open with a verdict** in the first sentence: a success, overrated, a
+   brilliant failure, more important than good, a commercial triumph and a
+   thin collection.
+2. **Test the received view.** If the show is celebrated, ask whether it
+   earns it. If it was panned, ask whether it was misjudged.
+3. **Name the weak spots** directly: looks that don't work, an idea repeated
+   until it becomes a formula, staging that covers for thin design, a hit
+   borrowed rather than built.
+4. **Credit what works**, specifically.
+5. **Judge its legacy**, and whether that legacy was good for fashion.
+
+Rules that do not change: every opinion gives its reason ("…, because …"),
+grounded in what the show did; opinion stays separate from fact; sharp about
+the work, never personal about people; no press names (the critics' views may
+be kept, rewritten as the site's own argued view); no film framing.
+
+## Backfill
+
+Every show is rewritten to this format in batches, alongside new shows. When
+a show is done, add its id to `content/format-v2.json`. `npm run audit`
+counts the shows still on the old format, and fails any show published on or
+after 2026-12-26 that is not on the list.
+
+Order: newest shows first (their sources are freshest and business data is
+easiest to find), then the most famous older shows, then the rest.
+
+## Progress
+
+- 2026-12-25: format agreed; balenciaga-aw16 rewritten as the model.

@@ -162,9 +162,9 @@ Match the rest of the archive (the audit checks the numbers):
 | `title` | `Brand SS 2023` (season and year must match the show) |
 | `subtitle` | the collection's own name if it has one, else empty |
 | `summary_plain` | 30–45 plain words: what happened and why it mattered |
-| `notes.provenance` | 90–300 words: date, venue, who, what was shown, how it was received at the time |
-| `notes.strategy` | 90–300 words: how it was made and staged, the ideas behind it, in the designer's terms |
-| `notes.critique` | 90–300 words: what it meant then and since, including criticism |
+| `notes.provenance` | 90–350 words: date, venue, who, what was shown and how it was made and staged, how it was received at the time |
+| `notes.strategy` | 120–300 words: the business case, like a consultant's brief: the house's position going in, the PR built into the show, what it was selling (accessories, categories, collaborations), the sourced outcome, and a closing verdict on whether it worked and what it cost. Business figures are sourced like any fact or the text says it is reasoning from what is visible. Full rules: docs/strategy-critique-plan.md |
+| `notes.critique` | 120–300 words: the site's own opinion. Open with a verdict, test the show's reputation, name weak spots and strengths directly, judge its legacy. Every opinion gives its reason. Full rules: docs/strategy-critique-plan.md |
 | `notes.theory` | 180–380 words, written for readers new to theory: who the thinker is, the idea in plain words with terms defined, an everyday example, why it matters for clothes, then this show, tied to specific looks, with the work cited (title and year). Researched like a fact, and never the same thinkers as a show by another house. Full rules: docs/theory-plan.md |
 | `tags` | all nine. `brand`, `era`, `politics`, `gender`, `geography` and `format` must use the exact wording in `taxonomyData` (`js/modules/core-state.js`): the filters match whole values, so "New York (CFDA/NYFW)" never shows under "New York (CFDA)". Separate several values with ` \| `. A new brand is added to the `brand` list first; a value the list lacks is added there, not invented in the entry. The theme comes from `politics`, tested in a fixed order (`js/modules/categories.js`): any Body Politics value puts a show in "Changing the body" whatever else is listed, then class or institutional critique, then queer or subculture, then globalisation or race, then technology or ecology. Check which theme the show lands in |
 | `vibes` | exactly 5, lowercase, short |
