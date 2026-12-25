@@ -301,29 +301,35 @@ every show here (docs/adding-a-show.md, section 5).
 When the February 2027 shows have happened and been reviewed, add their
 Autumn/Winter 2027 shows the same way, starting with this list.
 
+**Best show, not newest (25 December 2026).** Each row below now names the
+brand's strongest or most significant show and says why, judged from sources
+we read: reception, influence, a first show or a change of direction,
+awards. SS27 stays only where it really is the best one. The SS27 galleries
+were checked on 24 December, the ones in the tables on 25 December.
+
 **Showing in February 2027**
 
-| # | Brand | Show | Photos | Source |
-|---|---|---|---|---|
-| 143 | Mark Fast | SS27 | 33 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mark-fast) |
-| 144 | Mithridate | SS27 | 47 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mithridate) |
-| 145 | Fashion East | SS27, the group show for new designers | 53 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/fashion-east) |
-| 146 | Pauline Dujancourt | SS27, NewGen | 29 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/pauline-dujancourt) |
-| 147 | 5000 | SS27 | 15 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/5000) |
-| 148 | Francesca Lake | SS27, NewGen | 16 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/francesca-lake) |
+| # | Brand | Show | Photos | Source | Why this season |
+|---|---|---|---|---|---|
+| 143 | Mark Fast | SS10 | 31 · Marcio Madeira (only 683×1024: needs a `photo_limits` choice) | [Evening Standard via Yahoo](https://uk.news.yahoo.com/mark-fast-makes-triumphant-return-112824892.html) | Size 12 and 14 models in his knits started a national argument about body size, and he was still being measured against it ten years later. Reports differ on whether a stylist walked out over it. |
+| 144 | Mithridate | AW26, Tate Britain | 46 · Daniele Oberrauch / Gorunway.com | [Rolling Stone UK](https://www.rollingstone.co.uk/style/mithridate-autumn-winter-2026-review-58606/) | Daniel Fletcher's third show, and the one that joins the brand's two homes, Guangzhou and London, in one idea. His first (AW25) changed the brand's direction but has no Vogue gallery. |
+| 145 | Fashion East | Menswear AW19 | 48 · Alessandro Lucioni / Gorunway.com | [i-D](https://i-d.co/?p=85152) | Mowalola's and Robyn Lynch's first shows with the scheme and Stefan Cooke's last, so one show has both ends of what Fashion East does. No source names a single best season. This is our choice. |
+| 146 | Pauline Dujancourt | AW25 | 23 · Daniele Oberrauch / Gorunway.com | [nss magazine](https://www.nssmag.com/en/fashion/40100/pauline-dujancourt-creatrice-francaise-london-fashion-week-fw25-review) | Her first catwalk show, one year after she reached the LVMH Prize final. |
+| 147 | 5000 | AW25 "Bootsy", shown in New York | 27 · Filippo Fior / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/2/5000-fw25-collection-bootsy-fall-winter-2025-runway-new-york-fashion-week) | The label's first runway show, after an outdoor presentation the season before. |
+| 148 | Francesca Lake | SS27, NewGen | 16 | [Dazed](https://www.dazeddigital.com/fashion/article/71029/1/london-fashion-week-ss27-lfw-round-up-selasi-mulberry-christopher-kane) | Stays at SS27: it is her first catwalk show, well reviewed, and her only gallery on Vogue. |
 
 **Showed in September 2026, not on the February 2027 line-up**
 
-| # | Brand | Show | Photos | Source |
-|---|---|---|---|---|
-| 149 | Toga | SS27 | 35 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/toga) |
-| 150 | Roksanda | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/roksanda) |
-| 151 | Paolo Carzana | SS27 | 31 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/paolo-carzana) |
-| 152 | Masha Popova | SS27 | 19 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/masha-popova) |
-| 153 | Susan Fang (her AW24 show is #84) | SS27 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/susan-fang) |
-| 154 | Natasha Zinko | SS27 | 43 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/natasha-zinko) |
-| 155 | Yuhan Wang | SS27 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yuhan-wang) |
-| 156 | Talia Byre | SS27 | 29 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/talia-byre) |
+| # | Brand | Show | Photos | Source | Why this season |
+|---|---|---|---|---|---|
+| 149 | Toga | SS16 | 40 · Alessandro Garofalo / Indigitalimages.com | [A Shaded View on Fashion](https://ashadedviewonfashion.com/?p=197377) | The first London season as a catwalk show, after presentations from 2014, and a highlight of the week for its reviewer. |
+| 150 | Roksanda | SS20, at the Serpentine Pavilion | 36 · Filippo Fior / Gorunway.com | [Wallpaper](https://www.wallpaper.com/fashion/fashionweeks/womenswear-ss-2020/london/roksanda-ss-2020-london-fashion-week-womens) | The clearest case of what the label is known for: colour and volume worked out next to architecture and art, in a building that shares the idea. |
+| 151 | Paolo Carzana | AW25, in a 300-year-old pub | 14 · Daniele Oberrauch / Gorunway.com | [AnOther](https://www.anothermag.com/fashion-beauty/16209/paolo-carzana-aw25-show-review-interview) | The end of a trilogy and the strongest reception so far. SS25, in his back garden (18 photos), is the reserve choice. |
+| 152 | Masha Popova | SS24 "Monster" | 35 · Daniele Oberrauch / Gorunway.com | [Vogue Ukraine](https://vogue.ua/article/vogueuainenglish/masha-popova-s-spring-summer-2024-collection-rages-through-london-fashion-week-53638.html) | It keeps the denim made in Ukraine at the centre and adds new cloth, so it shows both the signature and the growth. |
+| 153 | Susan Fang (AW24 is #84) | SS26, at the Barbican Conservatory | 34 · Daniele Oberrauch / Gorunway.com | [Metal](https://metalmagazine.eu/en/post/susan-fang-ss-2026) | The best reviewed of her shows we found, built on the air-flower technique she is known for. #84 now waits, as one Fang show is enough for now. |
+| 154 | Natasha Zinko | SS24 "The Camp", Soho Square | 43 · Daniele Oberrauch / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/9/natasha-zinko-spring-summer-2024-menswear-womenswear-london-fashion-week-runway) | Tents and sleeping bags made from eleven years of workshop stock, about migration and the war in her home country. SS27 got more attention, but mostly for its guests. |
+| 155 | Yuhan Wang | AW20 | 25 · Carlo Scarpato / Gorunway.com | [i-D](https://i-d.co/?p=63829) | Her first show on her own after three seasons with Fashion East, in the year she reached the LVMH Prize semi-final, with tailoring added. |
+| 156 | Talia Byre | AW23, in a wine bar | 22 · Isidore Montag / Gorunway.com | [AnOther](https://www.anothermag.com/fashion-beauty/14687/the-very-best-collections-from-london-fashion-week) | Her second runway show and the one that got her noticed: two round-ups picked it out. Sources differ on whether it was her first on the official schedule. |
 
 **On the February 2027 line-up, no Spring/Summer 2027 gallery on Vogue
 Runway:** Agro Studio, Karoline Vitto, Keburia, Kyle Ho, Leo Prothmann,
@@ -335,6 +341,53 @@ Sinead Gorey, A Letter, Liza Keane, Myat and Onalaja, plus the London
 College of Fashion and Central Saint Martins MA shows. Each needs photos
 from the brand or the British Fashion Council, credited as given
 ("Courtesy of …"), before it can go in. Check again in February 2027.
+
+### London: stronger show available
+
+Every London show on the site stays. Where an earlier show is clearly
+stronger, it is added **next to** the current one, with its own research, in
+the second format and with Theory.
+
+**To add, in this order**
+
+| Brand | On the site | Add | Photos | Source | Why |
+|---|---|---|---|---|---|
+| Richard Quinn | SS27 | AW18 | 29 · Courtesy of Richard Quinn | [10 Magazine](https://10magazine.com/richard-quinn-ready-to-wear-aw18/) | Queen Elizabeth II sat in the front row and gave him the first award in her name for British design. It is the show he is known for, and at least one reviewer doubted the clothes. |
+| Chopova Lowena | SS27 | SS23 | 40 · Filippo Fior / Gorunway.com | [W](https://www.wmagazine.com/fashion/chopova-lowena-spring-2023-london-fashion-week-review) | The first runway show, and one of the most talked about of that week. |
+| Stefan Cooke | SS27 | Menswear SS20 | 21 · Alessandro Lucioni / Gorunway.com | [i-D](https://i-d.co/?p=76945) | The first show on their own after Fashion East, as LVMH Prize finalists. Also adds menswear. |
+| Tolu Coker | SS27 | AW26 "Survivor's Remorse" | 29 · Umberto Fratini / Gorunway.com | [Our Culture](https://ourculturemag.com/2026/02/24/tolu-cokers-london-fashion-week-aw26-show-was-so-good-even-king-charles-showed-up/) | King Charles III came, eight years after a trust he founded helped fund her start. The show is about social mobility. |
+| Labrum | SS27 | SS24 "Nomoli Odyssey" | 35 · Isidore Montag / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/9/labrum-spring-summer-2024-menswear-womenswear-london-fashion-week-runway) | The first show after the Queen Elizabeth II Award, built on a carved figure from Sierra Leone. |
+| Patrick McDowell | SS27 | SS26 "The Lancashire Rose" | 26 · Alessandro Lucioni / Gorunway.com | [TheIndustry.fashion](https://www.theindustry.fashion/lfw-ss26-patrick-mcdowell-turns-scraps-into-sustainable-showstoppers/) | The first ready-to-wear, in small numbered runs, months after the same award. |
+
+**Stronger show already on the site or in the plan**
+
+- Alexander McQueen: SS99 and SS01 are on the site, and AW06 is #106.
+- Erdem: AW17 is on the site. Simone Rocha: AW23 is on the site.
+- Burberry: the first "see now, buy now" show is #108. Christopher Bailey's
+  farewell (AW18, 86 photos on Vogue) is the other strong one.
+- Mowalola: her first show is part of Fashion East AW19 (#145).
+
+**Stronger show, but no usable gallery on Vogue Runway**
+
+- Aaron Esh SS24, his first runway show, at Tate Modern: no gallery.
+- Oscar Ouyang SS26, his first London show: no gallery.
+- Charlie Constantinou AW24, his first runway show: no gallery.
+- Yaku SS25, the first on the schedule: no gallery.
+- Harris Reed SS22, the first physical show: only 10 photos, too few.
+
+**SS27 is the best one, or nothing we read beats it**
+
+- Mulberry: Christopher Kane's first collection and the return to the
+  runway after six years.
+- Petra Fagerström: her first runway show on the schedule, in the year she
+  was an LVMH Prize finalist.
+- Di Petsa: sources disagree on which show was the first (AW20 or AW23), and
+  the AW23 review was mixed.
+- Bora Aksu, Emilia Wickstead, Eudon Choi, Edeline Lee and Alessandra Rich:
+  several good seasons each, but no source we found puts one clearly above
+  the rest. Edeline Lee's SS25 was her first catwalk show, and Eudon Choi's
+  AW13 was a well received debut, so look at those two first if better
+  sources turn up.
 
 ### Already on the list
 
