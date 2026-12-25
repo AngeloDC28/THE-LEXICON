@@ -1,0 +1,547 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chopova-ss27",
+  "title": "Chopova Lowena SS 2027",
+  "subtitle": "Lucky Spirit Lost Strike",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Chopova Lowena's spring 2027 show, Lucky Spirit Lost Strike, took over a London bowling alley. Emma Chopova and Laura Lowena mixed the witches and spirits of Slavic folklore with 1950s bowling clothes, in patchwork, plaid and faux fur, with two dogs in the cast.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Frilled Striped Collar",
+          "description": "A frilled collar of pink, white and black striped strips sits high around the neck."
+        },
+        {
+          "x": 40,
+          "y": 58,
+          "label": "Patchwork Apron Skirt",
+          "description": "Panels of pink pleats, stripes and plaid hang over a black skirt like a layered apron, close to the folk aprons the designers used for the witches."
+        },
+        {
+          "x": 75,
+          "y": 72,
+          "label": "Beaded Drawstring Bag",
+          "description": "A small round bag covered in beads hangs from the wrist on a drawstring."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Puffed Satin Sleeves",
+          "description": "Short black satin sleeves puff out at the shoulders and end in ruffled cuffs."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Seamed Fitted Bodice",
+          "description": "A close-fitting black bodice with seams running down it like a corset."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Sequinned Lace Tights",
+          "description": "Black lace tights scattered with small sequins and beads that catch the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 45,
+          "label": "Leafy Garland Arms",
+          "description": "Garlands of green leaves hang from the shoulders and loop past the hands, so the model looks half plant, like a figure from a forest tale."
+        },
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Black Cord Bands",
+          "description": "Thin black cords wrap around the dress at the chest and waist like ties."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Green Floral Dress",
+          "description": "A long dress printed with green and white flowers on black, buttoned down the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 27,
+          "label": "Ruffled Shoulder Jacket",
+          "description": "A black jacket with puffed, ruffled shoulders and a high collar."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Silver Buttons and Trim",
+          "description": "Rows of round silver buttons and white stitched trim, close to a folk jacket or a uniform."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Embroidered Moth Motifs",
+          "description": "Moths are embroidered in white thread on the black skirt below the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Heavy Chain Necklace",
+          "description": "A thick silver chain necklace with charms sits high on the neck."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Moth Embroidered Bodice",
+          "description": "A large moth is embroidered in white across the black bodice, outlined in red stitching."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Lace Petticoat Hem",
+          "description": "A white lace petticoat shows below the hem of the black dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Framed Picture Patch",
+          "description": "A picture in a jewelled frame is stitched to the chest like a family photograph hung on a wall."
+        },
+        {
+          "x": 62,
+          "y": 50,
+          "label": "Scattered Jewel Spots",
+          "description": "Coloured jewels and sequins are dotted over the grey dress like confetti."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Bright Red Tights",
+          "description": "Bright red tights and red shoes give the grey dress a sharp finish."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Framed Bird Picture",
+          "description": "A picture of a bird in a jewelled frame is stitched to the chest, matching the framed patch in the previous look."
+        },
+        {
+          "x": 55,
+          "y": 52,
+          "label": "Black Fitted Dress",
+          "description": "A plain black long-sleeved dress with small sparkles scattered over it."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Sequinned Lace Tights",
+          "description": "Black lace tights scattered with beads, as in several other looks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Fluffy Pompom Hat",
+          "description": "A fluffy pink knitted hat with a pompom on top."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Hanging Pompom Strings",
+          "description": "Strings of coloured pompoms and tassels hang from the hair and down the front of the cardigan."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Patchwork Fur and Plaid Skirt",
+          "description": "A long skirt pieced from faux fur, plaid and dark fabric, with patches of different lengths."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 5,
+          "label": "Shaggy Fur Hood",
+          "description": "A shaggy faux fur hood with a pink band frames the face like an animal head."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Green Pompom Ties",
+          "description": "Bright green pompoms on long cords hang down the furry jacket."
+        },
+        {
+          "x": 42,
+          "y": 78,
+          "label": "Fur Leg Warmers",
+          "description": "Faux fur leg warmers over green ribbed socks finish the beast look at the ankles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Patchwork Faux Fur Coat",
+          "description": "A big coat pieced from faux fur in several colours and lengths, one of the beasts."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Buckled Strap Fastening",
+          "description": "Black buckled straps fasten the shaggy coat across the chest."
+        },
+        {
+          "x": 64,
+          "y": 50,
+          "label": "Yellow Fur Strip",
+          "description": "A long strip of yellow faux fur hangs down one side like a tail."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Draped Fur Stole",
+          "description": "A brown faux fur stole is thrown diagonally over one shoulder."
+        },
+        {
+          "x": 75,
+          "y": 40,
+          "label": "Studded Leather Bomber",
+          "description": "A black leather bomber covered in studs, the kind of jacket the designers cut so the arms can swing freely when bowling."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Plaid Pleated Mini",
+          "description": "A short pleated skirt in brown plaid sits under the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Grey Puff Sleeves",
+          "description": "Short grey sleeves puff out from a purple plaid dress."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Picture Patch on Plaid",
+          "description": "A black and white picture patch is stitched to the chest of the dress."
+        },
+        {
+          "x": 32,
+          "y": 48,
+          "label": "Embroidered Patch Pockets",
+          "description": "Black patch pockets embroidered in hot pink sit on both hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Puffed Plaid Sleeves",
+          "description": "Short puffed sleeves in brown plaid, matching the rest of the dress."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Studded Buckle Belt",
+          "description": "A wide black belt with studs and a large silver buckle sits at the waist."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Dropped Waist Pleats",
+          "description": "The pleats begin low on the hips, a 1950s shape the designers took from the world of the bowler Marion Ladewig."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Striped Folk Collar Panel",
+          "description": "A red and black striped panel with a wide collar crosses the front of a pale knit top."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Crochet Fringe Band",
+          "description": "A band of white crochet with fringe circles the waist."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Multicoloured Pleated Skirt",
+          "description": "A skirt of fine pleats in bands of colour, close to the striped skirts of folk dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 15,
+          "label": "Stickers on the Face",
+          "description": "Black and pink stickers are stuck to the cheek, Clubhouse stickers from the label's new shop."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Slogan Witch T-Shirt",
+          "description": "A white T-shirt printed with three small cartoon witches and the brand name."
+        },
+        {
+          "x": 85,
+          "y": 75,
+          "label": "Shopping Bags as Props",
+          "description": "Printed paper shopping bags carried down the runway, as if the model had just raided the shop."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 35,
+          "label": "Chihuahua in a Neon Puffer",
+          "description": "The designers' own Chihuahua, Nikita, is carried down the lane in a big neon green puffer jacket."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Beaded Red Crown",
+          "description": "A crown of red beads sits on top of long red hair."
+        },
+        {
+          "x": 75,
+          "y": 48,
+          "label": "Studded Red Bag",
+          "description": "A dark red leather bag with silver studs and charms hangs from the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Cartoon Face Print",
+          "description": "A top printed with large cartoon faces in green, blue and pink."
+        },
+        {
+          "x": 55,
+          "y": 60,
+          "label": "Full Floral Circle Skirt",
+          "description": "A wide circle skirt in black and grey flowers stands out over tulle, one of the big 1950s skirts in the show."
+        },
+        {
+          "x": 62,
+          "y": 75,
+          "label": "Turquoise Tights",
+          "description": "Bright turquoise tights and black shoes below the full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 18,
+          "y": 85,
+          "label": "Schnauzer in Goggles",
+          "description": "A schnauzer in black goggles and a green outfit walks the lane, and needed a treat before jumping the gutter."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Braided Rope Lead",
+          "description": "A brightly braided lead runs from the model's hand to the dog."
+        },
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Character Print Dress",
+          "description": "A green and grey striped dress printed with a cartoon figure with a striped tail."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss27/chopova-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 5,
+          "label": "Twisted Black Headpiece",
+          "description": "A twisted black headpiece rises above a long black veil."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Hand-Drawn T-Shirt",
+          "description": "A white T-shirt printed with a loose black line drawing."
+        },
+        {
+          "x": 40,
+          "y": 70,
+          "label": "Ragged Tiered Skirt",
+          "description": "A long black skirt in layers, its hem cut into jagged points."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chopova Lowena",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "The Grotesque and Abject | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Deadstock & Surplus Inventory | Laser-Cut & Ultrasonic Welded",
+    "geography": "London (BFC)",
+    "anatomy": "Deconstructed Assembly | Topographic Layering",
+    "format": "Site-Specific Intervention"
+  },
+  "notes": {
+    "provenance": "Emma Chopova and Laura Lowena showed their Spring/Summer 2027 collection, titled Lucky Spirit Lost Strike, on a Saturday evening in September 2026 during London Fashion Week. Guests went down narrow stairs into Bloomsbury Lanes, an underground bowling alley in central London, past a picket fence hung with cobwebs and into a deep red light. The collection had two starting points. The first was Slavic folklore: the forest witch Baba Yaga, the house spirit Kikimora, the winter goddess Marzanna, and a crowd of mermaids, water spirits and monsters. Chopova, who grew up in the United States with Bulgarian parents, said these superstitions were part of her childhood, when her mother used them to frighten her, and that festivals for these figures still take place. The second was Marion Ladewig, a 1950s housewife who became a champion bowler. Hair was by Kiyoko Odo and make-up by Lauren Reynolds, with gel tears on the cheeks, metal teeth after Baba Yaga and pearly skin. The boots came from a collaboration with Dr. Martens. The cast included twins in their sixties and the designers' own Chihuahua, Nikita. The month before, the pair had opened their first shop, the Chopova Lowena Clubhouse in Bethnal Green, and a few cheaper pieces made for it appeared in the show. The slideshow shows 46 looks, and 19 appear here.",
+    "strategy": "The show was built in sections, one for each kind of figure, and the bowling theme ran through all of them. For the witches the designers used aprons and dresses after Polish folk costume and laser-cut chiffon flower sleeves. Here that world shows in black puffed sleeves and ruffles (looks 1 and 2) and in panelled, apron-like skirts and striped pleats (looks 1 and 14). Moths embroidered in white thread (looks 4 and 5) and a dress hung with leafy garlands (look 3) pull the clothes towards the forest. The beasts came in shaggy patchwork faux fur, knit and pompoms (looks 8, 9 and 10), made with faux fur and deadstock fabric. From Ladewig came 1950s shapes: dropped waists with low pleats (look 13), a full circle skirt (look 17), and bomber jackets cut so the arms can swing as they would in a bowling throw (look 11). Plaid, studded belts and strapped knee boots (looks 11 to 13) keep the label's punk side. Framed picture patches are stitched to the chest like photographs on a wall at home (looks 6, 7 and 12). The models walked down the lanes and stepped over the gutters. The new shop was written into the show as well, with one model coming out with Clubhouse stickers on the face and shopping bags in hand (look 15). Then the dogs arrived: a Chihuahua in a neon green puffer carried down the lane (look 16) and a schnauzer in goggles on a braided lead (look 18). The closing run softened into long skirts with jagged hems and veils (look 19).",
+    "critique": "This is one of the label's most complete shows, because the folklore, the bowling and the brand's own world all feed one story instead of sitting side by side. The beasts are the strongest section (looks 8 to 10), because patchwork faux fur, pompoms and knit turn the label's habit of piecing scraps together into actual creatures, so the method and the theme become the same thing. The 1950s ideas are handled lightly, because a dropped waist or a circle skirt (looks 13 and 17) is mixed into plaid and boots rather than copied, which keeps the clothes wearable. The black witch looks are the most expected (looks 1 to 5), because black ruffles, puffed sleeves and pale make-up are the standard picture of a witch, so they carry less of the label's own humour than the furry beasts. The weakest moment is the merchandise look (look 15), because a slogan T-shirt and shopping bags feel like an advert for the new shop in the middle of a fairy tale, even if the joke is knowing. Casting twins in their sixties next to the designers' dogs is a strength, because it treats age and silliness as part of the fun rather than as exceptions, which suits a brand built on its crowd.",
+    "theory": "Francesca Granata is a scholar of fashion and performance. Her book Experimental Fashion (2017), which grew out of her doctoral thesis, reads recent fashion through the Russian thinker Mikhail Bakhtin. In Rabelais and His World (1965) Bakhtin described a long contest in the West between two ideas of the body. The classical body is finished and sealed off. The grotesque body is never finished: it keeps crossing and merging its borders, so the line between one person and another, or between a person and a thing, blurs. Bakhtin tied this body to carnival, the festival time when the crowd mocked those in charge and turned ranks upside down. Granata argues that some designers use the grotesque, with parody and humour, to challenge the rules of what a fashionable body should look like, and that their shows often mix humour with horror.\n\nA Halloween street party is a small everyday version. For one night neighbours dress as witches and monsters, laugh at what is meant to scare them, and turn into one noisy crowd.\n\nFor clothes the idea matters because fashion usually sells the classical body, neat and closed. A grotesque garment lets the body sprout fur, teeth or leaves, and asks for laughter rather than envy.\n\nChopova Lowena's show runs on this mix of fear and fun. The beasts in shaggy patchwork faux fur (looks 9 and 10) turn people into animals, and leafy garlands make another model half plant (look 3). The designers describe the folk figures they chose as sinister enforcers of rules, such as a witch who disciplined children. On the runway these figures become a joke shared by the room, and a Chihuahua in a neon puffer and a schnauzer in goggles (looks 16 and 18) close the fear with laughter. The crowd matters too, because the review describes each show as a reunion of the brand's fans, close to the shared square of carnival.\n\nThe reading has limits. Bakhtin wrote about a medieval festival and a French novel, not a fashion label, and a carnival belonged to a whole town, while a show has a guest list and a shop to fill. The designers speak of folklore, bowling and community, not theory, and the grotesque here stays cute, so no body is truly unsettled."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena"
+  },
+  "vibes": [
+    "slavic folklore",
+    "bowling alley",
+    "witches and beasts",
+    "patchwork faux fur",
+    "dogs on the runway"
+  ],
+  "sources": [
+    {
+      "author": "Liam Hess",
+      "title": "Chopova Lowena Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
+      "type": "review",
+      "note": "Review with comments from both designers. Subscriber page, read in full."
+    },
+    {
+      "title": "Chopova Lowena Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena/slideshow/collection",
+      "type": "archive",
+      "note": "46 runway photos, every one credited Umberto Fratini / Gorunway.com."
+    },
+    {
+      "author": "Isobel Van Dyke",
+      "title": "Strike! Chopova Lowena's coven goes bowling for SS27",
+      "publication": "Dazed",
+      "date": "2026-09-21",
+      "url": "https://www.dazeddigital.com/fashion/article/71006/1/strike-chopova-lowena-s-coven-goes-bowling-for-ss27-london-fashion-week",
+      "type": "interview",
+      "note": "The designers explain five references behind the show in their own words. Read in full."
+    },
+    {
+      "title": "Chopova Lowena Took the Coven Bowling for SS27",
+      "publication": "Hypebae",
+      "date": "2026-09-20",
+      "url": "https://hypebae.com/2026/9/chopova-lowena-ss27-lucky-spirit-lost-strike-london-fashion-week-runway-show",
+      "type": "article",
+      "note": "Short report giving the collection title and the main references. Read in full."
+    },
+    {
+      "author": "Francesca Granata",
+      "title": "The Bakhtinian Grotesque in fashion at the turn of the twenty-first century",
+      "publication": "University of the Arts London (PhD thesis)",
+      "date": "2010",
+      "url": "https://ualresearchonline.arts.ac.uk/id/eprint/5182/",
+      "type": "other",
+      "note": "Repository record and abstract of the thesis that became Experimental Fashion. The thesis itself is restricted and was not read."
+    },
+    {
+      "author": "Francesca Granata",
+      "title": "Experimental Fashion: Performance Art, Carnival and the Grotesque Body",
+      "publication": "I.B. Tauris (Dress Cultures)",
+      "date": "2017",
+      "url": "https://www.bloomsbury.com/uk/experimental-fashion-9781350248007/",
+      "type": "book",
+      "note": "Publisher's page for the 2021 paperback, read for its description and contents. The first edition date, 2017, is confirmed by the British Library record."
+    },
+    {
+      "title": "Experimental fashion: performance art, carnival and the grotesque body (2017)",
+      "publication": "British Library catalogue",
+      "url": "https://eld.bl.uk/catalog/018745085",
+      "type": "archive",
+      "note": "Catalogue record, used for the date of the first edition only."
+    },
+    {
+      "author": "Craig Brandist",
+      "title": "The Bakhtin Circle",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/bakhtin-circle/",
+      "type": "article",
+      "note": "Read for its account of carnival and the grotesque in Mikhail Bakhtin's study of Rabelais (1965)."
+    }
+  ]
+}
