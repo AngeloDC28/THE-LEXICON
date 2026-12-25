@@ -100,7 +100,7 @@ export const taxonomyData = {
     'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel',
     'Chloé', 'Chopova Lowena','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
-    'Coperni','Courrèges','Craig Green','Diesel','Dolce & Gabbana','Donna Karan',
+    'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dolce & Gabbana','Donna Karan',
     'Dries Van Noten','Dsquared2','Elie Saab','Erdem','Ermenegildo Zegna','Etro','Fear of God',
     'Fendi','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
     'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Issey Miyake',

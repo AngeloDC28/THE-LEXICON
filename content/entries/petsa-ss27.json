@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "petsa-ss27",
+  "title": "Di Petsa SS 2027",
+  "subtitle": "",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Dimitra Petsa called her collection Holy Milk and built it around motherhood as a kind of rebirth. White wet-look draping, babies carried on the runway and a finale in which milk streamed from a sculpted bra made the maternal body the subject.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Gold Collar Necklace",
+          "description": "A heavy gold collar and chains sit at the base of the neck."
+        },
+        {
+          "x": 60,
+          "y": 33,
+          "label": "Navy Wrap Bodice",
+          "description": "A navy jersey bodice wraps into a deep V, with short cap sleeves over the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Ruched Navy Skirt",
+          "description": "The jersey is gathered at the hip and falls in a long column to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Silver Headpiece",
+          "description": "A silver band crosses the forehead and holds back the long hair."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Dip-Dyed Cape",
+          "description": "A wide white cape is shaded with grey at the centre, as if stained by water."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Draped White Skirt",
+          "description": "Loose white jersey falls in folds from the hips to the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Draped White Top",
+          "description": "A white top drapes off one shoulder and ends above the waist."
+        },
+        {
+          "x": 70,
+          "y": 55,
+          "label": "Silk String Ties",
+          "description": "Long silk strings hang from the top, a detail Petsa has developed over several seasons."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Torn Draped Denim",
+          "description": "Pale denim trousers are ripped at the thigh and twisted into drapes below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "High Mock Neck",
+          "description": "A pale blue gown rises into a high neck with no sleeves."
+        },
+        {
+          "x": 27,
+          "y": 44,
+          "label": "Gilded Branch",
+          "description": "The model carries a gilded branch, held across the body like an offering."
+        },
+        {
+          "x": 62,
+          "y": 60,
+          "label": "Pleated Blue Drape",
+          "description": "Fine pleats of pale blue chiffon fall from a high slit to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Cowl Neckline",
+          "description": "A soft cowl falls at the neck of a white satin slip gown."
+        },
+        {
+          "x": 32,
+          "y": 46,
+          "label": "White Opera Gloves",
+          "description": "Long white gloves reach above the elbow, matching the satin of the gown."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Bias-Cut Satin",
+          "description": "The satin is cut on the bias, so it falls straight and loose to a short train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "White Head Wrap",
+          "description": "A white cloth wraps the head and ties at one side."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Ruffled Neckline",
+          "description": "Big soft ruffles frame the shoulders and a V neck."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Gathered White Skirt",
+          "description": "Crumpled white fabric is gathered into a full skirt that trails behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 21,
+          "label": "Gold Pendant",
+          "description": "A gold pendant on a chain hangs at the neck of the halter."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Draped Halter Bodice",
+          "description": "A white halter bodice falls into a soft cowl at the front."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Ruched Column Skirt",
+          "description": "The white jersey is ruched down the body in the wet-look drape of the label."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 7,
+          "label": "Lace Cap",
+          "description": "A close cap of white lace covers the hair."
+        },
+        {
+          "x": 29,
+          "y": 28,
+          "label": "Glasses of Milk",
+          "description": "The model carries a glass of milk in each hand, a nod to the title of the show."
+        },
+        {
+          "x": 42,
+          "y": 44,
+          "label": "Cut-Out Mini Dress",
+          "description": "A white halter mini dress has round cut-outs at the hips and a ruffled hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Gold Chain Harness",
+          "description": "A harness of fine gold chains runs from the face down over the neck and chest."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Corseted Bodice",
+          "description": "A strapless white bodice is boned and buttoned like a corset."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Gathered Ball Skirt",
+          "description": "A full white skirt is gathered and bunched over layers of tulle, like a wedding dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Layered Necklaces",
+          "description": "Fine silver chains and pendants are layered at the neck of a halter."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Knotted Waist",
+          "description": "The red satin is knotted at the waist, with the ends falling down the front."
+        },
+        {
+          "x": 64,
+          "y": 77,
+          "label": "Slit Satin Skirt",
+          "description": "A long red satin skirt opens in a high slit and spreads on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 32,
+          "label": "Strapless Pleated Bodice",
+          "description": "A strapless gold bodice is pressed into fine horizontal pleats."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Pleated Gold Skirt",
+          "description": "The gold pleats run down the body in a close column."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Gold Fringe Hem",
+          "description": "Strips of gold fabric hang loose below the knee like fringe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Gold Chain Neckpiece",
+          "description": "A gold neckpiece laces down the front of the dress like a cage of chains."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Nude Jersey Mini",
+          "description": "A short sleeveless mini dress in nude jersey."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "Lace-Up Sandals",
+          "description": "Flat sandals with thin straps lace up around the ankle and lower leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 15,
+          "y": 38,
+          "label": "Off-Shoulder Drape",
+          "description": "The first gown drapes off the shoulders, shading from pink into navy at the hem."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Sunset Gradient Print",
+          "description": "An orange sun sits on a gradient of pink, red and navy, printed on draped mesh."
+        },
+        {
+          "x": 89,
+          "y": 50,
+          "label": "Trailing Sleeves",
+          "description": "The third gown has long trailing sleeves in the same sunset shading."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 40,
+          "label": "Split Sleeves",
+          "description": "Wide satin sleeves are slit open at the upper arm and fall to the floor."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Gathered Waist",
+          "description": "The white satin is gathered at the waist below a deep neckline."
+        },
+        {
+          "x": 66,
+          "y": 86,
+          "label": "Trailing Satin Hem",
+          "description": "The skirt falls in an uneven hem that pools on the runway."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Fresco Flower Print",
+          "description": "A large flower is printed on mesh in the style of a Minoan wall painting."
+        },
+        {
+          "x": 14,
+          "y": 56,
+          "label": "Gradient Hem",
+          "description": "The print fades from green and pink into grey and white at an uneven hem."
+        },
+        {
+          "x": 83,
+          "y": 66,
+          "label": "Black Knee Boots",
+          "description": "Black knee-high boots are worn with each of the three dresses."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/petsa-ss27/petsa-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Satin Hood",
+          "description": "A navy satin hood frames the face and falls in soft folds."
+        },
+        {
+          "x": 35,
+          "y": 66,
+          "label": "Silver Bouquet",
+          "description": "The model carries a spray of silver leaves like a bouquet."
+        },
+        {
+          "x": 58,
+          "y": 72,
+          "label": "Gathered Satin Trousers",
+          "description": "Wide navy satin trousers are gathered and bunched at the ankle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Di Petsa",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Body Politics & Corporeal Interventions | Feminist Theory & The Subverted Gaze",
+    "theories": "Bodily Autonomy and Transgression | The Subverted Gaze",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres | Biological Ephemera",
+    "geography": "London (BFC) | Mediterranean Vernacular | Neoclassical / Sacred Iconography",
+    "anatomy": "Suspended Drape | Bias-Cut Fluidity | Membrane and Transparency",
+    "format": "Traditional Runway | Performance Art / Live Action"
+  },
+  "notes": {
+    "provenance": "Dimitra Petsa showed her Spring/Summer 2027 collection, Holy Milk, on 21 September 2026, the last day of London Fashion Week. Petsa is a Greek designer who developed the wet-look draping her label is known for while she was a student at Central Saint Martins: fabric gathered so that it clings to the body as if it were soaked. Water, wetness and the fluids of the body have run through her work for several seasons. This time she started from friends who were pregnant. She said backstage that she watched them become new people as they became mothers, and she wanted the season to be a rebirth for her own label. The title joins that idea to milk, the first food of a newborn, and the word holy gives it the weight of a ritual. The show ran down a long pale runway in front of wide stone stairs lined in gold, lit in warm tones at first and in violet later on. The cast included mothers and pregnant models. Two models walked carrying babies and others carried glasses of milk. The jewellery, pearls, chains, stones and sun shapes worn against the skin, was made with the brand Awe Inspired. The singer Leigh-Anne Pinnock, formerly of Little Mix and visibly pregnant, closed the show. At the end of the runway a sculpted bra she wore sent streams of milk over the models seated below. That finale is not among the photographs on this page, but it is where most accounts of the show begin.",
+    "strategy": "The collection moved from white towards the colours of a sunset. It opened in white and cream with a few looks in deep indigo, such as the navy wrap gown worn by a model carrying a baby (look 1). Much of the white was Petsa's wet-look draping in jersey, gathered so that it clings and pulls like wet cloth, as in the halter dress ruched down the body (look 7). Beside it came silk cut on the bias, so that it falls loose and straight (look 5), and the silk strings she has been working on for several seasons, which hang from the white top worn over torn denim (look 3). Bridal shapes appear too, in the white ball gown under a gold harness (look 9) and the ruffled gown with a head wrap (look 6). Later the palette warmed into gold, red and nude, as in the pleated gold dress (look 11) and the red halter gown with a high slit (look 10). Two trios stood out in the review. Three draped gowns printed with a sunset gradient (look 13) led into three mesh dresses printed to look like Minoan frescoes of flowers, held at the bust with quartz stones (look 15). The show then turned to deep blue and black, as in the hooded navy satin look (look 16), before the finale.",
+    "critique": "Holy Milk is strongest where its idea and its clothes are the same thing. The wet-look drape already reads as a body in water, so putting it on mothers and babies turns a house signature into an argument about where life begins, which is why the white looks hold together. The sunset gowns (look 13) and the Minoan trio (look 15) are the clearest step forward, because print gives Petsa a way to speak about Greek history and about time without baring more of the body. Elsewhere the collection repeats what her customers already know, as the review noted: torn denim (look 3), mesh wires and slogans printed on sheer gowns. Those pieces keep the brand recognisable but add little to the theme. The finale shows the risk in her method. Milk streaming from a sculpted bra was the moment everyone filmed, and an image that strong can crowd out both the clothes and the mothers the show set out to honour.",
+    "theory": "Iris Marion Young (1949 to 2006) was an American philosopher who wrote about how women live in their bodies. In the essay 'Pregnant Embodiment: Subjectivity and Alienation' (1984) she described pregnancy from the inside. Subjectivity here means experience lived in the first person. Young describes feeling a flutter in her belly that seems to belong to someone else and yet is still her own body. That doubled feeling is not a loss in itself. What alienates pregnant women, meaning what makes them strangers to their own experience, is a medical system that treats the pregnant body as an object to be measured. Julia Kristeva, a French psychoanalyst born in Bulgaria, adds a second idea. She argued that religious culture rests on forgetting the real part mothers play, a forgetting she called matricide, and her essay 'Stabat Mater' (1977) is her study of the maternal.\n\nA routine scan is an everyday example. Someone feels a kick in the night, then sits in a clinic while a doctor reads a screen and explains what is happening inside them. The screen becomes the authority and the feeling becomes a rumour.\n\nFor clothes, the point is that maternity wear has mostly been sold as a practical problem, how to cover a changing shape. That treats the pregnant body as something to manage rather than a way of being in the world.\n\nHoly Milk works against that habit. Its wet-look jersey clings instead of covering, so the shape of the body is the subject of the garment, as in the ruched halter dress (look 7). Mothers walked carrying babies, as in the navy wrap gown (look 1), and models carried glasses of milk (look 8), so the runway showed motherhood as something done with the body rather than a pose. Kristeva explains the title. Holy is the language of religion, which on her account honours the mother as an image while forgetting her body. Petsa keeps the sacred word and fills it with milk, babies and weight.\n\nThe reading has limits. Young wrote from her own pregnancy, and other theorists, Sandra Bartky among them, questioned parts of the essay. A runway is also a stage. Milk sprayed for cameras can turn the maternal body back into an image, the very forgetting Kristeva described."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa"
+  },
+  "vibes": [
+    "motherhood",
+    "wet-look drape",
+    "milk",
+    "Minoan frescoes",
+    "sunset gradient"
+  ],
+  "sources": [
+    {
+      "author": "Elektra Kotsoni",
+      "title": "Di Petsa Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa",
+      "type": "review",
+      "note": "Review with comments from the designer backstage. Subscriber access."
+    },
+    {
+      "title": "Di Petsa Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa/slideshow/collection",
+      "type": "archive",
+      "note": "40 runway photos, every one credited Umberto Fratini / Gorunway.com. The last is the designer's bow."
+    },
+    {
+      "title": "Di Petsa Proved Who's Mother For SS27",
+      "publication": "Hypebae",
+      "date": "2026-09-21",
+      "url": "https://hypebae.com/2026/9/di-petsa-ss27-london-fashion-week-runway-show-holy-milk-leigh-anne-pinnock-pregnant-models",
+      "type": "article",
+      "note": "Show report on the palette, the jewellery collaboration and the performance."
+    },
+    {
+      "author": "Isobel Van Dyke",
+      "title": "That's mother! Di Petsa is feeling maternal for SS27",
+      "publication": "Dazed",
+      "date": "2026-09-21",
+      "url": "https://www.dazeddigital.com/fashion/article/71016/1/di-petsa-is-feeling-maternal-for-ss27-london-fashion-week-lfw",
+      "type": "article",
+      "note": "Report from the last day of the season, read for the date and the finale."
+    },
+    {
+      "author": "Ella O'Keeffe",
+      "title": "Di Petsa's Dimitra Petsa Gives Birth To Herself",
+      "publication": "Coveteur",
+      "date": "2026-09-22",
+      "url": "https://coveteur.com/di-petsa-ss27-review",
+      "type": "review",
+      "note": "Review with an interview, read for the opening looks and the materials."
+    },
+    {
+      "author": "Alia Al-Saji",
+      "title": "Review of Iris Marion Young, On Female Body Experience: 'Throwing Like a Girl' and Other Essays",
+      "publication": "Notre Dame Philosophical Reviews",
+      "date": "2005-10-10",
+      "url": "https://ndpr.nd.edu/reviews/on-female-body-experience-throwing-like-a-girl-and-other-essays/",
+      "type": "review",
+      "note": "Scholarly review of the 2005 Oxford University Press collection that reprints Pregnant Embodiment."
+    },
+    {
+      "author": "Clara Chaffardon",
+      "title": "La description de la corporéité féminine dans On Female Body Experience : de la critique de l'aliénation à la réappropriation de son expérience",
+      "publication": "Alter. Revue de phénoménologie",
+      "date": "2022-11-02",
+      "url": "https://journals.openedition.org/alter/2439",
+      "type": "article",
+      "note": "Peer-reviewed article in French, issue 30, pages 109 to 128. Read for its account of Pregnant Embodiment."
+    },
+    {
+      "author": "Nancy Frankenberry and Mary-Jane Rubenstein",
+      "title": "Feminist Philosophy of Religion",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-06-16",
+      "url": "https://plato.stanford.edu/entries/feminist-religion/",
+      "type": "article",
+      "note": "First published 14 March 2005, revised 16 June 2025. Read for Kristeva on matricide and Stabat Mater."
+    },
+    {
+      "title": "Tales of Love",
+      "publication": "Columbia University Press",
+      "date": "1989-04-05",
+      "url": "https://cup.columbia.edu/book/tales-of-love/9780231060257",
+      "type": "archive",
+      "note": "Publisher's page for Kristeva's book in Leon S. Roudiez's translation. Its contents list Stabat Mater."
+    }
+  ]
+}
