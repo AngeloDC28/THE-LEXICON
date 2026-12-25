@@ -1,0 +1,33 @@
+{
+  "id": "klein-aw17",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "The Stanford entry describes Lyotard (1924 to 1998) as a French philosopher whose best-known work was The Postmodern Condition (1979), a report on knowledge in the contemporary world",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/lyotard/"
+      ]
+    },
+    {
+      "claim": "The Postmodern Condition defines the postmodern as incredulity toward metanarratives, grand narratives such as the emancipation of the rational or working subject or the creation of wealth",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/lyotard/"
+      ]
+    },
+    {
+      "claim": "After the loss of these metanarratives, Lyotard turned to the differends among language games, ways of speaking that share no all-encompassing order",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/lyotard/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}

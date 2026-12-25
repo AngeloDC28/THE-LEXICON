@@ -368,7 +368,8 @@
   "notes": {
     "provenance": "Marc Jacobs showed Louis Vuitton's Spring/Summer 2008 collection in Paris in October 2007, in a tent in the Cour Carrée of the Louvre whose ceiling was lined with giant covers of pulp romance novels. The show opened with twelve models dressed as nurses, among them Naomi Campbell, Stephanie Seymour, Eva Herzigova and Nadja Auermann. They wore white nurse coats over dip-dyed dresses, black lace masks over their mouths and prim caps, each with a letter so that together they spelled out LOUIS VUITTON. The nurses came from Richard Prince's Nurse paintings, which were based on the covers of mid-century pulp novels, and they carried the real point of the exercise: handbags on which Prince had reworked the monogram, washed out, faded and painted, some printed with his jokes. Jacobs, who called Prince 'the king of appropriation', had been drawn to him through his retrospective at the Guggenheim, where the collaboration was later celebrated.",
     "strategy": "After the nurses the show broke into colour. Short jackets and full skirts came in yellow, orange, violet, teal and red, in crumpled taffeta, glittering Lurex, sequins, brocade and woven tweeds, with sheer organza coats and pinstripes. Almost every model wore a large bow or cloud of tulle on her head, with long gloves and patterned tights, and the finale was a strapless gown of blue tulle. Many styles were the same pieces cut up and sewn together differently. The bags tied it all together. Prince's washed and painted monogram turned the most recognisable pattern in luxury into something that looked handmade, and put the work of a celebrated artist on the arm of anyone who could buy a bag.",
-    "critique": "The show is one of the clearest examples of Jacobs bringing contemporary art into Vuitton. Its strength is the cheek of the casting. Prince's nurses were already about desire and cheap fantasy, borrowed from pulp covers, and Jacobs borrowed them again and sold them back as luxury. It works as an art lesson, because it puts Prince's images in front of an audience that would never visit a gallery, and the bags were the commercial heart of it. In 2020 the image of the masked nurses circulated again during the pandemic, an unexpected second life for a show that was always more about images than clothes."
+    "critique": "The show is one of the clearest examples of Jacobs bringing contemporary art into Vuitton. Its strength is the cheek of the casting. Prince's nurses were already about desire and cheap fantasy, borrowed from pulp covers, and Jacobs borrowed them again and sold them back as luxury. It works as an art lesson, because it puts Prince's images in front of an audience that would never visit a gallery, and the bags were the commercial heart of it. In 2020 the image of the masked nurses circulated again during the pandemic, an unexpected second life for a show that was always more about images than clothes.",
+    "theory": "Walter Benjamin was a German philosopher of the 1920s and 1930s, and Fredric Jameson is an American literary theorist. In 'The Work of Art in the Age of Its Technological Reproducibility' (1936) Benjamin described the aura of an artwork, the sense of a unique original that keeps its distance however close you stand. Photography and film, which make endless identical copies, wear the aura away, and he thought that loss could be healthy. In 'Postmodernism, or the Cultural Logic of Late Capitalism' (1984) Jameson named a newer habit, pastiche: copying a style with no point of view about it, which he called blank parody, because unlike parody it mocks nothing.\n\nA museum shop shows both ideas. It sells a poster of a famous painting, then a mug printed with the poster. Each copy is further from the original, yet the mug still sells, because the name of the painting is on it.\n\nFor clothes the problem is built in. A monogram is a pattern printed thousands of times, yet a luxury bag has to feel singular. Luxury is a trade in aura made by machines.\n\nJacobs's show turned that problem into a game of copies. The nurses who opened it (looks 1 to 3) came from Richard Prince's Nurse paintings, which were copies of pulp novel covers, so each nurse is a copy of a copy of a copy. Their caps spelled out the house's name one letter at a time (looks 2 and 3). The bags carried the real point. Prince washed out and painted over the printed monogram (looks 1 to 3), adding an artist's hand to a mass pattern, as if to give the copy back its aura. The colour section that followed reads as Jameson's pastiche: taffeta skirts, brocade and tulle bows quoting 1950s couture without comment (looks 6, 9, 10 and 14), ending in a blue tulle gown (look 15).\n\nThe reading has limits. Benjamin hoped reproduction would free art for politics, not that a luxury house would borrow an artist to restore aura. Jameson's pastiche has no point of view, but this show had a clear one, which was selling bags. Neither thinker wrote about dress."
   },
   "sources": [
     {
@@ -416,6 +417,33 @@
       "date": "2008",
       "url": "https://purple.fr/magazine/ss-2008-issue-9/richard-prince-2/",
       "type": "article"
+    },
+    {
+      "author": "Peter Osborne and Matthew Charles",
+      "title": "Walter Benjamin",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-12-23",
+      "url": "https://plato.stanford.edu/entries/benjamin/",
+      "type": "article",
+      "note": "Substantive revision of the 2011 entry. Read for aura and the essay on technological reproducibility (second version 1936)."
+    },
+    {
+      "author": "Fredric Jameson",
+      "title": "Postmodernism, or the Cultural Logic of Late Capitalism",
+      "publication": "New Left Review 146",
+      "date": "1984",
+      "url": "https://pages.mtu.edu/~rlstrick/rsvtxt/jameson.html",
+      "type": "article",
+      "note": "Read: the essay, posted as a course reserve text at Michigan Technological University, for its section on pastiche."
+    },
+    {
+      "author": "Fredric Jameson",
+      "title": "Postmodernism, or, The Cultural Logic of Late Capitalism",
+      "publication": "Duke University Press",
+      "date": "1990-11-15",
+      "url": "https://www.dukeupress.edu/postmodernism-or-the-cultural-logic-of-late-capitalism",
+      "type": "book",
+      "note": "The book that grew from the 1984 essay. Read: the publisher's description."
     }
   ],
   "photo_credit": "",

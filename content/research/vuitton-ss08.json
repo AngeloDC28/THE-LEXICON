@@ -1,0 +1,41 @@
+{
+  "id": "vuitton-ss08",
+  "checked": "2026-12-25",
+  "gallery": {},
+  "photos": [],
+  "photos_verified": "",
+  "claims": [
+    {
+      "claim": "Benjamin defines aura as the unique appearance or semblance of distance, however close it may be, and saw its destruction by reproducibility as a salutary estrangement",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    },
+    {
+      "claim": "Benjamin's essay on the work of art in the age of its technological reproducibility exists in a second version of 1936",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    },
+    {
+      "claim": "Jameson's 1984 essay defines pastiche as the neutral imitation of a style, without the satirical motive of parody, and calls it blank parody",
+      "in": "theory",
+      "sources": [
+        "https://pages.mtu.edu/~rlstrick/rsvtxt/jameson.html"
+      ]
+    },
+    {
+      "claim": "The essay grew into the book Postmodernism, or, The Cultural Logic of Late Capitalism",
+      "in": "theory",
+      "sources": [
+        "https://www.dukeupress.edu/postmodernism-or-the-cultural-logic-of-late-capitalism",
+        "https://pages.mtu.edu/~rlstrick/rsvtxt/jameson.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+}
