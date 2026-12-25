@@ -114,8 +114,9 @@ If any answer is no, rewrite or choose another thinker.
    so thinkers are spread deliberately: research, write, sense check,
    `npm run audit`, `npm run verify-deploy`, push. Log each batch in
    Progress below.
-4. **When every show has one**, make `theory` required in
-   `content/entry.schema.json`, then **resume the new-show rounds** from
+4. **When every show has one** (done 25 December 2026, batch 6b-4), make
+   `theory` required in `content/entry.schema.json` (done), then **resume
+   the new-show rounds** from
    docs/show-plan.md, each new show written with its Theory section from
    the start.
 
@@ -143,3 +144,4 @@ will be expanded to it in a later pass.
 | 6b-2 (25 Dec 2026) | Fashion vs fashion, next 7 of 25, to the newcomer rule: Gareth Pugh AW06, Miguel Adrover AW00, Vetements AW15, Hood By Air AW14, Junya Watanabe AW15, Marine Serre SS20, Chanel AW14 | Baudelaire, Walter Benjamin with Hebdige, Rancière, Muñoz, Deleuze, Jane Bennett, Baudrillard with Veblen |
 | Round 14 (25 Dec 2026) | New London shows, written with Theory from the start: Aaron Esh SS27, Alessandra Rich SS27, Tolu Coker SS27, Patrick McDowell SS27 | Bourdieu, John Berger, Berlant, Sara Ahmed with Svendsen |
 | 6b-3 (25 Dec 2026) | Fashion vs fashion, next 6 of 25, to the newcomer rule: Louis Vuitton SS08, Calvin Klein AW17, Saint Laurent AW13, Vivienne Westwood AW93, Givenchy SS97, Hermès AW98 | Walter Benjamin with Jameson, Lyotard, Thornton with Laver, Simmel with Breward, Bourdieu with Kawamura, Veblen with Sennett |
+| 6b-4 (25 Dec 2026) | Fashion vs fashion, last 5 of 25, to the newcomer rule: Armani Privé SS05, Valentino SS08, Christian Lacroix AW09, Lanvin SS16, Balenciaga AW16. Every show now has Theory, and the schema requires it | Debord with Goffman, Svendsen with Lipovetsky, Marx with Mauss, Sennett with Baudrillard, Simmel with Polhemus |

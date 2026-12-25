@@ -483,7 +483,8 @@
   "notes": {
     "provenance": "Alber Elbaz showed his spring/summer 2016 collection for Lanvin in Paris on 1 October 2015. The house's name was spelled out in bright lights over the runway, like a theatre sign, and the show moved quickly through a series of acts.\n\nIt opened with black-and-white daywear, such as a white shirt with full sleeves over high-waisted black trousers. Then came simple silk dresses and sculpted cocktail dresses, draped evening gowns, sequinned party clothes, and a finale of prints covered in shoes, handbags, leopard spots and the Lanvin name.\n\nFour weeks later, on 28 October 2015, the house announced that Elbaz was leaving after fourteen years as its creative director, following disagreements with the company's owners. That made this his last collection for Lanvin.",
     "strategy": "Elbaz left the making of the clothes on show. Loose white stitches, the kind that are usually pulled out before a garment is finished, were left in the folds of dark skirts. Tweed was left frayed at the edges. Draped evening gowns were pinned open at the waist to show the corsetry underneath.\n\nThe glamour was pushed just as hard: oversized ruffles at the shoulder, jewelled bows pinned on at odd angles, and dresses covered entirely in sequins. Black dresses were built from layers of lace.\n\nThe finale turned the house's own shopping bags, shoes and name into prints, as if Lanvin were selling souvenirs of itself.",
-    "critique": "The show made a case for craft against fashion that only aims to sell. Leaving the stitches and corsets in view mattered, because it reminded the audience that clothes are made by hand and slowly, and that the making is part of what they are worth.\n\nThe printed finale works as a joke on the business Elbaz was in. Covering clothes with the house's own bags, shoes and name turned the logo, the thing that sells, into decoration, which is both funny and a little sad.\n\nSeen after his exit four weeks later, the show is easy to read as a farewell. That reading is hindsight, because nothing on the runway announced an ending. Its energy came from a designer arguing with the industry, not leaving it."
+    "critique": "The show made a case for craft against fashion that only aims to sell. Leaving the stitches and corsets in view mattered, because it reminded the audience that clothes are made by hand and slowly, and that the making is part of what they are worth.\n\nThe printed finale works as a joke on the business Elbaz was in. Covering clothes with the house's own bags, shoes and name turned the logo, the thing that sells, into decoration, which is both funny and a little sad.\n\nSeen after his exit four weeks later, the show is easy to read as a farewell. That reading is hindsight, because nothing on the runway announced an ending. Its energy came from a designer arguing with the industry, not leaving it.",
+    "theory": "Richard Sennett is a sociologist who studies work, and Jean Baudrillard (1929 to 2007) was a French thinker who mixed philosophy and social theory. In The Craftsman (2008) Sennett described craftsmanship as the basic human wish to do a job well for its own sake, built on a close partnership between head and hand. In The System of Objects (1968) and The Consumer Society (1970) Baudrillard argued that people buy objects less for what they do than for what they mean. He called that meaning sign-value, like the prestige of a new sports car, and saw objects arranged into a system of signs.\n\nA chest of drawers shows both ideas. A dovetail joint shows how the drawer was made and by what skill. A brand sticker on a flat-pack drawer shows only who sold it. One displays work, the other displays a name.\n\nClothes always carry both. The question is which one a collection puts in front.\n\nElbaz's last Lanvin show put both in front, one after the other. First came the making, left on show. Loose white basting stitches, the kind usually pulled out before a garment is finished, were left in the folds of a dark skirt (look 2). Tweed was left frayed (look 7), a corset band showed under mustard jersey (look 10), and shoulder ruffles were sculpted by hand (looks 4 and 13). The finale did the opposite. Prints of shoes, handbags, leopard spots and the house's own name covered the clothes (looks 18, 19 and 20), while the name hung over the runway in lights. That is sign-value printed directly onto fabric. Four weeks later Elbaz left the house after disagreements with its owners, so the show reads as a choice between craft and the name.\n\nThe reading has limits. Sennett's craftsman works for the work's sake, but the stitches here were left on purpose to be seen, which makes them a sign of craft as well as craft itself. That is closer to Baudrillard than to Sennett. And neither thinker wrote about a single fashion house."
   },
   "photo_credit": "Marcus Tondo / Indigitalimages.com",
   "image_source": {
@@ -541,6 +542,31 @@
       "url": "https://www.dazeddigital.com/fashion/article/27191/1/alber-elbaz-was-forced-out-of-lanvin-by-shareholders",
       "type": "article",
       "note": "Includes Elbaz's statement on leaving."
+    },
+    {
+      "author": "Richard Sennett",
+      "title": "The Craftsman",
+      "publication": "Yale University Press",
+      "date": "2009-03-31",
+      "url": "https://yalebooks.yale.edu/book/9780300151190/the-craftsman/",
+      "type": "book",
+      "note": "Paperback edition. Read: the publisher's description."
+    },
+    {
+      "title": "The Craftsman",
+      "publication": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780300119091",
+      "type": "article",
+      "note": "Review of the Yale hardback. Read in full."
+    },
+    {
+      "author": "Douglas Kellner",
+      "title": "Jean Baudrillard",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2019-12-18",
+      "url": "https://plato.stanford.edu/entries/baudrillard/",
+      "type": "article",
+      "note": "Substantive revision of the 2005 entry. Read for The System of Objects (1968), The Consumer Society (1970) and sign-value."
     }
   ]
 }

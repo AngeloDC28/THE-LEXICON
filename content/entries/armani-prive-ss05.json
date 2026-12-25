@@ -471,7 +471,8 @@
   "notes": {
     "provenance": "In January 2005, at the age of 70, Giorgio Armani showed his first haute couture collection in Paris, under a new name, Armani Privé. Couture is made to measure, by hand, for a small number of private clients, and by then the circle of houses still doing it had been shrinking for years.\n\nArmani was not starting from nothing. He had dressed film stars for the red carpet for a long time, and couture gave those one-off evening gowns a proper home. To make them, he set up an atelier of about twenty seamstresses at his company's base in Milan. The clothes were made in Italy and shown in Paris.\n\nThe timing was pointed. The show took place on 24 January, and the Academy Award nominations were announced the next day. Stylists for nominated actresses were already asking to see the dresses before the show.",
     "strategy": "The collection is 31 evening looks built almost entirely on one shape: a long, close-fitting line that hugs the body to the knee and then flares out into a fishtail hem. It opens with a black tulle jacket embroidered with crystals and a long champagne satin skirt that breaks into a stiff, petal-shaped hem, a hemline that comes back through the show.\n\nThe variety is in the top half. Necklines are strapless, off the shoulder, halter or cut on one shoulder, and bodices are covered in crystal, beads and bead fringe. Most of the show is black and neutral shades, with a few breaks into pale mauve and a sharp chartreuse.\n\nEvery model wears a close-fitting cap or a sculpted hat, and many carry a tiny beaded bag that swings from the wrist. The show ends with a strapless column covered from top to hem in glittering beads.",
-    "critique": "This is a confident debut because it knows exactly who it is for. Armani does not try to reinvent couture. He applies his own restraint to it, refining one silhouette across 31 looks until each version is precise, and the result is a clear, coherent statement rather than a scattered first attempt.\n\nThe same discipline is also the weakness, because the fishtail line barely changes from the first look to the last. Couture is the one place where a designer can afford to take risks with shape and technique, and this collection rarely does. The new ideas are in the hats and the beadwork, not in the cut, so the show feels more like a showroom of finished orders than an experiment.\n\nIt is also frankly commercial, which explains both its polish and its caution. Timing the show for the day before the award nominations and building an atelier to serve a film-star clientele shows that these dresses were made to be photographed on a red carpet. Judged on that aim, they succeed. Judged as couture, a form meant to push what clothes can be, they play safe."
+    "critique": "This is a confident debut because it knows exactly who it is for. Armani does not try to reinvent couture. He applies his own restraint to it, refining one silhouette across 31 looks until each version is precise, and the result is a clear, coherent statement rather than a scattered first attempt.\n\nThe same discipline is also the weakness, because the fishtail line barely changes from the first look to the last. Couture is the one place where a designer can afford to take risks with shape and technique, and this collection rarely does. The new ideas are in the hats and the beadwork, not in the cut, so the show feels more like a showroom of finished orders than an experiment.\n\nIt is also frankly commercial, which explains both its polish and its caution. Timing the show for the day before the award nominations and building an atelier to serve a film-star clientele shows that these dresses were made to be photographed on a red carpet. Judged on that aim, they succeed. Judged as couture, a form meant to push what clothes can be, they play safe.",
+    "theory": "Guy Debord was a French radical thinker of the 1960s, and Erving Goffman was a sociologist who studied ordinary encounters between people. In The Society of the Spectacle (1967) Debord argued that in modern consumer societies life presents itself as a great pile of spectacles, so that what was once lived directly has moved into images. In The Presentation of Self in Everyday Life (1956) Goffman described social life as theatre. On the front stage we perform for an audience. On the back stage we prepare the performance and drop it. His example is a waiter, polite on the restaurant floor and quite different in the kitchen.\n\nA wedding shows both ideas. The couple pose by the lake for the photographer, and the pictures will be seen far more often than the day was lived. Behind the marquee the caterers rush, and someone fixes a broken heel with tape.\n\nFor clothes this explains the red-carpet gown, a garment made above all to be photographed, which lives as an image far longer than it is worn.\n\nArmani Privé was launched with the cameras in mind. The show was held the day before the Academy Award nominations, and stylists for nominated actresses had already asked to see the dresses. Almost every look is built on one shape, close to the body as far as the knee and then flaring into a fishtail (looks 2, 3, 6, 12 and 18). It is a silhouette made to be read standing still, which is how a red carpet is seen. Beaded bodices and bead-covered gowns (looks 13, 14 and 20) are made to catch flashes, and small bags carried on the wrist (looks 2 and 6) keep the hands free to pose. In Goffman's terms the atelier of about twenty seamstresses in Milan is the back stage, while the Paris runway and the red carpet are the front stage.\n\nThe reading has limits. Debord was attacking consumer society as a whole and would not have seen couture as different from advertising. Goffman studied ordinary people, not stars. And couture also has private clients who wear it far from any camera."
   },
   "photo_credit": "Marcio Madeira",
   "image_source": {
@@ -520,6 +521,38 @@
       "url": "https://wallpaper.com/fashion-beauty/armani-prive-ss-2025-20th-anniversary-show",
       "type": "article",
       "note": "Written twenty years later, at the line's anniversary show. Used only to confirm when the line began."
+    },
+    {
+      "author": "Guy Debord",
+      "title": "Society of the Spectacle",
+      "publication": "Marxists Internet Archive",
+      "date": "1967",
+      "url": "https://www.marxists.org/reference/archive/debord/society.htm",
+      "type": "book",
+      "note": "Black & Red translation, 1977. Read: the opening theses of chapter 1."
+    },
+    {
+      "author": "Douglas Kellner",
+      "title": "Jean Baudrillard: Notes",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2019-12-18",
+      "url": "https://plato.stanford.edu/entries/baudrillard/notes.html",
+      "type": "article",
+      "note": "Read note 4, on Guy Debord and the Situationist International."
+    },
+    {
+      "title": "Dramaturgy",
+      "publication": "Media Studies 101 (open textbook)",
+      "url": "https://opentextbc.ca/mediastudies101/chapter/dramaturgy/",
+      "type": "book",
+      "note": "Chapter of an open textbook by the Media Texthack Team (2014). Read for Goffman's front stage and back stage and his example of the waiter."
+    },
+    {
+      "title": "III.O.1956.001 | The presentation of self in everyday life",
+      "publication": "unlost (University of Waterloo)",
+      "url": "https://unlost.uwaterloo.ca/iii-o-1956-001/",
+      "type": "catalogue",
+      "note": "Bibliography record of the first edition: a monograph, Edinburgh: University of Edinburgh, 1956."
     }
   ]
 }

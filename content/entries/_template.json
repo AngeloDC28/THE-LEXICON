@@ -34,6 +34,7 @@
   "notes": {
     "provenance": "Historical context of the show, presentation venue, designers/collaborators, and key biographical/industry facts. Minimum 50 characters.",
     "strategy": "Designer's structural/technical/process logic behind the work. Minimum 50 characters.",
-    "critique": "Theoretical/cultural reading of what the work does and means. Minimum 50 characters."
+    "critique": "Theoretical/cultural reading of what the work does and means. Minimum 50 characters.",
+    "theory": "Theory section, 180-380 words: who the thinker is, the idea in plain words with terms defined, an everyday example, why it matters for clothes, then this show tied to numbered looks, and the limits. Cite the work with its year. See docs/theory-plan.md."
   }
 }
