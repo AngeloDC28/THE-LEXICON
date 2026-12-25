@@ -1,0 +1,523 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "esh-ss27",
+  "title": "Aaron Esh SS 2027",
+  "subtitle": "Laws of Attraction",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Aaron Esh showed Spring/Summer 2027, titled Laws of Attraction, at Camden's Electric Ballroom. Known for dark leather and loose tailoring, he added hot pink, crimson and teal and paired things meant to clash, like a feathered pink mini with a grey zip-up sweatshirt.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 9,
+          "label": "Leather Hood",
+          "description": "A black leather hood is pulled up over the head above the grey zip-up."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Grey Zip-Up",
+          "description": "A plain grey zip-up sweatshirt with a small badge at the chest, worn loose with hands in the pockets."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Feathered Pink Mini",
+          "description": "A short skirt of shaggy hot pink feathers, the party piece set against the plain sweatshirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Pink Shirt and Tie",
+          "description": "A bright pink shirt and a deeper magenta tie show at the neck of the trench."
+        },
+        {
+          "x": 58,
+          "y": 26,
+          "label": "Badge Pins",
+          "description": "Small round badges are pinned to the chest of the coat, near the lapel."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Belted Olive Trench",
+          "description": "An olive trench coat with wide lapels, tied at the waist with its own belt, falls to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Black Hood",
+          "description": "A black hood bunches around the neck under the open coat."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Red Belt",
+          "description": "A thin red belt flashes at the waist of black jeans, the only colour in the look."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Long Grey Overcoat",
+          "description": "A charcoal overcoat with wide lapels falls past the knee, cut loose through the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 20,
+          "label": "Pink Leather Jacket",
+          "description": "A hot pink leather jacket in a trucker shape, with chest pockets and a point collar."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Printed Tee",
+          "description": "A pink T-shirt printed with a large pale face shows under the open jacket."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Black Leather Trousers",
+          "description": "Black leather trousers bunch over the boots in soft creases."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 30,
+          "label": "Face-Print Tee",
+          "description": "A mint T-shirt printed with a large face, in the same style as the pink one in look 4."
+        },
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Navy Blazer",
+          "description": "A navy blazer with wide shoulders, worn open and pushed back off the body."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Faded Jeans",
+          "description": "Washed blue jeans with worn patches, cut slim and long."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 11,
+          "label": "Wide Sunglasses",
+          "description": "Wide black sunglasses hide most of the face above the coat collar."
+        },
+        {
+          "x": 38,
+          "y": 62,
+          "label": "Long Navy Coat",
+          "description": "A long navy coat in a heavy, soft fabric falls almost to the ankle, with a wide collar."
+        },
+        {
+          "x": 68,
+          "y": 42,
+          "label": "Oversized Bag",
+          "description": "A large black shoulder bag hangs at the hip, pulled tight against the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Yellow Shirt Collar",
+          "description": "A pale yellow shirt collar spreads over the lapels of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Peach Double-Breasted Jacket",
+          "description": "A peach jacket fastened with two rows of buttons, cut long and soft at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Black Flared Trousers",
+          "description": "Black trousers flare out over the feet, long enough to hide most of the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Pointed Collar",
+          "description": "The pale jacket opens at a pointed collar over a dark olive shirt."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "White Zip Jacket",
+          "description": "A short white jacket with a zip front and gathered cuffs, in a faintly textured fabric."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Matching Shorts",
+          "description": "Short white shorts in the same fabric turn the jacket into a suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Olive Shirt and Tie",
+          "description": "An olive shirt and matching tie show at the neck of the zip jacket."
+        },
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Dotted Harrington",
+          "description": "A short grey zip jacket with a stand collar, in a fabric covered with tiny dots."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Lilac Wide Trousers",
+          "description": "Pale lilac trousers with pleats fall wide and long, in a soft fabric that ripples."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Yellow Shirt and Tie",
+          "description": "A yellow shirt and tie show at the throat of the dark coat."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Tied Belt",
+          "description": "The coat is cinched with a loosely tied belt at the waist."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Long Dark Trench",
+          "description": "A long charcoal trench coat in a light, slightly shiny fabric falls below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Pink Shirt",
+          "description": "A bright pink shirt, open at the neck, sits under the jacket."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Beige Leather Bomber",
+          "description": "A short beige leather jacket with a collarless neck and slanted pockets."
+        },
+        {
+          "x": 45,
+          "y": 68,
+          "label": "Grey Pleated Trousers",
+          "description": "Grey trousers with deep pleats fall wide to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Pink Cardigan",
+          "description": "A bright pink cardigan, buttoned low over a pale V-neck top."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Nude Leather Skirt",
+          "description": "A knee-length skirt in skin-toned leather, cut straight and plain."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Red Slip Hem",
+          "description": "A ragged red slip hangs below the hem of the leather skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Black Placket",
+          "description": "A black collar and a long black placket run down the front of the striped dress."
+        },
+        {
+          "x": 33,
+          "y": 36,
+          "label": "Split Sleeves",
+          "description": "The sleeves are split open below the elbow, so they fall loose around the arms."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Ruched Stripes",
+          "description": "The red and black stripes twist where the dress is gathered across the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Pink Tee",
+          "description": "A hot pink T-shirt shows under the open leather jacket."
+        },
+        {
+          "x": 36,
+          "y": 34,
+          "label": "Nude Leather Biker",
+          "description": "A skin-toned leather biker jacket with a slanted zip and a belt hanging loose at the hem."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Black Leather Jeans",
+          "description": "Black leather jeans with five pockets, cut long over the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Diagonal Zip",
+          "description": "A long zip runs on a slant across the front of the leather jacket."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Tied Belt",
+          "description": "A wide leather belt is knotted at the waist, so the jacket becomes a short dress."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Red Tights",
+          "description": "Red tights and matching red shoes carry the colour down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Leather Hood",
+          "description": "The red leather jacket has an attached hood, pulled up over the head."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Hanging Belt",
+          "description": "A long red belt hangs loose from the waist of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Leather Flares",
+          "description": "Black leather trousers flare out at the hem and fall over the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Black Leather Bomber",
+          "description": "A loose black leather bomber with a shirt collar, worn with hands in the pockets."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Black Shirt",
+          "description": "A black shirt, open at the collar, sits under the jacket."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Diagonal Striped Skirt",
+          "description": "A midi skirt in lilac and black stripes that wrap around the body on a slant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 7,
+          "label": "Leather Hood",
+          "description": "A black leather hood is pulled up tight around the face above the sweatshirt."
+        },
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Oversized Grey Hoodie",
+          "description": "A huge grey zip-up sweatshirt falls to mid-thigh, with long, loose sleeves."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Croc-Effect Tights",
+          "description": "Black tights printed with a crackled, crocodile-like pattern of raised squares."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/esh-ss27/esh-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Cropped Leather Jacket",
+          "description": "A short black leather jacket with a zip front and curved seams across the chest."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Low-Rise Waist",
+          "description": "The leather trousers sit low on the hips, leaving a strip of skin below the jacket."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Leather Flares",
+          "description": "The trousers flare slightly at the hem over open-toe shoes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Aaron Esh",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Habitus and Field (Bourdieu) | Class Distinctions and Signalling",
+    "gender": "Menswear | Womenswear",
+    "materials": "Bovine & Exotic Skins | Animal Protein Fibres",
+    "geography": "London (BFC) | London Underground / Club Culture",
+    "anatomy": "Compressed Proportions | Linear Elongation",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Aaron Esh is an East London designer known for dark, mostly black and grey clothes, leather and loose tailoring, worn by a cast of men and women. He showed Spring/Summer 2027 during London Fashion Week in September 2026 at the Electric Ballroom, a music venue in Camden, to very loud electronic music. His show notes called the season electric, after the venue, and described colours that collide instead of matching. The collection was titled Laws of Attraction. Esh had recently become chief creative officer of the high-street label AllSaints as well, and he previewed the clothes in a new studio attached to its head office. He said working for a much broader customer there had sharpened his sense of the very specific young man and woman his own label dresses. Casting took days and hundreds of models, chosen less for how they wore the clothes than for the chemistry between them. By attraction he did not mean ordinary sexiness. He meant the pull of something slightly ugly or warped, felt before taste has time to judge it. New footwear from a forthcoming collaboration with the sports brand On, a low, shiny shoe built against the idea of a trainer, was designed with the model Lux Gillespie in mind, as someone who would never usually wear trainers. Esh described the season as the first step beyond the opening chapter of his design language.",
+    "strategy": "The base of the collection is still Esh's own, blue, black and grey, with leather and soft tailoring, but colour is laid on top so that pieces fight rather than match. The pairing both reports single out opens our selection, a grey zip-up sweatshirt with a black leather hood over a shaggy hot pink feathered mini (look 1). A late look turns the same trick around, with a huge grey hoodie over black tights printed with a crackled crocodile pattern (look 18). Shirts and ties are chosen to jar with the coats around them, pink with olive (look 2), yellow with charcoal (look 10) and olive with a grey dotted Harrington jacket worn over pleated lilac trousers (look 9). Proportions are pushed in both directions. Short jackets sit over trousers that pool on the floor (looks 9 and 11), while coats run long and soft (looks 3, 6 and 10), and a peach double-breasted jacket over a yellow shirt and black flares (look 7) keeps the soft, slouched shoulder the review describes. Leather carries the rest. It comes skin-toned, as a biker jacket over a pink T-shirt (look 14) and as a wrap jacket belted into a short dress over red tights (look 15), hot pink in a trucker jacket (look 4), red with a hood and a hanging belt over black flares (look 16), and black in the closing cropped jacket over low leather trousers (look 19). Stripes add another clash, red and black in a shirt dress gathered at the hips (look 13) and lilac and black wrapped on a slant in a midi skirt under a leather bomber (look 17).",
+    "critique": "Colour is the real news, and it works because Esh keeps his old base underneath. A pink trucker jacket (look 4) or a red hooded one (look 16) still sits over his black leather trousers, so the brightness reads as a new mood for the same character rather than a change of label. The best looks are the deliberate mismatches. The feathered mini with a plain sweatshirt (look 1) and the crocodile tights with a hoodie (look 18) make the party piece and the everyday piece cancel each other's clichés, which is the idea of the collection in a single outfit. The soft tailoring is harder to judge from the runway. Esh says the clothes look grubby on purpose and feel finely made up close, but photographs show only the first half, so a peach jacket (look 7) or a lilac trouser (look 9) can look merely slack. The leather looks (looks 14 and 19) stay close to what he has shown before, which suggests the step beyond his first chapter is more about colour and styling than cut. The appointment at AllSaints adds a risk the show cannot answer yet. A label built on a narrow, knowing character now shares a designer with a high-street brand that sells leather jackets to everyone, and the line between them will have to be held in the clothes.",
+    "theory": "Pierre Bourdieu (1930 to 2002) was a French sociologist. In Distinction (1979) he studied the tastes of French people of different classes, from food to music to furniture. He argued that taste is an acquired disposition, a habit of telling things apart and judging them, learned so early and so deeply that it feels like instinct. He called this layer of learned habits the habitus and said it works below conscious thought. Taste also sorts people. Each choice is made against the choices of other groups, so the person who judges is judged in turn by what they choose.\n\nA dinner party shows how it works. One guest finds a supermarket wine plainly bad, another happily drinks it, and both feel they are simply trusting their palate. To Bourdieu, each palate is also a record of where its owner grew up.\n\nClothes are where this sorting is easiest to see. Bourdieu notes that a sense of distinction decides which things belong together and which must be kept apart, and fashion trades on exactly those rules of what goes with what.\n\nEsh says he wants the pull of a thing before taste steps in, and pairings that are technically wrong but instinctively right. Bourdieu would ask whose instinct that is. Putting a feathered pink mini under a grey sweatshirt (look 1), crocodile tights under a hoodie (look 18) or a yellow shirt with a charcoal trench (look 10) breaks the old rules of matching. But reading the break as knowing, rather than as a mistake, takes the trained eye of a particular crowd, the one Esh calls his very specific boy and girl. The clash becomes a new distinction.\n\nThe reading has limits. Bourdieu studied France in the 1960s and 1970s, when bourgeois taste was more settled and had clearer rules to break. And Esh's new role at a high-street label means the same deliberate mismatches may soon be sold to everyone, which would test whether they still mark anyone out."
+  },
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh"
+  },
+  "vibes": [
+    "Laws of Attraction",
+    "clashing colour",
+    "Electric Ballroom",
+    "skin-toned leather",
+    "louche tailoring"
+  ],
+  "sources": [
+    {
+      "author": "Anna Cafolla",
+      "title": "Aaron Esh Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh",
+      "type": "review",
+      "note": "Review from a preview, with comments from the designer. Subscriber access."
+    },
+    {
+      "title": "Aaron Esh Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh/slideshow/collection",
+      "type": "archive",
+      "note": "36 runway photos, credited Umberto Fratini / Gorunway.com."
+    },
+    {
+      "author": "Elliot Hoste",
+      "title": "Aaron Esh SS27 finally sees life in technicolour",
+      "publication": "Dazed",
+      "date": "2026-09-19",
+      "url": "https://www.dazeddigital.com/fashion/article/70997/1/aaron-esh-ss27-london-fashion-week-lfw",
+      "type": "article",
+      "note": "Show report quoting the designer's show notes, with photos by Eric Aydin-Barberini."
+    },
+    {
+      "author": "Pierre Bourdieu",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "publication": "Routledge (Routledge Classics)",
+      "date": "2010-03-12",
+      "url": "https://www.routledge.com/Distinction-A-Social-Critique-of-the-Judgement-of-Taste-1st-Edition/Bourdieu-Bennett-Nice/p/book/9780415567886",
+      "type": "book",
+      "note": "Read: the publisher's description of the 1979 book."
+    },
+    {
+      "author": "Pierre Bourdieu",
+      "title": "Classes and Classifications",
+      "publication": "Marxists Internet Archive",
+      "date": "1979",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu.htm",
+      "type": "book",
+      "note": "Selections from the conclusion of Distinction, in the Richard Nice translation (Harvard University Press, 1984), pp. 466 to 484."
+    }
+  ]
+}

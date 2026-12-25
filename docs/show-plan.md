@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (25 December 2026):** 101 on the site · 0 in progress · 152
-candidates · 253 in all. 104 candidates have a Vogue Runway gallery (22 of
+**Status (25 December 2026):** 105 on the site · 0 in progress · 148
+candidates · 253 in all. 100 candidates have a Vogue Runway gallery (18 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 49 of the 104, or swaps for any that drop out.
+150 takes 45 of the 100, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -144,6 +144,10 @@ by what has been reviewed since, the same way.
 | 2027 | SS | Di Petsa | Holy Milk, motherhood as rebirth, closed by a lactating bra | petsa-ss27 |
 | 2027 | SS | Emilia Wickstead | A collection film in pastel rooms, after the painter Lee Krasner | wickstead-ss27 |
 | 2027 | SS | Edeline Lee | Sisyphus and ballet training, with the backstage rebuilt in view, in a school sports hall | lee-ss27 |
+| 2027 | SS | Aaron Esh | Laws of Attraction, a technicolour turn at the Electric Ballroom in Camden | esh-ss27 |
+| 2027 | SS | Alessandra Rich | Pink Fury, a boudoir of pink fur among works by women artist friends | rich-ss27 |
+| 2027 | SS | Tolu Coker | Social mobility, a presentation in a suite of a new riverside hotel | coker-ss27 |
+| 2027 | SS | Patrick McDowell | Love, after In the Mood for Love, on a mirrored runway among wildflowers | mcdowell-ss27 |
 
 ## In progress (0)
 
@@ -278,7 +282,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
 | 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
-### London Fashion Week (22)
+### London Fashion Week (18)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -296,10 +300,6 @@ Autumn/Winter 2027 shows the same way, starting with this list.
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 135 | Aaron Esh | SS27 | 36 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/aaron-esh) |
-| 136 | Alessandra Rich | SS27 | 33 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich) |
-| 137 | Tolu Coker | SS27 | 17 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker) |
-| 138 | Patrick McDowell | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell) |
 | 139 | Eudon Choi | SS27 | 30 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/eudon-choi) |
 | 140 | Petra Fagerström | SS27, NewGen | 22 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/petra-fagerstrom) |
 | 141 | Oscar Ouyang | SS27, NewGen | 28 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/oscar-ouyang) |

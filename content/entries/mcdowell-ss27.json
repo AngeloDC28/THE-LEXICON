@@ -1,0 +1,546 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcdowell-ss27",
+  "title": "Patrick McDowell SS 2027",
+  "subtitle": "Love",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Patrick McDowell's Spring/Summer 2027 collection, titled Love, began from a film loved by the designer's partner and a green-striped silk painted with roses. Shown on a mirrored runway among wildflowers, it offered 1940s-style tailoring and a soft bridal finale, all about clothes worth keeping.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 20,
+          "label": "Shirt Collar",
+          "description": "A shirt-style collar sits high on the green striped jacket."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Painted Roses",
+          "description": "Black roses are painted across the green striped silk-wool of the jacket."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Long Narrow Skirt",
+          "description": "A long, slim skirt in the same green fabric opens in a slit at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Wide Lapels",
+          "description": "Broad white lapels open at the neck of the printed jacket."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Belted Waist",
+          "description": "A belt in the same fabric pulls the jacket in at the waist."
+        },
+        {
+          "x": 55,
+          "y": 66,
+          "label": "Green Rose Print",
+          "description": "Large green roses are printed over the white full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "High Neck",
+          "description": "A small stand collar closes high at the neck of the sleeveless green dress."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Black Sash",
+          "description": "A wide black sash ties around the waist, its ends hanging down one side."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Full Midi Skirt",
+          "description": "The green skirt is gathered at the waist and falls to mid-calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 21,
+          "label": "Ruffled Cap Sleeves",
+          "description": "Short ruffles stand up at the shoulders of the green satin top."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Tied Waist",
+          "description": "A satin tie wraps the waist and knots at one side."
+        },
+        {
+          "x": 45,
+          "y": 64,
+          "label": "Shaded Satin Skirt",
+          "description": "The satin skirt is printed in light and dark greens that shift like shadows."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Folded Bodice",
+          "description": "A band of fabric folds over across the bust under thin straps."
+        },
+        {
+          "x": 55,
+          "y": 46,
+          "label": "Dropped Waist",
+          "description": "A seam sits low on the hips where the fuller skirt begins."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Tonal Jacquard",
+          "description": "A pale pattern of leaves and flowers is woven into the ivory fabric."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 21,
+          "label": "Shirt Collar",
+          "description": "A pointed shirt collar opens at the neck of the printed dress."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Tie Belt",
+          "description": "A thin belt in the same print ties at the waist."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Pink and Blue Florals",
+          "description": "A bright print of pink and blue flowers with green leaves covers the full skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Notched Collar",
+          "description": "A tailored notched collar sits on the sleeveless printed top."
+        },
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Peplum Waist",
+          "description": "The fitted top flares out into a short peplum over the hips."
+        },
+        {
+          "x": 55,
+          "y": 69,
+          "label": "Wide Printed Trousers",
+          "description": "Wide trousers in the same floral print fall to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sleeveless Black Top",
+          "description": "A fitted black top with a high neck and gathers at one side."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Floral Skirt",
+          "description": "A busy floral print fills the upper part of the long skirt."
+        },
+        {
+          "x": 58,
+          "y": 77,
+          "label": "Pale Blue Satin Hem",
+          "description": "A deep hem in pale blue satin dips lower at the back, under layers of black tulle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Notched Lapels",
+          "description": "Narrow notched lapels open at the neck of the pale blue coat dress."
+        },
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Jewelled Flower Buttons",
+          "description": "A long row of small jewelled buttons shaped like flowers runs down the front."
+        },
+        {
+          "x": 57,
+          "y": 64,
+          "label": "Flared Skirt",
+          "description": "Below a nipped waist the coat dress flares out to just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Wide Flat Hat",
+          "description": "A wide, flat-brimmed black hat sits level on the head."
+        },
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Black Flower Appliqué",
+          "description": "A single black flower is stitched onto the chest of the pale blue shirt dress."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Full Shirt-Dress Skirt",
+          "description": "The skirt of the shirt dress falls in soft folds to mid-calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Rose Appliqués",
+          "description": "Black roses with curling stems are stitched onto the pale blue jacket."
+        },
+        {
+          "x": 62,
+          "y": 44,
+          "label": "Peplum Jacket",
+          "description": "The jacket is nipped in at the waist and flares out into a peplum."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Slit Skirt",
+          "description": "A straight skirt with more rose appliqués opens in a slit at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 21,
+          "label": "Satin Lapels",
+          "description": "Smooth white lapels open in a V at the neck of the jacket."
+        },
+        {
+          "x": 62,
+          "y": 32,
+          "label": "Beaded Jacket",
+          "description": "Clear and pink beads are sewn across the white jacket."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Tulle Skirt",
+          "description": "A full white skirt in layers of tulle falls below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 22,
+          "label": "Wide Asymmetric Collar",
+          "description": "A broad collar folds over the shoulders, wider on one side than the other."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Jewelled Buttons",
+          "description": "Jewelled buttons fasten the front of the fitted pink jacket."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Pleated Midi Skirt",
+          "description": "A skirt in the same powder pink is pressed into sharp pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 24,
+          "label": "Black Flower Appliqué",
+          "description": "Black flowers and ribbon are stitched onto the white cardigan."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Wide Satin Sash",
+          "description": "A wide black sash wraps the waist and ties with long ends."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Ribbon-Banded Tulle",
+          "description": "The full black tulle skirt is banded with rows of satin ribbon."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Notched Lapels",
+          "description": "Notched lapels open at the neck of the printed grey jacket."
+        },
+        {
+          "x": 62,
+          "y": 44,
+          "label": "Peplum Jacket",
+          "description": "The jacket flares out over the hips into a stiff peplum."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Stem and Stripe Print",
+          "description": "Green leafy stems and darker diagonal stripes are printed over the grey fabric."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 19,
+          "label": "Speckled Collar",
+          "description": "The collar is made in a black and white speckled fabric."
+        },
+        {
+          "x": 42,
+          "y": 46,
+          "label": "Speckled Trim",
+          "description": "Speckled bands trim the front opening and the flared hem of the black jacket."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Wide Black Culottes",
+          "description": "Wide black culottes end just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Layered Pearls",
+          "description": "Several strands of pearls are worn close around the neck."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Ruched Bodice",
+          "description": "The grey fabric is gathered in a line down the centre into soft ruching."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Wide Cropped Legs",
+          "description": "The legs of the strapless jumpsuit fall wide and stop above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Crystal Studs",
+          "description": "Small crystals and beads are scattered across the black jacket."
+        },
+        {
+          "x": 45,
+          "y": 47,
+          "label": "Peplum Hem",
+          "description": "The jacket flares out over the hips in a short peplum."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Wide Black Trousers",
+          "description": "Wide black trousers fall straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Square Neckline",
+          "description": "Wide straps frame a square neckline on the black gown."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Embroidered Charms",
+          "description": "Pandora earrings and charms are embroidered onto the bodice and hang in beaded strands."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Black Column Skirt",
+          "description": "The skirt falls straight to the floor in black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss27/mcdowell-ss27-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Fitted Headpiece",
+          "description": "A close-fitting white headpiece covers the hair in place of a veil."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Strapless Bubble Bodice",
+          "description": "The strapless top puffs out softly and gathers in at a dropped waist."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Full Bridal Skirt",
+          "description": "The full skirt is built from silk crepe de chine, silk georgette and tulle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Patrick McDowell",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Anti-Consumerism & Institutional Critique",
+    "theories": "Affect Theory | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "London (BFC) | Historical Revisionist / Period Archive",
+    "anatomy": "Tailored Rigidity | Compressed Proportions",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Patrick McDowell is a designer from Liverpool. Their Spring/Summer 2027 collection, titled Love, was shown during London Fashion Week in September 2026 at Yeomanry House, an army building in central London. Wildflowers filled the space, and a silver mirrored runway reflected them like a lake, to the sound of running water. Guests were met by an artist drawing portraits of people dressed in McDowell, and keyrings made with Aspinal of London and stamped with the word Love were left on the seats. The starting point was Wong Kar-wai's film In the Mood for Love (2000), the favourite film of McDowell's partner. In it the lead actress wears a long run of printed cheongsams, and McDowell turned one of those prints into a green-striped silk that led the show, taking the film's main colours of red and green. McDowell said love can bind you to a person or a thing for life, and that the collection was about clothes people keep and wear for years, long after they stop being fashionable. They also wanted the season to feel fresher. Returning signatures included flower-shaped buttons, ribbon and appliqués of freesias, the favourite flower of McDowell's mother. New this season were earrings and charms from Pandora embroidered onto jackets and a black gown. Other partners included Aspinal of London, Jane Taylor London and Certilogo, which made digital product passports for the clothes. McDowell had launched wholesale the season before. The soundtrack opened with Etta James's At Last mixed with Rihanna's Umbrella, and the bride closed the show to At Last.",
+    "strategy": "The palette moved from green into sky blue, with black accents and touches of powder pink. It opened with the Sylvia jacket, one of McDowell's favourites, in the green-striped silk-wool with a peplum and painted black roses, worn as a skirt suit (look 1). The green returned without roses in a sleeveless midi dress with a black sash (look 3) and satin separates (look 4). Green roses on white made a belted jacket and full skirt (look 2), and a bright pink, blue and green floral ran through a shirt dress (look 6) and a peplum top over wide trousers (look 7). Much of the tailoring looks back to the 1940s and the drawn-in waist of Dior's post-war New Look, with structured shoulders and skirts just below the knee. The powder-pink suit with a wide asymmetric collar, jewelled buttons and a sharply pleated skirt (look 13) is the clearest case, with the pale blue coat dress fastened by jewelled flower buttons (look 9), the pale blue suit with black rose appliqués (look 11) and a grey suit printed with green stems (look 15). A pale blue shirt dress under a wide, flat-brimmed black hat (look 10) adds some drama. Black arrives in a sleeveless top over a floral high-low skirt with a pale blue satin hem and layers of black tulle (look 8), a white cardigan with black flower appliqués over a tulle skirt banded with ribbon (look 14), and jackets trimmed with a speckled fabric (look 16) or scattered with crystals (look 18). The black gown second from last carries strands of embroidered Pandora charms (look 19). The bride closed the show in a strapless, drop-waisted dress with a bubble hem and a close-fitting headpiece instead of a veil (look 20).",
+    "critique": "This is a confident collection, because its references are personal and still fit the label's ladylike tailoring. The film gives the opening a clear colour story, and the green-striped suit with painted roses (look 1) is a strong first statement. The best pieces turn a familiar shape into something worth keeping, which is the show's own argument. The pink suit (look 13) and the rose-appliquéd suit (look 11) are clothes a customer could wear for years. The bride (look 20) shows real progress. McDowell usually builds structure, and here the volume comes from proportion and a low waist instead, making it the least structured piece the label has shown. The weak point is how much the collection leans on the past. The 1940s waist and the New Look line are borrowed so directly that some looks feel like costume, and the high-low skirt (look 8) revives a 2010s trend rather than proposing something new. The list of brand partners is also long. Pandora charms, branded keyrings and digital passports show real business skill, but they sit awkwardly with a message about loving the clothes you already own.",
+    "theory": "Sara Ahmed is a British-Australian feminist writer, and Lars Svendsen is a Norwegian philosopher.\n\nIn The Promise of Happiness (2010), Ahmed looks at how happiness gets attached to particular objects and ways of living. A thing is not happy in itself. It becomes a happy object because we expect it to make us happy, and that promise steers us toward some life choices and away from others. Ahmed questions this, because people who do not feel happy about the approved things are treated as the problem. Svendsen, in Fashion: A Philosophy (2006), describes fashion as a constant pursuit of the new, which is why clothes are usually replaced long before they wear out.\n\nThink of a mug bought on a happy holiday. Nothing about the mug is special, yet it is the one you reach for, and breaking it would feel like a small loss.\n\nClothes work the same way. A coat worn on a good day keeps something of that day, which is why people hold on to clothes after fashion has moved on, against the pull of the new.\n\nMcDowell said this collection was about clothes people keep for years, made to help them feel good. The show gathered objects already loaded with good feeling: roses painted and stitched onto suits (looks 1 and 11), freesias for the designer's mother, a film loved by their partner and keyrings reading Love on every seat. The suits with nipped waists (looks 13 and 15) borrow the glamour of 1940s film stars. The show ended with a bride (look 20). In Ahmed's terms, a wedding is a social ideal with happiness attached, a life choice that arrives with a promise of being happy.\n\nThe reading has limits. Ahmed's point is a warning, and she would ask who is left out when a show ends on a wedding as its happiest image, while McDowell celebrates these objects rather than questioning them. Svendsen's account also cuts against the label, since a brand that shows new clothes every season still feeds the cycle it hopes its customers will step out of."
+  },
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell"
+  },
+  "vibes": [
+    "Love",
+    "In the Mood for Love",
+    "green-striped silk",
+    "painted roses",
+    "bubble-hem bride"
+  ],
+  "sources": [
+    {
+      "author": "Elektra Kotsoni",
+      "title": "Patrick McDowell Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-19",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber access."
+    },
+    {
+      "title": "Patrick McDowell Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/patrick-mcdowell/slideshow/collection",
+      "type": "archive",
+      "note": "30 runway photos, credited Isidore Montag / Gorunway.com."
+    },
+    {
+      "author": "TheIndustry.fashion Team",
+      "title": "LFW SS27: Patrick McDowell presents ode to clothes worth keeping in love-themed show",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-09-19",
+      "url": "https://www.theindustry.fashion/lfw-ss27-patrick-mcdowell-presents-ode-to-clothes-worth-keeping-in-love-themed-show/",
+      "type": "article",
+      "note": "Show report with comments from the designer."
+    },
+    {
+      "author": "Sara Ahmed",
+      "title": "The Promise of Happiness",
+      "publication": "Duke University Press",
+      "date": "2010-04-06",
+      "url": "https://www.dukeupress.edu/The-Promise-of-Happiness/",
+      "type": "book",
+      "note": "Read: the publisher's page for the book."
+    },
+    {
+      "author": "Lars Svendsen",
+      "title": "Fashion: A Philosophy",
+      "publication": "Reaktion Books",
+      "date": "2006-09-01",
+      "url": "https://reaktionbooks.co.uk/work/fashion",
+      "type": "book",
+      "note": "Read: the publisher's page for the book."
+    }
+  ]
+}

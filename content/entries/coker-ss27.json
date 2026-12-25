@@ -1,0 +1,431 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "coker-ss27",
+  "title": "Tolu Coker SS 2027",
+  "subtitle": "",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Tolu Coker showed Spring/Summer 2027 as a presentation in a suite of a new London luxury hotel, styled like a lived-in home. Her theme was social mobility, and her tailoring loosened beside a new, softer and more exaggerated femininity.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 42,
+          "label": "Stand Collar",
+          "description": "A small stand collar closes high at the neck of the long camel jacket."
+        },
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Long Camel Jacket",
+          "description": "The jacket is cut loose and long and worn open over the skirt."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Black Ruffled Mini",
+          "description": "A short skirt in black satin falls in soft ruffles below the jacket hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Strapless Bustier",
+          "description": "An ecru bustier with stitched panels is cut straight across the chest."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Asymmetric Peplum",
+          "description": "A ruffled peplum flares out from the waist, longer on one side."
+        },
+        {
+          "x": 49,
+          "y": 83,
+          "label": "Buckled Ankle Cuffs",
+          "description": "The dark barrel-leg jeans narrow at the ankle into cuffs closed with buckled straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 43,
+          "label": "Puffed Sleeves",
+          "description": "Short sleeves are gathered into rounded puffs at the shoulder."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Knotted Waist",
+          "description": "The fabric is twisted into a knot at the front of the waist."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Dusty Pink Skirt",
+          "description": "The skirt falls loosely to the shins in a soft dusty pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Dark Denim Jacket",
+          "description": "An oversized jacket in dark denim with rounded, puffed shoulders."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Belted Waist",
+          "description": "A belt with a metal buckle pulls the loose jacket in at the waist."
+        },
+        {
+          "x": 32,
+          "y": 60,
+          "label": "Checked Wide Trousers",
+          "description": "Wide trousers in a blue and grey check fall in deep folds over the chair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 22,
+          "label": "Stand Collar",
+          "description": "A high collar stands up around the neck of the camel shirt."
+        },
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Short-Sleeved Shirt",
+          "description": "A fitted camel shirt with short sleeves and a button front, shaped at the waist."
+        },
+        {
+          "x": 55,
+          "y": 53,
+          "label": "Ruffled Mini Skirt",
+          "description": "A short skirt in the same camel cotton is gathered into tiers of ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 39,
+          "label": "Pointed Collar",
+          "description": "A crisp pointed shirt collar opens at the neck of the pale blue dress."
+        },
+        {
+          "x": 60,
+          "y": 52,
+          "label": "Seamed Waist",
+          "description": "Panels and seams shape the shirt closely through the waist."
+        },
+        {
+          "x": 45,
+          "y": 68,
+          "label": "Godet Hem",
+          "description": "Extra triangular panels called godets make the long skirt swing out as she turns."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Corset Bodice",
+          "description": "A strapless teal bodice is shaped with vertical seams like a corset."
+        },
+        {
+          "x": 45,
+          "y": 66,
+          "label": "Gathered Skirt",
+          "description": "The skirt is gathered onto a low waist seam and puffs outward."
+        },
+        {
+          "x": 38,
+          "y": 75,
+          "label": "Bubble Hem",
+          "description": "The hem is drawn back in under itself so the skirt balloons like a bubble."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Puffed Sleeves",
+          "description": "Short puffed sleeves stand out from the shoulders of the stone-coloured top."
+        },
+        {
+          "x": 60,
+          "y": 54,
+          "label": "Babydoll Top",
+          "description": "The loose top is gathered high under the bust and falls freely over the hips."
+        },
+        {
+          "x": 61,
+          "y": 72,
+          "label": "Barrel-Leg Jeans",
+          "description": "Dark denim jeans curve outward at the knee and narrow again at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Cropped Tan Jacket",
+          "description": "A short tan jacket with a shirt collar and a soft sheen."
+        },
+        {
+          "x": 46,
+          "y": 30,
+          "label": "Navy Knit",
+          "description": "A navy knit top with a collar shows under the open jacket."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Pleated Mini Skirt",
+          "description": "A short skirt in the same tan as the jacket, with crisp pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 38,
+          "label": "High Collar",
+          "description": "A tall collar stands up behind the neck of the long camel coat."
+        },
+        {
+          "x": 40,
+          "y": 60,
+          "label": "Sleeveless Long Coat",
+          "description": "A long sleeveless coat in camel hangs in panels nearly to the ankle."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Wide Camel Trousers",
+          "description": "Wide trousers in the same camel fall straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 42,
+          "label": "Sleeveless Vest",
+          "description": "A grey sleeveless vest is fitted closely through the body."
+        },
+        {
+          "x": 58,
+          "y": 51,
+          "label": "Flared Peplum",
+          "description": "The vest flares out slightly at the hip over the skirt."
+        },
+        {
+          "x": 40,
+          "y": 58,
+          "label": "Ruffled Black Skirt",
+          "description": "A short black skirt stands out wide in layers of stiff ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 45,
+          "label": "High Round Neck",
+          "description": "The navy dress has a high round neckline and leaves the arms bare."
+        },
+        {
+          "x": 56,
+          "y": 65,
+          "label": "Trapeze Maxi",
+          "description": "The dress widens from the shoulders into a long trapeze shape that falls to the ankle."
+        },
+        {
+          "x": 57,
+          "y": 82,
+          "label": "Silver Pumps",
+          "description": "Pointed silver shoes show beneath the long hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Puffed Sleeves",
+          "description": "Large puffed sleeves stand out from the shoulders of the pale pink top."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Pink Babydoll Top",
+          "description": "A pale pink top gathered under the bust falls loose to the hips."
+        },
+        {
+          "x": 55,
+          "y": 76,
+          "label": "Checked Trousers",
+          "description": "Straight trousers in a blue check sit under the loose top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 46,
+          "label": "Checked Coat",
+          "description": "A loose coat in a grey and blue check, seen from behind."
+        },
+        {
+          "x": 60,
+          "y": 58,
+          "label": "Knee-Length Hem",
+          "description": "The coat falls straight to just above the knee."
+        },
+        {
+          "x": 57,
+          "y": 67,
+          "label": "Pale Mules",
+          "description": "Pale open-backed shoes with a small heel show as she walks away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-ss27/coker-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 31,
+          "label": "Halter Neck",
+          "description": "The brown dress fastens high at the neck and leaves the shoulders bare."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Seamed Bodice",
+          "description": "Long seams shape the bodice closely to the body."
+        },
+        {
+          "x": 62,
+          "y": 54,
+          "label": "Ruffled Flounce Skirt",
+          "description": "The short skirt bursts out in layers of ruffles at the hip."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Tolu Coker",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "Affect Theory | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Plant-Based Cellulose",
+    "geography": "London (BFC) | Private / Salon Presentation",
+    "anatomy": "Tailored Rigidity | Pendulous Motion",
+    "format": "Immersive Environment | Lookbook / Still Photography"
+  },
+  "notes": {
+    "provenance": "Tolu Coker is a British-Nigerian designer based in London who launched her label in 2018, working across print, film and upcycled materials on identity, diaspora and community. Earlier in 2026 she received the Queen Elizabeth II Award for British Design. Her autumn show restaged a football cage from the West London council estate where she grew up, and the King sat in the audience. After the award she travelled to Rio de Janeiro and Bahia to think about her next step, and pictures of Brazilian street life, women athletes and ballroom dancers shaped her ideas about curves, volume and movement. For Spring/Summer 2027 she moved from the estate to a luxury hotel. During London Fashion Week in September 2026 she held a presentation across a run of rooms on the upper floors of The St. Clement, a newly opened hotel on a bend of the Thames, in the same complex as the week's show hub. The living room was set up as a studio that looked arranged but lived in, with family photographs, wilting daisies and moodboards covered in notes, and open diary pages stood at the entrance to each room. Models lounged around the suite, reading photography books and smelling flowers. A chamber orchestra played on the balcony, and limited-edition Air Jordans were displayed like art objects. Coker said the theme was social mobility. Last season was about the place that raised you, and this one is about taking a first step into the institution, and asking which parts of yourself you bring into those rooms. The photographs here are the label's own, taken at the Mandarin Oriental in Knightsbridge, where she previewed the collection.",
+    "strategy": "The collection keeps Coker's structured tailoring and loosens it. Jackets are cut roomier, as in the long camel jacket with a stand collar worn open over a black ruffled mini skirt (look 1), the dark denim jacket with puffed shoulders and a belt at the waist (look 4) and a cropped tan jacket over a navy knit with a matching pleated mini (look 9). Barrel-leg jeans in dark denim narrow into buckled cuffs at the ankle, worn under a strapless ecru bustier with an asymmetric peplum (look 2) and a soft babydoll top with puffed sleeves (look 8). The review reads the shift as a move from the young woman on her way to a first big interview to the woman who runs the place. The palette stays mostly in browns and ecru, a way of staying grounded while climbing, seen in a camel shirt with a stand collar over a ruffled skirt (look 5), a long sleeveless camel coat over wide trousers (look 10) and a brown halter dress with a ruffled skirt (look 15). Next to the tailoring comes a new, almost exaggerated femininity, which Coker described as stepping into a more institutional idea of femininity and how to perform it. The clearest example is the pale blue poplin shirt lengthened into a dress whose hem swings out on many godet inserts (look 6). Ruffles and volume return in a grey sleeveless vest over a flared black ruffled skirt (look 11), a teal strapless dress with a corset bodice and a bubble hem (look 7) and a pink babydoll top over checked trousers (look 13). A dusty pink dress with a knotted waist (look 3) and a navy sleeveless trapeze dress (look 12) are the quietest pieces.",
+    "critique": "The presentation worked because the setting and the clothes told the same story. A suite in a new luxury hotel, furnished with family photographs and diary pages, made the idea of arriving somewhere new while carrying your past easy to feel. The clothes repeat it in small ways, with the denim of earlier seasons (looks 2, 4 and 8) set against camel tailoring and poplin. The godet shirt dress (look 6) is the best single piece, because it takes a strict office shirt and lets it move. The weaker side is that the new femininity can look borrowed rather than owned. The babydoll tops (looks 8 and 13) and the bubble hem (look 7) are familiar shapes from many other labels, and they sit less firmly in Coker's language than her tailoring does. The cobalt in the palette came mostly from sheer chiffon blouses, which are left out here, so these photographs show a quieter collection than the one guests saw. The review also asks whether such an elaborate staging, with an orchestra, sneakers shown as art and rooms of props, can be kept up season after season by a label of this size. That is a fair question, since the experience reached only the guests in the room, and the photographs were taken in a different hotel.",
+    "theory": "Lauren Berlant (1957 to 2021) was an American cultural theorist and professor of English.\n\nIn Cruel Optimism (2011), Berlant argues that every attachment is a kind of optimism. We attach ourselves to a person, a habit, a job or a picture of the good life because it seems to promise something we cannot make on our own. The optimism becomes cruel when the thing we are attached to is itself what stops us from flourishing, and when giving it up would feel like losing a reason to go on. Berlant's main example is the promise of upward mobility, secure work and lasting relationships, which many people in the United States and Europe still hold onto even though, since the 1980s, those societies have stopped delivering it reliably.\n\nThink of someone who works unpaid overtime for years hoping for a promotion. The hope gets them up each morning, but the long hours also keep them too tired to look for anything better.\n\nClothes are one of the everyday ways people act out this hope. The advice to dress for the job you want treats an outfit as a ticket into a room.\n\nCoker built her presentation around that ticket. She asked what dressing looks like after the first executive job, and what you bring with you into the suite. The camel jacket (look 1) and the shirt dress with its swinging godet hem (look 6) are clothes for arriving, and the grey vest worn with a teacup in hand (look 11) shows the institutional femininity she said has to be performed. Yet she keeps the barrel-leg jeans with buckled cuffs (looks 2 and 8) and the denim jacket (look 4) as things carried over from before. Berlant's idea asks whether the suite is a reward or a trap. A home set up inside a hotel that guests could only visit shows how near, and how borrowed, the good life can feel.\n\nThe reading has limits. Berlant wrote mostly about people for whom the promise fails, while Coker's story is one of real success, with an award and a royal guest, so calling her optimism cruel risks denying that success. And Berlant's idea is about attachments lived over years, which one season of clothes cannot show."
+  },
+  "photo_credit": "Courtesy of Tolu Coker",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker"
+  },
+  "vibes": [
+    "hotel suite",
+    "social mobility",
+    "godet shirt dress",
+    "barrel-leg jeans",
+    "browns and ecru"
+  ],
+  "sources": [
+    {
+      "author": "Mahoro Seward",
+      "title": "Tolu Coker Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-22",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber access."
+    },
+    {
+      "title": "Tolu Coker Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/tolu-coker/slideshow/collection",
+      "type": "archive",
+      "note": "17 lookbook photos, credited Courtesy of Tolu Coker."
+    },
+    {
+      "author": "Andrea Spanik",
+      "title": "Tolu Coker Spring 2027 Brings A Softer Side To Sharp Tailoring",
+      "publication": "The Cool Hour",
+      "date": "2026-10-29",
+      "url": "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/",
+      "type": "article",
+      "note": "Report on the presentation, with background on the award and the trip to Brazil."
+    },
+    {
+      "author": "Lauren Berlant",
+      "title": "Cruel Optimism",
+      "publication": "Duke University Press",
+      "date": "2011-10-27",
+      "url": "https://www.dukeupress.edu/Cruel-Optimism/",
+      "type": "book",
+      "note": "Read: the publisher's page for the book."
+    },
+    {
+      "author": "Lauren Berlant",
+      "title": "Excerpt: Cruel Optimism",
+      "publication": "University of Chicago, Division of the Arts and Humanities (Tableau)",
+      "date": "2022-04-01",
+      "url": "https://artshumanities.uchicago.edu/news/excerpt-cruel-optimism-2",
+      "type": "article",
+      "note": "An excerpt from the book's introduction, published by the university in Berlant's memory."
+    }
+  ]
+}

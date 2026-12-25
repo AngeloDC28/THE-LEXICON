@@ -96,7 +96,7 @@ export function updateHash(id, replace = false) {
 
 export const taxonomyData = {
   brand: [
-    'Acne Studios','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
+    'Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
     'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel',
     'Chloé', 'Chopova Lowena','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
@@ -108,10 +108,10 @@ export const taxonomyData = {
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Maison Margiela','Marc Jacobs','Marine Serre','Max Mara',
     'Michael Kors','Miguel Adrover','Missoni','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
-    'Oscar de la Renta','Paco Rabanne','Perry Ellis','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
+    'Oscar de la Renta','Paco Rabanne','Patrick McDowell','Perry Ellis','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
     'Richard Quinn','Rick Owens','Roberto Cavalli','Roksanda','Romeo Gigli','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha', 'Stefan Cooke','Stella McCartney','Telfar',
-    'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tom Ford','Trussardi',
+    'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Trussardi',
     'Undercover','Valentino','Versace','Vetements','Viktor & Rolf','Vivienne Westwood',
     'Wales Bonner','Walter Van Beirendonck','Xuly Bët','Y/Project','Yaku','Yeezy','Yohji Yamamoto'
   ],

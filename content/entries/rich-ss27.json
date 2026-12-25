@@ -1,0 +1,522 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rich-ss27",
+  "title": "Alessandra Rich SS 2027",
+  "subtitle": "Pink Fury",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Alessandra Rich presented Spring/Summer 2027 in a Mayfair apartment turned into a pink boudoir, with a round bed in pink fur and works by women artists who are her friends. Over 100 pieces grew from vintage silk georgette and her favourite fitted dresses.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Off-Shoulder Fold",
+          "description": "A deep folded band sits across the upper arms, leaving the shoulders bare."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Thin Black Belt",
+          "description": "A narrow black belt with a small buckle marks the waist of the red dress."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Red Column Skirt",
+          "description": "The skirt falls straight and close to the body to just above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 30,
+          "label": "Cap Sleeves",
+          "description": "Short cap sleeves stand out a little from the shoulders of the gold dress."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Ruched Panels",
+          "description": "Strips of gold satin are gathered into ruffled ruching down both sides of the front."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Satin Bow",
+          "description": "A gold satin bow is tied at the centre of the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Folded Neckline",
+          "description": "A wide folded neckline wraps across the arms in the same floral fabric."
+        },
+        {
+          "x": 32,
+          "y": 57,
+          "label": "Bow at the Back",
+          "description": "A large bow in the floral print shows at the back of the dress."
+        },
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Floral Print",
+          "description": "Red ground printed with blue and white flowers, taken from a vintage silk georgette."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Ruffled Bodice",
+          "description": "Small ruffles edge the straight neckline and the front of the lilac bodice."
+        },
+        {
+          "x": 59,
+          "y": 44,
+          "label": "Tied Waist Bow",
+          "description": "A bow in the same lilac fabric ties at one side of the waist."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Wrap Skirt",
+          "description": "The skirt wraps across the front and opens in a curved split above the shins."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 32,
+          "label": "Off-Shoulder Satin",
+          "description": "A folded off-the-shoulder neckline in black satin frames the collarbones."
+        },
+        {
+          "x": 64,
+          "y": 55,
+          "label": "Black Satin Column",
+          "description": "The dress is cut close and straight in heavy black satin."
+        },
+        {
+          "x": 68,
+          "y": 80,
+          "label": "Front Slit",
+          "description": "A long slit opens the front of the skirt from the knee down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 38,
+          "label": "Puffed Sleeves",
+          "description": "Short sleeves are gathered into rounded puffs at the shoulder."
+        },
+        {
+          "x": 37,
+          "y": 44,
+          "label": "Button Front",
+          "description": "A row of buttons runs down the front of the white shirt dress."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "Side Slit",
+          "description": "The skirt opens at the side as the model sits back on the sofa."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Ruffled Neckline",
+          "description": "A strapless neckline is edged with a small ruffle along the top."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Button Front",
+          "description": "Dark buttons run down the centre of the short dress."
+        },
+        {
+          "x": 47,
+          "y": 76,
+          "label": "Spotted Print",
+          "description": "White fabric is scattered with small black spots, like an animal print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Lace-Trimmed Collar",
+          "description": "A wide white collar edged with lace lies over the black dress."
+        },
+        {
+          "x": 30,
+          "y": 37,
+          "label": "Puffed Shoulders",
+          "description": "The long sleeves are gathered high at the shoulder so they stand up."
+        },
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Tie Belt",
+          "description": "A belt in the same black fabric ties at the waist and hangs down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Puffed Shoulders",
+          "description": "The sleeves of the red dress rise in small puffs at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Red Print",
+          "description": "A dense black pattern is printed over the red fabric of the dress."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Short Hem",
+          "description": "The dress stops at mid-thigh, shown off by the crossed legs on the stone bench."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 29,
+          "label": "Ruffled Neckline",
+          "description": "A narrow ruffle runs along the straight neckline under thin straps."
+        },
+        {
+          "x": 54,
+          "y": 41,
+          "label": "Side Bow",
+          "description": "A bow in the same burgundy fabric is tied at one side of the waist."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Metallic Wrap Skirt",
+          "description": "The skirt, in a shiny burgundy metallic fabric, wraps across the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 85,
+          "label": "Silver Pumps",
+          "description": "Pointed silver heels show under the ankle-length hem of the pink dress."
+        },
+        {
+          "x": 46,
+          "y": 34,
+          "label": "Ruffle Trim",
+          "description": "Two rows of pink ruffles run across the bust of the dress."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Pink Satin Column",
+          "description": "The dress falls straight and close to the body to the ankle in pale pink satin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Thin Straps",
+          "description": "Thin dark straps hold up the floral dress at the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Ruffled Edge",
+          "description": "A soft ruffle edges the straight neckline of the dress."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Floral Print on Navy",
+          "description": "Red, orange and white flowers are printed on a dark navy ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Wide Off-Shoulder Neckline",
+          "description": "A wide neckline in black velvet sits low across the shoulders."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Black Velvet Bodice",
+          "description": "The fitted bodice is made in soft black velvet."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Feather-Trimmed Slit",
+          "description": "Black feathers line the edges of a split skirt that opens above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 32,
+          "label": "Wide Straps",
+          "description": "Wide straps in the same turquoise silk sit over the shoulders."
+        },
+        {
+          "x": 46,
+          "y": 43,
+          "label": "Sweetheart Neckline",
+          "description": "The neckline dips in the centre into a sweetheart curve, gathered between the cups."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Turquoise Silk Skirt",
+          "description": "The skirt falls close to the body in bright turquoise silk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-15.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 42,
+          "label": "Puffed Sleeves",
+          "description": "Short puffed sleeves stand out from the shoulders of the white blouse."
+        },
+        {
+          "x": 58,
+          "y": 43,
+          "label": "Gold Buttons",
+          "description": "Large dark and gold buttons fasten the front of the blouse."
+        },
+        {
+          "x": 58,
+          "y": 57,
+          "label": "Smocked Waist",
+          "description": "A band of smocking gathers the blouse in at the waist above a white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Stand Collar",
+          "description": "A high collar in the same bouclé stands up around the neck."
+        },
+        {
+          "x": 25,
+          "y": 45,
+          "label": "Bouclé Jacket",
+          "description": "A boxy jacket in black and white bouclé with dropped shoulders."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Bouclé Mini Skirt",
+          "description": "A matching mini skirt in the same black and white bouclé."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Off-Shoulder Fold",
+          "description": "A folded band of pale blue fabric sits across the upper arms."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Pale Blue Mini",
+          "description": "A short, fitted dress in a pale blue fabric with a fine pattern."
+        },
+        {
+          "x": 42,
+          "y": 81,
+          "label": "Pointed Heels",
+          "description": "Pale pointed heels with a soft metallic sheen finish the short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-18.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 27,
+          "label": "Puffed Shoulders",
+          "description": "The long sleeves rise into small puffs at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Wide Self Belt",
+          "description": "A wide belt in the same beige fabric closes with a covered buckle."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Polka-Dot Midi",
+          "description": "Small black dots are scattered over the beige skirt, which falls below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rich-ss27/rich-ss27-19.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 41,
+          "label": "Ruffled Straps",
+          "description": "The straps of the yellow camisole are edged with white ruffles."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Lace Trim",
+          "description": "Bands of white lace edge the bust and the hem of the camisole."
+        },
+        {
+          "x": 55,
+          "y": 82,
+          "label": "Floral Skirt",
+          "description": "A short skirt in the same yellow floral print as the top."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alessandra Rich",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Feminist Theory & The Subverted Gaze",
+    "theories": "The Subverted Gaze | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "London (BFC) | Private / Salon Presentation",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Salon / Intimate Appointment | Lookbook / Still Photography"
+  },
+  "notes": {
+    "provenance": "Alessandra Rich presented Spring/Summer 2027 to buyers during London Fashion Week in September 2026, in the Mayfair apartment where she has shown her collections for the past year. Her themes swing from season to season. The previous spring was about community, and the autumn turned inward to the boudoir. This time the boudoir took over the whole flat. The round bed from an earlier set styled as a seedy motel came back covered in pink fur, on a rug of the same fur, and the collection's title paired the colour pink with a word for rage. Around it were works by women artists who are Rich's friends: the homeware designer Anissa Kermiche, Alexandra Gordienko, founder of Marfa Journal, the photographers Polina Antipova and Guen Fiore, the potter Alma Berrow and the painters Veronica Smirnoff and Polina Osipova. Rich said she wanted to bring her community together among objects that matter to each of them. She described objects as charged things that tell stories and bind people together, like mirrors in which people see themselves. Her team usually starts a collection from one object that sets a mood. This season it was a few vintage pieces of silk georgette she found while hunting through old things, and once, she joked, it had been a pair of tights. More than 100 pieces were shown. After a few seasons of two collections a year, Rich has gone back to four. The photographs here are the label's own lookbook, taken outdoors and on terraces among columns, stone statues and gardens, not in the apartment.",
+    "strategy": "The collection repeats a few fitted shapes and varies them with fabric, print and trim. The vintage georgette became a floral print on a red mini dress with an off-the-shoulder neckline and a large bow at the back (look 3), the piece both reports single out. Florals return on a navy strappy midi (look 12), a red long-sleeved mini with puffed shoulders (look 9) and a yellow camisole edged in white lace over a matching skirt (look 19). Off-the-shoulder necklines run through the evening clothes, in a red column dress with a thin black belt (look 1), black satin with a front slit (look 5), black velvet with feathers along a split skirt (look 13) and a short pale blue dress (look 17). Satin carries the long columns, gold with ruched panels and a bow at the front (look 2), and pink with ruffles across the bust (look 11). The turquoise silk cocktail dress with a sweetheart neckline that the reports describe is look 14. The bouclé skirt suits appear here as a black and white jacket with a high collar and gold buttons over a mini skirt (look 16). Puffed shoulders and collars give the day clothes a 1980s line, in a black dress with a white lace-trimmed collar and a tie belt (look 8) and a beige polka-dot dress with a wide belt (look 18). A white shirt dress with puffed sleeves and a button front (look 6) is the closest match in these photos to the poplin tea dress the reports compare to a nurse's uniform. Bows tie the waists of a lilac ruffled dress (look 4) and a burgundy metallic one (look 10).",
+    "critique": "Rich knows exactly who she dresses, and the collection is consistent to a fault. The best pieces add one strong idea to her familiar fitted shapes. The georgette floral with its bow (look 3) turns a found scrap into the centre of the season, and the bouclé suit (look 16) gives the collection some weight next to so many slim dresses. But over 100 pieces built on three or four shapes, the off-the-shoulder column, the puff-shouldered mini and the strappy slip, makes many looks interchangeable, and several echo earlier seasons. The story is also told mostly around the clothes rather than in them. The friends' artworks and the fur bed made a warm room, yet the lookbook leaves the apartment behind for a garden and a terrace, so nothing in the photographs carries the idea of shared objects. The title promises anger, but the clothes are sweet and pretty, and pink is rare in these photos, with only the satin column (look 11) wearing it.",
+    "theory": "John Berger (1926 to 2017) was an English writer, painter and broadcaster on art. In Ways of Seeing (1972), a book made from his BBC television series, he looked at how European oil painting shows women. In the tradition of the nude, he argued, the ideal viewer is always assumed to be a man, and the woman is painted to please him. Men do the looking, and women learn to watch themselves being looked at. Being naked is simply being yourself. Being nude is being displayed for others.\n\nA selfie shows the habit he describes. Before anyone else sees the photo, the person taking it checks the screen to judge how they will look to someone else.\n\nClothes are always chosen partly to be seen, and fashion photographs borrow their poses from painting. So the question Berger asks, who the image is made for, can be asked of any lookbook.\n\nRich's set was a boudoir, a private room of the kind where painters long showed women bathing or dressing for a viewer assumed to be male. She filled it instead with works by women friends and described objects as mirrors for seeing oneself. Yet the lookbook keeps the old poses. Models lean against columns (look 1), stand beside a stone urn (look 5), cross their legs on a garden bench (look 9) or recline on a wicker sofa with a slit skirt falling open (look 6). Off-the-shoulder necklines (looks 1, 3 and 17) frame bare shoulders for whoever is looking. Berger's question is whether the watcher has changed. Here it may be another woman, a friend or a buyer, or the wearer herself in Rich's mirror.\n\nThe reading has limits. Berger wrote about painting and advertising made for men, and his account leaves little room for women who dress for their own pleasure or for each other, which is what Rich says her community is about. And a photograph cannot show who its makers had in mind."
+  },
+  "photo_credit": "Courtesy of Alessandra Rich",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich"
+  },
+  "vibes": [
+    "Pink Fury",
+    "boudoir",
+    "pink fur bed",
+    "silk georgette florals",
+    "off-the-shoulder"
+  ],
+  "sources": [
+    {
+      "author": "Elektra Kotsoni",
+      "title": "Alessandra Rich Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-21",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich",
+      "type": "review",
+      "note": "Review with comments from the designer. Subscriber access."
+    },
+    {
+      "title": "Alessandra Rich Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alessandra-rich/slideshow/collection",
+      "type": "archive",
+      "note": "33 lookbook photos, credited Courtesy of Alessandra Rich."
+    },
+    {
+      "author": "TheIndustry.fashion Team",
+      "title": "LFW SS27: Highlights from Alexander McQueen, Roksanda, Labrum and more",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-09-21",
+      "url": "https://www.theindustry.fashion/lfw-ss27-highlights-from-alexander-mcqueen-roksanda-labrum-and-more/",
+      "type": "article",
+      "note": "Round-up with a section on the presentation, quoting the designer's statement."
+    },
+    {
+      "author": "Joanna Mendelssohn",
+      "title": "Ways of Seeing at 50: an icy blast of a book about male voyeurism, art, capitalism and so much more",
+      "publication": "The Conversation",
+      "date": "2022-06-07",
+      "url": "https://theconversation.com/ways-of-seeing-at-50-an-icy-blast-of-a-book-about-male-voyeurism-art-capitalism-and-so-much-more-182285",
+      "type": "article",
+      "note": "By an honorary principal fellow of the Victorian College of the Arts, University of Melbourne. Read for Berger's chapter on the nude."
+    },
+    {
+      "author": "John Berger",
+      "title": "Ways of Seeing",
+      "publication": "Penguin (Penguin Modern Classics)",
+      "url": "https://www.penguin.co.uk/books/56465/ways-of-seeing-by-berger-john/9780141035796",
+      "type": "book",
+      "note": "Read: the publisher's page for the book, based on the BBC television series."
+    }
+  ]
+}
