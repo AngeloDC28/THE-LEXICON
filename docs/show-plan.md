@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 127 on the site · 0 in progress · 133
-candidates · 260 in all. 85 candidates have a Vogue Runway gallery (9 of
+**Status (26 December 2026):** 131 on the site · 0 in progress · 129
+candidates · 260 in all. 81 candidates have a Vogue Runway gallery (9 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 23 of the 85, or swaps for any that drop out.
+150 takes 19 of the 81, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -46,8 +46,7 @@ Strategy and Critique rewrites. Every other rule on this page stands.
 
 1. London brands showing in February 2027 (the London Fashion Week table).
 2. Brands on the site's brand list (js/modules/core-state.js) that have no
-   show yet and have a candidate here: Off-White,
-   Y/Project, Sacai, Telfar, Bode, Kenzo, Diesel, Wales Bonner, Fear of God,
+   show yet and have a candidate here: Bode, Kenzo, Diesel, Wales Bonner, Fear of God,
    Chloé, Tom Ford, Ralph Lauren. Then the reserve ones where a properly
    credited photo source can be found: Paco Rabanne, Kenzo Takada, Donna
    Karan, Tom Ford SS11, The Row, Noir Kei Ninomiya.
@@ -64,7 +63,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (127)
+## On the site (131)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -144,10 +143,14 @@ small-photo shows.
 | 2017 | AW | Erdem | | erdem-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
+| 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
+| 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
+| 2019 | AW | Telfar | Country, a concert at Irving Plaza, unisex | telfar-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
 | 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
+| 2019 | SS | Sacai | Menswear, the first doubled Nike shoes | sacai-ss19 |
 | 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
@@ -203,7 +206,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (85)
+## Candidates with a Vogue Runway gallery (81)
 
 ### 1990s (0)
 
@@ -219,7 +222,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (18)
+### 2010s (13)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -229,15 +232,11 @@ All the 1990s candidates are on the site.
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 48 | Off-White | The Princess Diana collection, SS18 | 38 · Luca Tombolini / Indigital.tv | [W](https://wmagazine.com/story/how-virgil-abloh-off-white-paid-tribute-princess-diana-paris) |
-| 49 | Y/Project | Menswear SS18 | 33 · Alessandro Garofalo / Indigital.tv | [Hypebeast](https://hypebeast.com/2017/6/y-project-shows-off-sewing-skills-for-2018-spring-summer-collection) |
 | 50 | Richard Quinn | AW18, with Queen Elizabeth II in the front row | 29 · Courtesy of Richard Quinn | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn) |
 | 51 | Louis Vuitton by Virgil Abloh (2nd) | First menswear collection, SS19 | 56 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton) |
 | 52 | Celine by Hedi Slimane (2nd) | First collection, SS19 | 96 · Kim Weston-Arnold | [Dazed](https://www.dazeddigital.com/fashion/article/41614/1/hedi-slimane-first-celine-show-paris-fashion-week-review-spring-summer-2019) |
-| 54 | Sacai | Menswear SS19, the Nike LDWaffle debut | 57 · Kim WestonArnold / Indigital.tv | [Hypebeast](https://hypebeast.com/2018/6/sacai-ss19-is-free-form-and-whimsical) |
 | 56 | Chanel (2nd) | Karl Lagerfeld's last Chanel collection, AW19 | 73 · Alessandro Lucioni / Gorunway.com | [Dezeen](https://www.dezeen.com/2019/03/06/karl-lagerfeld-final-chanel-show-design/) |
 | 57 | Tomo Koizumi | New York debut, AW19 | 28 · Armando Grillo / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi) |
-| 58 | Telfar | "Country", AW19, Irving Plaza | 24 · Courtesy of Telfar | [Hypebeast](https://hypebeast.com/2019/2/telfar-country-collection-fall-winter-2019) |
 | 59 | Charles Jeffrey Loverboy | Menswear AW19 | 31 · Filippo Fior / Gorunway.com | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2019/charles_jeffrey_london_a_w_19/live-review-charles-jeffrey-w-19) |
 | 60 | Guo Pei | "Alternate Universe", couture AW19 | 29 · Filippo Fior / Gorunway.com | [SHOWstudio](https://showstudio.com/news/guo-pei-presents-alternate-universe-couture-v-and-a-aw19) |
 
@@ -278,7 +277,7 @@ All the 1990s candidates are on the site.
 | 91 | Balenciaga by Pierpaolo Piccioli (2nd) | First collection, SS26 | 54 · Isidore Montag / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga) |
 | 92 | Loewe by Jack McCollough and Lazaro Hernandez (2nd) | First collection, SS26 | 55 · Umberto Fratini / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe) |
 
-### Controversial and badly received (11)
+### Controversial and badly received (10)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -293,7 +292,7 @@ All the 1990s candidates are on the site.
 | 104 | Gucci (2nd) | The straitjackets, and Ayesha Tan-Jones's protest on the runway, SS20 | 110 · Filippo Fior / Gorunway.com | [W](https://www.wmagazine.com/story/model-protests-straightjackets-at-gucci-show) |
 | 105 | Comme des Garçons Homme Plus (2nd) | The cornrow wigs, menswear AW20 | 32 · Filippo Fior / Gorunway.com | [Dazed](https://www.dazeddigital.com/fashion/article/47544/1/comme-des-garcons-apologise-wigs-cultural-appropriation-paris-fashion-week) |
 
-### Landmark shows (6)
+### Landmark shows (5)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -323,7 +322,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
 | 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
-### London Fashion Week (14)
+### London Fashion Week (9)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -353,6 +352,9 @@ the owner has to decide on an exception.
 Round 20 (26 December 2026) moved Francesca Lake SS27, Dsquared2 AW15,
 Fendi couture AW16 and Fendi AW19 to the site. That finishes the London
 brands showing in February 2027, apart from Mark Fast.
+
+Round 21 (26 December 2026) moved Off-White SS18, Y/Project SS18 menswear,
+Sacai SS19 menswear and Telfar AW19 to the site.
 
 | # | Brand | Show | Photos | Source | Why this season |
 |---|---|---|---|---|---|
@@ -529,7 +531,7 @@ tags match none of these lands in "Who is looking" by default.
 |---|---|---|
 | Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
 | Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales (on the site) |
-| Street to runway | 8 | Number (N)ine #24, Martine Rose (on the site), Telfar #58, Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
+| Street to runway | 8 | Number (N)ine #24, Martine Rose (on the site), Telfar (on the site), Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
 | Who is looking | 14 | Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |

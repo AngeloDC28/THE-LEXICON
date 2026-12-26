@@ -1,0 +1,591 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "y-project-ss18",
+  "title": "Y/Project SS 2018",
+  "subtitle": "Menswear",
+  "year": 2018,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Glenn Martens took ordinary men's clothes and gave them too much of everything. Shirts have extra collars, sweatshirts come in two layers and trousers swell with drawstrings, so each man must decide how to wear them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Oversized Beige Anorak",
+          "description": "A light sports jacket is cut so wide that it stands away from the body."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Twisted High Waist",
+          "description": "The green trousers are rolled over at the top like a sleeping bag."
+        },
+        {
+          "x": 66,
+          "y": 62,
+          "label": "Loose Hanging Cord",
+          "description": "A long drawstring swings free and invites the wearer to pull it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 57,
+          "label": "Red Scarf Lining",
+          "description": "A bright red strip runs from the neck to the knee like a lost scarf."
+        },
+        {
+          "x": 53,
+          "y": 29,
+          "label": "Satin Brown Shirt",
+          "description": "A soft shiny shirt with a big folded collar sits under the sports jacket."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Raised Second Waist",
+          "description": "The grey trousers climb above the belt and fold there."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Two Shirt Collars",
+          "description": "A second collar grows under the first one, slightly out of line."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Shirt Tied at Hip",
+          "description": "Printed grey cloth hangs from the belt like a shirt taken off in the heat."
+        },
+        {
+          "x": 53,
+          "y": 69,
+          "label": "Gathered Knee Length",
+          "description": "The trousers are pushed up and stay there in soft rolls."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Pink Tracksuit Sleeve",
+          "description": "Dusty pink panels turn a black tracksuit into a wide cape."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Knotted Jacket Front",
+          "description": "The jacket is tied at the waist and the ends hang down."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Loose Black Trousers",
+          "description": "Thin cloth falls straight and hides the shape of the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 24,
+          "label": "Jacket on One Shoulder",
+          "description": "A dark padded jacket sits on one shoulder like a passenger."
+        },
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Dark Red Layers",
+          "description": "Folded red cotton is stacked across the chest in rows."
+        },
+        {
+          "x": 63,
+          "y": 62,
+          "label": "Two Trailing Belts",
+          "description": "A white belt and a brown plaited belt hang almost to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 31,
+          "label": "Faded Pink Blazer",
+          "description": "A roomy blazer has the colour of an old sofa and strong shoulders."
+        },
+        {
+          "x": 57,
+          "y": 43,
+          "label": "Red Inside Out Pocket",
+          "description": "The lining escapes from the pocket and becomes decoration."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Buttoned Cream Shirt",
+          "description": "Extra folds of cloth cross the shirt front instead of lying flat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Second Sweatshirt on Top",
+          "description": "One grey sweatshirt is folded over another like a shawl."
+        },
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Plaited Leather Belt",
+          "description": "A dark woven belt holds the wide trousers in place."
+        },
+        {
+          "x": 55,
+          "y": 94,
+          "label": "Bright Blue Trainers",
+          "description": "Old running shoes from a second-hand shop add the only strong colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 33,
+          "label": "Huge Mustard Jacket",
+          "description": "A field jacket has so much cloth that it hangs like a poncho."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Shifted Blue Shirt",
+          "description": "The buttons run off centre, as if it had been closed in a hurry."
+        },
+        {
+          "x": 41,
+          "y": 47,
+          "label": "Long Shirt Cuffs",
+          "description": "Pale cuffs reach out from the sleeves and cover the wrists."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 55,
+          "label": "Trench Turned Open",
+          "description": "The silver lining of a classic raincoat is shown as proudly as the outside."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Dark Pinched Blazer",
+          "description": "The jacket is pulled together on one side and wrinkles on purpose."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Orange Leather Trousers",
+          "description": "Narrow leather gives the calm coat a sudden heat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 19,
+          "label": "Jacket Over the Shoulders",
+          "description": "A second jacket seems to rest on the first one like a cape."
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Sand Field Jacket",
+          "description": "Two chest pockets and a row of buttons keep the workwear plain."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Stacked Trouser Rings",
+          "description": "Extra length gathers around the legs in thick folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Rounded Fleece Jacket",
+          "description": "Wide sleeves turn a simple zip jacket into a ball."
+        },
+        {
+          "x": 31,
+          "y": 21,
+          "label": "Navy Shoulder Panels",
+          "description": "Dark blue panels mark the shoulders like a football shirt."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Folded Grey Legs",
+          "description": "The trousers are cut too long and pushed into rolls at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Black Tent Jacket",
+          "description": "A stiff field jacket opens out from the shoulders like a tent."
+        },
+        {
+          "x": 52,
+          "y": 74,
+          "label": "Sliding Denim Boots",
+          "description": "Pale blue cloth falls around the legs in heavy rings."
+        },
+        {
+          "x": 51,
+          "y": 17,
+          "label": "White Shirt Collar",
+          "description": "A neat collar is the one tidy detail at the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Gathered Navy Nylon",
+          "description": "Cords pull the thin cloth into hundreds of tiny folds."
+        },
+        {
+          "x": 33,
+          "y": 55,
+          "label": "Loose Cord Ends",
+          "description": "The strings hang from the sleeves like fringe."
+        },
+        {
+          "x": 51,
+          "y": 64,
+          "label": "Crushed Cropped Trousers",
+          "description": "The same nylon ends above the ankle and swells around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 46,
+          "label": "Balloon Nylon Trousers",
+          "description": "Brown cloth is drawn up until it stands out from the hips like wings."
+        },
+        {
+          "x": 46,
+          "y": 27,
+          "label": "Shirt With Strings",
+          "description": "A white shirt hides cords that can change its width."
+        },
+        {
+          "x": 29,
+          "y": 65,
+          "label": "Many Drawstrings",
+          "description": "Thin strings hang everywhere, ready to be tightened or left alone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Pleated Peach Top",
+          "description": "Fine folds run from the neck and make a soft bell shape."
+        },
+        {
+          "x": 49,
+          "y": 21,
+          "label": "Red Polo Collar",
+          "description": "A sports collar pokes out and brings the airy top back to earth."
+        },
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Cord at the Hem",
+          "description": "Pulling the string lifts the front and leaves the sides long."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 52,
+          "label": "Shown Satin Lining",
+          "description": "The coat falls open and its shiny inside takes over."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Black Polo Shirt",
+          "description": "A red edge at the collar is the only bright note."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Doubled Trouser Waist",
+          "description": "A folded band of cloth sits above the belt line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-17.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Shirt Over the Shirt",
+          "description": "A loose blue layer crosses the shoulders like a sailor collar."
+        },
+        {
+          "x": 46,
+          "y": 48,
+          "label": "Jacket Tied as Skirt",
+          "description": "A black satin jacket is knotted at the waist by its sleeves."
+        },
+        {
+          "x": 63,
+          "y": 70,
+          "label": "Falling Satin Panels",
+          "description": "The tied jacket swings around the legs with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Cape Backed White Shirt",
+          "description": "Wide folds spread from a normal shirt collar down to the elbows."
+        },
+        {
+          "x": 46,
+          "y": 55,
+          "label": "Plain Navy Trousers",
+          "description": "Quiet trousers give the eye a place to rest."
+        },
+        {
+          "x": 41,
+          "y": 83,
+          "label": "Worn Brown Boots",
+          "description": "Used work boots show that these clothes begin on the street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-19.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 31,
+          "label": "Silver Paisley Blazer",
+          "description": "A pattern of curling drops covers a boxy evening jacket."
+        },
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Second Shirt Placket",
+          "description": "A white strip hangs down the shirt like a tie that forgot its job."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Matching Silver Trousers",
+          "description": "The shine continues down loose, slightly crumpled legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/y-project-ss18/y-project-ss18-20.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 16,
+          "label": "Collar Climbing Up",
+          "description": "One side of the shirt collar rises along the neck above the tie."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Dark Red Tie",
+          "description": "A normal office tie hangs straight in the middle of the disorder."
+        },
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Wide Black Blazer",
+          "description": "A strong shoulder makes the suit look borrowed from a bigger man."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Y/Project",
+    "designer": "Glenn Martens",
+    "era": "2010s",
+    "politics": "Class & Taste | Against the Fashion System",
+    "theories": "Signs and Myths (Barthes)",
+    "gender": "Menswear",
+    "materials": "Cotton & Plant Fibres | Denim | Technical & Stretch Fabrics",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Suspended Drape",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Y/Project was founded in Paris in 2010 by the designer Yohan Serfaty and the businessman Gilles Elalouf. Serfaty died, and Glenn Martens took over in 2013. Martens comes from Bruges in Belgium and studied at the Royal Academy in Antwerp.\n\nHe showed this menswear collection in Paris on 21 June 2017. The place was an old industrial hall in the 11th arrondissement, open to the street on one side. The models walked in directly from the pavement, past parked vans and people who had stopped to look. Of 27 models, 11 had been found on the street. The show opened with the soul song Why Can't We Live Together by Timmy Thomas.\n\nThe clothes begin with things most men own, such as shirts, sweatshirts, blazers, jeans and anoraks. Martens then doubled them. A grey sweatshirt has a second sweatshirt folded over it (look 7). Shirts have a second collar or a spare layer around the shoulders (looks 3, 17 and 18). Trousers have two waistbands or so much cloth that it gathers in rings below the knee (looks 10 and 11). Cords run through nylon and cotton, so the wearer can pull the shape up or let it fall (looks 13, 14 and 15).\n\nMartens said that each shirt and jacket can be worn in more than one way. The shoes had already been worn. The team bought them in second-hand shops around the city and changed them in the studio.",
+    "strategy": "Y/Project had little money for advertising, so the clothes had to explain the label by themselves. The plan was simple. Take a product that every shop already sells, and change it so much that nobody can confuse it with another.\n\nA shirt that can be worn in several ways is also a good answer to a buyer. The strange version is for photographs. The calmer version is for the shop floor and for Monday morning. That is why the show mixed a silver suit (look 19) and huge nylon trousers (look 14) with a plain dark suit and tie (look 20).\n\nThe hall and the street casting kept costs modest and matched the message that these were real men. In the same year the label won the main ANDAM prize for fashion in France, worth 280,000 euros. By 2018 it had more than 150 shops around the world, and Martens had been invited to design a collection with Diesel.\n\nThe longer story is harder. Sales were just under 11 million euros in 2023, with 24 employees. Elalouf died in 2024, Martens left in September of that year, and the company went into receivership. No buyer was found, and it closed in January 2025.\n\nOur verdict is that the idea worked and the company stayed fragile. The extra collars and folded waistbands gave the house a signature that people could recognise across a street. But clothes that need a long explanation are hard to sell in large numbers, and the business depended on very few people.",
+    "critique": "This is one of the most generous menswear shows of its decade, because it trusts the wearer.\n\nMany reports treated it as a show about excess. That is true, but it misses the point. The extra cloth has a job. In look 7 the second sweatshirt can hang like a shawl or be pulled on, and the man in it has to choose. Most fashion tells you how to look. This collection asks you.\n\nThe best pieces keep the joke quiet. Look 18 is a white shirt with a wide second layer that falls from the collar, and it is still a white shirt. Look 16 opens a sober grey coat to show its shiny lining, as if the inside wanted some attention. Look 20 is even better, since the shirt collar climbs up one side of the neck and ruins a perfect office suit with one small mistake.\n\nThe weak spots come when volume takes over. The brown nylon trousers in look 14 are bigger than the idea behind them, and the man disappears. The leather in look 9 looks heavy for a summer in the city.\n\nThere is also a fair question about use. Who has time to arrange a sleeve before work? The answer may be nobody, but the clothes do not punish you for ignoring the offer.\n\nThe street setting helped, because it let us compare. Behind the models stood people in ordinary shirts, and the distance between the two was small. The show has aged well for that reason. Doubled collars and folded waists are now common, and few of the copies leave the choice to the wearer.",
+    "theory": "Alison Lurie was an American novelist. In The Language of Clothes (1981) she took a common saying seriously. If we say that clothes speak, she asked, what kind of language do they use? Her answer was that dress has a vocabulary and a grammar. A garment is like a word, and an outfit is like a sentence.\n\nShe followed the comparison a long way. Clothes can use slang, foreign words, polite phrases, insults and lies. They can even stammer. Someone who puts on a suit for a job interview is choosing formal words. If the same person wears running shoes with it, the sentence has a second meaning, and the listener has to decide whether it is a joke or a sore foot.\n\nThis matters for fashion because it explains why a small change can feel so loud. Nobody notices a normal collar, just as nobody notices the word and. Repeat it, and everybody hears it.\n\nThat is how this show works. Martens uses only familiar words, because he wants us to know them already. Then he says them twice. Look 7 says sweatshirt and sweatshirt again. Look 3 repeats the collar and look 17 repeats the shirt. The effect is close to a stammer, because the message is delayed and we start to listen to the sound itself. Look 20 is a formal sentence with one word out of place, since a collar has slipped up the neck above a correct tie.\n\nThere are limits. The art historian Anne Hollander answered that clothes work more like pictures than like speech, and that a reader of Lurie's book can forget to look. She is right about look 14, where the great brown folds are simply a strange and beautiful shape with nothing to translate. Another early review found many of the readings banal and thinly supported. Lurie also gives the speaking part to the wearer, and here part of the sentence was written by the designer. The wearer only finishes it."
+  },
+  "vibes": [
+    "everyday basics",
+    "oversized shapes",
+    "gyms, halls and streets",
+    "unexpected casting",
+    "relaxed tailoring"
+  ],
+  "photo_credit": "Alessandro Garofalo / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/y-project/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Y/Project Spring 2018 Menswear",
+      "author": "Amy Verner",
+      "publication": "Vogue Runway",
+      "date": "2017-06-21",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/y-project"
+    },
+    {
+      "title": "Y/Project Spring 2018 Menswear, runway gallery",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/y-project/slideshow/collection"
+    },
+    {
+      "title": "Y/Project's Latest Collection Has Extra Arms, Extra Pockets, Extra Volume, Extra Everything",
+      "publication": "W Magazine",
+      "date": "2017-06-21",
+      "type": "article",
+      "url": "https://www.wmagazine.com/gallery/y-project-mens-paris-spring-2018"
+    },
+    {
+      "title": "Y/Project Shows Off Sewing Skills for 2018 Spring/Summer Collection",
+      "author": "Matt Peng",
+      "publication": "Hypebeast",
+      "date": "2017-06-21",
+      "type": "article",
+      "url": "https://hypebeast.com/2017/6/y-project-shows-off-sewing-skills-for-2018-spring-summer-collection"
+    },
+    {
+      "title": "Collections: Men's Spring Summer 2018",
+      "publication": "Y/Project",
+      "type": "press-release",
+      "url": "https://www.yproject.fr/collections-spring-summer-2018-mens"
+    },
+    {
+      "title": "The Contradictory Clothing of Glenn Martens' Y/Project",
+      "author": "Emma Hope Allwood",
+      "publication": "AnOther Magazine",
+      "date": "2018-09-27",
+      "type": "interview",
+      "url": "https://anothermag.com/fashion-beauty/11205/the-contradictory-clothing-of-glenn-martens-yproject"
+    },
+    {
+      "title": "Y/Project, laureate 2017",
+      "publication": "ANDAM",
+      "type": "press-release",
+      "url": "https://andam.fr/en/laureats/y-project/"
+    },
+    {
+      "title": "Y/Project Is Officially Closing Down",
+      "author": "Joyce Li",
+      "publication": "Hypebeast",
+      "date": "2025-01-09",
+      "type": "article",
+      "url": "https://hypebeast.com/2025/1/y-project-officially-closing-down-news"
+    },
+    {
+      "title": "Y/Project, fashion's subversive darling, to shutter after 14 years",
+      "publication": "FashionUnited",
+      "date": "2025-01-09",
+      "type": "article",
+      "url": "https://fashionunited.com/news/business/y-project-fashions-subversive-darling-to-shutter-after-14-years/2025010963845"
+    },
+    {
+      "title": "Y/Project has closed down",
+      "author": "Lorenzo Salamone",
+      "publication": "nss magazine",
+      "date": "2025-01-09",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/39462/y-project-closes"
+    },
+    {
+      "title": "Rags",
+      "author": "Anne Hollander",
+      "publication": "The New York Review of Books",
+      "date": "1982-04-15",
+      "type": "article",
+      "url": "https://www.nybooks.com/articles/1982/04/15/rags/"
+    },
+    {
+      "title": "The Language of Clothes",
+      "publication": "Kirkus Reviews",
+      "date": "1981-11-01",
+      "type": "review",
+      "url": "https://www.kirkusreviews.com/book-reviews/alison-lurie-8/the-language-of-clothes/"
+    }
+  ]
+}

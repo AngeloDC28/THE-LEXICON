@@ -1,0 +1,586 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "telfar-aw19",
+  "title": "Telfar AW 2019",
+  "subtitle": "Country",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Telfar Clemens turned a New York concert hall into his own country. Models in western denim, fringe and chaps stepped to the edge of a short stage, let themselves fall, and were carried away by the crowd.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Printed Black Shirt",
+          "description": "A picture and faded letters are printed across a soft dark shirt."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "High Cream Collar",
+          "description": "A pale rolled neck fills the opening of the shirt."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "Flared Blue Trousers",
+          "description": "Dark blue legs widen toward the floor in the shape of the 1970s."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 34,
+          "label": "Striped Rolled Neck Knit",
+          "description": "Thin white lines run down a red sweater and make the body look longer."
+        },
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Loose Knitted Fringe",
+          "description": "The threads are left hanging at the hem like the edge of a blanket."
+        },
+        {
+          "x": 35,
+          "y": 70,
+          "label": "Dark Shopping Bag",
+          "description": "The house bag hangs from the hand, half hidden by the crowd."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Cream Waist Panel",
+          "description": "A pale band with a red round logo sits high above brown trousers."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Wide Blue Shirt",
+          "description": "A navy top slips off the shoulders in one loose piece."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Rust Work Trousers",
+          "description": "Big square pockets come from the trousers of a carpenter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Rust Corduroy Blazer",
+          "description": "A long jacket in the colour of brick has wide seventies lapels."
+        },
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Logo Neck Scarf",
+          "description": "A cream scarf with the round logo hangs down like an old tie."
+        },
+        {
+          "x": 57,
+          "y": 63,
+          "label": "Matching Loose Trousers",
+          "description": "The same warm cloth turns the jacket into a full suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 24,
+          "label": "Buttons at the Shoulder",
+          "description": "Small buttons show where the sleeve can be taken off."
+        },
+        {
+          "x": 46,
+          "y": 37,
+          "label": "Yellow Trucker Vest",
+          "description": "A jeans jacket without sleeves sits over a striped sweater."
+        },
+        {
+          "x": 64,
+          "y": 71,
+          "label": "Wide Brown Flares",
+          "description": "The trousers open into large bells above the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 77,
+          "y": 40,
+          "label": "Flying Half Sleeve",
+          "description": "One sleeve is only partly buttoned and swings out like a wing."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Fringe Under the Jacket",
+          "description": "Long threads fall from the pale sweater over the trousers."
+        },
+        {
+          "x": 35,
+          "y": 41,
+          "label": "Mustard Suit Jacket",
+          "description": "A dusty yellow blazer looks bleached by the sun."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Sleeveless Logo Top",
+          "description": "The name is stretched over the whole chest in tall letters."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Round Logo Buckle",
+          "description": "A western belt carries the sign of the house instead of a horse."
+        },
+        {
+          "x": 34,
+          "y": 51,
+          "label": "Cut Knit Gloves",
+          "description": "Fingerless grey cuffs warm the wrists and leave the hands free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 68,
+          "label": "Green Shopping Bag",
+          "description": "The house bag appears in dark green with its two short handles."
+        },
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Dark Suede Blazer",
+          "description": "A roomy jacket is worn open over a black printed shirt."
+        },
+        {
+          "x": 41,
+          "y": 90,
+          "label": "Brown Cowboy Boots",
+          "description": "Decorated western boots meet the pale trousers at the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Round Logo Circle",
+          "description": "The letters are bent into a circle like the mark of a cattle brand."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Cream and Wine Stripes",
+          "description": "Broad bands of colour come from an old rugby shirt."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Dark Corduroy Trousers",
+          "description": "Green ribbed cloth falls straight and slightly wide."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pale Yellow Knit",
+          "description": "A thin ribbed top is as soft as an undershirt."
+        },
+        {
+          "x": 67,
+          "y": 41,
+          "label": "Fringe at the Elbow",
+          "description": "The sleeves end in long strings that move with the arms."
+        },
+        {
+          "x": 47,
+          "y": 53,
+          "label": "Hem of Threads",
+          "description": "A curtain of loose yarn falls over sandy trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 57,
+          "label": "Jeans With Chaps",
+          "description": "Brown leather is set into blue denim in the shape of riding chaps."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Beer Logo Belt",
+          "description": "The belt carries the name of an American beer in curling letters."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Printed Year 2005",
+          "description": "The sweatshirt gives the year in which the label began."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Brown Chest Pocket",
+          "description": "A big square pocket sits on a cream rugby shirt."
+        },
+        {
+          "x": 59,
+          "y": 69,
+          "label": "Grey Shopping Bag",
+          "description": "A grey bag matches the denim so well that it almost disappears."
+        },
+        {
+          "x": 43,
+          "y": 82,
+          "label": "Ribbed Knit Flares",
+          "description": "Dark knitted panels open out below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Embossed Brown Shirt",
+          "description": "Raised letters run over a tight, slightly shiny shirt."
+        },
+        {
+          "x": 51,
+          "y": 54,
+          "label": "Brown Leather Trousers",
+          "description": "High-waisted brown leather holds the hips close and shines."
+        },
+        {
+          "x": 49,
+          "y": 83,
+          "label": "Knitted Trouser Bell",
+          "description": "The leather stops at the knee and a wide ribbed knit takes over."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Cardigan Joined to Shirt",
+          "description": "A pale knit frame is built around a dark printed shirt."
+        },
+        {
+          "x": 38,
+          "y": 68,
+          "label": "Wine Red Shopping Bag",
+          "description": "The bag carries the round logo pressed into its side."
+        },
+        {
+          "x": 56,
+          "y": 28,
+          "label": "Lime Rolled Neck",
+          "description": "A bright green top with a logo glows through the opening."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Logo Scarf Shirt",
+          "description": "The scarf and the shirt are one piece with the logo in the middle."
+        },
+        {
+          "x": 38,
+          "y": 37,
+          "label": "Cut Open Sleeve",
+          "description": "A seam runs around the arm where the sleeve can come off."
+        },
+        {
+          "x": 42,
+          "y": 60,
+          "label": "Pale Chaps Seams",
+          "description": "Curved seams on grey denim draw the outline of riding gear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Cream Knit Balaclava",
+          "description": "A hood of soft wool covers the chin and leaves the face open."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Striped Tank Sweater",
+          "description": "Broad bands cross a sleeveless knit over grey thermal sleeves."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Loose Pale Jeans",
+          "description": "Light trousers are pushed into thick dark socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Tied White Scarf",
+          "description": "A shiny scarf is knotted over a black mask of knit."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Ripped Knit Patch",
+          "description": "A shiny printed shape breaks through the brown stripes."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Cream Chaps Trousers",
+          "description": "Pale panels end in raw edges at the top of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-18.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Country Printed Shirt",
+          "description": "The name of the show crosses the chest in faded letters."
+        },
+        {
+          "x": 43,
+          "y": 16,
+          "label": "Hood From the Shirt",
+          "description": "The hood is part of a thin black top and frames the face."
+        },
+        {
+          "x": 43,
+          "y": 61,
+          "label": "Denim Over Black",
+          "description": "Blue jeans turn into black leather legs, like chaps in reverse."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-aw19/telfar-aw19-19.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "White Letter Patches",
+          "description": "The name is sewn on like the letters of a school team."
+        },
+        {
+          "x": 28,
+          "y": 45,
+          "label": "Thick Ribbed Sleeves",
+          "description": "Black knitted arms are joined to a dark sweatshirt."
+        },
+        {
+          "x": 42,
+          "y": 67,
+          "label": "Black Leather Trousers",
+          "description": "Straight glossy trousers give a sports top the feel of a biker."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Telfar",
+    "designer": "Telfar Clemens",
+    "era": "2010s",
+    "politics": "Race & Representation | Activism & Crisis",
+    "theories": "Affect Theory | Identity and Subjectivity",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Denim | Knit & Jersey | Leather & Skins",
+    "geography": "New York",
+    "anatomy": "Modular Componentry | Linear Elongation",
+    "format": "Live Performance"
+  },
+  "notes": {
+    "provenance": "Telfar Clemens is a New York designer whose parents came to the United States from elsewhere. He started his label in 2005 and has always made one collection for everyone, without a men's or a women's line.\n\nCountry was shown on Thursday 7 February 2019 at Irving Plaza, a concert hall in Manhattan. There was no front row, only a packed floor. A huge American flag with a hole cut through the middle framed the stage. Before the start, the sound of trains filled the room.\n\nThe idea grew after Clemens saw Slave Play by Jeremy O. Harris. The playwright opened the show with a speech in four parts, dressed in a blue corduroy suit. The DJ Total Freedom and the blues guitarist Robert Randolph played, the singer Oyinda and the rapper Butch Dawson performed, and Xavier Cha directed the movement. Na-Kel Smith took part too, and the punk band Ho99o9 closed the night. Models walked to the edge of the short stage and dropped into the raised hands of the crowd. Clemens fell backward into them himself.\n\nThe clothes take their shapes from the American West. Jeans and grey trousers are joined to panels of vegan leather that look like chaps (looks 11 and 15). Jacket sleeves are fixed with buttons and can be taken off (looks 5 and 6). Fringe hangs from knitted tops (looks 2 and 10). Pictures of Black cowboys were printed on jersey. The show was made for Black Future Month, and money from a special T-shirt went to Black Lives Matter.",
+    "strategy": "Telfar had no money for a normal campaign, so it built an event that people wanted to be inside. The front row is the most expensive custom in fashion, because it tells everyone else that they are guests of a lower rank. Clemens removed it. The people who bought his clothes were in the pictures, holding up the people who wore them.\n\nPartners helped with the cost. The beer brand Budweiser and the burger chain White Castle took part, and the Italian shop Slam Jam planned special releases. Telfar already designed uniforms for White Castle, with more than 12,000 made. These are unusual friends for a fashion house, and they fit a label that says its clothes are for everybody.\n\nThe product that paid for this was a bag. Clemens put the 400,000 dollars from a fashion prize in 2017 into his Shopping Bag, which cost 240 dollars at most. By May 2019 the label had sold more than 5,000 of them through 28 shops and its own site. Yearly sales went from 100,000 dollars to 1.6 million in two years. In this show the bag appears again and again, in the hands of looks 8, 12 and 14, without any announcement.\n\nOur verdict is that the plan was excellent. The night gave the bag a meaning that no advertisement could buy, which is that owning it makes you part of something. The cost was the visibility of the clothes, because guests waited a long time and many could hardly see them.",
+    "critique": "Country is a great event with a good collection inside it, and the event wins.\n\nSeveral people who were there said that the clothes were the least important part. We understand why, but we do not fully agree. Look at the photographs slowly and the design is sharp. Look 11 places leather panels over jeans so that the shape of chaps appears without any costume. Look 6 has a sleeve that is only half attached and flies out like a wing. Look 13 joins brown leather to a wide ribbed knit below the knee, which is a strange and very good trouser.\n\nThe logo is the weak part. The name stands on the chest in at least seven of these looks. In a show about belonging, that much branding can feel like a membership card with a price. The striped knit in look 9 would be better without it.\n\nWhat makes the night important is the fall. A model on a runway is normally someone you may look at and never touch. Here the distance ended in one second, and the model had to trust strangers. That says more about community than a printed slogan could.\n\nThe western theme is also well chosen, because it corrects a mistake. About one in four cowboys was Black, and the popular picture of the West forgot them. Clemens does not lecture about it. He simply dresses his friends as if the land had always been theirs.\n\nThe show has lost none of its force. Many labels have since used a crowd as decoration. Very few have let it carry the weight.",
+    "theory": "Elias Canetti was a writer born in Bulgaria in 1905. He wrote in German and won the Nobel Prize in Literature in 1981. As a young man in Vienna he was pulled into a huge workers' protest in 1927, and he felt himself become part of it. He spent decades trying to understand that day. The result was Crowds and Power (1960).\n\nThe book begins with a simple fear. Canetti says that people hate to be touched by something unknown. We keep a distance, close our doors and say sorry when we brush against a stranger. Only in a thick crowd does the fear turn into its opposite. When bodies are pressed together, nobody asks whose arm is whose. He calls the moment when this happens the discharge. Differences of rank fall away, and for a short time everyone feels equal.\n\nYou may know it from a concert. On the train there you guard your seat. An hour later you are singing with your arm around someone whose name you never learn.\n\nFashion shows normally protect the distance. Guests sit in rows by importance, and the models pass without contact. Clemens built the opposite. The model in look 19 stands above a sea of heads and phones, and the next step was to fall into them. This works as Canetti describes, because the person who falls must give up the fear of being touched. The clothes help. Soft jersey, fringe and denim (looks 2, 9 and 10) can be grabbed and carried, while a stiff gown could not.\n\nThe idea has limits. The writer Tom Nairn complained that Canetti uses the word crowd for almost everything, from clubs to nations. The equality also ends when the lights go on. And Canetti says little about who is in the crowd. Here that mattered, because this was a mostly Black audience at a fashion week that had rarely made room for one. They did not lose their differences. They chose where to be held."
+  },
+  "vibes": [
+    "live music and sound",
+    "performance on the runway",
+    "gyms, halls and streets",
+    "protest",
+    "logos"
+  ],
+  "photo_credit": "Courtesy of Telfar",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/telfar/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Telfar Fall 2019 Ready-to-Wear",
+      "author": "Chioma Nnadi",
+      "publication": "Vogue Runway",
+      "date": "2019-02-08",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/telfar"
+    },
+    {
+      "title": "Telfar Fall 2019 Ready-to-Wear, runway gallery",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/telfar/slideshow/collection"
+    },
+    {
+      "title": "Models Went Crowdsurfing at an Unforgettable Telfar Show",
+      "author": "Jocelyn Silver",
+      "publication": "Paper Magazine",
+      "date": "2019-02-08",
+      "type": "review",
+      "url": "https://www.papermag.com/telfar-fall-2019-nyfw"
+    },
+    {
+      "title": "Telfar Blends Theater and Fashion in 'Country' FW19 Collection",
+      "author": "Rebecca Kim",
+      "publication": "Hypebeast",
+      "date": "2019-02-09",
+      "type": "article",
+      "url": "https://hypebeast.com/2019/2/telfar-country-collection-fall-winter-2019"
+    },
+    {
+      "title": "Telfar Clemens' New Direction for American Fashion",
+      "author": "Hannah Tindle",
+      "publication": "AnOther Magazine",
+      "date": "2019-02-11",
+      "type": "interview",
+      "url": "https://anothermag.com/fashion-beauty/11479/telfar-clemens-on-his-new-vision-for-american-fashion"
+    },
+    {
+      "title": "Telfar could be just what New York Fashion Week needs",
+      "author": "Jackie Mallon",
+      "publication": "FashionUnited",
+      "date": "2019-02-11",
+      "type": "review",
+      "url": "https://fashionunited.com/news/fashion/telfar-could-be-just-what-new-york-fashion-week-needs/2019021126065"
+    },
+    {
+      "title": "Telfar: the wild bunch",
+      "author": "Dominic Cadogan",
+      "publication": "Dazed",
+      "date": "2019-08-28",
+      "type": "interview",
+      "url": "https://www.dazeddigital.com/fashion/article/45726/1/jeremy-o-harris-telfar-clemens-babak-radboy-in-conversation"
+    },
+    {
+      "title": "Telfar brings black punk rock hip-hop to New York Fashion Week",
+      "author": "Soraya Nadia McDonald",
+      "publication": "Andscape",
+      "date": "2019-02-08",
+      "type": "review",
+      "url": "https://andscape.com/whhw/telfar-brings-black-punk-rock-hip-hop-to-new-york-fashion-week/"
+    },
+    {
+      "title": "Telfar Fall/Winter 2019",
+      "author": "Matthew Bedard",
+      "publication": "Flaunt",
+      "type": "review",
+      "url": "https://www.flaunt.com/blog/telfar-fallwinter-2019"
+    },
+    {
+      "title": "Telfar's 'it' Shopping Bag Has Helped the Brand Boost Sales by More than $1 Million in 2 Years",
+      "publication": "The Fashion Law",
+      "date": "2019-05-15",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/telfars-it-shopping-bag-has-helped-the-brand-boost-sales-by-more-than-1-million-in-2-years/"
+    },
+    {
+      "title": "Cowpoke History: Black Cowboys and Cowgirls",
+      "publication": "National Park Service",
+      "type": "article",
+      "url": "https://www.nps.gov/articles/000/cowpoke-history.htm"
+    },
+    {
+      "title": "Crowds and Power: Nobel Laureate Elias Canetti on the Four Attributes of Crowds",
+      "author": "Maria Popova",
+      "publication": "The Marginalian",
+      "date": "2015-03-06",
+      "type": "article",
+      "url": "https://www.themarginalian.org/2015/03/06/crowds-and-power-elias-canetti/"
+    },
+    {
+      "title": "Crowds and Critics",
+      "author": "Tom Nairn",
+      "publication": "New Left Review",
+      "date": "1962",
+      "type": "review",
+      "url": "https://newleftreview.org/issues/i17/articles/tom-nairn-crowds-and-critics"
+    },
+    {
+      "title": "Essay on Elias Canetti, page 614",
+      "publication": "Partisan Review",
+      "date": "2000",
+      "type": "article",
+      "url": "https://www.bu.edu/partisanreview/books/PR2000V67N4/HTML/files/assets/basic-html/page104.html"
+    }
+  ]
+}

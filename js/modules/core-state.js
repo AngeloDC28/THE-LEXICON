@@ -118,12 +118,12 @@ export const taxonomyData = {
   designer: [
     'Aaron Esh','Alber Elbaz','Alessandra Rich','Alessandro Michele',
     'Alexander McQueen','Ann Demeulemeester','Arnaud Vaillant','Becca McCharen-Tran',
-    'Bora Aksu','Calvin Klein','Charlie Constantinou','Christian Lacroix',
+    'Bora Aksu','Calvin Klein','Charlie Constantinou','Chitose Abe','Christian Lacroix',
     'Christopher Kane','Craig Green','Dan Caten','Daniel Fletcher','Daniel Lee',
     'Daniel Roseberry','Dean Caten','Demna Gvasalia','Dimitra Petsa','Domenico Dolce',
     'Dries Van Noten','Edeline Lee','Elie Saab','Emilia Wickstead',
     'Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Foday Dumbuya',
-    'Francesca Lake','Gareth Pugh','Gianni Versace','Giorgio Armani','Gosha Rubchinskiy',
+    'Francesca Lake','Gareth Pugh','Gianni Versace','Giorgio Armani','Glenn Martens','Gosha Rubchinskiy',
     'Haider Ackermann','Hannah Rose Dalton','Harris Reed','Hedi Slimane',
     'Helmut Lang','Hussein Chalayan','Iris van Herpen','Issey Miyake',
     'Jack McCollough','Jake Burt','Jean Paul Gaultier','Jeremy Scott',
@@ -138,8 +138,8 @@ export const taxonomyData = {
     'Rick Owens','Robyn Lynch','Rolf Snoeren','Romeo Gigli',
     'Seán McGirr','Sébastien Meyer','Shayne Oliver','Simon Porte Jacquemus',
     'Simone Rocha','Stefan Cooke','Stefano Gabbana','Steven Raj Bhaskaran',
-    'Taylor Thompson','Thierry Mugler','Thom Browne','Tolu Coker',
-    'Tom Ford','Valentino Garavani','Viktor Horsting','Vivienne Westwood',
+    'Taylor Thompson','Telfar Clemens','Thierry Mugler','Thom Browne','Tolu Coker',
+    'Tom Ford','Valentino Garavani','Viktor Horsting','Virgil Abloh','Vivienne Westwood',
     'Walter Van Beirendonck','Willy Chavarria','Yaku Stapleton','Yohji Yamamoto'
   ],
   moment: [

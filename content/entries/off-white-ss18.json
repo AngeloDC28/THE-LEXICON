@@ -1,0 +1,596 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "off-white-ss18",
+  "title": "Off-White SS 2018",
+  "subtitle": "Natural Woman",
+  "year": 2018,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Four weeks after the twentieth anniversary of Princess Diana's death, Virgil Abloh rebuilt her wardrobe for a streetwear audience. Tulle ball gowns, a copied blouse print and heels wrapped in plastic led to Naomi Campbell in cycling shorts.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Crossed Striped Jacket",
+          "description": "A short jacket wraps across the chest and shows the white shirt collar underneath."
+        },
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Black Belt Bag",
+          "description": "A leather pouch hangs from the belt where a formal handbag might be."
+        },
+        {
+          "x": 51,
+          "y": 59,
+          "label": "Matching City Shorts",
+          "description": "Knee-length shorts turn the skirt suit into something you can run in."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Tall Folded Collar",
+          "description": "The collar stands up around the neck like the top of a raincoat."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Zigzag Seam Lines",
+          "description": "Dark stitching travels down the pale leather and shows how the coat was built."
+        },
+        {
+          "x": 33,
+          "y": 61,
+          "label": "Small Black Case",
+          "description": "A hard little bag with a white strap swings from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 74,
+          "y": 23,
+          "label": "Tulle Shoulder Wing",
+          "description": "Layers of pale net burst from one shoulder like a huge fan."
+        },
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Boned Pink Bodice",
+          "description": "Fine seams hold the top close to the body under all that air."
+        },
+        {
+          "x": 60,
+          "y": 55,
+          "label": "Tiered Net Skirt",
+          "description": "The tulle falls in uneven steps and fills with light at the edges."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 28,
+          "label": "White Shirt Underneath",
+          "description": "An ordinary shirt under a ball gown brings the dress back to daytime."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Black Strapless Bodice",
+          "description": "A tight black top sits over the shirt like a corset."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Spinning Black Skirt",
+          "description": "The thin cloth opens into a circle almost as wide as the runway picture."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Double Breasted Leather",
+          "description": "Six buttons and wide lapels give smooth black leather the shape of a blazer."
+        },
+        {
+          "x": 32,
+          "y": 54,
+          "label": "One Orange Glove",
+          "description": "The gloves do not match, a nod to a ball Diana attended in the 1980s."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Crinkled Black Shorts",
+          "description": "Soft creased cloth makes the strict jacket look less serious."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Gathered Black Net",
+          "description": "Tulle is pulled tight around the body in dozens of tiny folds."
+        },
+        {
+          "x": 46,
+          "y": 59,
+          "label": "Hidden Printed Letters",
+          "description": "Small white letters show through the net near the hip."
+        },
+        {
+          "x": 50,
+          "y": 91,
+          "label": "Plastic Wrapped Heels",
+          "description": "Clear plastic is tied around the shoe like a present that is still packed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Splotched Print Bow",
+          "description": "A giant bow carries the black marks of a blouse Diana wore to a polo match."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Black Leather Coat",
+          "description": "Pale stitching follows the waist and hip of a fitted leather coat."
+        },
+        {
+          "x": 49,
+          "y": 91,
+          "label": "Beaded Ankle Straps",
+          "description": "Dark beads climb the strap of a sharp evening shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Rippled Shiny Coat",
+          "description": "The black surface moves like oil on water as the coat swings."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Splotched Pleated Skirt",
+          "description": "The famous blouse print returns lower down, hidden until the coat opens."
+        },
+        {
+          "x": 33,
+          "y": 35,
+          "label": "Wedge Shaped Clutch",
+          "description": "A black leather bag is held against the arm like a folder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Fringed Flower Scarf",
+          "description": "A printed scarf with long black fringe is knotted at the neck."
+        },
+        {
+          "x": 51,
+          "y": 44,
+          "label": "Roses Over Stripes",
+          "description": "Large pink roses are printed across a striped business shirt."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Long Black Gloves",
+          "description": "Leather gloves reach past the elbow and make a shirt feel formal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Flower Print Blazer",
+          "description": "Strong shoulders and wide lapels carry a print of big roses."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Orange Industrial Belt",
+          "description": "The label's bright strap ties the jacket and hangs down like a tail."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Matching Printed Trousers",
+          "description": "The flowers continue to the floor and hide where the suit ends."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Plain Pink Jacket",
+          "description": "A collarless jacket with a neat waist follows the formal suits of the 1980s."
+        },
+        {
+          "x": 31,
+          "y": 62,
+          "label": "Heels Carried by Hand",
+          "description": "The model holds a pair of clear wrapped shoes and walks in trainers."
+        },
+        {
+          "x": 46,
+          "y": 88,
+          "label": "White Socks and Trainers",
+          "description": "Gym socks and white sneakers finish a suit made for official visits."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Painted Metallic Jacquard",
+          "description": "Pink, orange and silver threads make the suit shine like a painting."
+        },
+        {
+          "x": 51,
+          "y": 59,
+          "label": "Short Suit Shorts",
+          "description": "The same rich cloth ends well above the knee."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Matching Cowboy Boots",
+          "description": "The boots are covered in the fabric of the suit, down to the point."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Grey Checked Jacket",
+          "description": "A classic suit cloth is crossed over and fastened at the side."
+        },
+        {
+          "x": 62,
+          "y": 53,
+          "label": "Falling Side Drape",
+          "description": "One edge of the jacket drops into loose folds beside the skirt."
+        },
+        {
+          "x": 45,
+          "y": 94,
+          "label": "Oversized Bow Shoes",
+          "description": "Stiff fabric bows are bigger than the feet that wear them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Hot Pink Spotted Blouse",
+          "description": "White dots on bright pink recall a dress Diana wore in public."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Pleated Spotted Skirt",
+          "description": "Narrow pleats keep the loud print moving as she walks."
+        },
+        {
+          "x": 51,
+          "y": 87,
+          "label": "Plastic Covered Boots",
+          "description": "Crumpled clear plastic covers a silver boot like wrapping paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Long Grey Coat",
+          "description": "A narrow double-breasted coat falls almost to the ankle in one line."
+        },
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Pink Dots Inside",
+          "description": "A flash of the spotted blouse shows at the neck."
+        },
+        {
+          "x": 30,
+          "y": 64,
+          "label": "Trailing Spotted Ribbon",
+          "description": "A strip of the pink cloth hangs from the hand and swings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Blue Net Overlay",
+          "description": "Sheer blue tulle is gathered over a shirt coat and blurs its lines."
+        },
+        {
+          "x": 29,
+          "y": 46,
+          "label": "Deep Turned Cuffs",
+          "description": "Wide folded cuffs add weight to the ends of the thin sleeves."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Rows of Folds",
+          "description": "The net is pulled into horizontal waves from the waist to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Pale Blue Suit",
+          "description": "The pink suit comes back in light blue, as simple as a uniform."
+        },
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Glasses on a Cord",
+          "description": "Dark glasses hang at the neck like a tool that is always ready."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Silver Heels in Hand",
+          "description": "The evening shoes are carried and the trainers do the work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Fitted Denim Jacket",
+          "description": "A jeans jacket is cut short and close like a formal bodice."
+        },
+        {
+          "x": 33,
+          "y": 34,
+          "label": "Embroidered Sleeve Lettering",
+          "description": "White letters by the artist Devon Turnbull spell the name of the show."
+        },
+        {
+          "x": 49,
+          "y": 88,
+          "label": "White Western Boots",
+          "description": "Pointed white boots swallow the ends of the jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Twisted Shirt Front",
+          "description": "White cotton is gathered across the chest like a bandage or a sash."
+        },
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Hanging Sunglasses",
+          "description": "A pair of glasses becomes the necklace of the outfit."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "White Straight Trousers",
+          "description": "Clean narrow trousers keep all attention on the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/off-white-ss18/off-white-ss18-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "White Tailored Jacket",
+          "description": "Naomi Campbell closes the show in a jacket with a tight, formal waist."
+        },
+        {
+          "x": 61,
+          "y": 56,
+          "label": "Falling White Drape",
+          "description": "A long fold drops from one side like part of an evening gown."
+        },
+        {
+          "x": 47,
+          "y": 59,
+          "label": "White Cycling Shorts",
+          "description": "Stretch shorts with a small logo bring Diana's gym clothes to the finale."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Off-White",
+    "designer": "Virgil Abloh",
+    "era": "2010s",
+    "politics": "Class & Taste | Feminism & The Gaze",
+    "theories": "Postmodern Pastiche | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Leather & Skins | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Historical Pastiche",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Virgil Abloh showed this collection in Paris on the evening of Thursday 28 September 2017. Princess Diana had died in the same city twenty years and four weeks earlier. He called the show Natural Woman.\n\nThe subject was public long before the show. In July Abloh posted a board of Diana photographs online and promised one woman and forty looks. The invitation was a sheet of clear plastic with a picture of her sitting on the diving board of a yacht in her last summer.\n\nAbloh and his team in Milan spent months with photographs of her, both at official events and in her free time. A white blouse with black splotches, which she wore to a polo match in 1983, gave the print in looks 7 and 8. The pink skirt suit with white socks and trainers joins her formal tailoring to her gym clothes (look 11). One orange and one black glove remember a ball where her gloves did not match (looks 5 and 6).\n\nThe shoes were made with Jimmy Choo, a house Diana wore. Its creative director Sandra Choi and Abloh designed nine styles in satin, tulle and clear plastic. It was the first time the shoe house had worked with a ready-to-wear designer.\n\nThe lettering on the sleeve of the denim jacket is by the artist Devon Turnbull (look 18). The models walked on a red carpet in front of dark red curtains. Naomi Campbell closed the show in a white jacket and cycling shorts (look 20).",
+    "strategy": "Off-White was known for hoodies, belts and quotation marks. This show had a clear commercial job, which was to move a young customer up to tailoring, leather and evening wear.\n\nDiana made that move easier to follow. Everybody knows her, so the story needed no explanation, and the anniversary meant that newspapers were already writing about her. Abloh announced the subject two months early on his own account, and gave the public time to argue about it before a single dress was seen.\n\nThe Jimmy Choo shoes turned the attention into orders. They could be ordered in advance for one week from the night of the show, and the shoes were due in February. Off-White gained the workshops of an established shoemaker. Jimmy Choo gained a younger public.\n\nThe house never published results for this collection. What we know is the wider picture. In August 2019 the online retailer Farfetch bought New Guards Group, the Milan company behind Off-White, for 675 million dollars. The group had sales of 345 million dollars in the year to April 2019, across all its labels, and Off-White was one of the ten biggest names on Farfetch. About 95 per cent of the group's sales went through other shops.\n\nOur verdict is that the plan worked for the label's standing. It proved that Off-White could sell more than a logo. The cost was a debt to a famous dead woman, who could not agree to it.",
+    "critique": "This is the show where Abloh proved that he could make clothes, and it is still not as brave as its subject.\n\nThe usual praise is for the idea of Diana as a muse. We think the idea is the weaker half. A copied blouse print, a pink suit and a pair of odd gloves ask us to recognise a photograph, and recognition is a small pleasure. Once you have named the picture, look 7 has little more to tell you.\n\nThe better half is in the making. The grey jacket in look 13 drops into a loose fold on one side, and the same cut comes back in white for the finale. There it becomes something new, because the formal jacket ends and the cycling shorts begin with no apology between them. Look 20 is the only outfit that explains why Diana mattered. She was a woman who dressed for the palace and then for the gym, and people watched both.\n\nThe pale tulle gown in look 3 is pretty but empty. It could belong to many houses. The black dress over a white shirt in look 4 is stronger, since the shirt keeps the ball gown on the ground.\n\nThere is also a question of manners. Clutches made to look like magazine covers joke about the press that followed her everywhere, in a city where that chase ended badly. The show never decides whether it is mourning or selling. Its legacy is real all the same. It opened the door between streetwear and evening dress, and many labels have used that door since.",
+    "theory": "Nicolas Bourriaud is a French writer and curator. In his book Postproduction (2002) he described a change that he saw in the art of the 1990s. The title is a word from recording studios. It means the work done after a recording exists, such as cutting, mixing and adding effects.\n\nHis idea is that many artists no longer begin with an empty page. They begin with things that other people have already made, then choose, combine and use them again. The skill lies in the selection and in the new use. Bourriaud compared such an artist to a DJ, who can make a new evening out of old records.\n\nYou do the same when you build a playlist for a friend. You wrote none of the songs, but the order says something that no single song says. Clothes work like this too, because almost every garment is a new version of an older one.\n\nThe idea suits this show because Abloh was a DJ as well as a designer, and because he treated Diana's wardrobe as his record box. Look 11 plays two tracks at once. The pink suit comes from her official life, and the socks and trainers come from the gym. Look 20 does the same with a tailored jacket and cycling shorts. In looks 7 and 8 he took the splotched print almost unchanged, because he wanted the source to be heard.\n\nThe idea has limits. The writer Owen Hatherley objects that a good sample works even if you have never heard the original, while much art of this kind only works if you know the reference. That is a fair test here. Look 20 passes it, because the contrast is clear without Diana. Look 7 does not. The art historian Hal Foster adds a second doubt. Using what exists can become a goal in itself, with no reason given. Bourriaud also wrote about art, not about shops, where a borrowed image is sold for money."
+  },
+  "vibes": [
+    "pop culture",
+    "grand evening gowns",
+    "sharp tailoring",
+    "statement shoes",
+    "collaborations"
+  ],
+  "photo_credit": "Luca Tombolini / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/off-white/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Off-White Spring 2018 Ready-to-Wear",
+      "author": "Amy Verner",
+      "publication": "Vogue Runway",
+      "date": "2017-09-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/off-white"
+    },
+    {
+      "title": "Off-White Spring 2018 Ready-to-Wear, runway gallery",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/off-white/slideshow/collection"
+    },
+    {
+      "title": "How Virgil Abloh's Off-White Paid Tribute to Princess Diana",
+      "author": "Kyle Munzenrieder",
+      "publication": "W Magazine",
+      "date": "2017-09-28",
+      "type": "review",
+      "url": "https://wmagazine.com/story/how-virgil-abloh-off-white-paid-tribute-princess-diana-paris"
+    },
+    {
+      "title": "Off-White S/S 2018",
+      "author": "Laura Hawkins",
+      "publication": "Wallpaper*",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/womenswear-ss-2018/paris/off-white-ss-2018"
+    },
+    {
+      "title": "Princess Diana's Singular Style Revisited with Off-White c/o Jimmy Choo",
+      "author": "Pearl Fontaine",
+      "publication": "Whitewall",
+      "date": "2018-02-20",
+      "type": "article",
+      "url": "https://whitewall.art/fashion/princess-dianas-singular-style-revisited-off-white-c-o-jimmy-choo/"
+    },
+    {
+      "title": "Princess Diana is the muse for Off-White Spring 2018",
+      "author": "Anna Cafolla",
+      "publication": "Dazed",
+      "date": "2017-07-27",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/36892/1/princess-diana-is-the-muse-for-off-white-spring-2018"
+    },
+    {
+      "title": "Off-White's S/S18 Fashion Show in Paris was a Fairytale Inspired by Royalty",
+      "author": "Robyn Merrett",
+      "publication": "Flaunt",
+      "type": "review",
+      "url": "https://www.flaunt.com/blog/fashion-off-white-ss18-fashion-princess-diana"
+    },
+    {
+      "title": "Jimmy Choo & Virgil Abloh Made The Perfect Cinderella Shoe",
+      "author": "Channing Hargrove",
+      "publication": "Refinery29",
+      "date": "2017-09-28",
+      "type": "article",
+      "url": "https://www.refinery29.com/2017/09/174309/virgil-abloh-jimmy-choo-off-white-collaboration"
+    },
+    {
+      "title": "Farfetch buys luxury platform New Guards Group for $675M",
+      "author": "Daphne Howland",
+      "publication": "Retail Dive",
+      "date": "2019-08-09",
+      "type": "article",
+      "url": "https://www.retaildive.com/news/farfetch-buys-luxury-platform-new-guards-group-for-675m/560613"
+    },
+    {
+      "title": "Farfetch buys Off-White owner New Guards",
+      "author": "Lauretta Roberts",
+      "publication": "TheIndustry.fashion",
+      "date": "2019-08-09",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/farfetch-buys-off-white-owner-new-guards/"
+    },
+    {
+      "title": "Arty Party",
+      "author": "Hal Foster",
+      "publication": "London Review of Books",
+      "date": "2003-12-04",
+      "type": "article",
+      "url": "https://www.lrb.co.uk/the-paper/v25/n23/hal-foster/arty-party"
+    },
+    {
+      "title": "Post-Postmodernism?",
+      "author": "Owen Hatherley",
+      "publication": "New Left Review",
+      "date": "2009-10",
+      "type": "article",
+      "url": "https://newleftreview.org/issues/ii59/articles/owen-hatherley-post-postmodernism"
+    }
+  ]
+}

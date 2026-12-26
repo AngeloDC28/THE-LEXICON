@@ -172,3 +172,7 @@ outcome is reasoned from what can be seen, and move on.
   start (lake-ss27, dsquared2-aw15, fendi-aw16, fendi-aw19). Dsquared2 has
   a sourced turnover, Fendi only broad results from its parent group, and
   Francesca Lake publishes nothing. 127 shows on the new format.
+- 2026-12-26: round 21, four new shows written in this format from the
+  start (off-white-ss18, y-project-ss18, sacai-ss19, telfar-aw19). Telfar,
+  Y/Project and the parent group of Off-White have sourced sales. Sacai
+  publishes none. 131 shows on the new format.
