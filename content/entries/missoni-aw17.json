@@ -1,0 +1,426 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "missoni-aw17",
+  "title": "Missoni AW 2017",
+  "subtitle": "Pink hats on every head",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Angela Missoni put a pink knitted hat with cat ears on every seat and asked the audience to join her on the runway. The collection mixed zigzag knits, bright checked suits and sweaters with signs of the women's movement.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Checked Jacket",
+          "description": "Blue, red and black checks fade into each other across the front."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Knitted Layer Below",
+          "description": "A grey ribbed knit with an orange edge shows under the jacket."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Matching Checked Trousers",
+          "description": "The same check returns larger on slim trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Fringed Collar",
+          "description": "Loose coloured yarn stands around the neck like a ruff."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Zigzag Blocks",
+          "description": "Small steps in many colours climb over the black knit."
+        },
+        {
+          "x": 54,
+          "y": 83,
+          "label": "Rust Suede Boots",
+          "description": "High boots in one plain colour calm the pattern above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Patchwork Fur Collar",
+          "description": "Blue, orange and brown fur meets in a long point."
+        },
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Woven Check Coat",
+          "description": "Thick yarns form a loose check in orange and grey."
+        },
+        {
+          "x": 47,
+          "y": 77,
+          "label": "Orange Knit Trousers",
+          "description": "Ribbed trousers repeat the brightest line of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Broad Fur Lapels",
+          "description": "Wide lapels in orange and blue open over a white collar."
+        },
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Feather Shaped Pieces",
+          "description": "Pointed pieces of coloured fur fit together like a puzzle."
+        },
+        {
+          "x": 50,
+          "y": 84,
+          "label": "Glittering Boots",
+          "description": "Dark boots with small shining points end the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Small Check Jacket",
+          "description": "A slim jacket in blue and black closes high."
+        },
+        {
+          "x": 51,
+          "y": 44,
+          "label": "Striped Knit Edge",
+          "description": "Bands of knitting appear between the jacket and the trousers."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Trousers in a Straight Check",
+          "description": "The same colours run in a square grid here."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Tiger Striped Sweater",
+          "description": "Thick orange, green and black yarn makes broken stripes."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Melting Skirt Colours",
+          "description": "A narrow knitted skirt repeats the sweater in softer tones."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "White Leather Boots",
+          "description": "Plain white boots stand out against the dense knitting."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 27,
+          "label": "Heavy Bead Necklace",
+          "description": "Large white and green beads hang on the chest."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Shimmering Zigzag",
+          "description": "Metallic thread gives the brown and blue pattern a glow."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Wide Plain Band",
+          "description": "The pattern stops and lets one blue field rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Grey Wool Lapels",
+          "description": "Big felted lapels frame a yellow top and beads."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Brick Pattern",
+          "description": "Small bars of colour are set like bricks in a wall."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Raw Wrapped Edge",
+          "description": "The coat closes across the front with a rough border."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Silver Jacket",
+          "description": "A jacket with two rows of buttons shines like brushed metal."
+        },
+        {
+          "x": 77,
+          "y": 52,
+          "label": "Long Knitted Scarf",
+          "description": "A blue scarf hangs loose almost to the ankle."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Sparkling Green Trousers",
+          "description": "Small glittering threads run through the wide green leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Jagged Red Stripes",
+          "description": "Pointed waves in red, white and grey cover the sweater."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Wave Down the Leg",
+          "description": "Large curves in blue and brown follow the trousers."
+        },
+        {
+          "x": 66,
+          "y": 45,
+          "label": "White Fringed Scarf",
+          "description": "Loose white yarn falls beside the body like a mane."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Thick Cream Knit",
+          "description": "The dress is heavy, soft and a little uneven."
+        },
+        {
+          "x": 31,
+          "y": 45,
+          "label": "Striped Cuffs",
+          "description": "Wide cuffs in red and blue look like borrowed sleeves."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Bright Red Tights",
+          "description": "One strong colour carries the whole last group."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 29,
+          "label": "Wooden Beads",
+          "description": "A long chain of brown and white beads swings over the knit."
+        },
+        {
+          "x": 51,
+          "y": 17,
+          "label": "High Collar Sweater",
+          "description": "A plain cream sweater gives the beads a quiet ground."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Pink Marled Skirt",
+          "description": "Red, pink and blue yarns are twisted into one skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Pink Triangle",
+          "description": "A pink triangle is knitted into the middle of the chest."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Uneven Stripes",
+          "description": "Thick yarns change colour without a clear plan."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Rough Hem",
+          "description": "The short edge stays loose like a home project."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Sign for Women",
+          "description": "The symbol for women stands in pink on a coloured square."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Extra Long Sleeve",
+          "description": "The sleeve falls over the hand and looks borrowed."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Fuzzy Cream Knit",
+          "description": "Thick wool gives the short dress a soft outline."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/missoni-aw17/missoni-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Two Red Hearts",
+          "description": "Two small red hearts sit on a band of mixed yarn."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Plain Knitted Body",
+          "description": "Nothing else interrupts the thick and soft cream wool."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Red Tights",
+          "description": "The colour of the hearts continues down the legs."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Missoni",
+    "designer": "Angela Missoni",
+    "era": "2010s",
+    "politics": "Activism & Crisis | Feminism & The Gaze",
+    "theories": "Feminist Theory & the Gaze | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Wool & Tweed | Fur & Shearling",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering | Geometric Abstraction",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Ottavio and Rosita Missoni founded their knitwear company in Gallarate, north of Milan, in 1953. Their daughter Angela was its creative director when this collection was shown in Milan on 25 February 2017.\n\nIt was five weeks after the Women's Marches in the United States. Many marchers had worn pink hats with two points like cat ears, and volunteers had knitted them at home. The company made hundreds of its own version in its zigzag knit and laid one on every seat. The backdrop showed Monte Rosa, a mountain that Angela Missoni can see from her office and her home. She wanted it to stand for the strength of women.\n\nThe clothes were built in layers. A checked trouser suit was worn over a knitted top and a short knitted skirt (look 1). Zigzags, blocks and stripes met in one outfit (looks 2 and 10). Tailoring was the news of the season. There was a suit in small blue and black checks (look 5) and a silver jacket with sparkling green trousers (look 9). Coats in coloured fur and long fringed scarves added volume (looks 4 and 10).\n\nThe last sweaters looked rough and homemade. They carried a pink triangle, a sign for women and two red hearts (looks 13 to 15). In the finale all the models put on the hats. Angela Missoni stood with her family, spoke about human rights and asked the guests to wear their hats and come onto the runway.",
+    "strategy": "Missoni used the last five minutes of its show to say what kind of company it wanted to be, and it chose a product that it knows how to make.\n\nThat is the clever part. A knitwear company did not have to borrow the symbol of the marches, because the symbol was already knitwear. The hat cost little to produce. It turned hundreds of guests into carriers of the brand, and every photograph of the finale showed the zigzag. A speech alone would have been forgotten. A room full of pink ears was easy to share.\n\nThe rest of the show had a more ordinary aim. Many people know Missoni for one kind of striped dress. The suits, coats and separate knits offered something for the office and for winter. This widened the range without leaving the pattern that people recognise.\n\nThe company needed that growth. In June 2018, sixteen months later, the Italian investment fund FSI took 41.2 percent, and most of the money went into the business as new capital. The family kept 58.8 percent. The stated plan was to grow abroad, to make more kinds of products and to improve the shops. We found no sales figures that show what this one collection earned, and nobody can say that the hats brought the investor.\n\nOur verdict is that the finale worked very well as an image and cost almost nothing in money. It had another cost. Whoever speaks for a movement will be asked later what they did for it, and a hat on a seat is only a first answer.",
+    "critique": "This is one of the few political finales in fashion that grew out of the clothes, and that is why it still holds up.\n\nLook at the last three sweaters. The knitting is thick and uneven, and the pink triangle in look 13 seems to have been worked in by hand at a kitchen table. The big sign for women in look 14 has rough and uneven edges. This roughness is the message, because it admires the people who made hats at home and does not try to improve on them. A printed slogan would have been easier and much weaker.\n\nThe usual praise is about the speech. We think that the best political idea is in the mixture. Look 10 puts jagged red stripes above a wave of blue and brown, and nothing asks permission to stand beside its neighbour. Look 1 does the same with a neat checked suit. Different things keep their own character and still make one outfit.\n\nNot everything is strong. The fur in look 4 is beautiful as a pattern, but it is a luxury coat in a show about ordinary solidarity, and it looks a bit lost there. Some of the middle looks have so many scarves, beads and gloves that the body disappears. With ten fewer accessories the knits would speak more clearly.\n\nThere is also a comfortable side to this protest. The guests were invited, and they were asked to agree with something that most of them already believed. It took warmth more than courage. Even so, the show gave the hat a place in fashion history without stealing it, because Missoni answered knitting with knitting.",
+    "theory": "Nancy Fraser is an American philosopher who writes about justice. In her essay Feminism, Capitalism and the Cunning of History (2009) she asks an unpleasant question. Why did ideas of the women's movement become popular in the same years in which work became less secure for many women?\n\nShe separates two kinds of justice. Recognition means that a group is seen and respected. Redistribution means that money, work and time are shared more fairly. The movement of the 1970s wanted both together. Later, Fraser says, the two came apart. Respect was easy to celebrate, and the question of money was left behind. She calls this a dangerous liaison between feminism and a new form of capitalism. Imagine an office that hangs a proud poster in March and pays the cleaners as badly as before. The poster is not a lie. It is half of the answer.\n\nClothes are very good at recognition, because a sign on the chest can be read from across the street. The triangle in look 13 and the symbol in look 14 do exactly that. They say that somebody is here and wants to be counted. The hats did it for a whole room. But this show also contains a small hint of the other half. The rough knitting points to labour, because somebody has to make every loop, and that work has often been done by women at home for no pay. By copying the look of volunteer knitting, the sweaters bring this unpaid work into a room where work is expensive.\n\nFraser helps us to see the limit too. The sweaters show labour, but they do not share its profit. We do not know who knitted them, or what those people earned. She writes about societies and not about single companies, so it would be unfair to ask one runway to repair the economy. Her question remains useful. After recognition, what happens next?"
+  },
+  "vibes": [
+    "protest",
+    "famous finale",
+    "clashing mixes",
+    "bold colour",
+    "handcraft"
+  ],
+  "photo_credit": "Marcus Tondo / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/missoni/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Missoni Fall 2017 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2017-02-25",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/missoni"
+    },
+    {
+      "title": "Missoni Fall 2017 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2017-02-25",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/missoni/slideshow/collection"
+    },
+    {
+      "title": "Missoni floods fashion world with pink pussy hats",
+      "publication": "CTV News",
+      "date": "2017-02-25",
+      "type": "article",
+      "url": "https://www.ctvnews.ca/lifestyle/article/missoni-floods-fashion-world-with-pink-pussy-hats/"
+    },
+    {
+      "title": "FSI invests in Missoni",
+      "publication": "FSI",
+      "date": "2018-06-15",
+      "type": "press-release",
+      "url": "https://www.fondofsi.it/en/press-releases/fsi-invests-missoni/"
+    },
+    {
+      "title": "Feminism, Capitalism and the Cunning of History (abstract)",
+      "author": "Nancy Fraser",
+      "publication": "Gender a výzkum",
+      "date": "2009",
+      "type": "article",
+      "url": "https://www.genderonline.cz/en/artkey/gav-200902-0001_feminism-capitalism-and-the-cunning-of-history.php"
+    }
+  ]
+}

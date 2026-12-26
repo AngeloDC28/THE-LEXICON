@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 148 on the site · 0 in progress · 120
-candidates · 268 in all. 72 candidates have a Vogue Runway gallery (8 of
+**Status (26 December 2026):** 156 on the site · 0 in progress · 120
+candidates · 276 in all. 72 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
-the reserve and need photos from somewhere else. Reaching
-150 takes 2 of the 72, or swaps for any that drop out.
+the reserve and need photos from somewhere else. The first
+goal of 150 shows was passed in round 24.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -56,10 +56,11 @@ Strategy and Critique rewrites. Every other rule on this page stands.
    have one. The Row is the only one of these brands still without a show.
 3. Listed brands with no candidate yet. Research each one's best show and
    add it to the plan (done in round 23: Acne Studios, Alexander Wang,
-   Altuzarra, Anna Sui, Balmain). Still to do: Brunello Cucinelli, Carolina
-   Herrera, Courrèges, Ermenegildo Zegna, Etro, Ganni, Khaite, Kiko
-   Kostadinov, Loro Piana, Max Mara, Michael Kors, Missoni, Oscar de la Renta,
-   Roberto Cavalli, Salvatore Ferragamo, Stella McCartney, Tod's, Trussardi.
+   Altuzarra, Anna Sui, Balmain. Done in round 24: Carolina Herrera,
+   Courrèges, Ermenegildo Zegna, Max Mara, Missoni, Salvatore Ferragamo,
+   Stella McCartney, Trussardi). Still to do: Brunello Cucinelli, Etro, Ganni,
+   Khaite, Kiko Kostadinov, Loro Piana, Michael Kors, Oscar de la Renta,
+   Roberto Cavalli, Tod's.
 4. Remaining menswear and unisex candidates, oldest first.
 5. Everything else, oldest first.
 
@@ -67,7 +68,22 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (148)
+**Proposed change, waiting for the owner's yes (26 December 2026).** Fill the
+gaps in fashion history before adding more shows from new seasons. First:
+Dior SS47 (R1), Courrèges 1964 (R4), Yves Saint Laurent AW65 "Mondrian" (not
+in the tables yet), Paco Rabanne 1966 (R5), Yves Saint Laurent SS71 (R10),
+Versailles 1973 (R11), Comme des Garçons AW82 (R14), Margiela SS90 (R31),
+Alexander McQueen AW95 "Highland Rape" (R27) and Virgil Abloh's first Louis
+Vuitton show, SS19 (#51). Then Jonathan Anderson's Dior (#90), Matthieu
+Blazy's Chanel (#89), Guo Pei (#60), Kenneth Ize (#66) and Thebe Magugu (#65).
+Every rule about credited photos and sources stays the same, and a show
+without them stays out.
+
+Proposed rule for what gets in: a show earns an entry if it changed what
+fashion did or argued afterwards, or marks a turning point for its designer,
+and its photos can be credited and its claims sourced.
+
+## On the site (156)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -151,10 +167,13 @@ small-photo shows.
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
 | 2017 | AW | Molly Goddard | | goddard-aw17 |
 | 2017 | AW | Erdem | | erdem-aw17 |
+| 2017 | AW | Missoni | Pink hats with cat ears on every seat | missoni-aw17 |
+| 2017 | AW | Max Mara | Halima Aden in the camel coat | max-mara-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2018 | AW | Ralph Lauren | The 50th anniversary in Central Park, shown in September 2018 | ralph-lauren-aw18 |
 | 2018 | AW | Noir Kei Ninomiya | The first full runway show, with flower heads by Makoto Azuma | ninomiya-aw18 |
+| 2018 | AW | Carolina Herrera | The founder's last collection, at the Museum of Modern Art | herrera-aw18 |
 | 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
@@ -170,15 +189,20 @@ small-photo shows.
 | 2020 | SS | Stefan Cooke | Drama Major, menswear, the first show on their own | cooke-ss20 |
 | 2020 | SS | Bode | The first runway show, menswear, after a family of circus wagon builders | bode-ss20 |
 | 2020 | SS | Paco Rabanne | Hearts, suns and the first menswear on the runway, by Julien Dossena | rabanne-ss20 |
+| 2020 | SS | Ermenegildo Zegna | Menswear from leftover wool, in the former Falck steel works | zegna-ss20 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | SS | Balmain | Ten years of Olivier Rousteing, a festival and an archive show | balmain-ss22 |
+| 2022 | SS | Stella McCartney | The first mushroom leather bag on a runway | mccartney-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
+| 2022 | AW | Trussardi | The first show by Serhat Işık and Benjamin A. Huseby | trussardi-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
+| 2023 | SS | Courrèges | Falling sand and the morning after, by Nicolas Di Felice | courreges-ss23 |
+| 2023 | SS | Salvatore Ferragamo | Maximilian Davis's first collection | ferragamo-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
@@ -381,6 +405,12 @@ Round 23 (26 December 2026) added Noir Kei Ninomiya AW18, Paco Rabanne SS20,
 Donna Karan AW14, Acne Studios AW15, Alexander Wang AW14, Altuzarra SS14,
 Anna Sui SS94 and Balmain SS22. None of them was a row in the tables below:
 they were chosen for brands on the site's list that had no show yet.
+
+Round 24 (26 December 2026) added Missoni AW17, Carolina Herrera AW18,
+Courrèges SS23, Ermenegildo Zegna SS20, Max Mara AW17, Salvatore Ferragamo
+SS23, Trussardi AW22 and Stella McCartney SS22, chosen the same way. Stella
+McCartney SS02 was looked at first and dropped, because too few sources
+could be read.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

@@ -1,0 +1,450 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "zegna-ss20",
+  "title": "Ermenegildo Zegna SS 2020",
+  "subtitle": "New suits in a dead steel mill",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Alessandro Sartori showed men's tailoring in the ruins of an old iron and steel works outside Milan. About a fifth of the clothes used wool and nylon that other makers would have thrown away, and creases became part of the design.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Pale Block Pattern",
+          "description": "Large faint squares in pink and white cross the jacket."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Matching Trousers",
+          "description": "The same pattern continues in a slim summer trouser."
+        },
+        {
+          "x": 48,
+          "y": 95,
+          "label": "Dark Heavy Boots",
+          "description": "Solid boots give weight to the light suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Thin Nylon Jacket",
+          "description": "Light cloth stands a little away from the body."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Wide Soft Trousers",
+          "description": "The trousers are loose and fall over the shoe."
+        },
+        {
+          "x": 49,
+          "y": 22,
+          "label": "Striped Shirt Collar",
+          "description": "A thin striped scarf collar fills the open neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 35,
+          "label": "Faded Coral Jacket",
+          "description": "Pale areas look as if the sun had bleached them."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Same Colour Below",
+          "description": "The trousers repeat the washed effect of the jacket."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Striped Knit Top",
+          "description": "Fine grey stripes cool down the strong colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Purple Patch Print",
+          "description": "Small blocks in many purples cover the short jacket."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Soft Pink Shirt",
+          "description": "A knitted shirt with a collar replaces shirt and tie."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Plain Slim Trousers",
+          "description": "Dark mauve trousers bring rest to the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Shiny Black Leather",
+          "description": "The wide jacket reflects light in long soft folds."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Gathered Waist",
+          "description": "An elastic edge pulls the wide volume together."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Black Tailored Trousers",
+          "description": "Sharp trousers keep the outfit close to a suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 40,
+          "label": "Long Black Parka",
+          "description": "A light coat with big pockets moves like a cape."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Lines in Disorder",
+          "description": "Short dark strokes run over the pale shirt."
+        },
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Bag on the Belt",
+          "description": "A small beige case sits in the middle of the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Broken Stripes",
+          "description": "White strokes change direction on every part of the coat."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Ochre Knit",
+          "description": "A plain warm top separates the two dark sides."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Grey Block Trousers",
+          "description": "Large and quiet squares answer the busy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Short Sleeved Shirt",
+          "description": "The upper half of the suit is a simple summer shirt."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Marbled White Cloth",
+          "description": "Fine grey marks make the white look like stone."
+        },
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Small Checked Cap",
+          "description": "A round cap sits close to the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Striped Open Coat",
+          "description": "Narrow stripes in brown and blue run down the wide coat."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Loose Tie",
+          "description": "The grey tie hangs open as at the end of a day."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Teal Trousers",
+          "description": "A clear colour stands in the middle of the earth tones."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Shining Teal Jacket",
+          "description": "The thin cloth wrinkles and shines at each fold."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Small Hanging Case",
+          "description": "A little bag swings on a cord at the waist."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Crushed Trousers",
+          "description": "Creases run over the leg and make it look lighter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Dark Red Blocks",
+          "description": "Squares of different size are joined on a large jacket."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Pink Knitted Top",
+          "description": "A soft open neck takes the place of a shirt."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Straight Red Trousers",
+          "description": "The trousers stay in the same family of colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Grey Patches",
+          "description": "Pale rectangles look like repairs on the short jacket."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Red Shirt",
+          "description": "One bright vertical line divides the grey jacket."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Sand Coloured Trousers",
+          "description": "Light plain trousers let the upper part speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Dusty Pink Parka",
+          "description": "Fine stripes run through a coat with large pockets."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "White Shirt Below",
+          "description": "A plain collar gives the sporty coat some order."
+        },
+        {
+          "x": 38,
+          "y": 71,
+          "label": "Gathered Hem",
+          "description": "A cord pulls the lower edge into soft waves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Creased Stripes",
+          "description": "Hard little folds break the pink and grey lines."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Wrinkled Trousers",
+          "description": "The pressed creases continue down to the ankle."
+        },
+        {
+          "x": 47,
+          "y": 94,
+          "label": "Knitted Shoes",
+          "description": "Light shoes keep the suit far from the office."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Brown and Black Blocks",
+          "description": "Uneven patches form a jacket like a plan of fields."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Continuing Patchwork",
+          "description": "The pattern runs over jacket and trousers without a break."
+        },
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Peaked Lapel",
+          "description": "A sharp lapel keeps the old form of the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Purple Sheen",
+          "description": "The surface changes colour when the cloth bends."
+        },
+        {
+          "x": 58,
+          "y": 45,
+          "label": "Painted Traces",
+          "description": "Orange and blue marks appear like oil on water."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Straight Shining Leg",
+          "description": "The narrow trousers carry the same bright streaks."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Ermenegildo Zegna",
+    "designer": "Alessandro Sartori",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Labour & Industry",
+    "theories": "Ecocriticism (The Anthropocene) | Craft and Technology",
+    "gender": "Menswear",
+    "materials": "Recycled & Found Materials | Wool & Tweed | Prints, Checks & Patchwork",
+    "geography": "Milan",
+    "anatomy": "Tailored Rigidity | Geometric Abstraction",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Ermenegildo Zegna makes men's suits and also weaves the cloth for them. On 14 June 2019 its artistic director Alessandro Sartori showed the summer collection for 2020 at the edge of Milan, in a hall of the former Falck iron and steel works. The mill had worked from 1903 to 1995 and was a ruin. There were plans to rebuild the area with the architect Renzo Piano. The runway was covered with black recycled gravel.\n\nThe subject of the show was waste. When wool is spun, woven and cut, a large part is lost at every step. For this collection such remains were collected, turned into fibre and woven again. About 20 percent of the clothes used recovered wool or nylon. One suit was made entirely from remnants of wool from Zegna's own farm, Achill. The fibre can go through this circle up to four times.\n\nThe recovered cloth had different characters. A suit in thin nylon was light and slightly stiff (look 2). A long striped parka in dusty pink used regenerated fibres (look 13). Jackets and coats had irregular blocks and grids like patchwork (looks 4, 11 and 15). Creases were pressed into the cloth on purpose, so a suit could look worn before the first day (look 14).\n\nThe shapes played with size. Large jackets met slim trousers, and wide trousers met small jackets. There was a suit with a short sleeved shirt in place of the jacket (look 8), shiny leather jackets (look 5), soft caps and ties that hung loose (look 9).",
+    "strategy": "A company that sells suits has a problem when men stop wearing them. This show gave two answers at once. The suit can become softer, and its cloth can have a better story.\n\nZegna is well placed for the second answer. It has its own wool farm and weaves its own cloth, so it can collect its own waste and prove where the wool comes from. A brand that only buys finished cloth cannot say this so easily. The ruined mill made the idea visible in one picture. Industry had died there, and the clothes suggested how it could start again.\n\nThe first answer may have been even more important for the shops. Bomber jackets, parkas, trousers with an easy waist and jackets without a tie can be bought one at a time. They suit a younger customer, and they do not depend on an office.\n\nThe later figures support this direction, although they do not prove it. The group went to the New York stock exchange in December 2021. Its revenue for that year was about 1.29 billion euros, 27 percent more than in 2020, when the pandemic had closed many shops. Products with the Zegna name rose by a third to 847 million. The chairman praised the strong demand for what he called luxury leisurewear. That is close to what this runway had offered two and a half years earlier.\n\nOur verdict is that the show pointed the business the right way. The price was a certain vagueness. A fifth of a collection is a beginning, and the company let the ruin speak louder than the number.",
+    "critique": "This is one of the most intelligent suit shows of its time, and its best invention is the crease.\n\nA good suit is supposed to be smooth. In look 14 the pink stripes run over a jacket that is full of small hard folds, as if someone had slept in it on a train. It should look careless. It looks alive, because the folds catch the light and break the stripes into short lines. Sartori takes the thing that every tailor fights and turns it into an ornament.\n\nLook 11 is just as good. Dark red blocks of different size are put together on a large jacket, and we cannot tell at once whether we see a check, a repair or a plan of a city. The idea of using leftovers becomes a drawing here. The parka in look 13 does it more quietly.\n\nPeople often praise the message of such shows and forget the clothes. We would do the opposite. The message has a weak point, since four fifths of the collection were made in the usual way, and the ruined hall is so dramatic that it promises a revolution. The clothes do not need this promise.\n\nSome looks are less exciting. The black leather jacket in look 5 could come from many labels, and the teal suit in look 10 depends almost completely on its colour. The caps, glasses and small bags are repeated too often.\n\nBut the whole has a rare calm. It shows a man who dresses well and does not guard his clothes like a treasure. A suit that begins with a wrinkle has nothing to fear from life, and this is a generous idea.",
+    "theory": "Michael Thompson is a British anthropologist with a strange subject. In Rubbish Theory (1979) he asks how something worthless can become valuable again.\n\nHe sorts things into groups. Some things are transient, which means that they lose value over time. A new car is worth less each year. Other things are durable, and their value grows. Think of an antique table. Between the two lies a third group, rubbish, with no value at all. We hardly notice it. Exactly for this reason, says Thompson, it is the place where change can happen. His example is a kind of small woven silk picture from the nineteenth century. It was sold as a cheap gift, then forgotten, and much later collectors paid high prices for it. The silk had not changed. People had. Durability is a social decision and not a quality of the material.\n\nThis show is full of things in the middle group. The mill had lost its use, and it was waiting to be declared valuable again by a famous architect. The scraps of wool had been swept from the floor. In looks 4, 11 and 15 blocks and grids suggest that a garment is put together from pieces, so the eye can follow the journey from remainder to luxury. The pressed folds of look 14 go a step further. Wrinkles are a sign that a suit is on its way down. Here they are placed on a new suit, and the sign of losing value becomes the reason to want it.\n\nThompson also tells us who has the power in this game. Not everybody can lift a thing out of the rubbish. A rich house can call its waste precious, and people will believe it. The worker who mends his own jacket gets no applause. There is one more limit. The theory explains how value changes, but it does not measure harm. Whether recovered wool really helps the planet depends on energy, water and quantity, and these are questions for another science."
+  },
+  "vibes": [
+    "remade and reused",
+    "relaxed tailoring",
+    "gyms, halls and streets",
+    "workwear and utility",
+    "unexpected materials"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/ermenegildo-zegna/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Ermenegildo Zegna Spring 2020 Menswear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2019-06-14",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/ermenegildo-zegna"
+    },
+    {
+      "title": "Ermenegildo Zegna Spring 2020 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2019-06-14",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/ermenegildo-zegna/slideshow/collection"
+    },
+    {
+      "title": "Ermenegildo Zegna Men’s Spring 2020",
+      "author": "Katya Foreman",
+      "publication": "WWD, via Yahoo",
+      "date": "2019-06-15",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/ermenegildo-zegna-men-spring-2020-094345937.html"
+    },
+    {
+      "title": "Ermenegildo Zegna Group registers 27% increase in FY21 sales",
+      "publication": "Retail Insight Network",
+      "date": "2022-02-02",
+      "type": "article",
+      "url": "https://www.retail-insight-network.com/news/zegna-italy-sales-fy21/"
+    },
+    {
+      "title": "Rubbish Theory (review)",
+      "author": "George Walford",
+      "publication": "George Walford archive",
+      "date": "1986",
+      "type": "review",
+      "url": "https://gwiep.net/?p=639"
+    }
+  ]
+}
