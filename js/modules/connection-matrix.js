@@ -21,7 +21,7 @@ let _lastCallbacks = null;
 let _lastArchiveData = null;
 
 // How much each kind of shared tag counts towards two shows being close.
-const WEIGHTS = { designer: 1.6, brand: 1, theories: 1.3, politics: 1, anatomy: 1, materials: 0.9, format: 0.5, era: 0.4, geography: 0.3 };
+const WEIGHTS = { designer: 1.6, brand: 1, theories: 1.3, politics: 1, anatomy: 1, materials: 0.9, format: 0.5, moment: 0.7, era: 0.4, geography: 0.3 };
 const REASONS = {
   brand: v => `Same house: ${v}`,
   designer: v => `Same designer: ${v}`,
@@ -30,6 +30,7 @@ const REASONS = {
   anatomy: v => `Similar shape: ${v}`,
   materials: v => `Both use ${v}`,
   format: v => `Staged the same way: ${v}`,
+  moment: v => `Same kind of moment: ${v}`,
   era: v => `Same period: ${v}`,
   geography: v => `Both shown in ${v}`,
 };

@@ -13,7 +13,7 @@ function safeLocalGet(key, fallback) {
 // iterates over filter keys MUST derive from this list, never hardcode.
 export const FILTER_KEYS = [
   'brand', 'designer', 'era', 'politics', 'theories',
-  'gender', 'materials', 'geography', 'anatomy', 'format'
+  'gender', 'materials', 'geography', 'anatomy', 'format', 'moment'
 ];
 
 export function emptyFilters() {
@@ -141,6 +141,9 @@ export const taxonomyData = {
     'Taylor Thompson','Thierry Mugler','Thom Browne','Tolu Coker',
     'Tom Ford','Valentino Garavani','Viktor Horsting','Vivienne Westwood',
     'Walter Van Beirendonck','Willy Chavarria','Yaku Stapleton','Yohji Yamamoto'
+  ],
+  moment: [
+    'Debut', 'New Creative Director', 'Farewell', 'Anniversary', 'Controversy'
   ],
   era: [
     '1960s', '1970s', '1980s', '1990s', '2000s', '2010s', '2020s'

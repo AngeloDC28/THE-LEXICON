@@ -205,7 +205,8 @@ export function renderTaxonomyGrid() {
     { key: 'materials', label: t('tax_materials') },
     { key: 'geography', label: t('tax_geography') },
     { key: 'anatomy',   label: t('tax_anatomy') },
-    { key: 'format',    label: t('tax_format') }
+    { key: 'format',    label: t('tax_format') },
+    { key: 'moment',    label: t('tax_moment'), span: true }
   ];
 
   container.innerHTML = types.map(type => {

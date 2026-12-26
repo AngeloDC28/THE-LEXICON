@@ -1,0 +1,88 @@
+{
+  "5000-aw25": {
+    "materials: Wool & Tweed": "Pinstripes and pale wool",
+    "materials: Silk & Satin": "Liquid Satin Skirt",
+    "materials: Distressed & Coated Fabrics": "Bleached Jacket",
+    "theories: Camp and Kitsch Subversion": "bad taste was cut with great care",
+    "theories: Postmodern Pastiche": "A suit is a quotation, because every suit repeats older ones",
+    "anatomy: Tailored Rigidity": "a collection of sharp suits",
+    "anatomy: Pleat and Fold Architecture": "jackets grew pleated trains",
+    "moment: Debut": "This was its first runway show"
+  },
+  "ackermann-aw14": {
+    "materials: Wool & Tweed": "coats and trousers in heather-grey flannel",
+    "materials: Leather & Skins": "python was set into a leather jacket",
+    "materials: Fur & Shearling": "Fur was added as sleeves and panels",
+    "theories: Gender Deconstruction": "keeps the materials of that authority and drops the rules",
+    "theories: Aesthetic Philosophy": "get their seriousness from length, weight and calm",
+    "anatomy: Monolithic Massing": "the body reads as a single column",
+    "anatomy: Suspended Drape": "a long coat that moves slowly"
+  },
+  "adrover-aw00": {
+    "materials: Recycled & Found Materials": "coat cut from Quentin Crisp's mattress",
+    "materials: Wool & Tweed": "draped robes in pale wool",
+    "materials: Prints, Checks & Patchwork": "long checked coats",
+    "theories: Subcultural Resistance Theory": "changing the settled meaning of an everyday object by putting it to new use",
+    "anatomy: Deconstructed Assembly": "turned a Burberry mac inside out into a dress"
+  },
+  "aksu-ss27": {
+    "materials: Lace, Tulle & Sheers": "lace-trimmed pastoral dresses",
+    "materials: Silk & Satin": "draw threads out of silk cloth",
+    "materials: Wool & Tweed": "Tweed Waistcoat",
+    "theories: Feminist Theory": "women's lived experience can leave its mark",
+    "theories: Narrative Curation": "Its story starts with Mary Beale",
+    "anatomy: Topographic Layering": "lace-edged tiers of a tulle skirt",
+    "anatomy: Tailored Rigidity": "straight lines of seventeenth-century menswear"
+  },
+  "anderson-aw22": {
+    "materials: Knit & Jersey": "cartoons, hairy knits",
+    "materials: Plastics, Vinyl & Rubber": "made of inflated tubes",
+    "materials: Leather & Skins": "Blue Leather Jacket",
+    "theories: Camp and Kitsch Subversion": "Carrie posters, 1980s cartoons",
+    "theories: Postmodern Pastiche": "The clothes mixed Carrie posters",
+    "anatomy: Displaced Anatomy and Padding": "an inflatable balloon top"
+  },
+  "armani-prive-ss05": {
+    "materials: Sequins, Crystals & Shine": "many beaded with crystal",
+    "materials: Silk & Satin": "in satin, tulle, lace",
+    "materials: Lace, Tulle & Sheers": "tulle, lace and pleated or banded fabric",
+    "theories: The Society of the Spectacle (Debord)": "lives as an image far longer than it is worn",
+    "anatomy: Linear Elongation": "close to the body as far as the knee and then flaring",
+    "anatomy: Sartorial Restriction": "skirts cut to hug the leg",
+    "moment: Debut": "first haute couture collection"
+  },
+  "balenciaga-aw16": {
+    "materials: Wool & Tweed": "a grey flannel jacket",
+    "materials: Leather & Skins": "trench coats and leather coats",
+    "materials: Technical & Stretch Fabrics": "oversized puffer and ski jackets",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "the street rises into a couture house",
+    "theories: Class Distinctions and Signalling": "turn the puffer back into a mark of the elite",
+    "anatomy: Tailored Rigidity": "the house's tailoring",
+    "anatomy: Displaced Anatomy and Padding": "Collars slipped off the shoulders",
+    "moment: New Creative Director": "first Balenciaga collection"
+  },
+  "balenciaga-ss07": {
+    "materials: Metal & Hardware": "handmade from metal",
+    "materials: Plastics, Vinyl & Rubber": "moulded in wet-look PVC",
+    "materials: Leather & Skins": "stiffened leather jackets",
+    "theories: Cyborg Theory (Donna Haraway)": "turn the whole figure into a machine",
+    "anatomy: Prosthetic Extension": "look like artificial robot legs",
+    "anatomy: Architectural Shielding and Armour": "gold metal at the knee like armour"
+  },
+  "bottega-veneta-aw19": {
+    "materials: Leather & Skins": "the house's woven leather",
+    "materials: Knit & Jersey": "Knits are cut in two colours",
+    "theories: Consumer Culture & Capitalism": "a useful thing made to be sold",
+    "anatomy: Monolithic Massing": "blown up to a huge scale",
+    "anatomy: Architectural Shielding and Armour": "Pads and seams shape the leather",
+    "moment: New Creative Director": "first full collection for Bottega Veneta"
+  },
+  "browne-aw12": {
+    "materials: Wool & Tweed": "wool scarves",
+    "materials: Prints, Checks & Patchwork": "tartan and harlequin prints",
+    "materials: Fur & Shearling": "Camel Tunic with Fur Trim",
+    "theories: Surrealism and the Uncanny": "a strange, formal dream",
+    "anatomy: Monolithic Massing": "a huge curved panel rising from one shoulder",
+    "anatomy: Bodily Obfuscation": "sheer black hoods over the face"
+  }
+}

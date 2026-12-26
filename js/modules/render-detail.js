@@ -724,6 +724,7 @@ function renderMetadataGrid(entry) {
   const lang = AppState.language;
   const t = (key) => getTranslation(key, lang);
   const fields = [
+    { key: 'moment',    label: t('tax_moment'),    value: entry.tags.moment },
     { key: 'era',       label: t('tax_era'),       value: entry.tags.era },
     { key: 'politics',  label: t('tax_politics'),  value: entry.tags.politics },
     { key: 'theories',  label: t('tax_theories'),  value: entry.tags.theories },

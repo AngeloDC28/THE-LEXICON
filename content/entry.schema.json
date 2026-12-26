@@ -95,6 +95,10 @@
           "minLength": 2,
           "description": "Who designed this show; join two names with \" | \"."
         },
+        "moment": {
+          "type": "string",
+          "description": "Optional. Only when a source says so: see Tagging rules in docs/adding-a-show.md."
+        },
         "brand": {
           "type": "string",
           "minLength": 2

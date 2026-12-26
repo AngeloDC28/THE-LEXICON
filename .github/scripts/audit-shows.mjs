@@ -369,6 +369,44 @@ const { taxonomyData } = await import(new URL('../../js/modules/core-state.js', 
 const offList = entries.filter((e) => !only || e.id === only).flatMap((e) => TAGS.flatMap((t) =>
   String(e.tags?.[t] || '').split('|').map((v) => v.trim()).filter((v) => v && !taxonomyData[t].includes(v))
     .map((v) => `  ${e.id}: tags.${t} "${v}" is not on the list`)));
+// Tagging rules (docs/adding-a-show.md). The decade follows the collection
+// year. A reviewed show quotes its own text as evidence for each material,
+// theory, silhouette and moment tag; new shows must be reviewed.
+const TAGS_REVIEWED_FROM = '2026-12-27';
+const reviewedPath = join(ROOT, 'content', 'tags-reviewed.json');
+const reviewed = existsSync(reviewedPath) ? JSON.parse(readFileSync(reviewedPath, 'utf8')) : {};
+const EVIDENCE = ['materials', 'theories', 'anatomy', 'moment'];
+const list = (v) => String(v || '').split('|').map((x) => x.trim()).filter(Boolean);
+const plain = (s) => String(s).replace(/\s+/g, ' ').toLowerCase();
+const tagProblems = [];
+for (const e of entries.filter((x) => !only || x.id === only)) {
+  const bad = (m) => tagProblems.push(`  ${e.id}: ${m}`);
+  const decade = `${Math.floor(e.year / 10) * 10}s`;
+  if (e.tags?.era !== decade) bad(`tags.era is "${e.tags?.era}", the year ${e.year} is in the ${decade}`);
+  for (const v of list(e.tags?.moment)) if (!taxonomyData.moment.includes(v)) bad(`tags.moment "${v}" is not on the list`);
+  const proof = reviewed[e.id];
+  if (!proof) {
+    if (String(e.published || '') >= TAGS_REVIEWED_FROM) bad('tags not reviewed: add its evidence to content/tags-reviewed.json');
+    continue;
+  }
+  const text = plain([e.summary_plain, e.subtitle, ...Object.values(e.notes || {}),
+    ...(e.images || []).flatMap((i) => (i.hotspots || []).flatMap((h) => [h.label, h.description]))].join(' \n '));
+  for (const k of EVIDENCE) {
+    const values = list(e.tags?.[k]);
+    if (values.length > 3) bad(`tags.${k} has ${values.length} values, the most is 3`);
+    for (const v of values) {
+      const quote = proof[`${k}: ${v}`];
+      if (!quote || quote.length < 12) bad(`no evidence quoted for ${k} "${v}"`);
+      else if (!text.includes(plain(quote))) bad(`the evidence for ${k} "${v}" is not in the show's text: "${quote}"`);
+    }
+  }
+}
+if (tagProblems.length) {
+  console.error(tagProblems.join('\n'));
+  console.error(`LEXICON_AUDIT FAIL (${tagProblems.length} tagging problems)`);
+  process.exit(1);
+}
+
 if (offList.length) {
   console.error(offList.join('\n'));
   console.error(`LEXICON_AUDIT FAIL (${offList.length} tag values are not in taxonomyData: use a listed value, or add it there on purpose)`);

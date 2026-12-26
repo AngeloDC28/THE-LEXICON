@@ -130,6 +130,7 @@
   "tax_geography": "City",
   "tax_anatomy": "Silhouette",
   "tax_format": "Staging",
+  "tax_moment": "Moment",
   "taxonomy_heading": "Categories",
   "telemetry_status": "Telemetry Status",
   "folders_active": "Active Folders",

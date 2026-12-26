@@ -283,3 +283,26 @@ finding from `npm run audit -- <id>`, then remove it from
 Pick the closest group ("Leather & Skins", not "laser-cut leather") and put
 the exact material or technique in the notes and hotspots. Add a new value to
 the list only when no group fits, and say why in the commit.
+
+## Tagging rules
+
+- **House and Designer:** the label, and who designed this show (from a source).
+- **Decade:** the collection year (Spring/Summer 2020 is 2020s).
+- **City:** where it was shown, or where the label presented it online.
+- **Theme** (`politics`): what the show argues about, one or two.
+- **Materials:** only ones you can see in the photos or a source names. The
+  main ones, at most three.
+- **Silhouette** (`anatomy`): the shape most looks share, at most three.
+- **Theories:** only ideas the show's own text actually discusses, at most three.
+- **Staging** (`format`): how it was presented.
+- **Gender:** who wore it on the runway or in the lookbook.
+- **Moment** (optional): Debut (designer's or label's first show), New Creative
+  Director (first show at an existing house), Farewell, Anniversary, or
+  Controversy (public complaint or backlash at the time, not our own opinion).
+
+**Evidence.** For each material, theory, silhouette and moment tag, quote the
+sentence or phrase of the show's own text that supports it in
+content/tags-reviewed.json:
+`{ "<id>": { "materials: Denim": "a jacket cut from raw denim" } }`.
+The audit checks that the quote is really in the show. If nothing supports a
+tag, remove the tag; do not write text to fit it.

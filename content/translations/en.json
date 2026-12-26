@@ -68,6 +68,7 @@
   "tax_geography": "City",
   "tax_anatomy": "Silhouette",
   "tax_format": "Staging",
+  "tax_moment": "Moment",
   "tax_year_season": "Year / Season",
   "taxonomy_heading": "Categories",
   "btn_back_mobile": "Back",
@@ -11210,5 +11211,7 @@
   "Digital Release": "Digital Release",
   "Ecology & Resources": "Ecology & Resources",
   "Kaliningrad": "Kaliningrad",
-  "1980s": "1980s"
+  "1980s": "1980s",
+  "Debut": "Debut",
+  "New Creative Director": "New Creative Director"
 }
