@@ -90,14 +90,7 @@ function matchesEntry(entry, ops, freeText) {
 
 // Analytical tag values to surface as "tag" results
 const ALL_POLITICS = [
-  'Queer Theory & Subcultural Systems','Gender Deconstruction & Fluidity',
-  'Body Politics & Corporeal Interventions','Class Dynamics & Anti-Elitism',
-  'Post-Colonialism & Diasporic Narratives','Anti-Consumerism & Institutional Critique',
-  'Activism & Crisis Response','Globalisation & Cultural Hybridity',
-  'Surveillance & Architectural Shielding','Ecological Politics & Resource Extraction',
-  'Labour Politics & Industrial Production','Feminist Theory & The Subverted Gaze',
-  'Racial Identity & Representation','Censorship & Provocation',
-  'Techno-Politics & Digital Identities',
+  'Queer & Subculture', 'Gender & Fluidity', 'The Body', 'Class & Taste', 'Colonialism & Diaspora', 'Against the Fashion System', 'Activism & Crisis', 'Globalisation & Mixed Cultures', 'Technology & Surveillance', 'Ecology & Resources', 'Labour & Industry', 'Feminism & The Gaze', 'Race & Representation',
 ];
 
 function closePalette() {

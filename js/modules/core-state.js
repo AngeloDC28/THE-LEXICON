@@ -143,21 +143,10 @@ export const taxonomyData = {
     'Walter Van Beirendonck','Willy Chavarria','Yaku Stapleton','Yohji Yamamoto'
   ],
   era: [
-    '1980 to 1989; The Post-Modern Shift',
-    '1990 to 1999; The Deconstructionist Decade',
-    '2000 to 2009; The Global Conglomerate Era',
-    '2010 to 2019; The Digital and Streetwear Pivot',
-    '2020 to Present; The Post-Pandemic and Surrealist Current'
+    '1960s', '1970s', '1980s', '1990s', '2000s', '2010s', '2020s'
   ],
   politics: [
-    'Queer Theory & Subcultural Systems','Gender Deconstruction & Fluidity',
-    'Body Politics & Corporeal Interventions','Class Dynamics & Anti-Elitism',
-    'Post-Colonialism & Diasporic Narratives','Anti-Consumerism & Institutional Critique',
-    'Activism & Crisis Response','Globalisation & Cultural Hybridity',
-    'Surveillance & Architectural Shielding','Ecological Politics & Resource Extraction',
-    'Labour Politics & Industrial Production','Feminist Theory & The Subverted Gaze',
-    'Racial Identity & Representation','Censorship & Provocation',
-    'Techno-Politics & Digital Identities'
+    'Queer & Subculture', 'Gender & Fluidity', 'The Body', 'Class & Taste', 'Colonialism & Diaspora', 'Against the Fashion System', 'Activism & Crisis', 'Globalisation & Mixed Cultures', 'Technology & Surveillance', 'Ecology & Resources', 'Labour & Industry', 'Feminism & The Gaze', 'Race & Representation'
   ],
   theories: [
     'Aesthetic Philosophy','Minimalism & Reduction','Affect Theory',
@@ -174,7 +163,7 @@ export const taxonomyData = {
     'Ecocriticism (The Anthropocene)'
   ],
   gender: [
-    'Menswear','Womenswear','Unisex / Neutral','Conceptual / Post-Binary Form'
+    'Womenswear', 'Menswear', 'Unisex & Non-Binary'
   ],
   materials: [
     'Leather & Skins','Fur & Shearling','Feathers & Organic Matter',
@@ -186,33 +175,10 @@ export const taxonomyData = {
     'Distressed & Coated Fabrics','3D Printing & Smart Textiles'
   ],
   geography: [
-    'Paris (Chambre Syndicale)','Paris (Fédération de la Haute Couture)',
-    'Milan (Camera Nazionale)','London (BFC)','New York (CFDA)',
-    'Tokyo (Rakuten Fashion Week)','Shanghai / Seoul','Alternative Capital',
-    'Non-Capital Site','Site-Specific Intervention','Industrial / Warehouse Site',
-    'Digital / Meta-Geographic Space','Private / Salon Presentation',
-    'Street / Guerrilla Site','The Antwerp Scene','Tokyo Avant-Garde',
-    'Japanese Minimalist System','French Bourgeois Tradition','Italian Industrial Excellence',
-    'Mediterranean Vernacular','American Utilitarianism','American Minimalist (Nineties)',
-    'British Eccentricity','London Underground / Club Culture','NYC Ballroom',
-    'Nordic / Scandinavian Functionalism','Eastern Bloc / Post-Soviet Archive',
-    'Latin American Surrealism / Craft','Global South / Indigenous',
-    'Diasporic Narrative / Hybrid Identity','Pan-European Luxury Hegemony',
-    'Subcultural Origin','Academic / Institutional Lineage',
-    'Digital-Native / Algorithm-Led','Retro-Futurist Heritage',
-    'Historical Revisionist / Period Archive','Corporate / Executive Nihilism',
-    'Neoclassical / Sacred Iconography'
+    'London', 'Paris', 'Milan', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad'
   ],
   format: [
-    'Traditional Runway','Circular / Arena Format','Theatrical Stage Performance',
-    'Site-Specific Intervention','Guerrilla / Street Presentation',
-    'Gallery / Museum Installation','Static Presentation','Salon / Intimate Appointment',
-    'Immersive Environment','Performance Art / Live Action','Kinetic / Mechanical Runway',
-    'Public / Open-Access Spectacle','Pop-Up / Temporary Structure','Live Streamed Event',
-    'Lookbook / Still Photography',
-    'Social Media Native Campaign','Augmented Reality (AR)','3D Rendered Environment',
-    'Editorial Exclusive Release',
-    'Interactive Web Experience','Virtual Showroom / Portal'
+    'Runway', 'Theatrical Show', 'Live Performance', 'Site-Specific', 'Immersive Set', 'Street Show', 'Salon Presentation', 'Lookbook', 'Digital Release'
   ],
   anatomy: [
     'Suspended Drape','Tailored Rigidity','Topographic Layering',

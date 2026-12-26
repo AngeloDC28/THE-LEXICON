@@ -24,13 +24,13 @@
     "brand": "Brand Name",
     "designer": "Designer Name",
     "era": "YYYY to YYYY; Era Title",
-    "politics": "Body Politics & Corporeal Interventions",
+    "politics": "The Body",
     "theories": "Post-Humanism",
     "gender": "Womenswear",
     "materials": "Biological Ephemera",
-    "geography": "London (BFC)",
+    "geography": "London",
     "anatomy": "Prosthetic Extension",
-    "format": "Theatrical Stage Performance"
+    "format": "Theatrical Show"
   },
   "notes": {
     "provenance": "Historical context of the show, presentation venue, designers/collaborators, and key biographical/industry facts. Minimum 50 characters.",

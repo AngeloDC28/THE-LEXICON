@@ -8,12 +8,12 @@
 
 // Map politics tag text → analytical axis. Falls back to 'provenance'.
 const TAG_CATEGORY_MAP = [
-  { match: /corporeal|body politic|displaced anatomy|prosthetic/i, key: 'corporeal' },
-  { match: /institutional critique|anti-consumer|class dynamics|labour politic/i, key: 'critique' },
-  { match: /subcultur|queer theory|punk|gender deconstruction/i, key: 'subculture' },
-  { match: /post-colonial|globalisation|cultural hybrid|racial identity/i, key: 'strategy' },
-  { match: /techno-politic|surveillance|digital ident|ecological/i, key: 'semiotic' },
-  { match: /feminist|the subverted gaze|censorship|activism/i, key: 'provenance' },
+  { match: /the body/i, key: 'corporeal' },
+  { match: /against the fashion system|class & taste|labour & industry/i, key: 'critique' },
+  { match: /queer & subculture|gender & fluidity/i, key: 'subculture' },
+  { match: /colonialism & diaspora|globalisation|race & representation/i, key: 'strategy' },
+  { match: /technology & surveillance|ecology & resources/i, key: 'semiotic' },
+  { match: /feminism & the gaze|activism & crisis/i, key: 'provenance' },
 ];
 
 export function getTagCategory(politicsTag = '') {
