@@ -72,8 +72,12 @@ a show is done, add its id to `content/format-v2.json`. `npm run audit`
 counts the shows still on the old format, and fails any show published on or
 after 2026-12-26 that is not on the list.
 
-Order: newest shows first (their sources are freshest and business data is
-easiest to find), then the most famous older shows, then the rest.
+Order (changed 2026-12-26): finish every rewrite before adding more new
+shows, then return to new shows in show-plan.md order. Rewrite newest first,
+16 shows to a batch, with one build, test and push per batch. Keep the
+business research to one or two searches per brand and reuse it across that
+brand's shows. Where no real business data turns up, say in the text that the
+outcome is reasoned from what can be seen, and move on.
 
 ## Progress
 
@@ -115,3 +119,11 @@ easiest to find), then the most famous older shows, then the rest.
   that too. The Stefan Cooke entry said the label had held no physical show
   since before the pandemic. It had a runway show in September 2023, so the
   text is corrected and the conflict recorded. 35 shows on the new format.
+- 2026-12-26: batch 4, sixteen shows from SS23 back to AW17 (Loewe, Coperni,
+  Simone Rocha, Valentino, Miu Miu, JW Anderson, Schiaparelli, Marine Serre,
+  Chromat, Jacquemus, Bottega Veneta, Pyer Moss, Gucci, Calvin Klein, Dior,
+  Louis Vuitton). Company results cover Loewe's parent, Valentino, Miu Miu,
+  Bottega Veneta, Gucci, Calvin Klein, Dior and Louis Vuitton. They measure a
+  year or a house, never one show, and each text says what they leave out.
+  The Coperni and Jacquemus figures are outside estimates or the founders'
+  own words. The first batch of 16. 51 shows on the new format.

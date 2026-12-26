@@ -151,7 +151,7 @@
     },
     {
       "claim": "Based on New York from the 1970s to the early 1990s, the mix of uptown and downtown",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton",
         "https://hypebeast.com/2017/1/louis-vuitton-2017-fall-winter-collection-supreme",
@@ -170,7 +170,7 @@
     },
     {
       "claim": "Launched a collaboration with Supreme",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton",
         "https://www.dazeddigital.com/fashion/article/34407/1/why-lv-x-supreme-is-a-watershed-moment-for-fashion",
@@ -220,7 +220,7 @@
     },
     {
       "claim": "Denim woven with both brands' logos, recalling 1980s Harlem",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/34407/1/why-lv-x-supreme-is-a-watershed-moment-for-fashion",
         "https://www.thejakartapost.com/life/2017/01/20/travel-meets-star-power-at-louis-vuittons-paris-mens-show-.html",
@@ -229,7 +229,7 @@
     },
     {
       "claim": "A looser silhouette: long soft coats, long knits and wide trousers",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/louis-vuitton",
         "https://www.anothermag.com/fashion-beauty/9471/louis-vuittons-new-york-state-of-mind"
@@ -245,7 +245,7 @@
     },
     {
       "claim": "Luxury materials including cashmere and exotic skins",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/9471/louis-vuittons-new-york-state-of-mind",
         "https://www.thejakartapost.com/life/2017/01/20/travel-meets-star-power-at-louis-vuittons-paris-mens-show-.html"
@@ -270,6 +270,13 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/benjamin/"
+      ]
+    },
+    {
+      "claim": "LVMH Fashion and Leather Goods revenue was 15,472 million euros in 2017, up 13 percent organically, and the company cited the Supreme collection among Louis Vuitton's highlights without giving its sales",
+      "in": "strategy",
+      "sources": [
+        "https://www.lvmh.com/en/publications/2017-record-results"
       ]
     }
   ],

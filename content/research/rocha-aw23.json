@@ -177,7 +177,7 @@
     },
     {
       "claim": "The Irish folk band Lankum played live, with uilleann pipes",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
@@ -186,7 +186,7 @@
     },
     {
       "claim": "Rocha's starting point was Lughnasadh, the Irish harvest festival",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
@@ -196,7 +196,7 @@
     },
     {
       "claim": "Rocha said she wanted the collection to feel grounded and close to the earth",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
@@ -205,14 +205,14 @@
     },
     {
       "claim": "AnOther names Perry Ogden's Pony Kids, his 1999 photographs of Dublin children and their ponies, as a central reference",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden"
       ]
     },
     {
       "claim": "Perry Ogden walked in the show",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
         "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html"
@@ -220,7 +220,7 @@
     },
     {
       "claim": "Men and women walked in the same show; Rocha had first shown menswear the season before",
-      "in": "provenance, strategy, critique, hotspot 9.3",
+      "in": "provenance, critique, hotspot 9.3, strategy",
       "sources": [
         "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html",
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
@@ -230,14 +230,14 @@
     },
     {
       "claim": "AnOther reports that the cast included actors, most of them Irish",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden"
       ]
     },
     {
       "claim": "Simone Rocha is an Irish designer",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
         "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html",
@@ -281,7 +281,7 @@
     },
     {
       "claim": "A sailor theme ran through the show: middy collars and neckerchiefs on suits and peacoats, for men and women",
-      "in": "provenance, strategy, critique, hotspots 8.1, 9.2",
+      "in": "provenance, critique, hotspots 8.1, 9.2",
       "sources": [
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden"
@@ -298,7 +298,7 @@
     },
     {
       "claim": "Open-knit, cobweb-like sweaters and crochet vests appeared",
-      "in": "provenance, strategy, hotspot 16.1",
+      "in": "provenance, hotspot 16.1",
       "sources": [
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
         "https://www.thezoereport.com/fashion/simone-rocha-fall-winter-2023-review"
@@ -306,7 +306,7 @@
     },
     {
       "claim": "Raffia that looked like straw was stuffed into tulle skirts, dresses and sleeves",
-      "in": "summary, provenance, strategy, critique, hotspots 11.1, 12.1, 17.1, 20.1, 20.2",
+      "in": "summary, provenance, critique, hotspots 11.1, 12.1, 17.1, 20.1, 20.2",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
@@ -325,7 +325,7 @@
     },
     {
       "claim": "Bags were carried under the arm like hay bales or bundles of twine",
-      "in": "provenance, strategy, hotspots 6.1, 16.3",
+      "in": "provenance, hotspots 6.1, 16.3",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
@@ -334,7 +334,7 @@
     },
     {
       "claim": "Small red ribbons were tied to thumbs and fixed under the eyes, so models looked as if they were crying blood",
-      "in": "provenance, strategy, critique, hotspot 18.2",
+      "in": "provenance, critique, hotspot 18.2",
       "sources": [
         "https://wwd.com/runway/fall-2023/london/simone-rocha/review/",
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden",
@@ -357,28 +357,28 @@
     },
     {
       "claim": "FashionNetwork quotes Rocha's show notes describing a twisted lullaby",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html"
       ]
     },
     {
       "claim": "Rocha said she had been thinking of the west of Ireland and of being on the water, which AnOther links to the mix of sailor and farmyard motifs",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden"
       ]
     },
     {
       "claim": "AnOther read the raffia as a connection with the land and saw the show lightly pushing against gendered codes of dress",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/14688/simone-rocha-autumn-winter-2023-aw23-samantha-morton-lankum-perry-ogden"
       ]
     },
     {
       "claim": "Rocha's earlier work is known for dreamlike tulle, bows, rhinestones and volume, at times called ethereal",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.thezoereport.com/fashion/simone-rocha-fall-winter-2023-review",
         "https://uk.fashionnetwork.com/news/Lfw-saturday-simone-rocha-robyn-lynch-roksanda-and-david-koma,1488106.html"
@@ -410,6 +410,13 @@
       "in": "theory",
       "sources": [
         "https://www.commentary.org/articles/alan-goldfein/the-country-and-the-city-by-raymond-williams/"
+      ]
+    },
+    {
+      "claim": "The current listing gives four stand-alone stores, stockists including Mytheresa and Bergdorf Goodman, and collaborations with Moncler, Crocs and H&M",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/simone-rocha"
       ]
     }
   ],
