@@ -66,6 +66,17 @@ the designer's own archive, a photo agency). Give each photo a `ref` link
 in the research file's `photos` instead of a `look` number, and set
 `photo_limits` if the archive can't meet the usual size or count (section 9).
 
+**Shows from before 1990** may use openly licensed museum photos of the
+garments (the owner's yes, 26 December 2026):
+
+- Read the licence on each photo's own page, and only use open ones (public
+  domain, CC0, CC BY, CC BY-SA).
+- Credit the photographer, museum and licence as the page gives them.
+- Say in the caption or notes that it is a garment in a museum. Never call it
+  a runway look.
+- Only use a garment that a source you read ties to that collection.
+- Fewer than 13 photos is fine, with a `photo_limits` reason.
+
 ## 4. Choose and fetch the looks
 
 **13 to 20 looks** (a show can change this: section 9). Choose:

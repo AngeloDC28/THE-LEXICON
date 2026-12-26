@@ -173,6 +173,16 @@
     "theories: Feminist Theory & the Gaze": "a staged feminist march",
     "anatomy: Tailored Rigidity": "Tweed suits and watercolour-printed boots"
   },
+  "chanel-ss26": {
+    "materials: Wool & Tweed": "The tweeds were made lighter, partly with viscose",
+    "materials: Cotton & Plant Fibres": "Ribbed cotton at the waist and soft jersey recall men's underwear",
+    "materials: Feathers & Organic Matter": "a silk T-shirt with a huge skirt of coloured feathers",
+    "theories: Craft and Technology": "The 2.55 bag has a wire inside and can be crushed into any shape",
+    "anatomy: Compressed Proportions": "The classic suit jacket ends above the waist",
+    "anatomy: Kinetic Movement": "Thick red plumage covers the hips and moves with each step",
+    "moment: Debut": "Matthieu Blazy showed his first collection for Chanel",
+    "moment: New Creative Director": "he was only the fourth person to lead its design"
+  },
   "chavarria-ss26": {
     "materials: Silk & Satin": "Red Satin Column",
     "materials: Leather & Skins": "leather trench coats",
@@ -310,6 +320,17 @@
     "anatomy: Tailored Rigidity": "Black tailoring followed",
     "anatomy: Membrane and Transparency": "goes over a lace dress",
     "moment: New Creative Director": "first collection for Christian Dior"
+  },
+  "dior-ss26": {
+    "materials: Wool & Tweed": "A short jacket in tweed is a tiny version of the Bar jacket of 1947",
+    "materials: Knit & Jersey": "Soft jersey was draped and knotted at the waist",
+    "materials: Denim": "A long cape covers a waistcoat and a denim skirt",
+    "theories: Postmodern Pastiche": "couture bows met denim skirts and strange dark hats sat over everything",
+    "anatomy: Compressed Proportions": "Look 10 shrinks the Bar jacket until it could belong to a schoolgirl",
+    "anatomy: Historical Pastiche": "a three-cornered hat and the white bonnet of a nun",
+    "anatomy: Suspended Drape": "Grey jersey is pulled across the body and held by one knot",
+    "moment: Debut": "Jonathan Anderson showed his first women's collection for Dior",
+    "moment: New Creative Director": "Now he was given the larger stage"
   },
   "dolce-gabbana-aw15": {
     "materials: Lace, Tulle & Sheers": "black lace and red roses",
@@ -541,6 +562,16 @@
     "theories: Consumer Culture & Capitalism": "It revived a struggling house",
     "anatomy: Linear Elongation": "long enough to cover the heel"
   },
+  "guo-pei-aw19": {
+    "materials: Cotton & Plant Fibres": "Much of the pale fabric was made from the fibres of pineapple leaves",
+    "materials: Feathers & Organic Matter": "The dress ends in a soft ring of feathers",
+    "materials: Sequins, Crystals & Shine": "A beaded heart with branches lies outside the chest",
+    "theories: Craft and Technology": "which have to be prepared by hand in seven steps",
+    "theories: Surrealism and the Uncanny": "she drew it as a dream and as another place, not as an end",
+    "anatomy: Monolithic Massing": "The skirt is a wide mound of flowers and fibres",
+    "anatomy: Prosthetic Extension": "A light hoop with feathers surrounds the model like a shell",
+    "anatomy: Historical Pastiche": "There are references to Elizabethan ruffs"
+  },
   "hermes-aw98": {
     "materials: Wool & Tweed": "Cashmere, camel cloth and leather",
     "materials: Leather & Skins": "Leather Vareuse",
@@ -568,6 +599,14 @@
     "theories: Identity and Subjectivity": "people outside the racial and sexual mainstream",
     "anatomy: Utilitarian Hardware": "Padlocks on chains",
     "anatomy: Topographic Layering": "White Layers"
+  },
+  "ize-aw20": {
+    "materials: Knit & Jersey": "Knitwear with small wave patterns made whole suits",
+    "materials: Prints, Checks & Patchwork": "Look 10 puts a loud check over a pale blue one",
+    "materials: Padding & Quilting": "Some of it was quilted, as in the overall of look 3",
+    "theories: Globalisation and Diaspora": "a way of being African and at home in the world at the same time",
+    "anatomy: Tailored Rigidity": "Ize cuts it into a sharp double-breasted jacket",
+    "anatomy: Kinetic Movement": "lets the unfinished threads hang from sleeves and hems and sends it down the runway at full speed"
   },
   "jacquemus-ss20": {
     "materials: Sequins, Crystals & Shine": "a crystal mesh polo shirt",
@@ -713,6 +752,16 @@
     "anatomy: Monolithic Massing": "the outline floats over the body",
     "anatomy: Deconstructed Assembly": "scaled up with its details"
   },
+  "margiela-ss24": {
+    "materials: Wool & Tweed": "Tweed was treated with glue and boiled so that it shrank into its shape",
+    "materials: Lace, Tulle & Sheers": "Pieces of lace were joined without visible seams",
+    "materials: Padding & Quilting": "Corsets and padding changed the bodies of women and men alike",
+    "theories: The Grotesque and Abject": "the person almost turns into a vase",
+    "theories: Craft and Technology": "Silicone made some fabric look wet",
+    "anatomy: Sartorial Restriction": "everybody is pressed into the same waist",
+    "anatomy: Displaced Anatomy and Padding": "Padding under the skirt makes the body round like a vase",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "Some heavy coats were in truth light layers of organza and felt"
+  },
   "matieres-fecales-aw25": {
     "materials: Leather & Skins": "tailoring, leather and knitwear",
     "materials: Wool & Tweed": "Black wool jackets",
@@ -766,6 +815,14 @@
     "theories: Radical Romanticism": "collection, titled Love",
     "anatomy: Tailored Rigidity": "structured shoulders, drawn-in waists",
     "anatomy: Historical Pastiche": "looks back to the 1940s"
+  },
+  "mcqueen-aw06": {
+    "materials: Wool & Tweed": "a strong commercial offer of tweed suits, fitted coats",
+    "materials: Feathers & Organic Matter": "A long gown is covered with feathers in small rows",
+    "materials: Lace, Tulle & Sheers": "a lace dress is worn under a veil that hangs from antlers",
+    "theories: Hauntology (Fisher)": "gives a body made of light to somebody who is not there",
+    "anatomy: Tailored Rigidity": "The checks turn on the diagonal and sharpen the waist",
+    "anatomy: Historical Pastiche": "a dress wrapped over one shoulder like an old Highland plaid"
   },
   "mcqueen-ss01": {
     "materials: Feathers & Organic Matter": "dyed ostrich feathers",
@@ -1287,6 +1344,15 @@
     "theories: Postmodern Pastiche": "the king of appropriation",
     "anatomy: Suspended Drape": "strapless one in blue tulle"
   },
+  "vuitton-ss19": {
+    "materials: Leather & Skins": "the famous leather goods came back in white, neon and transparent plastic",
+    "materials: Plastics, Vinyl & Rubber": "a silver poncho with a transparent, shining bag",
+    "materials: Prints, Checks & Patchwork": "Pictures from The Wizard of Oz were printed on jackets",
+    "theories: Institutional Critique": "One appointment is not a changed institution",
+    "anatomy: Utilitarian Hardware": "Bags turned into vests and harnesses that are worn on the body",
+    "moment: Debut": "His first show took place on 21 June 2018",
+    "moment: New Creative Director": "Virgil Abloh became artistic director of menswear at Louis Vuitton in March 2018"
+  },
   "wales-bonner-aw23": {
     "materials: Wool & Tweed": "Ochre and black threads mix in a large straight coat",
     "materials: Knit & Jersey": "knitted dresses with a low waist",
@@ -1385,6 +1451,13 @@
     "anatomy: Monolithic Massing": "Wide Tan Top",
     "anatomy: Membrane and Transparency": "skin-toned bodysuits",
     "moment: Debut": "first collection with adidas Originals"
+  },
+  "ysl-aw65": {
+    "materials: Wool & Tweed": "Each one is a separate piece of wool jersey",
+    "materials: Silk & Satin": "Another version was pieced together from silk crêpe",
+    "theories: Minimalism & Reduction": "The dresses had no collar and no sleeves, and they fell straight from the shoulder to the knee",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "Manufacturers brought out cheap versions almost at once",
+    "anatomy: Geometric Abstraction": "A dress made of straight blocks is easy to imitate"
   },
   "zegna-ss20": {
     "materials: Recycled & Found Materials": "About 20 percent of the clothes used recovered wool or nylon",

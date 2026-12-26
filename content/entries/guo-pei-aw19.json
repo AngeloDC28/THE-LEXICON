@@ -1,0 +1,422 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "guo-pei-aw19",
+  "title": "Guo Pei AW 2019 Couture",
+  "subtitle": "Alternate Universe",
+  "year": 2019,
+  "season": "Couture-AW",
+  "published": "2026-12-26",
+  "summary_plain": "The Chinese couturier Guo Pei imagined life after death as a garden full of animals, crows and flowers. Twin sisters shared one enormous embroidered dress, and the last gown surrounded its wearer with a whole meadow. It was a proud display of handwork.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Embroidered Medallion",
+          "description": "Animals and figures fill a large circle in the shared skirt."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Joined Plaits",
+          "description": "The long hair of the twins meets in the middle of the dress."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Heavy Border",
+          "description": "A dark band runs along the very wide hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 57,
+          "label": "Embroidered Beast",
+          "description": "An imaginary creature sits between scrolls on the skirt."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Rows of Small Frills",
+          "description": "Narrow pleats go around the body like rings."
+        },
+        {
+          "x": 38,
+          "y": 57,
+          "label": "Pompom Trim",
+          "description": "Soft yellow balls decorate the side of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Crossed Dark Collar",
+          "description": "The wide collar closes like that of a kimono."
+        },
+        {
+          "x": 74,
+          "y": 55,
+          "label": "Open Sleeve",
+          "description": "The sleeve ends in a long embroidered bell."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Clouds and Animals",
+          "description": "Fine blue and gold thread covers the stiff skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Feathered Neckline",
+          "description": "Loose fibres stand up around the bare shoulders."
+        },
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Diagonal Beads",
+          "description": "Small shining dots run across the body in slanted lines."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Fluffy Hem",
+          "description": "The dress ends in a soft ring of feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Two Rows of Dolls",
+          "description": "Little figures in wide skirts are placed on the dress."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Round Ornament",
+          "description": "A dark medallion sits below the chest like a brooch."
+        },
+        {
+          "x": 20,
+          "y": 72,
+          "label": "Outlined Overskirt",
+          "description": "A thin black line follows every edge of the light cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Raised Scrolls",
+          "description": "Twisted cords form a pattern like carved plaster."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Pleated V Neck",
+          "description": "Thin folds cross the shoulders and open deeply."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Rolled Tiers",
+          "description": "The skirt is built from thick folds that lie sideways."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Ring Around the Body",
+          "description": "A light hoop with feathers surrounds the model like a shell."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "Drawn Figure",
+          "description": "A black line shows a small creature in a boat or shoe."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Black Bird",
+          "description": "A dark bird sits at the front edge of the hoop."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Monkey Face",
+          "description": "A large embroidered face looks out from the chest."
+        },
+        {
+          "x": 29,
+          "y": 42,
+          "label": "Striped Sleeves",
+          "description": "Black lines follow the swollen shape of the sleeve."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Open Net Skirt",
+          "description": "Loops form a net with small dark drops."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Giant Ruff",
+          "description": "A stiff collar of loops stands far beyond the shoulders."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Black Feathers",
+          "description": "Dark plumage seems to climb up over the white dress."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Fringed Hem",
+          "description": "Golden strips hang under the net of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Spiky Neckline",
+          "description": "Short dark feathers stand up along the top edge."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Lace of Flowers",
+          "description": "Large cut-out blossoms are joined into a stiff skirt."
+        },
+        {
+          "x": 51,
+          "y": 10,
+          "label": "Horned Headpiece",
+          "description": "Two decorated horns rise from a beaded cap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 29,
+          "label": "Red Heart",
+          "description": "A beaded heart with branches lies outside the chest."
+        },
+        {
+          "x": 51,
+          "y": 47,
+          "label": "Bird Nest",
+          "description": "A round nest with eggs is set into the waist."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Grey Fringe",
+          "description": "Dry-looking threads cover the whole dress like long grass."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Flower Bodice",
+          "description": "Large pale blossoms cover the body up to the neck."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Hill of Petals",
+          "description": "The skirt is a wide mound of flowers and fibres."
+        },
+        {
+          "x": 66,
+          "y": 60,
+          "label": "Hidden Insects",
+          "description": "Small dark and golden animals sit between the petals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 72,
+          "label": "Dark Oval Picture",
+          "description": "A figure from a dream is embroidered in blue and gold."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "Blue Flowers",
+          "description": "A line of blossoms runs down the front panel."
+        },
+        {
+          "x": 72,
+          "y": 46,
+          "label": "Embroidered Glove",
+          "description": "The pattern of the dress continues on the forearm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/guo-pei-aw19/guo-pei-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Meadow of Flowers",
+          "description": "Yellow and orange blossoms cover the dress completely."
+        },
+        {
+          "x": 46,
+          "y": 42,
+          "label": "Bird on the Arm",
+          "description": "A black bird rests quietly on the folded hands."
+        },
+        {
+          "x": 20,
+          "y": 60,
+          "label": "Green Frame",
+          "description": "A thick green border surrounds the figure like grass or a nest."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Guo Pei",
+    "designer": "Guo Pei",
+    "era": "2010s",
+    "politics": "Labour & Industry | Globalisation & Mixed Cultures",
+    "theories": "Craft and Technology | Surrealism and the Uncanny",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Feathers & Organic Matter | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Monolithic Massing | Prosthetic Extension | Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Guo Pei founded her studio in Beijing in the 1990s. Since 2016 she has shown in Paris as a guest of the official couture calendar, the first designer from Asia by birth and training to be invited in this way. The wider world had met her a year earlier, when Rihanna wore her yellow cloak at the Met Gala.\n\nShe showed Alternate Universe in early July 2019 at the Beaux-Arts de Paris, the old art school. The floor was covered with sand, and the models came through an arch of black branches with crows. Guo said that she had thought about death since she was a child. In this collection she drew it as a dream and as another place, not as an end. Crows stood for wisdom.\n\nThe show began with identical twins in a single dress, joined by a wide skirt and by their long plaits (look 1). Embroidered monkeys, snakes and imaginary beasts followed (looks 2, 3 and 8). One skirt carries rows of small dolls in crinolines (look 5). There are references to Elizabethan ruffs (look 9), to kimono shapes and to the bandages of a mummy. A grey dress has a red heart on the chest and a bird's nest at the waist (look 11).\n\nMuch of the pale fabric was made from the fibres of pineapple leaves, which have to be prepared by hand in seven steps. The final gown is a yellow garden inside a green frame, with a black bird on the arm (look 14). According to the report on the show, it had taken seven years.",
+    "strategy": "Guo Pei does not earn her living with shows like this one. She earns it with weddings and private orders in China. Her studio works for a circle of regular clients, some of whom pay in advance to belong to it. Beside the couture there are bridal clothes and a simpler line.\n\nThat explains the logic of Paris. A dress for twins is not for sale in any useful sense, and neither is a gown inside a flower bed. They show what her workroom can do. A mother who orders a wedding dress in Beijing buys a small part of this ability, and she also buys the fact that Paris has invited it.\n\nThere is a second purpose, which is more political. The label Made in China still means cheap and fast to many people. Guo's embroiderers work for months on one piece. Her famous yellow cloak needed about 50,000 hours according to one account. Every show in Paris contradicts the old picture.\n\nThe approach brought her a rare kind of success. In November of the same year the Victoria and Albert Museum in London invited her for a live event, her first show in Britain, and it presented pieces from this collection. A large exhibition in San Francisco followed in 2022. Her company does not publish sales, so we cannot say what the collection earned or lost.\n\nOur verdict is that the show worked as a very expensive business card. It cost years of labour and made her more a museum artist than a brand. For a house that lives from trust and private orders this is a sensible price.",
+    "critique": "This collection is overwhelming in a good way, and now and then it is only overwhelming.\n\nThe first look is a wonderful idea. Two women share one skirt (look 1), and nobody can say who is wearing it. They have to walk at the same speed. The dress is about closeness and also about a prison, and it needs no text to explain it. The last look is just as clear. In look 14 somebody stands in the middle of flowers that are as tall as a person. It could be a garden or a grave, and there is peace in both.\n\nPeople often admire Guo Pei for the number of hours. We find this the least interesting reason. Hours do not make a dress good. Look 8 is good because a monkey's face sits exactly where we expect a serious evening dress, and it looks back at us. Look 11 is good because the heart is outside the body and the nest lies where a child would grow. These are poems, and the embroidery is their handwriting.\n\nThe weaker pieces forget to choose. Look 2 has beasts, scrolls, pompoms, a swinging skirt and flowers in the hair, and the eye does not know where to rest. European history also appears a little too easily. The ruff of look 9 and the doll dress of look 5 are lovely, but they could belong to a costume for the stage.\n\nOne more thing is missing. The show speaks about all of life and death, and yet the casting was not very varied. A universe should have more kinds of people in it. Even so, few designers dare to be this serious about a fairy tale.",
+    "theory": "Ernest Becker was an American anthropologist. In The Denial of Death (1973) he argued that people build their whole culture around one fact that they do not like to mention. They know that they will die.\n\nAnimals live without this knowledge, he says, but we have to carry it. So we take part in projects that seem to last longer than we do. Becker counts almost everything here, from temples and skyscrapers to families, nations and religions. He calls it a hero system, because it lets a person feel valuable inside something that will remain. Psychologists have tested the idea since. In many experiments people who were reminded of death held on more firmly to the values of their own group. In daily life it is enough to think of a grandmother who embroiders a tablecloth and says that it is for the grandchildren.\n\nHaute couture is close to that tablecloth. The dress in look 14 is not made for one evening. It took seven years because its maker wants it to stay. The subject and the method say the same thing. The collection speaks of death, and the handwork answers it with time. Look 11 shows both sides together, since the heart is exposed and can be hurt, while the nest below promises new life.\n\nBecker helps to explain the serious feeling in this luxury. But the show disagrees with him on one point. He thinks that we deny death, and Guo Pei puts it at the centre and gives it flowers. Perhaps there is a calmer way to deal with it than he believed. His theory is also very large. If everything is a defence against death, from a cathedral to a hobby, the idea explains less than it seems to. And it says little about the many hands in the workroom. The gown will carry the name of the designer into the museum. Most of the people who sewed it will not be named."
+  },
+  "vibes": [
+    "animals and nature",
+    "myth and folklore",
+    "handcraft",
+    "covered or painted faces",
+    "grand evening gowns"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-couture/guo-pei/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Guo Pei Fall 2019 Couture Collection",
+      "author": "Amy Verner",
+      "publication": "Vogue Runway",
+      "date": "2019-07-04",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-couture/guo-pei"
+    },
+    {
+      "title": "Guo Pei Fall 2019 Couture, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2019-07-04",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-couture/guo-pei/slideshow/collection"
+    },
+    {
+      "title": "Guo Pei, Alternate Universe",
+      "publication": "IRK Magazine",
+      "date": "2019-07",
+      "type": "article",
+      "url": "https://irkmagazine.com/?p=2610"
+    },
+    {
+      "title": "Fashion in Motion: Guo Pei",
+      "publication": "Victoria and Albert Museum",
+      "date": "2019",
+      "type": "archive",
+      "url": "https://www.vam.ac.uk/articles/fashion-in-motion-guo-pei"
+    },
+    {
+      "title": "Guo Pei, gamechanger of Chinese couture",
+      "publication": "Sotheby's",
+      "type": "article",
+      "url": "https://www.sothebys.com/en/articles/guo-pei-gamechanger-of-chinese-couture"
+    },
+    {
+      "title": "Guo Pei on Rihanna and the Legion of Honor exhibition",
+      "publication": "W Magazine",
+      "date": "2022",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/fashion/guo-pei-rihanna-legion-of-honor-exhibition-couture-fantasy-interview"
+    },
+    {
+      "title": "Craftmakers: Guo Pei",
+      "publication": "UBS",
+      "type": "article",
+      "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/craftmakers/guo-pei.html"
+    },
+    {
+      "title": "Ernest Becker's Psychology of Religion Forty Years On",
+      "author": "Jonathan Jong",
+      "publication": "Zygon 49(4)",
+      "date": "2014",
+      "type": "article",
+      "url": "https://www.zygonjournal.org/article/id/14153/"
+    }
+  ]
+}

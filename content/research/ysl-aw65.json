@@ -1,0 +1,141 @@
+{
+  "id": "ysl-aw65",
+  "checked": "2026-12-26",
+  "photos": [
+    {
+      "file": "ysl-aw65-01.jpg",
+      "ref": "https://commons.wikimedia.org/wiki/File:Mondrian-2017-04-22-2.jpg",
+      "note": "Museum garment photo, Rijksmuseum. Grey Geezer, CC BY-SA 4.0. Resized.",
+      "h": "fb3fcf1ffcc3f8d1fccfdcc3fcd3fcd3fed3bed33ed3bad1bed1be401e46413c"
+    },
+    {
+      "file": "ysl-aw65-02.jpg",
+      "ref": "https://commons.wikimedia.org/wiki/File:Yves_saint_laurent,_vestito_corto,_parigi_collezione_a-i_1965.jpg",
+      "note": "Museum garment photo, Gemeentemuseum Den Haag. Sailko, CC BY 3.0. Resized.",
+      "h": "f4a0d87c1e4e0e661e671f651f671f663f225f235f337f313f32a726817c9d7c"
+    },
+    {
+      "file": "ysl-aw65-03.jpg",
+      "ref": "https://commons.wikimedia.org/wiki/File:1965_Mondrian_dress_by_Yves_Saint_Laurent_et_Pier_Mondrian_(Mus%C3%A9e_national_d%27art_moderne,_Paris).jpg",
+      "note": "Museum garment photo, Musée national d'art moderne, Paris. dalbera, CC BY 2.0. Resized.",
+      "h": "f600f000f020f018d018980a980a9a0a9a0a9802880098009800d800d800d000"
+    },
+    {
+      "file": "ysl-aw65-04.jpg",
+      "ref": "https://commons.wikimedia.org/wiki/File:Yves_Saint_Laurent_Mondrian_dress,_1965,_exhibited_at_the_Rijksmuseum_(26914608232).jpg",
+      "note": "Museum garment photo, Rijksmuseum. Eric de Redelijkheid, CC BY-SA 2.0. Resized.",
+      "h": "07861f819f019ea19f819f819f419f419f419f019f019f019f00be00b84097cb"
+    }
+  ],
+  "photos_verified": "2026-12-26",
+  "claims": [
+    {
+      "claim": "Designer of this show: Yves Saint Laurent, for his own house",
+      "in": "summary, provenance, strategy, critique",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian",
+        "https://museeyslparis.com/en/biography/lhommage-a-piet-mondrian"
+      ]
+    },
+    {
+      "claim": "The collection was shown on 6 August 1965 at 30 bis rue Spontini, when he was 29, after he had redesigned a large part of it",
+      "in": "provenance",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "The idea came from a book on Mondrian given by his mother for Christmas",
+      "in": "provenance",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "106 designs, 26 of them connected with Mondrian. The dresses had no collar and no sleeves",
+      "in": "provenance",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "The blocks of wool jersey were set into each other and joined from the inside so that no seam shows",
+      "in": "provenance, critique",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian",
+        "https://museeyslparis.com/en/biography/lhommage-a-piet-mondrian"
+      ]
+    },
+    {
+      "claim": "A silk crêpe version is pieced from separate fields. Mass manufacturers copied the design at once, and French Vogue used it on the cover in September 1965",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://collections.vam.ac.uk/item/O75489/the-mondrian-collection-cocktail-dress-yves-saint-laurent"
+      ]
+    },
+    {
+      "claim": "Roger Vivier made the black pumps with a square buckle",
+      "in": "provenance",
+      "sources": [
+        "https://museeyslparis.com/en/biography/lhommage-a-piet-mondrian",
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "Earrings in two colours, ball-shaped hats and a crocheted wedding gown belonged to the show",
+      "in": "provenance",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "Courrèges and Cardin were his rivals at the time, the response was very strong and the design was copied widely, especially in the United States",
+      "in": "strategy",
+      "sources": [
+        "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+      ]
+    },
+    {
+      "claim": "On 26 September 1966 he was the first couturier to open a ready-to-wear shop under his own name, at 21 rue de Tournon, with New York in 1968 and London a year later",
+      "in": "strategy",
+      "sources": [
+        "https://museeyslparis.com/en/biography/saint-laurent-rive-gauche"
+      ]
+    },
+    {
+      "claim": "The garments and museums described follow the photographs and their file pages",
+      "in": "provenance, critique, theory",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/Category:Mondrian_dresses"
+      ]
+    },
+    {
+      "claim": "Krauss reads the grid as the sign that modern art declares itself modern, silent and hostile to stories, and turns everything else into the past",
+      "in": "theory",
+      "sources": [
+        "https://www.tate.org.uk/research/tate-papers/12/the-grid-as-a-checkpoint-of-modernity"
+      ]
+    },
+    {
+      "claim": "The Tate article adds that Russian artists used the grid for social purposes",
+      "in": "theory",
+      "sources": [
+        "https://www.tate.org.uk/research/tate-papers/12/the-grid-as-a-checkpoint-of-modernity"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [
+    "Rosalind Krauss, Grids (1979), was read about in the Tate article and not in full.",
+    "An open photo of three Mondrian dresses on a rail in Bilbao was left out, because its page does not say whether they are dresses of 1965.",
+    "No sales figures for the collection were found."
+  ],
+  "photo_limits": {
+    "min": 4,
+    "min_long_side": 1000,
+    "min_short_side": 660,
+    "min_ratio": 0.66,
+    "max_ratio": 2,
+    "why": "1965 couture show before runway photo archives. These are the openly licensed museum photos of dresses from the collection that we could confirm."
+  }
+}

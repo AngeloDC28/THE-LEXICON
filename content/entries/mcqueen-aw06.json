@@ -1,0 +1,422 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-aw06",
+  "title": "Alexander McQueen AW 2006",
+  "subtitle": "The Widows of Culloden",
+  "year": 2006,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Alexander McQueen remembered the women left behind after a lost Scottish battle, with tartan, feathers and antlers. At the end a floating image of Kate Moss appeared in a glass pyramid. Many people see it as his most moving show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 12,
+          "label": "Wings and Nest",
+          "description": "Two dark wings rise above a small nest with eggs."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Golden Fur Collar",
+          "description": "A wide striped collar frames the white scarf."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Rough Tweed Skirt",
+          "description": "The brown wool follows the hips and ends below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 14,
+          "label": "Pale Neck Ruff",
+          "description": "A soft ring of ruffles closes the dress around the neck."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Full Smock Dress",
+          "description": "Checked cloth falls loose from a gathered yoke."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Layered Hem",
+          "description": "Stiff frills and tulle push the short skirt outwards."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Embroidered Front",
+          "description": "Dense beading hangs down the chest like a long necklace."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Loose Green Body",
+          "description": "Light green cloth falls straight down without a waist."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Ring of Feathers",
+          "description": "A thick band of green feathers surrounds the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Spread Wings",
+          "description": "Pale wings stand open on both sides of the head."
+        },
+        {
+          "x": 54,
+          "y": 39,
+          "label": "Dark Corset Belt",
+          "description": "A broad leather belt pulls the soft coat to the waist."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Rows of Cut Fur",
+          "description": "Short strips lie over each other from neck to knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 11,
+          "label": "Curved Wing Hat",
+          "description": "A single wing bends around the head and hides the eyes."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Feathered Bodice",
+          "description": "Small brown feathers cover the body in even rows."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Tiers of Feathers",
+          "description": "The skirt opens into heavy waves that reach the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Blue Bird Wings",
+          "description": "Wings with a blue shine sit on one side of the head."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Fur Coat",
+          "description": "The coat is cut so that the hair forms a woven pattern."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Dark Printed Dress",
+          "description": "Dark clouds and birds seem to cover the wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Large Knitted Collar",
+          "description": "The collar is thick enough to work like a short cape."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Laced Belt",
+          "description": "A black corset belt gives the wide knit a waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pinstripe Trousers",
+          "description": "Very wide trousers fold and drag around the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Leather Cap",
+          "description": "A smooth brown cap leans far over one eye."
+        },
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Scalloped Jacket",
+          "description": "The leather edge is cut into small rounded waves."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Tartan Skirt",
+          "description": "Red checks run at an angle and swing to one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Black Ruffles",
+          "description": "Pleated ruffles fill the neck of the jacket."
+        },
+        {
+          "x": 62,
+          "y": 35,
+          "label": "Tartan Jacket",
+          "description": "The checks turn on the diagonal and sharpen the waist."
+        },
+        {
+          "x": 46,
+          "y": 72,
+          "label": "Narrow Trousers",
+          "description": "The same cloth goes down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-10.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 29,
+          "label": "Plaid over the Shoulder",
+          "description": "The tartan crosses the chest like a Highland plaid."
+        },
+        {
+          "x": 39,
+          "y": 32,
+          "label": "Black Lace Arm",
+          "description": "Dark lace flowers climb over a thin transparent sleeve."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Gathered Tartan Skirt",
+          "description": "The cloth is pulled up on one side and shows cream tulle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "High Pleated Yoke",
+          "description": "Fine folds hold the black cloth close to the throat."
+        },
+        {
+          "x": 25,
+          "y": 45,
+          "label": "Attached Cape",
+          "description": "The back of the dress spreads like two dark wings."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Balloon Skirt",
+          "description": "The hem turns inwards and fills with air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 18,
+          "label": "Lace Veil on Antlers",
+          "description": "A long veil hangs over antlers and covers the face."
+        },
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Cream Lace Body",
+          "description": "The lace fits like a second skin from neck to hip."
+        },
+        {
+          "x": 49,
+          "y": 78,
+          "label": "Ruffled Train",
+          "description": "Many torn-looking frills run down into a train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Folded Shoulders",
+          "description": "Heavy cloth is crushed into large sleeves below the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Smocked Waist",
+          "description": "Tiny gathers hold all the cloth at the waist."
+        },
+        {
+          "x": 46,
+          "y": 65,
+          "label": "Swollen Floral Skirt",
+          "description": "The printed cloth bends under itself like a balloon."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw06/mcqueen-aw06-14.jpg",
+      "hotspots": [
+        {
+          "x": 20,
+          "y": 22,
+          "label": "Trailing Sleeve",
+          "description": "The very long sleeve floats upwards like white smoke."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Ruffled Gown of Light",
+          "description": "White ruffles appear blue inside the dark glass."
+        },
+        {
+          "x": 46,
+          "y": 85,
+          "label": "Fading Hem",
+          "description": "The dress loses its edge and melts into the dark."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "2000s",
+    "politics": "Colonialism & Diaspora",
+    "theories": "Hauntology (Fisher)",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Feathers & Organic Matter | Lace, Tulle & Sheers",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Alexander McQueen showed this collection in Paris on 3 March 2006. Its title names a real event. At Culloden, in the Scottish Highlands, the Jacobite army was defeated in 1746. McQueen, whose family had Scottish roots, asked what became of the widows.\n\nHe had worked on Scotland before. Highland Rape, in 1995, dealt with the landlords who drove people from their land. The new show returned to the theme in a sadder and less angry voice. He used a tartan of his own family name in black, red and yellow, which he took out only on rare occasions.\n\nThe cloth appears in many forms. There is a leather jacket over a tartan skirt (look 8), a slim tartan suit (look 9) and a dress wrapped over one shoulder like an old Highland plaid, with black lace on the arms (look 10). Tweed and golden browns recall the hunt. Whole wings stand on the head (looks 1, 4 and 6). A long gown is covered with feathers in small rows (look 5), and a lace dress is worn under a veil that hangs from antlers (look 12). Some of the pieces also remember the Second World War, with short battle jackets and model aeroplanes in the hair.\n\nThe wooden runway surrounded a glass pyramid. After the last model the lights went down. White smoke gathered inside the glass and turned into Kate Moss in a dress of ruffles, slowly turning in the air (look 14). Baillie Walsh made the image under McQueen's direction. Then she dissolved.",
+    "strategy": "In 2006 McQueen owned half of his company. The other half belonged to the Gucci Group, which wanted the young label to grow and finally earn money. This show served that plan in two ways.\n\nThe first was fame. The finale could be described in one sentence, and news reports did so within a day. Kate Moss had lost advertising contracts a few months earlier after a drug scandal. By giving her the most beautiful place in the show, McQueen stood by a friend and also made sure that newspapers outside fashion would write about it.\n\nThe second was the clothes. Under the wings and antlers there was a strong commercial offer of tweed suits, fitted coats, knitwear, boots and bags. A shop could take off the headpiece and sell the jacket.\n\nThe figures that we have come from the following years. The head of the parent group said that the label had reached profit as planned at the end of 2007. Women's clothes had once made 90 percent of the business and were then down to about half, because accessories and menswear had grown. By that time McQueen was cutting the budget of his shows in order to pay for advertising. He counted this one among his more elaborate productions, so we can say that it belonged to an expensive period that did not last. We have not found its cost or the orders it brought.\n\nOur verdict is that the show was worth its price as an investment in the name. It gave the house a picture that is still in use. The bill was high enough that he later chose to spend differently.",
+    "critique": "This is McQueen at his best, because the drama does not hide the clothes and the clothes do not need the drama.\n\nLook 10 proves it. A length of tartan crosses the chest and falls into a full skirt, and black lace climbs over the arms like a growing plant. The dress is a history lesson and a party dress at once. Look 5 is just as strong. Every small feather lies in its row, so that the body seems to have grown a coat of its own. In both cases an idea is carried by cutting and by patient handwork.\n\nThe hats are often remembered as the fantasy of the show. We see them as its most honest part. A pair of wings on a head is beautiful and it is also a dead bird. Looks 1 and 4 say in one image what the whole evening is about.\n\nWe are less sure about some of the middle. The grey cardigan in look 7 is good, but it could come from many houses. A few red suits, such as look 9, lean on the cloth and ask little of the cut. And the story itself is told from far away. The widows are only a mood here. We learn nothing about how they lived, and grief becomes very pretty.\n\nThe finale answers part of this doubt. Look 14 offers nothing to buy and nothing to touch. The figure appears, moves her sleeves like smoke and goes. Many shows end with their biggest dress. This one ended with an absence, and for that reason people who only know it from a short recording are still moved.",
+    "theory": "Judith Butler is an American philosopher who writes about whose lives are publicly mourned. The question runs through Precarious Life (2004) and Frames of War (2009).\n\nButler's idea is simple to state. A loss can only be felt as a loss if the life was seen as a life before. News, laws and pictures work like a frame around a photograph. They show us some people clearly and leave others outside. Those outside can die without anybody counting them. Think of a war memorial in a village square. It carries the names of the soldiers. The wives who ran the farms afterwards are usually not on the stone.\n\nThis show builds a memorial for the people who are missing from it. The title does not name the generals or the prince. It names the widows. Black lace lies over the tartan in look 10, because mourning is laid directly on the colours of the family. The pale lace dress in look 12 looks like that of a bride who still waits, and the veil hangs from the antlers of a hunted animal. Finally, look 14 gives a body made of light to somebody who is not there.\n\nClothes have their own trouble with memory, however. The historian Eric Hobsbawm showed in The Invention of Tradition (1983), a book he edited with Terence Ranger, that many old customs are younger than we think. An essay in it says this about the kilt. Other experts on tartan disagree strongly and point to much older Highland dress. For our show the quarrel is useful. The McQueen tartan is a design as well as an inheritance, and it was for sale. Butler can explain why it matters to grieve in public for forgotten people. The theory cannot promise that a beautiful dress does them justice."
+  },
+  "vibes": [
+    "tartan and checks",
+    "statement hats and headpieces",
+    "famous finale",
+    "hometown and heritage",
+    "animals and nature"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2006-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Fall 2006 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2006-03-03",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2006-ready-to-wear/alexander-mcqueen"
+    },
+    {
+      "title": "Alexander McQueen Fall 2006 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2006-03-03",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2006-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "McQueen and Tartan",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "archive",
+      "url": "https://www.metmuseum.org/perspectives/mcqueen-and-tartan"
+    },
+    {
+      "title": "Kate Moss graces Paris fashion show, in spirit",
+      "publication": "NZ Herald",
+      "date": "2006-03",
+      "type": "article",
+      "url": "https://www.nzherald.co.nz/lifestyle/kate-moss-graces-paris-fashion-show-in-spirit/4D25GUALPIXEB4DW42OFCGTVDM/"
+    },
+    {
+      "title": "Hail McQueen",
+      "publication": "W Magazine",
+      "date": "2008",
+      "type": "article",
+      "url": "https://www.wmagazine.com/story/alexander-mcqueen"
+    },
+    {
+      "title": "Review of Judith Butler, Frames of War",
+      "author": "Mazurski",
+      "publication": "InVisible Culture 16, University of Rochester",
+      "type": "article",
+      "url": "https://www.rochester.edu/in_visible_culture/Issue_16/reviews/mazurski/mazurski.html"
+    },
+    {
+      "title": "Pastiche (review of The Invention of Tradition)",
+      "author": "Norman Stone",
+      "publication": "London Review of Books",
+      "date": "1983",
+      "type": "review",
+      "url": "https://www.lrb.co.uk/v05/n13/norman-stone/pastiche"
+    },
+    {
+      "title": "The history of tartan",
+      "publication": "Country Life",
+      "type": "article",
+      "url": "https://www.countrylife.co.uk/country-life/history-tartan-60043"
+    }
+  ]
+}

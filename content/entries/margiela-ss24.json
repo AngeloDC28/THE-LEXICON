@@ -1,0 +1,424 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "margiela-ss24",
+  "title": "Maison Margiela SS 2024 Couture",
+  "subtitle": "Artisanal, under the bridge",
+  "year": 2024,
+  "season": "Couture-SS",
+  "published": "2026-12-26",
+  "summary_plain": "John Galliano built a shabby night bar under a Paris bridge and filled it with figures who moved like dolls. Tight corsets, padded hips and coats that only pretend to be wool made this one of the most admired couture shows of its decade.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Open Raincoat",
+          "description": "The wide coat is held closed by the hands at the waist."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Leather Corset",
+          "description": "A brown corset is visible below the black sweater."
+        },
+        {
+          "x": 60,
+          "y": 88,
+          "label": "High Laced Boots",
+          "description": "Shiny black boots end above thin dark stockings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Shrunken Cardigan",
+          "description": "The green knit is pulled tight below the bare shoulders."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Dark Round Shapes",
+          "description": "Two dark circles seem to sit on the hips."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Curtain of Fringe",
+          "description": "Long green threads fall from the hip to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Wide Lapel",
+          "description": "The lapel opens over a black sweater like a uniform coat."
+        },
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Pinched Waist",
+          "description": "One closure pulls the long coat into the waist."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Heavy Skirt",
+          "description": "The coat falls nearly to the shoe in one dark column."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 25,
+          "label": "Turned Collar",
+          "description": "The large collar lies over the shoulder like a small cape."
+        },
+        {
+          "x": 56,
+          "y": 34,
+          "label": "Folded Paper Card",
+          "description": "A small card or cloth is held against the chest."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Brown Overcoat",
+          "description": "The front hangs open and swings to one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Lace-Like Pattern",
+          "description": "Pale flowers cover the black jacket and the skirt."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Swollen Hips",
+          "description": "Padding under the skirt makes the body round like a vase."
+        },
+        {
+          "x": 83,
+          "y": 57,
+          "label": "Transparent Little Bag",
+          "description": "A thin bag hangs from the gloved hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Marbled Blouse",
+          "description": "Grey lines run over thin white cloth like ink in water."
+        },
+        {
+          "x": 77,
+          "y": 34,
+          "label": "Pearl-Edged Sleeve",
+          "description": "The huge sleeve ends in a border of small beads."
+        },
+        {
+          "x": 54,
+          "y": 51,
+          "label": "Black Lace Skirt",
+          "description": "Narrow lace covers the padded hips down to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 29,
+          "label": "Short Brown Jacket",
+          "description": "The rough jacket opens over a torn white shirt."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Cord Belt",
+          "description": "A simple cord closes the trousers at a very small waist."
+        },
+        {
+          "x": 42,
+          "y": 75,
+          "label": "Red Side Stripe",
+          "description": "A red line runs down the checked trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Rough Tweed Jacket",
+          "description": "The edges are frayed and the shoulders open at the seam."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Corduroy Skirt",
+          "description": "Thick brown ribs fall like cardboard to the calf."
+        },
+        {
+          "x": 43,
+          "y": 11,
+          "label": "Crushed Pale Hat",
+          "description": "Folded cloth leans over one side of the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pleated Wrap",
+          "description": "Fine brown ridges cross over the chest and the arms."
+        },
+        {
+          "x": 28,
+          "y": 56,
+          "label": "Wing of Cloth",
+          "description": "The coat spreads out from the wrist like a wing."
+        },
+        {
+          "x": 80,
+          "y": 46,
+          "label": "Brown Handbag",
+          "description": "A soft bag seems to be wrapped in shiny tape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 30,
+          "label": "Speckled Overcoat",
+          "description": "A heavy grey coat rests loosely on the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Red Leather Corset",
+          "description": "A wide red corset holds the waist over dark trousers."
+        },
+        {
+          "x": 47,
+          "y": 89,
+          "label": "Shiny Boots",
+          "description": "The laced boots reflect the light from the bridge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Curved Collar",
+          "description": "The dark coat has a round collar and very wide shoulders."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "White Stitches",
+          "description": "Rows of loose basting thread run down the front."
+        },
+        {
+          "x": 36,
+          "y": 49,
+          "label": "Pale Glove",
+          "description": "A long glove looks like a hand made of porcelain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Dark Fitted Jacket",
+          "description": "The jacket follows the corset and opens in a deep V."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Narrow Trousers",
+          "description": "The trousers become very thin towards the ankle."
+        },
+        {
+          "x": 35,
+          "y": 52,
+          "label": "Doll-Like Glove",
+          "description": "The pale glove has the colour of a doll."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Gathered Striped Top",
+          "description": "Blue and white cotton is pulled softly over the chest."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Tiny Blue Waist",
+          "description": "A plain blue band shows how narrow the waist is."
+        },
+        {
+          "x": 83,
+          "y": 50,
+          "label": "White Little Bag",
+          "description": "A small stiff bag hangs from the long glove."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss24/margiela-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Pleated Shirt Front",
+          "description": "The collar and buttons come from an ordinary shirt."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Blue Corset Band",
+          "description": "The smooth band presses the waist between the wide folds."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Full Striped Skirt",
+          "description": "The stripes meet at sharp angles in the skirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Maison Margiela",
+    "designer": "John Galliano",
+    "era": "2020s",
+    "politics": "The Body",
+    "theories": "The Grotesque and Abject | Craft and Technology",
+    "gender": "Womenswear | Menswear",
+    "materials": "Wool & Tweed | Lace, Tulle & Sheers | Padding & Quilting",
+    "geography": "Paris",
+    "anatomy": "Sartorial Restriction | Displaced Anatomy and Padding | Trompe l'Oeil (Body Illusion)",
+    "format": "Theatrical Show | Immersive Set"
+  },
+  "notes": {
+    "provenance": "Maison Margiela closed the couture week in Paris on 25 January 2024. It was the first time since 2020 that the house had a place on the couture calendar. The guests went down to the river on a wet night with a full moon and sat under the Pont Alexandre III. There John Galliano had built an old bar with worn floorboards, small tables and bentwood chairs.\n\nHis starting point was the photographer Brassaï, who walked through Paris at night in the 1920s and 1930s and took pictures of its lovers, gangs and night workers. Galliano added the painter Kees van Dongen and the narrow waists of the Belle Époque. The singer Lucky Love began the evening with a gospel choir. Then the models came. They did not simply walk. They shivered, limped and hesitated, as if somebody were pulling strings.\n\nThe team had worked for about a year. Corsets and padding changed the bodies of women and men alike (looks 2, 7 and 13). The masked faces shone like porcelain. Many cloths were not what they seemed. Some heavy coats were in truth light layers of organza and felt under wool crêpe, or printed chiffon under tulle. Tweed was treated with glue and boiled so that it shrank into its shape. Silicone made some fabric look wet. Pieces of lace were joined without visible seams, a method that the house calls seamlace.\n\nAt the end the actor Gwendoline Christie appeared in a corset dress with a shine like glass.",
+    "strategy": "Couture at Margiela is not a business in the normal sense. The house belongs to the Italian group OTB, and a few pieces made by hand over many months cannot carry such a company. The Artisanal line, as its couture is called, is there to make everything else interesting.\n\nBy this measure the evening was a triumph. The house took the last place of the week and had the talk to itself. The show was dark and strange, and the make-up and the walk could be enjoyed even by people who never look at a seam. In the spring famous guests ordered pieces for the Met Gala, and so the work had a second large stage.\n\nThe figures are friendly but modest. In 2024 sales at Maison Margiela grew by 4.6 percent at constant exchange rates. The turnover of the whole group fell by 4.4 percent to 1.8 billion euros. OTB praised the show in its annual report as one of the best of the decade. It did not say how much of the growth came from it, and we should not pretend to know. The cost of a year of handwork was not published either.\n\nThere is a further point. In December 2024 Galliano left after ten years, and his contract was not renewed. So the show that lifted the name belongs to the last year of his work there.\n\nOur verdict is that this was excellent value as advertising, because a small couture line made a middle-sized house the centre of the week. It also tied the fame to one man, and that is an expensive thing to lose.",
+    "critique": "This show deserves its fame, and it is also less innocent than its admirers say.\n\nThe clothes are the reason for the fame. Look 13 seems to be a simple striped cotton dress. Then we see the waist, which is so small that the dress becomes slightly frightening, and we see gloves that look like the skin of a doll. Look 9 is a coat of brown ridges that is torn, folded and spread over the arms like the wings of a moth. It is hard to say which part is old and which part is new. Galliano makes poverty look rich here, and the cutting is of a kind that very few people alive can do.\n\nThe coats are just as good. Some of them look like thick wool and are made of thin layers, and in look 3 we cannot tell from the picture what is true. This is a joke that only the wearer can feel, and we like couture best when it keeps a secret.\n\nBut we have doubts about the bodies. Women and men wore corsets here, and that is a real gain. Still, everybody is pressed into the same waist. Freedom here means that all may be laced. In look 5 the hips are so large and the waist is so narrow that the person almost turns into a vase.\n\nThe world of the bar is a second problem. Brassaï's people were poor, and some of them lived dangerously. We see their costumes without their lives.\n\nIt remains a masterpiece, because it wants to disturb us and it succeeds. A more polite show would have been forgotten by the summer.",
+    "theory": "Heinrich von Kleist was a German writer. In 1810 he published a short text with the title On the Marionette Theatre. In it a dancer explains to a surprised friend why he learns from puppets.\n\nA puppet, says the dancer, is more graceful than a person. It has a centre of gravity, and its arms and legs follow like pendulums. Most of all it has no vanity. It never thinks about how it looks. The friend remembers a boy who once made a beautiful movement by accident. When he tried to repeat it in front of a mirror, he failed every time and lost his charm. We all know this. As soon as somebody says that we should smile naturally for a photo, the smile becomes stiff.\n\nThis is a surprising key to the show. The models moved like jointed dolls, and their faces shone like porcelain. In looks 13 and 14 the white stockings and gloves cover the living skin, because the figure should look made and not born. The corset does a similar job. It takes away the small free movements of the back and gives the body one fixed centre. The people in the bar seem to have lost their will, and yet they are more expressive than a model with a normal walk.\n\nKleist also helps us to see the trick. These puppets were not without self-awareness at all. Every tremble was rehearsed. The show makes a perfect picture of innocence with the greatest possible skill, and Kleist's dancer might say that this cannot work. He says that grace is found only in a being with no consciousness or with an endless one, in the puppet or in the god. Galliano tries a third way, which is practice. The limit of the comparison is simple. A puppet feels nothing. Under the corset of look 5 there is a person who has to breathe."
+  },
+  "vibes": [
+    "corsets and cages",
+    "reshaped body",
+    "performance on the runway",
+    "trompe l'oeil",
+    "handcraft"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com, Giovanni Giannoni",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/maison-martin-margiela/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Maison Margiela Spring 2024 Couture Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2024-01-25",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/maison-martin-margiela"
+    },
+    {
+      "title": "Maison Margiela Spring 2024 Couture, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2024-01-25",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/maison-martin-margiela/slideshow/collection"
+    },
+    {
+      "title": "John Galliano, Maison Margiela Artisanal SS24",
+      "publication": "AnOther",
+      "date": "2024-01",
+      "type": "review",
+      "url": "https://www.anothermag.com/fashion-beauty/15383/john-galliano-maison-margiela-ss24-artisanal-show-review-couture"
+    },
+    {
+      "title": "Maison Margiela couture, Paris, Spring 2024",
+      "publication": "W Magazine",
+      "date": "2024-01",
+      "type": "article",
+      "url": "https://www.wmagazine.com/fashion/maison-margiela-couture-paris-spring-2024-john-galliano"
+    },
+    {
+      "title": "OTB presents its 2024 full year results",
+      "publication": "OTB",
+      "date": "2025-02-18",
+      "type": "press-release",
+      "url": "https://www.otb.net/news/otb-presents-its-2024-full-year-results"
+    },
+    {
+      "title": "John Galliano is leaving Maison Margiela",
+      "publication": "Dazed",
+      "date": "2024-12",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/63176/1/john-galliano-leaving-maison-martin-margiela-quit-exit-after-ten-years-dior-lvmh"
+    },
+    {
+      "title": "On the Marionette Theatre",
+      "author": "Heinrich von Kleist",
+      "publication": "libcom.org",
+      "date": "1810",
+      "type": "book",
+      "url": "https://libcom.org/library/marionette-theatre-heinrich-von-kleist"
+    },
+    {
+      "title": "Über das Marionettentheater",
+      "author": "Martin Swales",
+      "publication": "German Literature",
+      "type": "article",
+      "url": "https://sites.google.com/site/germanliterature/19th-century/kleist/ueber-das-marionettentheater"
+    }
+  ]
+}

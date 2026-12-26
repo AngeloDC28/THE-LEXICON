@@ -193,3 +193,8 @@ outcome is reasoned from what can be seen, and move on.
   max-mara-aw17, ferragamo-ss23, trussardi-aw22, mccartney-ss22). No sales
   could be read for Courrèges, and none of the eight has figures for the
   one collection. 156 shows on the new format.
+- 2026-12-26: round 25, eight new shows written in this format from the
+  start (ysl-aw65, mcqueen-aw06, vuitton-ss19, guo-pei-aw19, ize-aw20,
+  margiela-ss24, chanel-ss26, dior-ss26). No sales could be read for Yves
+  Saint Laurent or Guo Pei, and none of the eight has figures for the one
+  collection. 164 shows on the new format.

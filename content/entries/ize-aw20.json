@@ -1,0 +1,416 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ize-aw20",
+  "title": "Kenneth Ize AW 2020",
+  "subtitle": "Aso oke in Paris",
+  "year": 2020,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "The Nigerian designer Kenneth Ize brought handwoven cloth from his weavers to his first show in Paris. Naomi Campbell closed it in a striped, fringed coat. The show made a craft that needs no electricity look like the newest thing in the city.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Striped Short Coat",
+          "description": "Narrow handwoven stripes in green, orange and purple form the coat."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Small Matching Bag",
+          "description": "A tiny bag nearly disappears in front of the same stripes."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Red and Black Trousers",
+          "description": "Uneven stripes run down to a fringed hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Quilted Brown Jacket",
+          "description": "Soft quilting makes the formal jacket look warm and light."
+        },
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Purple Scarf",
+          "description": "A long strip hangs down the front like a second lapel."
+        },
+        {
+          "x": 67,
+          "y": 68,
+          "label": "Fringed Bag",
+          "description": "Loose threads in many colours swing below the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Quilted Overall",
+          "description": "Wide stripes of padded cloth cover the body in one piece."
+        },
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Wide Striped Collar",
+          "description": "Thin bright lines on the collar frame the green scarf."
+        },
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Belt Bag with Fringe",
+          "description": "The threads fall from the waist to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Yellow and Black Jacket",
+          "description": "The sharp jacket follows the strong vertical stripes."
+        },
+        {
+          "x": 34,
+          "y": 64,
+          "label": "Hanging Threads",
+          "description": "The sleeves end in long threads of unfinished yarn."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Matching Trousers",
+          "description": "The stripes continue down to the fringe at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Yellow Scarf",
+          "description": "A simple flat scarf divides the blue shirt."
+        },
+        {
+          "x": 27,
+          "y": 72,
+          "label": "Loose Strips",
+          "description": "Long pieces of cloth fly beside the legs."
+        },
+        {
+          "x": 69,
+          "y": 75,
+          "label": "Checked Bag",
+          "description": "A soft bag of checked cloth is tied into a knot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Green Knitted Vest",
+          "description": "Small waves are knitted in green, blue and black."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Striped Woven Trousers",
+          "description": "Pink and green lines run down to loose threads."
+        },
+        {
+          "x": 36,
+          "y": 46,
+          "label": "Round Charm",
+          "description": "A small round ornament hangs at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Pink Jacket",
+          "description": "The very bright wool jacket has a dark blue inner panel."
+        },
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Striped Tie",
+          "description": "A narrow tie turns the outfit into a playful uniform."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Patterned Trousers",
+          "description": "A small purple pattern repeats all over the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Fitted Knit Top",
+          "description": "A fine knitted pattern follows the body very closely."
+        },
+        {
+          "x": 70,
+          "y": 56,
+          "label": "Knotted Fringed Bag",
+          "description": "Striped cloth is tied together and opens into long fringe."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Knitted Trousers",
+          "description": "The pattern of the top goes on without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Purple Knit",
+          "description": "The colour moves slowly from purple into red."
+        },
+        {
+          "x": 49,
+          "y": 43,
+          "label": "Golden Belt",
+          "description": "A twisted chain holds a round stone at the waist."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Skirt over Trousers",
+          "description": "A knee-long skirt is worn above narrow trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Bright Checked Jacket",
+          "description": "Turquoise and pink checks cover the double-breasted jacket."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Striped Scarf",
+          "description": "A folded scarf crosses inside the open collar."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Pale Blue Checks",
+          "description": "A second, larger check ends in fringe at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Green Tunic",
+          "description": "The wide tunic falls straight like a traditional buba."
+        },
+        {
+          "x": 61,
+          "y": 75,
+          "label": "Knotted Cloth Bag",
+          "description": "The long striped bag nearly touches the ground beside the leg."
+        },
+        {
+          "x": 48,
+          "y": 91,
+          "label": "Yellow Slippers",
+          "description": "The decorated shoes add a warm colour at the end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-12.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Patterned Suit",
+          "description": "Orange stars and blue lines cover the jacket and the trousers."
+        },
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Sharp White Shirt",
+          "description": "A long pointed collar opens over the lapels."
+        },
+        {
+          "x": 68,
+          "y": 72,
+          "label": "Handbag with Long Fringe",
+          "description": "Pale threads hang down from a small leather top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Checked Tunic",
+          "description": "Small diamonds are woven in white, brown and green."
+        },
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Straight Wide Sleeve",
+          "description": "The sleeve has no cuff and hangs open."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Matching Trousers",
+          "description": "The same cloth makes a complete and quiet outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ize-aw20/ize-aw20-14.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Striped Trench Coat",
+          "description": "Red, green and white stripes give a classic coat new energy."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Tied Belt",
+          "description": "The belt is made of the same cloth and knotted in front."
+        },
+        {
+          "x": 46,
+          "y": 64,
+          "label": "Fringed Hem",
+          "description": "Loose ends of yarn move above the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Kenneth Ize",
+    "designer": "Kenneth Ize",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures | Labour & Industry",
+    "theories": "Globalisation and Diaspora",
+    "gender": "Womenswear | Menswear",
+    "materials": "Knit & Jersey | Prints, Checks & Patchwork | Padding & Quilting",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Kinetic Movement",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Kenneth Ize showed in Paris for the first time on 24 February 2020, at the Palais de Tokyo. He was 29 years old. His family comes from Nigeria and he grew up in Vienna, where he studied fashion under Hussein Chalayan, among others. In 2019 he reached the final round of the LVMH Prize, and this made the step to Paris possible.\n\nThe heart of his work is aso oke, a cloth that the Yoruba people weave in narrow strips and wear on important days. Ize buys the yarn on the market in Lagos, and the weavers decide with him how the colours will meet. Their looms need no electricity. For this show the cloth became jackets, trousers, bags and coats with long fringes (looks 1, 2 and 4). Some of it was quilted, as in the overall of look 3.\n\nHe mixed it with fabrics from other places. There were embroidered textiles from Austria, because Nigerian families used to travel there in the 1960s to buy cloth for celebrations, and there was denim from Japan. Knitwear with small wave patterns made whole suits (looks 8 and 9). A long tunic with trousers follows the shape of buba and sokoto, the traditional outfit of Yoruba men (looks 11 and 13).\n\nThe memory behind it is a Sunday. Ize thought of his mother on her way to church in her best clothes, and of the matching outfits that the children wore. Imaan Hammam opened the show. Naomi Campbell, who had supported him before in Lagos, closed it in a belted coat of red, green and white stripes (look 14).",
+    "strategy": "For a small label the step to Paris is a bet. The show costs a lot of money, and the buyers have dozens of other appointments. Ize had one strong card. Nobody else had this cloth.\n\nHe played it well. The stripes could be recognised at once, and they could not easily be copied by a machine. Famous models gave the pictures a wide audience, and Naomi Campbell at the end was worth more than an advertising campaign. The collection was also easier to wear than its colours suggest, with real jackets, shirts and trousers for men and women. Women already bought many of his men's pieces.\n\nThe difficulty lay in the same place as the strength. Handweaving is slow. On the evening of the show Ize was openly looking for money in order to grow. He found an investor, a fund for African designers that put in 520,000 euros. It did not end well. In the summer of 2022 he paused the label. He said that he had orders of almost half a million euros and no means to produce them, that a delivery company had lost two shipments of his fabric and that a partner in Italy had not paid. He put his own savings into the weaving workshop. The fund spoke of irreconcilable differences about finance, and both sides went to arbitration.\n\nOur verdict is that the show did its job and the business behind it was not ready for the success. It won attention, orders and an investor within a short time. Then it became clear that applause does not pay for yarn. The case is a warning for everybody who praises craft and forgets the cash that it needs.",
+    "critique": "This is a joyful debut, and its best quality is that the cloth is treated as normal.\n\nMany designers use a handwoven fabric like a souvenir. They put it on a simple shape and ask us to respect it. Ize cuts it into a sharp double-breasted jacket (look 4), lets the unfinished threads hang from sleeves and hems and sends it down the runway at full speed. The black and yellow stripes are nearly aggressive. This cloth does not want to be protected. It wants to go out.\n\nHis feeling for colour is exceptional. In look 1 green, orange and purple stripes stand above red and black ones. They should fight, and they do fight a little, and the result is still in balance. Look 10 puts a loud check over a pale blue one. We would not dare to do it, and we are glad that he did.\n\nThe show was often described as a celebration of tradition. We think this praise is too small. Look 13 takes the plain old form of tunic and trousers, and it is the most modern outfit of the evening, because nothing on it is unnecessary.\n\nThe knitwear is less convincing. Looks 8 and 9 have an interesting surface, but the machine-made cloth lies flat on the body and loses the depth of the weaving. The strips of cloth around the legs in look 5 seem to come from another idea. There were also nearly no dresses, and the tailoring sometimes repeats itself.\n\nThese are the small faults of a young label. The large achievement remains. After this show it was hard to say that weaving belongs to the past.",
+    "theory": "Achille Mbembe is a historian and philosopher who was born in Cameroon and works in South Africa. In a short essay with the title Afropolitanism (2005) he describes a way of being African and at home in the world at the same time.\n\nMany people imagine Africa as a place with fixed traditions that were later disturbed from outside. Mbembe answers that this picture is wrong. People on the continent have always moved, traded, mixed and settled again. Food, clothes and languages show it. He speaks of an awareness that the elsewhere is present in the here, and that this also works in the other direction. The word joins African with cosmopolitan. We know the experience in small forms. A child of two countries may cook one grandmother's soup with vegetables from the other one's garden, and nobody at the table asks which half is real.\n\nThe show is built like this kitchen. Yoruba cloth is cut by somebody who learned his trade in Vienna. The embroidery comes from Austria, but it is not foreign, because Nigerian families had already made it part of their own feasts. In look 13 a traditional outfit walks through a Paris museum and needs no explanation. In look 14 stripes from a hand loom become a trench coat, a British invention. We cannot pull these threads apart, and for that reason the clothes fit Mbembe's idea so well.\n\nThe idea has its problems too. Others have asked who can live like this. A person with the right passport moves freely between Lagos, Vienna and Paris. A weaver may not get a visa. Mbembe himself says that the meetings of the past were not always peaceful. The later story of the label shows a similar limit. The cloth was welcome everywhere, but the money, the transport and the contracts were much harder to bring together. Being at home in the world is easier for an image than for a small company."
+  },
+  "vibes": [
+    "handcraft",
+    "bold colour",
+    "hometown and heritage",
+    "relaxed tailoring",
+    "clashing mixes"
+  ],
+  "photo_credit": "Shoji Fujii / Courtesy of Kenneth Ize",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/kenneth-ize/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Kenneth Ize Fall 2020 Ready-to-Wear Collection",
+      "author": "Chioma Nnadi",
+      "publication": "Vogue Runway",
+      "date": "2020-02-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/kenneth-ize"
+    },
+    {
+      "title": "Kenneth Ize Fall 2020 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2020-02-24",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/kenneth-ize/slideshow/collection"
+    },
+    {
+      "title": "For my Paris debut I have gone back to my roots",
+      "publication": "British Vogue, via MyJoyOnline",
+      "date": "2020-02",
+      "type": "interview",
+      "url": "https://www.myjoyonline.com/for-my-paris-debut-ive-gone-back-to-my-roots-kenneth-ize-on-the-craft-behind-his-aw20-collection/"
+    },
+    {
+      "title": "Kenneth Ize RTW Fall 2020",
+      "publication": "WWD, via Yahoo",
+      "date": "2020-02-24",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/kenneth-ize-rtw-fall-2020-233816901.html"
+    },
+    {
+      "title": "With his label on hiatus, Kenneth Ize plots his next move",
+      "publication": "WWD, via Yahoo",
+      "date": "2023-01-04",
+      "type": "interview",
+      "url": "https://www.yahoo.com/lifestyle/exclusive-label-hiatus-kenneth-ize-180500753.html"
+    },
+    {
+      "title": "Afropolitanism as an ethical and political stance: Achille Mbembe",
+      "publication": "poco.lit.",
+      "date": "2020-06-22",
+      "type": "article",
+      "url": "https://pocolit.com/en/2020/06/22/afropolitanism-as-ethico-political-stance-achille-mbembe/"
+    },
+    {
+      "title": "Pluralising globality: Afropolitanism as epistemic self-assertion",
+      "publication": "Open Library of Humanities",
+      "date": "2025",
+      "type": "article",
+      "url": "https://olh.openlibhums.org/article/id/18059/"
+    }
+  ]
+}

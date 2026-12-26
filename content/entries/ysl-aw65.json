@@ -1,0 +1,172 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ysl-aw65",
+  "title": "Yves Saint Laurent AW 1965 Couture",
+  "subtitle": "The Mondrian dresses",
+  "year": 1965,
+  "season": "Couture-AW",
+  "published": "2026-12-26",
+  "summary_plain": "Yves Saint Laurent turned Piet Mondrian's paintings into straight wool dresses with black lines and blocks of colour. The dresses became famous within weeks, were copied everywhere, and are still the best known meeting of fashion and modern art.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ysl-aw65/ysl-aw65-01.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 21,
+          "label": "Yellow Corner",
+          "description": "One bright block at the shoulder is the only colour on the dress."
+        },
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Off-Centre Cross",
+          "description": "Two black bars meet high on the chest and slightly to the side."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Pale Wool Field",
+          "description": "The wide empty area keeps the whole design calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ysl-aw65/ysl-aw65-02.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 15,
+          "label": "Red Shoulder",
+          "description": "A warm red block takes the place of the yellow one."
+        },
+        {
+          "x": 42,
+          "y": 21,
+          "label": "Dark Horizontal Bar",
+          "description": "The band runs across the chest and ignores the waist."
+        },
+        {
+          "x": 42,
+          "y": 87,
+          "label": "Closing Hem Band",
+          "description": "A dark border ends the dress like the frame of a picture."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ysl-aw65/ysl-aw65-03.jpg",
+      "hotspots": [
+        {
+          "x": 20,
+          "y": 48,
+          "label": "Large Red Panel",
+          "description": "The biggest block of colour sits over the front of the body."
+        },
+        {
+          "x": 22,
+          "y": 78,
+          "label": "Yellow Hem",
+          "description": "A thin strip of yellow closes the dress at the bottom."
+        },
+        {
+          "x": 78,
+          "y": 40,
+          "label": "Painting by Mondrian",
+          "description": "The real painting hangs beside the dress and has sharper, less even fields."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ysl-aw65/ysl-aw65-04.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Straight Loose Shape",
+          "description": "The dress falls from the shoulder and does not hold the waist."
+        },
+        {
+          "x": 54,
+          "y": 41,
+          "label": "Black Hem Band",
+          "description": "The dark line at the knee makes the short length very clear."
+        },
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Vertical Black Line",
+          "description": "One long line follows the front and bends a little with the body."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Saint Laurent",
+    "designer": "Yves Saint Laurent",
+    "era": "1960s",
+    "politics": "Class & Taste",
+    "theories": "Minimalism & Reduction | Trickle-Down and Bubble-Up Dynamics",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Silk & Satin",
+    "geography": "Paris",
+    "anatomy": "Geometric Abstraction",
+    "format": "Salon Presentation"
+  },
+  "notes": {
+    "provenance": "Yves Saint Laurent showed this couture collection on 6 August 1965 in his salons at 30 bis rue Spontini in Paris. He had just turned 29. About a month before the date he was unhappy with his work and designed a large part of it again.\n\nThe new idea came from a book about Piet Mondrian that his mother had given him for Christmas. Mondrian was a Dutch painter who used only straight black lines, white fields and a few pure colours. Of the 106 designs in the collection, 26 took up this language. The dresses had no collar and no sleeves, and they fell straight from the shoulder to the knee.\n\nThey look as simple as a flag, but they were hard to make. The coloured blocks are not printed. Each one is a separate piece of wool jersey, set into its neighbours and joined from the inside, so that the seams cannot be seen. Another version was pieced together from silk crêpe. The models wore black pumps with a square buckle by Roger Vivier, earrings in two colours and hats shaped like balls. A crocheted wedding gown was also part of the show.\n\nThere are no freely usable runway photos of that day. Our pictures show dresses from the collection as they were photographed later in museums in Amsterdam, The Hague and Paris. Look 3 shows a dress on the wall beside a painting by Mondrian. The number of a look on this page is the number of our photo, not its place in the show.",
+    "strategy": "In 1965 Saint Laurent needed a sign that everyone could read. His house was only a few years old, and André Courrèges and Pierre Cardin were seen as the designers of the future. The Mondrian dress answered them with one picture that worked from across a street and in a small black and white photo.\n\nIt was very good publicity. The response was enormous, and a leading French fashion magazine put a dress from the collection on its September cover. The design needed no caption, because the art did the explaining.\n\nThe weak point was just as clear. A dress made of straight blocks is easy to imitate. Manufacturers brought out cheap versions almost at once, above all in the United States, and the house had no control over them. The fame went to Saint Laurent. Much of the money went to others. We have found no sales figures for the collection, so nobody should claim an exact profit.\n\nWhat came next looks like a lesson learned. On 26 September 1966 he opened a shop for ready-to-wear under his own name on the rue de Tournon, the first couturier to do so. It had its own designs, not weaker copies of couture. Shops in New York and London followed. We cannot prove that the copied dresses caused this step, but they had shown how many women wanted his ideas at a lower price.\n\nOur verdict is that the collection was a triumph for the name and a missed sale for the company. It cost him control of his best known design, and it showed him where his future customers were.",
+    "critique": "This is a great dress and a much less radical one than its legend says.\n\nThe greatness lies in the proportions. In look 1 the black cross does not sit in the middle of the body. The horizontal bar runs above the bust and the vertical bar moves a little to the side, so the large pale field below stays calm and wide. Only one yellow corner disturbs it. Look 2 repeats the plan with red, and the whole mood becomes warmer. Such small moves show an exact eye.\n\nThe making deserves equal praise. Wool jersey wants to stretch and the body is round, yet the lines stay straight. The difficulty is hidden so well that a visitor may think of a printed poster. We admire this modesty, because the skill serves the picture and does not ask for applause.\n\nPeople often say that the dress brought modern art into daily life. We think this is only half right. Mondrian had finished these ideas decades earlier, and he had been dead for more than twenty years. The dress did not explain his painting. It borrowed the most memorable part, and look 3 makes the difference plain. The painting on the right is tense and uneven at its edges. The dress beside it is neat and friendly.\n\nThere is another weakness. The straight sack gives the wearer very little. She carries the picture and disappears a bit behind it. Still, few garments can be recognised after one second and sixty years. That is why the dress lasts. It is a perfect sign, and a sign is not the same thing as a revolution.",
+    "theory": "Rosalind Krauss is an American art historian who asked why so many modern artists kept drawing the same thing. Her answer is in the essay Grids (1979). A grid is a net of straight lines that cross, like the squares in a school notebook.\n\nKrauss says that the grid was the badge of modern art. A picture of a tree tells you about a tree. A grid tells no story and copies nothing in nature. It is flat and regular, and it says that art has its own rules. It also has a will to silence, because it keeps words and stories out. In this way it seemed to push everything before it into the past. You can feel the effect in a new office with a glass front. The straight lines tell you that this place belongs to today, even before you know what people do there.\n\nThis helps us to see why the dresses worked so fast. In looks 1 and 2 the bars do not follow the waist, the bust or the hips. They ignore the old map of a woman's dress and draw a new one, and because of this the wearer looks modern at once. No flower, bow or button tells us about her age, her wealth or her evening.\n\nBut a dress breaks the silence that Krauss describes. A painting hangs still, as in look 3. A dress is worn by somebody who walks, sits and talks, and the straight lines bend with her. The grid also became a story after all, about a young designer, a famous painter and a season. There is a further limit. Later scholars have pointed out that some artists, for example in Russia, used the grid for social aims and not only for pure art. Fashion is a similar case. Here the grid did not keep the world out. It went shopping, and it was copied thousands of times."
+  },
+  "vibes": [
+    "art and artists",
+    "bold colour",
+    "black and white",
+    "pictures on clothes",
+    "handcraft"
+  ],
+  "photo_credit": "Museum garment photos, not runway photos, resized. Look 1: Grey Geezer, Rijksmuseum, CC BY-SA 4.0. Look 2: Sailko, Gemeentemuseum Den Haag, CC BY 3.0. Look 3: dalbera, Musée national d'art moderne, CC BY 2.0. Look 4: Eric de Redelijkheid, Rijksmuseum, CC BY-SA 2.0",
+  "image_source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Mondrian_dresses"
+  },
+  "sources": [
+    {
+      "title": "The Mondrian revolution",
+      "publication": "Musée Yves Saint Laurent Paris",
+      "type": "archive",
+      "url": "https://museeyslparis.com/en/stories/la-revolution-mondrian"
+    },
+    {
+      "title": "Homage to Piet Mondrian",
+      "publication": "Musée Yves Saint Laurent Paris",
+      "type": "archive",
+      "url": "https://museeyslparis.com/en/biography/lhommage-a-piet-mondrian"
+    },
+    {
+      "title": "SAINT LAURENT rive gauche",
+      "publication": "Musée Yves Saint Laurent Paris",
+      "type": "archive",
+      "url": "https://museeyslparis.com/en/biography/saint-laurent-rive-gauche"
+    },
+    {
+      "title": "Cocktail dress, the Mondrian collection",
+      "publication": "Victoria and Albert Museum",
+      "type": "archive",
+      "url": "https://collections.vam.ac.uk/item/O75489/the-mondrian-collection-cocktail-dress-yves-saint-laurent"
+    },
+    {
+      "title": "The Grid as a Checkpoint of Modernity",
+      "publication": "Tate Papers 12",
+      "type": "article",
+      "url": "https://www.tate.org.uk/research/tate-papers/12/the-grid-as-a-checkpoint-of-modernity"
+    },
+    {
+      "title": "Mondrian dresses, museum photographs",
+      "publication": "Wikimedia Commons",
+      "type": "archive",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mondrian_dresses"
+    }
+  ]
+}

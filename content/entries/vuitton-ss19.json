@@ -1,0 +1,427 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-ss19",
+  "title": "Louis Vuitton SS 2019",
+  "subtitle": "Virgil Abloh's first show",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Virgil Abloh's first menswear for Louis Vuitton walked down a rainbow in the gardens of the Palais Royal in Paris. He was the first Black designer in the job, and he filled the seats with students as well as stars.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Wide White Jacket",
+          "description": "A formal double-breasted cut hangs loose from broad shoulders."
+        },
+        {
+          "x": 29,
+          "y": 69,
+          "label": "White Bag with Chain",
+          "description": "A classic travel bag loses its colour and gains a heavy chain."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Folding Trousers",
+          "description": "The legs are so wide that they break over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Crossed Straps",
+          "description": "Thin straps cross the chest and carry the bag behind."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Large Front Pocket",
+          "description": "A flat pocket sits on the sweater like a pouch."
+        },
+        {
+          "x": 41,
+          "y": 72,
+          "label": "Cargo Pockets",
+          "description": "Big pockets make the pale trousers stand out at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Bag on the Chest",
+          "description": "A small round bag is worn high across the jacket."
+        },
+        {
+          "x": 62,
+          "y": 34,
+          "label": "Clean White Jacket",
+          "description": "One button and a long lapel keep the tailoring simple."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Loose Straight Leg",
+          "description": "The trousers fall in a calm line onto the trainers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "White Poncho",
+          "description": "Light cloth covers the arms and the whole body."
+        },
+        {
+          "x": 27,
+          "y": 60,
+          "label": "Flying Edge",
+          "description": "The side opens and catches the wind with every step."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Soft Trousers",
+          "description": "The thin fabric creases like that of a tracksuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Raised Pockets",
+          "description": "Square pockets stand out from the jacket like small boxes."
+        },
+        {
+          "x": 39,
+          "y": 53,
+          "label": "Red Glove",
+          "description": "A sudden red ends the white part of the show."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "White Work Trousers",
+          "description": "Seams at the knee come from practical clothing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Padded Vest",
+          "description": "Quilted lines recall protective vests without their weight."
+        },
+        {
+          "x": 72,
+          "y": 31,
+          "label": "Pocket on the Sleeve",
+          "description": "A small bag is fixed to the upper arm."
+        },
+        {
+          "x": 33,
+          "y": 65,
+          "label": "Hanging Strap",
+          "description": "A long loose strap swings freely beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Tie-Dye Jacket",
+          "description": "Pink, blue and black run into each other like water."
+        },
+        {
+          "x": 34,
+          "y": 70,
+          "label": "Shining Clear Bag",
+          "description": "The transparent plastic changes its colour in the sunlight."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Yellow Trousers",
+          "description": "A strong plain yellow holds the busy top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 28,
+          "label": "Striped Dye",
+          "description": "Black and white streaks cover the soft hooded top."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Red Belt Bag",
+          "description": "Several pouches are joined into one wide belt."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Matching Trousers",
+          "description": "The same pattern runs down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Leather Trench Coat",
+          "description": "Thick brown leather keeps the shape of a classic raincoat."
+        },
+        {
+          "x": 35,
+          "y": 66,
+          "label": "Tall Leather Bag",
+          "description": "The bag has the same colour as the coat."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "Red Underneath",
+          "description": "Shirt, trousers and shoes form a single red line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Orange Pocket Vest",
+          "description": "The vest is made almost only of pockets."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Bright Blue Shirt",
+          "description": "A simple long shirt works as a calm background."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Wide Blue Trousers",
+          "description": "The light cloth is gathered and tied below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 24,
+          "label": "Dark Harness",
+          "description": "A flat harness follows the shoulders over the shirt."
+        },
+        {
+          "x": 31,
+          "y": 71,
+          "label": "Clear Green Bag",
+          "description": "The bag looks like coloured glass with its own chain."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Purple Shirt",
+          "description": "The shirt is cut wide and falls over the shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Poppy Print",
+          "description": "Red flowers from the famous field cover the jacket."
+        },
+        {
+          "x": 61,
+          "y": 37,
+          "label": "Printed Girl",
+          "description": "A picture of a sleeping girl lies on the front pocket."
+        },
+        {
+          "x": 26,
+          "y": 68,
+          "label": "Small Trunk",
+          "description": "A hard box in the old house pattern becomes a handbag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Knitted Landscape",
+          "description": "A sky, a wood and small figures are worked into the wool."
+        },
+        {
+          "x": 54,
+          "y": 43,
+          "label": "Yellow Brick Road",
+          "description": "The path from the story runs around the waist."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Black Wide Trousers",
+          "description": "Plain dark trousers leave all the attention to the picture."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss19/vuitton-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Silver Poncho",
+          "description": "Metallic cloth reflects the blue ground and the sky."
+        },
+        {
+          "x": 61,
+          "y": 24,
+          "label": "Round Badge",
+          "description": "An orange and blue badge recalls a space uniform."
+        },
+        {
+          "x": 26,
+          "y": 69,
+          "label": "Rainbow Plastic Bag",
+          "description": "Clear plastic breaks the light into many colours."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "designer": "Virgil Abloh",
+    "era": "2010s",
+    "politics": "Race & Representation | Class & Taste",
+    "theories": "Institutional Critique",
+    "gender": "Menswear",
+    "materials": "Leather & Skins | Plastics, Vinyl & Rubber | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Utilitarian Hardware",
+    "format": "Runway | Site-Specific",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Virgil Abloh became artistic director of menswear at Louis Vuitton in March 2018, at the age of 37. His parents had come to the United States from Ghana. He was trained as an architect, had worked for years with Kanye West and had founded the label Off-White. He had never studied fashion.\n\nHis first show took place on 21 June 2018 in the gardens of the Palais Royal in Paris. The runway was one very long strip in the colours of the rainbow. About a thousand invited guests sat along it in a single row. Behind them stood more than a thousand students, whom Abloh had asked to come. On each seat lay a map with the birthplaces of the models and of their parents, and a small dictionary from A to Z in which he explained his ideas.\n\nThe show began in pure white. Light that passes through a prism breaks into all colours, and the collection followed this plan. The first suit is double-breasted and very wide, with a white bag on a white chain (look 1). Then came earth colours and pale green (look 6), tie-dye (looks 7 and 8), red, orange and blue (looks 9 and 10). Bags turned into vests and harnesses that are worn on the body. Pictures from The Wizard of Oz were printed on jackets and knitted into sweaters (looks 12 and 13). The last outfit was a silver poncho with a transparent, shining bag (look 14).\n\nWhen it was over, Abloh ran to his old friend West, and the two of them held each other and cried.",
+    "strategy": "Louis Vuitton did not hire Abloh to save the business. It was already one of the strongest names in luxury. It hired him to stay young.\n\nHe brought an audience with him from music and from his own label Off-White. The show was built for these people. The rainbow made every photo recognisable. The students gave him a crowd of future customers who would remember that they had been let in. The maps and the dictionary gave everybody the story ready to tell.\n\nThe product was planned just as well. Nearly every outfit carried a bag, a harness or a pouch, and the famous leather goods came back in white, neon and transparent plastic with heavy chains. These are small changes to objects that the factories already knew. Abloh liked to say that an object must be altered by only three percent to become new. For a luxury house this is a very economical rule.\n\nThe outcome looks good, with one caution. The owner LVMH reported record results for 2018. Its fashion and leather goods division sold 18.5 billion euros, 15 percent more on a comparable basis, and the group called the performance of Louis Vuitton exceptional. But most of these sales had nothing to do with him, because his clothes reached the shops only in 2019. The group does not publish figures for menswear alone.\n\nOur verdict is that this was one of the smartest appointments of its decade. Some observers doubted the motives of the owner and saw mainly a grab for new markets. We think that both things were true, and that the house gained more prestige from him than he did from it.",
+    "critique": "As an event this debut is historic. As a collection it is good, uneven and a little careful.\n\nThe white opening is the strongest part. Look 1 puts a formal jacket over trousers so wide that they fold on the shoe. The proportions come from the street and the cloth comes from the tailor, and neither of them wins. Look 4 goes further with a white poncho that hides the whole body. With so little colour we can see that Abloh had an eye for volume.\n\nMany people said that he was only a man for logos and slogans. The show answers them quite well. There is hardly a big logo in our pictures. His real invention is the bag that becomes clothing. In look 10 an orange vest is made of pockets, and in look 11 a dark harness lies over a purple shirt. A person who works outside, delivers parcels or climbs would understand these things at once. Here they are made with the care of expensive luggage.\n\nThe second half is weaker. The scenes from The Wizard of Oz are easy to understand, perhaps too easy. A poor child from Kansas walks into a coloured world, and so does the designer. The sweater in look 13 tells this well, but the printed jacket in look 12 looks like merchandise. The tie-dye in looks 7 and 8 is pleasant and hardly new.\n\nHis rule of three percent has a price as well. It makes change look modest. The big step on this day was the people, on the runway and behind the chairs. The clothes needed a few more seasons to become equally brave.",
+    "theory": "Sara Ahmed is a British-Australian scholar who has studied how institutions talk about difference. For On Being Included (2012) she interviewed people whose job was to bring more diversity to universities.\n\nMany of them used the same picture. They felt that they were running against a brick wall. The institution had promised to change, it had a policy and a brochure, and nothing moved. Ahmed says that such promises can even replace the change. An official sentence is treated as if it had already done the work. Most of us know the poster in the lobby with many smiling faces, and the office upstairs where everybody looks alike.\n\nFashion has walls of this kind. Pierre Bourdieu, a French sociologist, described high fashion in an essay with Yvette Delsaut (1975) as a field with old rulers and newcomers, in which the established houses decide what counts. A designer without a fashion school, whose fame came from music and T-shirts, stood far outside.\n\nThe show makes this door visible. The students are placed in the gardens because Abloh wanted to tell them that they could do it too. The maps on the seats say where every model comes from, and so the cast is not a decoration but a subject. The clothes join in. Look 10 combines the vest of a worker with the finish of an expensive bag, and look 1 joins the most formal jacket with trousers from the street.\n\nAhmed also makes us careful. One appointment is not a changed institution. A rainbow is easy to photograph, and a company may use it as proof that the problem is solved. Yet her book is about universities, where a promise can stay on paper for years. Here something did happen. A man had the power to choose the models, the guests and the team, and he used it on the first day. How much remained after him is a question that no single show can answer."
+  },
+  "vibes": [
+    "first show at a house",
+    "bold colour",
+    "statement bags",
+    "workwear and utility",
+    "relaxed tailoring"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Louis Vuitton Spring 2019 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2018-06-21",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton"
+    },
+    {
+      "title": "Louis Vuitton Spring 2019 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2018-06-21",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton/slideshow/collection"
+    },
+    {
+      "title": "Virgil Abloh's Louis Vuitton debut",
+      "publication": "W Magazine",
+      "date": "2018-06-21",
+      "type": "article",
+      "url": "https://www.wmagazine.com/gallery/virgil-abloh-louis-vuitton-debut-mens-collection"
+    },
+    {
+      "title": "The significance of Virgil Abloh's Louis Vuitton debut",
+      "publication": "Dazed",
+      "date": "2018-06",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/40462/1/virgil-abloh-louis-vuitton-debut-show-pfw-paris-kanye-diversity-significance"
+    },
+    {
+      "title": "Virgil Abloh tells Louis Vuitton's story of fashion",
+      "author": "Guy Trebay",
+      "publication": "The New York Times, via WRAL",
+      "date": "2018-06",
+      "type": "article",
+      "url": "https://www.wral.com/virgil-abloh-tells-louis-vuitton-s-story-of-fashion/17647624/"
+    },
+    {
+      "title": "Record results for LVMH in 2018",
+      "publication": "LVMH",
+      "date": "2019-01-29",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/record-results-for-lvmh-in-2018"
+    },
+    {
+      "title": "On Being Included (publisher page)",
+      "author": "Sara Ahmed",
+      "publication": "Duke University Press",
+      "date": "2012",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/on-being-included"
+    },
+    {
+      "title": "Le couturier et sa griffe (abstract)",
+      "author": "Pierre Bourdieu and Yvette Delsaut",
+      "publication": "Actes de la recherche en sciences sociales, via Persée",
+      "date": "1975",
+      "type": "article",
+      "url": "https://www.persee.fr/doc/arss_0335-5322_1975_num_1_1_2447"
+    }
+  ]
+}

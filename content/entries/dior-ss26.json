@@ -1,0 +1,409 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-ss26",
+  "title": "Dior SS 2026",
+  "subtitle": "Jonathan Anderson's first women's show",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Jonathan Anderson opened his womenswear for Dior with a box of memories and then took the house apart. The famous Bar jacket shrank, couture bows met denim skirts and strange dark hats sat over everything. It was a restless, witty and slightly nervous first show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Bow at the Chest",
+          "description": "A folded bow crosses the top of the strapless dress."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Pleated Bell Shape",
+          "description": "Fine pleats turn around the body and open widely."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Bow at the Hem",
+          "description": "A second bow pulls the skirt to one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 11,
+          "label": "Dark Folded Hat",
+          "description": "The stiff hat bends down over one side of the face."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Checked Shirt",
+          "description": "A high collar and small buttons close the green check."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Matching Miniskirt",
+          "description": "The very short skirt is made of the same cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "White Ruffled Front",
+          "description": "A formal shirt front is set into a black sweater."
+        },
+        {
+          "x": 49,
+          "y": 54,
+          "label": "Black Cycling Shorts",
+          "description": "Tight shorts take the place of evening trousers."
+        },
+        {
+          "x": 51,
+          "y": 92,
+          "label": "Fluffy Black Shoe",
+          "description": "The shoe looks like a small dark flower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Black Lace Veil",
+          "description": "Lace hangs under the pale hat and covers the face."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Red Pleated Top",
+          "description": "Bright red pleats fall loose from the neck."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Wide Cream Trousers",
+          "description": "The cream cloth is folded at the waist with a buckle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Small Neck Bow",
+          "description": "The collar closes with a bow in the same print."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Flower Print",
+          "description": "Little yellow and blue bunches cover the grey shirt."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "Lifted Hem",
+          "description": "The skirt is turned up and forms round folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Smooth Satin Bodice",
+          "description": "The upper part is plain and shines like metal."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Grey Loops",
+          "description": "Large bands of cloth are folded into a thick mass."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Three-Cornered Hat",
+          "description": "The black hat lies between a pirate and a nun."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Wrapped Shoulders",
+          "description": "A soft band of jersey crosses both arms."
+        },
+        {
+          "x": 55,
+          "y": 46,
+          "label": "Central Knot",
+          "description": "One knot holds all the folds at the hip."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Falling Folds",
+          "description": "The grey cloth opens below the knot like a curtain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Long Woven Cape",
+          "description": "The patterned cape reaches down below the knee."
+        },
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Embroidered Waistcoat",
+          "description": "A pale yellow waistcoat recalls a gentleman of another century."
+        },
+        {
+          "x": 47,
+          "y": 49,
+          "label": "Denim Miniskirt",
+          "description": "The faded skirt has a cut and open hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Balloon Top",
+          "description": "White cloth is gathered at the hip and filled with air."
+        },
+        {
+          "x": 35,
+          "y": 49,
+          "label": "White Flower Bunch",
+          "description": "Small blossoms sit on both sides of the hip."
+        },
+        {
+          "x": 66,
+          "y": 66,
+          "label": "Black Ribbons",
+          "description": "Long dark bands hang down over the white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Tiny Bar Jacket",
+          "description": "The famous fitted jacket is made short and small."
+        },
+        {
+          "x": 41,
+          "y": 36,
+          "label": "Stiff Little Peplum",
+          "description": "The edge of the jacket stands out over the hip."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "Pleated Miniskirt",
+          "description": "Narrow pleats in the same grey tweed cover the thigh."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Skirt of Petals",
+          "description": "Round black pieces overlap like the scales of a fish."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Black Silk Blouse",
+          "description": "A simple blouse with a bow keeps the top quiet."
+        },
+        {
+          "x": 64,
+          "y": 36,
+          "label": "Shell-Like Bag",
+          "description": "A pale beaded bag hangs from a long chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Green Swing Coat",
+          "description": "The short wool coat opens wide from the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Black Lapel",
+          "description": "A dark collar gives the bright coat an evening detail."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "Black Rose Shoe",
+          "description": "Rolled cloth forms a large rose on the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Wide Cape Coat",
+          "description": "The coat falls loose from a short shoulder cape."
+        },
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Slanted Pocket",
+          "description": "A large pocket sits at an angle on the front."
+        },
+        {
+          "x": 55,
+          "y": 20,
+          "label": "Soft Hood",
+          "description": "The hood is folded back like a wide collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-ss26/dior-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Short Navy Jacket",
+          "description": "High collar and golden buttons come from a uniform."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Flared Lower Part",
+          "description": "The peplum stands out in deep waves over the jeans."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Very Wide Jeans",
+          "description": "Loose denim twists around the leg to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "Jonathan Anderson",
+    "era": "2020s",
+    "politics": "Class & Taste",
+    "theories": "Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Knit & Jersey | Denim",
+    "geography": "Paris",
+    "anatomy": "Compressed Proportions | Historical Pastiche | Suspended Drape",
+    "format": "Runway | Immersive Set",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Jonathan Anderson showed his first women's collection for Dior on 1 October 2025 in Paris. He had already presented his menswear for the house in June, and he had about two months for the women's clothes.\n\nThe space was designed by Luca Guadagnino and Stefano Baisi. The guests sat around a pyramid that stood upside down, with its point above a grey shoebox. Before the first model came, a video by Adam Curtis ran over the pyramid. It mixed pictures of the designers who had worked at Dior since 1947 with scenes of horror and fear. At the end everything seemed to be sucked into the box. The notes for the show said that one can store the past in a box and open it when it is needed.\n\nThe first dress was white, pleated and shaped like a bell, with bows at the chest and the hem (look 1). After that came quick changes. A short jacket in tweed is a tiny version of the Bar jacket of 1947 and is worn over a pleated miniskirt (look 10). A long cape covers a waistcoat and a denim skirt (look 8). Heavy satin ends in a mass of grey loops (look 6). Anderson also looked at the Cigale dress of 1952 with its folded hips. Soft jersey was draped and knotted at the waist (look 7).\n\nStephen Jones made the hats, which lie between a three-cornered hat and the white bonnet of a nun (looks 2 to 6). The shoes carried roses of cloth or the letters of the house, and the Lady Dior bag appeared in soft suede.",
+    "strategy": "Dior belongs to LVMH, a group that speaks openly about the creative renewal of its houses. Anderson was a central part of this plan. He had already changed the menswear of Dior in June. Now he was given the larger stage, and men and women could be shown one common idea of the house.\n\nThis show had to do two jobs. It had to tell the fashion world that something had begun, and it had to supply shops in many countries. The video and the pyramid did the first. They admitted openly that the job is frightening, and this honesty was disarming. The product did the second. Under the hats there were shirts, denim, knitwear, capes, shoes with roses, and softer bags. A young customer could find something, and so could a loyal one.\n\nThe risk was confusion. A house that shows a crinoline and a denim mini in ten minutes may leave buyers without one clear picture.\n\nThe first signs are good. In its letter to shareholders of July 2026 LVMH reported that the fashion and leather goods division had returned to organic growth in the second quarter, and it named the first designs by Anderson among the reasons. The group does not publish sales for Dior alone, and a letter to shareholders is written to please. So we take this as a hint and not as proof.\n\nOur verdict is that the show worked as a beginning. It bought time, attention and good will, and it gave the shops many things to try. The price was a clear image, which the house still had to find.",
+    "critique": "This show is full of ideas and not yet full of decisions, and we prefer that to the opposite.\n\nThe best pieces take a sacred thing and make it small. Look 10 shrinks the Bar jacket until it could belong to a schoolgirl. The waist and the little skirt of the jacket are still there, but the solemn effect is gone. This is a real thought about Dior, because the old shape was about a woman who had time to be dressed. Look 7 is even better. Grey jersey is pulled across the body and held by one knot, and the result has the grandeur of couture with the comfort of a T-shirt.\n\nLook 1 is a strong opening too. The dress has the outline of a bell and the lightness of a paper lamp.\n\nOther looks are only clever. In look 8 a cape, a pink collar, an embroidered waistcoat and a worn denim skirt all speak at the same time. It is fun for a moment, and then one wants to send somebody home. The hats have the same problem. They give the show a sharp outline, but they hide the faces, and after the fifth one they feel like a signature that was added for safety.\n\nIt is true that the show has no single new silhouette. We think that it would be unfair to demand one. A single silhouette in 1947 answered a single great wish after the war. Today there is no such common wish.\n\nWhat we do miss is calm. The video suggested that the house can be frightening. The clothes sometimes run away from it instead of standing still and looking at it.",
+    "theory": "Harold Bloom was an American literary scholar. In The Anxiety of Influence (1973) he described the history of poetry as a family quarrel.\n\nA young poet, says Bloom, begins because he loves an older one. Soon this love becomes a problem. Everything good seems to have been said already. A weak poet copies. A strong one reads the older poem wrongly, on purpose or without noticing it, and this mistake makes room for something new. Bloom calls it misprision, an old word for misunderstanding. The fear does not have to be a feeling in the poet's heart. It can be found in the work itself, in the way in which it answers another work. Children do something similar. A daughter who cooks her father's famous soup will change one thing, and then she will say that this is how it should always have been.\n\nFew houses have as many fathers as Dior. The video at the beginning showed them all and mixed them with horror, so the anxiety was not hidden but put on the ceiling. The clothes then misread the founder in Bloom's sense. In look 10 the Bar jacket is made too small, because at the right size it would only be a quotation. In look 6 a formal satin dress breaks into loops, as if somebody had cut up the ribbons of an old gift. Even the box is a good image, since the past is not destroyed. It is put away until it can be used.\n\nThere are limits to this reading. Bloom thought of single geniuses who fight alone. A fashion house is a company with a large studio, and its owner wants the past to be recognised, because the past sells. A poet may kill the father. A creative director has to invite him to every show. Bloom also wrote mostly about men and their rivals, while the video also showed the work of a woman, Maria Grazia Chiuri. The quarrel in the family is larger than his theory."
+  },
+  "vibes": [
+    "first show at a house",
+    "fashion about fashion",
+    "statement hats and headpieces",
+    "clashing mixes",
+    "historical dress"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com, Courtesy of Dior",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Spring 2026 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2025-10-01",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior"
+    },
+    {
+      "title": "Christian Dior Spring 2026 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2025-10-01",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "Jonathan Anderson's Dior womenswear debut",
+      "publication": "Wallpaper*",
+      "date": "2025-10",
+      "type": "article",
+      "url": "https://www.wallpaper.com/fashion-beauty/jonathan-anderson-dior-womenswear-debut"
+    },
+    {
+      "title": "Jonathan Anderson, Dior SS26",
+      "publication": "Dazed",
+      "date": "2025-10",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/68806/1/christian-dior-ss26-jonathan-anderson-paris-fashion-week-pfw-debut-womenswear"
+    },
+    {
+      "title": "Letter to shareholders, July 2026",
+      "publication": "LVMH",
+      "date": "2026-07",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/static/letter-to-shareholders-july-2026/"
+    },
+    {
+      "title": "The Anxiety of Influence",
+      "publication": "Yale University, Department of English",
+      "type": "article",
+      "url": "https://english.yale.edu/node/5958"
+    }
+  ]
+}

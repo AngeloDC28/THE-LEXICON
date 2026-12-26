@@ -1,0 +1,409 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chanel-ss26",
+  "title": "Chanel SS 2026",
+  "subtitle": "Matthieu Blazy's first show",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Matthieu Blazy began at Chanel under a sky of glowing planets. He cut the famous suit loose, borrowed shirts from a man's wardrobe and sent out feather skirts with plain silk T-shirts. The old house suddenly looked light, curious and glad to move.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 34,
+          "label": "Short Square Jacket",
+          "description": "The classic suit jacket ends above the waist and stands away."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Wide Low Trousers",
+          "description": "The trousers sit on the hip and fall softly."
+        },
+        {
+          "x": 66,
+          "y": 72,
+          "label": "Crushed Black Bag",
+          "description": "The bag is folded together like a piece of paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Cropped Tweed Jacket",
+          "description": "The grey jacket has wide shoulders and a cut-off hem."
+        },
+        {
+          "x": 33,
+          "y": 72,
+          "label": "Bent Brown Bag",
+          "description": "The open flap shows a soft bag that keeps its folds."
+        },
+        {
+          "x": 52,
+          "y": 64,
+          "label": "Straight Tweed Skirt",
+          "description": "The skirt opens at the front and has a rough edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Oversized Pale Shirt",
+          "description": "The large shirt hangs with weight at the hem."
+        },
+        {
+          "x": 33,
+          "y": 70,
+          "label": "Tiny Golden Bag",
+          "description": "A very small bag swings on a long chain."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Long Black Skirt",
+          "description": "Thin cloth opens in front and trails behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Pink Pocket Shirt",
+          "description": "A simple shirt has the size of a jacket."
+        },
+        {
+          "x": 53,
+          "y": 29,
+          "label": "Flower Pin",
+          "description": "A small pale ornament is fixed at the chest."
+        },
+        {
+          "x": 63,
+          "y": 82,
+          "label": "Dark Red Train",
+          "description": "The skirt runs into a long wave behind the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Short Lilac Shirt",
+          "description": "The work shirt is cut off at the waist."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Red Feathers",
+          "description": "Thick red plumage covers the hips and moves with each step."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Open Red Skirt",
+          "description": "The heavy cloth opens at the front of the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 18,
+          "label": "Feathered Hat",
+          "description": "A pale round cap looks like a large flower."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Light Yellow Knit",
+          "description": "The open knit falls loose without a waist."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Row of Petals",
+          "description": "White and yellow blossoms mark the hip and the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Drawn Black Lines",
+          "description": "Thin black lines follow the seams of the pale dress."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Low Double Belt",
+          "description": "Two dark bands sit deep on the hip."
+        },
+        {
+          "x": 33,
+          "y": 69,
+          "label": "Mint Green Bag",
+          "description": "A bright bag gives the calm dress a sharp colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Black Tweed Jacket",
+          "description": "The short jacket closes with a row of round buttons."
+        },
+        {
+          "x": 44,
+          "y": 43,
+          "label": "White Blossoms",
+          "description": "Flowers sit along the edge like a border."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Open Knit Skirt",
+          "description": "Lines of small holes make the dark skirt light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Outlined Lapel",
+          "description": "Black trim follows the large collar of the yellow coat."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Dark Stripes at the Hip",
+          "description": "Two bands cross the coat below the waist."
+        },
+        {
+          "x": 33,
+          "y": 71,
+          "label": "Large Black Bag",
+          "description": "A soft everyday bag has room for real things."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Curly Black Trim",
+          "description": "A dark ruffled line follows the edge of the jacket."
+        },
+        {
+          "x": 57,
+          "y": 58,
+          "label": "Diagonal Line",
+          "description": "The trim runs across the skirt like a line drawn by hand."
+        },
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Loose Pink Top",
+          "description": "The soft top belongs to the same pale cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Speckled Tweed Top",
+          "description": "Many small colours make the brown cloth glow."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Low Pockets",
+          "description": "Dark edges mark two pockets on the front."
+        },
+        {
+          "x": 51,
+          "y": 73,
+          "label": "Fringed Hem",
+          "description": "Orange and brown threads hang loose below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Painted Blouse",
+          "description": "Red, cream and black strokes look like petals or feathers."
+        },
+        {
+          "x": 49,
+          "y": 23,
+          "label": "Gathered High Neck",
+          "description": "Small pleats hold the wide blouse at the neck."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wine Red Skirt",
+          "description": "A light pleated skirt swings under the long blouse."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 37,
+          "label": "Red Check Jacket",
+          "description": "Thick red and white threads form an open grid."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Long Necklaces",
+          "description": "Several chains hang down over the open jacket."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Matching Short Skirt",
+          "description": "The check continues and opens at one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-ss26/chanel-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Silk T-Shirt",
+          "description": "A plain pale T-shirt stands above the richest skirt."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Striped Waistband",
+          "description": "A narrow dark line separates the simple top from the feathers."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Skirt of Feathers",
+          "description": "Red, blue, green and white tufts spread to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chanel",
+    "designer": "Matthieu Blazy",
+    "era": "2020s",
+    "politics": "Class & Taste",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Cotton & Plant Fibres | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Compressed Proportions | Kinetic Movement",
+    "format": "Runway | Immersive Set",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Matthieu Blazy showed his first collection for Chanel on 6 October 2025 in the Grand Palais in Paris. The house was 115 years old, and he was only the fourth person to lead its design. He had prepared the evening for ten months. Large planets hung in the dark hall, and their colours were reflected in the black floor.\n\nThe collection had three chapters, about paradox, the day and the universal. The paradox comes from Gabrielle Chanel herself. She took clothes from the wardrobe of her lover Boy Capel and made women's fashion out of them. Blazy repeated this gesture. He started with a jacket of his own, cut it short and gave it buttons and a chain in the seam, so that it hangs properly. The first look shows the result with wide trousers (look 1).\n\nThe shirts were developed with Charvet, the old Paris shirtmaker. They too have a chain sewn into the hem (looks 3, 4 and 5). The tweeds were made lighter, partly with viscose. Ribbed cotton at the waist and soft jersey recall men's underwear. This is a small family story as well, because Blazy's grandfather had worked in an underwear factory.\n\nWhite flowers grow on the edges of jackets and skirts (looks 6 and 8). The 2.55 bag has a wire inside and can be crushed into any shape (look 2). A black trim runs over a pale suit like a line drawn by hand (look 10). For the end he combined a silk T-shirt with a huge skirt of coloured feathers (look 14), and the audience stood up to applaud.",
+    "strategy": "Chanel did not need to be saved, but it needed news. It is one of the largest houses in luxury, and its revenue had slipped to about 19 billion dollars in 2024. In such a position a company can easily become too careful.\n\nBlazy was a clever choice, because he does not work against a house. The show kept every sign that customers pay for, such as the tweed suit, the chain, the camellia and the quilted bag, and it changed how they feel. Shirts, wide trousers and flat colours opened the door for women who had found the suit too formal. The crushed bag was the boldest move, because it made the most famous product of the house look used on purpose.\n\nPublicity was easy. A first show happens rarely at Chanel, and the invitation already had a small charm in the form of a house that people could wear around the neck.\n\nThe result cannot be read in the figures yet. For 2025 Chanel reported 19.26 billion dollars in sales, 1.8 percent more on a comparable basis, and an operating profit of 4.71 billion. That is a return to growth. But the clothes from this show reached the shops only in 2026, so they cannot have produced it.\n\nOur verdict is positive with a condition. The show changed the mood around the house in one evening, at no cost to its codes. Whether the curiosity turns into lasting sales is a different matter, and only the figures for 2026 and later can answer it.",
+    "critique": "This is the best first show at a large house in several years, because it changes the feeling of the clothes and not only their decoration.\n\nLook 1 says it without noise. The jacket is short and square, the trousers are wide and low, and the hands could go into the pockets. The old Chanel suit was made for a woman who sits very straight. This one is made for a woman who has to catch a train. Look 3 is even simpler. A large pale shirt hangs over a long black skirt, and nothing else is necessary. It takes courage to show a shirt on such an evening.\n\nThe bag in look 2 is a very good idea. It looks as if somebody had sat on it. For a house that sells perfection this is close to a confession, and it makes the thing human.\n\nWe are not enthusiastic about everything. The flowers in looks 6 and 8 are charming, but they sit on the edges like icing on a cake. The check in look 13 is loud and rather busy. With 78 looks the show was also too long. One can feel that a new designer wanted to prove everything at once.\n\nThe planets were beautiful and meant little. They told us that Chanel is universal, which only a very rich company says about itself.\n\nThen came look 14. A T-shirt and a skirt of feathers have no reason to like each other, and here they are happy together. In this look Blazy found something that had been missing at the house for a long time, and that is pleasure. We hope that he keeps it and cuts the rest shorter.",
+    "theory": "Hans-Georg Gadamer was a German philosopher who asked how we understand something that comes from another time. His main book is Truth and Method (1960).\n\nMany people think that we must forget our own opinions if we want to understand an old text. Gadamer says that this is impossible and not even useful. We always arrive with expectations, which he calls prejudices. For him this word is not only negative. A first opinion is a door, and without it we could not enter at all. Then the old thing answers and corrects us. He describes this as a fusion of horizons. A horizon is everything that you can see from the place where you stand. When you read your grandmother's letters, you begin with your own idea of her. After an hour you see further, and both the letters and you have changed.\n\nBlazy treats the house in this way. He does not copy a suit from the archive, and he does not throw it out. He comes with his own jacket. In look 1 this jacket meets the chain and the buttons of Chanel, and the result belongs to neither side alone, because each corrects the other. The shirts work in the same manner. Gabrielle Chanel borrowed from a man, and a man now borrows from her borrowing. Look 14 asks an old couture technique a question of today, whether feathers can be worn with a T-shirt.\n\nGadamer has a well-known weakness. Jürgen Habermas objected that he trusts tradition too much, since from inside a tradition it is hard to see who has the power in it. The objection fits here too. The conversation with Chanel is friendly and concerns shirts, chains and love. The difficult parts of the history of the house were not a topic of the evening. A fusion of horizons is a fine thing, but somebody has decided what stands on the horizon."
+  },
+  "vibes": [
+    "first show at a house",
+    "relaxed tailoring",
+    "statement bags",
+    "handcraft",
+    "flowers"
+  ],
+  "photo_credit": "Gorunway.com, Isidore Montag / Gorunway.com, Courtesy of Chanel",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/chanel/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Chanel Spring 2026 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2025-10-06",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/chanel"
+    },
+    {
+      "title": "Chanel Spring 2026 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2025-10-06",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/chanel/slideshow/collection"
+    },
+    {
+      "title": "Matthieu Blazy's debut at Chanel",
+      "publication": "Wallpaper*",
+      "date": "2025-10-06",
+      "type": "article",
+      "url": "https://www.wallpaper.com/fashion-beauty/chanel-matthieu-blazy-debut-ss-26-paris-fashion-week"
+    },
+    {
+      "title": "Matthieu Blazy, Chanel SS26",
+      "publication": "Dazed",
+      "date": "2025-10",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/68855/1/matthieu-blazy-chanel-ss26-pfw-paris-fashion-week-womens"
+    },
+    {
+      "title": "Chanel tops US$19 billion in sales as profit and cash flow climb",
+      "publication": "International Leather Maker",
+      "date": "2026",
+      "type": "article",
+      "url": "https://internationalleathermaker.com/chanel-tops-us19-billion-in-sales-as-profit-and-cash-flow-climb/"
+    },
+    {
+      "title": "Hans-Georg Gadamer",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/gadamer/"
+    }
+  ]
+}
