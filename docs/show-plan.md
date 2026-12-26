@@ -39,6 +39,31 @@ by what has been reviewed since, the same way.
 
 ---
 
+## Order for the new-show rounds
+
+Set by the site's owner on 26 December 2026, to follow the finished
+Strategy and Critique rewrites. Every other rule on this page stands.
+
+1. London brands showing in February 2027 (the London Fashion Week table).
+2. Brands on the site's brand list (js/modules/core-state.js) that have no
+   show yet and have a candidate here: Dsquared2, Fendi (2), Off-White,
+   Y/Project, Sacai, Telfar, Bode, Kenzo, Diesel, Wales Bonner, Fear of God,
+   Chloé, Tom Ford, Ralph Lauren. Then the reserve ones where a properly
+   credited photo source can be found: Paco Rabanne, Kenzo Takada, Donna
+   Karan, Tom Ford SS11, The Row, Noir Kei Ninomiya.
+3. Listed brands with no candidate yet. Research each one's best show and
+   add it to the plan: Acne Studios, Alexander Wang, Altuzarra, Anna Sui,
+   Balmain, Brunello Cucinelli, Carolina Herrera, Courrèges, Ermenegildo
+   Zegna, Etro, Ganni, Khaite, Kiko Kostadinov, Loro Piana, Max Mara, Michael
+   Kors, Missoni, Oscar de la Renta, Roberto Cavalli, Salvatore Ferragamo,
+   Stella McCartney, Tod's, Trussardi.
+4. Remaining menswear and unisex candidates, oldest first.
+5. Everything else, oldest first.
+
+Azzedine Alaïa is also a listed brand with no show, but its candidate only
+has small photos. It stays held for the owner's decision with the other
+small-photo shows.
+
 ## On the site (113)
 
 | Year | Season | Brand | Show | id |
