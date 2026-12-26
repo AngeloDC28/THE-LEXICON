@@ -153,7 +153,7 @@
     },
     {
       "claim": "Owens said the women's version was about nourishment, sisterhood, motherhood and women supporting women",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://graziadaily.co.uk/fashion/news/rick-owens-spring-summer-2016-show-women-carrying-women-backpacks/",
         "https://thefader.com/2015/10/01/rick-owens-ss16-backpacks",
@@ -214,7 +214,7 @@
     },
     {
       "claim": "Long sleeveless coats, crinkled anoraks and loose shift dresses, some of the easiest Owens clothes to wear",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens",
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens/slideshow/collection"
@@ -222,7 +222,7 @@
     },
     {
       "claim": "Colours of black, sand and pale green, with bands of copper and silver",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens/slideshow/collection",
         "https://www.dazeddigital.com/fashion/article/26840/1/what-you-need-to-understand-about-rick-owens-human-backpacks"
@@ -230,7 +230,7 @@
     },
     {
       "claim": "Owens described the straps as a support rather than a restraint",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/26840/1/what-you-need-to-understand-about-rick-owens-human-backpacks",
         "https://thefader.com/2015/10/01/rick-owens-ss16-backpacks"
@@ -238,7 +238,7 @@
     },
     {
       "claim": "The idea of taking on another person's weight",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/rick-owens",
         "https://www.dazeddigital.com/fashion/article/26840/1/what-you-need-to-understand-about-rick-owens-human-backpacks"
@@ -263,6 +263,27 @@
       "in": "theory",
       "sources": [
         "https://iep.utm.edu/irigaray/"
+      ]
+    },
+    {
+      "claim": "Owens said the company generated more than 120 million euros in the previous year, 2015",
+      "in": "strategy",
+      "sources": [
+        "https://cfda.com/news/rick-owens-the-american-in-paris/"
+      ]
+    },
+    {
+      "claim": "The collections were produced in Italy, the company was run from Paris and Michèle Lamy was Owens's business partner",
+      "in": "strategy",
+      "sources": [
+        "https://cfda.com/news/rick-owens-the-american-in-paris/"
+      ]
+    },
+    {
+      "claim": "In early 2016 the company had recently opened a Los Angeles shop and was moving its New York shop",
+      "in": "strategy",
+      "sources": [
+        "https://cfda.com/news/rick-owens-the-american-in-paris/"
       ]
     }
   ],

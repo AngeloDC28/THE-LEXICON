@@ -196,7 +196,7 @@
     },
     {
       "claim": "Loose white stitches left in the folds of dark skirts",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin",
         "https://fashionista.com/2015/10/lanvin-spring-2016"
@@ -204,7 +204,7 @@
     },
     {
       "claim": "Tweed left frayed at the edges",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://fashionista.com/2015/10/lanvin-spring-2016",
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin/slideshow/collection"
@@ -212,7 +212,7 @@
     },
     {
       "claim": "Draped gowns pinned open to show the corsetry underneath",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin",
         "https://fashionista.com/2015/10/lanvin-spring-2016"
@@ -220,7 +220,7 @@
     },
     {
       "claim": "Oversized shoulder ruffles, bow brooches and all-over sequins",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://fashionista.com/2015/10/lanvin-spring-2016",
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin/slideshow/collection"
@@ -228,7 +228,7 @@
     },
     {
       "claim": "Black dresses built from layers of lace",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin",
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin/slideshow/collection"
@@ -236,7 +236,7 @@
     },
     {
       "claim": "Finale prints of shoes, handbags, leopard and the Lanvin name",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/lanvin",
         "https://fashionista.com/2015/10/lanvin-spring-2016"
@@ -269,6 +269,34 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/baudrillard/"
+      ]
+    },
+    {
+      "claim": "Lanvin sales peaked at 235 million euros in 2012, were 210 million in 2015 and were reported to have fallen by more than 20 percent to under 170 million in 2016",
+      "in": "strategy",
+      "sources": [
+        "https://www.taipeitimes.com/News/biz/archives/2017/01/16/2003663167"
+      ]
+    },
+    {
+      "claim": "Lanvin made a profit of 6.3 million euros in 2015 and expected a loss of more than 10 million in 2016",
+      "in": "strategy",
+      "sources": [
+        "https://www.taipeitimes.com/News/biz/archives/2017/01/16/2003663167"
+      ]
+    },
+    {
+      "claim": "Controlling shareholder Wang Shaw-lan had refused investment offers that Elbaz secured, and dismissed Elbaz in 2015 after a boardroom dispute",
+      "in": "strategy",
+      "sources": [
+        "https://www.taipeitimes.com/News/biz/archives/2017/01/16/2003663167"
+      ]
+    },
+    {
+      "claim": "Orders from multi-brand shops and department stores, about 70 percent of turnover, fell 30 to 40 percent in the second half of 2016, and the next designer did not lift sales",
+      "in": "strategy, critique",
+      "sources": [
+        "https://www.taipeitimes.com/News/biz/archives/2017/01/16/2003663167"
       ]
     }
   ],

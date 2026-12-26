@@ -127,3 +127,13 @@ outcome is reasoned from what can be seen, and move on.
   year or a house, never one show, and each text says what they leave out.
   The Coperni and Jacquemus figures are outside estimates or the founders'
   own words. The first batch of 16. 51 shows on the new format.
+- 2026-12-26: batch 5, sixteen shows from AW17 back to SS14 (Gosha
+  Rubchinskiy, Molly Goddard, Erdem, Rick Owens SS16 and SS14, Lanvin, Walter
+  Van Beirendonck, Vetements, Junya Watanabe, Craig Green, Givenchy, Dries Van
+  Noten, Chanel, Gucci, Yeezy, Dolce & Gabbana). Watanabe has no business
+  figures and the text reasons from what is visible. Goddard, Erdem, Green,
+  Van Beirendonck and Vetements publish no sales, so they rest on stockists,
+  partners, prizes and the designers' own words. The Givenchy, Chanel, Gucci
+  and Dolce figures measure a year or a group, never one show. Early Vetements
+  stockist counts disagree and the conflict is recorded. 67 shows on the new
+  format.

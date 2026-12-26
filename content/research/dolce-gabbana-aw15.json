@@ -235,7 +235,7 @@
     },
     {
       "claim": "House signatures of black lace, pencil skirts, fitted shifts and red roses",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report/",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html"
@@ -243,7 +243,7 @@
     },
     {
       "claim": "Love notes to a mother stitched in childish handwriting; prints based on children's drawings",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html",
@@ -253,7 +253,7 @@
     },
     {
       "claim": "The rose ran through the collection, in red on black, pink and white",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html",
@@ -262,7 +262,7 @@
     },
     {
       "claim": "Fur shopping bags and a fur coat with a matching tote",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html"
@@ -270,7 +270,7 @@
     },
     {
       "claim": "A dress printed with an old painting of a mother and child",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report/",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana/slideshow/collection"
@@ -278,7 +278,7 @@
     },
     {
       "claim": "Jewelled headphones, some with fur, worn like crowns",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/03/02/an-ode-to-motherhood-at-dolce-gabbana_fc7e9c51-6830-431f-a5c6-9ecaeddde5c8.html"
@@ -286,7 +286,7 @@
     },
     {
       "claim": "Colours mostly black, white, red and gold with touches of green",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://graziadaily.co.uk/fashion/trends/dolce-gabbana-autumn-winter-2015-show-report/",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dolce-gabbana/slideshow/collection"
@@ -320,6 +320,27 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/beauvoir/"
+      ]
+    },
+    {
+      "claim": "Revenue rose 9 percent to 1.296 billion euros in the year to March 2017, and net profit the year before was 17.93 million euros",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.uk/news/business/dolce-gabbana-annual-turnover-increases-9-percent/2017101626313"
+      ]
+    },
+    {
+      "claim": "Turnover the year before the one to March 2017 was 1.18 billion euros",
+      "in": "strategy",
+      "sources": [
+        "https://insideretail.asia/?p=30641"
+      ]
+    },
+    {
+      "claim": "Remarks by the designers in March 2015 against IVF and adoption by gay couples led to calls for a boycott",
+      "in": "strategy",
+      "sources": [
+        "https://www.cbsnews.com/news/elton-john-others-criticize-dolce-gabbana-on-ivf-views"
       ]
     }
   ],

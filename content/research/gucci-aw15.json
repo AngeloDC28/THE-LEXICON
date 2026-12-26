@@ -183,7 +183,7 @@
     },
     {
       "claim": "The clothes looked found in vintage shops and family heirlooms: bow blouses, floral dresses, fur coats, pleated skirts, trouser suits, fur-lined loafers",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci",
         "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-new-philosophy-fashion-week-2015.html",
@@ -193,7 +193,7 @@
     },
     {
       "claim": "Male and female models wore looks that were often interchangeable",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-new-philosophy-fashion-week-2015.html",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/02/26/nostalgic-romance-shines-at-gucci_24d37dd5-6708-45f0-bce9-ad0cfc0d51d2.html"
@@ -209,7 +209,7 @@
     },
     {
       "claim": "Many pieces had creases pressed into odd places",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/02/26/nostalgic-romance-shines-at-gucci_24d37dd5-6708-45f0-bce9-ad0cfc0d51d2.html"
@@ -217,7 +217,7 @@
     },
     {
       "claim": "Big glasses, berets, heavy rings and fur-lined loafers",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/02/26/nostalgic-romance-shines-at-gucci_24d37dd5-6708-45f0-bce9-ad0cfc0d51d2.html",
@@ -226,7 +226,7 @@
     },
     {
       "claim": "The interlocking double-G logo returned on belts and a new bag",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci",
         "https://www.ansa.it/english/news/lifestyle/fashion_luxury/2015/02/26/nostalgic-romance-shines-at-gucci_24d37dd5-6708-45f0-bce9-ad0cfc0d51d2.html",
@@ -242,7 +242,7 @@
     },
     {
       "claim": "Floral chiffon, leather, mink and knitted bobble hats; a blue plissé dress; brocade and piped suits",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.nytimes.com/2015/02/26/fashion/at-gucci-a-new-philosophy-fashion-week-2015.html",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/gucci/slideshow/collection"
@@ -260,6 +260,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/feminism-gender/"
+      ]
+    },
+    {
+      "claim": "Gucci accounted for nearly two thirds of Kering profit, and Kering credited Michele's collections, in shops that autumn, as comparable Gucci sales rose 4.8 percent in the last quarter of 2015",
+      "in": "strategy",
+      "sources": [
+        "https://www.euronews.com/business/2016/02/19/gucci-sales-rebound-to-boost-kering-profits"
+      ]
+    },
+    {
+      "claim": "Kering reported that Gucci returned to growth in 2015",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.com/executive/management/kering-s-luxury-brands-boost-fy15-revenues-up-15-4-percent/2016021910281"
       ]
     }
   ],

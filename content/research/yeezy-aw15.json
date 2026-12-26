@@ -185,7 +185,7 @@
     },
     {
       "claim": "Colours were skin tones, military green, grey-blue and black",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals/slideshow/collection"
@@ -193,7 +193,7 @@
     },
     {
       "claim": "The show launched the Yeezy Boost trainers, including the high-top Boost 750",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
         "https://www.complex.com/style/a/jian-deleon/kanye-west-adidas-fashion-show-yeezy-season-1-experience"
@@ -209,7 +209,7 @@
     },
     {
       "claim": "Distressed, torn military knits and a ragged, army-like mood",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals",
         "https://www.complex.com/style/a/jian-deleon/kanye-west-adidas-fashion-show-yeezy-season-1-experience",
@@ -218,7 +218,7 @@
     },
     {
       "claim": "The women's looks were built on skin-toned body stockings, sheer leggings and bodysuits",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals",
         "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
@@ -227,7 +227,7 @@
     },
     {
       "claim": "Footwear included low-top Boosts, platform snow boots and suede heels for women",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
         "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/kanye-west-adidas-originals/slideshow/collection"
@@ -235,7 +235,7 @@
     },
     {
       "claim": "Long camouflage coat; padded vests, parkas, sweats",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.complex.com/style/a/jian-deleon/kanye-west-adidas-fashion-show-yeezy-season-1-experience",
         "https://www.highsnobiety.com/p/adidas-originals-x-kanye-west-yeezy-season-1-runway-show-recap/",
@@ -261,6 +261,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/adorno/"
+      ]
+    },
+    {
+      "claim": "The adidas 2015 annual report credited the Yeezy work with unprecedented brand momentum, and chief executive Herbert Hainer said it had lifted the brand in the United States",
+      "in": "strategy",
+      "sources": [
+        "https://www.complex.com/sneakers/2016/03/adidas-herbert-hainer-yeezys-america"
+      ]
+    },
+    {
+      "claim": "On 25 October 2022 adidas ended the partnership over antisemitic remarks by Ye, stopped Yeezy production and expected a hit of up to 250 million euros to net income",
+      "in": "strategy",
+      "sources": [
+        "https://www.pbs.org/newshour/politics/after-weeks-of-outcry-adidas-ends-lucrative-partnership-with-rapper-ye-over-antisemitic-remarks"
       ]
     }
   ],

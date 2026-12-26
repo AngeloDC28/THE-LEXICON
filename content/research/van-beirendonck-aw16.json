@@ -169,7 +169,7 @@
     },
     {
       "claim": "Felt shapes and scarves with a cuddly toy at one end and a weapon shape such as a chainsaw at the other",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://us.fashionnetwork.com/news/Trousers-go-baggy-as-paris-men-s-fashion-gets-supersized,618984.html",
         "https://www.dazeddigital.com/fashion/article/29327/1/walter-van-beirendonck-rallies-against-an-intolerant-world",
@@ -178,7 +178,7 @@
     },
     {
       "claim": "Leopard print throughout, wide shorter trousers and multicoloured shoes",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
         "https://us.fashionnetwork.com/news/Trousers-go-baggy-as-paris-men-s-fashion-gets-supersized,618984.html",
@@ -187,7 +187,7 @@
     },
     {
       "claim": "Shiny plastic coats with fur collars, and teddy-like fur",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck/slideshow/collection"
@@ -204,7 +204,7 @@
     },
     {
       "claim": "Brushed blanket coats in bold blocks of colour",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck/slideshow/collection"
@@ -221,7 +221,7 @@
     },
     {
       "claim": "The closing look was a black coat with a figure draped across it",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck/slideshow/collection"
@@ -229,7 +229,7 @@
     },
     {
       "claim": "Black shapes painted on faces and gold chains strung across faces",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/29327/1/walter-van-beirendonck-rallies-against-an-intolerant-world",
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
@@ -238,7 +238,7 @@
     },
     {
       "claim": "He described the toys as puppets, with people feeling that others pull the strings",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://us.fashionnetwork.com/news/Trousers-go-baggy-as-paris-men-s-fashion-gets-supersized,618984.html",
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck"
@@ -246,7 +246,7 @@
     },
     {
       "claim": "Tunics over trousers, woven silks and blanket coats with a global feel",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2016-menswear/walter-van-beirendonck",
         "https://us.fashionnetwork.com/news/Trousers-go-baggy-as-paris-men-s-fashion-gets-supersized,618984.html",
@@ -265,6 +265,13 @@
       "in": "theory",
       "sources": [
         "https://neubauercollegium.uchicago.edu/people/sianne-ngai"
+      ]
+    },
+    {
+      "claim": "The label dates to 1986, and Van Beirendonck says he never wants to stop being independent although it limits the budget",
+      "in": "strategy",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/17305/five-lessons-from-40-years-of-walter-van-beirendonck-anniversary"
       ]
     }
   ],

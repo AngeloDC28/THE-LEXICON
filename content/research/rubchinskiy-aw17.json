@@ -196,7 +196,7 @@
     },
     {
       "claim": "Each model's recorded voice gave his name, home and hopes, in a soundtrack by Buttechno",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
         "https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth",
@@ -213,7 +213,7 @@
     },
     {
       "claim": "Tailoring begun the season before, mixed with Adidas sportswear",
-      "in": "strategy",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
         "https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth",
@@ -222,7 +222,7 @@
     },
     {
       "claim": "Opened with a loose shirt, knitted tie and belted trousers, then a grey pinstriped double-breasted suit and an olive uniform-like shirt and trousers",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy/slideshow/collection"
@@ -230,7 +230,7 @@
     },
     {
       "claim": "Football shirts and track trousers",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth",
         "https://hypebeast.com/2017/1/gosha-rubchinskiy-fw17"
@@ -238,7 +238,7 @@
     },
     {
       "claim": "Caps made with Stephen Jones",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
         "https://hypebeast.com/2017/1/gosha-rubchinskiy-fw17"
@@ -246,7 +246,7 @@
     },
     {
       "claim": "Adidas holds a strong place in Russian memory, the tracksuit as a Russian image",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-menswear/gosha-rubchinskiy",
         "https://www.dazeddigital.com/fashion/article/34307/1/gosha-rubchinskiy-returns-to-russia-youth"
@@ -280,6 +280,41 @@
       "in": "theory",
       "sources": [
         "https://www.upress.umn.edu/9780816627936/modernity-at-large/"
+      ]
+    },
+    {
+      "claim": "Comme des Garçons had run the label since 2012, covering production, sales, marketing and distribution",
+      "in": "strategy",
+      "sources": [
+        "https://hypebeast.com/2016/3/how-gosha-rubchinskiy-was-born-from-comme-des-garcons"
+      ]
+    },
+    {
+      "claim": "In 2016 sales had risen 350 percent in a year, with about 150 stockists",
+      "in": "strategy",
+      "sources": [
+        "https://hypebeast.com/2016/3/how-gosha-rubchinskiy-was-born-from-comme-des-garcons"
+      ]
+    },
+    {
+      "claim": "The Autumn/Winter 2016 order was 50,000 pieces, double the year before",
+      "in": "strategy",
+      "sources": [
+        "https://www.complex.com/style/2016/03/how-comme-des-garcon-helped-gosha-rubchinskiy"
+      ]
+    },
+    {
+      "claim": "The Adidas partnership was planned for three seasons, ending with the 2018 World Cup",
+      "in": "strategy",
+      "sources": [
+        "https://hypebeast.com/2017/1/gosha-rubchinskiy-adidas-football"
+      ]
+    },
+    {
+      "claim": "In April 2018 the designer announced that the namesake label would stop",
+      "in": "strategy",
+      "sources": [
+        "https://www.businessoffashion.com/articles/news-analysis/gosha-rubchinskiy-to-stop-label-launch-new-venture/"
       ]
     }
   ],
