@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (25 December 2026):** 117 on the site · 0 in progress · 141
-candidates · 258 in all. 93 candidates have a Vogue Runway gallery (14 of
+**Status (26 December 2026):** 119 on the site · 0 in progress · 141
+candidates · 260 in all. 93 candidates have a Vogue Runway gallery (14 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 33 of the 93, or swaps for any that drop out.
+150 takes 31 of the 93, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -132,8 +132,10 @@ by what has been reviewed since, the same way.
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
+| 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
+| 2026 | SS | Patrick McDowell | The Lancashire Rose, the first ready-to-wear, in a former power station | mcdowell-ss26 |
 | 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
 | 2026 | AW | Tolu Coker | Survivor's Remorse, the King in the front row | coker-aw26 |
 | 2027 | SS | Yaku | Chapter 8: Can't Rush Cooked Food | yaku-ss27 |
@@ -352,15 +354,9 @@ Every London show on the site stays. Where an earlier show is clearly
 stronger, it is added **next to** the current one, with its own research, in
 the second format and with Theory.
 
-Added so far (round 17): Richard Quinn AW18, Chopova Lowena SS23, Stefan
-Cooke menswear SS20 and Tolu Coker AW26.
-
-**To add, in this order**
-
-| Brand | On the site | Add | Photos | Source | Why |
-|---|---|---|---|---|---|
-| Labrum | SS27 | SS24 "Nomoli Odyssey" | 35 · Isidore Montag / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/9/labrum-spring-summer-2024-menswear-womenswear-london-fashion-week-runway) | The first show after the Queen Elizabeth II Award, built on a carved figure from Sierra Leone. |
-| Patrick McDowell | SS27 | SS26 "The Lancashire Rose" | 26 · Alessandro Lucioni / Gorunway.com | [TheIndustry.fashion](https://www.theindustry.fashion/lfw-ss26-patrick-mcdowell-turns-scraps-into-sustainable-showstoppers/) | The first ready-to-wear, in small numbered runs, months after the same award. |
+All six are now on the site. Round 17: Richard Quinn AW18, Chopova Lowena
+SS23, Stefan Cooke menswear SS20 and Tolu Coker AW26. Round 18: Labrum
+London SS24 and Patrick McDowell SS26.
 
 **Stronger show already on the site or in the plan**
 

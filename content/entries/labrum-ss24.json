@@ -1,0 +1,599 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "labrum-ss24",
+  "title": "Labrum London SS 2024",
+  "subtitle": "Nomoli Odyssey",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Foday Dumbuya built this Labrum show on nomoli, small stone figures found in the soil of Sierra Leone. Their faces appear on coats, shirts and a mask, beside British suits, football tracksuits and a huge skirt of raffia.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 9,
+          "label": "Teal Wrapped Cap",
+          "description": "A bright cap with a small peak breaks the formality of a dark suit."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Button Front",
+          "description": "Six red buttons stand out on navy cloth like a row of small lights."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Diamond Patterned Trousers",
+          "description": "A fine diamond pattern runs down the leg and shows only when the light moves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Curved Blue Waistcoat",
+          "description": "The front of a formal waistcoat is worn alone, with bare arms and pointed tips."
+        },
+        {
+          "x": 56,
+          "y": 66,
+          "label": "Large Diamond Motif",
+          "description": "Long diamonds climb the skirt and stretch the body into one tall line."
+        },
+        {
+          "x": 53,
+          "y": 92,
+          "label": "Thick Soled Clogs",
+          "description": "Pale moulded soles lift the figure and bring a sports shoe to a narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 24,
+          "label": "Face on Shoulder",
+          "description": "A dark red face with closed lips is set into the shoulder of a blue shirt."
+        },
+        {
+          "x": 36,
+          "y": 43,
+          "label": "Pale Frayed Border",
+          "description": "Loose cream threads outline each face as if it had just been cut free."
+        },
+        {
+          "x": 57,
+          "y": 57,
+          "label": "Matching Printed Shorts",
+          "description": "The faces continue on the shorts, so shirt and shorts read as one surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 19,
+          "label": "Long Neck Flap",
+          "description": "Cloth hangs from the back of the hat and shades the neck like a field hat."
+        },
+        {
+          "x": 38,
+          "y": 24,
+          "label": "Purple Shoulder Face",
+          "description": "Purple and gold features look out from dark red cloth above the arm."
+        },
+        {
+          "x": 63,
+          "y": 50,
+          "label": "Carried Red Cloth",
+          "description": "A bundle of textured cloth is held at the hip like something brought from home."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Drawn Stone Face",
+          "description": "Thin dark lines draw a huge face across the front, eyes lowered and mouth closed."
+        },
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Sharp Pale Lapels",
+          "description": "Plain pointed lapels keep the jacket formal above such a bold drawing."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Straight Beige Trousers",
+          "description": "Trousers in the same pale cloth stay quiet and leave the face to speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 17,
+          "label": "White Flapped Hat",
+          "description": "Wide side flaps fall to the shoulder and give a white suit a ceremonial head."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Double Button Rows",
+          "description": "Two rows of dark buttons mark the front of a short white jacket like a uniform."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Creased White Trousers",
+          "description": "Soft creases in the cloth keep the all-white outfit from looking stiff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Short White Jacket",
+          "description": "The jacket stops at the waist and holds square shoulders over a small skirt."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Joined Waist Line",
+          "description": "A narrow band lets jacket and skirt meet so closely that they look like a dress."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Swinging Knife Pleats",
+          "description": "Sharp pleats open at each step and bring a tennis court to mind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 32,
+          "label": "Green Figure Patch",
+          "description": "A dark green figure with a drum shape is sewn high on the chest of the coat."
+        },
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Crossed Knit Vest",
+          "description": "Thick green lines cross a grey vest and add a sporty layer under the coat."
+        },
+        {
+          "x": 57,
+          "y": 62,
+          "label": "Straight Coat Panel",
+          "description": "The long pale front hangs open like a plain wall behind the patch."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 10,
+          "label": "Patterned Field Hat",
+          "description": "The hat repeats the leaf pattern of the suit and covers the neck as well."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Leaf Lattice Jacket",
+          "description": "Pale ovals link up across green cloth and hide the pockets and the seams."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Loose Matching Trousers",
+          "description": "The pattern runs on to the ankle, so the wearer looks wrapped in one plant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 33,
+          "label": "Chest Figure Patch",
+          "description": "The green figure sits where a crest would go on a school blazer."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Brown Coat Buttons",
+          "description": "Large plain buttons keep the coat close to a classic British raincoat."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Clean Straight Hem",
+          "description": "A wide straight hem falls below the knee and gives the coat its calm weight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Crossing Red Lines",
+          "description": "Bright bands cross dark red cloth like roads on a map."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Cropped Jacket Edge",
+          "description": "The jacket ends just above the waist and closes with one low button."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Slim Printed Trousers",
+          "description": "The lines bend around the leg and carry the pattern down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 25,
+          "label": "Framed Shoulder Mask",
+          "description": "A purple face with a pale fringe covers the shoulder like a piece of armour."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Slanted Frayed Closing",
+          "description": "The front crosses at an angle, and a strip of face and thread follows the edge."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Wide Black Shorts",
+          "description": "Very wide shorts fall almost to the knee and steady a busy jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 11,
+          "label": "Dark Red Mask",
+          "description": "A moulded mask with heavy lips and folded eyes covers the whole head."
+        },
+        {
+          "x": 34,
+          "y": 30,
+          "label": "Metal Sleeve Rings",
+          "description": "Small metal rings are fixed along the shoulder like piercings in the cloth."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Broken Grey Print",
+          "description": "Short grey marks cover the trousers like scratches on stone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Gold Club Badge",
+          "description": "A round badge and gold letters bring the football club onto the chest."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Triangle Pattern Panel",
+          "description": "Rows of dark triangles are worked into the front of the track top."
+        },
+        {
+          "x": 37,
+          "y": 57,
+          "label": "Printed Pocket Logo",
+          "description": "The badge returns at the hip, where a team kit would carry a number."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Raffia Fibre Skirt",
+          "description": "Hundreds of dry palm strands form a wide skirt that rustles and sways."
+        },
+        {
+          "x": 63,
+          "y": 34,
+          "label": "Knotted Blue Cloth",
+          "description": "Blue cloth is tied in loose knots over the shoulder, with nothing cut to fit."
+        },
+        {
+          "x": 44,
+          "y": 38,
+          "label": "Textured Red Drape",
+          "description": "Rough red fabric hangs across the chest and gives the blue some weight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Tall Black Hat",
+          "description": "A high soft hat widens at the top and adds length to a neat suit."
+        },
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Navy Crossed Front",
+          "description": "Red buttons and wide lapels repeat the opening suit on a slimmer shape."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Tailored Long Shorts",
+          "description": "Suit cloth is cut into shorts, so office wear loosens at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-17.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Ragged Raised Surface",
+          "description": "Torn-looking patches lift from the cloth like bark or peeling paint."
+        },
+        {
+          "x": 42,
+          "y": 50,
+          "label": "Smooth Hip Panel",
+          "description": "A plain triangle at the hip breaks the rough surface and shapes the waist."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Fringed Skirt Hem",
+          "description": "The skirt ends in loose shreds, as though the cloth were still being made."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "White Fringe Bands",
+          "description": "Straight white fringe crosses the jacket in rows and jumps with every step."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Woven Pattern Strips",
+          "description": "Brown and black shapes run between the fringes like bands on a woven mat."
+        },
+        {
+          "x": 56,
+          "y": 23,
+          "label": "Plain Black Lapel",
+          "description": "A smooth dark lapel keeps the outline of a dinner jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-19.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 16,
+          "label": "Broad Hat Flaps",
+          "description": "The hat flaps spread sideways and give the head the outline of a bell."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "White Piped Seam",
+          "description": "A thin pale line traces the front edge and sharpens a blurred pattern."
+        },
+        {
+          "x": 38,
+          "y": 63,
+          "label": "Black Trouser Panel",
+          "description": "A plain dark panel runs down the side like the stripe on a tracksuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/labrum-ss24/labrum-ss24-20.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Fringed Matching Hat",
+          "description": "Fringe circles the hat, so the pattern begins above the eyes."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Chest Fringe Row",
+          "description": "A thick row of white fringe crosses the chest and marks where the body turns."
+        },
+        {
+          "x": 37,
+          "y": 43,
+          "label": "Layered Wide Sleeve",
+          "description": "Bands of pattern and fringe build a sleeve wider than the body."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Labrum London",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Post-Colonialism & Diasporic Narratives | Globalisation & Cultural Hybridity",
+    "theories": "Post-Colonial Critique | Narrative Curation",
+    "gender": "Menswear | Womenswear",
+    "materials": "Plant-Based Cellulose",
+    "geography": "London (BFC)",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Foday Dumbuya grew up in Sierra Leone, Cyprus and London, and founded Labrum as a menswear label in 2014. This collection, for men and women, was shown in September 2023. Its subject was nomoli, stone figures with large heads and strong features. Most are thought to have been carved by the Sapi, a people of the West African coast, before about 1550. Farmers and miners found them in the ground centuries later, and Mende rice growers placed them in their fields to bring a good harvest.\n\nThe show took place in a grand hotel beside the Tower of London. The building was once the headquarters of the Port of London Authority, and Dumbuya chose it with the migrants who came through the port in mind. Guests sat around a piano on a round red stage. The singer Tawiah performed with the pianist Karim Kamar, and the former Arsenal footballer Ian Wright opened the show in a double-breasted suit (look 1).\n\nThe figures were put onto cloth in several ways. They are patched onto long coats (looks 8 and 10), drawn across a beige jacket (look 5) and set into shirts as faces with frayed borders (looks 3 and 4). Some fabrics were woven in a jacquard, which builds the pattern into the cloth, and some had threads cut away to thin them. Raffia, a palm fibre, came from the dress of West African masquerades (look 15). The label develops and makes its fabrics in London.",
+    "strategy": "Labrum came to this show with the best year of its life behind it. In May 2023 Dumbuya had received the Queen Elizabeth II Award for British Design from King Charles III. A collection with Guinness followed in August, and a nomination at the Fashion Awards came in September. The task was to turn a run of good news into a lasting position.\n\nThe position is clear. Labrum tells West African stories through British tailoring, and here it told one that few guests would have known. A strange stone face is easy to remember, and it can move from a coat to a shirt to a shoe without losing its meaning.\n\nThe partners did a different job. Adidas shoes ran through the whole show, some with the figures on them, and a tracksuit joined the television series Top Boy with the east London club Hackney Wick FC (look 14). These names speak to people who follow football and music before they follow fashion. Ian Wright did the same in a single walk.\n\nSupport also came from public money and from the British Fashion Council's programme for young labels in 2023 and 2024. No sales figures are published, so nobody outside can say what the attention was worth in orders.\n\nWhat can be seen is that it lasted. Adidas was still a partner in the show of September 2026, and in that same year Dumbuya won a second major award. Our verdict is that the plan worked. The cost is a crowded stage, where a sports logo and a sacred figure have to share the same few minutes.",
+    "critique": "This is a show about memory that knows how to be joyful, and the raffia look proves it.\n\nLook 15 arrives like weather. Blue and red cloth is knotted over the shoulders and a great skirt of dry palm fibre sweeps the marble floor. It borrows from masquerade, where the wearer becomes someone else for a while, and it has no wish to be practical. Next to it, most runway drama looks polite.\n\nThe collection was praised at the time for its emotion. That is fair, but its real strength is discipline. The stone face changes size, colour and technique, and each version suits its garment. On the long coats (looks 8 and 10) it sits high on the chest like a medal. On the beige jacket (look 5) it is only lines, so the tailoring stays calm. In the shirts (looks 3 and 4) the frayed borders make the faces seem dug out of the cloth.\n\nThe weak point is the tracksuit in look 14. It is good sportswear, and it belongs to Dumbuya's London, but it tells another story and carries three names at once. For a moment the figures vanish and the partners take over.\n\nThe red mask (look 13) raises a harder question. A sacred object can turn into decoration when it reaches a hotel ballroom. Dumbuya mostly avoids that, because he gives the face weight and lets it lead. A little more about who carved it would have helped.\n\nThe show matters because it treats a suit and a stone figure as equals. Neither one is there to make the other look modern.",
+    "theory": "Saidiya Hartman is an American scholar of literature and cultural history at Columbia University. She writes about slavery and what it left behind. Her essay \"Venus in Two Acts\" (2008) set out a method that joins research with careful storytelling. She calls it a kind of fabulation, an old word for making a tale.\n\nThe essay begins with an archive, which means the records that a society keeps. The records of the Atlantic slave trade are ship accounts, captains' logs and court papers. They list captive women as cargo and say almost nothing else about them. One girl, called Venus, survives as a few words in a trial of 1792. Hartman asks how anyone can tell such a life. Her answer is to stay close to the documents while imagining what could have happened, and to let the reader see where the facts stop. The aim is to show the silence, and she doesn't claim to repair it.\n\nThink of an old school photograph with one child marked \"name unknown\". You can study the coat and the shoes, and wonder about the walk home. You still can't write a name under the picture and call it true.\n\nClothes meet the same problem. Museums often know who bought a garment and seldom who sewed it.\n\nNomoli come with a gap of their own. Their carvers left no names that we know, and even the word nomoli was given later by people who found them. Dumbuya doesn't explain the figures away. He gives them new bodies, on coats (looks 8 and 10), in frayed shirts (looks 3 and 4) and as a mask on a living person (look 13). The loose threads keep the edge of each face unfinished, a little like a story with a part missing.\n\nThe comparison has limits. Hartman writes about slavery, and most of these figures are older than the records she studies. She also asks writers to hold back, while a runway wants to dazzle. Dumbuya didn't name her as a source."
+  },
+  "vibes": [
+    "stone faces",
+    "raffia skirt",
+    "frayed edges",
+    "port of arrival",
+    "grand piano"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/labrum-london/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Ellie Pithers",
+      "title": "Labrum London Spring 2024 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2023-09-16",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/labrum-london",
+      "type": "review",
+      "note": "Review with the designer on the award, the music and the raffia. Subscriber access."
+    },
+    {
+      "title": "Labrum London Spring 2024 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/labrum-london/slideshow/collection",
+      "type": "archive",
+      "note": "35 runway photos by Isidore Montag, the last of the designer."
+    },
+    {
+      "author": "Bella Koopman",
+      "title": "Labrum: Ready-to-Wear SS24",
+      "publication": "10 Magazine",
+      "date": "2023-09-18",
+      "url": "https://10magazine.com/labrum-ready-to-wear-ss24/",
+      "type": "review",
+      "note": "On the building, the port and the figures."
+    },
+    {
+      "author": "Andrea Sacal",
+      "title": "Labrum SS24 Nomoli Odyssey",
+      "publication": "Hypebeast",
+      "date": "2023-09-16",
+      "url": "https://hypebeast.com/2023/9/labrum-spring-summer-2024-menswear-womenswear-london-fashion-week-runway",
+      "type": "review",
+      "note": "On the patches, the masks, the seating and the partners."
+    },
+    {
+      "author": "Brett Staniland",
+      "title": "See the stand-out collections from London Fashion Week SS24",
+      "publication": "BRICKS Magazine",
+      "date": "2023-09-22",
+      "url": "https://bricksmagazine.co.uk/2023/09/22/see-the-stand-out-collections-from-london-fashion-week-ss24/",
+      "type": "review",
+      "note": "On the adidas shoes with the figures."
+    },
+    {
+      "author": "Deyvid Dimitrov",
+      "title": "Labrum SS24 Nomoli Oddysey",
+      "publication": "Goldfoil Magazine",
+      "url": "https://www.goldfoil.eu/runway/labrum-ss24-nomoli-oddysey",
+      "type": "review",
+      "note": "On jacquard weaving and cut yarns. The page gives a day but no year."
+    },
+    {
+      "title": "5 African fashion brands at SS24 London Fashion Week",
+      "publication": "The Culture Custodian",
+      "url": "https://culturecustodian.com/5-african-fashion-brands-at-ss24-london-fashion-week/",
+      "type": "article",
+      "note": "On where the designer grew up. No exact date shown."
+    },
+    {
+      "title": "Fashion: Foday Dumbuya",
+      "publication": "Greater London Authority",
+      "url": "https://www.london.gov.uk/programmes-strategies/arts-and-culture/current-culture-projects/creative-economy-growth-programme/fashion-foday-dumbuya",
+      "type": "article",
+      "note": "Profile by a public funder. On fabrics made in London and the support for young labels."
+    },
+    {
+      "title": "Labrum London Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london",
+      "type": "review",
+      "note": "Used only for what followed: the later award and the continuing adidas partnership."
+    },
+    {
+      "title": "Nomoli and Pomdo Stone Figures of Upper Guinea",
+      "publication": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/nomoli-pomdo-stone-figures",
+      "type": "archive",
+      "note": "Museum essay on the makers, the dates and the later use of the figures."
+    },
+    {
+      "author": "Saidiya Hartman",
+      "title": "Venus in Two Acts (Small Axe, 2008)",
+      "publication": "Columbia University course page",
+      "date": "2008",
+      "url": "https://edblogs.columbia.edu/20221engl3389w001/?p=95",
+      "type": "article",
+      "note": "Teaching page with the full citation and text of the essay."
+    },
+    {
+      "title": "Saidiya Hartman",
+      "publication": "MacArthur Foundation",
+      "date": "2019",
+      "url": "https://www.macfound.org/fellows/class-of-2019/saidiya-hartman",
+      "type": "article",
+      "note": "Biography, books and a short account of her method."
+    }
+  ]
+}

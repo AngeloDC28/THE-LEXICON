@@ -94,3 +94,7 @@ easiest to find), then the most famous older shows, then the rest.
   Tolu Coker AW26). None of the labels publishes sales, so the outcomes rest
   on orders, stockist counts, partners, prices and awards. 17 shows on the
   new format.
+- 2026-12-26: round 18, two earlier London shows written in this format from
+  the start (Labrum London SS24, Patrick McDowell SS26). Neither label
+  publishes sales, so the outcomes rest on awards, partners, run sizes,
+  prices and stockists. 19 shows on the new format.

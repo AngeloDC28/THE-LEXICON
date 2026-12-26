@@ -1,0 +1,555 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcdowell-ss26",
+  "title": "Patrick McDowell SS 2026",
+  "subtitle": "The Lancashire Rose",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Patrick McDowell launched ready-to-wear with a tribute to their late grandmother Kathleen. In a former power station, old trench coats, silk roses and wedding dresses taken apart and remade told the story of a woman who never wasted cloth.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Gold Patterned Jacket",
+          "description": "Raised flowers cover gold cloth and catch the light like old wallpaper."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Nipped Waist Flare",
+          "description": "The jacket closes at the waist and springs out below it in the line of the 1940s."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Pooling Black Trousers",
+          "description": "Very wide satin trousers spread over the shoe and move like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Vintage Flower Brooches",
+          "description": "Old white and silver brooches crowd together like a bouquet pinned to the chest."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Trench Coat Bodice",
+          "description": "A raincoat has become a strapless top, with its buttonholes left in view."
+        },
+        {
+          "x": 64,
+          "y": 63,
+          "label": "Pale Handheld Bag",
+          "description": "A small stiff bag with black edges adds the neatness of a matching set."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 66,
+          "label": "Wide Trench Skirt",
+          "description": "Old raincoats are joined into a great uneven circle that swings out at both sides."
+        },
+        {
+          "x": 54,
+          "y": 56,
+          "label": "Kept Coat Buttons",
+          "description": "Dark buttons and flaps still run down the front, though they no longer close a coat."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Tied Satin Waist",
+          "description": "A black satin blouse wraps the waist and lets the skirt begin suddenly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Silk Rose Petals",
+          "description": "Small petals in the same red gather at the chest and scatter down one side."
+        },
+        {
+          "x": 35,
+          "y": 20,
+          "label": "Knotted Shoulder Ties",
+          "description": "Thin straps are tied by hand on the shoulder and leave long ends hanging."
+        },
+        {
+          "x": 51,
+          "y": 66,
+          "label": "Liquid Red Satin",
+          "description": "The satin follows the leg and widens softly just above the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 43,
+          "label": "Tone on Tone Flowers",
+          "description": "White flowers are worked on white cloth and show only from close by."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Single Button Waist",
+          "description": "One button holds the jacket at the narrowest point of the body."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Long Flared Trousers",
+          "description": "The trousers open gently at the foot and lengthen the whole figure."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Rose Print Bodice",
+          "description": "Large blurred roses in red and green cover a close, sleeveless top."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "White Tulle Skirt",
+          "description": "Layers of net stand away from the leg like a dancer in a music box."
+        },
+        {
+          "x": 51,
+          "y": 19,
+          "label": "Sheer Black Headscarf",
+          "description": "A thin dark scarf tied under the chin brings a note of mourning."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Fitted Rose Coat",
+          "description": "Seams pull a flowered coat close to the ribs and let it relax below the hip."
+        },
+        {
+          "x": 51,
+          "y": 14,
+          "label": "Knotted Dark Scarf",
+          "description": "The scarf frames the face the way a churchgoer might have worn it."
+        },
+        {
+          "x": 67,
+          "y": 61,
+          "label": "Structured Black Bag",
+          "description": "A firm square bag finishes the outfit with the order of Sunday dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 28,
+          "label": "Black Rose Motif",
+          "description": "One dark rose climbs the chest, and its stem goes on below the waist."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Flared Shirt Hem",
+          "description": "The shirt widens into folds under a tight waistband and makes a second small skirt."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Crisp White Skirt",
+          "description": "Light cotton falls in a clean bell with a deep plain border."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Wide Transparent Hat",
+          "description": "A broad see-through brim casts almost no shadow and still looks grand."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "White Fitted Jacket",
+          "description": "Plain white cloth is shaped by seams alone, with no ornament to hide them."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Slim Rose Skirt",
+          "description": "A narrow printed skirt shows below the jacket like a flower bed behind a wall."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 52,
+          "label": "Blurred Rose Print",
+          "description": "The roses look slightly out of focus, as they might in an old photograph."
+        },
+        {
+          "x": 59,
+          "y": 38,
+          "label": "Long Fabric Belt",
+          "description": "A narrow belt ties at the side and turns a loose shirt into a dress."
+        },
+        {
+          "x": 68,
+          "y": 60,
+          "label": "Two Tone Bag",
+          "description": "Cream sides and a dark frame match the bag to the shoe and the print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Wrapped Black Waist",
+          "description": "Bands of satin circle the waist and gather a loose blouse into shape."
+        },
+        {
+          "x": 44,
+          "y": 60,
+          "label": "Dark Veiled Roses",
+          "description": "Black net lies over the rose print and turns the garden into night."
+        },
+        {
+          "x": 79,
+          "y": 80,
+          "label": "Bright Trailing Hem",
+          "description": "The clear print escapes at the back and follows the wearer like a flag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 12,
+          "label": "Black Feathered Hat",
+          "description": "Long feathers sweep back from a small brim and draw a line in the air."
+        },
+        {
+          "x": 43,
+          "y": 31,
+          "label": "Velvet Rose Appliqué",
+          "description": "Soft black roses with green stems are laid on a strict wool jacket."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Wide Satin Culottes",
+          "description": "Shiny knee-length trousers look like a skirt until the wearer takes a step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Black Flower Border",
+          "description": "Dark cloth flowers edge the strapless top like a heavy necklace."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Ink Flower Pattern",
+          "description": "Black petals spread on cream cloth as if they had been painted on wet paper."
+        },
+        {
+          "x": 52,
+          "y": 90,
+          "label": "Soft Trailing Hem",
+          "description": "The thin fabric gathers on the floor and hides the edge of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 21,
+          "label": "High Tied Collar",
+          "description": "The cape closes at the neck with a dark tie, and the rest falls free."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "White Lace Column",
+          "description": "A straight lace dress shows between the open sides of the cape."
+        },
+        {
+          "x": 65,
+          "y": 61,
+          "label": "Embroidered Black Box Bag",
+          "description": "A small firm bag carries gold and black stitching like a jewel case."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Raised Organza Flowers",
+          "description": "Black flowers stand up from the bodice on thin curling stems."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Veiled White Skirt",
+          "description": "Dark transparent cloth covers a white skirt and draws soft stripes in its folds."
+        },
+        {
+          "x": 58,
+          "y": 22,
+          "label": "Floating Neck Scarf",
+          "description": "A sheer scarf is knotted at the throat and lifts with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-16.jpg",
+      "hotspots": [
+        {
+          "x": 71,
+          "y": 72,
+          "label": "Floor-Length Net Cape",
+          "description": "Black net hangs from the shoulders and turns a trouser suit into evening dress."
+        },
+        {
+          "x": 49,
+          "y": 34,
+          "label": "Buttoned Black Waistcoat",
+          "description": "A simple row of covered buttons keeps the centre of the look quiet."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Wide Black Trousers",
+          "description": "Loose legs in plain cloth give the light cape something solid to float around."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Climbing Black Blooms",
+          "description": "Organza flowers gather at the edge of the jacket as if they had grown there."
+        },
+        {
+          "x": 42,
+          "y": 27,
+          "label": "Veiled Pale Tailoring",
+          "description": "Thin dark lines run under and over the pale silk like pencil marks."
+        },
+        {
+          "x": 46,
+          "y": 66,
+          "label": "Vine Covered Skirt",
+          "description": "Long stems wind down a narrow skirt and lead the eye to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcdowell-ss26/mcdowell-ss26-18.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 42,
+          "label": "White Organza Flowers",
+          "description": "Round flowers of many sizes cover the hips, each one sewn on by hand."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Black Ribbon Bow",
+          "description": "Dark ribbon falls through the centre and gives a white dress its shadow."
+        },
+        {
+          "x": 29,
+          "y": 36,
+          "label": "Stiff Edged Veil",
+          "description": "The veil keeps a clear outline, like a sheet of paper folded around the face."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Patrick McDowell",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Anti-Consumerism & Institutional Critique",
+    "theories": "Affect Theory | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Animal Protein Fibres",
+    "geography": "London (BFC) | Historical Revisionist / Period Archive",
+    "anatomy": "Tailored Rigidity | Compressed Proportions",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Patrick McDowell comes from Liverpool and learned to sew on their grandmother's machine. This collection, shown in September 2025, is about her. Kathleen was born in Lancashire in 1923, among weavers and miners, and the red rose of that county gave the show its title. She made her own dresses and used the scraps for her eight children. She married in the 1940s, on 27 December, because it was a day off work. The only flowers to be had in midwinter were chrysanthemums.\n\nThe show was held in Control Room A of Battersea Power Station, a hall of the 1930s with marble walls and old dials. The composer Erland Cooper mixed recordings of Kathleen's voice into the music. Guests received a copy of a passport of 1923 made for the show.\n\nHer life can be followed in the clothes. Vintage brooches shaped like chrysanthemums cover a top cut from a trench coat (look 2). More old trench coats became a wide skirt, after photographs of the honeymoon in Blackpool (look 3). A red satin dress was coloured with dye recovered from textile waste (look 4). Black organza flowers grow over a pale silk suit (look 17). For the last look, several wedding dresses of the period were taken apart and rebuilt with more than 200 organza flowers sewn by hand (look 18). Each piece has a digital passport that can be scanned to read its history.",
+    "strategy": "Before this show McDowell made clothes to order. The change to ready-to-wear had been planned a year earlier, but there was no money for it. Then came the Queen Elizabeth II Award for British Design in May 2025. McDowell said that it changed the business and let the team grow.\n\nThe position is unusual. Most young labels launch ready-to-wear in order to sell more. McDowell promised to sell little, in runs of 5 to 60 pieces, with tailored trousers from about 500 pounds and evening clothes above that. Fewer than ten shops abroad carried the line, among them Joyce in Hong Kong. Scarcity is the argument here, and the clothes are priced to match.\n\nPartners paid for part of the reach. Aspinal of London made the bags, scarves and slippers, so there was something smaller to buy. Certilogo supplied the digital passports. European rules will ask for such passports in the coming years, and McDowell turned a duty into a family story that customers may want to read.\n\nNo sales figures are public. The visible results are good. A year later the label named Harvey Nichols as well as Joyce, and in June 2026 it received a grant from the Fashion Trust of the British Fashion Council.\n\nOur verdict is that this was a careful and convincing launch. The risk lies in the story itself. A grandmother can be honoured like this once. After that, the label needs customers who come back for the cut, and small runs leave little room for a season that fails.",
+    "critique": "The best thing here is a skirt made of old raincoats.\n\nIn look 3 the trench cloth is cut into a huge, uneven circle with the buttons and flaps still in place. It moves like a ball gown and remembers being a coat. Nothing has to be explained. You see the thrift, the seaside and the pleasure in one garment, and it would be a fine skirt for someone who had never heard of Kathleen.\n\nThat is the test for the whole show, and most of it passes. The black jacket with velvet roses (look 12) is sharp enough to stand alone. So is the pale suit in look 17, where dark flowers seem to climb out of the seams. McDowell's years of private fittings show in the waists, which are close without looking tight.\n\nThe rose print is weaker. It appears on a dress, a coat, a skirt and a top (looks 6, 7, 9 and 10), nearly always with a matching bag, and by the fourth time the memory has become a product line. The symbols also pile up. Brooches, scarves, roses, a passport and a voice in the music all point at the same woman, and the clothes don't always need the help.\n\nThe bride (look 18) could have been too much, and it isn't. The black ribbons save it. They run through the white like handwriting and stop the ending from turning sweet.\n\nThe usual praise is for the ethics, and the reuse is real. The achievement is that thrift looks generous. McDowell makes saving cloth feel like a form of love, and that lasts longer than a slogan.",
+    "theory": "Sigmund Freud was the Austrian doctor who founded psychoanalysis. Jacques Derrida was a French philosopher who liked to test ideas that seem settled. Both wrote about mourning, the slow work of living with a loss.\n\nIn \"Mourning and Melancholia\" (1917) Freud treated grief as a healthy response, and set it apart from melancholia, a form of illness. In this tradition mourning goes well when the lost person is taken in and becomes part of the one who remains. Derrida doubted this. In his book Memoires for Paul de Man, begun after his friend's death in 1983, he said that such success is also a kind of betrayal. Once the dead are fully absorbed, they are no longer someone else. To be faithful, we have to let them stay separate, and so mourning can never be neatly finished.\n\nImagine cooking your grandfather's soup. If you change it until it is simply your soup, he fades from it. If you keep his odd spelling on the recipe card, he is still there, a little apart from you.\n\nClothes make this very concrete. A coat keeps the shape of its owner, and whoever inherits it can wear it as it is, cut it up or leave it in a drawer.\n\nMcDowell called making this collection a form of therapy, and it does both things. The old wedding dresses are taken apart and turned into something new (look 18), which is close to taking in. Yet the trench coats keep their buttons (look 3) and the brooches stay whole (look 2). They remain things from another life, pinned to the present one.\n\nThe comparison has limits. The brooches were bought second-hand and never belonged to Kathleen. Derrida wrote about friends and texts, not about dresses for sale, and McDowell didn't mention either thinker."
+  },
+  "vibes": [
+    "red rose",
+    "grandmother",
+    "old trench coats",
+    "power station",
+    "remade bride"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/patrick-mcdowell/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Elektra Kotsoni",
+      "title": "Patrick McDowell Spring 2026 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2025-09-20",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/patrick-mcdowell",
+      "type": "review",
+      "note": "Review with the designer on Kathleen, the award and the wait for funds. Subscriber access."
+    },
+    {
+      "title": "Patrick McDowell Spring 2026 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/patrick-mcdowell/slideshow/collection",
+      "type": "archive",
+      "note": "26 runway photos by Alessandro Lucioni, the last of the designer."
+    },
+    {
+      "title": "LFW SS26: Patrick McDowell turns scraps into sustainable showstoppers",
+      "publication": "TheIndustry.fashion",
+      "date": "2025-09-20",
+      "url": "https://www.theindustry.fashion/lfw-ss26-patrick-mcdowell-turns-scraps-into-sustainable-showstoppers/",
+      "type": "review",
+      "note": "On the title, the room and the materials."
+    },
+    {
+      "author": "Zofia Zwieglinska",
+      "title": "London Fashion Week briefing: Patrick McDowell turned fashion's next regulation into a storytelling tool",
+      "publication": "Glossy",
+      "date": "2025-09-21",
+      "url": "https://www.glossy.co/fashion/london-fashion-week-briefing-patrick-mcdowell-turned-fashions-next-regulation-into-a-storytelling-tool/",
+      "type": "interview",
+      "note": "On run sizes, prices, shops, digital passports and recovered dye."
+    },
+    {
+      "author": "Danielle Wightman-Stone",
+      "title": "LFW SS26: Homegrown talent offers a renewed sense of energy",
+      "publication": "FashionUnited",
+      "date": "2025-09-24",
+      "url": "https://fashionunited.com/news/fashion/lfw-ss26-homegrown-talent-offers-a-renewed-sense-of-energy/2025092468386",
+      "type": "interview",
+      "note": "On the wedding, the remade dresses and the limited launch."
+    },
+    {
+      "author": "Jana Kostic",
+      "title": "Patrick McDowell Spring Summer 2026",
+      "publication": "DSCENE",
+      "date": "2025-09-22",
+      "url": "https://www.designscene.net/2025/09/patrick-mcdowell-spring-summer-2026.html",
+      "type": "article",
+      "note": "On the room, the music and the partners."
+    },
+    {
+      "author": "Paul Toner",
+      "title": "Patrick McDowell: Ready-to-Wear Spring-Summer 2026",
+      "publication": "10 Magazine",
+      "date": "2025-09-21",
+      "url": "https://germany.10magazine.com/en_gb/?p=368805",
+      "type": "review",
+      "note": "On grief, sewing lessons and the copied passport."
+    },
+    {
+      "title": "Patrick McDowell SS26 collection: The Lancashire Rose blooms",
+      "publication": "OTS Magazine",
+      "url": "https://www.otsmagazine.com/2025/09/patrickmcdowell.html",
+      "type": "review",
+      "note": "The most doubtful review, on heavy symbols and matching accessories. Undated."
+    },
+    {
+      "title": "Patrick McDowell",
+      "publication": "British Fashion Council",
+      "url": "https://londonfashionweek.co.uk/designers/patrick-mcdowell",
+      "type": "press-release",
+      "note": "Designer page with the label's own list of shops."
+    },
+    {
+      "title": "British Fashion Council announces recipients of BFC Fashion Trust 2026",
+      "publication": "British Fashion Council",
+      "url": "https://britishfashioncouncil.co.uk/BFCNEWS/5090/BRITISH-FASHION-COUNCIL-ANNOUNCES-RECIPIENTS-OF-BFC-FASHION-TRUST-2026",
+      "type": "press-release",
+      "note": "Announces the grant."
+    },
+    {
+      "author": "Jack Reynolds",
+      "title": "Jacques Derrida",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/derrida/",
+      "type": "article",
+      "note": "Section on mourning, with Freud, Abraham and Torok."
+    },
+    {
+      "author": "Antonio E. Nardi",
+      "title": "Mourning and Melancholia, Sigmund Freud (1917): the 100-year anniversary",
+      "publication": "Jornal Brasileiro de Psiquiatria",
+      "date": "2016",
+      "url": "https://www.scielo.br/j/jbpsiq/a/5kVFm8x4GDfzRcCtyS6gFBQ/?lang=en",
+      "type": "article",
+      "note": "Editorial on how the essay separates grief from illness."
+    }
+  ]
+}
