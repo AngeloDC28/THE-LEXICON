@@ -406,7 +406,7 @@
     "politics": "Class & Taste",
     "theories": "Narrative Curation | Postmodern Pastiche",
     "gender": "Womenswear | Menswear",
-    "materials": "Cotton & Plant Fibres | Wool & Tweed | Distressed & Coated Fabrics",
+    "materials": "Denim | Sequins, Crystals & Shine | Knit & Jersey",
     "geography": "London",
     "anatomy": "Topographic Layering | Surface Erosion and Degradation",
     "format": "Runway"
@@ -422,13 +422,7 @@
     "name": "Vogue Runway",
     "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum"
   },
-  "vibes": [
-    "trench coats",
-    "pictures on clothes",
-    "tartan and checks",
-    "art and artists",
-    "collaborations"
-  ],
+  "vibes": ["trench coats","flowers","tartan and checks","art and artists","collaborations"],
   "sources": [
     {
       "author": "Luke Leitch",

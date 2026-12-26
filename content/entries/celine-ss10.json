@@ -156,11 +156,12 @@
     }
   ],
   "tags": {
+    "moment": "New Creative Director",
     "brand": "Celine",
     "designer": "Phoebe Philo",
     "era": "2010s",
     "politics": "The Body | Gender & Fluidity",
-    "theories": "Feminist Theory & the Gaze | Minimalism & Reduction | Identity and Subjectivity",
+    "theories": "Minimalism & Reduction | Consumer Culture & Capitalism",
     "gender": "Womenswear",
     "materials": "Cotton & Plant Fibres | Leather & Skins",
     "geography": "Paris",
@@ -222,9 +223,5 @@
     "name": "Vogue Runway",
     "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/celine"
   },
-  "vibes": [
-    "quiet and plain",
-    "relaxed tailoring",
-    "soft neutral colours"
-  ]
+  "vibes": ["first show at a house","quiet and plain","relaxed tailoring","soft neutral colours"]
 }
