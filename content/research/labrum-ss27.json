@@ -142,21 +142,21 @@
     },
     {
       "claim": "The show was held beneath the same painted ceilings and portraits of the Edwardian hall used the season before. That collection was widely seen as his best and he won the BFC/GQ Designer Fashion Fund shortly after",
-      "in": "summary, provenance",
+      "in": "summary, provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london"
       ]
     },
     {
       "claim": "An earthy palette of burgundies, mossy greens and ochres with flashes of cobalt was lifted from Jacob Lawrence's figurative paintings, bringing colour back after a sparer fall 2026",
-      "in": "summary, provenance, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london"
       ]
     },
     {
       "claim": "The tailoring was cut from custom fabrics including an ochre fil coupé and a spongy bouclé the colour of young hay",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london"
       ]
@@ -171,7 +171,7 @@
     },
     {
       "claim": "The collection was technically accomplished and full of craft, and fusing British and West African tailoring and craft techniques has long been Dumbuya's method",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/labrum-london"
       ]
@@ -185,7 +185,7 @@
     },
     {
       "claim": "West African Adire indigo textiles inform a recurring Olokun flower graphic used across sportswear made with adidas, and the shoes included adidas Adizero EVO SL and Stan Smith styles",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://hypebae.com/2026/9/labrum-london-fashion-week-ss27-runways-adidas-collaboration"
       ]
@@ -223,6 +223,41 @@
       "in": "theory",
       "sources": [
         "https://www.hup.harvard.edu/books/9780674076068"
+      ]
+    },
+    {
+      "claim": "The 2026 fund gives a £100,000 grant with a year of mentoring, free legal support and access to specialist advisers",
+      "in": "strategy",
+      "sources": [
+        "https://labrumlondon.com/blogs/news/labrum-london-has-been-named-the-winner-of-the-bfc-gq-designer-fashion-fund-2026"
+      ]
+    },
+    {
+      "claim": "An adidas running collection went on sale on 3 March 2026 through adidas, the label's own site and selected shops",
+      "in": "strategy",
+      "sources": [
+        "https://labrumlondon.com/blogs/news/labrum-and-adidas-launch-ss26-adizero-running-collection"
+      ]
+    },
+    {
+      "claim": "A second adidas collection of tracksuits and two shoes was released in April 2026 and stocked by End Clothing in London, Newcastle, Glasgow, Manchester and Milan",
+      "in": "strategy",
+      "sources": [
+        "https://www.rollingstone.co.uk/style/labrum-adidas-collaboartion-campaign-rapper-giggs-60318/"
+      ]
+    },
+    {
+      "claim": "A 38-piece collection designed with John Lewis went on sale on 21 October 2025 in five of its stores and online",
+      "in": "strategy",
+      "sources": [
+        "https://hypebeast.com/de/2025/10/labrum-john-lewis-collaboration"
+      ]
+    },
+    {
+      "claim": "The official listing names Farfetch, SSENSE, Browns, Machine-A, Selfridges and H.Lorenzo among the stockists",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/labrum-london"
       ]
     }
   ],

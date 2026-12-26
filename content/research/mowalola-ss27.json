@@ -106,7 +106,7 @@
   "claims": [
     {
       "claim": "The collection is titled The Hunger. Invitations went out a week before and the show was off-schedule, a surprise return to London Fashion Week",
-      "in": "summary, provenance",
+      "in": "summary, provenance, strategy",
       "sources": [
         "https://hypebae.com/2026/9/mowalola-london-fashion-week-spring-summer-off-schedule-runway"
       ]
@@ -120,14 +120,14 @@
     },
     {
       "claim": "The venue was a grand Neoclassical office building in Westminster near the Houses of Parliament, chosen deliberately, and this was her first runway show in two years",
-      "in": "summary, provenance, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola"
       ]
     },
     {
       "claim": "She said years of collaborations had pushed her in different directions, that she now feels intentional, and that after ten years she wanted to return to what made her start and let the clothes and shapes speak",
-      "in": "summary, provenance, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola"
       ]
@@ -149,21 +149,21 @@
     },
     {
       "claim": "The floors were blood red with black smears and glossy pools like spilled drinks, made of resin, and a remix of a rave anthem played",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola"
       ]
     },
     {
       "claim": "She dropped her signature logos. The collection included expertly cut menswear tailoring in high-gloss waxed cotton and foiled denim, bra and skirt sets in glitter-coated canvas, mesh and satin dresses, strapless sequin gowns in blue and brown, and bumsters in sheer organza",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mowalola"
       ]
     },
     {
       "claim": "The runway showed leather bralettes, sheer chiffon shirts and ultra-low-rise skirts, with a few menswear looks of snakeskin suits, bronzed leathers and skin-tight trousers",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://hypebae.com/2026/9/mowalola-london-fashion-week-spring-summer-off-schedule-runway"
       ]
@@ -178,7 +178,7 @@
     },
     {
       "claim": "The season launched her first fragrance, described by the label as sweat, smoke and sweet dark berries, and included a subtle Air Jordan 14 collaboration",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://hypebae.com/2026/9/mowalola-london-fashion-week-spring-summer-off-schedule-runway"
       ]
@@ -203,13 +203,35 @@
       "sources": [
         "https://iep.utm.edu/nietzsch/"
       ]
+    },
+    {
+      "claim": "The label's first Jordan shoes, an Air Jordan 14 at 255 dollars and a mule at 180 dollars, were due on its own site on 19 September 2026 and in other shops on 26 September",
+      "in": "strategy",
+      "sources": [
+        "https://modernnotoriety.com/mowalola-air-jordan-14-release-date/"
+      ]
+    },
+    {
+      "claim": "Two more mule colours, first seen at this show, are expected on 26 February 2027 at 180 dollars",
+      "in": "strategy",
+      "sources": [
+        "https://houseofheat.co/jordan/mowalola-air-jordan-14-mule-obsidian-dark-team-red-2027"
+      ]
+    },
+    {
+      "claim": "In 2023 the label was described as less reliant on wholesale and more focused on selling direct since the pandemic",
+      "in": "strategy",
+      "sources": [
+        "https://hypebeast.com/2023/11/hypebeast-magazine-issue-32-mowalola-interview"
+      ]
     }
   ],
   "conflicts": [
     "The slideshow holds 35 runway photos. Looks with sheer tops or skirts, bras, briefs, bare chests or near-nudity are left out (1, 2, 3, 5, 8, 9, 11, 12, 13, 14, 15, 16, 19, 22, 25, 26, 27, 28, 32, 34 and 35). This takes out most of the womenswear and the finale dress of smashed plates. Looks 4, 6, 7, 10, 17, 18, 20, 21, 23, 24, 29, 30, 31 and 33 appear here as photos 1 to 14, so the selection leans towards the menswear tailoring.",
     "The review says the tailoring used waxed cotton and foiled denim, and Hypebae speaks of bronzed leathers. The text calls the shown trousers glossy leather or coated fabric by sight, without saying which material each look uses.",
     "Neither source names the building in Westminster. The text calls it a Neoclassical office building near Parliament, as the review does.",
-    "The show was off the official schedule. The geography tag follows the London season it was part of."
+    "The show was off the official schedule. The geography tag follows the London season it was part of.",
+    "The founding year is given as 2017 in one interview and 2018 elsewhere. The text gives neither."
   ],
   "unread": [
     "Friedrich Nietzsche's The Birth of Tragedy (1872): only the two encyclopedia accounts were read."

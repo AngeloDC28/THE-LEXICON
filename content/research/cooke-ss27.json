@@ -109,8 +109,8 @@
       ]
     },
     {
-      "claim": "The lookbook was shot in a primary school gym in London, and Cooke has not had a physical show since before the pandemic",
-      "in": "summary, provenance, strategy, critique, theory",
+      "claim": "The lookbook was shot in a primary school gym in London",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
@@ -131,7 +131,7 @@
     },
     {
       "claim": "A piece of painted wooden toy train-track is worn on a thong as a necklace and suggests the argyle pattern again",
-      "in": "summary, provenance, strategy, theory",
+      "in": "summary, provenance, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
@@ -145,35 +145,35 @@
     },
     {
       "claim": "Cooke's cross-hatched argyle, a success since his negative-space argyle sweater of fall 2020, appears in suede cut-outs on shoulder bags and on the toe tips of shoes, and his new way of signalling it each season has built a club of followers",
-      "in": "provenance, critique, theory",
+      "in": "provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
     },
     {
       "claim": "Half of the collection now caters to women",
-      "in": "provenance, critique",
+      "in": "provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
     },
     {
       "claim": "There is little literal Central European styling, though a vinyl skirt that can be velcroed on could echo the shape of a folk dirndl",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
     },
     {
       "claim": "His flippy skirt silhouette is now a zip-through dress and his bombers have a blousy 1980s shell-suit look, and the collection is about continuity",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
     },
     {
       "claim": "Cooke is seriously thinking about opening his own store in east London",
-      "in": "provenance, critique",
+      "in": "provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/stefan-cooke"
       ]
@@ -206,13 +206,50 @@
       "sources": [
         "https://www.bloomsbury.com/uk/uniforms-exposed-9781859738047/"
       ]
+    },
+    {
+      "claim": "The label presented a runway collection at London Fashion Week for Spring/Summer 2024, in September 2023",
+      "in": "provenance",
+      "sources": [
+        "https://culted.com/stefan-cooke-spring-summer-2024-away-london-fashion-week-runway/"
+      ]
+    },
+    {
+      "claim": "The pair have skipped the catwalk in recent seasons in favour of small gatherings where people can see the collection and place early orders",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://10magazine.com/the-fab-four-stefan-cooke-tm63/"
+      ]
+    },
+    {
+      "claim": "The label stepped back for a season because the designers felt recent collections had become repetitive. They reworked the business, and after Brexit they source and make nearly everything in the UK",
+      "in": "strategy",
+      "sources": [
+        "https://i-d.co/article/stefan-cooke-fall-2025-review/"
+      ]
+    },
+    {
+      "claim": "Burt has run Jake's, a Saturday shop in east London with one-off and limited pieces, since the end of 2024, with pop-ups in New York, Osaka and Tokyo",
+      "in": "strategy",
+      "sources": [
+        "https://10magazine.com/the-fab-four-stefan-cooke-tm63/",
+        "https://www.thestar.com.my/lifestyle/style/2026/04/20/in-a-world-of-fast-fashion-and-the-mainstream-one-label-thrives-on-rarity"
+      ]
+    },
+    {
+      "claim": "Stefan Cooke is sold online at SSENSE and at Dover Street Market in Tokyo. Burt says production costs have pushed prices up and that there is a gap between the people they design for and those who can afford it",
+      "in": "strategy",
+      "sources": [
+        "https://www.thestar.com.my/lifestyle/style/2026/04/20/in-a-world-of-fast-fashion-and-the-mainstream-one-label-thrives-on-rarity"
+      ]
     }
   ],
   "conflicts": [
     "The slideshow holds 27 lookbook photos. Looks with bare chests or visible underwear waistbands (1, 4, 7, 9, 15, 16, 19 and 23), the sweaters printed with skin (11 and 13), and the zip dresses open to the waist (6 and 8) are left out. Looks 2, 3, 5, 10, 12, 14, 17, 18, 20, 21, 22, 24, 25, 26 and 27 appear here as photos 1 to 15.",
     "The review names the title Oh Vienna! in passing. The label's own collection page confirms it.",
     "The review mentions a vinyl skirt fastened with Velcro but does not say which look. The text describes the long skirts in the photos only as shiny and split.",
-    "This was a lookbook, not a runway show. The geography tag follows the London season the review and the label belong to."
+    "This was a lookbook, not a runway show. The geography tag follows the London season the review and the label belong to.",
+    "The review says Cooke has not had a physical show since before the pandemic. Another report describes the label's runway collection at London Fashion Week in September 2023, so the text no longer repeats that statement and gives the 2023 show instead."
   ],
   "unread": [
     "Jennifer Craik's Uniforms Exposed (2005): only the publisher's description and contents were read."

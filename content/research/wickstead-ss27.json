@@ -133,7 +133,7 @@
   "claims": [
     {
       "claim": "Wickstead presented a collection film instead of a runway show, screened at her usual show venue, the brand's Sloane Street store, and made with the London restaurateur Jeremy King, whose new restaurant Simpsons on the Strand provided snacks and martinis",
-      "in": "summary, provenance",
+      "in": "summary, provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
@@ -147,7 +147,7 @@
     },
     {
       "claim": "The film opens with painters finishing a set of pastel rooms and seamstresses finishing a peppermint strapless fit-and-flare gown with a floral print and tulle overlay, and the models walk briskly between rooms as the backdrop shifts from lavender to powder blue, pale green and lemon yellow",
-      "in": "provenance, strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
@@ -161,42 +161,42 @@
     },
     {
       "claim": "The house took Krasner's constant reinvention as its starting point and named its colours as powder pink, pale blue, lemon and lime, grounded by chocolate, charcoal and black, with hand-finished feathers and field daisies tied to Krasner's love of nature",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://emiliawickstead.com/blogs/news/spring-summer-2027"
       ]
     },
     {
       "claim": "A light cotton tweed appeared in a Wickstead spring collection for the first time, woven in beige, pink and yellow that recall Krasner's 1956 painting Prophecy",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
     },
     {
       "claim": "Tweed panels on black chiffon front tops and dresses, chiffon pleats are inlaid in tweed skirts, and frayed silk chiffon trims give an undone feel in a nod to Krasner's liking for the unravelled",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
     },
     {
       "claim": "Feathers appeared for the first time, as a removable trim on a bias-cut tweed minidress or tunic and as a trim on a yellow long dress, and flowers were embroidered onto a yellow A-line minidress",
-      "in": "summary, strategy, theory",
+      "in": "summary, provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
     },
     {
       "claim": "The hand-painted leaf and field-daisy prints reflect Krasner's love of nature rather than her paintings, the designer said",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
     },
     {
       "claim": "Several long dresses have an asymmetric bib that can be folded down or tied up, the fit-and-flare gowns in florals or pink stripes have pockets the designer called pockets for paintbrushes, and oversized knits are layered over striped cotton artist shirts alongside apron dresses",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/emilia-wickstead"
       ]
@@ -235,13 +235,49 @@
       "sources": [
         "https://plato.stanford.edu/entries/aesthetics-of-everyday/"
       ]
+    },
+    {
+      "claim": "The label was established in 2008 as a made-to-measure atelier and opened its Sloane Street flagship in 2014",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/emilia-wickstead"
+      ]
+    },
+    {
+      "claim": "The first collection was funded with a 6,000 dollar loan from her partner. She later took outside capital and says she has kept a controlling stake",
+      "in": "strategy",
+      "sources": [
+        "https://law.yale.edu/yls-today/news/designer-emilia-wickstead-discusses-business-and-fashion-yale-creative-society-talk"
+      ]
+    },
+    {
+      "claim": "The Sloane Street shop moved to a larger space in 2022. Her mother Angela runs the home line, and an Air New Zealand uniform is due in March 2027",
+      "in": "strategy",
+      "sources": [
+        "https://www.nzherald.co.nz/viva/at-home/emilia-wickstead-launches-luxury-homewares-collection-with-mother-angela/premium/UHL2RDWNFRBUZL6XOB2JWSAVF4/"
+      ]
+    },
+    {
+      "claim": "The home collection launched in May 2026",
+      "in": "strategy",
+      "sources": [
+        "https://www.drapersonline.com/insight/comment/emilia-wickstead-the-art-of-bringing-a-fashion-house-to-life"
+      ]
+    },
+    {
+      "claim": "The Spring/Summer 2027 collection and its film were discussed at an event at Selfridges, announced on 2 November 2026",
+      "in": "strategy",
+      "sources": [
+        "https://emiliawickstead.com/en-us/blogs/news/in-conversation-emilia-wickstead-caroline-issa"
+      ]
     }
   ],
   "conflicts": [
     "The slideshow holds 42 lookbook photos, all fully dressed. Close-up portraits, cropped shots, a back view and group shots are left out in favour of 19 that show whole outfits.",
     "The review describes a bib on several long dresses in pink silk or black chiffon. The two dresses on this page with a folded panel at the bust are in stripes and in yellow, so the text describes those panels by sight and attributes the bib to the review.",
     "The review mentions a black gown in viscose moiré. The black gown on this page (look 19) is described only by sight, since no source names its fabric.",
-    "The review places the screening at the Sloane Street store and dates it 20 September 2026. The house page is dated 22 September 2026."
+    "The review places the screening at the Sloane Street store and dates it 20 September 2026. The house page is dated 22 September 2026.",
+    "A 2024 university article already mentions homeware, while the designer dates the launch of the home collection to May 2026. The text uses her date."
   ],
   "unread": [
     "Henri Lefebvre's The Production of Space (1974): read only through the publisher's introduction."

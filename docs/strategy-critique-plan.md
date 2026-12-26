@@ -107,3 +107,11 @@ easiest to find), then the most famous older shows, then the rest.
   in October 2026. The other five labels publish no sales figures, so their
   outcomes rest on shops, stockists, partners and appointments. 27 shows on
   the new format.
+- 2026-12-26: batch 3, eight more SS27 London shows (Chopova Lowena, Stefan
+  Cooke, Labrum London, Mowalola, Bora Aksu, Di Petsa, Emilia Wickstead,
+  Edeline Lee). None of the labels publishes sales, so the outcomes rest on
+  shops, stockists, partners, launch prices and awards, and each text says
+  so. The Bora Aksu shop count comes from an undated page and the text says
+  that too. The Stefan Cooke entry said the label had held no physical show
+  since before the pandemic. It had a runway show in September 2023, so the
+  text is corrected and the conflict recorded. 35 shows on the new format.

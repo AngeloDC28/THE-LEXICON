@@ -153,7 +153,7 @@
     },
     {
       "claim": "The designers drew on Slavic folklore, including Baba Yaga, Kikimora and the winter goddess Marzanna, with monsters and mermaids, and each figure had its own section of the show",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
         "https://www.dazeddigital.com/fashion/article/71006/1/strike-chopova-lowena-s-coven-goes-bowling-for-ss27-london-fashion-week"
@@ -175,7 +175,7 @@
     },
     {
       "claim": "The witches wore modular aprons and dresses inspired by Polish folk costume and laser-cut chiffon flower sleeves, the beasts shaggy patchwork faux fur and deadstock towelling, and the closing fairies bias-cut skirts and dresses",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
         "https://hypebae.com/2026/9/chopova-lowena-ss27-lucky-spirit-lost-strike-london-fashion-week-runway-show"
@@ -183,7 +183,7 @@
     },
     {
       "claim": "Marion Ladewig, a 1950s housewife who became a professional bowling champion, inspired 1950s silhouettes such as circle skirts and dropped waists, and bomber jackets that allow the arm to rotate for a strike",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
         "https://hypebae.com/2026/9/chopova-lowena-ss27-lucky-spirit-lost-strike-london-fashion-week-runway-show"
@@ -198,14 +198,14 @@
     },
     {
       "claim": "The models walked down the bowling lanes and stepped across the barriers between them",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena"
       ]
     },
     {
       "claim": "The cast included twins in their sixties, the designers' Chihuahua Nikita in a neon green puffer, and a schnauzer in black goggles on a braided leash who had to be offered a treat to jump the gutters",
-      "in": "provenance, strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena",
         "https://www.dazeddigital.com/fashion/article/71006/1/strike-chopova-lowena-s-coven-goes-bowling-for-ss27-london-fashion-week"
@@ -221,7 +221,7 @@
     },
     {
       "claim": "In August 2026 the pair opened their first shop, the Chopova Lowena Clubhouse in Bethnal Green, with more affordable items, some of which were put into the collection, and one model wore Clubhouse stickers and carried shopping bags",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/chopova-lowena"
       ]
@@ -268,6 +268,34 @@
       "sources": [
         "https://iep.utm.edu/bakhtin-circle/"
       ]
+    },
+    {
+      "claim": "The shop stands in the same building as the founders' home. It lets them make one or five of a piece without reaching wholesale minimums, sells cheaper Clubhouse items, takes orders for custom skirts and had no dedicated manager at the start, so the whole team worked in it",
+      "in": "strategy",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/17427/enter-the-clubhouse-chopova-lowena-store-news"
+      ]
+    },
+    {
+      "claim": "Online sales are said to have grown year on year. The article gives no figure",
+      "in": "strategy",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/17427/enter-the-clubhouse-chopova-lowena-store-news"
+      ]
+    },
+    {
+      "claim": "The first Dr. Martens collaboration was shown on this runway and went on sale worldwide on 19 November 2026 in three styles, at £290 for two of them and £350 for the knee boot",
+      "in": "strategy",
+      "sources": [
+        "https://www.vanityteen.com/dr-martens-x-chopova-lowena/"
+      ]
+    },
+    {
+      "claim": "A review in September 2022 put the number of shops selling the label at more than 60",
+      "in": "strategy",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/chopova-lowena-rtw-spring-2023-000024276.html"
+      ]
     }
   ],
   "conflicts": [
@@ -275,7 +303,8 @@
     "The reviews name twins in their sixties in the cast but do not say which looks they wore, so the text does not tie them to a photo.",
     "The Vogue review, dated 20 September 2026, says the show was on Saturday evening. The text says only a Saturday evening in September 2026.",
     "Vogue Runway calls the schnauzer's eyewear goggles and Dazed calls it sunglasses. The text says goggles.",
-    "None of the sources describes the gender of the collection. The gender tag follows Vogue Runway, which lists the show with its women's ready-to-wear."
+    "None of the sources describes the gender of the collection. The gender tag follows Vogue Runway, which lists the show with its women's ready-to-wear.",
+    "Prices for the Dr. Martens knee boot differ between shops outside Britain. The text gives only the British launch prices."
   ],
   "unread": [
     "Francesca Granata's PhD thesis (2010) is restricted: only the repository record and abstract were read.",

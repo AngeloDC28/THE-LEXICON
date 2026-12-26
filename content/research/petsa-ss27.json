@@ -127,7 +127,7 @@
     },
     {
       "claim": "Petsa, a Greek designer, developed her wet-look technique as a student at Central Saint Martins",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa"
       ]
@@ -149,14 +149,14 @@
     },
     {
       "claim": "The collection drew on milk as a substance and a symbol of motherhood, in a palette of white and translucent layers cut through with deep blue, black and liquid gold, with draped jersey clinging to the body",
-      "in": "provenance, strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://hypebae.com/2026/9/di-petsa-ss27-london-fashion-week-runway-show-holy-milk-leigh-anne-pinnock-pregnant-models"
       ]
     },
     {
       "claim": "The jewellery was a collaboration with Awe Inspired, with pearls, chains, stones and sun motifs worn against the body",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://hypebae.com/2026/9/di-petsa-ss27-london-fashion-week-runway-show-holy-milk-leigh-anne-pinnock-pregnant-models"
       ]
@@ -170,7 +170,7 @@
     },
     {
       "claim": "Leigh-Anne Pinnock, formerly of Little Mix and visibly pregnant, closed the show, and milk spurted from her top at the end of the runway",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/71016/1/di-petsa-is-feeling-maternal-for-ss27-london-fashion-week-lfw",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa"
@@ -178,14 +178,14 @@
     },
     {
       "claim": "The first exit was a white draped wet-look dress, followed by a run of white looks broken by deep indigo, with bias-cut silk dresses and the silk string drapery Petsa has been developing for several seasons",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://coveteur.com/di-petsa-ss27-review"
       ]
     },
     {
       "claim": "Three draped mesh gowns with a sunset print acted as a prelude to three mesh dresses digitally printed to look like Minoan flower frescoes, held at the bust with quartz stones, which marked a departure for the designer",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/di-petsa"
       ]
@@ -237,6 +237,34 @@
       "in": "theory",
       "sources": [
         "https://cup.columbia.edu/book/tales-of-love/9780231060257"
+      ]
+    },
+    {
+      "claim": "The label was established in London in 2019. Its listing names FWRD, Revolve, Selfridges and Belle Bridal Atelier among the stockists",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/di-petsa"
+      ]
+    },
+    {
+      "claim": "In 2021 the wet dress was made to order and took at least three weeks. Gigi Hadid, while pregnant, and Kylie Jenner had worn it",
+      "in": "strategy",
+      "sources": [
+        "https://www.wmagazine.com/fashion/di-petsa-dress-designer-interview"
+      ]
+    },
+    {
+      "claim": "In 2025 part of the collection was made in the designer's atelier in Athens and the rest in factories in Italy and the UK",
+      "in": "strategy",
+      "sources": [
+        "https://www.service95.com/di-petsa-interview"
+      ]
+    },
+    {
+      "claim": "The footwear was a collaboration with Charles & Keith",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://hypebae.com/2026/9/di-petsa-ss27-london-fashion-week-runway-show-holy-milk-leigh-anne-pinnock-pregnant-models"
       ]
     }
   ],

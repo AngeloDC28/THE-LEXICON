@@ -132,21 +132,21 @@
     },
     {
       "claim": "The show opened with pastoral, bridal-feeling looks in puffed sleeves, lace-trimmed ruffles and broderie anglaise, then worked in trench coats, tailoring, bib harnesses, apron ties and sash belts, and closed with three deep oxblood looks with exposed corsetry and yarn trailing over the body",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu"
       ]
     },
     {
       "claim": "The soundtrack was gentle 1970s British psychedelic folk",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu"
       ]
     },
     {
       "claim": "Aksu, who often builds a season around a woman from history, took the seventeenth-century portrait painter Mary Beale as his starting point, and the crimson of the last looks came from her paintings",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu",
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-ms-bora-aksu-mithridate-and-more/"
@@ -168,14 +168,14 @@
     },
     {
       "claim": "Many of Beale's works were long misattributed to men, including Peter Lely and her son Charles, her first solo exhibition came only in 1975, and in 2026 she became the first seventeenth-century figure to receive a national blue plaque",
-      "in": "provenance, theory",
+      "in": "provenance, theory, strategy",
       "sources": [
         "https://historicengland.org.uk/listing/national-blue-plaque-scheme/mary-beale/"
       ]
     },
     {
       "claim": "Aksu said Beale believed in equality between men and women, and the collection's masculine pieces drew on seventeenth-century menswear: tailoring, structured shoulders, waistcoats, shirting and men's fastenings",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu",
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-ms-bora-aksu-mithridate-and-more/"
@@ -183,7 +183,7 @@
     },
     {
       "claim": "Invited to Gaziantep by its mayor, Aksu found a lace technique over two centuries old, made only by local women, who pull threads from silk cloth line by line, a piece taking three to six months. It is usually used for bedspreads, tablecloths and napkins, and the review calls this its first use in fashion",
-      "in": "summary, provenance, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bora-aksu",
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-ms-bora-aksu-mithridate-and-more/"
@@ -191,7 +191,7 @@
     },
     {
       "claim": "The handmade lace and embroidery, worked with local artisans in cream and pale pastels, stood out against the cleaner lines of the tailoring",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-highlights-from-ms-bora-aksu-mithridate-and-more/"
       ]
@@ -215,6 +215,27 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/feminism-aesthetics/"
+      ]
+    },
+    {
+      "claim": "The label was founded in 2002, had NewGen support for eight seasons in a row and counts 61 stand-alone boutiques across Asia Pacific, including a Beijing flagship. The page is undated and shows nothing after spring/summer 2023",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/bora-aksu"
+      ]
+    },
+    {
+      "claim": "A stand-alone shop opened at Marina Bay Sands in Singapore in 2018",
+      "in": "strategy",
+      "sources": [
+        "https://insideretail.asia/?p=36317"
+      ]
+    },
+    {
+      "claim": "The Harbour City centre in Hong Kong lists a Bora Aksu shop",
+      "in": "strategy",
+      "sources": [
+        "https://www.harbourcity.com.hk/en/shop/bora-aksu/"
       ]
     }
   ],

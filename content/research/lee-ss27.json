@@ -165,7 +165,7 @@
     },
     {
       "claim": "Lady Victoria Starmer, the former prime minister's wife, took part in the show in a bright turquoise knitted midi dress with a high neckline, pleats and short sculptural sleeves",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-edeline-lee-transforms-school-sports-hall-into-striking-stage/"
       ]
@@ -180,21 +180,21 @@
     },
     {
       "claim": "Lee, known for structured, minimal clothes at midi and floor length, added shorter silhouettes and athletic shapes taken from gymnastics, swimwear and ballet, alongside her tailoring in red and camel",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.theindustry.fashion/lfw-ss27-edeline-lee-transforms-school-sports-hall-into-striking-stage/"
       ]
     },
     {
       "claim": "Pancake tutus in white, black and beige were knotted into ovals of macramé over practice sweaters in flou bubble jacquard, and classic and bell tutus in yellow and beige over high-neck leotards were hooped and left hollow, without tulle petticoats, to give them bounce",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/edeline-lee"
       ]
     },
     {
       "claim": "Three dancers in scarlet leotards and very short scalloped pancake tutus danced in sync, the performers wearing sculptural updos with bows, and a lavender look paired a fitted leotard with a long pleated chiffon skirt",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/edeline-lee",
         "https://www.theindustry.fashion/lfw-ss27-edeline-lee-transforms-school-sports-hall-into-striking-stage/"
@@ -202,7 +202,7 @@
     },
     {
       "claim": "For clients, cyan leotards and tutus became midi dresses with longer pleated skirts, and the beige practice sweater and black tutus became a capped-sleeve blouse with a neck tie over a mid-length black skirt. Lee said her clients need clothes that move with them and work in the boardroom",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/edeline-lee"
       ]
@@ -248,6 +248,34 @@
       "sources": [
         "https://unlost.uwaterloo.ca/iii-o-1956-001/"
       ]
+    },
+    {
+      "claim": "The label makes sizes 2 to 24, manufactures only in the UK and dresses women from the art world, politics and business",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/designer-edeline-lee-on-fashions-body-image-problem/"
+      ]
+    },
+    {
+      "claim": "Pieces are made by hand in England, with cloth dyed and finished in Yorkshire and Leicester. The listing marks a fifteenth anniversary and names Fenwick among the shops",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/edeline-lee"
+      ]
+    },
+    {
+      "claim": "Trousers and separates were described as a growing category in February 2026",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/lfw-aw26-edeline-lee-celebrates-15-years-with-surprise-book-launch-and-salon-style-presentation/"
+      ]
+    },
+    {
+      "claim": "The label uses trunk shows to meet clients",
+      "in": "strategy",
+      "sources": [
+        "https://www.glossy.co/?p=178288"
+      ]
     }
   ],
   "conflicts": [
@@ -255,7 +283,8 @@
     "The review places the scarlet trio by an indoor pool in the film. The second report describes them performing a routine in the hall, which is what look 4 shows.",
     "Look 12 resembles the turquoise knitted dress reported on Lady Victoria Starmer, but the model's short hair does not match the report's description, and no source names the model in that photo, so the text names no one there.",
     "No source names the fibres. The materials tag rests on the stretch leotards and knits.",
-    "The slideshow holds 37 photos. Long eveningwear gowns, a colour-blocked wrap dress with a plunging neckline, a high-cut green leotard and the closing group photo with the designer are left out in favour of 19 looks."
+    "The slideshow holds 37 photos. Long eveningwear gowns, a colour-blocked wrap dress with a plunging neckline, a high-cut green leotard and the closing group photo with the designer are left out in favour of 19 looks.",
+    "The official listing and a 2026 report mark 15 years of the label, while a 2024 article dates its founding to 2014. The text speaks only of its fifteenth year, as the label counts it."
   ],
   "unread": [
     "Hannah Arendt's The Human Condition (1958): read through the encyclopedia entry.",
