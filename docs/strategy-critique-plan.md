@@ -164,3 +164,7 @@ outcome is reasoned from what can be seen, and move on.
   westwood-aw81. Company figures (Versace, Gigli) cover years and not this
   show, and each text says so. The rewrite backlog is finished: all 119 shows
   are on the new format.
+- 2026-12-26: round 19, four new London shows written in this format from
+  the start (mithridate-aw26, fashion-east-aw19, dujancourt-aw25,
+  5000-aw25). None publishes sales, so the outcomes rest on shops, prizes,
+  team size and support. 123 shows on the new format.

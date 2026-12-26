@@ -96,19 +96,19 @@ export function updateHash(id, replace = false) {
 
 export const taxonomyData = {
   brand: [
-    'Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
+    '5000','Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
     'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel','Charlie Constantinou',
     'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dolce & Gabbana','Donna Karan',
-    'Dries Van Noten','Dsquared2','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fear of God',
+    'Dries Van Noten','Dsquared2','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fashion East','Fear of God',
     'Fendi','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
     'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Issey Miyake',
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Maison Margiela','Marc Jacobs','Marine Serre','Martine Rose','Matières Fécales','Max Mara',
-    'Michael Kors','Miguel Adrover','Missoni','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
-    'Oscar de la Renta','Oscar Ouyang','Paco Rabanne','Patrick McDowell','Perry Ellis','Petra Fagerström','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
+    'Michael Kors','Miguel Adrover','Missoni','Mithridate','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
+    'Oscar de la Renta','Oscar Ouyang','Paco Rabanne','Patrick McDowell','Pauline Dujancourt','Perry Ellis','Petra Fagerström','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
     'Richard Quinn','Rick Owens','Roberto Cavalli','Roksanda','Romeo Gigli','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha', 'Stefan Cooke','Stella McCartney','Telfar',
     'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Trussardi',

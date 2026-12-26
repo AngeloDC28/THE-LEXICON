@@ -1,0 +1,540 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dujancourt-aw25",
+  "title": "Pauline Dujancourt AW 2025",
+  "subtitle": "Everything Is Moving, Nothing Feels Safe",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Pauline Dujancourt's first runway show was about her grandmother, who taught her to knit, and a red plant that flowers every February. Mohair, crochet and torn chiffon turned a family memory into light, unsettled clothes made by hand.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 36,
+          "label": "Giant Crochet Pouch",
+          "description": "A soft ball of grey stitches is held to the hip like a sleeping animal."
+        },
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Looped Long Glove",
+          "description": "Small loops run up a pale glove and turn its closing into a decoration."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Tiered Chiffon Skirt",
+          "description": "Cords pull the pale cloth into round tiers that swell and sink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 31,
+          "label": "Round Gathered Sleeve",
+          "description": "Grey wool balloons from the shoulder and stops above a tight laced glove."
+        },
+        {
+          "x": 57,
+          "y": 23,
+          "label": "Dark Flower Pin",
+          "description": "A small black flower with ribbon tails breaks the plain front of the jacket."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Wide Wool Trousers",
+          "description": "The legs hang so loose that they move like a long skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Navy Mohair Sweater",
+          "description": "A cloud of fine hair blurs the cables of a very large knit."
+        },
+        {
+          "x": 45,
+          "y": 54,
+          "label": "Gathered Satin Panels",
+          "description": "Strips of shiny grey cloth are bunched like curtains between darker bands."
+        },
+        {
+          "x": 37,
+          "y": 75,
+          "label": "Torn Chiffon Ends",
+          "description": "Long pieces of thin cloth hang below the hem and trail behind each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Sweater Worn as Sash",
+          "description": "A pale blue knit crosses the chest as if it had been thrown on."
+        },
+        {
+          "x": 65,
+          "y": 38,
+          "label": "Crochet Ball Bag",
+          "description": "Large round stitches cover a blue bag the size of a cushion."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Black Lace Tiers",
+          "description": "Dark lace is tied at intervals and puffs out softly between the cords."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Open Cable Vest",
+          "description": "A light grey vest has cables so loose that the skin shows through."
+        },
+        {
+          "x": 38,
+          "y": 39,
+          "label": "Cobweb Sleeve",
+          "description": "A thin knitted sleeve clings to the arm like frost on a window."
+        },
+        {
+          "x": 51,
+          "y": 64,
+          "label": "Pleated Black Trousers",
+          "description": "Deep folds at the waist open into wide, heavy legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Laddered Dark Knit",
+          "description": "Dropped stitches leave long gaps, as if the sweater were slowly coming undone."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "Rust Red Bag",
+          "description": "A round crocheted bag with a stringy strap warms a nearly black outfit."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Net and Lace Skirt",
+          "description": "Thin black layers spread out and end in a ragged lace edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Stacked Wool Bands",
+          "description": "Thick pale blue bands wrap the body one above the other like coiled rope."
+        },
+        {
+          "x": 42,
+          "y": 24,
+          "label": "Black Ribbon Flower",
+          "description": "A dark flower drops its ribbons from the shoulder and ties itself to the arm."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Shredded Blue Skirt",
+          "description": "Rows of torn cloth open at the front and flutter around pale tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Black Crochet Top",
+          "description": "A tight top of raised stitches ends in scallops over a paler layer."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Crumpled Blue Skirt",
+          "description": "Creased light blue cloth falls in tiers to a frayed hem."
+        },
+        {
+          "x": 70,
+          "y": 74,
+          "label": "Long Fringed Bag",
+          "description": "A dark bag stretches almost to the floor and drags its strings behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Wrapped Yarn Bodice",
+          "description": "Golden brown threads cross the chest in waves and tie at the waist."
+        },
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Tiny Red Flowers",
+          "description": "Small crocheted flowers close a loose sleeve that covers only the lower arm."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Swelling Straw Tiers",
+          "description": "The skirt is gathered into bulbs of cloth that look like sheaves of grain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Rust Crochet Cape",
+          "description": "Big open stitches make a cape that is half blanket and half net."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "Black Bubble Skirt",
+          "description": "Shiny black cloth is gathered under itself into a short round skirt."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Flowered Lace Tights",
+          "description": "Dark lace flowers climb the leg and join the skirt to the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Copper Satin Panels",
+          "description": "Bright satin slides over the body between thin brown strips."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Black Lace Yoke",
+          "description": "Lace covers the shoulders and arms like a drawing in ink."
+        },
+        {
+          "x": 37,
+          "y": 82,
+          "label": "Trailing Brown Net",
+          "description": "Fine net leaves the side of the dress and floats just above the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Dark Red Cable Knit",
+          "description": "A heavy red sweater twists across the chest and ends in an uneven line."
+        },
+        {
+          "x": 34,
+          "y": 41,
+          "label": "Tattooed Lace Sleeve",
+          "description": "Black lace on bare skin looks like branches drawn on the arm."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Black Over Red",
+          "description": "Dark thin cloth hangs over flashes of red, like coals under ash."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Ruffled Grey Front",
+          "description": "Rows of raw ruffles run down the dress like the bark of a tree."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Knotted Gathers",
+          "description": "Hidden cords draw the skirt in and leave soft swellings between them."
+        },
+        {
+          "x": 72,
+          "y": 64,
+          "label": "Beaded Red Bag",
+          "description": "A small crimson bag spills long red threads from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Pale Cable Sweater",
+          "description": "A cropped grey knit sits high on the ribs with a raised braid."
+        },
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Hanging Chiffon Sleeves",
+          "description": "Loose pieces of thin cloth fall from the shoulders and leave the arms free."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Half Black Half White",
+          "description": "Two different fabrics share one skirt and meet in a slanting line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 29,
+          "label": "Puffed Satin Sleeve",
+          "description": "A round shiny sleeve recalls old party dresses above a bare, laced arm."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Twisted Satin Body",
+          "description": "Grey satin is pulled to one side and folds like water around a stone."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Ragged Chiffon Hem",
+          "description": "Dark strips burst out below the last tie and move by themselves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 29,
+          "label": "Braided Wool Strips",
+          "description": "Thick red braids run down the front and hold thinner cloth between them."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Red Net Tiers",
+          "description": "Layers of net bulge between the cords until the skirt looks like a flower head."
+        },
+        {
+          "x": 36,
+          "y": 37,
+          "label": "Laced Bare Arm",
+          "description": "Thin red cords cross the arm in place of a sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dujancourt-aw25/dujancourt-aw25-17.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 40,
+          "label": "Floating Grey Scarves",
+          "description": "Long pale ribbons fall from the shoulders and lift with every step."
+        },
+        {
+          "x": 42,
+          "y": 24,
+          "label": "Small Grey Flowers",
+          "description": "Crocheted flowers gather near the neck like the last ones on a plant."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Silver Threaded Tiers",
+          "description": "Pale tiers with a faint shine close the show in the colour of ash."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Pauline Dujancourt",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Feminist Theory & The Subverted Gaze | Labour Politics & Industrial Production",
+    "theories": "Affect Theory | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Lace, Tulle & Sheers",
+    "geography": "London (BFC)",
+    "anatomy": "Topographic Layering | Membrane and Transparency",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Pauline Dujancourt is a French designer who works in London. She studied at Duperré in Paris and at Central Saint Martins, advised other labels on knitwear, and started her own in 2022. She was one of eight finalists for the LVMH Prize in 2024. Until this season she had shown in small presentations. Her first runway show took place on 22 February 2025, in the underground space that the British Fashion Council gives to new designers at 180 Studios.\n\nThe collection is about her grandmother, who taught her to knit and who died when Dujancourt was a child. The grandmother owned a plant with red flowers that opened once a year, in February, around Dujancourt's birthday. After the plant died, an uncle grew new ones from cuttings, and several members of the family now keep one. The shapes behind the runway look like huge leaves and petals.\n\nEverything was made by hand. Mohair is knitted into open webs (looks 3 and 6) and heavy bands (look 7). Tiny flowers are crocheted and used to close sleeves and gloves (looks 1 and 9). Skirts are gathered into soft, swollen tiers of chiffon and lace (looks 13, 16 and 17), and loose ribbons hang from the arms. The colours start with greys and blues, turn to rust and dark red, and go back to grey. Dujancourt works with women who knit and crochet in France, Britain and Peru, many of them mothers and grandmothers.",
+    "strategy": "Dujancourt sells the slowest thing in fashion, and she has found the right shops for it. Her spring 2024 collection was bought by five Dover Street Market stores. The company behind them also helps with her sales, which is a rare kind of protection for a label so young.\n\nThe LVMH final in 2024 did the rest. It brought buyers and press, and the team grew from five people to eleven. She has a studio through the Paul Smith Foundation, and the British Fashion Council helped with the show. When a small label pays little for its rooms, more of the money can go into hands and yarn.\n\nA runway was the logical next step. These clothes look delicate on a hanger, and movement explains them better than any photograph. The show also gave the label a personal story that is easy to remember. What it lacked was a simple first purchase. The crocheted bags (looks 1, 4 and 6) come closest, and Dujancourt has said that she would like to make more accessories and even a perfume.\n\nThe results since then look healthy. The label lists Net-a-Porter, Selfridges and 10 Corso Como among its shops, and in 2026 it won the Special Prize of the ANDAM award in France.\n\nNo sales figures have been published. Our verdict is that the step to the runway worked. The cost is built into the method. Handmade pieces can't be multiplied quickly, so growth will depend on more skilled women and higher prices, or on simpler things.",
+    "critique": "This show proves that knitting can be dramatic, and it is at its best when it is most solid.\n\nLook 7 is the one to remember. Thick bands of pale blue wool are stacked around the body like coils of rope, over a skirt that is falling to pieces. The top protects and the bottom gives way, and the title of the collection is suddenly there in a single outfit. Look 12 does something similar with a red cable knit and black, veiled trousers. In both, wool has weight and a temper.\n\nThe thinner pieces are more uneven. Shredded chiffon and trailing ribbon appear in almost every look, and after a while they say sadness in the same tone of voice. The tiered skirt also comes back very often (looks 1, 4, 9, 13, 16 and 17). It is beautiful, and it could have been trusted to appear three times.\n\nThe tailoring is a welcome surprise. Look 2 is a grey wool jacket with round sleeves and wide trousers, and only a small dark flower and laced gloves tell you whose it is. It shows that Dujancourt can speak quietly without losing her accent.\n\nPeople tend to call this work romantic or fragile. We think that misses the point. A crocheted sleeve is a very strong thing, because every loop holds the next. The clothes look as though they could fall apart, and they are built so that they won't. That is a good description of a family after a death, and nobody needs to know about the plant to feel it.",
+    "theory": "Rozsika Parker was a British art historian and psychotherapist, and she belonged to the feminist movement of the 1970s. She asked a simple question about sewing. Who decided that it was for women, and that it wasn't art?\n\nHer answer is the book The Subversive Stitch (1984). Parker shows that in the Middle Ages men and women both embroidered for a living in professional workshops. Later the work moved into the home. It became a lesson for girls, who learned to sit still, be patient and look modest. At the same time painting was called art and needlework was called craft, a lower word. Yet Parker also saw the other side. Women found pleasure in stitching, made friends through it and used it to say things that they couldn't say aloud.\n\nThink of a blanket knitted for a baby. It is hours of unpaid work that someone was expected to do, and it may also be the most personal gift in the house.\n\nClothes carry this double meaning in every stitch. We admire a hand-knitted sweater, but we rarely ask who made it or what she was paid.\n\nDujancourt has said that knitting once seemed heavy and old-fashioned to her. This show takes the skill that her grandmother gave her and puts it at the centre of a runway. The crochet ball carried in look 4 is a household technique made too big to overlook. The braided strips of look 16 become evening wear, because she treats wool with the respect usually kept for silk. She works with skilled makers in three countries, so the craft returns from the living room to the workshop.\n\nThe idea has limits. Parker wrote about embroidery, mostly in England, and not about knitting. Some readers found her book one-sided. A beautiful show doesn't settle the question of wages either, and we don't know what the women who made these pieces earned."
+  },
+  "vibes": [
+    "crochet",
+    "grandmother",
+    "red flowers",
+    "mohair cobwebs",
+    "loose ribbons"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/pauline-dujancourt/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Pauline Dujancourt Fall 2025 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2025-02-22",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/pauline-dujancourt",
+      "type": "review",
+      "note": "Review with the designer on the plant, the handwork and the first show. Subscriber access."
+    },
+    {
+      "title": "Pauline Dujancourt Fall 2025 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/pauline-dujancourt/slideshow/collection",
+      "type": "archive",
+      "note": "23 runway photos by Daniele Oberrauch."
+    },
+    {
+      "author": "Antoinette Georis",
+      "title": "Who is Pauline Dujancourt, the French designer who has conquered the catwalks of London?",
+      "publication": "nss magazine",
+      "date": "2025-02-25",
+      "url": "https://www.nssmag.com/en/fashion/40100/pauline-dujancourt-creatrice-francaise-london-fashion-week-fw25-review",
+      "type": "review",
+      "note": "On the cuttings, the colours of mourning and the training of the designer."
+    },
+    {
+      "author": "Antoinette Georis",
+      "title": "Seeking depth in lightness, interview with Pauline Dujancourt",
+      "publication": "nss magazine",
+      "date": "2025-12-30",
+      "url": "https://www.nssmag.com/en/fashion/43742/pauline-dujancourt-designer-france-interview",
+      "type": "interview",
+      "note": "On the first shops, the growth of the team and her family."
+    },
+    {
+      "title": "Everything Is Moving, Nothing Feels Safe: Pauline Dujancourt A/W25",
+      "publication": "VEIN Magazine",
+      "date": "2025-03-24",
+      "url": "https://vein.es/everything-is-moving-nothing-feels-safe-pauline-dujancourt-a-w25/",
+      "type": "article",
+      "note": "On stitches, yarns and makers in three countries."
+    },
+    {
+      "title": "Pauline Dujancourt's memory-woven London debut",
+      "publication": "PAP Magazine",
+      "date": "2025-04-14",
+      "url": "https://www.pap-magazine.com/en/article/pauline-dujancourt-memory-woven-london-debut",
+      "type": "review",
+      "note": "On colour and the network of women who make the pieces."
+    },
+    {
+      "title": "Pauline Dujancourt AW25",
+      "publication": "Dazed",
+      "url": "https://www.dazeddigital.com/fashion/gallery/34967/0/pauline-dujancourt-aw25",
+      "type": "article",
+      "note": "Gallery text on the room and the show notes."
+    },
+    {
+      "author": "Gladys Yeo",
+      "title": "Pauline Dujancourt is embracing the chaos of femininity",
+      "publication": "ELLE Singapore",
+      "date": "2025-08-25",
+      "url": "https://elle.com.sg/fashion/designers/label-to-love-pauline-dujancourt-2025/",
+      "type": "interview",
+      "note": "On the women makers in Peru and plans for accessories."
+    },
+    {
+      "title": "Pauline Dujancourt",
+      "publication": "British Fashion Council",
+      "url": "https://londonfashionweek.co.uk/designers/pauline-dujancourt",
+      "type": "press-release",
+      "note": "Designer page with the label's own list of shops and prizes."
+    },
+    {
+      "title": "Pauline Dujancourt",
+      "publication": "ANDAM",
+      "url": "https://andam.fr/en/laureats/pauline-dujancourt/",
+      "type": "press-release",
+      "note": "Page of the 2026 award."
+    },
+    {
+      "author": "Rosalind Mitchison",
+      "title": "Sewing furiously",
+      "publication": "London Review of Books",
+      "date": "1985-03-07",
+      "url": "https://www.lrb.co.uk/the-paper/v07/n04/rosalind-mitchison/sewing-furiously",
+      "type": "review",
+      "note": "A historian on the argument of Rozsika Parker."
+    },
+    {
+      "author": "Sarah Bradford",
+      "title": "Sex and samplers",
+      "publication": "The Spectator",
+      "date": "1985-01-19",
+      "url": "https://archive.spectator.co.uk/article/19th-january-1985/30/sex-and-samplers",
+      "type": "review",
+      "note": "A doubtful review that finds the book one-sided."
+    },
+    {
+      "author": "Rozsika Parker",
+      "title": "The Subversive Stitch: Embroidery and the Making of the Feminine",
+      "publication": "Bloomsbury",
+      "date": "2019-06-21",
+      "url": "https://www.bloomsbury.com/uk/subversive-stitch-9781350132290/",
+      "type": "book",
+      "note": "Publisher page for the new edition of the book of 1984."
+    }
+  ]
+}

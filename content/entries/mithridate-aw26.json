@@ -1,0 +1,559 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mithridate-aw26",
+  "title": "Mithridate AW 2026",
+  "subtitle": "",
+  "year": 2026,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "A Chinese-owned label with a British designer hung a huge wisteria in Tate Britain and sent fishermen's knits, pinstripes and evening dresses beneath it. The plant came to London from Guangzhou two centuries ago, as the label itself has done.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-01.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Snow of Beads",
+          "description": "Pale beads are scattered over a dark jacket so that it seems to have come in from bad weather."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Red Patterned Tie",
+          "description": "A narrow tie in small red shapes gives the cold colours one warm line."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Loose Pinstripe Trousers",
+          "description": "White stripes on navy run down wide legs and break softly over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-02.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 36,
+          "label": "Horn and Rope Toggles",
+          "description": "Large toggles hold the coat shut at sea and are left open here like jewellery."
+        },
+        {
+          "x": 47,
+          "y": 53,
+          "label": "Pale Mini Dress",
+          "description": "A short dress in a cool, smooth cloth looks bare against the thick wool around it."
+        },
+        {
+          "x": 61,
+          "y": 43,
+          "label": "Cream Leather Bag",
+          "description": "A soft bag is pressed flat under the arm like a folded newspaper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 12,
+          "label": "Oversized Fur Hat",
+          "description": "A black hat with long ear flaps doubles the size of the head."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black Aran Knit",
+          "description": "Ropes and diamonds of stitches show only as shadow, because the wool is black."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Wide Cream Trousers",
+          "description": "Two deep pleats open into broad legs that sway with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 36,
+          "label": "Cream Shearling Jacket",
+          "description": "Thick curls of wool give the short jacket the bulk of a life vest."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "Hanging Leather Straps",
+          "description": "Buckled straps are left loose at the hem and swing like harness."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Navy Pinstripe Trousers",
+          "description": "City trousers under a pilot-shaped jacket join two very different jobs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-05.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 27,
+          "label": "Silver Number Brooch",
+          "description": "A figure nine in bright stones sits where a rower might wear a medal."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Ribbed Red Zip Top",
+          "description": "A sports top with a wide collar burns through the open brown coat."
+        },
+        {
+          "x": 68,
+          "y": 66,
+          "label": "Pale Blue Bag",
+          "description": "A structured bag in a clear sky blue cools the reds beside it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Crinkled Red Dress",
+          "description": "The red cloth has a raised pattern that catches light in small waves."
+        },
+        {
+          "x": 70,
+          "y": 63,
+          "label": "Cream Feather Shawl",
+          "description": "Long feathers are carried over one arm like something won at a party."
+        },
+        {
+          "x": 53,
+          "y": 79,
+          "label": "Uneven Ruffled Hem",
+          "description": "The skirt rises in front and trails behind, so the shoes can be seen."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Mustard Utility Shirt",
+          "description": "Flat pockets and a firm collar come from uniform, while the cloth hangs softly."
+        },
+        {
+          "x": 48,
+          "y": 49,
+          "label": "Tailored Short Shorts",
+          "description": "Black pressed shorts keep a formal waistband and leave the legs bare."
+        },
+        {
+          "x": 64,
+          "y": 66,
+          "label": "Dark Green Bag",
+          "description": "A shiny bottle-green bag has the square shape of a doctor's case."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Camel Aran Sweater",
+          "description": "Cables and small knots of wool cover the whole front like carving."
+        },
+        {
+          "x": 49,
+          "y": 22,
+          "label": "Small Woven Label",
+          "description": "The name of the house sits under the collar like a maker's mark on china."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Lacquered Brown Trousers",
+          "description": "A hard shine makes plain trousers look wet, as if from river water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 40,
+          "label": "Magenta Tweed Coat",
+          "description": "Red, blue and pink threads cross in a rough cloth that glows from far away."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Tie and Dark Waistcoat",
+          "description": "A neat grey suit keeps the coat from looking like a costume."
+        },
+        {
+          "x": 30,
+          "y": 67,
+          "label": "Wine Coloured Bag",
+          "description": "Red tassels hang from the handle of a small, glossy leather bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Fishing Fly Sweater",
+          "description": "Tiny feathered hooks are scattered on navy wool like a catch laid out to dry."
+        },
+        {
+          "x": 36,
+          "y": 37,
+          "label": "Wide Olive Jacket",
+          "description": "Broad shoulders and a small check recall a jacket borrowed from an older man."
+        },
+        {
+          "x": 67,
+          "y": 70,
+          "label": "Yellow Textured Bag",
+          "description": "A bright bag with a scaled surface lights the brown and green outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-11.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Long Brown Coat",
+          "description": "Light cloth opens from the chest and swings out wide at the back."
+        },
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Buttoned Brown Waistcoat",
+          "description": "A tight waistcoat holds shirt and tie flat beneath the loose coat."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Straight Brown Trousers",
+          "description": "Plain legs in the same family of brown make one long, quiet line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-12.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 46,
+          "label": "Coat of Fishing Flies",
+          "description": "White beads and dark feathers are sewn over the coat at equal distances."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Flower Print Dress",
+          "description": "Small blue flowers on white show through the opening like a garden behind a gate."
+        },
+        {
+          "x": 61,
+          "y": 39,
+          "label": "Soft Burgundy Bag",
+          "description": "A slouching red-brown bag is held to the ribs with one hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Wisteria Print Dress",
+          "description": "Blue clusters of flowers climb over white cloth, after the plant that fills the hall."
+        },
+        {
+          "x": 52,
+          "y": 12,
+          "label": "White Curly Hat",
+          "description": "A pale furry hat sets winter on top of a summer dress."
+        },
+        {
+          "x": 65,
+          "y": 53,
+          "label": "Grey Feather Shawl",
+          "description": "Fine feathers slip from the elbow and soften the outline of the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Fair Isle Yoke",
+          "description": "Rings of light blue and white spread from the neck like ripples."
+        },
+        {
+          "x": 59,
+          "y": 42,
+          "label": "Sewn Name Label",
+          "description": "A white label near the hem stays outside, where a buyer can see it."
+        },
+        {
+          "x": 56,
+          "y": 72,
+          "label": "Feathered Satin Skirt",
+          "description": "Black tufts are fixed on a long dark red skirt and move after it does."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Green Bottle Print",
+          "description": "Green bottles are printed as large as life across a narrow pale skirt."
+        },
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Patterned Wool Yoke",
+          "description": "Red and cream drops circle the shoulders of a plain grey sweater."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Two Tone Flat Shoes",
+          "description": "Cream edges draw the outline of a dark sporty shoe with a red sock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-16.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 57,
+          "label": "Old Trade Lettering",
+          "description": "Black letters and two beasts copy the sign of a tailor or a market stall."
+        },
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Flecked Grey Polo Knit",
+          "description": "A soft collar and speckled wool look like an army sweater worn for years."
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "label": "Black Leather Bag",
+          "description": "A plain bag is tucked under the elbow and adds weight to a light outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Loose White Neck Bow",
+          "description": "The shirt ties in a soft bow that has started to come undone."
+        },
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Wide Tuxedo Jacket",
+          "description": "The jacket is cut broad at the shoulder and falls straight like a coat."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Brown Dress Shoes",
+          "description": "Brown shoes under a black evening suit break an old rule on purpose."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mithridate-aw26/mithridate-aw26-18.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 52,
+          "label": "Metal Coloured Scales",
+          "description": "Small shining discs cover the gown and fold around the legs like fish skin."
+        },
+        {
+          "x": 62,
+          "y": 41,
+          "label": "Long Evening Coat",
+          "description": "A man's black coat hangs open and turns the gown into something for the street."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Flat Red Brown Brogues",
+          "description": "Sturdy shoes replace heels, so the wearer could walk home by the river."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Mithridate",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Globalisation & Cultural Hybridity | Class Dynamics & Anti-Elitism",
+    "theories": "Globalisation and Diaspora | Narrative Curation",
+    "gender": "Menswear | Womenswear",
+    "materials": "Wool & Tweed | Knit & Jersey",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Mithridate was founded in 2018 by Demon Zhang and first made evening wear. Its name comes from Mithridates VI, a king of Pontus who was said to protect himself against poison. The label belongs to a Chinese fashion group, has its head office and workshop in Guangzhou, and keeps a design team in London. Daniel Fletcher is the creative director. This was the third runway show under him, held at Tate Britain on 21 February 2026.\n\nA large artificial wisteria filled the middle of the hall. Fletcher had learned that one of the oldest wisterias in Britain, planted at Chiswick in 1816, was brought from Guangzhou. The label had just opened a studio in Borough, near the Thames, so the collection follows the river and the people who might be met along it, such as market traders, rowers and guests going home at dawn.\n\nThe clothes mix work and evening. A dark jacket was embroidered by hand with beads that look like snow (look 1). Fishing flies hang from sweaters and coats (looks 10 and 12). A skirt carries a print of green glass bottles, like things found in river mud (look 15). There are Aran knits (looks 3 and 8), Fair Isle yokes (looks 14 and 15) and duffle coats (look 2). A wisteria print covers a dress with bare shoulders (look 13). The show ends in tuxedos and a long gown of metal-coloured scales (looks 17 and 18).",
+    "strategy": "Mithridate has a problem that most new labels would like to have. It has money and shops, but few people in Europe knew its name. Its parent runs a high-street chain with more than 200 shops in China, and Mithridate had seven boutiques of its own there in 2025.\n\nThe plan is to become a luxury house that sells everywhere. Fletcher was hired for a British look, and he changed almost everything, the logo included. He has also said that he wants people to think better of the words Made in China. Prices in 2025 were set below the great houses, with tailored trousers at about 400 pounds and leather jackets at about 1,300.\n\nThis show is good advertising for that plan. Tate Britain gives a young name the weight of an old one. The wisteria turns a company fact, two bases on two continents, into a story that anyone can repeat. Below the coats there is a steady supply of things to buy, from bags (looks 5, 7, 9 and 10) to loafers and small silver pins.\n\nWhat followed was careful. In June 2026 the label opened a temporary shop at Galeries Lafayette in Paris, its first in Europe, and in December one in Mayfair, its first in Britain. No sales figures are public.\n\nOur verdict is that the show worked as an introduction. A label that felt faceless now has a face. The cost is distance from its own past, since little is left of the label that existed before Fletcher. Two temporary shops also show how early this still is.",
+    "critique": "This is a very good wardrobe that hides behind a very good story.\n\nThe best outfits need no wisteria. In look 8 a camel Aran sweater meets brown trousers that shine like varnish, and each makes the other stranger. In look 12 fishing flies are sewn all over a plain brown coat, so that it seems to have walked through a river and kept what it caught. The final gown (look 18) is worn with flat brogues and a man's evening coat. It looks like somebody who has danced all night and is not sorry.\n\nThe usual praise is that Fletcher brings British heritage to life. We are less sure. Duffle coats, pinstripes, Fair Isle and Aran are the most familiar items a designer in London can pick, and several looks only style them well. Look 11 is a brown coat over a brown suit, and it could come from many shops. The heritage becomes interesting when something disturbs it, as the bottles do in look 15.\n\nThe same is true of China. It is in the plant, the workshop and the accounts, but it is hard to find in the clothes. The show speaks of two places and dresses like one of them. That is a missed chance, because the bead embroidery of look 1 proves how much skill there is to show.\n\nStill, the mood is right. The tailoring is easy, the colours are deep, and men and women share the same ideas without fuss. We believe in these people. We would like to know more about where their coats were sewn.",
+    "theory": "Kwame Anthony Appiah is a philosopher with family in Ghana, and he was teaching at Princeton when he wrote the essay used here. He is known for cosmopolitanism, the view that we can care for our own culture without shutting it off from others.\n\nIn the essay \"The Case for Contamination\" (2006) he argues against the idea of a pure culture. Purity here means the belief that a tradition was once whole and is spoiled by contact with others. Appiah thinks no such moment existed. Living cultures move from one mixture to the next. He took the word contamination, which sounds like an illness, and used it as praise.\n\nThink of tea with milk. It feels completely English, yet the leaves came from Asia, and nobody at the kitchen table feels less at home because of that.\n\nClothes are his best evidence. Appiah points out that the prints many people call West African began as copies of Javanese cloth sold by the Dutch, and that the silk in Ghana's kente cloth was always imported. Both are still truly West African, because people there made them their own.\n\nThe wisteria at Tate Britain works in the same way. It arrived from Guangzhou, and it is now part of the English spring. The collection asks whether a label can do this too. The Aran sweater in look 8 and the Fair Isle yoke in look 14 are British signs made for a Chinese company, and they don't look false, because these patterns belong to whoever knits and wears them well.\n\nThe idea has limits. Appiah admits that mixture can be made to sound too sweet. A plant doesn't have a marketing plan, and a company does. He also treats money as a separate question from authenticity, and that question matters when the skilled handwork is done in one city and the applause is given in another. Fletcher didn't name Appiah."
+  },
+  "vibes": [
+    "wisteria",
+    "the river Thames",
+    "fishing charms",
+    "Fair Isle knits",
+    "dawn in a tuxedo"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/mithridate/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Anna Cafolla",
+      "title": "Mithridate Fall 2026 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-02-20",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/mithridate",
+      "type": "review",
+      "note": "Review with the designer on the wisteria, the Borough studio and the river. Subscriber access."
+    },
+    {
+      "title": "Mithridate Fall 2026 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/mithridate/slideshow/collection",
+      "type": "archive",
+      "note": "46 runway photos by Daniele Oberrauch."
+    },
+    {
+      "author": "Joshua Graham",
+      "title": "Can British heritage be sexy? Mithridate is proving it can",
+      "publication": "Rolling Stone UK",
+      "date": "2026-02-21",
+      "url": "https://www.rollingstone.co.uk/style/mithridate-autumn-winter-2026-review-58606/",
+      "type": "review",
+      "note": "On the plant as a sign of a label taking root, and on uniforms and evening wear."
+    },
+    {
+      "author": "Edoardo Lasala",
+      "title": "Roots along the Thames at Mithridate FW26",
+      "publication": "nss magazine",
+      "date": "2026-02-21",
+      "url": "https://www.nssmag.com/en/fashion/44364/mithridate-aw26-tate-britain-london-daniel-fletcher",
+      "type": "review",
+      "note": "Names this as the third runway show under the designer."
+    },
+    {
+      "author": "Imogen Clark",
+      "title": "LFW AW26: Mithridate",
+      "publication": "Glass",
+      "date": "2026-02-23",
+      "url": "https://theglassmagazine.com/lfw-aw26-mithridate/",
+      "type": "review",
+      "note": "On knits, tweed and pinstripes, and on a label that used to lack a face."
+    },
+    {
+      "author": "Reda Belhadfa",
+      "title": "Mithridate AW26: Patrick Bateman goes to the moors",
+      "publication": "Fetch London",
+      "date": "2026-03-03",
+      "url": "https://www.fetch.london/post/mithridate-aw26-patrick-bateman-goes-to-the-moors",
+      "type": "review",
+      "note": "The most doubtful review, on casual looks that seem out of place."
+    },
+    {
+      "title": "Mithridate",
+      "publication": "British Fashion Council",
+      "url": "https://londonfashionweek.co.uk/designers/mithridate",
+      "type": "press-release",
+      "note": "Designer page with the label's own account of its name and base."
+    },
+    {
+      "author": "Henrik Lischke",
+      "title": "Daniel Fletcher brings Chinese label Mithridate to the London Fashion Week schedule",
+      "publication": "Grazia",
+      "date": "2025-09-18",
+      "url": "https://graziadaily.co.uk/fashion/news/daniel-fletcher-mithridate-interview-grazia",
+      "type": "interview",
+      "note": "On the founder, the parent company, shops, prices and the wish to change views of Chinese making."
+    },
+    {
+      "author": "Terry Clark",
+      "title": "Mithridate opens first European pop-up in Paris",
+      "publication": "365 Retail",
+      "date": "2026-06-25",
+      "url": "https://365retail.co.uk/mithridate-opens-first-european-pop-up-in-paris/",
+      "type": "article",
+      "note": "On the temporary shop at Galeries Lafayette."
+    },
+    {
+      "title": "Mithridate opens first UK retail space with Mayfair Christmas pop-up",
+      "publication": "FashionUnited",
+      "date": "2026-12-07",
+      "url": "https://fashionunited.uk/news/retail/mithridate-opens-first-uk-retail-space-with-mayfair-christmas-pop-up/2026120791739",
+      "type": "article",
+      "note": "Only the headline is open to readers without an account."
+    },
+    {
+      "author": "Kwame Anthony Appiah",
+      "title": "The Case for Contamination",
+      "publication": "The New York Times Magazine (copy at the University of Texas at Austin)",
+      "date": "2006-01-01",
+      "url": "https://laits.utexas.edu/africa/ads/1445.html",
+      "type": "article",
+      "note": "The essay itself, adapted from his book Cosmopolitanism."
+    },
+    {
+      "title": "The Ethics of Cultural Heritage",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-09-22",
+      "url": "https://plato.stanford.edu/entries/ethics-cultural-heritage/",
+      "type": "article",
+      "note": "Sets his view of shared culture among other positions."
+    }
+  ]
+}
