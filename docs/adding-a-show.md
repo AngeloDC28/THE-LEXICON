@@ -277,3 +277,9 @@ finding from `npm run audit -- <id>`, then remove it from
 | `npm run show:sheet -- <id>` | photo sheets with hotspots drawn on, plus the show's text |
 | `npm run audit [-- <id> \| --legacy]` | photo, research and template checks |
 | `npm run verify-deploy` | build a commit as Vercel will, before pushing |
+
+**Tags come from fixed lists.** Every value in a show's `tags` must be one in
+`taxonomyData` in js/modules/core-state.js, and the audit fails otherwise.
+Pick the closest group ("Leather & Skins", not "laser-cut leather") and put
+the exact material or technique in the notes and hotspots. Add a new value to
+the list only when no group fits, and say why in the commit.

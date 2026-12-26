@@ -99,7 +99,7 @@ export const taxonomyData = {
     'Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
     'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel','Charlie Constantinou',
-    'Chloé', 'Chopova Lowena','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
+    'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dolce & Gabbana','Donna Karan',
     'Dries Van Noten','Dsquared2','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fear of God',
     'Fendi','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
@@ -133,35 +133,30 @@ export const taxonomyData = {
     'Techno-Politics & Digital Identities'
   ],
   theories: [
-    'Subcultural Resistance Theory','Habitus and Field (Bourdieu)',
-    'Trickle-Down and Bubble-Up Dynamics','Institutional Critique','Corporate Nihilism',
-    'Class Distinctions and Signalling','Structuralism and Sign Systems',
-    'Mythology and Contemporary Lore (Barthes)','Visual Rhetoric','Symbolic Exchange',
-    'Narrative Curation','Deconstructionist Logic (Derrida)','Queer Performativity (Butler)',
-    'The Subverted Gaze','Intersectionality','Psychoanalytic Theory (Lacanian)',
-    'The Mirror Stage','Bodily Autonomy and Transgression','Gender Deconstruction',
-    'Biopolitics and Bio-Power (Foucault)','Panoptic Surveillance','Post-Colonial Critique',
-    'The Society of the Spectacle (Debord)','Marxist Materialism','Affect Theory',
-    'Globalisation and Diaspora','The Simulacrum (Baudrillard)','Hauntology (Fisher)',
-    'Camp and Kitsch Subversion','Object-Oriented Ontology','Radical Romanticism',
-    'Brutalist Information Architecture','The Grotesque and Abject',
-    'Cyborg Manifestos (Haraway)','Post-Humanism','Algorithmic Determinism',
-    'Digital Dualism','Techno-Optimism and Accelerationism','Remediation','Hyperreality',
-    'Postmodern Pastiche'
+    'Aesthetic Philosophy','Minimalism & Reduction','Affect Theory',
+    'Radical Romanticism','Bodily Autonomy and Transgression','Camp and Kitsch Subversion',
+    'The Grotesque and Abject','Surrealism and the Uncanny','Class Distinctions and Signalling',
+    'Trickle-Down and Bubble-Up Dynamics','Consumer Culture & Capitalism','Subcultural Resistance Theory',
+    'Institutional Critique','Cultural Semiotics','Mythology and Contemporary Lore (Barthes)',
+    'Narrative Curation','Deconstructionist Logic (Derrida)','Postmodern Pastiche',
+    'Hauntology (Fisher)','Hyperreality (Baudrillard)','The Society of the Spectacle (Debord)',
+    'Identity and Subjectivity','Intersectionality','Feminist Theory',
+    'The Subverted Gaze','Gender Deconstruction','Post-Colonial Critique',
+    'Globalisation and Diaspora','Biopolitics and Surveillance (Foucault)','Post-Humanism',
+    'Cyborg Theory (Donna Haraway)','Techno-Optimism and Accelerationism','Craft and Technology',
+    'Ecocriticism (The Anthropocene)'
   ],
   gender: [
     'Menswear','Womenswear','Unisex / Neutral','Conceptual / Post-Binary Form'
   ],
   materials: [
-    'Animal Protein Fibres','Plant-Based Cellulose','Bovine & Exotic Skins',
-    'Fine Precious Metallics','Biological Ephemera','Petroleum-Based Polymers',
-    'Thermoplastic Membranes','Elastomeric Compounds','Cellulosic Semi-Synthetics',
-    'Industrial Coatings','High-Performance Textiles','Structural Composites',
-    'Non-Woven Industrial Membranes','Smart & Kinetic Textiles','Reflective & Refractive Media',
-    'Lab-Grown Organics','3D Printed Polymers','Laser-Cut & Ultrasonic Welded',
-    'Additive Manufacturing','Molecularly Engineered Bio-Plastics','Upcycled Industrial Waste',
-    'Domestic Found Objects','Artificially Degraded Textiles','Deadstock & Surplus Inventory',
-    'Assembled Non-Textile Hardware'
+    'Leather & Skins','Fur & Shearling','Feathers & Organic Matter',
+    'Wool & Tweed','Silk & Satin','Cotton & Plant Fibres',
+    'Denim','Velvet','Knit & Jersey',
+    'Lace, Tulle & Sheers','Prints, Checks & Patchwork','Technical & Stretch Fabrics',
+    'Plastics, Vinyl & Rubber','Sequins, Crystals & Shine','Metal & Hardware',
+    'Wood & Rigid Structures','Padding & Quilting','Recycled & Found Materials',
+    'Distressed & Coated Fabrics','3D Printing & Smart Textiles'
   ],
   geography: [
     'Paris (Chambre Syndicale)','Paris (Fédération de la Haute Couture)',
@@ -193,15 +188,13 @@ export const taxonomyData = {
     'Interactive Web Experience','Virtual Showroom / Portal'
   ],
   anatomy: [
-    'Monolithic Massing','Radical Asymmetry','Compressed Proportions',
-    'Geometric Abstraction','Linear Elongation','Negative Space and Void',
-    'Deconstructed Assembly','Tailored Rigidity','Modular Componentry',
-    'Suspended Drape','Scaffolding and Internal Frameworks','Bias-Cut Fluidity',
-    'Sartorial Restriction','Prosthetic Extension','Architectural Shielding and Armour',
-    'Clinical Exposure and Nudity','Displaced Anatomy and Padding','Bodily Obfuscation',
-    'Mechanical Fluidity','Structural Stasis','Weight and Gravity Defiance',
-    'Adaptive Transformation','Pendulous Motion','Topographic Layering',
-    'Pleat and Fold Architecture','Surface Erosion and Degradation',
-    'Planar Distortion','Membrane and Transparency'
+    'Suspended Drape','Tailored Rigidity','Topographic Layering',
+    'Monolithic Massing','Compressed Proportions','Linear Elongation',
+    'Radical Asymmetry','Geometric Abstraction','Pleat and Fold Architecture',
+    'Kinetic Movement','Modular Componentry','Deconstructed Assembly',
+    'Surface Erosion and Degradation','Architectural Shielding and Armour','Sartorial Restriction',
+    'Prosthetic Extension','Displaced Anatomy and Padding','Anatomical Interaction',
+    "Trompe l'Oeil (Body Illusion)",'Membrane and Transparency','Clinical Exposure and Nudity',
+    'Bodily Obfuscation','Historical Pastiche','Utilitarian Hardware'
   ]
 };

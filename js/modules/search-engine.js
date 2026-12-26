@@ -246,7 +246,7 @@ export function renderTaxonomySub(callbacks, archiveData) {
   // users are looking at the category cells below.
   requestAnimationFrame(() => container.scrollIntoView({ behavior: scrollMotion(), block: 'nearest' }));
 
-  const values = taxonomyData[type];
+  const all = taxonomyData[type];
   const lang = AppState.language;
   const currentFilter = AppState.filters[type];
   const activeVals = currentFilter ? currentFilter.split('|').map(s => s.trim()).filter(Boolean) : [];
@@ -254,7 +254,7 @@ export function renderTaxonomySub(callbacks, archiveData) {
   // Build per-value entry count map if archiveData is provided
   const countMap = new Map();
   if (archiveData && archiveData.length) {
-    values.forEach(val => {
+    all.forEach(val => {
       const count = archiveData.filter(e => {
         const tag = e.tags?.[type] || '';
         return tag === val || tag.split('|').map(s => s.trim()).includes(val);
@@ -262,6 +262,9 @@ export function renderTaxonomySub(callbacks, archiveData) {
       if (count > 0) countMap.set(val, count);
     });
   }
+
+  // Only offer options that some show actually has.
+  const values = all.filter(v => !archiveData?.length || countMap.has(v) || activeVals.includes(v));
 
   container.innerHTML = `
     <div class="taxonomy-sub-header flex items-center justify-between gap-3 mb-3 pb-2 border-b border-black/10 dark:border-white/10">

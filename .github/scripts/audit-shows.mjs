@@ -363,6 +363,18 @@ for (const e of entries) {
     lines.push(`FAIL  ${e.id}`, ...issues.map((m) => `        - ${m}`), ...noteLines);
   }
 }
+// Every tag value must be on the official list (js/modules/core-state.js), for
+// old and new shows alike, so the filters and the Nexus stay tidy.
+const { taxonomyData } = await import(new URL('../../js/modules/core-state.js', import.meta.url));
+const offList = entries.filter((e) => !only || e.id === only).flatMap((e) => TAGS.flatMap((t) =>
+  String(e.tags?.[t] || '').split('|').map((v) => v.trim()).filter((v) => v && !taxonomyData[t].includes(v))
+    .map((v) => `  ${e.id}: tags.${t} "${v}" is not on the list`)));
+if (offList.length) {
+  console.error(offList.join('\n'));
+  console.error(`LEXICON_AUDIT FAIL (${offList.length} tag values are not in taxonomyData: use a listed value, or add it there on purpose)`);
+  process.exit(1);
+}
+
 if (only && !entries.some((e) => e.id === only)) { console.error(`LEXICON_AUDIT FAIL (no show "${only}")`); process.exit(1); }
 if (lines.length) console.log(lines.join('\n'));
 const shown = only ? 1 : entries.length;
