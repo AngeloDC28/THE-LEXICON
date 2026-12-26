@@ -132,11 +132,11 @@ const FORMAT_V2 = new Set(existsSync(join(ROOT, 'content', 'format-v2.json')) ? 
 const THEORISTS = [
   'Adorno', 'Agamben', 'Sara Ahmed', 'Anzaldúa', 'Appadurai', 'Appiah', 'Arendt', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
   'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Howard Becker', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Berlant', 'Bhabha',
-  'Bordo', 'Bourdieu', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Cixous', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
+  'Bordo', 'Bourdieu', 'Bourriaud', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Canetti', 'Cixous', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
   'de Certeau', 'Debord', 'Deleuze', 'Deloria', 'Derrida', 'Mary Douglas', 'Du Bois', 'Eco', 'Edelman', 'Entwistle',
   'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Freud', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',
   'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Stuart Hall', 'Haraway', 'Saidiya Hartman', 'Hebdige', 'Heidegger',
-  'hooks', 'Ingold', 'Irigaray', 'Jameson', 'Karaminas', 'Kawamura', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
+  'hooks', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Karaminas', 'Kawamura', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
   'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Pierre Nora', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere',
   'Edward Said', 'Sedgwick', 'Sennett', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',

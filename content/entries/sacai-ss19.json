@@ -1,0 +1,615 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "sacai-ss19",
+  "title": "Sacai SS 2019",
+  "subtitle": "Menswear with women's resort",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Chitose Abe cut blankets, blazers, bombers and jeans apart and joined the pieces into new clothes. On the feet were the first of her doubled Nike trainers, two old running shoes made into one.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 34,
+          "label": "Turquoise Blanket Pattern",
+          "description": "Red, orange and white shapes from a Pendleton blanket cover one half of the jacket."
+        },
+        {
+          "x": 59,
+          "y": 31,
+          "label": "Green Pocket Panel",
+          "description": "A piece of a field jacket interrupts the pattern with a plain pocket."
+        },
+        {
+          "x": 58,
+          "y": 78,
+          "label": "Asymmetric Blanket Skirt",
+          "description": "Patterned cloth hangs longer on one side and ends in raw fringe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Brown Blanket Anorak",
+          "description": "A hooded raincoat is cut from the colours of a wool blanket."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Open Green Sleeve",
+          "description": "The sleeve unbuttons along its length and falls like a cape."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Shiny Green Leggings",
+          "description": "Tight sports leggings add a cold modern colour to the warm pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Cropped Blanket Jacket",
+          "description": "A short jacket in yellow and red stops above a matching shirt."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "White Knitted Sleeve",
+          "description": "One arm is made of plain knit with a green cuff."
+        },
+        {
+          "x": 53,
+          "y": 91,
+          "label": "Green and Yellow Runner",
+          "description": "Two old running shoes are joined into one, with doubled tongue and laces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Triangle Pattern Poncho",
+          "description": "Blue and black triangles spread over the shoulders like a short cape."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Green Hooded Sweatshirt",
+          "description": "A sports sweatshirt grows out from under the blanket cloth."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "Blue and Red Runner",
+          "description": "The doubled shoe is shown in a second set of colours."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 50,
+          "label": "Tattoo Drawn Flowers",
+          "description": "Fine black flowers by the tattoo artist Dr. Woo climb the blue coat."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Black Tunic Underneath",
+          "description": "A long dark top calms the strongest blue in the show."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Joined Basketball Shoe",
+          "description": "Parts of two high shoes meet in white and pale blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 28,
+          "label": "Embroidered Bird Pocket",
+          "description": "A small bird is stitched in pale thread across the pocket."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Two Blues of Denim",
+          "description": "A light shirt and a dark work vest are joined at the chest."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Cut Knee Seam",
+          "description": "The jeans are split and joined again just at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 36,
+          "label": "Denim Jacket Outside",
+          "description": "A dark jeans jacket is laid over a satin bomber as one garment."
+        },
+        {
+          "x": 73,
+          "y": 33,
+          "label": "Drawn White Sleeve",
+          "description": "Black flowers run down a cream satin sleeve."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Raw Edged Denim Skirt",
+          "description": "A panel of denim hangs over black trousers and frays at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 28,
+          "label": "Bird on Cream Satin",
+          "description": "A large drawn bird flies across the chest of a souvenir jacket."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Open Side Zip",
+          "description": "A zip along the sleeve opens to show the dark lining."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Uneven Striped Hem",
+          "description": "The ribbed edge breaks off on one side as if left unfinished."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 37,
+          "label": "Orange Checked Cape",
+          "description": "A thick checked shirt grows into a coat with loose sides."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Matching Shirt Beneath",
+          "description": "The same check appears underneath, so the layers melt together."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Wide Checked Trousers",
+          "description": "A second, finer check covers very broad legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Denim Strip Through Blazer",
+          "description": "A blue band crosses the chest where the blazer has been cut open."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Country Check Tailoring",
+          "description": "A traditional British cloth covers rounded, slightly swollen sleeves."
+        },
+        {
+          "x": 58,
+          "y": 60,
+          "label": "Hanging Black Strap",
+          "description": "A loose strap from sports gear breaks the neat line of the shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Half Blazer, Half Denim",
+          "description": "A checked double-breasted front ends suddenly in a jeans jacket."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Faded Blue Sleeve",
+          "description": "Worn denim replaces the checked sleeve on one arm."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Two Cloth Trousers",
+          "description": "Checked wool runs down the front and denim down the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Purple Nylon Panel",
+          "description": "The lower half is a bright windbreaker with a drawstring."
+        },
+        {
+          "x": 38,
+          "y": 29,
+          "label": "Navy Check Shoulders",
+          "description": "Tailoring cloth covers the shoulders like the top of a formal coat."
+        },
+        {
+          "x": 68,
+          "y": 68,
+          "label": "Coat Tails Behind",
+          "description": "Long dark panels swing behind the shorts like a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Neon Yellow Coat",
+          "description": "A classic raincoat is made in the yellow of a safety vest."
+        },
+        {
+          "x": 37,
+          "y": 41,
+          "label": "Split Sleeve",
+          "description": "The sleeve opens and shows a beige coat below the yellow one."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Beige Trench Hem",
+          "description": "The edge of a second coat appears below the first."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Navy Knit Shawl",
+          "description": "A triangle of sports knit with a green stripe wraps the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Spotted Satin Jumpsuit",
+          "description": "Dark dots cover pale shiny cloth cut like loose pyjamas."
+        },
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Drawstring Waist",
+          "description": "A green band and a white cord come from a pair of track trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 33,
+          "label": "Blanket Yoke",
+          "description": "A band of red, blue and green pattern crosses a yellow check."
+        },
+        {
+          "x": 56,
+          "y": 38,
+          "label": "Dark Inner Panel",
+          "description": "Green nylon shows where the coat hangs open."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Matching Checked Trousers",
+          "description": "The same yellow check makes a full suit out of outdoor cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Great Drawn Bird",
+          "description": "A black bird spreads its wings across a yellow knitted cape."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Pleated Checked Skirt",
+          "description": "Yellow check moves in pleats and hides pieces of blanket pattern."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pointed Cape Hem",
+          "description": "The knit ends in a sharp point and shows fringe below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-17.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 28,
+          "label": "Torn Blanket Shoulders",
+          "description": "Strips of yellow and red cloth hang from the shoulders like feathers."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Long Green Parka",
+          "description": "An army coat with drawstrings carries all the loose pieces."
+        },
+        {
+          "x": 69,
+          "y": 64,
+          "label": "Pendleton Label",
+          "description": "The maker's label is sewn on the outside, close to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Black Fire Pattern",
+          "description": "Orange and red shapes glow like flames on a dark shirt."
+        },
+        {
+          "x": 57,
+          "y": 31,
+          "label": "Cross Body Strap",
+          "description": "A black strap with a small buckle cuts across the pattern."
+        },
+        {
+          "x": 48,
+          "y": 91,
+          "label": "Runner Over Raw Denim",
+          "description": "Green trainers stand out below a turned-up, frayed hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-19.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Woven Green Jacket",
+          "description": "Rough green tweed with loose threads replaces the back of the parka."
+        },
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Hanging Yellow Strips",
+          "description": "Ragged pieces of blanket sit on the shoulders."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Detached Parka Sleeve",
+          "description": "The green coat sleeve is unzipped and hangs beside the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sacai-ss19/sacai-ss19-20.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Green Woven Cape",
+          "description": "A single piece of coarse cloth falls over the chest like a blanket."
+        },
+        {
+          "x": 66,
+          "y": 46,
+          "label": "Blanket Edge",
+          "description": "Yellow, red and black pattern shows along the opening for the arm."
+        },
+        {
+          "x": 42,
+          "y": 68,
+          "label": "Falling Fringe",
+          "description": "Long threads and a loose panel hang down on one side."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Sacai",
+    "designer": "Chitose Abe",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures | Colonialism & Diaspora",
+    "theories": "Globalisation and Diaspora | Post-Colonial Critique",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Denim | Technical & Stretch Fabrics",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly | Radical Asymmetry | Kinetic Movement",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Chitose Abe was born in Japan in 1965. She worked for eight years as a pattern cutter at Comme des Garçons, under Rei Kawakubo and later in the team of Junya Watanabe. She started Sacai in 1999.\n\nThis show took place in Paris on Saturday 23 June 2018, in a warehouse with bare concrete columns. A cube of giant loudspeakers with fluorescent yellow bands stood at the entrance. There were 57 looks, with the men's spring collection and the women's resort collection mixed together.\n\nThe method was to cut familiar garments apart and join the pieces. A checked blazer is spliced with a jeans jacket (looks 10 and 11). A tailored coat becomes a hooded anorak in blue and purple nylon (look 12). A cape of rough blanket cloth ends in raw fringe (look 20). Abe said that she wanted to stop before the clothes became perfect, and to leave them a little undone.\n\nThe bright geometric patterns were made with Pendleton, a wool mill in Oregon that has long sold blankets to Native American customers (looks 1 to 4 and 18). The models wore headbands, and some had feathers in their hair. The birds and flowers drawn on coats and satin jackets come from the tattoo artist Dr. Woo (looks 5 and 8).\n\nThe trainers were made with Nike. One pair joins the Waffle Daybreak to the LDV (looks 3 and 4). The other joins the Blazer to the Dunk (looks 5 and 6). Each has two tongues, two sets of laces and two logos.",
+    "strategy": "Sacai belongs entirely to its designer, which is rare for a house that shows in Paris. Abe said before the show that sales improve when she stops worrying about what will sell. This collection is a good test of that claim.\n\nIts clothes are complicated and expensive to make, so they will always reach a limited number of people. The partners solve that problem. Pendleton brought cloth with a famous name and a pattern that can be recognised from far away. Dr. Woo brought drawings that his clients wear for life on their skin. Nike brought the largest shoe business in the world.\n\nThe shoe was the clever part. It carries the whole idea of the house in one object, because anyone can see that two shoes have become one. It was announced at 300 dollars, in very small numbers, and it was expected in January 2019.\n\nIt arrived later and did more than anyone could have planned. In the spring of 2019 the pairs reportedly sold out within minutes, and a year after this show the running shoe was one of the most wanted at the Paris menswear shows. Later accounts say that it put the house on the map for a wide public. By 2021 Sacai was sold by more than 175 shops around the world.\n\nSacai does not publish its sales, so we cannot measure the effect in money. Our verdict is that this was one of the most successful launches of its time. The cost is that many people now know the shoe and have never seen the coats.",
+    "critique": "The construction here is brilliant, and the costume around it is careless.\n\nFirst the good part. Abe is one of the few designers who can put four garments into one and still give you something to wear. Look 10 is a blazer with a denim jacket showing through a slit across the chest, and it hangs straight. Look 12 has a hood, a tailored collar and a cape at the back, yet the man inside looks relaxed. These clothes were made to move, and a still photograph shows only half of them. The green cape in look 20 is the strongest piece, because the rough weave and the torn edge let the hand of the maker remain visible.\n\nThe shoes deserve their fame. They are funny, clear and practical, and the doubled parts look better every time you see them.\n\nNow the problem. Headbands and feathers sit on the heads of the models above blanket patterns that were designed for Native American customers. No Native designer or artist was named in any account that we found. The cloth came from a mill with a long history in those communities, and that is a real link. In many of them such blankets are given at graduations, births and funerals. The feathers have no such link. They turn a people into a mood of freedom and travel, which is an old habit in fashion.\n\nIt was also not needed. Take away the headbands and look 3 loses nothing, since the colour and the cut do all the work.\n\nThe legacy is therefore double, like the shoe. Splicing two known things into one became a standard method for the whole industry. The lesson about whose things they are took longer.",
+    "theory": "Koichi Iwabuchi is a Japanese scholar of media and culture. He is known for his book Recentering Globalization (2002), about Japanese pop culture in Asia. An earlier essay, Complicit Exoticism (1994), asks how Japan describes itself to the world and to its own people.\n\nHe noticed a proud story. Japan, it says, has a special gift for taking in foreign things and making them its own. Iwabuchi calls this belief hybridism. Mixing itself is ordinary, because all cultures borrow. Hybridism is the claim that one nation does it better than the rest by nature. The story also hides people, such as the Ainu and Korean residents, who do not fit the picture of one united Japan.\n\nThink of a cook who puts curry on noodles. That is mixing. If the cook says that only our nation could have invented this, that is hybridism. The dish is the same, but the second version is about power.\n\nThis helps with Sacai because reports often explain Abe's method as something Japanese. The clothes tell a more precise story. In look 10 the seams between blazer and denim are left open to view, and the shoe in look 4 shows both of its parents. Nothing is swallowed. The word often used for this is hybridization, and it describes the work of one house, not the gift of a country.\n\nThe idea becomes sharper with the blankets. In looks 1 to 4 a Japanese house borrows from an American mill, whose patterns were made for Native American buyers and drew on their symbols. Each step is called a collaboration. The people at the start of the chain are the hardest to see, because the story praises the mixer and forgets the source.\n\nThere are limits. Iwabuchi wrote mainly about television, music and national identity, not about clothes, and Abe never made the claim that he attacks. His question is still useful, because it moves our eye from how well things are mixed to who gets the credit."
+  },
+  "vibes": [
+    "collaborations",
+    "clashing mixes",
+    "statement shoes",
+    "sportswear",
+    "tartan and checks"
+  ],
+  "photo_credit": "Kim WestonArnold / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/sacai/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Sacai Spring 2019 Menswear",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2018-06-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/sacai"
+    },
+    {
+      "title": "Sacai Spring 2019 Menswear, runway gallery",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/sacai/slideshow/collection"
+    },
+    {
+      "title": "sacai's Whimsical SS19 Collection Includes a Nike Collaboration",
+      "author": "Enrique Menendez",
+      "publication": "Hypebeast",
+      "date": "2018-06-23",
+      "type": "article",
+      "url": "https://hypebeast.com/2018/6/sacai-ss19-is-free-form-and-whimsical"
+    },
+    {
+      "title": "Take a First Look at Sacai x Nike's New Sneaker Collaboration",
+      "author": "Lily Chen",
+      "publication": "Hypebae",
+      "date": "2018-06-23",
+      "type": "article",
+      "url": "https://hypebae.com/2018/6/sacai-nike-waffle-blazer-spring-summer-2019-show-paris-fashion-week-mens"
+    },
+    {
+      "title": "How Sacai Killed It With These Nike Mash-Ups & the 3 Other Best Nike Kicks of Paris Men's Fashion Week",
+      "author": "Ella Chochrek",
+      "publication": "Footwear News",
+      "date": "2018-06-23",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/sacai-killed-nike-mash-ups-132516404.html"
+    },
+    {
+      "title": "Exclusive Nike Collabs Stole the Show at Paris Fashion Week Men's",
+      "author": "Madeleine Crenshaw",
+      "publication": "Footwear News",
+      "date": "2019-06-26",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/exclusive-nike-collabs-stole-show-050456146.html"
+    },
+    {
+      "title": "Sacai Men's Spring 2019 Runway Show",
+      "publication": "L'Officiel",
+      "date": "2018-06-27",
+      "type": "review",
+      "url": "https://www.lofficielusa.com/fashion-week/sacai-mens-spring-2019"
+    },
+    {
+      "title": "Paris Fashion Week: Kim Jones makes Dior men debut",
+      "publication": "Gulf News",
+      "type": "review",
+      "url": "https://gulfnews.com/amp/story/lifestyle%2Ffashion%2Fparis-fashion-week-kim-jones-makes-dior-men-debut-1.2241702"
+    },
+    {
+      "title": "Behind the HYPE: How sacai Became a Modern Fashion Staple",
+      "author": "Dylan Kelly",
+      "publication": "Hypebeast",
+      "date": "2021-09-03",
+      "type": "article",
+      "url": "https://hypebeast.com/2021/9/behind-the-hype-sacai"
+    },
+    {
+      "title": "Chitose Abe",
+      "publication": "The Business of Fashion",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/community/people/chitose-abe"
+    },
+    {
+      "title": "Complicit exoticism: Japan and its other",
+      "author": "Koichi Iwabuchi",
+      "publication": "Continuum: The Australian Journal of Media & Culture",
+      "date": "1994",
+      "type": "article",
+      "url": "https://freotopia.org/readingroom/8.2/Iwabuchi.html"
+    },
+    {
+      "title": "Pan-Asianism Redux, or Why We Think Japan Is Special",
+      "author": "Waiyee Loh",
+      "publication": "JSTOR Daily",
+      "date": "2025-07-02",
+      "type": "article",
+      "url": "https://daily.jstor.org/pan-asianism-redux-or-why-we-think-japan-is-special"
+    },
+    {
+      "title": "Recentering Globalization",
+      "author": "Koichi Iwabuchi",
+      "publication": "Duke University Press",
+      "date": "2002",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/recentering-globalization"
+    },
+    {
+      "title": "Let's Talk About Pendleton",
+      "author": "Adrienne Keene",
+      "publication": "Sociological Images",
+      "date": "2011-02-18",
+      "type": "article",
+      "url": "https://thesocietypages.org/socimages/2011/02/18/guest-post-lets-talk-about-pendleton/"
+    },
+    {
+      "title": "Native American trade blankets",
+      "publication": "EBSCO Research Starters",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/politics-and-government/native-american-trade-blankets"
+    }
+  ]
+}
