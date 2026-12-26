@@ -179,7 +179,7 @@
     },
     {
       "claim": "The cast was older women, many of them former models",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes",
         "https://www.nytimes.com/1998/03/11/style/review-fashion-at-hermes-and-vuitton-the-outsider-s-delicate-touch.html"
@@ -196,7 +196,7 @@
     },
     {
       "claim": "The vareuse, a tunic with a deep V cut down the front, appeared in this collection, worn over high-necked sweaters",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes",
         "https://www.nytimes.com/1998/03/11/style/review-fashion-at-hermes-and-vuitton-the-outsider-s-delicate-touch.html",
@@ -206,7 +206,7 @@
     },
     {
       "claim": "Short-sleeved sweaters, wide trousers, long coats worn open and a long sleeveless dress worn over trousers",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/hermes",
         "https://www.nytimes.com/1998/03/11/style/review-fashion-at-hermes-and-vuitton-the-outsider-s-delicate-touch.html",
@@ -215,7 +215,7 @@
     },
     {
       "claim": "Colours were camel, grey, brown, navy and black, in cashmere, camel hair, wool and leather, with no prints",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.032c.com/blogs/fashion/margiela-hermes",
         "https://artsandculture.google.com/asset/hQGbL37HPmR8_A",
@@ -281,6 +281,13 @@
       "in": "theory",
       "sources": [
         "https://www.timeshighereducation.com/books/the-book-of-the-week-the-craftsman/400967.article"
+      ]
+    },
+    {
+      "claim": "Hermès group consolidated sales rose 3.6 percent to 767.43 million euros in 1998 despite the Asian crisis, and net profit rose 10 percent",
+      "in": "strategy",
+      "sources": [
+        "https://www.textilwirtschaft.de/fashion-management/herms-mit-10-mehr-gewinn-29552"
       ]
     }
   ],

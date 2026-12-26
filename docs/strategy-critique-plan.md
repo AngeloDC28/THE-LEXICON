@@ -145,3 +145,11 @@ outcome is reasoned from what can be seen, and move on.
   LVMH, PPR, Valentino Fashion Group) measure a year or a group, never one show,
   and each text says so. The Céline sales figures are a later trade account that
   names no source. 83 shows on the new format.
+- 2026-12-26, batch 7: chalayan-ss07, kane-ss07, pugh-aw06, armani-prive-ss05,
+  saab-aw03, undercover-ss03, simons-aw01, mcqueen-ss01, adrover-aw00,
+  chalayan-aw00, margiela-aw00, galliano-dior-ss00, viktor-rolf-aw99,
+  mcqueen-ss99, hermes-aw98, lang-aw98. Company and group figures (Armani, Dior
+  Couture, Hermès) measure a year and not a show, and each text says so. Where a
+  later sale or investment is the only outcome on record (Chalayan, Kane, McQueen,
+  Margiela, Lang), the text does not tie it to the collection. 99 shows on the
+  new format.

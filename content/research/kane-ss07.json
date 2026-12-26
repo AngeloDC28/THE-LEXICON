@@ -167,7 +167,7 @@
     },
     {
       "claim": "The collection was built on neon elastic bandage dresses",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
         "https://www.showstudio.com/contributors/christopher_kane",
@@ -176,7 +176,7 @@
     },
     {
       "claim": "The show opened with a vivid orange elastic-bandage mini dress",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane/slideshow/collection"
@@ -184,7 +184,7 @@
     },
     {
       "claim": "Virtually every dress had the same body-clinging shape and length",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane/slideshow/collection"
@@ -192,7 +192,7 @@
     },
     {
       "claim": "Colour pairings included red with pink and lime with beige, and royal blue appeared with a contrasting zip",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane/slideshow/collection"
@@ -200,7 +200,7 @@
     },
     {
       "claim": "The dresses were decorated with lace, ruffles, patchwork, metal rings and zips",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/christopher-kane/slideshow/collection"
@@ -240,6 +240,13 @@
       "in": "theory",
       "sources": [
         "https://www.bu.edu/partisanreview/books/PR1964V31N4/HTML/files/assets/basic-html/page-515.html"
+      ]
+    },
+    {
+      "claim": "Kering acquired a 51 percent stake in Christopher Kane’s business in 2013, and in June 2018 Kane was in talks to buy back control, with the business small relative to other Kering assets",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/christopher-kane-in-talks-with-kering-to-buy-back-control-of-his-brand/"
       ]
     }
   ],

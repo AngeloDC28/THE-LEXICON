@@ -173,7 +173,7 @@
     },
     {
       "claim": "The collection had 31 evening looks",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -181,7 +181,7 @@
     },
     {
       "claim": "Most looks were built on a long fishtail silhouette",
-      "in": "summary, strategy, critique, hotspots",
+      "in": "summary, provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -189,7 +189,7 @@
     },
     {
       "claim": "The opening look was a black tulle jacket embroidered with crystals over a champagne satin skirt with a stiff petal-shaped hem, a hemline that recurred",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -197,7 +197,7 @@
     },
     {
       "claim": "The palette was mainly black and neutral, with pale mauve and chartreuse",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -205,7 +205,7 @@
     },
     {
       "claim": "Necklines were strapless, off the shoulder, halter or one-shouldered, and bodices were covered in crystal, beads and bead fringe",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -213,7 +213,7 @@
     },
     {
       "claim": "Tiny beaded bags hung from the wrist",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive",
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
@@ -221,7 +221,7 @@
     },
     {
       "claim": "Every model wore a close cap or a sculpted hat (visible in the gallery)",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2005-couture/armani-prive/slideshow/collection"
       ]
@@ -259,6 +259,13 @@
       "in": "theory",
       "sources": [
         "https://unlost.uwaterloo.ca/iii-o-1956-001/"
+      ]
+    },
+    {
+      "claim": "Armani Group consolidated net revenues rose 10 percent to 1,428 million euros in 2005, and Giorgio Armani named the launch of the Privé couture collection among the year’s achievements",
+      "in": "strategy",
+      "sources": [
+        "https://www.mido.com/en/wmido-archive/2006/armani-group-record-results-for-2005"
       ]
     }
   ],

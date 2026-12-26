@@ -146,7 +146,7 @@
     },
     {
       "claim": "Some dresses changed shape by themselves on the runway, driven by microchips and mechanics inside them",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan",
         "https://www.nytimes.com/2006/10/07/fashion/shows/shapeshifters-with-microchips-walk-the-runway.html",
@@ -155,7 +155,7 @@
     },
     {
       "claim": "One mechanical dress changed from a long, high-necked Victorian gown into a short beaded dress of the 1920s",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
@@ -163,7 +163,7 @@
     },
     {
       "claim": "Another moved between a full-skirted 1950s shape and a short shift of metal plates",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
@@ -187,7 +187,7 @@
     },
     {
       "claim": "The rest of the collection was light, wearable, finely pieced and layered",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan",
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
@@ -195,14 +195,14 @@
     },
     {
       "claim": "The show opened with wide hats with fabric falling from them, and included a grey parka, navy and white tops, and metallic and printed short dresses",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
       ]
     },
     {
       "claim": "The last look in the gallery is a model wearing only a wide hat",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection"
       ]
@@ -226,6 +226,20 @@
       "in": "theory",
       "sources": [
         "https://press.princeton.edu/books/paperback/9780691102627/the-empire-of-fashion"
+      ]
+    },
+    {
+      "claim": "In March 2008 Puma acquired a majority stake in Hussein Chalayan’s company and brand and appointed him creative director of its fashion ranges",
+      "in": "strategy",
+      "sources": [
+        "https://www.sgieurope.com/puma-acquires-chalayans-fashion-house/12853.article"
+      ]
+    },
+    {
+      "claim": "In January 2010 Chalayan acquired Puma’s stake and took over managing the brand independently",
+      "in": "strategy",
+      "sources": [
+        "https://about.puma.com/en/newsroom/news/pumas-creative-director-hussein-chalayan-acquire-stake-fashion-company-chalayan-llp"
       ]
     }
   ],

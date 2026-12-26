@@ -205,7 +205,7 @@
     },
     {
       "claim": "Short, sheer, glittering dresses with trailing chiffon layers or caftans were repeated through the show",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab",
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab/slideshow/collection"
@@ -213,7 +213,7 @@
     },
     {
       "claim": "Coin belts and disc-hung bodices appeared in the show",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab",
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab/slideshow/collection"
@@ -221,7 +221,7 @@
     },
     {
       "claim": "A few furs were shown, worn over chiffon gowns",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab",
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab/slideshow/collection"
@@ -229,7 +229,7 @@
     },
     {
       "claim": "The show ended with five veiled bridal gowns in white, ivory, silver, gold and pale blue (visible in the gallery)",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2003-couture/elie-saab/slideshow/collection"
       ]
@@ -269,6 +269,13 @@
       "sources": [
         "https://plato.stanford.edu/entries/capitalism/",
         "https://plato.stanford.edu/entries/baudrillard/"
+      ]
+    },
+    {
+      "claim": "Paris became home to Elie Saab’s permanent ready-to-wear runway, and an undated reference account counts sixty retail outlets and boutiques around the world",
+      "in": "strategy",
+      "sources": [
+        "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/saab-elie-1964"
       ]
     }
   ],

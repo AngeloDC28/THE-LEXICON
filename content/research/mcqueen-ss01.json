@@ -184,7 +184,7 @@
     },
     {
       "claim": "Guests faced a large box walled in surveillance or two-way mirrored glass and saw only their own reflections for about an hour before the show",
-      "in": "summary, provenance, strategy, critique, hotspot 1.3",
+      "in": "summary, provenance, critique, hotspot 1.3",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.newsweek.com/alexander-mcqueen-fashion-art-installation-368828",
@@ -203,7 +203,7 @@
     },
     {
       "claim": "When the lights rose, the box held a white-tiled room with padded walls styled as a psychiatric cell",
-      "in": "summary, provenance, strategy, critique, hotspot 3.3",
+      "in": "summary, provenance, critique, hotspot 3.3",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.newsweek.com/alexander-mcqueen-fashion-art-installation-368828",
@@ -212,7 +212,7 @@
     },
     {
       "claim": "The models' heads were bound in bandages and they could not see out of the box",
-      "in": "summary, provenance, strategy, critique, hotspots 1.1, 6.1, 11.2",
+      "in": "summary, provenance, critique, hotspots 1.1, 6.1, 11.2",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.newsweek.com/alexander-mcqueen-fashion-art-installation-368828",
@@ -222,7 +222,7 @@
     },
     {
       "claim": "Garments used razor-clam, mussel and oyster shells gathered on a Norfolk beach; the V&A adds Billingsgate fish market as a source of shells",
-      "in": "summary, provenance, strategy, hotspots 8.1, 10.1",
+      "in": "summary, provenance, hotspots 8.1, 10.1",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.vam.ac.uk/museumofsavagebeauty/mcq/mussel-bodice/",
@@ -231,7 +231,7 @@
     },
     {
       "claim": "One dress was covered in razor-clam shells",
-      "in": "strategy, hotspot 8.1",
+      "in": "provenance, hotspot 8.1",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.vam.ac.uk/museumofsavagebeauty/mcq/mussel-bodice/",
@@ -240,7 +240,7 @@
     },
     {
       "claim": "A dress paired a bodice of glass microscope slides painted red with a skirt of dyed red and black ostrich feathers, the red suggesting blood beneath the skin",
-      "in": "summary, provenance, strategy, hotspots 17.1, 17.2",
+      "in": "summary, provenance, hotspots 17.1, 17.2",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/dress-voss-3/",
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
@@ -249,7 +249,7 @@
     },
     {
       "claim": "A headdress of taxidermied hawks hovered above one model's bandaged head, seeming to claw at her hair (V&A object description)",
-      "in": "provenance, strategy, hotspot 6.1",
+      "in": "provenance, hotspot 6.1",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/"
       ]
@@ -263,7 +263,7 @@
     },
     {
       "claim": "A nude net dress was appliquéd with chrysanthemum roundels embroidered in red, gold and black silk and finished with black ostrich feathers",
-      "in": "strategy, hotspots 12.1, 13.1, 13.2",
+      "in": "provenance, hotspots 12.1, 13.1, 13.2",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/dress-voss-1/",
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/"
@@ -271,7 +271,7 @@
     },
     {
       "claim": "An overdress made from panels of a 19th-century Japanese silk screen was worn over an underdress of oyster shells, with a silver and Tahitian pearl neckpiece by Shaun Leane",
-      "in": "provenance, strategy, hotspots 15.1, 15.2, 15.3",
+      "in": "provenance, hotspots 15.1, 15.2, 15.3",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/ensemble-voss-2/",
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
@@ -287,7 +287,7 @@
     },
     {
       "claim": "A flat, box-shaped hat was hung with real amaranth",
-      "in": "strategy, hotspot 4.1",
+      "in": "provenance, hotspot 4.1",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.newsweek.com/alexander-mcqueen-fashion-art-installation-368828"
@@ -351,21 +351,21 @@
     },
     {
       "claim": "In an interview quoted by the Met (The Fashion, spring/summer 2001), McQueen said he wanted to turn the audience's gaze back on themselves and make them question how they compared with what they watched",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/dress-voss-1/"
       ]
     },
     {
       "claim": "Dazed read the mirrored box as turning the fashion critic's gaze back on itself",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/26031/1/if-you-like-mcqueen-s-ss01-voss-you-ll-like-joel-peter-witkin"
       ]
     },
     {
       "claim": "The V&A says the title is the name of a Norwegian town known as a wildlife habitat, and that the collection drew on nature",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-voss/",
         "https://www.vam.ac.uk/museumofsavagebeauty/mcq/mussel-bodice/"
@@ -373,21 +373,21 @@
     },
     {
       "claim": "In the Met's audio commentary Andrew Bolton says the collection was about beauty and explains the red slides as a hint of blood underneath",
-      "in": "strategy, hotspot 17.1",
+      "in": "provenance, hotspot 17.1",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/dress-voss-3/"
       ]
     },
     {
       "claim": "The Met quotes McQueen telling WWD on 28 September 2000 that revealing a woman not considered conventionally beautiful was meant to show that beauty comes from within",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://blog.metmuseum.org/alexandermcqueen/dress-voss-1/"
       ]
     },
     {
       "claim": "Olley told Dazed that McQueen described the scene to her as being about beauty, death and rebirth",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/26688/1/michelle-olley-mcqueen-muse-voss-ss01"
       ]
@@ -471,6 +471,13 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/lacan/"
+      ]
+    },
+    {
+      "claim": "In December 2000 Gucci Group bought 51 percent of Alexander McQueen’s business, with the designer retaining the rest, becoming creative director of the venture and continuing at Givenchy until the contract expired the following October",
+      "in": "strategy",
+      "sources": [
+        "https://www.rte.ie/entertainment/2000/1205/392639-mcqueen/"
       ]
     }
   ],
