@@ -191,7 +191,7 @@
     },
     {
       "claim": "The show marked Pyer Moss's fifth anniversary, about a year after Jean-Raymond took back full ownership of his company",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection",
@@ -215,7 +215,7 @@
     },
     {
       "claim": "The show included a capsule with the 1990s label FUBU, among it a cropped yellow vest and a black gown with a logo badge",
-      "in": "provenance, strategy, hotspot 1.2, hotspot 8.1, hotspot 11.1",
+      "in": "provenance, hotspot 1.2, hotspot 8.1, hotspot 11.1",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
@@ -224,7 +224,7 @@
     },
     {
       "claim": "The show included the second Reebok by Pyer Moss collection: track jackets and tracksuits, jersey tops, sneakers and printed ponchos",
-      "in": "provenance, hotspot 14.1, hotspot 17.1, hotspot 17.2",
+      "in": "provenance, hotspot 14.1, hotspot 17.1, hotspot 17.2, strategy",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
@@ -234,14 +234,14 @@
     },
     {
       "claim": "In the Reebok section the Pyer Moss logo ran on the high collars of jersey tops",
-      "in": "hotspot 14.2",
+      "in": "hotspot 14.2, strategy",
       "sources": [
         "https://wwd.com/runway/spring-ready-to-wear-2019/new-york/pyer-moss/review/"
       ]
     },
     {
       "claim": "Derrick Adams made ten new works for the collection",
-      "in": "provenance, strategy, hotspot 4.1",
+      "in": "provenance, hotspot 4.1",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -256,7 +256,7 @@
     },
     {
       "claim": "Jean-Raymond won the 2018 CFDA/Vogue Fashion Fund, awarded in November 2018",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://wwd.com/fashion-news/fashion-features/40-of-tomorrow-kerby-jean-raymond-of-pyer-moss-1202914551/",
         "https://cfda.com/news/kerby-jean-raymond-wins-fashion-fund/"
@@ -264,7 +264,7 @@
     },
     {
       "claim": "The previous season, the first lesson of American, Also, looked at the history of Black cowboys",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection",
@@ -273,7 +273,7 @@
     },
     {
       "claim": "The collection took its cue from The Negro Motorist Green Book, published 1936 to 1966 to guide Black travellers under segregation",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -281,7 +281,7 @@
     },
     {
       "claim": "The collection pictured Black American life at leisure; the show notes imagined it untouched by racism",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection",
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review"
@@ -289,7 +289,7 @@
     },
     {
       "claim": "Adams's images included a man grilling with a boy beside him, printed on a white T-shirt",
-      "in": "strategy, hotspot 4.1",
+      "in": "provenance, hotspot 4.1",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -297,7 +297,7 @@
     },
     {
       "claim": "A family portrait by Adams was printed on a short-sleeved camp shirt with matching trousers",
-      "in": "strategy, hotspot 7.1, hotspot 7.2",
+      "in": "provenance, hotspot 7.1, hotspot 7.2",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://wwd.com/runway/spring-ready-to-wear-2019/new-york/pyer-moss/review/"
@@ -305,7 +305,7 @@
     },
     {
       "claim": "Adams's painting of a flower girl and page boy at a wedding was printed on an oversized silk shirt",
-      "in": "strategy, hotspot 9.1",
+      "in": "provenance, hotspot 9.1",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -313,7 +313,7 @@
     },
     {
       "claim": "A father and child by Adams was reproduced in beads (Fashionista: Swarovski crystals) on a sheath dress",
-      "in": "strategy, hotspot 13.1",
+      "in": "provenance, hotspot 13.1",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://wwd.com/runway/spring-ready-to-wear-2019/new-york/pyer-moss/review/"
@@ -321,7 +321,7 @@
     },
     {
       "claim": "A cummerbund stitched 'See Us Now?' was worn with a white button-down shirt and silk trousers",
-      "in": "strategy, hotspot 5.1, hotspot 5.2",
+      "in": "provenance, hotspot 5.1, hotspot 5.2",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
@@ -330,7 +330,7 @@
     },
     {
       "claim": "A shirt reading 'Stop Calling 911 On The Culture' was worn with a red quilted wrap skirt, referring to white people calling the police on Black people barbecuing, napping and going about daily life",
-      "in": "strategy, hotspot 10.1, hotspot 10.2",
+      "in": "provenance, hotspot 10.1, hotspot 10.2",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
@@ -339,7 +339,7 @@
     },
     {
       "claim": "Jean-Raymond said he wanted to highlight 1990s labels that sold hugely but were treated as urban rather than as fashion",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -347,7 +347,7 @@
     },
     {
       "claim": "The cast was entirely Black",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.culturetype.com/2018/09/12/pyer-moss-staged-a-powerful-art-inspired-runway-show-at-historic-black-heritage-site/",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection"
@@ -355,7 +355,7 @@
     },
     {
       "claim": "The choir sang songs including Stevie Wonder's 'Heaven Is 10 Zillion Light Years Away' and 'Swag Surfin''",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://fashionista.com/2018/09/pyer-moss-spring-2019-review",
         "https://www.refinery29.com/en-us/2018/09/209382/pyer-moss-spring-2019-collection",
@@ -402,6 +402,13 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/dubois/"
+      ]
+    },
+    {
+      "claim": "Jean-Raymond went on to lead Reebok's creative direction and left in March 2022",
+      "in": "strategy",
+      "sources": [
+        "https://www.retaildive.com/news/reebok-head-of-creative-direction-kerby-jean-raymond-to-leave-amid-authentic-brands-acquisition/618260/"
       ]
     }
   ],

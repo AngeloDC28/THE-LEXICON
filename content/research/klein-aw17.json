@@ -25,6 +25,27 @@
       "sources": [
         "https://plato.stanford.edu/entries/lyotard/"
       ]
+    },
+    {
+      "claim": "PVH put global retail sales of Calvin Klein products, including licensees, at about 9.8 billion dollars in 2018",
+      "in": "strategy",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/78239/000007823919000011/pvh10k2018.htm"
+      ]
+    },
+    {
+      "claim": "On 10 January 2019 PVH announced the closure of the runway line and the Madison Avenue flagship, recorded 41 million dollars of costs in the fourth quarter of 2018 and expected about 130 million more in 2019",
+      "in": "strategy",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/78239/000007823919000011/pvh10k2018.htm"
+      ]
+    },
+    {
+      "claim": "Raf Simons left Calvin Klein in December 2018",
+      "in": "strategy",
+      "sources": [
+        "https://www.boston.com/culture/fashion/2018/12/22/raf-simons-out-at-calvin-klein-after-2-high-profile-years/"
+      ]
     }
   ],
   "conflicts": [],

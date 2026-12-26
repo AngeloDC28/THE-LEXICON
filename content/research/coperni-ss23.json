@@ -18,6 +18,34 @@
       "sources": [
         "https://plato.stanford.edu/entries/heidegger/"
       ]
+    },
+    {
+      "claim": "A marketing-data firm, Launchmetrics, put the media impact value of the show at 26.3 million dollars in 48 hours, 20.9 million of it from social media",
+      "in": "strategy",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/technology-timing-coperni-founders-170000752.html"
+      ]
+    },
+    {
+      "claim": "The founders said followers had doubled by the next morning and that sales of normal clothes rose, with no figure",
+      "in": "strategy",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/technology-timing-coperni-founders-170000752.html"
+      ]
+    },
+    {
+      "claim": "Coperni did not publish financial figures",
+      "in": "strategy",
+      "sources": [
+        "https://nssmag.com/en/fashion/40478/coperni-viral-fashion-shows-impact-sales"
+      ]
+    },
+    {
+      "claim": "In 2026 the founders closed Coperni SAS after their shareholder and distribution partner Tomorrow ended its licensing agreement over unpaid sums",
+      "in": "strategy",
+      "sources": [
+        "https://culted.com/fashion/coperni-confirms-closure-after-eight-years/"
+      ]
     }
   ],
   "conflicts": [],

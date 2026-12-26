@@ -193,7 +193,7 @@
     },
     {
       "claim": "The women's fencing uniform as the starting point, joining thought and action",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
         "https://www.dazeddigital.com/fashion/article/33162/1/what-went-down-at-dior-ss17"
@@ -201,7 +201,7 @@
     },
     {
       "claim": "Quilted white fencing jackets with buckled straps",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior/slideshow/collection"
@@ -209,7 +209,7 @@
     },
     {
       "claim": "Trainers and knee-high boots embroidered with bees, and bees on jackets and gowns",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
         "https://www.dazeddigital.com/fashion/article/33162/1/what-went-down-at-dior-ss17",
@@ -218,7 +218,7 @@
     },
     {
       "claim": "The bee had been a motif of Hedi Slimane at Dior Homme",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
         "https://www.dazeddigital.com/fashion/article/33162/1/what-went-down-at-dior-ss17"
@@ -251,7 +251,7 @@
     },
     {
       "claim": "Sporty pieces set beside the lace and tulle she was known for at Valentino",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-dior",
         "https://www.dazeddigital.com/fashion/article/33162/1/what-went-down-at-dior-ss17"
@@ -269,6 +269,20 @@
       "in": "theory",
       "sources": [
         "https://research.gold.ac.uk/id/eprint/6106/"
+      ]
+    },
+    {
+      "claim": "LVMH reported that Christian Dior Couture was fully consolidated in the second half of 2017 and achieved an excellent performance, with no separate figure",
+      "in": "strategy",
+      "sources": [
+        "https://www.lvmh.com/en/publications/2017-record-results"
+      ]
+    },
+    {
+      "claim": "The slogan T-shirt was priced at 710 dollars, with an unspecified share going to charity",
+      "in": "strategy",
+      "sources": [
+        "https://www.wmagazine.com/story/maria-grazia-chiuri-dior-feminism"
       ]
     }
   ],

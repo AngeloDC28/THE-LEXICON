@@ -160,7 +160,7 @@
     },
     {
       "claim": "The title is French for sunburn and refers to the collection's saturated colours",
-      "in": "provenance, strategy, hotspot 3.3",
+      "in": "provenance, hotspot 3.3",
       "sources": [
         "https://www.lofficielusa.com/fashion/jacquemus-spring-2020",
         "https://www.harpersbazaararabia.com/fashion/fashion-runway/jacquemus-pink-catwalk-10th-anniversary-show-ss20",
@@ -217,7 +217,7 @@
     },
     {
       "claim": "A hot pink runway ran through the field (L'Officiel gives its length as 500 metres)",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://hypebeast.com/2019/6/jacquemus-spring-summer-2020-paris-fashion-week-mens-runway-le-coup-de-soleil",
         "https://www.lofficielusa.com/fashion/jacquemus-spring-2020",
@@ -226,7 +226,7 @@
     },
     {
       "claim": "It was the first time the house showed men's and women's clothes together",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/",
         "https://www.harpersbazaararabia.com/fashion/fashion-runway/jacquemus-pink-catwalk-10th-anniversary-show-ss20"
@@ -257,7 +257,7 @@
     },
     {
       "claim": "Workwear pieces included an oversized white poncho, a peach daffodil-covered chore jacket, soft blue dyed utility jeans and a blue flowered zip jacket; Grazia mentions cargo details and L'Officiel relaxed workwear",
-      "in": "provenance, strategy, hotspots 8.1, 14.1, 14.2",
+      "in": "provenance, hotspots 8.1, 14.1, 14.2",
       "sources": [
         "https://hypebeast.com/2019/6/jacquemus-spring-summer-2020-paris-fashion-week-mens-runway-le-coup-de-soleil",
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/",
@@ -274,21 +274,21 @@
     },
     {
       "claim": "Prints included artichoke shirts and bucket hats with gerberas",
-      "in": "provenance, strategy, hotspot 7.1",
+      "in": "provenance, hotspot 7.1",
       "sources": [
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/"
       ]
     },
     {
       "claim": "A shirt carried a pastoral scene that Sotheby's called a painting within a painting",
-      "in": "provenance, strategy, hotspot 6.1",
+      "in": "provenance, hotspot 6.1",
       "sources": [
         "https://www.sothebys.com/en/articles/we-guessed-which-artists-inspired-jacquemuss-10th-anniversary-show"
       ]
     },
     {
       "claim": "House signatures included tiny bags with heavy top handles and brimful straw hats; accessories included mismatched earrings, a necklace version of the baby bag and a huge hat seen in every magazine and feed",
-      "in": "provenance, strategy, critique, hotspots 3.1, 7.2, 11.2, 16.2",
+      "in": "provenance, critique, hotspots 3.1, 7.2, 11.2, 16.2",
       "sources": [
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/",
         "https://www.harpersbazaararabia.com/fashion/fashion-runway/jacquemus-pink-catwalk-10th-anniversary-show-ss20"
@@ -333,14 +333,14 @@
     },
     {
       "claim": "Jacquemus told WWD (quoted by Grazia) that he wanted a place almost too like a postcard, made artistic by a pink line like a Christo installation or a Hockney painting",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/"
       ]
     },
     {
       "claim": "Hockney's The Arrival of Spring in Woldgate and Christo were named as references",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.lofficielusa.com/fashion/jacquemus-spring-2020",
         "https://www.sothebys.com/en/articles/we-guessed-which-artists-inspired-jacquemuss-10th-anniversary-show"
@@ -348,7 +348,7 @@
     },
     {
       "claim": "Jacquemus told WWD (quoted by Grazia) the collection was not about Provence but about the house's codes, overdressed women from elsewhere and men in too many prints who still looked cool",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://graziamagazine.com/articles/the-maker-of-dreams-simon-porte-jacquemus-delivers-a-10-year-anniversary-show-to-remember/"
       ]
@@ -380,6 +380,27 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/baudrillard/"
+      ]
+    },
+    {
+      "claim": "Jacquemus owned 100 percent of the company",
+      "in": "strategy",
+      "sources": [
+        "https://omr.com/en/daily/jacquemus-luxury-fashion-instagram"
+      ]
+    },
+    {
+      "claim": "A Stylight report estimated that the small Chiquito bags made 30 to 40 percent of revenue",
+      "in": "strategy",
+      "sources": [
+        "https://omr.com/en/daily/jacquemus-luxury-fashion-instagram"
+      ]
+    },
+    {
+      "claim": "Sales were over 11 million dollars in 2018, and the designer expected about 25 million euros in 2019",
+      "in": "strategy",
+      "sources": [
+        "https://www.nssmag.com/en/fashion/18706/10-years-of-jacquemus"
       ]
     }
   ],
