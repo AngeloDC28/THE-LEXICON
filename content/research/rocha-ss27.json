@@ -131,7 +131,7 @@
   "claims": [
     {
       "claim": "Shown on Sunday 20 September 2026 at the Old Bailey, London's central criminal court, during London Fashion Week",
-      "in": "summary, provenance, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html"
@@ -146,7 +146,7 @@
     },
     {
       "claim": "The show was womenswear only, with her menswear now shown separately",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha"
       ]
@@ -170,7 +170,7 @@
     },
     {
       "claim": "Rocha set the extraordinary against the ordinary, the grand against the intimate",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.anothermag.com/fashion-beauty/17499/simone-rocha-spring-summer-2027-ss27-review-interview-womenswear",
@@ -186,7 +186,7 @@
     },
     {
       "claim": "The opening look was a navy cotton gabardine chore coat in a cocoon shape, beaded with flowers, worn over a black organza fishtail dress with organza feathers",
-      "in": "provenance, strategy, hotspots 1.1 to 1.3",
+      "in": "provenance, hotspots 1.1 to 1.3",
       "sources": [
         "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha/slideshow/collection"
@@ -194,7 +194,7 @@
     },
     {
       "claim": "Necklines were framed with hand-furled rose embellishments, on a velvet dress in a Caravaggio blue, leather coats and a canvas-coloured leather jacket",
-      "in": "strategy, theory, hotspots 2.1, 3.1, 3.2 and 18.1",
+      "in": "provenance, theory, hotspots 2.1, 3.1, 3.2 and 18.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html"
@@ -202,7 +202,7 @@
     },
     {
       "claim": "Workwear and Harrington jackets were made in great volume and embellished, including a scarlet Harrington with roses at the collar, and anoraks were part of the outerwear",
-      "in": "summary, provenance, strategy, critique, theory, hotspots 6.1 and 6.2",
+      "in": "summary, provenance, critique, theory, hotspots 6.1 and 6.2, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html"
@@ -210,7 +210,7 @@
     },
     {
       "claim": "Satin and organza slip dresses were cut to fall away from the body",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41913364.html"
@@ -218,7 +218,7 @@
     },
     {
       "claim": "Taffeta cocoon shapes wrapped the head in a way that recalls religious habits and wimples, though Rocha wanted to avoid a religious reading",
-      "in": "summary, strategy, critique, theory, hotspots 11.1 and 17.1",
+      "in": "summary, provenance, critique, theory, hotspots 11.1 and 17.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha",
         "https://www.anothermag.com/fashion-beauty/17499/simone-rocha-spring-summer-2027-ss27-review-interview-womenswear"
@@ -226,21 +226,21 @@
     },
     {
       "claim": "Full-skirted taffeta dresses in khaki, lilac and black were woven with very fine metallic thread that lets the shapes be bent and held",
-      "in": "provenance, strategy, hotspots 12.2 and 13.2",
+      "in": "provenance, hotspots 12.2 and 13.2",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha"
       ]
     },
     {
       "claim": "Rocha said she wanted the pieces to feel touched and pushed",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/simone-rocha"
       ]
     },
     {
       "claim": "Rocha described wrist-length leather gloves as intimate because of their closeness to the skin",
-      "in": "strategy, critique, hotspot 2.3",
+      "in": "provenance, critique, hotspot 2.3",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/17499/simone-rocha-spring-summer-2027-ss27-review-interview-womenswear"
       ]
@@ -287,13 +287,28 @@
       "sources": [
         "https://warburg.sas.ac.uk/library-collections/warburg-institute-archive/archive-collections/verknupfungszwang/mnemosyne-atlas"
       ]
+    },
+    {
+      "claim": "The listing gives four stand-alone stores, in London, New York and Taiwan, shop-in-shops at Dover Street Market, stockists including I.T, Mytheresa, Bergdorf Goodman and Nordstrom, and collaborations with J Brand, Moncler, Crocs and H&M",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/simone-rocha"
+      ]
+    },
+    {
+      "claim": "Her menswear was shown in Florence in June 2026, and a new Adidas Originals collection came out around the time of this show",
+      "in": "strategy",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/17499/simone-rocha-spring-summer-2027-ss27-review-interview-womenswear"
+      ]
     }
   ],
   "conflicts": [
     "The reviews differ on how much bare skin to stress. The text says only that there was more than in her earlier shows, and the looks with bras, briefs or sheer organza are not used as photos.",
     "One review captions its lead photo as Autumn/Winter 2027, but its text and every other source describe this Spring/Summer 2027 show, so the caption is treated as a slip.",
     "Left out as single-source or unconfirmed: a show title given in one report, the exact year the painting was made, and the claim that the anoraks adjust with pinned Velcro panels, because no photo used here clearly shows that detail.",
-    "Slideshow looks 1, 3, 8, 10, 12, 14, 16, 18, 21, 22, 25, 30, 31, 32, 34, 35, 37 and 44 appear here as photos 1 to 18."
+    "Slideshow looks 1, 3, 8, 10, 12, 14, 16, 18, 21, 22, 25, 30, 31, 32, 34, 35, 37 and 44 appear here as photos 1 to 18.",
+    "Company databases guess at yearly sales anywhere from about 4.5 to 9.2 million dollars, and one article says menswear is 30 percent of revenue without a source. None of these is used, and the text says no dependable figure could be found."
   ],
   "unread": []
 }

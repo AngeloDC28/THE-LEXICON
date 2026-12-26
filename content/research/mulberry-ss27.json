@@ -159,7 +159,7 @@
     },
     {
       "claim": "Kane works with his sister Tammy, as he has from the start",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/",
@@ -168,7 +168,7 @@
     },
     {
       "claim": "Kane founded his own label about 20 years ago and closed it in 2023",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.wallpaper.com/fashion-beauty/christopher-kane-mulberry-debut-show-review-london-fashion-week",
@@ -194,7 +194,7 @@
     },
     {
       "claim": "The notched flap of the Bayswater bag was reused as fastenings, tiers, hems and notches on coats, dresses, skirts and knitwear",
-      "in": "summary, provenance, strategy, critique, hotspots",
+      "in": "summary, provenance, critique, hotspots, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/",
@@ -220,7 +220,7 @@
     },
     {
       "claim": "A logo top recalls sweatshirts worn by football fans in Glasgow when the Kanes were young, and was remade almost unchanged",
-      "in": "summary, provenance, strategy, critique, theory, hotspot 3.1",
+      "in": "summary, provenance, critique, theory, hotspot 3.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/",
@@ -229,7 +229,7 @@
     },
     {
       "claim": "A raincoat with the house check goes back to Roger Saul's designs of the 1980s",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/"
@@ -255,7 +255,7 @@
     },
     {
       "claim": "Kane started from the idea of a tree surgeon cutting back branches for new growth, with the axe as a central symbol",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/17492/mulberry-christopher-kane-tammy-kane-show-review-spring-summer-2027-lfw",
         "https://www.wallpaper.com/fashion-beauty/christopher-kane-mulberry-debut-show-review-london-fashion-week"
@@ -263,7 +263,7 @@
     },
     {
       "claim": "Kane described the aim as saying Mulberry without a logo, and the look as streamlined and modern, with heritage as a foundation rather than a limit",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry",
         "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/",
@@ -273,7 +273,7 @@
     },
     {
       "claim": "The Kanes described women moving between city, town and country",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/17492/mulberry-christopher-kane-tammy-kane-show-review-spring-summer-2027-lfw",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/mulberry"
@@ -309,12 +309,41 @@
       "sources": [
         "https://www.theartnewspaper.com/1994/11/01/zooties-flygirls-and-cyberpunks-street-fashion-exhibition-at-the-vanda"
       ]
+    },
+    {
+      "claim": "Year to 28 March 2026: revenue of £125.5 million, up 4 percent, and a loss before tax of £8.9 million against £32.2 million the year before",
+      "in": "strategy",
+      "sources": [
+        "https://www.retail-insight-network.com/news/mulberry-revenue-edges-4-fy26/"
+      ]
+    },
+    {
+      "claim": "Half-year to 26 September 2026, unaudited: revenue of £63.7 million against £53.9 million, up 18 percent, and an operating loss of £2.9 million against £5.0 million. The loss before tax was £33.4 million, which includes a £27.6 million non-cash charge on a convertible loan",
+      "in": "strategy",
+      "sources": [
+        "https://6ix.com/news/half-year-results-373"
+      ]
+    },
+    {
+      "claim": "The group targets annual revenue above £200 million in the medium term, lists ready-to-wear among its areas of investment and plans more Mulberry by Christopher Kane activity in the second half",
+      "in": "strategy",
+      "sources": [
+        "https://6ix.com/news/half-year-results-373"
+      ]
+    },
+    {
+      "claim": "Mulberry's last clothing range was autumn/winter 2020, this was its first runway show in six years, and the clothes were due in shops and online in January 2027",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://www.theindustry.fashion/mulberry-returns-to-runway-with-christopher-kanes-leather-led-debut/"
+      ]
     }
   ],
   "conflicts": [
     "The logo piece is called a polo shirt in one review and a sweatshirt in two others. In the photo (look 3) it is a loose top with a collar, so the text says top.",
     "Left out as single-source: the show's title City, Town, Country, the framing around contrasts in British life, the school jumpers in the burgundy of the Kanes' old school, the eyelet lace skirts taken from old adverts, the orange anorak matching Kane's first show, the Rocker bag, sales figures and the chief executive's plan, and the shop date.",
-    "Looks with sheer organza, and the designer's bow, are not used. The gallery looks 3, 4, 5, 9, 12, 13, 14, 16, 18, 20, 22, 23, 27, 31, 35, 38 and 40 appear here as photos 2 to 18."
+    "Looks with sheer organza, and the designer's bow, are not used. The gallery looks 3, 4, 5, 9, 12, 13, 14, 16, 18, 20, 22, 23, 27, 31, 35, 38 and 40 appear here as photos 2 to 18.",
+    "One report gives sales growth of 5.7 percent for the year to March 2026 without saying whose figure it is. The text uses the group's revenue as reported from its results, £125.5 million, up 4 percent."
   ],
   "unread": [
     "FashionUnited, London Fashion Week SS27 round-up: subscriber login, not read.",

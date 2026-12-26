@@ -148,7 +148,7 @@
   "claims": [
     {
       "claim": "Shown on the evening of 21 September 2026, the last show of London Fashion Week",
-      "in": "summary, provenance",
+      "in": "summary, provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://www.whowhatwear.com/fashion/runway/burberry-spring-summer-27-review"
@@ -156,7 +156,7 @@
     },
     {
       "claim": "Shown at Chelsea College of Arts, where Celia Birtwell once taught",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://theimpression.com/burberry-spring-2027-fashion-show-review/",
@@ -174,7 +174,7 @@
     },
     {
       "claim": "Lee worked with the textile designer Celia Birtwell, whose prints with Ossie Clark defined the London look of the late 1960s and early 1970s",
-      "in": "summary, provenance, strategy, theory",
+      "in": "summary, provenance, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://theimpression.com/burberry-spring-2027-fashion-show-review/",
@@ -183,7 +183,7 @@
     },
     {
       "claim": "Birtwell is closely linked to David Hockney, her friend, who painted her many times",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://www.whowhatwear.com/fashion/runway/burberry-spring-summer-27-review"
@@ -242,7 +242,7 @@
     },
     {
       "claim": "Lee said he likes things to feel imperfect, cool and youthful, and called it an intentional imperfection, owning a piece and living in it",
-      "in": "strategy, critique, theory",
+      "in": "provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://theimpression.com/burberry-spring-2027-fashion-show-review/",
@@ -251,7 +251,7 @@
     },
     {
       "claim": "Lee said luxury is bought for emotional attachment, and that ruffles and imperfections make clothes feel human",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/burberry-prorsum",
         "https://theimpression.com/burberry-spring-2027-fashion-show-review/"
@@ -286,6 +286,20 @@
       "sources": [
         "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/laver-james",
         "https://www.readingdesign.org/lavers-law"
+      ]
+    },
+    {
+      "claim": "Half-year to 26 September 2026: revenue of £1,098 million against £1,032 million, up 6 percent, and adjusted operating profit of £62 million against £19 million",
+      "in": "strategy",
+      "sources": [
+        "https://news.europawire.eu/burberry-returns-to-reported-operating-profit-as-first-half-revenue-rises-6-under-burberry-forward/eu-press-release/2026/11/12/19/20/06/187538/"
+      ]
+    },
+    {
+      "claim": "Outerwear grew at a double-digit rate. Comparable retail sales rose 4 percent overall, 12 percent in the Americas, 7 percent in Greater China and 3 percent in Asia Pacific, and fell 2 percent in Europe, the Middle East, India and Africa",
+      "in": "strategy",
+      "sources": [
+        "https://news.europawire.eu/burberry-returns-to-reported-operating-profit-as-first-half-revenue-rises-6-under-burberry-forward/eu-press-release/2026/11/12/19/20/06/187538/"
       ]
     }
   ],

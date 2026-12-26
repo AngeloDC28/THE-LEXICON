@@ -133,21 +133,21 @@
   "claims": [
     {
       "claim": "Quinn shows only evening dresses, and his shows have become a social occasion at six in the evening, attended by clients dressed in his occasion wear",
-      "in": "summary, provenance, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
     },
     {
       "claim": "Many of his customers are based in London, so it suits them to come to the show",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
     },
     {
       "claim": "Quinn, aged 35, runs his atelier, couture salon and fabric print business in Peckham and has built a business on wedding and event wear with a loyal international clientele",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
@@ -169,7 +169,7 @@
     },
     {
       "claim": "Quinn described the mood as heightened 1980s glamour",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn",
         "https://theimpression.com/richard-quinn-spring-2027-fashion-show-review/"
@@ -177,7 +177,7 @@
     },
     {
       "claim": "Helena Christensen closed the show",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
@@ -191,7 +191,7 @@
     },
     {
       "claim": "The show reintroduced Richard Quinn ready-to-wear and coincided with the launch of a new website, and the label also has a shop within Liberty",
-      "in": "provenance, theory",
+      "in": "provenance, theory, strategy",
       "sources": [
         "https://theimpression.com/richard-quinn-spring-2027-fashion-show-review/",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
@@ -199,14 +199,14 @@
     },
     {
       "claim": "Quinn said that a lasting brand needs to be saturated in what it does",
-      "in": "strategy",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
     },
     {
       "claim": "His signatures are couture silhouettes, embroidery and ostrich trims, streamlined to be more wearable each season",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/richard-quinn"
       ]
@@ -240,13 +240,21 @@
         "https://www.scielo.br/j/neco/a/s3fJrTY7Xq8x86xbs5Vm6gr/?lang=en",
         "https://jcrt.org/religioustheory/posts/george-batailles-on-the-limits-of-the-useful/"
       ]
+    },
+    {
+      "claim": "Runway pieces are made to order at the south London atelier and adapted for individual clients",
+      "in": "strategy",
+      "sources": [
+        "https://fashionotography.com/richard-quinns-fall-2026-bespoke-eveningwear/"
+      ]
     }
   ],
   "conflicts": [
     "The Vogue review counts 42 gowns, while the slideshow has 45 looks before the finale. The text gives the slideshow count.",
     "One review describes the set as carpeted, the other as mirrored. The text says only that it was lined with mirrors and hung with chandeliers, which the photos show.",
     "The reviews are dated 17 September (The Impression) and 19 September (Vogue Runway), and neither gives the show date, so the text says only September 2026.",
-    "Looks built around large bows and looks with sheer overlays are left out of the photos. Slideshow looks 1, 2, 3, 4, 6, 9, 10, 12, 19, 22, 24, 25, 28, 29, 32, 36, 43 and 45 appear here as photos 1 to 18."
+    "Looks built around large bows and looks with sheer overlays are left out of the photos. Slideshow looks 1, 2, 3, 4, 6, 9, 10, 12, 19, 22, 24, 25, 28, 29, 32, 36, 43 and 45 appear here as photos 1 to 18.",
+    "The London Fashion Week profile and one article give 2016 as the founding year, another article gives 2017. The text gives no founding year."
   ],
   "unread": []
 }

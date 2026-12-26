@@ -140,7 +140,7 @@
     },
     {
       "claim": "The collection was a tribute to Barbette, born Vander Clyde in Texas, a trapeze artist and aerialist who was a star in the 1920s and 1930s",
-      "in": "summary, provenance, critique, theory",
+      "in": "summary, provenance, critique, theory, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem",
         "https://theimpression.com/erdem-spring-2027-fashion-show-review/"
@@ -172,14 +172,14 @@
     },
     {
       "claim": "The embroidered leotards, underwear and ostrich-feather trims came from Moralioglu's study of Man Ray's photographs of Barbette in costume",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem"
       ]
     },
     {
       "claim": "The designer wanted the most feminine pieces, underwear such as bras and briefs, layered with clothes that felt very masculine",
-      "in": "summary, strategy, critique, theory",
+      "in": "summary, provenance, critique, theory",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem",
         "https://theimpression.com/erdem-spring-2027-fashion-show-review/"
@@ -187,21 +187,21 @@
     },
     {
       "claim": "Masculine tailoring was cut close to the body or cropped short to reveal embellished leotards",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://theimpression.com/erdem-spring-2027-fashion-show-review/"
       ]
     },
     {
       "claim": "The wardrobe included evening dresses from short to ball gown, evening tailoring, tweed coats, denim and rose-print day jackets, shirts, pyjama suits and two Barbour collaboration jackets",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem"
       ]
     },
     {
       "claim": "A store in New York was due to open at the end of May 2027",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/erdem"
       ]
@@ -256,6 +256,21 @@
       "sources": [
         "https://psychoanalysis.org.uk/joan-riviere"
       ]
+    },
+    {
+      "claim": "Erdem showed a first collection in 2005 and opened a Mayfair flagship in 2015",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/erdem",
+        "https://www.businessoffashion.com/people/erdem-moralioglu/"
+      ]
+    },
+    {
+      "claim": "The label appointed its first chief executive in November 2019, and the profile page introduces a February 2026 article that says it outlived the bankruptcies of Barneys, Matches and Saks",
+      "in": "strategy",
+      "sources": [
+        "https://www.businessoffashion.com/people/erdem-moralioglu/"
+      ]
     }
   ],
   "conflicts": [
@@ -263,7 +278,8 @@
     "The plan counted 45 looks. The slideshow has 45 photos, but the last is the bow at the end of the show, so the text counts 44.",
     "One review spells the performer's birth name Vander Clyde and the other Vander Clyde Broadway. The text uses the shorter form both share.",
     "Which looks are the two Barbour jackets is not stated in the sources, so no hotspot names Barbour.",
-    "The looks built on bras, briefs, bodysuits or sheer skirts, which are central to the idea, are described in the text but not used as photos. Slideshow looks 3, 11, 12, 18, 19, 22, 23, 26, 27, 28, 30, 34, 37, 39, 40, 41, 42 and 44 appear here as photos 1 to 18."
+    "The looks built on bras, briefs, bodysuits or sheer skirts, which are central to the idea, are described in the text but not used as photos. Slideshow looks 3, 11, 12, 18, 19, 22, 23, 26, 27, 28, 30, 34, 37, 39, 40, 41, 42 and 44 appear here as photos 1 to 18.",
+    "An undated profile says the label is sold by more than 170 retailers, among them Barneys, which has closed. The figure is out of date, so the text leaves it out."
   ],
   "unread": []
 }

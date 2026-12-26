@@ -98,3 +98,12 @@ easiest to find), then the most famous older shows, then the rest.
   the start (Labrum London SS24, Patrick McDowell SS26). Neither label
   publishes sales, so the outcomes rest on awards, partners, run sizes,
   prices and stockists. 19 shows on the new format.
+- 2026-12-26: batch 2, eight SS27 London shows (Yaku, McQueen, Mulberry,
+  Burberry, Simone Rocha, Erdem, Richard Quinn, Harris Reed). Burberry and
+  Mulberry rest on the companies' own half-year results. Both periods closed
+  within days of the shows, so the text says the figures measure the plan
+  and not the collection. Kering gives no McQueen sales, so the estimate used
+  is labelled as an outside one, and the entry now records that McGirr left
+  in October 2026. The other five labels publish no sales figures, so their
+  outcomes rest on shops, stockists, partners and appointments. 27 shows on
+  the new format.

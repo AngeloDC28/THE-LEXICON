@@ -145,7 +145,7 @@
     },
     {
       "claim": "The house returned to London Fashion Week after about 25 years of showing in Paris",
-      "in": "summary, provenance, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.irishnews.com/life/mcqueen-captures-the-underground-spirit-of-london-in-long-awaited-homecoming-show-ACDDUY5GKRJGZKGB3CI77NWGHE/",
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
@@ -179,7 +179,7 @@
     },
     {
       "claim": "Shown in the vaulted undercroft of Lincoln's Inn Chapel, over graves",
-      "in": "summary, provenance",
+      "in": "summary, provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen",
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
@@ -197,7 +197,7 @@
     },
     {
       "claim": "The two starting points were Piero della Francesca's The Baptism of Christ, which McGirr kept returning to as a student new to London, and London's rave culture",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen",
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week"
@@ -223,7 +223,7 @@
     },
     {
       "claim": "Hair was gelled into silver horns recalling Keith Flint of the Prodigy",
-      "in": "summary, provenance, strategy, theory, hotspots 1.1, 5.1",
+      "in": "summary, provenance, theory, hotspots 1.1, 5.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen",
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
@@ -232,7 +232,7 @@
     },
     {
       "claim": "Shaun Leane, who first worked with the house in 1995, made a silver body harness",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
         "https://www.irishnews.com/life/mcqueen-captures-the-underground-spirit-of-london-in-long-awaited-homecoming-show-ACDDUY5GKRJGZKGB3CI77NWGHE/",
@@ -265,7 +265,7 @@
     },
     {
       "claim": "The house's account, as quoted from the show notes: a celebration of London's stimulating, transcendent power, a London-born house with an uncompromising, subversive spirit, the heavenly set against the urban, religious portraits against underground raves, the models as angels in the dark",
-      "in": "subtitle, strategy",
+      "in": "subtitle, provenance",
       "sources": [
         "https://www.irishnews.com/life/mcqueen-captures-the-underground-spirit-of-london-in-long-awaited-homecoming-show-ACDDUY5GKRJGZKGB3CI77NWGHE/",
         "https://www.theindustry.fashion/alexander-mcqueen-returns-to-london-fashion-week/"
@@ -273,7 +273,7 @@
     },
     {
       "claim": "Tailoring was cut close to the body, with sharply peaked lapels and high buttoning",
-      "in": "strategy, critique, hotspot 4.2",
+      "in": "provenance, critique, hotspot 4.2",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
         "https://www.irishnews.com/life/mcqueen-captures-the-underground-spirit-of-london-in-long-awaited-homecoming-show-ACDDUY5GKRJGZKGB3CI77NWGHE/",
@@ -282,7 +282,7 @@
     },
     {
       "claim": "Thick leather collars were worn with the tailoring",
-      "in": "strategy, critique, hotspots 3.1, 4.1",
+      "in": "provenance, critique, hotspots 3.1, 4.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen/slideshow/collection"
@@ -290,7 +290,7 @@
     },
     {
       "claim": "Blue ruffled mini dresses were worn with wraparound sunglasses",
-      "in": "strategy, theory, hotspots 7, 8",
+      "in": "provenance, theory, hotspots 7, 8",
       "sources": [
         "https://www.irishnews.com/life/mcqueen-captures-the-underground-spirit-of-london-in-long-awaited-homecoming-show-ACDDUY5GKRJGZKGB3CI77NWGHE/",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen/slideshow/collection"
@@ -298,7 +298,7 @@
     },
     {
       "claim": "Gowns came in a chalky, painting-like palette with flashes of glowing pink, blue and green, and prints of smeared colour suggested lights at a club",
-      "in": "strategy, theory, hotspots 10.2, 11, 12.1",
+      "in": "provenance, theory, hotspots 10.2, 11, 12.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/alexander-mcqueen",
         "https://www.anothermag.com/fashion-beauty/17489/sean-mcgirr-mcqueen-review-spring-summer-2027-london-fashion-week",
@@ -335,13 +335,43 @@
       "sources": [
         "https://www.museumofplay.org/app/uploads/2022/01/3-2-article-cailloiss-man-play-and-games.pdf"
       ]
+    },
+    {
+      "claim": "Kering said in its first-half 2026 results that McQueen had sped up its repositioning as a British authority in tailoring and occasion wear and the resizing of its distribution network, under Gianfranco D'Attis, chief executive since 1 June 2026. The part of the release that was read gives no McQueen sales figure",
+      "in": "strategy",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/kering-2026-first-half-results-154000329.html"
+      ]
+    },
+    {
+      "claim": "Outside estimate, not reported by Kering: an analyst at Bernstein puts McQueen's annual sales at under €200 million, down from a post-pandemic peak of about €800 million",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.com/news/business/kering-boss-de-meo-wields-axe-at-mcqueen-in-fashion-shake-up/2026101675233"
+      ]
+    },
+    {
+      "claim": "Kering announced on 15 October 2026 that McGirr was leaving McQueen after about three years, alongside job cuts and a smaller shop network",
+      "in": "provenance, strategy, critique",
+      "sources": [
+        "https://hypebeast.com/2026/10/kering-alexander-mcqueen-parts-ways-with-creative-director-sean-mcgirr-announcement",
+        "https://fashionunited.com/news/business/kering-boss-de-meo-wields-axe-at-mcqueen-in-fashion-shake-up/2026101675233"
+      ]
+    },
+    {
+      "claim": "Kering named Virginia Burlina creative director on 1 December 2026, effective 2 December",
+      "in": "provenance",
+      "sources": [
+        "https://www.kering.com/en/news/virginia-burlina-appointed-creative-director-of-alexander-mc-queen/"
+      ]
     }
   ],
   "conflicts": [
     "One review describes the jackets' wing shape as closed-over shoulders, another as sleeves cut from breastbone to shoulder blade. The text says shoulders folded over like closed wings, which fits the photos.",
     "Left out as single-source: the chapel being 17th-century, the Holborn location, the designer being Irish and creative director since 2023, the house having shown in Paris since 2001 and being founded in 1992, the Huntsman suits being sketched after Tommy Nutter, low-rise bumster trousers, a second archive headpiece from Pantheon ad Lucem (autumn/winter 2004), the music by A. G. Cook with the choir Shard Voices, and the new chief executive.",
     "The house's own show notes were not found. The text uses them only as two reports quote them.",
-    "Looks with sheer layers over the body, the metal-skull dress among them, are not used as photos. The gallery looks 6, 8, 11, 12, 14, 19, 22, 25, 26, 27, 32, 39, 42, 43, 44 and 45 appear here as photos 4 to 19."
+    "Looks with sheer layers over the body, the metal-skull dress among them, are not used as photos. The gallery looks 6, 8, 11, 12, 14, 19, 22, 25, 26, 27, 32, 39, 42, 43, 44 and 45 appear here as photos 4 to 19.",
+    "One December report says McGirr left in November. Two October reports date the announcement to 15 October 2026, so the text uses that date."
   ],
   "unread": [
     "FashionUnited, London Fashion Week SS27 round-up: subscriber login, not read.",

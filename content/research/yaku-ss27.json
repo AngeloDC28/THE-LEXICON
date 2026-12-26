@@ -125,7 +125,7 @@
     },
     {
       "claim": "Shown as part of the British Fashion Council's NewGen programme",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
         "https://10magazine.com/london-fashion-week-ss27/",
@@ -134,7 +134,7 @@
     },
     {
       "claim": "The collection is Chapter 8, Can't Rush Cooked Food, of the series The ImPossible Family Reunion in RPG Space",
-      "in": "subtitle, summary, provenance",
+      "in": "subtitle, summary, provenance, strategy",
       "sources": [
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food",
         "https://10magazine.com/london-fashion-week-ss27/",
@@ -143,7 +143,7 @@
     },
     {
       "claim": "The designer runs the label with his partner, Nas Kuzmich",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food"
@@ -151,7 +151,7 @@
     },
     {
       "claim": "The label has the support of the Paul Smith Foundation",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://10magazine.com/london-fashion-week-ss27/",
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food"
@@ -200,7 +200,7 @@
     },
     {
       "claim": "The house's account: a tribute to storytelling and the fantasy in family memories, set at many barbecues merged into one, with Grandad and his two grandchildren remembering meals, talk and games",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food",
         "https://purplehazemag.com/2026/09/21/yaku-ss27-cant-rush-cooked-food/",
@@ -209,7 +209,7 @@
     },
     {
       "claim": "The designers said earlier seasons looked to distant history or the far future and skipped the last hundred years, and asked what their grandparents were like before becoming grandparents",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food"
@@ -217,7 +217,7 @@
     },
     {
       "claim": "The house calls parents and grandparents living libraries whose stories grow stranger and more like folklore further back",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food",
         "https://10magazine.com/london-fashion-week-ss27/",
@@ -226,14 +226,14 @@
     },
     {
       "claim": "The cast list names each model as a character",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food"
       ]
     },
     {
       "claim": "The smoking mum wore baggy brown leather trousers narrowed at the ankle, carried shopping bags and wore stacked caps printed with photographs from the designer's childhood",
-      "in": "strategy, theory, hotspots 13",
+      "in": "provenance, theory, hotspots 13",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku/slideshow/collection"
@@ -241,7 +241,7 @@
     },
     {
       "claim": "A cousin's jeans burst at the waist with fake banknotes, and a white shirt carried a championship-belt print reading UNC instead of UFC",
-      "in": "strategy, hotspots 2.2, 8.1",
+      "in": "provenance, hotspots 2.2, 8.1",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/yaku/slideshow/collection"
@@ -249,14 +249,14 @@
     },
     {
       "claim": "References mixed early-2000s fashion, video games and British-Caribbean culture, and the designer calls the scale pattern Zilla-skin",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://noctismag.com/fashion/yaku-takes-us-back-to-varrock-for-ss27/"
       ]
     },
     {
       "claim": "The show notes credit the set to Sookyung Kim, performance direction to Dermot Daly, movement to Gabi Wolosik, hair to Richard Phillipart and make-up to Michelle Dacillo",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://yaku.uk/ss27-chapter-8-can%27t-rush-cooked-food"
       ]
@@ -305,6 +305,13 @@
       "in": "theory",
       "sources": [
         "https://www.degruyterbrill.com/document/doi/10.1515/9781478021223-016/html"
+      ]
+    },
+    {
+      "claim": "The label was founded in 2023. Its listing names SSENSE, Machine-A and Dover Street Market London, Beijing and Ginza as stockists, and an online store of its own",
+      "in": "strategy",
+      "sources": [
+        "https://londonfashionweek.co.uk/designers/yaku"
       ]
     }
   ],

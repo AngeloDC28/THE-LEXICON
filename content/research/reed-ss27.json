@@ -109,7 +109,7 @@
     },
     {
       "claim": "Instead of starting from a large historical reference, Reed said he started by asking who his customer is",
-      "in": "provenance",
+      "in": "provenance, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/harris-reed"
       ]
@@ -145,7 +145,7 @@
     },
     {
       "claim": "Apart from the opening jacket in hand-painted cream-gold duchess satin, a sequinned corset and the bridal finale with an exposed crinoline, every garment was white, and the label gives the palette as white, ivory, fawn and metallics, chosen to refine its signatures",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/harris-reed",
         "https://www.harrisreed.com/collection/loud-whispers",
@@ -154,14 +154,14 @@
     },
     {
       "claim": "Silhouettes extend the body: corsets grow from the waist to frame the shoulders or flare into wing-like tips, and amplified hips exaggerate the natural form",
-      "in": "summary, strategy, theory",
+      "in": "summary, provenance, theory",
       "sources": [
         "https://www.harrisreed.com/collection/loud-whispers"
       ]
     },
     {
       "claim": "The collection plays covered against exposed, with a crinoline cage dress that shows the body while building a structure around it and a cropped corset that sits low on the chest",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.harrisreed.com/collection/loud-whispers"
       ]
@@ -175,7 +175,7 @@
     },
     {
       "claim": "The materials included hand-painted duchess satin, devoré, silk brocade, prints made with Fromental and hand embroidery",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.harrisreed.com/collection/loud-whispers",
         "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/harris-reed"
@@ -183,7 +183,7 @@
     },
     {
       "claim": "The bridal finale paired a crinoline cage skirt draped in gold duchess satin with a long corset beaded in an animal pattern and a Stephen Jones archive headpiece and veil",
-      "in": "strategy, theory",
+      "in": "provenance, theory",
       "sources": [
         "https://www.harrisreed.com/collection/loud-whispers"
       ]
@@ -209,6 +209,20 @@
       "sources": [
         "https://researchspace.bathspa.ac.uk/217/",
         "https://www.press.uchicago.edu/ucp/books/book/chicago/T/bo27619982.html"
+      ]
+    },
+    {
+      "claim": "Reed stepped down from Nina Ricci in March 2026 after three and a half years to focus on his own label, launched in 2019",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/harris-reed-steps-down-at-nina-ricci-to-focus-on-namesake-brand/"
+      ]
+    },
+    {
+      "claim": "The label offers demi-couture made to measure in a London atelier and has a bridal section. It credits Fromental for prints, Manolo Blahnik for shoes and several beauty, scent and drinks companies as partners",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://www.harrisreed.com/collection/loud-whispers"
       ]
     }
   ],
