@@ -68,6 +68,15 @@
     "anatomy: Architectural Shielding and Armour": "gold metal at the knee like armour",
     "theories: Post-Humanism": "turn the whole figure into a machine"
   },
+  "bode-ss20": {
+    "materials: Cotton & Plant Fibres": "drawings on corduroy",
+    "materials: Prints, Checks & Patchwork": "cutting jackets out of old quilts",
+    "materials: Knit & Jersey": "The green sweater in look 10",
+    "theories: Craft and Technology": "an American mill wove it again",
+    "theories: Narrative Curation": "The story came from her own family",
+    "anatomy: Historical Pastiche": "The first coat copies a curtain fabric from the 1920s",
+    "moment: Debut": "This was her first runway show"
+  },
   "bottega-veneta-aw19": {
     "materials: Leather & Skins": "the house's woven leather",
     "materials: Knit & Jersey": "Knits are cut in two colours",
@@ -146,6 +155,16 @@
     "theories: Globalisation and Diaspora": "the treatment of migrants",
     "anatomy: Monolithic Massing": "bright, generous suits",
     "anatomy: Suspended Drape": "large draped suits"
+  },
+  "chloe-aw24": {
+    "materials: Lace, Tulle & Sheers": "A white blouse of scalloped lace",
+    "materials: Leather & Skins": "Tough leather breeches",
+    "materials: Wool & Tweed": "faded jeans join a tweed jacket",
+    "theories: Radical Romanticism": "softness can hold attention without apology",
+    "theories: Consumer Culture & Capitalism": "it can sell the look of freedom by the metre",
+    "anatomy: Topographic Layering": "every layer was planned",
+    "anatomy: Kinetic Movement": "the body seems to be walking through smoke",
+    "moment: New Creative Director": "was named creative director in October 2023"
   },
   "choi-ss27": {
     "materials: Knit & Jersey": "Ribbed White Knit",
@@ -241,6 +260,14 @@
     "anatomy: Radical Asymmetry": "lopsided cut",
     "anatomy: Suspended Drape": "held by a thin strap of cloth"
   },
+  "diesel-aw23": {
+    "materials: Denim": "Denim was burned, peeled, bleached",
+    "materials: Distressed & Coated Fabrics": "covered in plastic and heated until they shrank",
+    "materials: Leather & Skins": "Biker jackets were burned with a torch",
+    "theories: Bodily Autonomy and Transgression": "Variety should be accepted without shame",
+    "theories: Consumer Culture & Capitalism": "the show, the gift and the product were one plan",
+    "anatomy: Surface Erosion and Degradation": "jeans dissolve into a thin net in places"
+  },
   "dior-ss17": {
     "materials: Leather & Skins": "quilted black leather",
     "materials: Lace, Tulle & Sheers": "long tulle dresses",
@@ -297,52 +324,6 @@
     "anatomy: Tailored Rigidity": "sharp masculine tailoring",
     "anatomy: Topographic Layering": "embroidered leotards beneath"
   },
-  "fast-ss10": {
-    "materials: Knit & Jersey": "made by hand on domestic knitting machines",
-    "materials: Technical & Stretch Fabrics": "He works mostly with elastic yarns",
-    "materials: Feathers & Organic Matter": "A large ring of black feathers swings around the shins",
-    "theories: Institutional Critique": "the habits of the fashion system were defended through a skill",
-    "theories: Craft and Technology": "The main line could not grow quickly, because each piece was made by hand",
-    "anatomy: Anatomical Interaction": "A stretching knit takes its final shape from the person inside it",
-    "anatomy: Membrane and Transparency": "a dress is partly fabric and partly skin",
-    "moment: Controversy": "the casting became national news"
-  },
-  "off-white-ss18": {
-    "materials: Lace, Tulle & Sheers": "The pale tulle gown",
-    "materials: Leather & Skins": "a fitted leather coat",
-    "materials: Prints, Checks & Patchwork": "A copied blouse print",
-    "theories: Postmodern Pastiche": "almost every garment is a new version of an older one",
-    "theories: Consumer Culture & Capitalism": "a borrowed image is sold for money",
-    "anatomy: Tailored Rigidity": "a jacket with a tight, formal waist",
-    "anatomy: Historical Pastiche": "follows the formal suits of the 1980s"
-  },
-  "sacai-ss19": {
-    "materials: Wool & Tweed": "A cape of rough blanket cloth",
-    "materials: Denim": "spliced with a jeans jacket",
-    "materials: Technical & Stretch Fabrics": "in blue and purple nylon",
-    "theories: Globalisation and Diaspora": "Mixing itself is ordinary, because all cultures borrow",
-    "theories: Post-Colonial Critique": "the story praises the mixer and forgets the source",
-    "anatomy: Deconstructed Assembly": "cut familiar garments apart and join the pieces",
-    "anatomy: Radical Asymmetry": "hangs longer on one side",
-    "anatomy: Kinetic Movement": "These clothes were made to move"
-  },
-  "telfar-aw19": {
-    "materials: Denim": "denim, fringe and chaps",
-    "materials: Knit & Jersey": "were printed on jersey",
-    "materials: Leather & Skins": "joined to panels of vegan leather",
-    "theories: Affect Theory": "Only in a thick crowd does the fear turn into its opposite",
-    "theories: Identity and Subjectivity": "They did not lose their differences",
-    "anatomy: Modular Componentry": "are fixed with buttons and can be taken off",
-    "anatomy: Linear Elongation": "make the body look longer"
-  },
-  "y-project-ss18": {
-    "materials: Cotton & Plant Fibres": "Cords run through nylon and cotton",
-    "materials: Denim": "Sliding Denim Boots",
-    "materials: Technical & Stretch Fabrics": "huge nylon trousers",
-    "theories: Signs and Myths (Barthes)": "dress has a vocabulary and a grammar",
-    "anatomy: Topographic Layering": "has a second sweatshirt folded over it",
-    "anatomy: Suspended Drape": "can hang like a shawl"
-  },
   "esh-ss27": {
     "materials: Leather & Skins": "dark leather and loose tailoring",
     "materials: Feathers & Organic Matter": "a feathered pink mini",
@@ -366,6 +347,25 @@
     "theories: Narrative Curation": "recall her father, his friends",
     "anatomy: Surface Erosion and Degradation": "Other pieces have holes cut into argyle knits",
     "anatomy: Tailored Rigidity": "Long Black Leather Coat"
+  },
+  "fast-ss10": {
+    "materials: Knit & Jersey": "made by hand on domestic knitting machines",
+    "materials: Technical & Stretch Fabrics": "He works mostly with elastic yarns",
+    "materials: Feathers & Organic Matter": "A large ring of black feathers swings around the shins",
+    "theories: Institutional Critique": "the habits of the fashion system were defended through a skill",
+    "theories: Craft and Technology": "The main line could not grow quickly, because each piece was made by hand",
+    "anatomy: Anatomical Interaction": "A stretching knit takes its final shape from the person inside it",
+    "anatomy: Membrane and Transparency": "a dress is partly fabric and partly skin",
+    "moment: Controversy": "the casting became national news"
+  },
+  "fear-of-god-aw23": {
+    "materials: Wool & Tweed": "Dense black wool falls like a wall",
+    "materials: Leather & Skins": "thin leather cords tie them at the waist",
+    "materials: Knit & Jersey": "A dense knit rises to the chin",
+    "theories: Minimalism & Reduction": "wide shoulders and no visible decoration",
+    "theories: Identity and Subjectivity": "described from a Black point of view",
+    "anatomy: Monolithic Massing": "makes the body into a block of colour",
+    "moment: Debut": "The first live show came on Wednesday"
   },
   "fendi-aw16": {
     "materials: Fur & Shearling": "many of them cut from fur",
@@ -533,6 +533,15 @@
     "anatomy: Compressed Proportions": "tight, short dresses",
     "anatomy: Sartorial Restriction": "usually called a bandage dress",
     "moment: Debut": "his first collection at London Fashion Week"
+  },
+  "kenzo-aw22": {
+    "materials: Denim": "stiff blue denim made in Japan",
+    "materials: Prints, Checks & Patchwork": "A poppy print was drawn again",
+    "materials: Wool & Tweed": "Wool jackets crossed and tied",
+    "theories: Globalisation and Diaspora": "the traffic went both ways",
+    "theories: Postmodern Pastiche": "perfect copies of clothes that already exist",
+    "anatomy: Topographic Layering": "the crossed jacket sits over a shirt, a tie and pinstriped trousers",
+    "moment: New Creative Director": "became artistic director in September 2021"
   },
   "klein-aw17": {
     "materials: Denim": "indigo denim",
@@ -785,6 +794,15 @@
     "anatomy: Geometric Abstraction": "built on one shape",
     "moment: New Creative Director": "first collection for Mulberry"
   },
+  "off-white-ss18": {
+    "materials: Lace, Tulle & Sheers": "The pale tulle gown",
+    "materials: Leather & Skins": "a fitted leather coat",
+    "materials: Prints, Checks & Patchwork": "A copied blouse print",
+    "theories: Postmodern Pastiche": "almost every garment is a new version of an older one",
+    "theories: Consumer Culture & Capitalism": "a borrowed image is sold for money",
+    "anatomy: Tailored Rigidity": "a jacket with a tight, formal waist",
+    "anatomy: Historical Pastiche": "follows the formal suits of the 1980s"
+  },
   "ouyang-ss27": {
     "materials: Knit & Jersey": "Knitwear remains the base",
     "materials: Silk & Satin": "silk and linen blends",
@@ -883,6 +901,16 @@
     "anatomy: Historical Pastiche": "1980s glamour",
     "anatomy: Topographic Layering": "Ostrich-Feather Tiers"
   },
+  "ralph-lauren-aw18": {
+    "materials: Velvet": "Velvet was cut into patchwork",
+    "materials: Prints, Checks & Patchwork": "Different plaids are joined into one long patchwork coat",
+    "materials: Wool & Tweed": "a tweed suit with a waistcoat",
+    "theories: Signs and Myths (Barthes)": "look like the arms of a noble family",
+    "theories: Narrative Curation": "told his private version of America",
+    "anatomy: Topographic Layering": "A brown coat, a tweed suit with a waistcoat and a small tie",
+    "anatomy: Historical Pastiche": "he designs the past together with the clothes",
+    "moment: Anniversary": "The anniversary show was held"
+  },
   "reed-ss27": {
     "materials: Silk & Satin": "puffed gold satin jacket",
     "materials: Feathers & Organic Matter": "feathered quills",
@@ -949,6 +977,16 @@
     "anatomy: Suspended Drape": "Trailing Chiffon",
     "moment: Debut": "first on the official schedule"
   },
+  "sacai-ss19": {
+    "materials: Wool & Tweed": "A cape of rough blanket cloth",
+    "materials: Denim": "spliced with a jeans jacket",
+    "materials: Technical & Stretch Fabrics": "in blue and purple nylon",
+    "theories: Globalisation and Diaspora": "Mixing itself is ordinary, because all cultures borrow",
+    "theories: Post-Colonial Critique": "the story praises the mixer and forgets the source",
+    "anatomy: Deconstructed Assembly": "cut familiar garments apart and join the pieces",
+    "anatomy: Radical Asymmetry": "hangs longer on one side",
+    "anatomy: Kinetic Movement": "These clothes were made to move"
+  },
   "saint-laurent-aw13": {
     "materials: Prints, Checks & Patchwork": "tartan flannel shirts",
     "materials: Leather & Skins": "slashed leather leggings",
@@ -994,6 +1032,15 @@
     "anatomy: Monolithic Massing": "huge silhouettes",
     "anatomy: Topographic Layering": "built by layering"
   },
+  "telfar-aw19": {
+    "materials: Denim": "denim, fringe and chaps",
+    "materials: Knit & Jersey": "were printed on jersey",
+    "materials: Leather & Skins": "joined to panels of vegan leather",
+    "theories: Affect Theory": "Only in a thick crowd does the fear turn into its opposite",
+    "theories: Identity and Subjectivity": "They did not lose their differences",
+    "anatomy: Modular Componentry": "are fixed with buttons and can be taken off",
+    "anatomy: Linear Elongation": "make the body look longer"
+  },
   "theyskens-aw98": {
     "materials: Leather & Skins": "black leather corsets",
     "materials: Cotton & Plant Fibres": "old French linens and sheets",
@@ -1003,6 +1050,16 @@
     "anatomy: Sartorial Restriction": "black leather corsets",
     "anatomy: Suspended Drape": "long trailing gowns",
     "moment: Debut": "his first collection in Paris"
+  },
+  "tom-ford-aw25": {
+    "materials: Leather & Skins": "The collection opened with leather in black",
+    "materials: Silk & Satin": "A blue silk robe with tassels",
+    "materials: Wool & Tweed": "Cream wool folds over the throat",
+    "theories: Gender Deconstruction": "the suit has no owner any more",
+    "theories: Affect Theory": "desire needs distance",
+    "anatomy: Linear Elongation": "hides everything from the chin to the floor",
+    "anatomy: Tailored Rigidity": "Very square shoulders are cut in a shining yellow",
+    "moment: New Creative Director": "the house named Haider Ackermann"
   },
   "undercover-ss03": {
     "materials: Prints, Checks & Patchwork": "patches stitched over one another",
@@ -1105,6 +1162,14 @@
     "theories: Postmodern Pastiche": "the king of appropriation",
     "anatomy: Suspended Drape": "strapless one in blue tulle"
   },
+  "wales-bonner-aw23": {
+    "materials: Wool & Tweed": "Ochre and black threads mix in a large straight coat",
+    "materials: Knit & Jersey": "knitted dresses with a low waist",
+    "materials: Leather & Skins": "made of leather pressed with the pattern of crocodile skin",
+    "theories: Globalisation and Diaspora": "a people scattered over many countries",
+    "theories: Narrative Curation": "Her collections grow out of research into Black history",
+    "anatomy: Linear Elongation": "The trousers run over the shoe and lengthen the leg"
+  },
   "watanabe-aw15": {
     "materials: Wool & Tweed": "stiff black wool felt",
     "materials: Leather & Skins": "Laser-Cut Leather Jacket",
@@ -1151,6 +1216,14 @@
     "theories: Trickle-Down and Bubble-Up Dynamics": "guerrilla pop-ups",
     "anatomy: Deconstructed Assembly": "taken apart and sewn close",
     "anatomy: Linear Elongation": "Long Shiny Skirt"
+  },
+  "y-project-ss18": {
+    "materials: Cotton & Plant Fibres": "Cords run through nylon and cotton",
+    "materials: Denim": "Sliding Denim Boots",
+    "materials: Technical & Stretch Fabrics": "huge nylon trousers",
+    "theories: Signs and Myths (Barthes)": "dress has a vocabulary and a grammar",
+    "anatomy: Topographic Layering": "has a second sweatshirt folded over it",
+    "anatomy: Suspended Drape": "can hang like a shawl"
   },
   "yaku-ss27": {
     "materials: Leather & Skins": "brown leather trousers",

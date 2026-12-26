@@ -1,0 +1,580 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chloe-aw24",
+  "title": "Chloé AW 2024",
+  "subtitle": "Chemena Kamali's first show",
+  "year": 2024,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Chemena Kamali began at Chloé by remembering the 1970s, when Karl Lagerfeld designed there. Capes, ruffles, long boots and golden belts brought back the free, slightly undone woman that made the house famous.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Short Leather Cape",
+          "description": "A stiff black cape ends at the waist like that of a musketeer."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Golden Disc Necklace",
+          "description": "Heavy golden drops shine on the dark leather."
+        },
+        {
+          "x": 27,
+          "y": 73,
+          "label": "Trailing Chiffon Sleeve",
+          "description": "Pale cloth falls from the arm almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 33,
+          "label": "Scalloped Lace Cape Blouse",
+          "description": "White lace covers the shoulders and ends in small curves."
+        },
+        {
+          "x": 49,
+          "y": 47,
+          "label": "Long Lace Tie",
+          "description": "A ribbon of lace hangs from the neck past the waist."
+        },
+        {
+          "x": 54,
+          "y": 72,
+          "label": "Black Flared Trousers",
+          "description": "Clean dark trousers open widely over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Cape Built Into Coat",
+          "description": "An extra layer of black wool covers the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Name in Golden Wire",
+          "description": "The first letters of the house curl around the waist as a belt."
+        },
+        {
+          "x": 51,
+          "y": 91,
+          "label": "Studded Velvet Boots",
+          "description": "Small golden points are scattered over soft black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Shining Dark Cape",
+          "description": "Waxed cloth reflects the light like wet stone."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Pale Ruffle at the Sleeve",
+          "description": "Soft cream frills push out from under the hard surface."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Boots Above the Knee",
+          "description": "Wrinkled leather climbs high on the leg like a riding boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 55,
+          "label": "Fringe Down the Side",
+          "description": "Long leather strips swing from the seam of the breeches."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Silk Balloon Legs",
+          "description": "Loose silk swells below the knee and closes at the ankle."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Dark Leather Breeches",
+          "description": "The leather holds the hip like riding clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 32,
+          "label": "Brown Lacquered Cape",
+          "description": "A round cape in shiny brown moves like a bell."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Layered Golden Drops",
+          "description": "Many small discs hang close to the high neck."
+        },
+        {
+          "x": 65,
+          "y": 48,
+          "label": "Soft Blue Buckle Bag",
+          "description": "A slouching bag with a buckle hangs at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 32,
+          "label": "Curtain of Fringe",
+          "description": "Thin leather strips fall from the shoulder over the arm."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Wide Peach Belt",
+          "description": "A long belt ties the jacket and drops in front."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Fringed Heels",
+          "description": "The shoes repeat the fringe and shake with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Long Midnight Plush Coat",
+          "description": "Thick dark blue pile reaches almost to the floor."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Peach Ruffled Dress",
+          "description": "A soft pale dress falls in light layers under the coat."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Cream Slouch Boots",
+          "description": "Pale leather boots stand firmly between the light ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Grey Cloud Coat",
+          "description": "Long silvery pile makes the upper body twice as wide."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Olive Ribbed Leggings",
+          "description": "Tight ribbed knit keeps the legs narrow under the coat."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Olive Leather Boots",
+          "description": "Tall boots in the same green lengthen the line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 45,
+          "label": "Large Checked Coat",
+          "description": "Orange, cream and green checks cover a huge blanket coat."
+        },
+        {
+          "x": 56,
+          "y": 25,
+          "label": "Buttoned High Collar",
+          "description": "The collar closes around the neck against the wind."
+        },
+        {
+          "x": 69,
+          "y": 47,
+          "label": "Small Black Bag",
+          "description": "A bag with a buckle hangs on a long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 52,
+          "label": "Green Tartan Cape Coat",
+          "description": "A wide checked coat spreads like a tent."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Green Leather Edge",
+          "description": "Smooth leather lines the front opening from top to bottom."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Chestnut Boots",
+          "description": "Warm brown boots rise over the knee and end in a point."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Shawl Across the Chest",
+          "description": "Camel wool is thrown over the shoulder like a scarf."
+        },
+        {
+          "x": 52,
+          "y": 52,
+          "label": "Lace on the Leg",
+          "description": "Dark lace appears on the leg where the coat opens."
+        },
+        {
+          "x": 54,
+          "y": 75,
+          "label": "Burgundy Boots",
+          "description": "Wine coloured leather runs from the thigh to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Brown Shaggy Vest",
+          "description": "A thick vest with long pile sits over a leather coat."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Cream Lace Trousers",
+          "description": "Narrow lace trousers bring a very light touch below."
+        },
+        {
+          "x": 51,
+          "y": 93,
+          "label": "Strapped Pale Shoes",
+          "description": "Three straps with studs close a heavy pale shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Grey Knitted Cardigan",
+          "description": "A soft ribbed cardigan fastens with golden buttons."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Golden Knot Belt",
+          "description": "A shining metal shape closes the waist like jewellery."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Matching Knit Trousers",
+          "description": "The same grey wool continues to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Olive Raincoat Cape",
+          "description": "A waxed cape stands stiffly over the shoulders."
+        },
+        {
+          "x": 29,
+          "y": 55,
+          "label": "Silk at the Cuff",
+          "description": "Pale silk falls out of the hard sleeve."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Brown Tall Boots",
+          "description": "Leather boots give the raincoat the air of a rider."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Tweed Jacket With Pockets",
+          "description": "A brown wool jacket is cut like country clothing."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Long Silk Sleeve",
+          "description": "White silk hangs from the wrist like a flag."
+        },
+        {
+          "x": 43,
+          "y": 72,
+          "label": "Wide Faded Jeans",
+          "description": "Pale denim opens into very large legs over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-17.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Khaki Buttoned Cape",
+          "description": "A small cape turns army cotton into something light."
+        },
+        {
+          "x": 46,
+          "y": 51,
+          "label": "Yellow Ruffles",
+          "description": "Thin layers of yellow silk shake under the cape."
+        },
+        {
+          "x": 65,
+          "y": 52,
+          "label": "Brown Little Bag",
+          "description": "A tiny leather bag hangs from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-18.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 29,
+          "label": "Leather Cape Collar",
+          "description": "A broad leather layer covers the shoulders of a jacket."
+        },
+        {
+          "x": 49,
+          "y": 43,
+          "label": "Brown Belt With Buckle",
+          "description": "A strong belt closes the jacket at the waist."
+        },
+        {
+          "x": 50,
+          "y": 93,
+          "label": "Green Fringed Heels",
+          "description": "Loose strips hang from the front of a high shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-19.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Bottle Green Shine",
+          "description": "Dark green lacquered cloth forms a cape and a coat."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Pale Silk Dress",
+          "description": "A short light dress appears between the two hard fronts."
+        },
+        {
+          "x": 34,
+          "y": 76,
+          "label": "Wide Coat Hem",
+          "description": "The coat opens near the floor and swings behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chloe-aw24/chloe-aw24-20.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Pink Leather Cape",
+          "description": "A soft violet pink covers the shoulders in one round shape."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Burgundy Silk Frills",
+          "description": "Dark red ruffles form a short light skirt."
+        },
+        {
+          "x": 67,
+          "y": 51,
+          "label": "Grey Buckle Bag",
+          "description": "A small bag with a golden clasp hangs beside the ruffles."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chloé",
+    "designer": "Chemena Kamali",
+    "era": "2020s",
+    "politics": "Class & Taste",
+    "theories": "Radical Romanticism | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Leather & Skins | Wool & Tweed",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Kinetic Movement",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Gaby Aghion founded Chloé in Paris in 1952. It was one of the first houses to sell luxury clothes ready to wear. The house later became a school for famous designers, among them Karl Lagerfeld, Stella McCartney and Phoebe Philo.\n\nChemena Kamali, a German designer, was named creative director in October 2023. She replaced Gabriela Hearst. It was her third time at the house, after earlier jobs in its studio, and she had also led a design team at Saint Laurent.\n\nHer first runway show took place on 29 February 2024 in a raw, bright space with a cream carpet. Sienna Miller, Jerry Hall and Pat Cleveland were among the guests. Members of the founder's family came too.\n\nKamali studied what Lagerfeld did here between 1977 and 1979. One of his collections had been inspired by musketeers, and it returns in the short capes (looks 1, 6 and 17). A white blouse of scalloped lace, worn with black flared trousers, comes from an advertisement of 1977 (look 2). Pale chiffon floats out from under leather, waxed cloth and heavy wool. Boots reach the thigh (looks 4 and 9). Leather trousers stop at the knee, with fringe down the side (look 5).\n\nOther periods of the house are remembered as well. Thick wooden soles and soft bags recall the years of Philo, and fruit jewellery those of McCartney. The name Chloé, bent out of golden wire, serves as a belt (look 3).",
+    "strategy": "Chloé had a clear problem. Everyone could remember what the label once felt like, and few could say what it stood for now. Hearst had given it serious environmental goals and a certificate for responsible business. Those were real achievements, but they did not create a bag or a dress that women wanted to copy.\n\nKamali went back to the feeling. She made the first look of the house so easy to recognise that a customer could repeat it with a blouse, a pair of boots and an old pair of jeans. The campaign prepared this well. The label emptied its social media page and filled it with portraits of women from several generations. In the front row, famous guests wore the same wooden platform shoes, and that picture travelled further than most of the runway.\n\nThe products are arranged by price. The gold name belt and the bags are small enough to be a first purchase. The coats and dresses carry the dream.\n\nDid it work? The owner, Richemont, reported that ready-to-wear at Chloé grew by a two figure percentage in the year to March 2025. The group does not publish separate results, and a trade report in 2026 repeated an unconfirmed claim that the house was still losing tens of millions of euros a year. The same report spoke of rumours that Kamali might leave.\n\nOur verdict is that the show repaired the image in one afternoon. The bill was still open, because being loved again and being profitable are different things.",
+    "critique": "This is a lovely debut that takes very few risks.\n\nIt was received with relief, almost with joy, and we understand why. The clothes move. In look 1 a hard black cape stops at the waist and yards of pale chiffon escape below, so that the body seems to be walking through smoke. Look 5 is the most original idea of the day. Tough leather breeches end in soft balloons of silk, and two characters live in one pair of trousers. The grey knitted suit in look 14 is modest and may be the thing that women really wear.\n\nBut the show also knows exactly what we want to remember. The blouse, the flares, the platform and the tinted glasses arrive one after another like a favourite record. Capes appear in at least eight of these looks. After the fourth one the musketeer becomes a uniform, which is the opposite of the freedom that the clothes describe.\n\nThere is also a social question. The look of the woman who does not care, with loose hair and bare legs in February, depends on leisure, warmth and money. The clothes never admit the price of such ease.\n\nKamali's real achievement is tone. She proved that softness can hold attention without apology, after years in which serious fashion was expected to look severe. That is why the show was copied so quickly in ordinary shops. It is a revival, and a very good one, but it is not yet an invention.",
+    "theory": "Two books help here. Elizabeth Wilson is a British writer on culture. In Bohemians: The Glamorous Outcasts (2000) she studies the artists and dreamers who lived outside respectable society, first of all in Paris. The French sociologists Luc Boltanski and Ève Chiapello wrote The New Spirit of Capitalism (1999), a study of how business learns from its enemies.\n\nA bohemian is a person who refuses regular work, neat clothes and family rules in order to feel free. One idea in the debate around Wilson's book is that bohemia is always yesterday. Every generation believes that the real one has just ended. Boltanski and Chiapello explain what happens next. Artists complained that modern life was false and unfree. Companies listened, and began to sell authenticity and freedom. Think of a café with old chairs that do not match. Once this meant that the owner was poor. Now a chain orders the chairs that way.\n\nFashion is the clearest case, because it can sell the look of freedom by the metre. The blouse and flares in look 2 come from an advertisement of 1977, so even the original was already a product. Look 1 suggests a woman who has thrown something on, because the chiffon seems to be escaping, although every layer was planned. In look 16 faded jeans join a tweed jacket and long silk sleeves. That works as bohemia because rough and precious things are mixed as if by accident.\n\nThe theory should not become a sneer. One scholar says that Wilson never quite defines her subject, so nobody can prove who is a true bohemian. A woman may also feel freer in such a dress even though a large company made it. Pleasure can be sold and still be real."
+  },
+  "vibes": [
+    "first show at a house",
+    "decade revival",
+    "romance",
+    "jewellery and metal details",
+    "statement shoes"
+  ],
+  "photo_credit": "Carlo Scarpato / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/chloe/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "The history of Maison Chloé since 1952",
+      "publication": "Chloé",
+      "type": "press-release",
+      "url": "https://www.chloe.com/en-dk/maison/history.html"
+    },
+    {
+      "title": "Chloé Fall 2024 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2024-02-29",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/chloe"
+    },
+    {
+      "title": "Chloé Fall 2024 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2024-02-29",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/chloe/slideshow/collection"
+    },
+    {
+      "title": "Chloé Fall 2024 Ready-to-Wear: Intuitive Dressing With a '70s Slant",
+      "author": "Miles Socha",
+      "publication": "WWD",
+      "date": "2024-02-29",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/chlo-fall-2024-ready-wear-184944741.html"
+    },
+    {
+      "title": "Chloé Fall 2024 Fashion Show Review",
+      "author": "Angela Baidoo",
+      "publication": "The Impression",
+      "type": "review",
+      "url": "https://theimpression.com/chloe-fall-2024-fashion-show-review"
+    },
+    {
+      "title": "Chloé names a new creative director",
+      "author": "Lara Ewen",
+      "publication": "Fashion Dive",
+      "date": "2023-10-09",
+      "type": "article",
+      "url": "https://www.fashiondive.com/news/chloe-names-Chemena-Kamali-creative-director/696013/"
+    },
+    {
+      "title": "Chloé: What's behind creative director Chemena Kamali's rumoured departure?",
+      "author": "Florence Julienne",
+      "publication": "FashionUnited",
+      "date": "2026-08-17",
+      "type": "article",
+      "url": "https://fashionunited.com/news/people/chloe-whats-behind-creative-director-chemena-kamalis-rumoured-departure/2026081774120"
+    },
+    {
+      "title": "On bohos, Bonzos and urban pastorals",
+      "author": "Bill Schwarz",
+      "publication": "Times Higher Education",
+      "date": "2001-08-31",
+      "type": "review",
+      "url": "https://www.timeshighereducation.com/node/86535"
+    },
+    {
+      "title": "Bohemians: The Glamorous Outcasts",
+      "author": "Roy Johnson",
+      "publication": "Mantex",
+      "type": "review",
+      "url": "https://mantex.co.uk/?p=3755"
+    },
+    {
+      "title": "A New 'Spirit of Capitalism'",
+      "author": "Sebastian Budgen",
+      "publication": "New Left Review",
+      "date": "2000-01",
+      "type": "review",
+      "url": "https://newleftreview.org/issues/ii1/articles/sebastian-budgen-a-new-spirit-of-capitalism"
+    }
+  ]
+}

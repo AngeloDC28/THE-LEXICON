@@ -1,0 +1,565 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wales-bonner-aw23",
+  "title": "Wales Bonner AW 2023",
+  "subtitle": "Twilight Reverie",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Grace Wales Bonner opened the Paris menswear week in a grand house on the Place Vendôme. Evening jackets, cowrie shells and Jamaican football shirts remembered the Black writers and performers who once made Paris their own.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 25,
+          "label": "White Fold at the Neck",
+          "description": "A pale cloth crosses the throat and breaks the long black shape."
+        },
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Brooch on the Chest",
+          "description": "Small beads and pearls hang from the lapel like a medal."
+        },
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Long Black Coat",
+          "description": "The coat falls straight to the knee without any extra detail."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 35,
+          "label": "Yellow Knit Stripes",
+          "description": "Bright lines cross a tight ribbed sweater like a sports shirt."
+        },
+        {
+          "x": 56,
+          "y": 49,
+          "label": "Wrapped Black Waist",
+          "description": "A flat band folds over the hip like the sash of evening dress."
+        },
+        {
+          "x": 54,
+          "y": 72,
+          "label": "Very Long Trousers",
+          "description": "The trousers run over the shoe and lengthen the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Speckled Tweed Coat",
+          "description": "Ochre and black threads mix in a large straight coat."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Cream Knitted Cap",
+          "description": "A small crocheted cap with strings covers the ears."
+        },
+        {
+          "x": 57,
+          "y": 90,
+          "label": "Animal Spot Slippers",
+          "description": "Soft spotted shoes bring the comfort of home into the city."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Letter Patch",
+          "description": "A small patch in cream turns a jacket into the sign of a college."
+        },
+        {
+          "x": 44,
+          "y": 39,
+          "label": "Burgundy Leather Pocket",
+          "description": "Curved leather pockets are set into navy wool."
+        },
+        {
+          "x": 44,
+          "y": 12,
+          "label": "Cap With Pearls",
+          "description": "White dots decorate a dark cap that ties below the chin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Pale Blue Trench",
+          "description": "Leather pressed like crocodile skin takes the colour of the sky."
+        },
+        {
+          "x": 42,
+          "y": 37,
+          "label": "Wide Buckled Belt",
+          "description": "The belt ties the stiff coat close to the waist."
+        },
+        {
+          "x": 36,
+          "y": 91,
+          "label": "Spotted Shoes",
+          "description": "Animal spots appear below dark trousers like a small secret."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 32,
+          "label": "Woven Check Shirt",
+          "description": "Red and white lines cross on a long dark shirt."
+        },
+        {
+          "x": 59,
+          "y": 59,
+          "label": "Skirt of Joined Rings",
+          "description": "Round pieces are linked into an open skirt that moves with the leg."
+        },
+        {
+          "x": 60,
+          "y": 93,
+          "label": "Pale Fluffy Slippers",
+          "description": "Soft slippers without a back look as if made for a bedroom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Rows of Cowrie Shells",
+          "description": "Shells are stitched along the sleeve and pocket like military braid."
+        },
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Wide Cream Lapels",
+          "description": "The broad collar of a sailor coat frames the open neck."
+        },
+        {
+          "x": 39,
+          "y": 84,
+          "label": "Classic Shell Toe Trainers",
+          "description": "Dark sports shoes with white toes end a very formal look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Black Football Shirt",
+          "description": "The shirt of the Jamaican team appears in a quiet dark version."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Tied White Cord",
+          "description": "A simple cord closes the trousers like sports clothing."
+        },
+        {
+          "x": 44,
+          "y": 87,
+          "label": "Soft Brown Shoes",
+          "description": "Round suede shoes are worn over thick pale socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Knitted House Letters",
+          "description": "The initials of the designer stand in the middle of a sports sweater."
+        },
+        {
+          "x": 44,
+          "y": 16,
+          "label": "Sky Blue Rolled Neck",
+          "description": "A thin blue collar rises between the points of a white shirt."
+        },
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Number Six",
+          "description": "A single number copies the back of a team shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 38,
+          "label": "Open Yellow Knit",
+          "description": "Small holes form a pattern in a soft buttery sweater."
+        },
+        {
+          "x": 42,
+          "y": 64,
+          "label": "Layers of Straw Fringe",
+          "description": "Rows of dry looking strands turn a skirt into moving grass."
+        },
+        {
+          "x": 43,
+          "y": 25,
+          "label": "Blue Polo Collar",
+          "description": "A pale collar gives a handmade knit the feel of sport."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Pink Quilted Coat",
+          "description": "Raised stitching runs over a long coat like the pattern of a bed cover."
+        },
+        {
+          "x": 49,
+          "y": 13,
+          "label": "Matching Quilted Hood",
+          "description": "The hood repeats the pink cloth and shows a red lining."
+        },
+        {
+          "x": 39,
+          "y": 87,
+          "label": "Spotted Slip-On Shoes",
+          "description": "Low animal print shoes ground the sweet colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 34,
+          "label": "Blue Striped Silk Shirt",
+          "description": "Shining stripes run down a loose shirt with a white collar."
+        },
+        {
+          "x": 30,
+          "y": 52,
+          "label": "Oversized White Cuff",
+          "description": "The cuff covers half the hand and exaggerates each gesture."
+        },
+        {
+          "x": 49,
+          "y": 67,
+          "label": "Pleated Striped Skirt",
+          "description": "The same stripes open into folds below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Green Zigzag Knit",
+          "description": "Dark waves climb the body on a long sleeveless dress."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Flared Knitted Hem",
+          "description": "The dress stays narrow and then opens like a bell."
+        },
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Dark Neck Band",
+          "description": "Navy edges finish the neck and arms like a sports vest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Yellow Jamaica Shirt",
+          "description": "The bright national shirt is tucked in like a dress shirt."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Team Badge",
+          "description": "The green badge sits where evening dress would have a flower."
+        },
+        {
+          "x": 37,
+          "y": 89,
+          "label": "Snakeskin Pattern Shoes",
+          "description": "Pointed shoes with a reptile pattern replace football boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Golden Medallion Front",
+          "description": "Shining cloth with round golden shapes covers the front of a loose top."
+        },
+        {
+          "x": 63,
+          "y": 28,
+          "label": "Soft Pink Sleeve",
+          "description": "Plain pink sleeves make the rich panel feel like a T-shirt."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Gathered Cream Shorts",
+          "description": "Pale folds and long ties hang below the golden cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Ivory Dinner Jacket",
+          "description": "A cream evening jacket closes low with a rounded collar."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Hanging Bead Brooch",
+          "description": "A small ornament drops from the lapel in place of a flower."
+        },
+        {
+          "x": 43,
+          "y": 83,
+          "label": "Silver Shoes",
+          "description": "Metallic shoes answer the pale jacket from below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-17.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 20,
+          "label": "Draped Silk Collar",
+          "description": "Pale silk falls around the neck in soft loose folds."
+        },
+        {
+          "x": 41,
+          "y": 40,
+          "label": "Painted Face Print",
+          "description": "A large painted portrait covers the whole front of the top."
+        },
+        {
+          "x": 40,
+          "y": 72,
+          "label": "Plain Black Trousers",
+          "description": "Simple dark trousers let the picture stay in the centre."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-18.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Cream Peacoat",
+          "description": "A clean short coat widens slightly from shoulder to hem."
+        },
+        {
+          "x": 54,
+          "y": 68,
+          "label": "Black Skirt Below",
+          "description": "A dark skirt with a gentle flare appears under the coat."
+        },
+        {
+          "x": 57,
+          "y": 84,
+          "label": "Spotted Heels",
+          "description": "Animal print shoes add the only pattern to a plain look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-19.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Black Dinner Jacket",
+          "description": "Shining lapels frame a classic jacket cut close to the body."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Red Bead Ornament",
+          "description": "A coloured drop hangs on the lapel like a private medal."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Straight Evening Trousers",
+          "description": "The trousers fall in one clean line to a pointed shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-aw23/wales-bonner-aw23-20.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 24,
+          "label": "Scattered White Beads",
+          "description": "Small pale ornaments are spread over a black jacket like stars."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Long Black Trousers",
+          "description": "The trousers fall wide and straight from under the jacket."
+        },
+        {
+          "x": 51,
+          "y": 87,
+          "label": "Fluffy White Slippers",
+          "description": "Soft house shoes end a very formal suit."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Wales Bonner",
+    "designer": "Grace Wales Bonner",
+    "era": "2020s",
+    "politics": "Race & Representation | Colonialism & Diaspora",
+    "theories": "Globalisation and Diaspora | Narrative Curation",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Knit & Jersey | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Grace Wales Bonner is a British designer who started her label in London in 2014. Her collections grow out of research into Black history, literature and music.\n\nTwilight Reverie was her first physical show in Paris. It opened the men's collections on Tuesday 17 January 2023, in the Hôtel d'Évreux, an old mansion on the Place Vendôme. The trumpeter Hermon Mehari played.\n\nThe research looked at people who came to Paris and changed themselves there. The writer James Baldwin and the performer Josephine Baker were two of them. The Maharaja and Maharani of Indore, who were portrayed in evening dress in 1929, were another source. A varsity jacket refers to the Sorbonne in 1956, when the first congress of Black writers and artists met there (look 4).\n\nThe tailoring was made with Anderson & Sheppard of Savile Row in London. Dinner jackets carry brooches of pearls and handmade beads from Ghana (looks 16 and 19). Cowrie shells are stitched in rows on a cream peacoat (look 7). A long pale blue trench coat is made of leather pressed with the pattern of crocodile skin (look 5). An artwork by Lubaina Himid was printed on silk.\n\nSport stood beside all this. Adidas makes the kit of the Jamaican football team, and the designer used the shirts in black and in yellow (looks 8 and 14). Soft slippers and knitted dresses with a low waist completed the picture.",
+    "strategy": "Paris was a business decision as well as a poetic one. London had made Wales Bonner respected, but the buyers and the large groups watch Paris. Opening the whole week in a mansion on the square of the great jewellers told them that a small independent label expected to be judged at the highest level.\n\nThe collection was built with two prices of entry. At the top were jackets made with a Savile Row tailor, which give the label authority and are bought by few. Below them stood the partnership with adidas, which had begun in 2020. The Samba shoes that she redesigned became some of the most wanted trainers of those years. One promotional report says that demand for them on a resale site rose about ten times late in 2022. The football shirts of Jamaica continued that success with a product that people could wear without knowing anything about fashion.\n\nEach side helps the other. The tailoring stops the trainers from looking like ordinary merchandise, and the trainers pay for attention that tailoring alone would never receive.\n\nThe label publishes no sales, so the financial result is unknown. The professional result is clear. Newspapers were already naming her for a large house in January 2023, and Hermès later chose her to lead its menswear.\n\nOur verdict is that the move worked. The risk is dependence, because a shoe made by a giant company became better known than any jacket of her own.",
+    "critique": "This is a beautiful collection that sometimes admires its own good taste too much.\n\nThe common praise is that Wales Bonner brings together tailoring and sport. We think that is too simple, since many designers have put trainers under a suit. What she really does is lower the volume of both. The black football shirt in look 8 is worn with narrow trousers and a tied cord, and it becomes as calm as evening dress. The ivory dinner jacket in look 16 sits over a plain white vest, and it relaxes. The two meet in the middle, in one soft and serious mood.\n\nThe details are exact. Cowrie shells in look 7 follow the pocket and the sleeve like braid on a uniform, so an African material does the work of military decoration. In look 12 the white cuffs are far too long, and a striped shirt suddenly has a dancer's hands.\n\nThe weaker moments are the ones that explain. The letters and numbers on the sweater in look 9 are ordinary next to such refined ideas. The setting also does some of the work. Gold panels and painted doors make every garment look important, and we are not sure that the gold and pink tunic in look 15 would survive in a plain room.\n\nStill, the achievement is real. Black elegance in Paris is often shown as an exception or a surprise. Here it is treated as a tradition with its own ancestors, and the clothes behave as if they had always belonged in that house.",
+    "theory": "Brent Hayes Edwards is an American literary scholar. His book The Practice of Diaspora (2003) studies Black writers who met in Paris between the two world wars. A diaspora is a people scattered over many countries who still feel connected.\n\nEdwards says that this connection does not simply exist. It has to be made, again and again, through magazines, meetings and above all translation. Writers from Harlem, Martinique and Senegal did not share a language or a passport, so something was always lost between them. He uses the French word décalage for this gap. It means that two things are slightly out of step, like a clock that runs five minutes behind. His point is that the gap is useful, because people who are not identical have to keep working at being together. A family that lives on three continents knows this. The late telephone calls and the misunderstood jokes are the family.\n\nClothing can do this work of translation, because it carries signs across borders without words. In look 7 the cowrie shell is translated into the decoration of a European naval coat, and it stays visible as something foreign because the shells are not cut to look like buttons. Look 14 puts a Jamaican football shirt over formal trousers, because the shirt is also a kind of national dress. The jackets with Ghanaian beads speak to Savile Row and to Accra in one sentence, and neither side is erased.\n\nThere are limits. One historian found that Edwards's focus on Paris feels a little forced and that some of the alliances needed more explanation. The show invites the same question. Paris was a refuge for some Black artists and also the capital of an empire, and a golden room can make people forget the second part."
+  },
+  "vibes": [
+    "historic and grand venues",
+    "jewellery and metal details",
+    "sportswear",
+    "sharp tailoring",
+    "art and artists"
+  ],
+  "photo_credit": "Courtesy of Wales Bonner",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wales-bonner/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Wales Bonner Fall 2023 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2023-01-18",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wales-bonner"
+    },
+    {
+      "title": "Wales Bonner Fall 2023 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2023-01-18",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wales-bonner/slideshow/collection"
+    },
+    {
+      "title": "British label Wales Bonner launches menswear week in Paris",
+      "publication": "FashionUnited",
+      "date": "2023-01-18",
+      "type": "article",
+      "url": "https://fashionunited.com/news/fashion/british-label-wales-bonner-launches-menswear-week-in-paris/2023011851756"
+    },
+    {
+      "title": "Wales Bonner FW23 Twilight Reverie Brought Opulence to Paris Fashion Week",
+      "author": "Eric Brain",
+      "publication": "Hypebeast",
+      "date": "2023-01-18",
+      "type": "review",
+      "url": "https://hypebeast.com/2023/1/wales-bonner-fall-winter-2023-twilight-reverie-runway-adidas-jamaica-football-paris-fashion-week"
+    },
+    {
+      "title": "Through the Eyes of Wales Bonner",
+      "author": "Laurence Benaïm",
+      "publication": "Fédération de la Haute Couture et de la Mode",
+      "date": "2023-02-15",
+      "type": "interview",
+      "url": "https://www.fhcm.paris/en/node/1836"
+    },
+    {
+      "title": "Grace Wales Bonner's pre-Hermès collaborations: Marketing goldmines",
+      "publication": "FashionUnited",
+      "date": "2025-12-05",
+      "type": "article",
+      "url": "https://fashionunited.com/news/fashion/grace-wales-bonners-pre-hermes-collaborations-marketing-goldmines/2025120569510"
+    },
+    {
+      "title": "Translating Black Paris",
+      "author": "Rebecca Dyer",
+      "publication": "H-Net Reviews",
+      "date": "2005-03",
+      "type": "review",
+      "url": "https://lists.ysu.edu/pipermail/urbanth-l/2005-March/000338.html"
+    },
+    {
+      "title": "The Practice of Diaspora: Literature, Translation, and the Rise of Black Internationalism",
+      "author": "Brent Hayes Edwards",
+      "publication": "Harvard University Press",
+      "date": "2003-07-10",
+      "type": "book",
+      "url": "https://aalbc.com/books/9780674011038"
+    }
+  ]
+}

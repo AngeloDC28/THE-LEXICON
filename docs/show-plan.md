@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 132 on the site · 0 in progress · 128
-candidates · 260 in all. 80 candidates have a Vogue Runway gallery (8 of
+**Status (26 December 2026):** 140 on the site · 0 in progress · 120
+candidates · 260 in all. 72 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 18 of the 80, or swaps for any that drop out.
+150 takes 10 of the 72, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -46,8 +46,8 @@ Strategy and Critique rewrites. Every other rule on this page stands.
 
 1. London brands showing in February 2027 (the London Fashion Week table).
 2. Brands on the site's brand list (js/modules/core-state.js) that have no
-   show yet and have a candidate here: Bode, Kenzo, Diesel, Wales Bonner, Fear of God,
-   Chloé, Tom Ford, Ralph Lauren. Then the reserve ones where a properly
+   show yet and have a candidate here (done: the last eight went in with
+   round 22). Then the reserve ones where a properly
    credited photo source can be found: Paco Rabanne, Kenzo Takada, Donna
    Karan, Tom Ford SS11, The Row, Noir Kei Ninomiya.
 3. Listed brands with no candidate yet. Research each one's best show and
@@ -63,7 +63,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (132)
+## On the site (140)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -144,6 +144,7 @@ small-photo shows.
 | 2017 | AW | Erdem | | erdem-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
+| 2018 | AW | Ralph Lauren | The 50th anniversary in Central Park, shown in September 2018 | ralph-lauren-aw18 |
 | 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
@@ -157,16 +158,23 @@ small-photo shows.
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
 | 2020 | SS | Stefan Cooke | Drama Major, menswear, the first show on their own | cooke-ss20 |
+| 2020 | SS | Bode | The first runway show, menswear, after a family of circus wagon builders | bode-ss20 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
+| 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
+| 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
+| 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
+| 2023 | AW | Fear of God | The eighth collection, the first runway show, at the Hollywood Bowl | fear-of-god-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
+| 2024 | AW | Chloé | Chemena Kamali's first collection | chloe-aw24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
+| 2025 | AW | Tom Ford | Haider Ackermann's first collection | tom-ford-aw25 |
 | 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
 | 2025 | AW | 5000 | Bootsy, the first runway show, in New York | 5000-aw25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
@@ -207,7 +215,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (80)
+## Candidates with a Vogue Runway gallery (72)
 
 ### 1990s (0)
 
@@ -241,37 +249,31 @@ All the 1990s candidates are on the site.
 | 59 | Charles Jeffrey Loverboy | Menswear AW19 | 31 · Filippo Fior / Gorunway.com | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2019/charles_jeffrey_london_a_w_19/live-review-charles-jeffrey-w-19) |
 | 60 | Guo Pei | "Alternate Universe", couture AW19 | 29 · Filippo Fior / Gorunway.com | [SHOWstudio](https://showstudio.com/news/guo-pei-presents-alternate-universe-couture-v-and-a-aw19) |
 
-### 2020s (32)
+### 2020s (26)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 61 | Rahul Mishra | Paris couture debut, SS20 | 32 · Filippo Fior / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2020-couture/rahul-mishra) |
 | 62 | Jean Paul Gaultier (2nd) | His last show, couture SS20 | 174 · Alessandro Lucioni / Gorunway.com | [AnOther](https://anothermag.com/fashion-beauty/12197/jean-paul-gaultier-puts-on-an-uproarious-final-show-at-couture-week) |
 | 63 | Christopher John Rogers | Runway debut, SS20 | 36 · Alessandro Lucioni / Gorunway.com | [Refinery29](https://refinery29.com/en-us/2019/09/8367071/christopher-john-rogers-spring-2020-collection) |
-| 64 | Bode | First runway show, menswear SS20 | 34 · Alessandro Viero / Gorunway.com | [WWD via Yahoo](https://www.yahoo.com/lifestyle/bode-men-spring-2020-171850277.html) |
 | 65 | Thebe Magugu | Paris debut, AW20 | 11 · Courtesy of Thebe Magugu (under 13: needs a `photo_limits` reason) | [TimesLIVE](https://www.timeslive.co.za/sunday-times/lifestyle/fashion-and-beauty/2020-02-26-sas-thebe-magugu-makes-a-stunning-debut-at-paris-fashion-week/) |
 | 66 | Kenneth Ize | Paris debut, AW20 | 28 · Shoji Fujii / Courtesy of Kenneth Ize | [Industrie Africa](https://industrieafrica.com/blogs/imprint/report-paris-fashion-week-review-thebe-magugu-kenneth-ize) |
 | 67 | Pyer Moss (2nd) | "Wat U Iz", couture AW21 | 26 · David Prutting / BFA | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2021-couture/pyer-moss) |
-| 68 | Kenzo by Nigo (2nd) | First collection, menswear AW22, Galerie Vivienne | 61 · Filippo Fior / Gorunway.com | [Wallpaper](https://www.wallpaper.com/fashion/kenzo-nigo-galerie-vivienne-aw-2022) |
 | 69 | Balenciaga (2nd) | The snowstorm, AW22 | 69 · Courtesy of Balenciaga | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/balenciaga) |
 | 70 | Bottega Veneta by Matthieu Blazy (2nd) | First runway show, the leather "denim", AW22 | 70 · Alessandro Lucioni / Imaxtree | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta) |
 | 71 | Schiaparelli (2nd) | The faux animal heads, couture SS23 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2023-couture/schiaparelli) |
 | 72 | Lukhanyo Mdingi | Paris debut, menswear SS23 | 32 · Courtesy of Lukhanyo Mdingi | [OkayAfrica](https://www.okayafrica.com/lukhanyo-mdingi-on-making-his-paris-fashion-week-debut/272957) |
 | 73 | Raf Simons (2nd) | His label's last show, SS23, Printworks London | 64 · Giovanni Giannoni / Courtesy of Raf Simons | [FashionNetwork](https://bd.fashionnetwork.com/news/Raf-Simons-shutters-his-own-label-after-27-years-of-independence,1460975.html) |
 | 74 | Anrealage | AW23, the clothes that change colour under UV light | 22 · Daniele Oberrauch / Gorunway.com | [Dezeen](https://www.dezeen.com/2023/03/10/anrealage-colour-changing-clothes-paris-fashion-week/) |
-| 75 | Diesel by Glenn Martens | AW23 | 72 | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/diesel) |
 | 76 | Luar | "Calle Pero Elegante", AW23 | 58 · Isidore Montag / Gorunway.com | [CFDA](https://cfda.com/news/luar-fall-winter-2023/) |
 | 77 | Dilara Findikoglu | "Not a Man's Territory", AW23 | 35 · Filippo Fior / Gorunway.com | [The Impression](https://theimpression.com/dilara-findikoglu-fall-2023-fashion-show-review/) |
-| 78 | Wales Bonner | First Paris show, menswear AW23 | 33 · Courtesy of Wales Bonner | [FashionUnited](https://fashionunited.com/news/fashion/british-label-wales-bonner-launches-menswear-week-in-paris/2023011851756) |
 | 79 | Maison Margiela Artisanal by John Galliano (2nd) | Couture SS24 | 44 · Filippo Fior / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2024-couture/maison-martin-margiela) |
 | 80 | Robert Wun | "For Love", couture SS24 | 25 · Courtesy of Robert Wun | [Whitewall](https://whitewall.art/?p=111235) |
 | 81 | Gaurav Gupta | Couture SS24 | 32 · Oryx Production / Courtesy of brand | [WWD via Yahoo](https://ca.style.yahoo.com/gaurav-gupta-couture-spring-2024-172321188.html) |
-| 82 | Chloé by Chemena Kamali | First collection, AW24 | 54 · Carlo Scarpato | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/chloe) |
 | 83 | Collina Strada | AW24, the fitness show | 38 · Daniele Oberrauch / Gorunway.com | [CFDA](https://cfda.com/news/collina-strada-fall-winter-2024/) |
 | 84 | Susan Fang | AW24 | 32 · Umberto Fratini / Gorunway.com | [Country & Town House](https://www.countryandtownhouse.com/style/fashion/susan-fang-aw24-interview) |
 | 85 | Valentino by Alessandro Michele (2nd) | First collection, SS25 | 86 · Courtesy of Valentino | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/valentino) |
 | 86 | Shushu/Tong | Tenth-anniversary show, SS25, Shanghai | 60 · Courtesy of Shushu/Tong | [NSS Magazine](https://www.nssmag.com/en/article/40609) |
-| 87 | Tom Ford by Haider Ackermann | First collection, AW25 | 57 · Filippo Fior | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/tom-ford) |
 | 88 | Duran Lantink | "Duranimal", AW25 | 54 · Umberto Fratini / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/3/duran-lantink-fw25-duranimals-paris-fashion-week-runway-collection) |
 | 89 | Chanel by Matthieu Blazy (2nd) | First collection, SS26 | 78 · Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/chanel) |
 | 90 | Christian Dior by Jonathan Anderson (2nd) | First womenswear collection, SS26 | 75 · Daniele Oberrauch / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior) |
@@ -313,15 +315,13 @@ All the 1990s candidates are on the site.
 | 115 | Barragán | SS23 (Mexico) | 27 · Daniele Oberrauch / Gorunway.com | [Remezcla](https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/) |
 | 116 | Lagos Space Programme | "Rock & Roll Consciousness", menswear AW25 (Nigeria) | 16 · Courtesy of Lagos Space Programme | [WWD via Yahoo](https://uk.style.yahoo.com/lagos-space-programme-hits-reset-152556230.html) |
 
-### Brands not yet on the site (2)
+### Brands not yet on the site (0)
 
 Added for brands already on the brand list that have no show on the site.
 Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
-| 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
 ### London Fashion Week (8)
 
@@ -359,6 +359,11 @@ Sacai SS19 menswear and Telfar AW19 to the site.
 Mark Fast SS10 (26 December 2026) moved to the site at the smaller photo
 size, with a `photo_limits` exception in its research file. That finishes the
 London brands showing in February 2027.
+
+Round 22 (26 December 2026), the first round of eight, moved Bode SS20,
+Kenzo AW22, Diesel AW23, Wales Bonner AW23, Fear of God AW23, Chloé AW24,
+Tom Ford AW25 and Ralph Lauren AW18 to the site. The owner asked for rounds
+of eight from here on.
 
 **Showed in September 2026, not on the February 2027 line-up**
 
@@ -532,7 +537,7 @@ tags match none of these lands in "Who is looking" by default.
 | Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
 | Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales (on the site) |
 | Street to runway | 8 | Number (N)ine #24, Martine Rose (on the site), Telfar (on the site), Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
-| Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner #78, Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
+| Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner (on the site), Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
 | Who is looking | 14 | Dilara Findikoglu #77, Gucci SS20 #104, Katharine Hamnett R18, Savage X Fenty R35, Victoria's Secret R36 |
 
@@ -616,7 +621,7 @@ a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 - Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy and Vetements (on the site)
 - Latin American Surrealism / Craft: Pedro Lourenço #29, Barragán #115
 - Global South / Indigenous: Lagos Space Programme #116, Hanifa R37, Indigenous New York Fashion Week R39
-- Diasporic Narrative / Hybrid Identity: Xuly Bët, Pyer Moss, Chalayan, Elie Saab and Erdem (on the site), Wales Bonner #78
+- Diasporic Narrative / Hybrid Identity: Xuly Bët, Pyer Moss, Chalayan, Elie Saab and Erdem (on the site), Wales Bonner (on the site)
 - Digital / Meta-Geographic Space: Balenciaga's video game #111, Hanifa R37
 
 ### Gender

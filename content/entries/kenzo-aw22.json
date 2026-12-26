@@ -1,0 +1,578 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "kenzo-aw22",
+  "title": "Kenzo AW 2022",
+  "subtitle": "Nigo's first collection",
+  "year": 2022,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Nigo's first Kenzo collection returned to the Paris arcade where Kenzo Takada opened his shop in 1970. Poppies, college jackets, workwear and kimono shapes joined a Japanese view of the West with a Western view of Japan.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Checked Wool Poncho",
+          "description": "One large blanket of navy, cream and orange checks covers the whole upper body."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Loose Wool Fringe",
+          "description": "The threads of the cloth are left long at the hem and swing with each step."
+        },
+        {
+          "x": 74,
+          "y": 51,
+          "label": "Red Name Label",
+          "description": "A small red label sits on the edge like the tag on a blanket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "White Flowers on Denim",
+          "description": "The five petals of the boke flower are repeated over a blue work jacket."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Denim Beret",
+          "description": "The round beret is made of the same blue cotton as working clothes."
+        },
+        {
+          "x": 32,
+          "y": 75,
+          "label": "Flower Blanket in Hand",
+          "description": "A darker cloth with the same flower is carried like a rug."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Red Bomber Jacket",
+          "description": "A short padded jacket in strong red has a soft dark collar."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Sketches on White Cloth",
+          "description": "Thin lines like a designer's notebook run over a pale vest and skirt."
+        },
+        {
+          "x": 34,
+          "y": 64,
+          "label": "Small Flower Bag",
+          "description": "A little red bag carries a dense pattern of flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Railway Striped Vest",
+          "description": "Fine black and white stripes come from the overalls of American train workers."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Short Red Tie",
+          "description": "One small spot of red sits at the centre of a grey look."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Wide Striped Trousers",
+          "description": "The stripe continues into loose legs and makes the set feel like a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-05.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Stiff Denim Work Jacket",
+          "description": "Dark unwashed denim keeps the hard folds of new cloth."
+        },
+        {
+          "x": 59,
+          "y": 27,
+          "label": "Row of Medals",
+          "description": "Small medals on the chest give a work jacket the air of a parade."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Beret With Pins",
+          "description": "A navy beret is dotted with small shiny signs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pale Seams on Denim",
+          "description": "Light stitching draws the pattern of the garment on dark blue cloth."
+        },
+        {
+          "x": 61,
+          "y": 22,
+          "label": "Patterned Backpack Straps",
+          "description": "Bright straps cross the shoulders of a plain worker's suit."
+        },
+        {
+          "x": 49,
+          "y": 94,
+          "label": "Blue Flower Shoes",
+          "description": "The shoes are the only place where the blue breaks into a print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Garden Print Jacket",
+          "description": "Yellow, green and black shapes grow over a long simple jacket."
+        },
+        {
+          "x": 40,
+          "y": 27,
+          "label": "See-Through Straps",
+          "description": "A mustard backpack is held by clear coloured bands."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Plain Sand Trousers",
+          "description": "Wide trousers in one colour give the eye a rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Large Poppies on White",
+          "description": "A few big red poppies are spread over a buttoned vest."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Skirt Full of Poppies",
+          "description": "The same flower crowds together below and becomes much louder."
+        },
+        {
+          "x": 33,
+          "y": 53,
+          "label": "Mittens on a Cord",
+          "description": "Red knitted mittens hang from a string, as they do for small children."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-09.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 37,
+          "label": "Blue Poppies on Navy",
+          "description": "The poppy is turned blue and glows on a dark sleeveless top."
+        },
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Knotted Striped Scarf",
+          "description": "A small red and white scarf is tied like that of a scout."
+        },
+        {
+          "x": 34,
+          "y": 50,
+          "label": "Long Orange Gloves",
+          "description": "Padded gloves come from motorcycle clothing and reach high on the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Small Flowers on Green",
+          "description": "Tiny orange blooms cover a short shirt like a holiday souvenir."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Large Flowers Below",
+          "description": "The flower becomes three times bigger on the trousers."
+        },
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Red Felted Hat",
+          "description": "A soft round hat adds a warm dark red at the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Leaf Camouflage",
+          "description": "Pale leaves on dark green play with the pattern of army clothing."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Strap Across the Chest",
+          "description": "A dark strap cuts through the print and holds a bag behind."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Olive Wide Trousers",
+          "description": "Plain green cloth lets the jacket do all the talking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Yellow Wool Coat",
+          "description": "A long coat in bright yellow falls open like a dressing gown."
+        },
+        {
+          "x": 65,
+          "y": 32,
+          "label": "Crest on the Pocket",
+          "description": "A stitched badge gives the pocket the look of an old college."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Letter on the Knit",
+          "description": "A large red letter is half hidden on the camel sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Knitted Red Flower",
+          "description": "A single flower fills the front of a yellow sweater."
+        },
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Thick Curly Lining",
+          "description": "Pale curly pile turns out along the edges of a brown jacket."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Name Around the Hem",
+          "description": "White letters repeat the name of the house along a tartan skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Yellow Flower Sweater",
+          "description": "A flower with thick black outlines looks as if drawn with a marker."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Yellow Knitted Edge",
+          "description": "A bright band closes the sweater at the bottom."
+        },
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Green Knitted Hat",
+          "description": "A soft brim and a rough pattern give the hat a homemade air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-15.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 29,
+          "label": "The Year 1970",
+          "description": "The numbers of the founding year run down the chest in green."
+        },
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Kenzo Paris Letters",
+          "description": "Felt letters copy the jackets of American school teams."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Striped Tiger Toy",
+          "description": "A yellow and black tiger is carried in the hand like a soft toy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Knit With Hidden Name",
+          "description": "The letters of the house are worked into rows of small winter patterns."
+        },
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Animal Belt Buckle",
+          "description": "A golden head closes the belt above plain brown trousers."
+        },
+        {
+          "x": 34,
+          "y": 62,
+          "label": "Red Flower Pouch",
+          "description": "A soft bag with flowers hangs from the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Crossed Navy Jacket",
+          "description": "One front lies over the other and ties at the side, as in a kimono."
+        },
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Shirt and Striped Tie",
+          "description": "A normal shirt and tie sit calmly inside the Japanese shape."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Pinstriped Trousers",
+          "description": "Thin white lines bring the cloth of an office suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Checked Apron Vest",
+          "description": "Orange and black checks wrap the body like an apron."
+        },
+        {
+          "x": 80,
+          "y": 72,
+          "label": "Long Hanging Tie",
+          "description": "The strap of the apron is left loose and almost reaches the floor."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Trousers Below the Knee",
+          "description": "Short wide legs stop above narrow ones and make two layers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-19.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Brown Checked Tweed",
+          "description": "A classic country cloth is cut into a roomy jacket."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Loose Striped Tie",
+          "description": "The tie hangs in the open jacket like that of a schoolboy after class."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Tweed Beret",
+          "description": "Speckled wool on the head repeats the texture of the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kenzo-aw22/kenzo-aw22-20.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Pink Shoulder Band",
+          "description": "The top of the jacket is bright pink before it turns grey and black."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Three Blocks of Colour",
+          "description": "Pink, grey and black divide a tailored jacket like a flag."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Beret With 1970",
+          "description": "White numbers on black give the year when the first shop opened."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Kenzo",
+    "designer": "Nigo",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures",
+    "theories": "Globalisation and Diaspora | Postmodern Pastiche",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Denim | Prints, Checks & Patchwork | Wool & Tweed",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering",
+    "format": "Site-Specific",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Kenzo Takada came from Japan and opened his first boutique in the Galerie Vivienne, a covered arcade in Paris, in 1970. He sold his company in 1993 and died in 2020. Nigo, the Japanese designer who founded the streetwear label A Bathing Ape, became artistic director in September 2021.\n\nHis first show took place on a Sunday morning in January 2022, in the same arcade. Guests sat on folding wooden chairs along the mosaic floor, and Pharrell Williams, Kanye West and Tyler, the Creator were among them. Men and women wore the same kinds of clothes.\n\nNigo worked with things that Takada had left behind. A poppy print was drawn again and used at several sizes, in red, blue and orange (looks 8, 9 and 10). Sketches by the founder were printed on white cloth. Berets carried the year 1970 (look 20). The new flower on the clothes, a Japanese quince called boke, was Nigo's own sign.\n\nThe rest came from his long love of American clothes. There were varsity jackets, railway stripes, stiff blue denim made in Japan, tweed suits and knitted college vests. Beside them stood Japanese shapes. Wool jackets crossed and tied like the work clothes of a potter (look 17), and aprons were taken from the dress of the tea ceremony (look 18). A drawing of flowers and a tiger came from the teacher with whom Nigo learns pottery.\n\nThe label also planned small releases every month, which recalls the way Takada once sold his clothes soon after showing them.",
+    "strategy": "Kenzo belongs to LVMH, and it had been drifting. The label was reported to sell for under 400 million euros in 2019, and the designer before Nigo stayed only a short time. Its best known product was still a sweatshirt with a tiger, made under an earlier team. The group needed a new reason for young people to care.\n\nNigo was a clever choice. He is Japanese, like the founder, which made the return to the first address believable. He also knows how to sell scarce things. The first small drop arrived in February 2022, weeks before the main collection, with the boke flower on simple clothes and a set of 100 digital tokens. It sold out online at once. The guests did the advertising, because several of the most photographed musicians in the world were sitting in one narrow arcade.\n\nThe product was easy to read. A flower, a beret and a college jacket can each be bought alone, and each carries the name.\n\nThe longer result is less clear. By 2024 one trade report said that Nigo had first drawn a younger public, and still asked whether his direction suited the house and its customers. It saw sales improving in Asia. LVMH does not publish figures for Kenzo, so nobody outside can settle the question.\n\nOur verdict is that the debut worked as a launch and only partly as a repair. It gave the house attention and a new sign. The cost was that Kenzo now depended on the habits of streetwear, where a sign is only exciting while it is new.",
+    "critique": "This is a warm and intelligent debut that is a little too well behaved.\n\nIt was welcomed as a homecoming, and the feeling was earned. The poppies in look 8 are the best thing here. The flower grows from the vest to the skirt, so that the same drawing becomes louder as it goes down the body. Look 17 is quieter and just as good. A navy jacket closes like a kimono over pinstriped trousers, and two ideas of formal dress meet without either one becoming a costume.\n\nThe trouble is that many looks could come from a very good vintage shop. The varsity jacket in look 15 and the denim in look 6 are perfect copies of clothes that already exist. Nigo collects old American garments, and at times he shows the collection of a collector. Takada built his name on mixing freely, while this show often asks you to admire how correct the stitching is.\n\nThe logos are also heavy. The name runs around the hem of the skirt in look 13 so many times that the tartan above it seems to be an excuse.\n\nStill, the idea underneath is important. Paris likes to tell the story of the Japanese designer who came to learn from it. Nigo showed that the traffic went both ways, and that Americana may now be best understood in Japan. That is a lasting argument, even when the clothes only whisper it.",
+    "theory": "Dorinne Kondo is an American anthropologist, a scholar who studies how people live by spending long periods among them. Her book About Face: Performing Race in Fashion and Theater (1997) looks at Japanese high fashion in Paris and at Asian American plays.\n\nHer subject is Orientalism, which means the habit of treating Asia as one mysterious and decorative place that exists for Western eyes. Kondo asks what happens when Asian designers and writers answer back. She calls such answers counter-Orientalisms. They are never pure, because a designer must still sell to the people who hold the stereotype. Imagine a Japanese cook in Paris whose guests all expect sushi. The cook can refuse, or serve sushi with a joke inside it, but the bill still has to be paid.\n\nClothes are a good test, because a garment puts an idea about a culture on a real body and gives it a price. In look 17 the crossed jacket sits over a shirt, a tie and pinstriped trousers. It resists the stereotype because nothing about it is presented as exotic. It is simply a suit. Look 6 turns the mirror around. The most American cloth, blue denim, is there because Japanese makers have mastered it, so the West becomes the thing that is collected. The boke flower does something else, because it offers a Japanese plant as a trademark that anyone can buy.\n\nThat last point shows the limit of the idea. Kondo herself asks whether real opposition is possible inside a business that lives from selling. This show does not solve the problem. It belongs to a French luxury group, and its flower sold out in one day. Kondo also wrote decades earlier about other designers, so applying her to Nigo is our reading."
+  },
+  "vibes": [
+    "first show at a house",
+    "flowers",
+    "workwear and utility",
+    "statement hats and headpieces",
+    "hometown and heritage"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2022-menswear/kenzo/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Kenzo Fall 2022 Menswear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2022-01-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-menswear/kenzo"
+    },
+    {
+      "title": "Kenzo Fall 2022 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2022-01-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-menswear/kenzo/slideshow/collection"
+    },
+    {
+      "title": "Kenzo returns to Galerie Vivienne for Nigo's A/W 2022 show debut",
+      "author": "Laura Hawkins",
+      "publication": "Wallpaper",
+      "date": "2022-10-06",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/kenzo-nigo-galerie-vivienne-aw-2022"
+    },
+    {
+      "title": "NIGO's First KENZO Collection, SS22 Boke Release Date",
+      "author": "Jake Silbert",
+      "publication": "Highsnobiety",
+      "date": "2022-02-04",
+      "type": "article",
+      "url": "https://www.highsnobiety.com/p/nigo-kenzo-ss22-collection-first-drop-boke"
+    },
+    {
+      "title": "NIGO®がケンゾーで編集する“存在しない記憶”",
+      "author": "AFFECTUS",
+      "publication": "Fashionsnap",
+      "type": "article",
+      "url": "https://www.fashionsnap.com/article/nigo-kenzo-column/"
+    },
+    {
+      "title": "LVMH Taps Bathing Ape Founder Nigo as Creative Director for Kenzo",
+      "publication": "The Fashion Law",
+      "date": "2021-09-15",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/kenzo-taps-bathing-ape-founder-nigo-as-creative-director/"
+    },
+    {
+      "title": "Does LVMH have a Kenzo problem?",
+      "publication": "FashionUnited",
+      "date": "2024",
+      "type": "article",
+      "url": "https://fashionunited.com/news/fashion/does-lvmh-have-a-kenzo-problem/2024062160532"
+    },
+    {
+      "title": "About Face: Performing Race in Fashion and Theater",
+      "author": "Dorinne Kondo",
+      "publication": "Routledge",
+      "date": "1997",
+      "type": "book",
+      "url": "https://www.routledge.com/About-Face-Performing-Race-in-Fashion-and-Theater/Kondo/p/book/9780415911412"
+    },
+    {
+      "title": "About Face, book description",
+      "author": "Dorinne Kondo",
+      "publication": "Taylor & Francis",
+      "type": "book",
+      "url": "https://books.apple.com/us/book/about-face/id915752640"
+    },
+    {
+      "title": "Dorinne Kondo, faculty profile",
+      "publication": "USC Dornsife",
+      "type": "article",
+      "url": "https://dornsife.usc.edu/profile/dorinne-kondo/"
+    }
+  ]
+}

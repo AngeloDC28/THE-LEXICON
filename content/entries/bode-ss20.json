@@ -1,0 +1,566 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "bode-ss20",
+  "title": "Bode SS 2020",
+  "subtitle": "The family circus wagons",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "For her first runway show, Emily Adams Bode went back to the wagons her family once built for the circus. Tent stripes, crochet, prize ribbons and drawings on corduroy filled an empty townhouse in Paris.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 21,
+          "label": "White Shirt Collar",
+          "description": "A plain white collar rises above the busy cloth and keeps it calm."
+        },
+        {
+          "x": 58,
+          "y": 48,
+          "label": "Large Patch Pocket",
+          "description": "The stripes on the pocket are matched so well that it almost disappears."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Decorated Hem Band",
+          "description": "A darker ornamental border runs around the bottom like the edge of a curtain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red Name in Script",
+          "description": "The name of the house is written across the chest in flowing red letters."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Striped Knit Waistband",
+          "description": "Thin bands finish the sweater like an old school or team knit."
+        },
+        {
+          "x": 46,
+          "y": 58,
+          "label": "Pictures on Pale Trousers",
+          "description": "Small scattered drawings cover the legs as if a child had been given a pen."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 30,
+          "label": "Flower Shapes Sewn On",
+          "description": "Cut flowers are applied to a brown jacket like pieces of a quilt."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Shirt With Small Sprigs",
+          "description": "A fine plant pattern brings the look of old wallpaper close to the body."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Orange Shorts",
+          "description": "Bright shorts turn a serious jacket into summer clothing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 29,
+          "label": "Crochet Under the Shirt",
+          "description": "A handmade openwork top shows where the navy shirt is left open."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Many Coloured Stripes",
+          "description": "The trousers carry narrow lines of colour like a deck chair."
+        },
+        {
+          "x": 34,
+          "y": 75,
+          "label": "Coat Carried in Hand",
+          "description": "A second striped piece hangs from the arm and trails beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Striped Suit Jacket",
+          "description": "Even stripes run straight down a loose jacket with soft shoulders."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "White Shirt Front",
+          "description": "A simple shirt leaves room for the old mesh mask above it."
+        },
+        {
+          "x": 46,
+          "y": 82,
+          "label": "Stitched Trouser Hem",
+          "description": "Embroidery gathers near the ankle, where few people would look for it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Red and White Shirt",
+          "description": "Irregular red shapes float over white cloth like spots of paint."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Trousers in the Same Print",
+          "description": "The pattern goes on down the leg, which makes the set look like pyjamas."
+        },
+        {
+          "x": 45,
+          "y": 94,
+          "label": "Black Strap Shoes",
+          "description": "A thin strap crosses the foot like the shoe of a dancer or a child."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Zigzag Patchwork Top",
+          "description": "Small pieces are joined in sharp lines, as in an American quilt."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Blue Diamond Shorts",
+          "description": "Diamonds in blue recall the costume of a harlequin."
+        },
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Zip at the Neck",
+          "description": "A short modern zip closes a top that looks far older."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Yellow Striped Coat",
+          "description": "Warm stripes fall in a long open line from the shoulder."
+        },
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Orange Scarf",
+          "description": "A loose scarf adds one strong colour at the side of the neck."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Striped Trousers",
+          "description": "A different stripe is used below, and the two do not try to match."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 25,
+          "label": "Round Name Badge",
+          "description": "A small round badge carries the name like a prize or a visitor pass."
+        },
+        {
+          "x": 36,
+          "y": 39,
+          "label": "Black Edge on Cream",
+          "description": "Dark trim draws the outline of a pale jacket."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Trousers of Ribbon Stripes",
+          "description": "Long bands of colour run down the legs like ribbons from a horse show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 38,
+          "label": "Double-Breasted Sweater",
+          "description": "A green knit closes with two rows of buttons, as a tailored jacket would."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Red Brooch",
+          "description": "A shiny red ornament in the shape of a creature is pinned to the chest."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Brown Striped Shorts",
+          "description": "Wide cream and brown stripes give the shorts the look of a tent."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 35,
+          "label": "White Stitched Drawing",
+          "description": "Pale embroidery covers a dark green jacket like chalk on a board."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Speckled Shirt",
+          "description": "Many small colours sit together on the shirt under the jacket."
+        },
+        {
+          "x": 66,
+          "y": 75,
+          "label": "Canvas Bag With Script",
+          "description": "Green writing decorates a simple cloth bag at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 52,
+          "label": "Studded Gold Coat",
+          "description": "Small raised points cover shiny gold cloth and catch the light."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Striped Shirt Below",
+          "description": "A plain striped shirt keeps the grand coat close to daily life."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Blue Trousers",
+          "description": "Loose blue legs hold up the weight of the gold above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red and White Crochet",
+          "description": "Hooked yarn forms an open shirt like a blanket made at home."
+        },
+        {
+          "x": 56,
+          "y": 55,
+          "label": "Drawings on Mustard Shorts",
+          "description": "Simple pictures are scattered over the cloth in the manner of a sketchbook."
+        },
+        {
+          "x": 37,
+          "y": 72,
+          "label": "Matching Drawn Bag",
+          "description": "The bag repeats the colour and the drawing of the shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Blue Tent Stripes",
+          "description": "Broad blue and cream bands come from the canvas of a circus tent."
+        },
+        {
+          "x": 45,
+          "y": 6,
+          "label": "Hood in the Same Cloth",
+          "description": "A soft hood repeats the stripe above the head."
+        },
+        {
+          "x": 37,
+          "y": 80,
+          "label": "Mustard Hand Bag",
+          "description": "A yellow bag breaks the strict pair of blue and cream."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Mustard Jacket",
+          "description": "A short jacket in dusty yellow has the plain shape of work clothing."
+        },
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Crochet Vest",
+          "description": "An openwork vest brings the hand of a home maker into the look."
+        },
+        {
+          "x": 57,
+          "y": 62,
+          "label": "Two Coloured Trousers",
+          "description": "One leg is burgundy and the other yellow, like the dress of a jester."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Trim in Red and Black",
+          "description": "Fine lines of colour run along the edges of a white jacket."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Burgundy Striped Shirt",
+          "description": "Narrow dark stripes fill the opening of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Plain Burgundy Shorts",
+          "description": "The shorts take their colour from the shirt and stay quiet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-17.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Long Yellow Coat",
+          "description": "A pale yellow coat hangs loose over a crowd of patterns."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Tiny Printed Pictures",
+          "description": "Little images like flags are repeated all over the trousers."
+        },
+        {
+          "x": 49,
+          "y": 6,
+          "label": "Printed Soft Hat",
+          "description": "A patterned hood falls around the head like a scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-18.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 25,
+          "label": "Small Badge",
+          "description": "The round badge sits on the chest of a cream work jacket."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Rust Shirt",
+          "description": "A brown red shirt warms the pale cloth around it."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Dark Flower Trousers",
+          "description": "Flowers glow on a dark ground like old furniture fabric."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-19.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Jacket in Three Colours",
+          "description": "Yellow, brown and cream stripes run down a boxy jacket."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Floppy Striped Cap",
+          "description": "A soft cap repeats the stripes and leans to one side."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Rust Grid Trousers",
+          "description": "Fine crossing lines give the trousers a small checked pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bode-ss20/bode-ss20-20.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Dark Striped Suit",
+          "description": "A brown suit with thin lines closes the show in a sober tone."
+        },
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Decorated Shirt Collar",
+          "description": "Ornament gathers at the collar, where a tie would normally sit."
+        },
+        {
+          "x": 46,
+          "y": 94,
+          "label": "Pale Flat Slippers",
+          "description": "Light shoes without a heel make a formal suit walk softly."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Bode",
+    "designer": "Emily Adams Bode",
+    "era": "2020s",
+    "politics": "Labour & Industry",
+    "theories": "Craft and Technology | Narrative Curation",
+    "gender": "Menswear",
+    "materials": "Cotton & Plant Fibres | Prints, Checks & Patchwork | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Historical Pastiche",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Emily Adams Bode founded her menswear label in New York in 2016. She began by cutting jackets out of old quilts, tablecloths and other household textiles, so that each piece existed only once.\n\nThis was her first runway show. It took place in June 2019, on the opening day of the men's collections in Paris, in an empty townhouse in the 16th arrondissement. Two weeks earlier she had won an American prize for emerging designers.\n\nThe story came from her own family. A workshop in Cincinnati built wagons in the early 1900s for the circuses of Barnum & Bailey and the Ringling Brothers. Bode did part of her research at the Ringling museum in Florida.\n\nThe circus is present as cloth and never as a clown costume. The first coat copies a curtain fabric from the 1920s that she had found in Paris, and an American mill wove it again (look 1). Tent stripes became jackets, one of them with a matching hood (look 14). Ribbons like those won at horse shows were sewn into trousers (look 9). Small pictures in the manner of a child's drawing cover pale trousers and mustard shorts (looks 2 and 13). There were crochet tops, a suede jacket based on the ones welders wear, and soft flat shoes like ballet slippers. One model wore a mesh mask from the 19th century that had belonged to the rituals of a fraternal lodge (look 5).\n\nMany fabrics that look antique here were newly made, so that the clothes could be produced in numbers.",
+    "strategy": "The problem behind this show was simple. A jacket made from one old quilt can be sold once. Bode had built her name on such pieces, and about 50 shops stocked her by June 2019, so the label had to find a way to grow without losing the thing people loved.\n\nThe answer was the reproduction. The opening coat was woven new after an old fabric, and most of the runway could be ordered again. Paris was the right place to say so, because the buyers who mattered to her were mainly in Europe and Japan. The prize two weeks before gave them a reason to come, and the circus gave them a story to repeat.\n\nThe company sells few loud signs. There is a small badge and a name on a sweater (looks 2 and 9), and the rest of the recognition comes from the textiles. That is slower than a logo and harder to copy cheaply.\n\nThe growth followed. Bode won the main American menswear prize two years in a row. Its own shops now stand in New York, Paris, Los Angeles and Tokyo, with a women's line and a tailoring service. The label publishes no sales, so we cannot say how profitable this is. One writer reports that it took no outside investors.\n\nOur verdict is that the show solved the right problem at the right moment. The price is a small dishonesty that the label must manage forever, because a new cloth that looks a hundred years old has to be explained to every customer.",
+    "critique": "This is one of the most convincing first shows of its decade, because the clothes would hold attention without the story.\n\nThe praise usually goes to the nostalgia. We think the cutting deserves more of it. The striped coat in look 1 hangs from the shoulder in a clean column and the pattern does the rest. The green sweater in look 10 closes like a double-breasted jacket, which makes a knitted thing behave like a tailored one. The trousers in look 15 are burgundy on one leg and yellow on the other, a jester's idea calmed down until a person could wear it to lunch.\n\nThere are weak spots. Several of those present found the walk too slow, and in the photographs some models do look placed rather than alive. A circus is noise, risk and sweat, and none of that reached the room. Look 17 also piles a printed hood, a long yellow coat and pictured trousers together, and the eye finds no place to rest.\n\nThe subject has a hole in it too. The American circus of those years also showed animals and human beings as curiosities. The collection keeps the ribbons and leaves the cruelty unmentioned.\n\nIts influence is easy to see. After Bode, a man in an embroidered or quilted jacket stopped looking eccentric. She made tenderness an acceptable quality in menswear, and that matters more than any single coat.",
+    "theory": "Svetlana Boym was a scholar at Harvard who wrote about memory. Her book The Future of Nostalgia (2001) begins with a surprise, which is that nostalgia was once an illness. A doctor named Johannes Hofer invented the word in 1688 for Swiss soldiers who became sick with longing for home.\n\nBoym says there are two kinds. Restorative nostalgia wants to rebuild the lost home exactly as it was, and believes that this is simply the truth. Reflective nostalgia knows that the home is gone. It stays with the longing, enjoys the fragments, and can even smile about them. Think of a family that finds an old recipe. One cousin insists that the soup must be made exactly as in 1920. Another cooks it, changes it, and tells stories about the grandmother while it boils.\n\nClothes make the difference visible, because an old garment can be copied, repaired or turned into something else. This show does all three. Look 1 seems restorative, because a curtain fabric from the 1920s was woven again as faithfully as possible. It becomes reflective at the next step, because a curtain is now a man's coat. Look 9 works in the same way, because prize ribbons no longer reward a horse and run down a pair of trousers. The drawings in look 13 are openly childish, because a memory drawn by hand admits that it is not a photograph.\n\nThe theory has limits. One scholar who read the book objected that Boym praises the reflective kind without proving that it is better. The show raises the same doubt. A person who buys a new cloth made to look old may feel gentle and thoughtful, and still know nothing about the workers who built the wagons."
+  },
+  "vibes": [
+    "family and memory",
+    "handcraft",
+    "first ever show",
+    "pictures on clothes",
+    "historical dress"
+  ],
+  "photo_credit": "Alessandro Viero / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bode/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Bode Spring 2020 Menswear Collection",
+      "author": "Amy Verner",
+      "publication": "Vogue Runway",
+      "date": "2019-06-18",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bode"
+    },
+    {
+      "title": "Bode Spring 2020 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2019-06-18",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bode/slideshow/collection"
+    },
+    {
+      "title": "Bode Men’s Spring 2020",
+      "author": "Joelle Diderich",
+      "publication": "WWD",
+      "date": "2019-06-18",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/bode-men-spring-2020-171850277.html"
+    },
+    {
+      "title": "the brand that got big by staying small in all the right ways",
+      "author": "holly chapman",
+      "publication": "hi holly",
+      "date": "2026-04-14",
+      "type": "article",
+      "url": "https://hiholly.substack.com/p/the-brand-that-got-big-by-staying"
+    },
+    {
+      "title": "The Menswear Brand Doing Things Differently: The Ornate Androgyny of Bode",
+      "author": "Charlie Lake",
+      "publication": "The Guide",
+      "date": "2023-07-10",
+      "type": "article",
+      "url": "https://www.theguidemagazine.org/amp/bode-clothing"
+    },
+    {
+      "title": "About Bode",
+      "publication": "Bode",
+      "type": "press-release",
+      "url": "https://bode.com/pages/about"
+    },
+    {
+      "title": "Hypochondria of the Heart",
+      "author": "Craig Lambert",
+      "publication": "Harvard Magazine",
+      "date": "2001-09-01",
+      "type": "article",
+      "url": "https://www.harvardmagazine.com/2001/09/hypochondria-of-the-hear-html"
+    },
+    {
+      "title": "The End of History",
+      "author": "Chris Lehmann",
+      "publication": "Slate",
+      "date": "2001-04",
+      "type": "article",
+      "url": "https://slate.com/culture/2001/04/the-end-of-history.html"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fear-of-god-aw23",
+  "title": "Fear of God AW 2023",
+  "subtitle": "Eighth Collection",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Jerry Lorenzo waited ten years to hold a runway show, then filled the Hollywood Bowl. Huge quiet coats and soft suits walked to songs about Black grief and American pride, under a sky full of fireworks.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Wide Black Shoulder",
+          "description": "The coat stands far outside the body and hides its real size."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Thin Leather Tie",
+          "description": "A narrow cord is wrapped around the waist and drawn into a loop."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "Trousers Over the Shoe",
+          "description": "Long black trousers fold softly above a shining toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Heavy Straight Coat",
+          "description": "Dense black wool falls like a wall from a square shoulder."
+        },
+        {
+          "x": 60,
+          "y": 30,
+          "label": "Large Quiet Lapel",
+          "description": "The lapel is broad but has no shine and no trim."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Fringed Black Leg",
+          "description": "Long fringe appears where the coat opens and moves in the dark."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Looped Waist Cord",
+          "description": "A leather string closes a black jacket and hangs down the leg."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Soft Rolled Neck",
+          "description": "Fine black knit replaces the shirt and tie."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Black Leather Trousers",
+          "description": "Loose leather catches the light below a matte jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Rough Camel Cloth",
+          "description": "Small curls in the wool make the big coat look warm."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Pale Cord Around Waist",
+          "description": "A thin line of leather draws the body inside the volume."
+        },
+        {
+          "x": 56,
+          "y": 81,
+          "label": "Cream Side Stripe",
+          "description": "A light band runs down dark leather trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Dark Brown Deep Pile",
+          "description": "Thick soft pile covers a coat without a collar."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Grey Suit Below",
+          "description": "A plain suit in grey brown sits calmly inside the rich coat."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Loose Tailored Trousers",
+          "description": "The leg is wide and folds once over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 48,
+          "label": "Woven Square Pattern",
+          "description": "A maze of squares covers a very large soft bag."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Charcoal Coat",
+          "description": "Heavy grey wool hangs straight and leaves the front open."
+        },
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Raised Collar",
+          "description": "The collar stands against the neck like that of a robe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 40,
+          "label": "Mustard Overcoat",
+          "description": "A long coat in dry yellow brown has very wide shoulders."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Wrapped Leather Waist",
+          "description": "A flat band closes a brown jacket under the coat."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Brown Falling Trousers",
+          "description": "Soft trousers in one tone make the figure longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 40,
+          "label": "Pale Beige Coat",
+          "description": "A light coat drops from the shoulder with almost no shape at the waist."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Round Cream Bag",
+          "description": "A soft bag is held high against the chest like a pillow."
+        },
+        {
+          "x": 49,
+          "y": 91,
+          "label": "Yellow Shoe",
+          "description": "One clear yellow shoe wakes up the quiet beige."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Yellow Stiff Jacket",
+          "description": "Smooth firm cloth stands away from the body in a round shape."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Long Black Zip",
+          "description": "A dark zip divides the yellow from chin to hem."
+        },
+        {
+          "x": 43,
+          "y": 76,
+          "label": "Matching Wide Trousers",
+          "description": "The trousers repeat the yellow and turn the body into one block."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 35,
+          "label": "Golden Long Pile",
+          "description": "A short jacket is covered in thick shining strands."
+        },
+        {
+          "x": 53,
+          "y": 7,
+          "label": "Leather Cap",
+          "description": "A brown cap with a small label shades the eyes."
+        },
+        {
+          "x": 44,
+          "y": 68,
+          "label": "Curly Wool Trousers",
+          "description": "Pale rough trousers gather in folds above soft boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Camel Coat Over Sportswear",
+          "description": "A formal coat is thrown over the clothes of a basketball court."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pale Hooded Knit",
+          "description": "A cream sweater with a hood stays visible at the centre."
+        },
+        {
+          "x": 61,
+          "y": 62,
+          "label": "Striped Shorts",
+          "description": "Black and cream stripes run down wide sports shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Thick Charcoal Sweater",
+          "description": "A dense knit rises to the chin and rounds the shoulders."
+        },
+        {
+          "x": 39,
+          "y": 70,
+          "label": "Fringed Suede Trousers",
+          "description": "Strips of brown suede swing at the outer edge of the leg."
+        },
+        {
+          "x": 54,
+          "y": 88,
+          "label": "Knitted High Shoe",
+          "description": "Dark ribbed wool climbs the ankle above a pale sole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 60,
+          "label": "Long Taupe Coat",
+          "description": "Grey brown wool reaches the calf in one unbroken fall."
+        },
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Pale Yellow Strap",
+          "description": "A soft bag strap crosses the shoulder in light yellow."
+        },
+        {
+          "x": 53,
+          "y": 91,
+          "label": "Bright Yellow Shoe",
+          "description": "Moulded shoes repeat the yellow of the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Brown Speckled Coat",
+          "description": "A thick wool coat closes low with two dark buttons."
+        },
+        {
+          "x": 26,
+          "y": 68,
+          "label": "Large Sports Bag",
+          "description": "A tan suede bag carries the name of the sports partner."
+        },
+        {
+          "x": 53,
+          "y": 80,
+          "label": "Stripes at the Ankle",
+          "description": "Cream lines open at the bottom of dark track trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Long Striped Pile",
+          "description": "Light and dark bands run down a huge thick coat."
+        },
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Deep Black Neckline",
+          "description": "A simple dark top makes a sharp point on the chest."
+        },
+        {
+          "x": 45,
+          "y": 90,
+          "label": "Golden Brown Boots",
+          "description": "Shiny boots finish the look under black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 46,
+          "label": "Stepped Sleeve Pattern",
+          "description": "Blocks of beige climb the sleeve like stairs."
+        },
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Leather Chest Strap",
+          "description": "A black band crosses a plain sweater like equipment."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Skirt Over Trousers",
+          "description": "A wool panel with a sand border is worn over sports trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-17.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Number Eight",
+          "description": "A knitted number marks the eighth collection on a black sweater."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "Blue Leather Glove",
+          "description": "A bright blue hand breaks the black and cream."
+        },
+        {
+          "x": 41,
+          "y": 72,
+          "label": "Cream and Black Leather",
+          "description": "Pale panels run beside black leather down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-18.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 45,
+          "label": "Long Leather Raincoat",
+          "description": "Soft black leather falls to the calf like a rubber cape."
+        },
+        {
+          "x": 29,
+          "y": 45,
+          "label": "Giant Black Bag",
+          "description": "A bag as large as the upper body hangs from the shoulder."
+        },
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Green Glove",
+          "description": "A strong green glove holds the strap like a signal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Closed Black Coat",
+          "description": "Light black cloth closes up to the chin without buttons in view."
+        },
+        {
+          "x": 67,
+          "y": 52,
+          "label": "Green Leather Glove",
+          "description": "Green gloves are the only colour above the shoes."
+        },
+        {
+          "x": 30,
+          "y": 68,
+          "label": "Pale Upright Bag",
+          "description": "A cream bag keeps a firm shape beside the dark coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fear-of-god-aw23/fear-of-god-aw23-20.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 42,
+          "label": "Soft Green Coat",
+          "description": "A pale green wool coat hangs open from wide shoulders."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Cream Suit",
+          "description": "A long collarless jacket sits close to the body below."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Flowing Pale Trousers",
+          "description": "Light trousers spread over the shoe at the end of the show."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Fear of God",
+    "designer": "Jerry Lorenzo",
+    "era": "2020s",
+    "politics": "Race & Representation",
+    "theories": "Minimalism & Reduction | Identity and Subjectivity",
+    "gender": "Menswear | Womenswear",
+    "materials": "Wool & Tweed | Leather & Skins | Knit & Jersey",
+    "geography": "Los Angeles",
+    "anatomy": "Monolithic Massing",
+    "format": "Site-Specific",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Jerry Lorenzo founded Fear of God in Los Angeles in 2012. He became known through tour clothes for Justin Bieber and through hooded sweatshirts that cost as much as tailoring. For ten years he showed his work in photographs and never on a runway.\n\nThe first live show came on Wednesday 19 April 2023 at the Hollywood Bowl, a large open air concert theatre in the hills of the city. About 5,000 people attended. A white ring hung over the stage and showed moving clouds, and gates opened on a beam of light.\n\nMusic carried the evening. Sampha began with three songs at an upright piano. Later came Nina Simone's Strange Fruit, a song about lynching, and Blood on the Leaves by Kanye West, which uses the same recording. At the end Ray Charles sang America the Beautiful, Lorenzo walked out, and fireworks went up. Pusha T gave a surprise performance.\n\nLorenzo said that he wanted to celebrate American luxury without looking away from injustice. He also spoke of cotton picking in his family's past.\n\nThe clothes are large and calm. Coats have wide shoulders and no visible decoration (looks 1 and 2), and thin leather cords tie them at the waist (looks 3 and 4). Trousers fall over the shoe. A squared pattern is woven into a bag (look 6) and a sleeve (look 16). Black, brown and camel lead to one yellow suit (look 9) and a pale green coat (look 20). The shoes took almost two years to develop and were made in Italy. A line of sportswear made with adidas was seen here for the first time.",
+    "strategy": "Fear of God is owned independently, and most of its money does not come from the clothes in this show. Its chief executive said in April 2023 that yearly revenue was between 200 and 300 million dollars, mostly from Essentials, the cheaper line of sweatshirts. That creates a familiar problem. The basic product pays for everything, and it slowly teaches the public to see the whole house as basic.\n\nThe show was made to correct this. The venue told people that the label was a cultural event and not a shop. No printed T-shirt appeared on the runway, while booths outside sold shirts and sweatpants for 65 to 495 dollars. Customers could buy the souvenir and admire the coat, and the difference between the two was clear.\n\nThe second purpose was adidas. The partnership had been announced in 2020, and the public finally saw a shoe and a bag. Here the plan failed. When the line reached shops in December 2023 at 200 to 700 dollars, the reaction was mixed, and customers could not always tell which pieces belonged to which partner. The agreement ended in December 2025.\n\nOur verdict is that the show succeeded for the house and could not rescue the partnership. It proved that Fear of God can stand beside older luxury names in scale and seriousness. The cost was large, and it raised hopes for a sports line that never became what the evening promised.",
+    "critique": "This is an impressive show, and its best quality is patience.\n\nLorenzo is often called a streetwear designer who grew up. We find that unfair, because the skill here is proportion, and proportion has no age. The coat in look 2 is enormous, yet it falls from the shoulder without a single bad fold. In look 4 a rough camel coat is tied with one thin cord, and the whole figure is suddenly drawn by a line. Look 9 does something braver. A full yellow suit in a stiff cloth makes the body into a block of colour.\n\nThe weakness is repetition. Many of the looks are the same idea, a very big coat over very long trousers, and by the middle of the show the differences are only shades of brown. The adidas stripes in looks 11 and 14 also interrupt the calm. They look like a message from the sponsor inside a private letter.\n\nThe music raises a harder question. A song about lynching is one of the heaviest things that can be played in public. To follow it with fireworks and a patriotic hymn was sincere, and it was also risky, because the pain passes quickly and the applause stays. Beautiful coats cannot answer that song.\n\nWe still believe that the evening matters. Luxury in America has rarely been described from a Black point of view, by an owner, on this scale, and without asking Europe for approval. That will be remembered longer than the sneakers.",
+    "theory": "Christina Sharpe is a scholar of Black life and literature. In her book In the Wake: On Blackness and Being (2016) she builds an entire argument on one English word.\n\nA wake is the track that a ship leaves in the water. It is also the night when a family sits with its dead, and it is the state of being awake. Sharpe uses all three meanings together. Slavery has ended in law, but she says that Black people still live in the track of those ships, in a present that has not finished with the past. She calls the violence around them the weather, because it is everywhere and nobody can simply leave it. Think of a house near a busy road. The family stops noticing the noise, but it still shapes how they sleep. Wake work is her name for the things people do to live and to care for each other inside such conditions.\n\nClothes belong to this work, because they protect the body and show that it deserves care. In this show the songs placed the dead in the room before the coats arrived. Look 1 is black from collar to shoe, and it can be read as mourning dress because nothing on it shines or jokes. Look 20 is soft and pale green, and it feels like waking up because colour returns with such gentleness. The great size of look 6 matters too, because it gives the wearer a private space that others cannot enter.\n\nThis is our reading, and Sharpe does not write about this label. There is also a real difficulty. Wake work is usually done by people with little power, and this was a large business with a sports partner. Care can be sincere and still be sold."
+  },
+  "vibes": [
+    "first ever show",
+    "live music and sound",
+    "oversized shapes",
+    "relaxed tailoring",
+    "soft neutral colours"
+  ],
+  "photo_credit": "Courtesy of Fear of God",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/fear-of-god/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Fear of God Fall 2023 Menswear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-04-20",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/fear-of-god"
+    },
+    {
+      "title": "Fear of God Fall 2023 Menswear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2023-04-20",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/fear-of-god/slideshow/collection"
+    },
+    {
+      "title": "What went down at Fear of God's star-studded fashion show in LA",
+      "publication": "Dazed",
+      "date": "2023-04-21",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show"
+    },
+    {
+      "title": "Jerry Lorenzo Made His Runway Debut on His Own Terms",
+      "author": "Mike DeStefano",
+      "publication": "Complex",
+      "date": "2023-04-21",
+      "type": "review",
+      "url": "https://www.complex.com/style/a/mike-destefano/fear-of-god-jerry-lorenzo-hollywood-bowl-eighth-collection-fashion-show-review"
+    },
+    {
+      "title": "Fear of God's two-year process on developing its footwear",
+      "author": "Angel Nemov",
+      "publication": "Perfect",
+      "type": "article",
+      "url": "https://www.theperfectmagazine.com/news/fear-of-god-two-year-process-on-developing-its-footwear-and-how-jerry-lorenzo-eighth-collection-looks-into-futuristic-innovation"
+    },
+    {
+      "title": "The Fear of God x adidas Era Is Officially Ending",
+      "author": "Logan Fairbrother",
+      "publication": "Hypebeast",
+      "date": "2025-12-11",
+      "type": "article",
+      "url": "https://hypebeast.com/2025/12/fear-of-god-adidas-partnership-ending-jerry-lorenzo-interview-info"
+    },
+    {
+      "title": "Fear Of God Athletics: A Look Back At What Never Came To Be",
+      "author": "Lois Sakany",
+      "publication": "Snobette",
+      "date": "2024-07-29",
+      "type": "article",
+      "url": "https://snobette.substack.com/p/fear-of-god-athletics-a-look-back"
+    },
+    {
+      "title": "Review of In the Wake: On Blackness and Being by Christina Sharpe",
+      "author": "Dana Horton",
+      "publication": "Lateral",
+      "date": "2018",
+      "type": "review",
+      "url": "https://csalateral.org/reviews/in-the-wake-blackness-being-sharpe-horton/"
+    },
+    {
+      "title": "In the Wake: On Blackness and Being",
+      "author": "Christina Sharpe",
+      "publication": "Duke University Press",
+      "date": "2016",
+      "type": "book",
+      "url": "https://humanrights.uchicago.edu/virtual-library/citation/wake-blackness-and-being"
+    }
+  ]
+}

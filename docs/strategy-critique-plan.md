@@ -179,3 +179,8 @@ outcome is reasoned from what can be seen, and move on.
 - 2026-12-26: fast-ss10, a new show written in this format from the start.
   No sales figures are published, and the text says so. 132 shows on the new
   format.
+- 2026-12-26: round 22, eight new shows written in this format from the
+  start (bode-ss20, kenzo-aw22, diesel-aw23, wales-bonner-aw23,
+  fear-of-god-aw23, chloe-aw24, tom-ford-aw25, ralph-lauren-aw18). Bode,
+  Kenzo and Wales Bonner publish no sales, and the text says so. 140 shows on
+  the new format.

@@ -1,0 +1,581 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "diesel-aw23",
+  "title": "Diesel AW 2023",
+  "subtitle": "The mountain of condoms",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Glenn Martens sent Diesel past a mountain of 200,000 condom boxes in Milan. Denim was burned, peeled, bleached and turned into boots, while giant smiling mouths stretched across tops and skirts.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Cracked Diesel Letters",
+          "description": "The name breaks through the black leather in huge worn letters."
+        },
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Rubbed Leather Sleeves",
+          "description": "Pale marks at the elbow and cuff suggest years of use."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Jeans Over the Foot",
+          "description": "The denim piles up at the ankle and hides the shoe completely."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Faded Ribbed Top",
+          "description": "Blue dye is washed unevenly along the ribs until it looks like denim."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "White Creases on Jeans",
+          "description": "Bleached lines spread from the hip where cloth normally folds."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Denim Pointed Boot",
+          "description": "The trouser leg runs into a sharp toe without any visible border."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Large Pinstriped Blazer",
+          "description": "Wide square shoulders make an office jacket look borrowed."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Partner Logo T-Shirt",
+          "description": "The mark of the condom maker sits on a washed grey shirt."
+        },
+        {
+          "x": 46,
+          "y": 55,
+          "label": "Wrapped Short Skirt",
+          "description": "The skirt crosses over like half a jacket and shows bleached creases."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Suit Cloth Zip Jacket",
+          "description": "Thin office stripes are used for the shape of a casual jacket."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Creases Like Old Jeans",
+          "description": "Pale folds are treated into suiting as if it were denim."
+        },
+        {
+          "x": 68,
+          "y": 54,
+          "label": "Small Black Pouch",
+          "description": "A soft dark bag is held in the hand like a wallet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Long Worn Leather Coat",
+          "description": "Brown leather with rubbed edges falls almost to the ankle."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Dissolving T-Shirt",
+          "description": "Printed cotton is thinned until it looks like torn skin."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Jeans Turned to Net",
+          "description": "A chemical eats the denim away and leaves a fine mesh in places."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Denim Breaking Over Pile",
+          "description": "Blue strips split open and let thick cream wool grow through."
+        },
+        {
+          "x": 51,
+          "y": 16,
+          "label": "Curly Cream Collar",
+          "description": "Soft shearling stands high around the bare neck."
+        },
+        {
+          "x": 46,
+          "y": 65,
+          "label": "Pale Loose Jeans",
+          "description": "Almost white trousers calm the wild surface above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Tufted Pink Knit",
+          "description": "Loose pink threads stand out in slanting rows over a dark ground."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Glitter Leg Boots",
+          "description": "Shiny boots climb the thigh and replace trousers."
+        },
+        {
+          "x": 68,
+          "y": 75,
+          "label": "Quilted Hanging Bag",
+          "description": "A pale bag with stitched triangles swings on a long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Weathered Grey Jacket",
+          "description": "A hooded sports jacket looks bleached by rain and sun."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Wide Dusty Trousers",
+          "description": "The trousers share the faded grey and swallow the leg."
+        },
+        {
+          "x": 47,
+          "y": 94,
+          "label": "Yellow Toe",
+          "description": "One bright shoe tip is the only strong colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 32,
+          "label": "Cracked Yellow Surface",
+          "description": "Fine dark lines run over the jacket like old paint on a door."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Heavy Knee Panels",
+          "description": "Extra seams at the knee come from motorcycle trousers."
+        },
+        {
+          "x": 54,
+          "y": 44,
+          "label": "Black Belt",
+          "description": "A thin black belt cuts the peeling set in two."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Rust Coloured Jacket",
+          "description": "Copper and green stains make cloth look like old metal."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Eroded Grey Top",
+          "description": "A worn printed shirt sits between the metallic fronts."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Metallic Trousers",
+          "description": "The rust effect goes on down the leg and shines in the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Crinkled Zip Top",
+          "description": "Pink cloth puckers all over like skin after a bath."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Peeling Long Skirt",
+          "description": "Strips lift from the surface and end in raw edges."
+        },
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Soft Bag Under the Arm",
+          "description": "The bag is made of the same crumpled cloth and almost disappears."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 35,
+          "label": "Burned Leather Jacket",
+          "description": "Orange, white and black patches look like the result of a fire."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Blistered Pink Trousers",
+          "description": "The narrow trousers have a raised and wrinkled surface."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Green Belt",
+          "description": "A dull green belt separates the burned jacket from the pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Sun Bleached Blazer",
+          "description": "A sand coloured jacket has uneven stripes of lost colour."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Washed Green Top",
+          "description": "A close top fades from green to grey across the chest."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Matching Faded Jeans",
+          "description": "The jeans repeat the jacket and make a suit out of denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Crushed Golden Coat",
+          "description": "Heated film shrinks into hard folds and shines like metal."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "High Closed Collar",
+          "description": "The crumpled cloth climbs to the chin like a sleeping bag."
+        },
+        {
+          "x": 56,
+          "y": 87,
+          "label": "Soft Olive Trouser Hem",
+          "description": "Plain cotton trousers appear only below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Painted Fur Under Plastic",
+          "description": "Coloured stripes of old fur are sealed below a shining skin."
+        },
+        {
+          "x": 33,
+          "y": 25,
+          "label": "Very Large Shoulder",
+          "description": "The coat widens at the top until the body looks small."
+        },
+        {
+          "x": 54,
+          "y": 82,
+          "label": "Shimmering Slouch Boots",
+          "description": "Golden boots fall in loose folds around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Smiling Mouth Top",
+          "description": "A photograph of teeth and lips covers the chest and bends with it."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Second Smile on Skirt",
+          "description": "A blue lipped mouth is stretched across a narrow skirt."
+        },
+        {
+          "x": 70,
+          "y": 62,
+          "label": "Small Black Bag",
+          "description": "A black bag with loose straps hangs beside the bright print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-17.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Crinkled Blue Coat",
+          "description": "A long pale coat has a surface like dried paper."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Shirt in the Same Blue",
+          "description": "A faded shirt sits under the coat and extends the colour."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Trousers Fading to White",
+          "description": "The blue drains away as it moves down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Teeth Across the Chest",
+          "description": "A row of white teeth is pulled wide over a sweater."
+        },
+        {
+          "x": 66,
+          "y": 28,
+          "label": "Red Logo Sleeve",
+          "description": "The name of the house runs down one arm on bright red."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Giant Letters on Jeans",
+          "description": "Huge letters are worn into the leg of grey denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Lightning on a Bomber",
+          "description": "White sharp marks cross a grey padded jacket."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Slogan on the Waist",
+          "description": "The slogan of the season is printed in letters of a sports team."
+        },
+        {
+          "x": 46,
+          "y": 78,
+          "label": "Yellow Letter Strip",
+          "description": "A bright band with letters runs down the lower leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/diesel-aw23/diesel-aw23-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Bright Blue Hoodie",
+          "description": "Strong blue sportswear glows in the middle of the look."
+        },
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Coat of Loose Threads",
+          "description": "Dark scraps and hanging yarn make the coat look unravelled."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Denim Boots Below Shorts",
+          "description": "Jeans end in pointed boots under loose sports shorts."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Diesel",
+    "designer": "Glenn Martens",
+    "era": "2020s",
+    "politics": "The Body",
+    "theories": "Bodily Autonomy and Transgression | Consumer Culture & Capitalism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Denim | Distressed & Coated Fabrics | Leather & Skins",
+    "geography": "Milan",
+    "anatomy": "Surface Erosion and Degradation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Diesel is an Italian denim label founded by Renzo Rosso. The Belgian designer Glenn Martens has been its creative director since October 2020.\n\nThis show took place on 22 February 2023, the first day of the women's collections in Milan. A mountain of 200,000 boxes of condoms stood behind a red runway. They came from the maker Durex, and guests had received packets as part of the invitation. Diesel promised to give away hundreds of thousands more in its shops in April, when a small collection made with Durex went on sale.\n\nThe clothes came from experiments with heat, bleach and chemicals. In the devoré method a chemical eats away part of the fibres, so jeans dissolve into a thin net in places (look 5). Shearling was joined to denim and torn open at the surface (look 6). Pinstriped suiting received the pale creases of old jeans (look 4). Linings of recycled nylon were covered in plastic and heated until they shrank and crumpled. Fur left over from earlier production was painted, laid under plastic and heated too. Biker jackets were burned with a torch.\n\nJeans ran down over the foot and became boots (look 2). Knits had long loose tufts like dyed hair that is growing out (look 7). The last part of the show was brighter. Distorted photographs of smiling mouths covered a top, a skirt and a sweater (looks 16 and 18), and sportswear carried the slogan of the season, Sucsexful Living, a play on the old Diesel line about successful living.",
+    "strategy": "Diesel sells jeans to a very large public, and most people will never read a runway review. The set was designed for them. A mountain of condoms can be explained in five words, and newspapers that ignore fashion week reported it.\n\nThe partnership was useful to both sides. Durex received a glamorous stage. Diesel received a serious subject, safe sex, that suits the loud advertising of its past, and it also received a reason to bring people into shops. The free packets were handed out in April, in the same month as a small collection with prices from 95 to 225 dollars. So the show, the gift and the product were one plan with three steps.\n\nThe experimental pieces play a different role. A torched jacket will sell in tiny numbers, but it tells young customers that the ordinary jeans next to it come from an adventurous house.\n\nThe figures support the method. The parent group reported that Diesel grew by 13.1 percent in 2023. Women's clothes had reached almost half of sales, and more than a third of customers belonged to Generation Z. The group also opened 15 new Diesel stores and names the 1DR handbag as a leading product. One show cannot take credit for all of this, because price, shops and bags did much of the work.\n\nOur verdict is that this was one of the best marketing ideas of its year. Its cost is that many people remember the boxes and could not describe a single garment.",
+    "critique": "The surfaces in this collection are extraordinary, and the shapes underneath are mostly ordinary.\n\nPeople talked about the condoms, and that is a pity. The real achievement is that Martens treats denim the way a painter treats a wall. Look 6 is the proof. The jacket seems to be rotting and growing at the same time, with blue cloth breaking open over cream pile. Look 11 is even better, because the crinkled pink skirt looks like skin after a long bath and is still elegant. Look 14 turns a cheap crushed film into something close to gold brocade.\n\nTake the surface away and the cutting is less brave. Look 1 is a biker jacket with jeans. Look 13 is a blazer with jeans. This may be deliberate, since a familiar shape lets the damage speak, but after twenty looks we wanted one new silhouette.\n\nThe mouths in looks 16 and 18 divide us. They are funny and slightly frightening, as an advertisement would be if it became too happy. They also shout a joke that the clothes had already told more quietly.\n\nThere is a bigger objection. Damage takes heat, chemicals and work, and here all of it is used to make new clothes look worn out. The recycled linings are welcome, and they do not cancel that thought.\n\nWhat will last is the attitude to fabric. Martens moved the experiments of a small studio into a mass denim label, and many others have since tried to copy the effect.",
+    "theory": "Gayle Rubin is an American anthropologist, someone who studies how human groups live and what they believe. In 1984 she published an essay called Thinking Sex. It asks a simple question. Why are some kinds of sex treated as natural and moral, while others are treated as shameful, even when nobody is harmed?\n\nHer answer is that societies build a ladder. The approved forms stand at the top, the despised ones at the bottom, and people begin to think that the ladder comes from nature. Rubin wanted an ethics without this ranking. Variety should be accepted without shame, and what counts is how people treat each other. Think of a pharmacy. Cough syrup stands by the door, and condoms are sometimes placed behind the counter. Nobody has said anything, yet the customer who must ask for them has learned where they belong.\n\nFashion takes part in this ranking, because clothes tell others how much of the body may be noticed. Diesel attacks it through scale. The product that people hide in a pocket became a mountain that nobody could avoid, and it loses its shame because it is simply everywhere. The clothes repeat the gesture. In look 5 the denim dissolves and shows the leg, because the hole is presented as a luxury technique and not as an accident. In look 19 the slogan about sex sits on sports shorts, because the subject is treated as being as normal as a team name.\n\nRubin has opponents. Other feminists found her too permissive and argued that she worried too little about power and harm. The show also needs a limit, because a company was selling clothes. Freedom from shame is a good idea, and here it came with a price tag and two logos."
+  },
+  "vibes": [
+    "undone and unfinished",
+    "collaborations",
+    "logos",
+    "pictures on clothes",
+    "unexpected materials"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/diesel/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Diesel Fall 2023 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-02-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/diesel"
+    },
+    {
+      "title": "Diesel Fall 2023 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2023-02-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/diesel/slideshow/collection"
+    },
+    {
+      "title": "Diesel FW23 Is Shredded, Lubricated, and Sexually Protected",
+      "author": "Andrea Sacal",
+      "publication": "Hypebeast",
+      "date": "2023-02-22",
+      "type": "review",
+      "url": "https://hypebeast.com/2023/2/diesel-fall-winter-2023-milan-fashion-week-runway"
+    },
+    {
+      "title": "Diesel Fall 2023 Fashion Show Review",
+      "author": "Angela Baidoo",
+      "publication": "The Impression",
+      "type": "review",
+      "url": "https://theimpression.com/diesel-fall-2023-fashion-show-review/"
+    },
+    {
+      "title": "Diesel's FW23 Runway Show Took Place on a Mountain of Condoms",
+      "author": "Navi Ahluwalia",
+      "publication": "Hypebae",
+      "date": "2023-02-22",
+      "type": "article",
+      "url": "https://hypebae.com/2023/2/diesel-milan-fashion-week-fall-winter-23-runway-show-images-details"
+    },
+    {
+      "title": "Diesel FW23's Durex Collaboration Promotes Sucsexful Living",
+      "author": "Eric Brain",
+      "publication": "Hypebeast",
+      "date": "2023-04-13",
+      "type": "article",
+      "url": "https://hypebeast.com/2023/4/diesel-durex-fall-winter-2023-collaboration-condoms-glenn-martens-for-sucsexful-living"
+    },
+    {
+      "title": "The OTB Group presents its results at 31 December 2023",
+      "publication": "OTB Group",
+      "date": "2024-02-16",
+      "type": "press-release",
+      "url": "https://www.otb.net/en/news/the-otb-group-presents-its-results-at-31-december-2023"
+    },
+    {
+      "title": "Diesel Parent OTB Reports 2023 Sales Gains, CEO Confirms IPO Plans",
+      "author": "Luisa Zargani",
+      "publication": "WWD",
+      "date": "2024-02-16",
+      "type": "article",
+      "url": "https://ca.style.yahoo.com/diesel-parent-otb-reports-2023-050100393.html"
+    },
+    {
+      "title": "Feminist Perspectives on Sex Markets",
+      "author": "Lori Watson",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2026-07-17",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/feminist-sex-markets/"
+    },
+    {
+      "title": "Deviations: A Gayle Rubin Reader",
+      "author": "Gayle S. Rubin",
+      "publication": "Duke University Press",
+      "date": "2011-11-28",
+      "type": "book",
+      "url": "https://dukeupress.edu/deviations"
+    }
+  ]
+}

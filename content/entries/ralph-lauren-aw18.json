@@ -1,0 +1,572 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ralph-lauren-aw18",
+  "title": "Ralph Lauren AW 2018",
+  "subtitle": "Fifty years in Central Park",
+  "year": 2018,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "For his fiftieth anniversary Ralph Lauren covered a terrace in Central Park with old carpets and sent out more than a hundred looks. Velvet patchwork, tweed, denim and college jackets told his private version of America.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Number 67 on Grey",
+          "description": "Large dark numbers turn a soft grey sweater into a team shirt."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Striped Sports Sleeves",
+          "description": "Black and wine red bands cover the arms like a rugby shirt."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Silver Fringe Skirt",
+          "description": "Shining threads hang from a long skirt and move like water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Red Blanket Pattern",
+          "description": "Sharp shapes in red, black and cream recall woven blankets."
+        },
+        {
+          "x": 62,
+          "y": 33,
+          "label": "Golden Crest",
+          "description": "A stitched emblem shines on the chest of the cardigan."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Black Tulle Skirt",
+          "description": "A light dark skirt floats under the heavy knit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-03.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 42,
+          "label": "Coat of Many Checks",
+          "description": "Different plaids are joined into one long patchwork coat."
+        },
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Dark Velvet Lapel",
+          "description": "A wide soft collar frames the open neck."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Worn Leather Trousers",
+          "description": "Dark brown leather brings the road into a formal coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Large Brown Sweater",
+          "description": "A thick ribbed knit falls over the hip."
+        },
+        {
+          "x": 53,
+          "y": 41,
+          "label": "Wide Leather Belt",
+          "description": "A belt with a big buckle gives the sweater a waist."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Skirt of Velvet Scraps",
+          "description": "Violet, blue and orange pieces are sewn together like a quilt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-05.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Brown Plush Overcoat",
+          "description": "A heavy soft coat hangs open to the knee."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Tweed Waistcoat",
+          "description": "A full tweed suit is buttoned neatly under the coat."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Straight Tweed Trousers",
+          "description": "The dull green cloth falls cleanly over brown shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-06.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Old Tweed Jacket",
+          "description": "A country jacket with a leather patch is worn over work clothes."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Denim Overalls",
+          "description": "Blue workman overalls replace the usual shirt front."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Flat Wool Cap",
+          "description": "A round cap adds the air of an old street photograph."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 45,
+          "label": "Patchwork Tweed Coat",
+          "description": "Several brown and grey checks meet in a very long coat."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Golden Royal Letters",
+          "description": "A crown and curling initials are stitched on a black sweater."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Brown Velvet Trousers",
+          "description": "Soft velvet shines quietly below the rough wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Army Pocket on Knit",
+          "description": "A green cloth pocket is sewn to the front of a sweater."
+        },
+        {
+          "x": 43,
+          "y": 24,
+          "label": "Loose Dark Hood",
+          "description": "The hood gives an evening look the ease of sport."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Shimmering Printed Skirt",
+          "description": "Metal threads run through a long skirt in faded colours."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Embroidered Chest Badge",
+          "description": "A dense golden badge decorates a rough brown cardigan."
+        },
+        {
+          "x": 51,
+          "y": 63,
+          "label": "Sequin Skirt",
+          "description": "Pale golden sequins cover a skirt that ends below the knee."
+        },
+        {
+          "x": 49,
+          "y": 92,
+          "label": "Laced Black Boots",
+          "description": "Heavy boots keep the glitter on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-10.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 60,
+          "label": "Long Blanket Coat",
+          "description": "Large woven shapes in violet and cream run down to the calf."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Dark Velvet Dress",
+          "description": "A plain purple black dress lets the coat speak."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Belt With Chain",
+          "description": "A leather belt with a small chain sits low on the velvet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Blanket Pattern Jacket",
+          "description": "Triangles in brown and red cover a short work jacket."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Faded Denim Shirt",
+          "description": "A blue shirt with a red scarf fills the open front."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Mustard Suede Trousers",
+          "description": "Soft yellow brown trousers fall over western boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Long Blue Velvet Coat",
+          "description": "Deep blue velvet closes with two rows of buttons."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Golden Stitched Collar",
+          "description": "Heavy gold thread covers the collar like a uniform."
+        },
+        {
+          "x": 69,
+          "y": 48,
+          "label": "Golden Cuff",
+          "description": "The same embroidery circles the end of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Black Velvet Jacket",
+          "description": "A fitted jacket with raised shoulders looks like an old riding coat."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Patchwork Trousers",
+          "description": "Wine red, gold and blue scraps cover the leg."
+        },
+        {
+          "x": 51,
+          "y": 6,
+          "label": "Simple Black Cap",
+          "description": "A knitted cap makes the rich velvet casual."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Velvet Quilt Top",
+          "description": "Many small velvet pieces meet at sharp angles."
+        },
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Golden Green Piece",
+          "description": "One bright metallic patch catches the light in the middle."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Matching Long Skirt",
+          "description": "The patchwork continues down a very narrow shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 29,
+          "label": "Rust Velvet Bodice",
+          "description": "A close top with long sleeves glows like copper."
+        },
+        {
+          "x": 46,
+          "y": 39,
+          "label": "Large Silver Buckle",
+          "description": "A western buckle joins the velvet top and the skirt."
+        },
+        {
+          "x": 43,
+          "y": 65,
+          "label": "Bands of Velvet",
+          "description": "Green, red and blue strips open into a wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Knitted Polo Bear",
+          "description": "A bear in blue jeans stands on the front of a grey sweater."
+        },
+        {
+          "x": 34,
+          "y": 38,
+          "label": "Open Grey Parka",
+          "description": "A loose outdoor jacket slides from the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Dark Velvet Trousers",
+          "description": "Wide soft trousers turn sportswear into evening clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-17.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 23,
+          "label": "Tiger Head Badge",
+          "description": "A roaring tiger is stitched on a green college jacket."
+        },
+        {
+          "x": 60,
+          "y": 28,
+          "label": "Yellow Letter Patch",
+          "description": "A big letter marks the chest like the prize of a sports team."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Pleated Cream Trousers",
+          "description": "High trousers with deep folds narrow above cowboy boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-18.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 32,
+          "label": "Cardigan in Two Halves",
+          "description": "One side is wine red and the other dark green."
+        },
+        {
+          "x": 74,
+          "y": 33,
+          "label": "Blazer With White Edge",
+          "description": "White braid outlines a navy club jacket over a college sweater."
+        },
+        {
+          "x": 71,
+          "y": 64,
+          "label": "Camouflage Trousers",
+          "description": "Army cloth is rolled up above polished shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-19.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Jacket Full of Badges",
+          "description": "Flags, crests and numbers cover a green army shirt jacket."
+        },
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Large Red Letter",
+          "description": "A tall red letter stands beside the buttons."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Grey Flannel Trousers",
+          "description": "Quiet grey office trousers balance the noisy green jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ralph-lauren-aw18/ralph-lauren-aw18-20.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 29,
+          "label": "Polo Across the Chest",
+          "description": "White letters run over a padded jacket in red and black."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Race Number 1992",
+          "description": "A white cloth with a number recalls a ski race."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Red Ski Trousers",
+          "description": "Loose bright trousers have black panels at the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Ralph Lauren",
+    "designer": "Ralph Lauren",
+    "era": "2010s",
+    "politics": "Class & Taste",
+    "theories": "Signs and Myths (Barthes) | Narrative Curation",
+    "gender": "Womenswear | Menswear",
+    "materials": "Velvet | Prints, Checks & Patchwork | Wool & Tweed",
+    "geography": "New York",
+    "anatomy": "Topographic Layering | Historical Pastiche",
+    "format": "Site-Specific",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Ralph Lauren grew up in the Bronx, in a family that had come from Belarus. He began in 1967 with wide, colourful neckties. By 2018 he was 78 years old, and his company had existed for half a century.\n\nThe anniversary show was held on the evening of Friday 7 September 2018 at Bethesda Terrace, a stone hall with wide stairs beside a fountain in Central Park. Old style trolley cars brought the guests. The floor was covered with oriental carpets, and the benches were dressed in velvet. Before the show people walked through a mirrored structure with more than 400 images from the archive. Hillary Clinton, Oprah Winfrey and Kanye West came, and so did the designers Calvin Klein, Donna Karan and Diane von Furstenberg. More than 500 people stayed for dinner, and Winfrey gave a toast.\n\nOver a hundred looks came down the stairs in two parts. The first was the women's collection, mixed with men in tweed and leather. Velvet was cut into patchwork like an old American quilt (looks 13 and 14). Fringe and sequins were worn with thick sweaters (looks 1 and 9). Army cloth, flannel and blanket patterns followed (looks 2, 8 and 10).\n\nThe second part belonged to Polo. There were bears knitted into sweaters (look 16), college jackets full of badges (looks 17 and 19), and a red ski suit with the number 1992 (look 20). Models of many ages took part, some from the early campaigns, and many children walked in this second part.",
+    "strategy": "An anniversary is a dangerous thing for a company, because it can look like a farewell. Ralph Lauren the company was in the middle of a repair. It was cutting back its discounts and raising its prices, so the name had to feel desirable again at full price.\n\nThe evening was built as one enormous advertisement. A public park, a staircase and famous friends supplied pictures that no studio could make. The archive gave the press fifty years of stories. The clothes were arranged so that every line of the business appeared, from the expensive women's collection to the sweatshirts of Polo.\n\nThe company measured the effect and reported it to its shareholders. Marketing spending in that quarter was more than 30 percent higher than a year before, and the company claimed nearly 30 percent of all the online impressions of New York Fashion Week. Total revenue rose by 1.6 percent to 1,690.9 million dollars. Asia grew by 12.8 percent, North America by 1.4, and Europe fell slightly. In North America digital sales in comparable shops rose by 9 percent.\n\nThese numbers are modest, and one evening cannot be separated from everything else.\n\nOur verdict is that the plan worked as a renewal of the myth. It reminded the world that this company had invented a complete way of living long before the word lifestyle became empty. The cost was high, and the event sold the past much more strongly than any new idea.",
+    "critique": "This is a magnificent party and an uneven collection.\n\nThe usual praise is that Ralph Lauren has never changed. We think this is only half true, and the better half is what he does with texture. Look 14 is made of hundreds of velvet pieces in violet, green and wine red, and it is as rich as a church window. In look 1 a grey sports sweater meets a skirt of silver fringe, and the evening suddenly feels easy. Look 5 is the most honest outfit here. A brown coat, a tweed suit with a waistcoat and a small tie are worn so easily that they seem to have hung in the same wardrobe for years.\n\nThe size of the show weakens it. More than a hundred looks cannot all be necessary, and the college jackets with badges begin to look like a very good museum shop.\n\nThere is a more serious problem. Looks 2, 10 and 11 borrow blanket patterns that recall Native American weaving. They are presented as part of a general American romance, and nobody is named or thanked in the reports that we read. A designer who tells the story of a country should say who made its patterns.\n\nYet his influence is hard to exaggerate. The child of an immigrant family looked at the clothes of rich families and cowboys, and offered them to everybody as a dream that could be bought. Many of today's houses sell a world and not a garment. He built the model that they follow.",
+    "theory": "Eric Hobsbawm was a British historian. With Terence Ranger he edited The Invention of Tradition (1983), a book of essays that changed how people look at old customs.\n\nThe argument is simple and a little shocking. Many traditions that seem ancient are quite recent, and somebody created them for a purpose. The famous example is Scottish. The kilt as we know it goes back to the 18th century, and the idea that each family has its own tartan was fixed even later. An invented tradition gives people a past that they can share, and it often appears when real life is changing fast. A school that opens with a coat of arms and a Latin motto is doing the same thing on its first day.\n\nRalph Lauren is a master of this, because he designs the past together with the clothes. The golden initials under a crown in look 7 look like the arms of a noble family, although they belong to a company. The jackets in looks 17 and 19 carry the badges of teams and clubs, and they feel like memories because everything about them is right except that the team is the brand itself. Look 5 works more quietly. The tweed suit suggests a country house that came down through generations, because the cloth is thick and the colours are dull, as if time had chosen them.\n\nThe word invention should not be heard as an insult. One historian calls such traditions pastiche, but people truly weep at them. The danger is what disappears. A beautiful invented past can cover a real one, and in this show the makers of the original blankets are nowhere to be seen."
+  },
+  "vibes": [
+    "historic and grand venues",
+    "family and memory",
+    "tartan and checks",
+    "logos",
+    "hometown and heritage"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/ralph-lauren/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Ralph Lauren Fall 2018 Ready-to-Wear Collection",
+      "author": "Chioma Nnadi",
+      "publication": "Vogue Runway",
+      "date": "2018-09-08",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/ralph-lauren"
+    },
+    {
+      "title": "Ralph Lauren Fall 2018 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2018-09-08",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/ralph-lauren/slideshow/collection"
+    },
+    {
+      "title": "Ralph Lauren marks 50th anniversary with glamorous Central Park bash",
+      "author": "Jocelyn Noveck",
+      "publication": "KATU",
+      "date": "2018-09-08",
+      "type": "article",
+      "url": "https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash"
+    },
+    {
+      "title": "Ralph Lauren Celebrates 50 Years With an Epic Retrospective Runway Show in Central Park",
+      "author": "Leah Chernikoff",
+      "publication": "ELLE",
+      "date": "2018-09-08",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/ralph-lauren-celebrates-50-years-144700923.html"
+    },
+    {
+      "title": "An Evening in Central Park",
+      "publication": "Ralph Lauren",
+      "type": "press-release",
+      "url": "https://corporate.ralphlauren.com/rl50_evening"
+    },
+    {
+      "title": "Ralph Lauren Reports Second Quarter Fiscal 2019 Results",
+      "publication": "Ralph Lauren Corporation",
+      "date": "2018-11-06",
+      "type": "press-release",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001037038/000095014218002154/eh1801189_ex9901.htm"
+    },
+    {
+      "title": "Ralph Lauren",
+      "author": "Jennifer L. Campbell",
+      "publication": "EBSCO Research Starters",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/biography/ralph-lauren"
+    },
+    {
+      "title": "Pastiche",
+      "author": "Norman Stone",
+      "publication": "London Review of Books",
+      "date": "1983-07-21",
+      "type": "review",
+      "url": "https://lrb.co.uk/v05/n13/norman-stone/pastiche"
+    },
+    {
+      "title": "The Invention of Tradition",
+      "author": "Danny Yee",
+      "publication": "Danny Yee's Book Reviews",
+      "date": "1995-08",
+      "type": "review",
+      "url": "https://dannyreviews.com/h/The_Invention_of_Tradition.html"
+    }
+  ]
+}

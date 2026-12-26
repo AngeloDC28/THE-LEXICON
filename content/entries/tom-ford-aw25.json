@@ -1,0 +1,605 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "tom-ford-aw25",
+  "title": "Tom Ford AW 2025",
+  "subtitle": "Haider Ackermann's first show",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Haider Ackermann took over from Tom Ford with a slow, dim evening in Paris. Black leather came first, then suits in acid yellow, mint and ice blue, worn by men and women with the same cool confidence.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Slanted Biker Zip",
+          "description": "A silver zip crosses the chest of a small black jacket."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Tapered Leather Trousers",
+          "description": "Soft black leather narrows towards the ankle above high heels."
+        },
+        {
+          "x": 34,
+          "y": 58,
+          "label": "Dark Textured Bag",
+          "description": "A flat bag with a rough surface hangs beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "White Crocodile Surface",
+          "description": "The simplest T-shirt is made in one of the most precious skins or its copy."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "High Black Leather",
+          "description": "Black leather trousers sit high and make the legs very long."
+        },
+        {
+          "x": 32,
+          "y": 54,
+          "label": "Single Long Glove",
+          "description": "Only one hand is covered, like that of a motorcycle rider."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 38,
+          "label": "Shining Leather Overcoat",
+          "description": "A long tailored coat is made in smooth black leather."
+        },
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Leather Shirt Below",
+          "description": "A second layer of leather fills the open collar."
+        },
+        {
+          "x": 33,
+          "y": 49,
+          "label": "Narrow White Cuff",
+          "description": "A thin white line separates the black sleeve from the glove."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Close Leather Collar",
+          "description": "The coat closes softly at the neck without a lapel."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Pinned at the Waist",
+          "description": "One small fastening gathers the leather and lets the front fall open."
+        },
+        {
+          "x": 46,
+          "y": 57,
+          "label": "Pale Inside Line",
+          "description": "A light strip shines between the black fronts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "High Wrapped Collar",
+          "description": "Cream wool folds over the throat and stands up on one side."
+        },
+        {
+          "x": 42,
+          "y": 35,
+          "label": "Small Metal Clasp",
+          "description": "A thin pin holds the whole jacket together at the waist."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Cream Wool Trousers",
+          "description": "Loose trousers narrow at the ankle in the same pale cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Large Cream Overcoat",
+          "description": "A double-breasted coat falls wide from the shoulder."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Soft Cream Sweater",
+          "description": "A plain knit repeats the colour of the coat."
+        },
+        {
+          "x": 54,
+          "y": 65,
+          "label": "Black Leather Leg",
+          "description": "Hard shining leather appears between the soft fronts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 50,
+          "label": "Grey Brown Robe Coat",
+          "description": "A long wool coat wraps the body like a dressing gown."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Very Thin Belt",
+          "description": "A narrow leather belt closes the heavy cloth."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Dotted Dark Tie",
+          "description": "A shirt and tie remain strict inside the soft coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Cognac Biker Jacket",
+          "description": "Warm brown leather is polished until it looks wet."
+        },
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Belts at the Hip",
+          "description": "Thin straps circle the waist where jacket and trousers meet."
+        },
+        {
+          "x": 44,
+          "y": 62,
+          "label": "Brown Leather Trousers",
+          "description": "The same leather continues to the boot and makes a full suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Fuzzy Golden Jacket",
+          "description": "Long mohair hairs blur the outline of a tailored jacket."
+        },
+        {
+          "x": 62,
+          "y": 30,
+          "label": "White Flower",
+          "description": "A pale flower is pinned to the chest as for an evening party."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Tight Black Leather",
+          "description": "Dark shining legs make the soft jacket look even softer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Red Scaled Coat",
+          "description": "Dark red leather carries the pattern of snake skin."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Tiny Waist Belt",
+          "description": "A thin belt pulls the coat in at the narrowest place."
+        },
+        {
+          "x": 33,
+          "y": 58,
+          "label": "Red Clutch Bag",
+          "description": "The bag repeats the red so exactly that it joins the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 29,
+          "label": "Pale Blue Shirt",
+          "description": "A stiff shirt has full sleeves and an open neck."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "High Narrow Waist",
+          "description": "A slim black belt marks the top of very high trousers."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Long Black Trousers",
+          "description": "A sharp crease draws one line from waist to shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Blue Silk Robe",
+          "description": "A shining dressing gown is worn as an evening coat."
+        },
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Black Shawl Collar",
+          "description": "A dark collar gives the robe the front of a dinner jacket."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Cream Silk Tassel",
+          "description": "Tassels swing from the ends of the belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Dusty Pink Jacket",
+          "description": "Sharp shoulders and a long front are softened by the colour."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Bright Green Blouse",
+          "description": "Pure green silk fills the jacket and closes at the neck."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Long Pink Trousers",
+          "description": "The trousers fall straight and break over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 29,
+          "label": "Acid Yellow Jacket",
+          "description": "Very square shoulders are cut in a shining yellow."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Dark Brown Blouse",
+          "description": "A slit runs down a brown silk blouse under the jacket."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Yellow Trousers",
+          "description": "High trousers extend the bright colour to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 33,
+          "label": "Mint Green Blazer",
+          "description": "A classic tailored jacket is made in the colour of ice cream."
+        },
+        {
+          "x": 49,
+          "y": 21,
+          "label": "Brown Shirt and Tie",
+          "description": "Dark warm tones hold the cold green in place."
+        },
+        {
+          "x": 36,
+          "y": 62,
+          "label": "Flat Black Folder Bag",
+          "description": "A thin leather bag is held like a file of papers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 19,
+          "label": "Sharp Lilac Shoulder",
+          "description": "The shoulder ends in a hard corner above all the movement."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Fine Fringe All Over",
+          "description": "Thousands of thin threads follow the body like rain."
+        },
+        {
+          "x": 58,
+          "y": 82,
+          "label": "Swinging Hem",
+          "description": "The fringe grows longer at the floor and floats behind the step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Folded High Neck",
+          "description": "Green satin climbs to the chin in soft folds."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Shining Green Front",
+          "description": "Light slides over the smooth cloth without any decoration."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Long Satin Column",
+          "description": "The dress falls to the floor in one closed shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-18.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Open Evening Shirt",
+          "description": "The stiff front of a formal shirt is left undone."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Jacket Over the Arm",
+          "description": "The dinner jacket is carried, as at the end of a long night."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "High Black Trousers",
+          "description": "The waist sits very high and lengthens the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-19.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 31,
+          "label": "Ice Blue Double-Breasted Suit",
+          "description": "Two rows of buttons close a pale blue jacket."
+        },
+        {
+          "x": 52,
+          "y": 24,
+          "label": "White Shirt and Tie",
+          "description": "White on white keeps the centre of the suit cool."
+        },
+        {
+          "x": 66,
+          "y": 53,
+          "label": "Black Leather Glove",
+          "description": "The dark glove gives a sweet colour a dangerous end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tom-ford-aw25/tom-ford-aw25-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Gathered Grey Dress",
+          "description": "Tiny folds cover the front like ripples on sand."
+        },
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Raised Ruffled Neck",
+          "description": "The gathers stand up at the throat like petals."
+        },
+        {
+          "x": 52,
+          "y": 82,
+          "label": "Narrow Long Skirt",
+          "description": "The dress stays close to the leg and spreads at the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Tom Ford",
+    "designer": "Haider Ackermann",
+    "era": "2020s",
+    "politics": "Gender & Fluidity | The Body",
+    "theories": "Gender Deconstruction | Affect Theory",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Silk & Satin | Wool & Tweed",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Salon Presentation",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Tom Ford sold his company in 2022 and left it in 2023. Peter Hawkings led the design for about a year. In September 2024 the house named Haider Ackermann, a French-Colombian designer, and Ford himself had chosen him.\n\nThe first show took place on the evening of Wednesday 5 March 2025 in the Pavillon Vendôme in Paris. The room was dark and lined with smoky mirrors. Guests sat on low sofas and drank martinis. The models walked slowly, close to the audience, and near the end Into My Arms by Nick Cave was played. Ford was present and embraced his successor.\n\nThe collection opened with leather in black, white and brown. There were biker jackets, long coats, and a T-shirt with the surface of crocodile skin (looks 1, 2 and 4). One long red coat shone like the skin of a snake (look 10). Then the light seemed to change. A pink suit was worn with a bright green blouse (look 13), another suit came in acid yellow (look 14), and a blazer in mint (look 15).\n\nEvening arrived without a border. A blue silk robe with tassels looked like something put on after a bath (look 12). One dinner jacket was not worn at all but carried over the arm (look 18). A lilac dress was covered from shoulder to floor in fine fringe (look 16). White flowers were pinned to some lapels (look 9), and many models wore dark glasses and leather gloves.",
+    "strategy": "The name on this label belongs to a person who has left, and that is the hardest problem in fashion. Tom Ford meant his own face, his own suits and his own idea of sex. Estée Lauder had bought the company for 2.8 billion dollars in 2022, mainly a beauty business, and the Zegna group has run the fashion since 2023. The clothes were needed to keep the perfume desirable.\n\nChoosing Ackermann was a careful answer. He was not a copy of the founder, but the founder had chosen him, so the change could be presented as a gift and not as a break. The show repeated that message. The room was small, the pace was slow, and Ford sat inside it and applauded. A nude portrait of the designer, released before the show, was a wink at the advertising of the past.\n\nThe prices speak to a tiny public. A coat was later listed at 16,690 euros and a jacket at 5,050.\n\nThe results so far are steady and not spectacular. Zegna reported 317.1 million euros for its Tom Ford business in 2025, a rise of less than one percent. In the last quarter sales in its own shops grew by 5 percent, while sales to other shops fell by 4. That suggests that the loyal customer likes the new clothes and that the wider market is still waiting.\n\nOur verdict is that the handover was one of the most elegant of recent years. It protected the name, and it has not yet made the business larger.",
+    "critique": "This is the best debut of its season because it understands that desire needs distance.\n\nThe founder's work was often direct. Skin was the subject. Ackermann covers the body and makes the covering exciting. Look 5 is only a cream jacket pulled to one side and closed with a small clasp, and it has more tension than an open neckline. Look 17 is a green satin column that hides everything from the chin to the floor. The colour does the rest.\n\nThe pairs of colour were much praised, and rightly. Pink with green in look 13 should be ugly. It works because the pink is dusty and the green is pure, so one of them always steps back.\n\nThe leather is less interesting. Looks 1 and 8 are beautifully cut, but a black or brown biker jacket is the easiest way to say danger. Some of those present felt that certain pieces were weaker than what Ford would have done, and in the plain leather suits we agree. An adviser also objected that the style is far from real life. We mind this less. A house that sells evening clothes is allowed to talk about the evening.\n\nWhat may last is the treatment of men and women. They wear the same gloves, the same glasses and nearly the same suits, and nobody makes a speech about it. The founder made sex loud. Ackermann has made it quiet and equal, and that feels like the more modern idea.",
+    "theory": "Anne Hollander was an American art historian who wrote about dress. Her book Sex and Suits (1994) defends an unexpected idea. She says that the plain tailored suit, which many people find boring, is the most modern and most erotic garment that Europe has produced.\n\nHer argument begins around 1800, when men gave up lace, silk and bright colours. The new suit did not show the body directly. It drew an ideal body in wool, with clear shoulders and a long leg, and it moved as the person moved. Women's clothes stayed theatrical for another century and only caught up in the 1920s. Think of a well wrapped present. The paper says nothing about the inside, but it follows the shape so exactly that you want to know.\n\nThis show can be read as a proof of her idea. In look 19 an ice blue suit covers the body completely, and it is seductive because the cut follows it so precisely. Looks 13 and 14 use the same garment with sharp shoulders and long trousers. Nothing in the cut says whether it was made for a man or a woman, because the suit has no owner any more. Look 18 shows the opposite moment. The jacket is off and the stiff evening shirt is open, and this feels intimate because we know what is missing.\n\nHollander has opponents. One scholar thought that she hardly considered drag or rebellious dress, and that clothes shared by men and women do not automatically change the rules about sex. Another found too many large claims. The show has the same limit. It offers equality in cut, at a price that very few men or women can pay."
+  },
+  "vibes": [
+    "first show at a house",
+    "sharp tailoring",
+    "bold colour",
+    "grand evening gowns",
+    "black and white"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/tom-ford/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Tom Ford Fall 2025 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2025-03-05",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/tom-ford"
+    },
+    {
+      "title": "Tom Ford Fall 2025 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2025-03-05",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/tom-ford/slideshow/collection"
+    },
+    {
+      "title": "Tom Ford Fall 2025: Haider Ackermann Wants to Seduce You",
+      "author": "Booth Moore",
+      "publication": "WWD",
+      "date": "2025-03-06",
+      "type": "review",
+      "url": "https://uk.style.yahoo.com/tom-ford-fall-2025-haider-075832485.html"
+    },
+    {
+      "title": "Haider Ackermann's Tom Ford debut balances modern sensuality with a respectful reinvention",
+      "author": "Don-Alvin Adegeest",
+      "publication": "FashionUnited",
+      "date": "2025-03-06",
+      "type": "review",
+      "url": "https://fashionunited.com/news/fashion/haider-ackermanns-tom-ford-debut-balances-modern-sensuality-with-a-respectful-reinvention/2025030764855"
+    },
+    {
+      "title": "Tom Ford Is Back To The Business Of Dressing (For The Party)",
+      "author": "Alexandra Hildreth",
+      "publication": "Hypebeast",
+      "date": "2025-03-05",
+      "type": "review",
+      "url": "https://hypebeast.com/2025/3/tom-ford-fall-winter-2025-runway-haider-ackermann-debut"
+    },
+    {
+      "title": "Paris Fashion Week Briefing: The real cost of a new creative director",
+      "author": "Zofia Zwieglinska",
+      "publication": "Glossy",
+      "date": "2025-03-07",
+      "type": "article",
+      "url": "https://www.glossy.co/fashion/luxury/paris-fashion-week-briefing-the-real-cost-of-a-new-creative-director"
+    },
+    {
+      "title": "Being happy and not afraid to admit it: meeting with Haider Ackermann",
+      "author": "Jo Ellison",
+      "publication": "Il Sole 24 Ore",
+      "date": "2025-11-06",
+      "type": "interview",
+      "url": "https://en.ilsole24ore.com/art/be-happy-and-dont-be-afraid-to-admit-it-meeting-haider-ackermann-AHi9ZIaD"
+    },
+    {
+      "title": "Ermenegildo Zegna closes 2025 with revenues of 1.91 billion euros, down 1.5 percent YoY",
+      "publication": "FashionUnited",
+      "date": "2026-02-02",
+      "type": "article",
+      "url": "https://fashionunited.com/news/business/ermenegildo-zegna-closes-2025-with-revenues-of-1-91-billion-euros-down-1-5-percent-yoy/2026020270354"
+    },
+    {
+      "title": "Ermenegildo Zegna Q4 Earnings Call Highlights",
+      "publication": "MarketBeat",
+      "date": "2026-02-02",
+      "type": "article",
+      "url": "https://finance.yahoo.com/news/ermenegildo-zegna-q4-earnings-call-185836687.html"
+    },
+    {
+      "title": "French-Colombian designer Haider Ackermann is the new creative director of Tom Ford",
+      "author": "Elise Morton",
+      "publication": "Euronews",
+      "date": "2024-09-05",
+      "type": "article",
+      "url": "https://www.euronews.com/culture/2024/09/05/french-colombian-designer-haider-ackermann-is-the-new-creative-director-of-tom-ford"
+    },
+    {
+      "title": "Unembraceable",
+      "author": "Peter Wollen",
+      "publication": "London Review of Books",
+      "date": "1995-10-19",
+      "type": "review",
+      "url": "https://www.lrb.co.uk/v17/n20/peter-wollen/unembraceable"
+    },
+    {
+      "title": "Killing Stripes",
+      "author": "Christopher Turner",
+      "publication": "London Review of Books",
+      "date": "2017-06-01",
+      "type": "review",
+      "url": "https://lrb.co.uk/v39/n11/christopher-turner/killing-stripes"
+    },
+    {
+      "title": "Sex and Suits, review",
+      "publication": "Kirkus Reviews",
+      "date": "1994",
+      "type": "review",
+      "url": "https://www.kirkusreviews.com/book-reviews/anne-hollander/sex-and-suits/print"
+    }
+  ]
+}

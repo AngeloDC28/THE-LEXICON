@@ -153,3 +153,4 @@ will be expanded to it in a later pass.
 | Round 20 (26 Dec 2026) | New shows, written with Theory from the start: Francesca Lake SS27, Dsquared2 AW15, Fendi couture AW16, Fendi AW19 | Carolyn Cooper, Philip Deloria, Pierre Nora, Foucault with Barthes |
 | Round 21 (26 Dec 2026) | New shows, written with Theory from the start: Off-White SS18, Y/Project SS18, Sacai SS19, Telfar AW19 | Nicolas Bourriaud, Alison Lurie, Koichi Iwabuchi, Elias Canetti |
 | Mark Fast (26 Dec 2026) | New show, written with Theory from the start: Mark Fast SS10 | Paolo Volonté |
+| Round 22 (26 Dec 2026) | New shows, written with Theory from the start: Bode SS20, Kenzo AW22, Diesel AW23, Wales Bonner AW23, Fear of God AW23, Chloé AW24, Tom Ford AW25, Ralph Lauren AW18 | Svetlana Boym, Dorinne Kondo, Gayle Rubin, Brent Hayes Edwards, Christina Sharpe, Elizabeth Wilson with Luc Boltanski and Ève Chiapello, Anne Hollander, Eric Hobsbawm |

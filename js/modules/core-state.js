@@ -118,23 +118,23 @@ export const taxonomyData = {
   designer: [
     'Aaron Esh','Alber Elbaz','Alessandra Rich','Alessandro Michele',
     'Alexander McQueen','Ann Demeulemeester','Arnaud Vaillant','Becca McCharen-Tran',
-    'Bora Aksu','Calvin Klein','Charlie Constantinou','Chitose Abe','Christian Lacroix',
+    'Bora Aksu','Calvin Klein','Charlie Constantinou','Chemena Kamali','Chitose Abe','Christian Lacroix',
     'Christopher Kane','Craig Green','Dan Caten','Daniel Fletcher','Daniel Lee',
     'Daniel Roseberry','Dean Caten','Demna Gvasalia','Dimitra Petsa','Domenico Dolce',
     'Dries Van Noten','Edeline Lee','Elie Saab','Emilia Wickstead',
-    'Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Foday Dumbuya',
-    'Francesca Lake','Gareth Pugh','Gianni Versace','Giorgio Armani','Glenn Martens','Gosha Rubchinskiy',
+    'Emily Adams Bode','Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Foday Dumbuya',
+    'Francesca Lake','Gareth Pugh','Gianni Versace','Giorgio Armani','Glenn Martens','Gosha Rubchinskiy','Grace Wales Bonner',
     'Haider Ackermann','Hannah Rose Dalton','Harris Reed','Hedi Slimane',
     'Helmut Lang','Hussein Chalayan','Iris van Herpen','Issey Miyake',
-    'Jack McCollough','Jake Burt','Jean Paul Gaultier','Jeremy Scott',
+    'Jack McCollough','Jake Burt','Jean Paul Gaultier','Jeremy Scott','Jerry Lorenzo',
     'John Galliano','Jonathan Anderson','Jun Takahashi','Junya Watanabe',
     'Kanye West','Karl Lagerfeld','Kerby Jean-Raymond','Kim Jones',
     'Lamine Badian Kouyaté','Laura Lowena','Lazaro Hernandez','Marc Jacobs',
     'Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose',
     'Miguel Adrover','Miuccia Prada','Molly Goddard','Mowalola Ogunlesi',
-    'Nicolas Ghesquière','Olivier Theyskens','Oscar Ouyang','Patrick McDowell',
+    'Nicolas Ghesquière','Nigo','Olivier Theyskens','Oscar Ouyang','Patrick McDowell',
     'Pauline Dujancourt','Petra Fagerström','Phoebe Philo','Pierpaolo Piccioli',
-    'Raf Simons','Rei Kawakubo','Riccardo Tisci','Richard Quinn',
+    'Raf Simons','Ralph Lauren','Rei Kawakubo','Riccardo Tisci','Richard Quinn',
     'Rick Owens','Robyn Lynch','Rolf Snoeren','Romeo Gigli',
     'Seán McGirr','Sébastien Meyer','Shayne Oliver','Simon Porte Jacquemus',
     'Simone Rocha','Stefan Cooke','Stefano Gabbana','Steven Raj Bhaskaran',
@@ -178,7 +178,7 @@ export const taxonomyData = {
     'Distressed & Coated Fabrics','3D Printing & Smart Textiles'
   ],
   geography: [
-    'London', 'Paris', 'Milan', 'Rome', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad'
+    'London', 'Paris', 'Milan', 'Rome', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad', 'Los Angeles'
   ],
   format: [
     'Runway', 'Theatrical Show', 'Live Performance', 'Site-Specific', 'Immersive Set', 'Street Show', 'Salon Presentation', 'Lookbook', 'Digital Release'
