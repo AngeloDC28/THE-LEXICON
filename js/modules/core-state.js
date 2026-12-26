@@ -12,7 +12,7 @@ function safeLocalGet(key, fallback) {
 // Single source of truth for the taxonomy axes. Anywhere that resets or
 // iterates over filter keys MUST derive from this list, never hardcode.
 export const FILTER_KEYS = [
-  'brand', 'era', 'politics', 'theories',
+  'brand', 'designer', 'era', 'politics', 'theories',
   'gender', 'materials', 'geography', 'anatomy', 'format'
 ];
 
@@ -114,6 +114,32 @@ export const taxonomyData = {
     'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Trussardi',
     'Undercover','Valentino','Versace','Vetements','Viktor & Rolf','Vivienne Westwood',
     'Wales Bonner','Walter Van Beirendonck','Willy Chavarria','Xuly Bët','Y/Project','Yaku','Yeezy','Yohji Yamamoto'
+  ],
+  designer: [
+    'Aaron Esh','Alber Elbaz','Alessandra Rich','Alessandro Michele',
+    'Alexander McQueen','Ann Demeulemeester','Arnaud Vaillant','Becca McCharen-Tran',
+    'Bora Aksu','Calvin Klein','Charlie Constantinou','Christian Lacroix',
+    'Christopher Kane','Craig Green','Daniel Lee','Daniel Roseberry',
+    'Demna Gvasalia','Dimitra Petsa','Domenico Dolce','Dries Van Noten',
+    'Edeline Lee','Elie Saab','Emilia Wickstead','Emma Chopova',
+    'Erdem Moralıoğlu','Eudon Choi','Foday Dumbuya','Gareth Pugh',
+    'Gianni Versace','Giorgio Armani','Gosha Rubchinskiy','Haider Ackermann',
+    'Hannah Rose Dalton','Harris Reed','Hedi Slimane','Helmut Lang',
+    'Hussein Chalayan','Iris van Herpen','Issey Miyake','Jack McCollough',
+    'Jake Burt','Jean Paul Gaultier','Jeremy Scott','John Galliano',
+    'Jonathan Anderson','Jun Takahashi','Junya Watanabe','Kanye West',
+    'Karl Lagerfeld','Kerby Jean-Raymond','Kim Jones','Lamine Badian Kouyaté',
+    'Laura Lowena','Lazaro Hernandez','Marc Jacobs','Maria Grazia Chiuri',
+    'Marine Serre','Martin Margiela','Martine Rose','Miguel Adrover',
+    'Miuccia Prada','Molly Goddard','Mowalola Ogunlesi','Nicolas Ghesquière',
+    'Olivier Theyskens','Oscar Ouyang','Patrick McDowell','Petra Fagerström',
+    'Phoebe Philo','Pierpaolo Piccioli','Raf Simons','Rei Kawakubo',
+    'Riccardo Tisci','Richard Quinn','Rick Owens','Rolf Snoeren',
+    'Romeo Gigli','Seán McGirr','Sébastien Meyer','Shayne Oliver',
+    'Simon Porte Jacquemus','Simone Rocha','Stefan Cooke','Stefano Gabbana',
+    'Steven Raj Bhaskaran','Thierry Mugler','Thom Browne','Tolu Coker',
+    'Tom Ford','Valentino Garavani','Viktor Horsting','Vivienne Westwood',
+    'Walter Van Beirendonck','Willy Chavarria','Yaku Stapleton','Yohji Yamamoto'
   ],
   era: [
     '1980 to 1989; The Post-Modern Shift',

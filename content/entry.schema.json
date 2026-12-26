@@ -78,6 +78,7 @@
       "type": "object",
       "required": [
         "brand",
+        "designer",
         "era",
         "politics",
         "theories",
@@ -89,6 +90,11 @@
       ],
       "additionalProperties": false,
       "properties": {
+        "designer": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Who designed this show; join two names with \" | \"."
+        },
         "brand": {
           "type": "string",
           "minLength": 2

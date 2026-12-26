@@ -21,9 +21,10 @@ let _lastCallbacks = null;
 let _lastArchiveData = null;
 
 // How much each kind of shared tag counts towards two shows being close.
-const WEIGHTS = { brand: 1.5, theories: 1.3, politics: 1, anatomy: 1, materials: 0.9, format: 0.5, era: 0.4, geography: 0.3 };
+const WEIGHTS = { designer: 1.6, brand: 1, theories: 1.3, politics: 1, anatomy: 1, materials: 0.9, format: 0.5, era: 0.4, geography: 0.3 };
 const REASONS = {
   brand: v => `Same house: ${v}`,
+  designer: v => `Same designer: ${v}`,
   theories: v => `Both draw on ${v}`,
   politics: v => `Both are about ${v}`,
   anatomy: v => `Similar shape: ${v}`,
@@ -47,6 +48,9 @@ export function rankRelated(entry, archiveData, limit = 8) {
         shared.push({ key, value, score: WEIGHTS[key] * Math.log(archiveData.length / uses.get(key + value)) });
       });
     });
+    // A designer's own label would otherwise give the same reason twice.
+    const house = new Set(shared.filter(x => x.key === 'brand').map(x => x.value));
+    for (let i = shared.length - 1; i >= 0; i--) if (shared[i].key === 'designer' && house.has(shared[i].value)) shared.splice(i, 1);
     shared.sort((a, b) => b.score - a.score);
     return { rel, shared, score: shared.reduce((n, x) => n + x.score, 0) };
   }).filter(x => x.score > 0)

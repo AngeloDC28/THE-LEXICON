@@ -65,7 +65,7 @@ const showLegacy = args.includes('--legacy');
 
 const DEFAULTS = { min: 13, max: 20, min_long_side: 1200, min_short_side: 800, min_ratio: 1.4, max_ratio: 1.6 };
 const SOFT = 32;          // sharpness score below this: worth a look (archive median 68, 5th percentile 38)
-const TAGS = ['brand', 'era', 'politics', 'theories', 'gender', 'materials', 'geography', 'anatomy', 'format'];
+const TAGS = ['brand', 'designer', 'era', 'politics', 'theories', 'gender', 'materials', 'geography', 'anatomy', 'format'];
 const words = (t) => String(t || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
 const MIN_CLAIMS = 10;
 const MIN_SOURCES = 3;

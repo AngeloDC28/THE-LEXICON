@@ -153,7 +153,7 @@ export function getFilteredEntries(archiveData) {
       const t = entry.tags || {};
       if (ops.year   && String(entry.year || '') !== ops.year) return false;
       if (ops.brand  && !(t.brand || '').toLowerCase().includes(ops.brand)) return false;
-      if (ops.designer && !(t.brand || '').toLowerCase().includes(ops.designer)) return false;
+      if (ops.designer && !(t.designer || '').toLowerCase().includes(ops.designer)) return false;
       if (ops.tag    && !(t.politics || '').toLowerCase().includes(ops.tag)) return false;
       if (ops.era    && !(t.era || '').toLowerCase().includes(ops.era)) return false;
       if (ops.format && !(t.format || '').toLowerCase().includes(ops.format)) return false;
@@ -197,6 +197,7 @@ export function renderTaxonomyGrid() {
   // last cell ("Format & Medium") spans both columns.
   const types = [
     { key: 'brand',     label: t('tax_brand') },
+    { key: 'designer',  label: t('tax_designer') },
     { key: 'era',       label: t('tax_era') },
     { key: 'politics',  label: t('tax_politics') },
     { key: 'theories',  label: t('tax_theories') },
@@ -204,7 +205,7 @@ export function renderTaxonomyGrid() {
     { key: 'materials', label: t('tax_materials') },
     { key: 'geography', label: t('tax_geography') },
     { key: 'anatomy',   label: t('tax_anatomy') },
-    { key: 'format',    label: t('tax_format'), span: true }
+    { key: 'format',    label: t('tax_format') }
   ];
 
   container.innerHTML = types.map(type => {

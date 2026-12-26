@@ -784,7 +784,7 @@ function renderRelatedEntries(entry, archiveData, callbacks) {
   const grid    = $('related-entries-grid');
   if (!section || !grid || !entry.tags) return;
 
-  const tagKeys = ['brand', 'era', 'politics', 'theories', 'gender', 'materials', 'geography', 'anatomy', 'format'];
+  const tagKeys = ['brand', 'designer', 'era', 'politics', 'theories', 'gender', 'materials', 'geography', 'anatomy', 'format'];
   const myTags = {};
   for (const k of tagKeys) if (entry.tags[k]) myTags[k] = entry.tags[k];
 
