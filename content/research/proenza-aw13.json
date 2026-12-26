@@ -147,7 +147,7 @@
     },
     {
       "claim": "The collection was almost all black and white, with small touches of pale colour",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://www.showstudio.com/collections/autumn-winter-2013/proenza_schouler_aw_13_womenswear/show-report",
@@ -164,7 +164,7 @@
     },
     {
       "claim": "The designers described the idea as softness, in shape, colour and texture",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://runway.blogs.nytimes.com/2013/02/13/proenza-schouler-a-sense-of-softness/"
@@ -172,7 +172,7 @@
     },
     {
       "claim": "Coats and jackets had rounded shoulders and nipped waists",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://runway.blogs.nytimes.com/2013/02/13/proenza-schouler-a-sense-of-softness/",
@@ -181,7 +181,7 @@
     },
     {
       "claim": "The fabrics were developed with new machine processes",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://www.nytimes.com/2013/02/15/fashion/ralph-lauren-marchesa-proenza-schouler-calvin-klein-fashion-review.html"
@@ -189,7 +189,7 @@
     },
     {
       "claim": "Several materials that look like tweed or lace were made of leather",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://runway.blogs.nytimes.com/2013/02/13/proenza-schouler-a-sense-of-softness/"
@@ -197,7 +197,7 @@
     },
     {
       "claim": "Some dresses were embroidered with long vertical lines of chain",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler",
         "https://runway.blogs.nytimes.com/2013/02/13/proenza-schouler-a-sense-of-softness/",
@@ -214,7 +214,7 @@
     },
     {
       "claim": "The collection moved towards evening at the end, with peplums and pale lace",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.showstudio.com/collections/autumn-winter-2013/proenza_schouler_aw_13_womenswear/show-report",
         "https://www.vogue.com/fashion-shows/fall-2013-ready-to-wear/proenza-schouler/slideshow/collection"
@@ -263,6 +263,13 @@
       "in": "theory",
       "sources": [
         "https://www.timeshighereducation.com/books/the-book-of-the-week-the-craftsman/400967.article"
+      ]
+    },
+    {
+      "claim": "In 2022 Proenza Schouler was described as being on a path to profitability",
+      "in": "strategy",
+      "sources": [
+        "https://www.businessoffashion.com/articles/luxury/the-nine-lives-of-proenza-schouler/"
       ]
     }
   ],

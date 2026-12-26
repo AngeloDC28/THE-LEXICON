@@ -184,7 +184,7 @@
     },
     {
       "claim": "Many clothes looked half-finished and showed underwear, slips or linings",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs",
         "https://www.nytimes.com/2007/09/12/fashion/shows/12FASHION.html"
@@ -192,14 +192,14 @@
     },
     {
       "claim": "Printed underwear decorated slip dresses, and beaded evening dresses hung from their visible linings",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs"
       ]
     },
     {
       "claim": "Suits came with high slits",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs",
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs/slideshow/collection"
@@ -207,7 +207,7 @@
     },
     {
       "claim": "Two T-shirt dresses carried football numbers, 9 and 10",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs",
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs/slideshow/collection"
@@ -222,7 +222,7 @@
     },
     {
       "claim": "The gallery includes a black tulle gown, black satin, flower prints, a lilac tweed jacket, a red sweater, navy suiting, a khaki slip dress and dark sequined dresses, with backcombed hair and small headpieces",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/marc-jacobs/slideshow/collection"
       ]

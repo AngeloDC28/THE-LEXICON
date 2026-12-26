@@ -6,7 +6,7 @@
  * search engines), so the two can't drift apart. Plain ES module with no
  * browser APIs: it runs in Node too.
  */
-import { CATEGORY_PLAIN, CATEGORY_LABELS } from './categories.js?v=26b4220';
+import { CATEGORY_PLAIN, CATEGORY_LABELS } from './categories.js?v=cb6a503';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 

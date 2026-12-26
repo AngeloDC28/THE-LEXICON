@@ -183,7 +183,7 @@
     },
     {
       "claim": "The colours moved from greens and browns to aqua and blue, with reptile and then sea-creature prints",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-platos-atlantis/"
@@ -191,7 +191,7 @@
     },
     {
       "claim": "The prints were digital and engineered for each garment",
-      "in": "strategy, critique",
+      "in": "provenance, critique, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
         "https://runway.blogs.nytimes.com/2009/10/06/mcqueen-leaping-lizards/",
@@ -200,7 +200,7 @@
     },
     {
       "claim": "Most looks were short dresses with a fitted waist and a skirt swelling at the hips, moulded and padded, with puffed sleeves and built-up shoulders",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-platos-atlantis/",
@@ -209,7 +209,7 @@
     },
     {
       "claim": "Grey tailoring was cut away to show colour beneath, including a slim grey coat hollowed out at the front",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
         "https://runway.blogs.nytimes.com/2009/10/06/mcqueen-leaping-lizards/",
@@ -218,7 +218,7 @@
     },
     {
       "claim": "The platform shoes, known as the Armadillo, hid the shape of the foot and looked like ship hulls or armoured sea creatures",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots, strategy",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen",
         "https://runway.blogs.nytimes.com/2009/10/06/mcqueen-leaping-lizards/",
@@ -228,7 +228,7 @@
     },
     {
       "claim": "The models' hair was shaped into tall peaks",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-platos-atlantis/",
         "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/alexander-mcqueen/slideshow/collection"
@@ -262,6 +262,13 @@
       "sources": [
         "https://www.thecanadianencyclopedia.ca/en/article/marshall-mcluhan",
         "https://www.routledge.com/understanding-media/mcluhan/p/book/9780415253970"
+      ]
+    },
+    {
+      "claim": "Accounts for Alexander McQueen's online business, British, American and Italian stores and American wholesale showed sales of 52.4 million pounds in 2012, up 29 percent",
+      "in": "strategy",
+      "sources": [
+        "https://cityam.com/?p=553768"
       ]
     }
   ],

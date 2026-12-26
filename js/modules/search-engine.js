@@ -3,11 +3,11 @@
  * Logic for filtering entries and interacting with the taxonomy system.
  */
 
-import { $, scrollMotion } from './core-utils.js?v=26b4220';
-import { AppState, taxonomyData, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=26b4220';
-import { getTranslation } from './translations.js?v=26b4220';
-import { getTagCategory } from './render-index-view.js?v=26b4220';
-import { searchTextFor, searchTextLoaded } from './entry-data.js?v=26b4220';
+import { $, scrollMotion } from './core-utils.js?v=cb6a503';
+import { AppState, taxonomyData, YEAR_BOUNDS, isYearFiltered } from './core-state.js?v=cb6a503';
+import { getTranslation } from './translations.js?v=cb6a503';
+import { getTagCategory } from './render-index-view.js?v=cb6a503';
+import { searchTextFor, searchTextLoaded } from './entry-data.js?v=cb6a503';
 
 let searchCache = new Map();
 

@@ -137,3 +137,11 @@ outcome is reasoned from what can be seen, and move on.
   and Dolce figures measure a year or a group, never one show. Early Vetements
   stockist counts disagree and the conflict is recorded. 67 shows on the new
   format.
+- 2026-12-26: batch 6, sixteen shows from AW14 back to SS07 (Ackermann, Chanel,
+  Hood By Air, Moschino, Proenza Schouler, Saint Laurent, Thom Browne, Iris van
+  Herpen, Jil Sander, Céline, McQueen, Lacroix, Marc Jacobs, Valentino, Louis
+  Vuitton, Balenciaga). Marc Jacobs has no business figures and the text reasons
+  from what is visible. Company and group figures (Aeffe, Chanel, Saint Laurent,
+  LVMH, PPR, Valentino Fashion Group) measure a year or a group, never one show,
+  and each text says so. The Céline sales figures are a later trade account that
+  names no source. 83 shows on the new format.

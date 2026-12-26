@@ -226,7 +226,7 @@
     },
     {
       "claim": "The collection was not a retrospective but covered the house's signatures: day coats and suits, flower prints, bows, draping and one-shoulder straps",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino",
         "https://au.fashionnetwork.com/news/Valentino-saves-his-signature-red-until-last,27340.html"
@@ -234,7 +234,7 @@
     },
     {
       "claim": "It opened with pastel wool coats with small gloves, and Valentino showed day clothes where many couturiers did not",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://au.fashionnetwork.com/news/Valentino-saves-his-signature-red-until-last,27340.html",
         "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino/slideshow/collection"
@@ -242,7 +242,7 @@
     },
     {
       "claim": "A run of black and white looks was part of the collection",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://au.fashionnetwork.com/news/Valentino-saves-his-signature-red-until-last,27340.html",
         "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino/slideshow/collection"
@@ -250,7 +250,7 @@
     },
     {
       "claim": "A pink coat over an orange shift, a white dinner dress with short sleeves and a beaded collar, and a one-shouldered white satin gown worn by Natalia Vodianova",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino",
         "https://www.vogue.com/fashion-shows/spring-2008-couture/valentino/slideshow/collection"
@@ -290,6 +290,13 @@
       "in": "theory",
       "sources": [
         "https://press.princeton.edu/books/paperback/9780691102627/the-empire-of-fashion"
+      ]
+    },
+    {
+      "claim": "In 2007 Permira paid 782.6 million euros for a 29.6 percent stake in Valentino Fashion Group in a controlling deal valuing it at 2.6 billion euros, and Hugo Boss supplied 78 percent of the group's first quarter revenue",
+      "in": "strategy",
+      "sources": [
+        "https://www.nbcnews.com/news/amp/wbna19831628"
       ]
     }
   ],

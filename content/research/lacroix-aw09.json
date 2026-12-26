@@ -168,7 +168,7 @@
     },
     {
       "claim": "The collection was mostly black and midnight blue and concentrated on shape and wearability, without his usual colour and decoration",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix",
         "https://www.nytimes.com/2009/07/08/fashion/08iht-rchris.html"
@@ -176,7 +176,7 @@
     },
     {
       "claim": "Caped coats, coat-dresses, bell skirts, peplum jackets and bunched taffeta party dresses, with ruffles, frills and bows often at the back",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix",
         "https://www.nytimes.com/2009/07/08/fashion/08iht-rchris.html",
@@ -185,7 +185,7 @@
     },
     {
       "claim": "A floor-length navy one-shouldered dress",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix",
         "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix/slideshow/collection"
@@ -193,7 +193,7 @@
     },
     {
       "claim": "The wedding dress, in pale satin and gold with a gilded halo headdress, made the bride look like a saint in a religious painting",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2009-couture/christian-lacroix",
         "https://www.nytimes.com/2009/07/08/fashion/08iht-rchris.html",
@@ -248,6 +248,20 @@
       "in": "theory",
       "sources": [
         "https://haubooks.org/the-gift/"
+      ]
+    },
+    {
+      "claim": "The Lacroix house had not been profitable since 1987, was owned by the Falic Group from 2005 and lost about 10 million euros on sales of about 30 million in 2008",
+      "in": "strategy",
+      "sources": [
+        "https://www.thenationalnews.com/business/christian-lacroix-to-revamp-1.517168"
+      ]
+    },
+    {
+      "claim": "On 1 December 2009 a Paris commercial court approved a plan that ended Lacroix couture, cut 100 of 110 jobs and kept the name for licensing",
+      "in": "strategy",
+      "sources": [
+        "https://www.thenationalnews.com/business/christian-lacroix-to-revamp-1.517168"
       ]
     }
   ],
