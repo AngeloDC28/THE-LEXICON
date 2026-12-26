@@ -1,0 +1,600 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fashion-east-aw19",
+  "title": "Fashion East AW 2019",
+  "subtitle": "Robyn Lynch, Mowalola and Stefan Cooke",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Three young labels shared one London runway, paid for by a scheme that helps designers start. Irish sportswear, tight coloured leather and hand-cut knits followed each other, and all three names were still being talked about years later.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Bright Fleece Panel",
+          "description": "A triangle of sports fleece fills the chest like the front of a school tracksuit."
+        },
+        {
+          "x": 39,
+          "y": 40,
+          "label": "Washed Cable Knit",
+          "description": "The dark blue cables look faded, as if the sweater had been worn for years."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Matching Blue Trousers",
+          "description": "Cotton trousers in a paler blue keep the whole figure inside one colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Padded Hooded Jacket",
+          "description": "A thick navy jacket hangs open and shows a second blue beneath it."
+        },
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Zipped Collar Shirt",
+          "description": "A small zip replaces the buttons of a polo shirt and closes high at the neck."
+        },
+        {
+          "x": 41,
+          "y": 65,
+          "label": "Two Tone Track Pants",
+          "description": "A side panel in greyer blue follows the leg down to a tight cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Honeycomb Wool Front",
+          "description": "Thick white stitches cover the chest while smooth sleeves puff out at the sides."
+        },
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Short Football Shorts",
+          "description": "Loose white shorts come straight from a match and end high on the leg."
+        },
+        {
+          "x": 49,
+          "y": 7,
+          "label": "Soft White Hat",
+          "description": "A small hat with printed letters finishes an outfit made of one colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 41,
+          "label": "Shiny Green Raincoat",
+          "description": "A light coat in thin shiny cloth swings open and catches the wind."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Buttoned Green Shirt",
+          "description": "The shirt closes to the neck and shares its colour with everything around it."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Dark Green Cords",
+          "description": "Heavier trousers bring the outfit back to the farm and the pub."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Cable Knit Body",
+          "description": "A deep green knitted panel is set into a sports top like a vest."
+        },
+        {
+          "x": 58,
+          "y": 47,
+          "label": "Small Rubber Label",
+          "description": "One bright patch at the waist is the only sign that breaks the colour."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Baggy Track Pants",
+          "description": "Soft trousers balloon at the thigh and close hard at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Shirt Cut Across Chest",
+          "description": "A white office shirt is sliced open in a curve that shows the skin below."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Sharp Yellow Trousers",
+          "description": "Slim trousers sit low on the hips and shout against the plain shirt."
+        },
+        {
+          "x": 43,
+          "y": 88,
+          "label": "Blue Pointed Boots",
+          "description": "Shiny blue boots add a third loud colour and a small heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Blue Leather Coat",
+          "description": "A simple buttoned coat becomes startling because the leather is swimming-pool blue."
+        },
+        {
+          "x": 44,
+          "y": 74,
+          "label": "Black Leather Legs",
+          "description": "Creased black leather clings to the leg and folds at the knee."
+        },
+        {
+          "x": 48,
+          "y": 93,
+          "label": "Orange Suede Boots",
+          "description": "Two flames of orange finish the look exactly where the eye leaves it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Long Black Leather Coat",
+          "description": "The coat is fitted at the waist and falls almost to the ankle."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Sharp Leather Lapels",
+          "description": "Narrow lapels bring office tailoring to a coat made for the night."
+        },
+        {
+          "x": 54,
+          "y": 71,
+          "label": "Acid Yellow Print",
+          "description": "Green and yellow shapes flash between the edges with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Burgundy Coated Cloth",
+          "description": "The surface shines like wet paint and shows every bend of the arm."
+        },
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Neat Pointed Collar",
+          "description": "A small shirt collar keeps the shiny coat strict and almost shy."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Grey Satin Trousers",
+          "description": "Slim satin legs reflect less light and calm the red above them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Red Leather Shirt",
+          "description": "A cowboy shirt with pockets and snaps is made in thin red leather."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Belt Below the Hips",
+          "description": "A red belt runs under a row of slits and holds nothing in place."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Glossy Navy Trousers",
+          "description": "Dark coated trousers fit closely and turn the leg into a line of light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Patent Red Coat",
+          "description": "Broad bright reflections move over a coat that is buttoned to the neck."
+        },
+        {
+          "x": 41,
+          "y": 54,
+          "label": "Straight Clean Hem",
+          "description": "The coat stops at the thigh with a flat edge and no decoration."
+        },
+        {
+          "x": 46,
+          "y": 74,
+          "label": "Matching Leather Trousers",
+          "description": "Dull red leather sits under shiny red and makes two reds from one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Loose Coloured Cords",
+          "description": "Violet and white cords loop around the neck like streamers after a party."
+        },
+        {
+          "x": 42,
+          "y": 51,
+          "label": "Sliced Wool Coat",
+          "description": "Diagonal cuts open the checked coat and let the striped lining out."
+        },
+        {
+          "x": 32,
+          "y": 66,
+          "label": "Silver Mini Bag",
+          "description": "A tiny crinkled bag swings from the hand like a wrapped present."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Slashed White Leather",
+          "description": "Hundreds of thin strips open over the chest as the body stretches them."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Uneven Fringe Waist",
+          "description": "The strips are left loose at the bottom and become a short fringe."
+        },
+        {
+          "x": 47,
+          "y": 69,
+          "label": "Plain Dark Trousers",
+          "description": "Simple tailored trousers give the complicated shirt somewhere quiet to stand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Shadowed Argyle Pattern",
+          "description": "Black and cream diamonds are drawn with a second darker pattern inside them."
+        },
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Red Laced Cords",
+          "description": "Red strings cross the neck and trail down the arm like loose stitches."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Red Scratched Stripes",
+          "description": "Thin red lines break up black trousers like the marks of claws."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Metal Link Stole",
+          "description": "Small silver plates hang in a net across the shoulders and pull it down."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Heavy Navy Coat",
+          "description": "A long dark check coat holds the shine above it in order."
+        },
+        {
+          "x": 29,
+          "y": 63,
+          "label": "Crushed Silver Bag",
+          "description": "A little bag in crumpled silver repeats the light of the stole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Holes in the Diamonds",
+          "description": "Some diamonds of the pattern are cut away, so the knit becomes a trellis."
+        },
+        {
+          "x": 35,
+          "y": 51,
+          "label": "Twisted Pink Cords",
+          "description": "Soft cords run from the neck to the wrists and curl at the ends."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Glossy Red Trousers",
+          "description": "Tight shiny trousers bring a nightclub to a golfer's sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-17.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Hockey Figure With Swords",
+          "description": "A player from an old picture book stands in the diamond with swords for sticks."
+        },
+        {
+          "x": 39,
+          "y": 39,
+          "label": "Trailing Lilac Cords",
+          "description": "Pale purple cords frame the picture and hang to the knee."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Straight Beige Trousers",
+          "description": "Plain cotton trousers look like school uniform beside the odd vest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-18.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 34,
+          "label": "Fringed Red Diamonds",
+          "description": "Large felt diamonds sit on the sleeves and chest with rough, cut edges."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Red Knit Beneath",
+          "description": "A high patterned knit fills the open front and links coat to trousers."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Clear Red Trousers",
+          "description": "Slim trousers in the same red carry the diamonds down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fashion-east-aw19/fashion-east-aw19-19.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Coat of Red Strips",
+          "description": "Leather and stretch cloth are sliced together and open into long diamonds."
+        },
+        {
+          "x": 58,
+          "y": 58,
+          "label": "Split Coat Tails",
+          "description": "The front parts below the waist and shows the black trousers through it."
+        },
+        {
+          "x": 28,
+          "y": 65,
+          "label": "Black Studded Bag",
+          "description": "A hard black bag hangs beside loose red cords like a small weight."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Fashion East",
+    "designer": "Robyn Lynch | Mowalola Ogunlesi | Stefan Cooke | Jake Burt",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Queer Theory & Subcultural Systems | Racial Identity & Representation",
+    "theories": "Subcultural Resistance Theory | Craft and Technology",
+    "gender": "Menswear | Unisex / Neutral",
+    "materials": "Leather & Skins | Knit & Jersey",
+    "geography": "London (BFC) | London Underground / Club Culture",
+    "anatomy": "Surface Erosion and Degradation | Tailored Rigidity",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Fashion East is not a label. It is a non-profit scheme set up in 2000 by the Old Truman Brewery in east London, and Lulu Kennedy runs it. Designers who are chosen may show with it for up to three seasons. The menswear show used to be called MAN, and it took the name Fashion East for this season. It was held on 6 January 2019, during London Fashion Week Men's.\n\nRobyn Lynch opened (looks 1 to 5). She comes from Malahide, near Dublin, and had finished her master's degree the year before. Her blue, white and green outfits recall her father, his friends and the crowds at Gaelic football matches. She joined Aran knitting to fleece and tracksuit cloth.\n\nMowalola came next (looks 6 to 11). Mowalola Ogunlesi was born in Nigeria and works in London. The collection was called Exposed. It took ideas from Lagos drivers and psychedelic music, and answered the way sexuality is judged in Nigeria. Low trousers and short coats came in leather and shiny coated cloth.\n\nStefan Cooke closed (looks 12 to 19), in a third and last season with the scheme. Cooke and Jake Burt had studied the worn elastic of an old Chelsea boot. They glued leather to stretch cloth and sliced it, so that it opens like a grille when it is worn (looks 13 and 19). Other pieces have holes cut into argyle knits (look 16), a stole of metal links (look 15) and a hockey player holding swords, taken from a picture book of the 1950s (look 17).",
+    "strategy": "A first runway show can ruin a small label. Fashion East exists to take away that risk. The brewery that founded it still pays, and the team adds advice, contacts and many favours. In return the scheme gets to say that it saw these people first.\n\nThe programme here was well built. Lynch offered clothes that many men already wear, Mowalola brought heat and attention, and Cooke brought craft. Each made the others look clearer, and buyers from Japan were seen taking notes. Cooke and Burt already had a plan for selling. They would make a few difficult pieces to order, and printed versions for people with less to spend.\n\nThe later record is the real result. Cooke and Burt left the scheme, reached the final of the LVMH Prize the same year and sold bags so fast that a second batch of 50 went in hours. Ogunlesi was hired by Yeezy in 2020 to work on its line for Gap, left soon after, and moved her own label towards selling directly to customers. Lynch was one of eight finalists for the 2023 Woolmark Prize, which gave each of them 60,000 Australian dollars. In 2025 she opened a lower-priced collection at Brown Thomas in Dublin, with trousers from 175 euros.\n\nNone of the three has published sales figures, so attention is easier to prove than profit. Our verdict is that this was one of the scheme's best investments. The cost falls on the designers when the help ends, because three seasons give a label a name, and a name doesn't pay the rent.",
+    "critique": "Group shows usually have one star and two companions. This one has three voices, and the order makes them better.\n\nLynch is the quietest, and she could be mistaken for the weakest. She isn't. Look 1 sets smooth fleece into a dark cable sweater, and the join is so natural that you wonder why nobody sells it everywhere. Her single colours are clever too, since they turn ordinary tracksuits into something close to a team. The risk is that the clothes are almost too modest. Look 5 is good, but on a rail it might pass for vintage.\n\nMowalola has no such problem. Look 10 joins a red leather shirt to navy trousers cut very low, with a belt that holds nothing up. It is rude and exact at once. What makes it more than provocation is the tailoring. The coats in looks 9 and 11 are strict and buttoned, and the shine does the flirting. The painted faces add noise that the clothes don't need.\n\nCooke and Burt gave the show its most original object. The sliced leather in look 19 is a coat, a net and a drawing of a body at the same time. It took a cheap boot and found a new cloth in it. The coloured cords are less convincing. They cross looks 12, 16 and 17 like party string, and they distract from knits that are strange enough already.\n\nPeople often praise this show for predicting three careers. That is luck and hindsight. Better to praise what can be seen. Three designers with little money each found one technique and trusted it.",
+    "theory": "Howard Becker was an American sociologist who also played jazz piano in Chicago bars. Perhaps that is why he saw art as a kind of band, in which many people have to play together.\n\nIn Art Worlds (1982) he says that no artwork is made by one person alone. Behind each painter or composer stands an art world, his name for the whole network of people whose shared work makes such things possible. They manage it because they share conventions, meaning habits that everyone knows and that save them from discussing each step. Becker also noticed that one person usually gets the credit. The others are called support personnel, though the work would not exist without them.\n\nThink of a school play. One child bows at the front, but somebody painted the forest, found the chairs and learned when to dim the lights.\n\nFashion hides this more than most arts do, because a single name is sewn into the neck. A coat also needs a cutter, a mill, a stylist, a room and somebody who will pay for the evening.\n\nFashion East puts that hidden part in the title. Here the helper's name stands above the show and the designers come below it. The clothes tell the same story. The slashed leather in look 19 is by two people, Cooke and Burt, although the label carries one name. The nude photographs printed on some of Mowalola's leather were taken by Lea Colombo. Lynch's green outfits (looks 4 and 5) begin with her father's friends, because their way of dressing gave her the idea.\n\nThe idea has limits. Becker has been questioned for paying too little attention to power. Some people in the network can close the door, and a scheme that chooses three names each season also turns others away. And talent is not explained by counting helpers. Many labels had the same support and made nothing like look 16."
+  },
+  "vibes": [
+    "Dublin tracksuits",
+    "wet-look leather",
+    "cut argyle",
+    "first shows",
+    "party streamers"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/fashion-east/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Fashion East Fall 2019 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2019-01-06",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/fashion-east",
+      "type": "review",
+      "note": "Review with all three designers, on techniques and plans for selling. Subscriber access."
+    },
+    {
+      "title": "Fashion East Fall 2019 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/fashion-east/slideshow/collection",
+      "type": "archive",
+      "note": "48 runway photos by Alessandro Lucioni."
+    },
+    {
+      "author": "Dal Chodha",
+      "title": "Fashion East A/W 2019 London Fashion Week Men's",
+      "publication": "Wallpaper",
+      "url": "https://wallpaper.com/fashion/fashionweeks/menswear-aw-2019/london/fashion-east-aw-2019-fashion-week-mens",
+      "type": "review",
+      "note": "On the founding of the scheme, the printed photographs and the boot elastic."
+    },
+    {
+      "author": "Matthew Whitehouse and Ryan White",
+      "title": "Robyn Lynch, Mowalola and Stefan Cooke's Fashion East extravaganza",
+      "publication": "i-D",
+      "date": "2019-01-07",
+      "url": "https://i-d.co/article/robyn-lynch-mowalola-stefan-cooke-fashion-east-aw19/",
+      "type": "review",
+      "note": "On Dublin sport, the mixed cast and the hockey picture."
+    },
+    {
+      "title": "Fashion East: Menswear AW19",
+      "publication": "10 Magazine",
+      "date": "2019-01-07",
+      "url": "https://10magazine.com/fashion-east-menswear-aw19/",
+      "type": "review",
+      "note": "On the buyers in the room, Lagos drivers and the printed surfaces."
+    },
+    {
+      "title": "A backstage look at Fashion East's FW19 showcase",
+      "publication": "Hypebeast",
+      "date": "2019-01-08",
+      "url": "https://hypebeast.com/2019/1/fashion-east-fall-winter-2019-london-backstage-robyn-lynch-mowalola-stefan-cooke",
+      "type": "article",
+      "note": "Order of the show and the colours."
+    },
+    {
+      "author": "Dominic Cadogan",
+      "title": "Mowalola Ogunlesi joins Fashion East menswear line-up",
+      "publication": "Dazed",
+      "date": "2018-11-13",
+      "url": "https://www.dazeddigital.com/fashion/article/42192/1/mowalola-ogunlesi-joins-fashion-east-menswear-robyn-lynch-stefan-cooke-lfw-aw19",
+      "type": "article",
+      "note": "Announces the names, the date and the end of the title MAN."
+    },
+    {
+      "author": "Holly Connolly",
+      "title": "Meet the Irish menswear graduate set to debut at fashion week",
+      "publication": "Dazed",
+      "date": "2018-11-22",
+      "url": "https://www.dazeddigital.com/fashion/article/42307/1/robyn-lynch-designer-fashion-east-london-fashion-week-debut-irish-menswear",
+      "type": "interview",
+      "note": "Interview with Robyn Lynch before the show."
+    },
+    {
+      "title": "Ten meets Lulu Kennedy and Raphaelle Moore, Fashion East's miracle makers",
+      "publication": "10 Magazine",
+      "date": "2023-12-29",
+      "url": "https://10magazine.com/lulu-kennedy-raphaelle-moore-fashion-east-10-plus-6/",
+      "type": "interview",
+      "note": "On how the scheme is paid for and what it gives."
+    },
+    {
+      "author": "Amelia Abraham",
+      "title": "Mowalola's Globalized Glow-Up",
+      "publication": "Hypebeast",
+      "date": "2023-11-07",
+      "url": "https://hypebeast.com/2023/11/hypebeast-magazine-issue-32-mowalola-interview",
+      "type": "interview",
+      "note": "On the years after the scheme, Yeezy and direct selling."
+    },
+    {
+      "author": "Dylan Murphy",
+      "title": "Irish designer Robyn Lynch is a finalist for the Woolmark Prize",
+      "publication": "District Magazine",
+      "date": "2022-11-22",
+      "url": "https://districtmagazine.ie/news/irish-designer-robyn-lynch-is-a-finalist-for-the-woolmark-prize",
+      "type": "article",
+      "note": "On the finalists and the grant."
+    },
+    {
+      "author": "Deirdre McQuillan",
+      "title": "From distorted GAA jerseys to retro football shirts: Robyn Lynch's new collection at Brown Thomas",
+      "publication": "The Irish Times",
+      "date": "2025-07-24",
+      "url": "https://www.irishtimes.com/life-style/fashion/2025/07/25/from-distorted-gaa-jerseys-to-retro-football-shirts-robyn-lynchs-new-collection-at-brown-thomas",
+      "type": "interview",
+      "note": "On the Dublin collection and its prices."
+    },
+    {
+      "author": "Jessica Bumpus",
+      "title": "Talent spotting: Stefan Cooke and Jake Burt",
+      "publication": "The Week",
+      "date": "2020-11-09",
+      "url": "https://theweek.com/108377/talent-spotting-stefan-cooke-and-jake-burt",
+      "type": "interview",
+      "note": "On prizes and the bags that sold out."
+    },
+    {
+      "author": "Volker Kirchberg and Tasos Zembylas",
+      "title": "Art Worlds as Collectives, in The Social Organization of Arts",
+      "publication": "mdwPress",
+      "url": "https://www.mdw.ac.at/mdwpress/mdwp011-ch2/",
+      "type": "book",
+      "note": "Open access chapter on Howard Becker, with objections to his work."
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "5000-aw25",
+  "title": "5000 AW 2025",
+  "subtitle": "Bootsy",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Taylor Thompson named a collection of sharp suits after an Oakland word for something lame. In a New York hotel greenhouse, ties turned to ribbon, jackets grew pleated trains, and bad taste was cut with great care until it looked elegant.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Long Red Tie",
+          "description": "A striped red tie hangs perfectly straight and sets the rules for the show."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Crowded Double Pocket",
+          "description": "Two flaps sit close together on one side, like a typing error in cloth."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Pale Wool Trousers",
+          "description": "Light grey legs fall in a clean line and stop short of white socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Crumpled Ribbon Tie",
+          "description": "A red printed ribbon wriggles down the shirt where a tie should lie flat."
+        },
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Wide Pinstripe Jacket",
+          "description": "The jacket is broad and slightly borrowed, with stripes that stay very neat."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Pooling Striped Trousers",
+          "description": "Too much cloth gathers over the shoe, and the stripes begin to bend."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "High Collar Satin Blouse",
+          "description": "White satin closes at the neck like a clerical shirt and then falls loose."
+        },
+        {
+          "x": 42,
+          "y": 43,
+          "label": "Side Drawstring",
+          "description": "A thin cord pulls the hem up at one side and hangs down unused."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Shiny Black Skirt",
+          "description": "Heavy dark satin catches the window light and keeps a straight line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Bleached Jacket",
+          "description": "Bleach has eaten pale clouds into dark cloth, so no two parts match."
+        },
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Dark Peaked Lapels",
+          "description": "The lapels stay almost black and hold the stained jacket together."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Marbled Trousers",
+          "description": "The stains run on down the leg like ink dropped into water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 21,
+          "label": "Upright Collar",
+          "description": "A narrow standing collar takes the place of lapels and hides the shirt."
+        },
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Curved Open Front",
+          "description": "The edges part below the button and let a loose strip of cloth hang through."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Soft Grey Trousers",
+          "description": "Wide legs in the same wool keep the odd jacket calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Twisted Red Top",
+          "description": "Shiny red cloth is pulled across the body and freezes in sharp creases."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Polished Neck Band",
+          "description": "A smooth silver band closes the neck like the rim of a cup."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Pinstripe Trousers",
+          "description": "Dark office trousers bring the glowing top back to work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Rust Wool Jacket",
+          "description": "A warm red-brown suit has soft shoulders and a deep front."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Low Row of Buttons",
+          "description": "The buttons start late and leave a green sweater in view."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Full Rust Trousers",
+          "description": "The trousers balloon at the thigh and settle in folds at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 68,
+          "label": "Lifted Pleated Train",
+          "description": "Black pleats are raised in both hands and open like the wings of a bat."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Stained Peak Jacket",
+          "description": "A short bleached jacket sits neatly above all that moving cloth."
+        },
+        {
+          "x": 52,
+          "y": 64,
+          "label": "Slim Black Trousers",
+          "description": "Plain trousers show that the train is only a visitor to this suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Creased Black Top",
+          "description": "Glossy cloth wraps the chest in folds that look accidental and are not."
+        },
+        {
+          "x": 65,
+          "y": 23,
+          "label": "Pale Sleeve Edge",
+          "description": "A white lining peeps out at the shoulder like the inside of a jacket."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Draped Long Skirt",
+          "description": "Matte black cloth folds over itself and swings open at the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 35,
+          "label": "Marbled Single Jacket",
+          "description": "Beige and black blotches cover a jacket with a very correct shape."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Dark Patterned Tie",
+          "description": "A narrow patterned tie nearly vanishes against the busy cloth."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Matching Stained Trousers",
+          "description": "The pattern continues without a break, so the suit reads as one big mark."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 38,
+          "label": "Pleated Cape Wing",
+          "description": "Hundreds of narrow pleats spread from the shoulder and hang in a great curve."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Strict Black Jacket",
+          "description": "A two-button jacket stays flat and formal in the middle of the storm."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Pleated Black Legs",
+          "description": "Fine pleats run down the trousers and join them to the cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Silver Draped Top",
+          "description": "Metallic cloth bends the light into bright patches like crushed foil."
+        },
+        {
+          "x": 55,
+          "y": 46,
+          "label": "Twist at the Waist",
+          "description": "All the folds meet at one side and turn the top around the body."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Liquid Satin Skirt",
+          "description": "A long pale skirt slides down the leg and spreads at the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Tie Inside the Shirt",
+          "description": "A black tie starts as usual and then slips out of sight between the buttons."
+        },
+        {
+          "x": 46,
+          "y": 39,
+          "label": "Curved Shirt Front",
+          "description": "The buttons follow a bend, so the shirt looks as if it had turned."
+        },
+        {
+          "x": 52,
+          "y": 90,
+          "label": "Trouser Caught in Boot",
+          "description": "One leg is stuck in an embroidered cowboy boot after a hurried morning."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 21,
+          "label": "Small Standing Collar",
+          "description": "A short collar closes with one button and makes the jacket look like a uniform."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Cut Away Front",
+          "description": "The jacket opens in a wide triangle and shows a plain white shirt."
+        },
+        {
+          "x": 39,
+          "y": 56,
+          "label": "Hanging Metal Chain",
+          "description": "A thin chain drops from the waist and catches light against the rust wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 28,
+          "label": "Pleated Fan Sleeve",
+          "description": "One sleeve explodes into a white fan that climbs as high as the ear."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Plain Cotton Shirt",
+          "description": "The rest of the shirt is ordinary, which makes the sleeve look braver."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Shiny Red Trousers",
+          "description": "Dark red trousers with a dull glow give the white shirt a stage."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 37,
+          "label": "Cream Suit Jacket",
+          "description": "A classic jacket in warm white looks ready for a summer wedding."
+        },
+        {
+          "x": 33,
+          "y": 77,
+          "label": "Pleated Cream Train",
+          "description": "Soft pleats fall from the jacket and spread over the tiles behind."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Straight White Trousers",
+          "description": "Simple trousers walk out of the train and keep the look practical."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-17.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 35,
+          "label": "Sober Black Blazer",
+          "description": "The top half is dressed for the office, with a shirt and pale tie."
+        },
+        {
+          "x": 43,
+          "y": 72,
+          "label": "Silver Pleated Panels",
+          "description": "Transparent metallic cloth floats around the legs like a curtain in the wind."
+        },
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Pale Knotted Tie",
+          "description": "A light tie on a light shirt nearly disappears and leaves only its knot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/5000-aw25/5000-aw25-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Glossy Black Shell",
+          "description": "A shiny front covers the chest like a bib over a stained shirt."
+        },
+        {
+          "x": 36,
+          "y": 30,
+          "label": "Bleached Sleeves",
+          "description": "Thin sleeves carry the marbled pattern down to the elbow."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Long Stained Skirt",
+          "description": "A narrow skirt lets the pale clouds run unbroken to the ankle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "5000",
+    "designer": "Taylor Thompson",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Racial Identity & Representation | Class Dynamics & Anti-Elitism",
+    "theories": "Camp and Kitsch Subversion | Identity and Subjectivity",
+    "gender": "Womenswear | Unisex / Neutral",
+    "materials": "Wool & Tweed | Distressed & Coated Fabrics",
+    "geography": "New York (CFDA) | Subcultural Origin",
+    "anatomy": "Tailored Rigidity | Pleat and Fold Architecture",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Taylor Thompson was born in Oakland, California, and left at 18. As a teenager Thompson became an assistant designer at Hood By Air in New York, and later worked for Marine Serre in Paris. The label 5000 was founded in 2019 and began to sell in 2022.\n\nThis was its first runway show. It took place on 8 February 2025 during New York Fashion Week, in a glass room on the roof of the Nine Orchard hotel, on the Lower East Side. The season before, the label had shown a presentation.\n\nThe title comes from home. In the Bay Area, bootsy is slang for something cheap, fake or embarrassing. The rapper E-40, who comes from the area, used it in a song of 1995. It also calls up the bass player Bootsy Collins, who was famous for extravagant stage clothes. The soundtrack added foghorns, fireworks and the noise of local trains.\n\nThompson took ordinary office clothes and put small mistakes into them. A tie becomes a crumpled ribbon (look 2) or disappears into a shirt (look 13). Blouses are worn back to front. Pinstripes and pale wool are cut with a double pocket on one side (looks 1 and 11). Some suits were treated with bleach until they look marbled (looks 4, 8, 10 and 18). Long pleated capes and trains are fixed to jackets (looks 8, 11, 16 and 17), and one trouser leg is caught in a cowboy boot (look 13).",
+    "strategy": "5000 sells suits at a time when many young labels sell sweatshirts. That gives it a clear place. A good jacket can be worn for years, it justifies a higher price, and it speaks to shops that already have customers for tailoring.\n\nThe first show was a sensible investment. In 2024 the label had been a finalist for the CFDA/Vogue Fashion Fund, so buyers and editors knew the name. A runway gave them a picture to go with it. The most dramatic pieces, the trains, are fixed to jackets that would sell without them. Each of these looks is an advertisement and a product at once.\n\nThe title did useful work too. A slang word needs explaining, and every explanation leads to Oakland and to the designer. It costs nothing, and no rival can copy it.\n\nInstitutions have since helped more than sales can be shown to have done. In October 2025 Thompson was chosen as the first designer in residence of a programme run by the CFDA and the Paul Smith Foundation. It gives a free London studio and advice for twelve months from January 2026. The label has moved there and joined the London calendar.\n\nNo sales, prices or shop list turned up in our sources, so the business itself remains out of sight. Our verdict is that the show worked as an introduction and led to real support. The cost is a new start. Oakland gave the label its voice and New York its audience, and London will have to be won from the beginning.",
+    "critique": "The joke of this collection is that it is not bootsy at all. Everything is cut too well.\n\nThat is mostly a strength. In look 5 a pale jacket closes at the top and then parts in a curve, with a strip of the same cloth hanging inside like a tie that has lost its way. It is wrong in a very precise manner. The ribbon tie in look 2 does the same with less. One silly detail makes a serious pinstripe suit look alive.\n\nThe trains are the big gesture, and they work because they stay attached to common sense. In look 16 a cream suit opens into yards of pleats, and the wearer still has pockets. Look 8 is the best of them. The hem is lifted with both hands, and the jacket suddenly has wings.\n\nSome pieces are less sure. The bleached suits (looks 4 and 10) promise danger and deliver a pattern. The shiny draped tops (looks 6, 9 and 12) are pretty, but they could belong to several other labels, and they lose the argument that the tailoring wins.\n\nThe usual compliment is that Thompson makes bad taste chic. We think that is half true. Real bad taste would have needed one or two outfits that truly embarrass us, and there are none. The collection is afraid of its own title. What it does instead is more useful. It shows that a suit has dozens of small rules, and that breaking one at a time is funnier, and lasts longer, than breaking them all.",
+    "theory": "Henry Louis Gates Jr. is an American scholar of African American literature. He is interested in how a community plays with language, and in what that play makes possible.\n\nIn The Signifying Monkey (1988) he describes a practice that he writes as Signifyin(g). The brackets matter, since they keep the sound of Black speech and set the word apart from ordinary signifying, which just means having a meaning. Signifyin(g) is saying one thing and meaning another, or repeating something with a twist. The name comes from comic tales in which a clever monkey tricks a lion, who takes every word literally. For Gates this is also how Black writers answer earlier books. They repeat them and change them in the same move.\n\nYou may know it from teasing between friends. Someone says \"nice shoes\" in a certain voice, and everybody except the owner of the shoes understands.\n\nClothes can talk like this. A suit is a quotation, because every suit repeats older ones. What counts is the small change that the wearer or the maker puts in.\n\nThompson's title already does it. Bootsy is an insult, and here it is repeated in a different tone until it sounds like praise. The suits follow. Look 1 repeats the office suit almost word for word, with one crowded pocket as the wink. Look 2 swaps the tie for a ribbon, because the joke works only if we recognise what is missing. In look 16 the jacket is correct and the train answers back.\n\nThe idea has limits. Gates wrote about literature, and he connected Signifyin(g) to African traditions that have no direct part in this show. Thompson didn't mention him. There is also a risk for the audience. If you don't know the word bootsy, you may see only an elegant suit, and then you are the lion."
+  },
+  "vibes": [
+    "Oakland slang",
+    "ribbon ties",
+    "pleated trains",
+    "hotel greenhouse",
+    "suits gone wrong"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/5000/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "5000 Fall 2025 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2025-02-08",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/5000",
+      "type": "review",
+      "note": "Review with the designer on the slang word and the tailoring. Subscriber access."
+    },
+    {
+      "title": "5000 Fall 2025 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/5000/slideshow/collection",
+      "type": "archive",
+      "note": "27 runway photos by Filippo Fior, the last of the designer."
+    },
+    {
+      "title": "5000 FW25 brings \"Bootsy\" to life",
+      "publication": "Hypebeast",
+      "date": "2025-02-10",
+      "url": "https://hypebeast.com/2025/2/5000-fw25-collection-bootsy-fall-winter-2025-runway-new-york-fashion-week",
+      "type": "article",
+      "note": "On the soundtrack, the pockets and the bleached suits."
+    },
+    {
+      "author": "Danny de la Cruz",
+      "title": "Proper, modern tailoring: 5000 FW25 at New York Fashion Week",
+      "publication": "VRAI Magazine",
+      "date": "2025-02-14",
+      "url": "https://www.vraimagazine.com/5000-fw25-new-york-fashion-week/",
+      "type": "review",
+      "note": "Names this as the first runway show."
+    },
+    {
+      "author": "Layla Ilchi",
+      "title": "5000 fall 2025: intellectualizing bootsy",
+      "publication": "Yahoo Lifestyle (via WWD)",
+      "date": "2025-02-09",
+      "url": "https://au.lifestyle.yahoo.com/5000-fall-2025-intellectualizing-bootsy-163352141.html",
+      "type": "review",
+      "note": "On the crinkled suits, the skirts with jackets and the backward shirts."
+    },
+    {
+      "author": "Mariado Martínez Pérez",
+      "title": "5000 FW25 \"Bootsy\": a sartorial quirk",
+      "publication": "1202 Magazine",
+      "date": "2025-02-13",
+      "url": "https://1202magazine.com/fashion/5000-fw25-bootsy",
+      "type": "review",
+      "note": "On the greenhouse, hidden ties and the trouser leg caught in a boot."
+    },
+    {
+      "title": "Taylor Thompson is Paul Smith's Foundation and CFDA's first designer in residence",
+      "publication": "CFDA",
+      "date": "2025-10-20",
+      "url": "https://cfda.com/news/taylor-thompson-is-paul-smiths-foundation-and-cfdas-first-designer-in-residence/",
+      "type": "press-release",
+      "note": "Announces the free studio and the advice programme."
+    },
+    {
+      "title": "5000",
+      "publication": "British Fashion Council",
+      "url": "https://londonfashionweek.co.uk/designers/5000",
+      "type": "press-release",
+      "note": "Designer page with the label's own biography."
+    },
+    {
+      "author": "Frank Day",
+      "title": "The Signifying Monkey by Henry Louis Gates",
+      "publication": "EBSCO Research Starters",
+      "date": "2022",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/signifying-monkey-henry-louis-gates",
+      "type": "article",
+      "note": "Reference article on the book, its tales and its argument."
+    }
+  ]
+}

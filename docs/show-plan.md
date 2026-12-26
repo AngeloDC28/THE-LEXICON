@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 119 on the site · 0 in progress · 141
-candidates · 260 in all. 93 candidates have a Vogue Runway gallery (14 of
+**Status (26 December 2026):** 123 on the site · 0 in progress · 137
+candidates · 260 in all. 89 candidates have a Vogue Runway gallery (10 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 31 of the 93, or swaps for any that drop out.
+150 takes 27 of the 89, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -64,7 +64,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (113)
+## On the site (123)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -145,6 +145,7 @@ small-photo shows.
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
 | 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
+| 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
@@ -159,10 +160,13 @@ small-photo shows.
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
+| 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
+| 2025 | AW | 5000 | Bootsy, the first runway show, in New York | 5000-aw25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
 | 2026 | SS | Patrick McDowell | The Lancashire Rose, the first ready-to-wear, in a former power station | mcdowell-ss26 |
 | 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
 | 2026 | AW | Tolu Coker | Survivor's Remorse, the King in the front row | coker-aw26 |
+| 2026 | AW | Mithridate | The wisteria from Guangzhou, at Tate Britain | mithridate-aw26 |
 | 2027 | SS | Yaku | Chapter 8: Can't Rush Cooked Food | yaku-ss27 |
 | 2027 | SS | Alexander McQueen | Angels in the Dark, the return to London | mcqueen-ss27 |
 | 2027 | SS | Mulberry | Christopher Kane's first collection | mulberry-ss27 |
@@ -195,7 +199,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (93)
+## Candidates with a Vogue Runway gallery (89)
 
 ### 1990s (0)
 
@@ -340,13 +344,14 @@ were checked on 24 December, the ones in the tables on 25 December.
 
 **Showing in February 2027**
 
+Round 19 (26 December 2026) moved Mithridate AW26, Fashion East menswear
+AW19, Pauline Dujancourt AW25 and 5000 AW25 to the site. Mark Fast SS10 is
+skipped for now: its only photos are 683×1024, below the site's minimum, and
+the owner has to decide on an exception.
+
 | # | Brand | Show | Photos | Source | Why this season |
 |---|---|---|---|---|---|
 | 143 | Mark Fast | SS10 | 31 · Marcio Madeira (only 683×1024: needs a `photo_limits` choice) | [Evening Standard via Yahoo](https://uk.news.yahoo.com/mark-fast-makes-triumphant-return-112824892.html) | Size 12 and 14 models in his knits started a national argument about body size, and he was still being measured against it ten years later. Reports differ on whether a stylist walked out over it. |
-| 144 | Mithridate | AW26, Tate Britain | 46 · Daniele Oberrauch / Gorunway.com | [Rolling Stone UK](https://www.rollingstone.co.uk/style/mithridate-autumn-winter-2026-review-58606/) | Daniel Fletcher's third show, and the one that joins the brand's two homes, Guangzhou and London, in one idea. His first (AW25) changed the brand's direction but has no Vogue gallery. |
-| 145 | Fashion East | Menswear AW19 | 48 · Alessandro Lucioni / Gorunway.com | [i-D](https://i-d.co/?p=85152) | Mowalola's and Robyn Lynch's first shows with the scheme and Stefan Cooke's last, so one show has both ends of what Fashion East does. No source names a single best season. This is our choice. |
-| 146 | Pauline Dujancourt | AW25 | 23 · Daniele Oberrauch / Gorunway.com | [nss magazine](https://www.nssmag.com/en/fashion/40100/pauline-dujancourt-creatrice-francaise-london-fashion-week-fw25-review) | Her first catwalk show, one year after she reached the LVMH Prize final. |
-| 147 | 5000 | AW25 "Bootsy", shown in New York | 27 · Filippo Fior / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/2/5000-fw25-collection-bootsy-fall-winter-2025-runway-new-york-fashion-week) | The label's first runway show, after an outdoor presentation the season before. |
 | 148 | Francesca Lake | SS27, NewGen | 16 | [Dazed](https://www.dazeddigital.com/fashion/article/71029/1/london-fashion-week-ss27-lfw-round-up-selasi-mulberry-christopher-kane) | Stays at SS27: it is her first catwalk show, well reviewed, and her only gallery on Vogue. |
 
 **Showed in September 2026, not on the February 2027 line-up**
@@ -389,7 +394,7 @@ London SS24 and Patrick McDowell SS26.
 - Erdem: AW17 is on the site. Simone Rocha: AW23 is on the site.
 - Burberry: the first "see now, buy now" show is #108. Christopher Bailey's
   farewell (AW18, 86 photos on Vogue) is the other strong one.
-- Mowalola: her first show is part of Fashion East AW19 (#145).
+- Mowalola: her first show is part of Fashion East AW19, now on the site.
 
 **Stronger show, but no usable gallery on Vogue Runway**
 
