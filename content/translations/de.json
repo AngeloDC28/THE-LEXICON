@@ -130,7 +130,7 @@
   "auth_delete_email_mismatch": "Die E-Mail-Adresse stimmt nicht überein. Löschen abgebrochen.",
   "auth_reauth_required": "Sitzung abgelaufen. Bitte melden Sie sich vor dem Löschen erneut an.",
   "note_critique_plain": "was es bedeutet",
-  "note_strategy_plain": "wie es gemacht wurde",
+  "note_strategy_plain": "wofür er gedacht war",
   "note_theory_plain": "die Ideen dahinter",
   "note_provenance_plain": "was geschah",
   "folder_unknown": "Unbekannter Ordner",

@@ -135,7 +135,7 @@
   "auth_delete_email_mismatch": "メールアドレスが一致しないため、削除を中止しました。",
   "auth_reauth_required": "セッションの有効期限が切れました。削除する前にもう一度ログインしてください。",
   "note_critique_plain": "その意味",
-  "note_strategy_plain": "その作り方",
+  "note_strategy_plain": "何のためのショーか",
   "note_theory_plain": "背後にある考え",
   "note_provenance_plain": "何が起きたか",
   "folder_unknown": "不明なフォルダ",

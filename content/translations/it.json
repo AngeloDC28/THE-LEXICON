@@ -133,7 +133,7 @@
   "auth_delete_email_mismatch": "L'email non corrisponde: eliminazione annullata.",
   "auth_reauth_required": "Sessione scaduta. Accedi di nuovo prima di eliminare.",
   "note_critique_plain": "che cosa significa",
-  "note_strategy_plain": "come è stato fatto",
+  "note_strategy_plain": "a cosa serviva",
   "note_theory_plain": "le idee dietro",
   "note_provenance_plain": "che cosa è successo",
   "folder_unknown": "Cartella sconosciuta",

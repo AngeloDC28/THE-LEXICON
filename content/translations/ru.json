@@ -130,7 +130,7 @@
   "auth_delete_email_mismatch": "E-mail не совпадает: удаление отменено.",
   "auth_reauth_required": "Сеанс истёк. Войдите снова, прежде чем удалять.",
   "note_critique_plain": "что это значит",
-  "note_strategy_plain": "как это сделано",
+  "note_strategy_plain": "зачем он был нужен",
   "note_theory_plain": "идеи за этим",
   "note_provenance_plain": "что произошло",
   "folder_unknown": "Неизвестная папка",

@@ -256,7 +256,7 @@
   "auth_delete_email_mismatch": "L'adresse e-mail ne correspond pas : suppression annulée.",
   "auth_reauth_required": "Session expirée. Reconnectez-vous avant de supprimer.",
   "note_critique_plain": "ce que cela signifie",
-  "note_strategy_plain": "comment c'est fait",
+  "note_strategy_plain": "à quoi il servait",
   "note_theory_plain": "les idées derrière",
   "note_provenance_plain": "ce qui s'est passé",
   "search_placeholder_short": "Rechercher…",

@@ -40,7 +40,7 @@ export function aboutHtml(_count, span, { headingTag = 'h1' } = {}) {
     <ul>
       <li><strong>A plain summary</strong> of what happened and why it matters.</li>
       <li><strong>Notes pinned to the photos</strong>, usually three per look, on what you are looking at.</li>
-      <li><strong>Three longer notes:</strong> provenance (what happened), critique (what it means) and strategy (how it was made).</li>
+      <li><strong>Four longer notes:</strong> provenance (what happened and how it was made), critique (our verdict, with the reasons), strategy (what the show was for as a business, and whether it worked) and theory (the ideas that explain it, in plain words).</li>
       <li><strong>Sources</strong> for every show, so you can check the facts and cite them.</li>
       <li><strong>Tags</strong> on nine axes (designer, era, politics, theory, gender, materials, place, body and format) that link related shows in the Nexus.</li>
     </ul>

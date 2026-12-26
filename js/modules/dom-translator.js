@@ -43,11 +43,18 @@ function _skip(node) {
   return false;
 }
 
+// The site is written in English. A text node with no Latin letters is
+// either already in the reader's language (a label from the site's own
+// translation files, such as 전략) or only numbers and symbols. Sending it
+// to the service again wastes a request and has replaced correct labels
+// with wrong ones (전략 came back as 행동).
+function _worth(text) { return /[A-Za-z]/.test(text || ''); }
+
 function _collect(root) {
   const walker = document.createTreeWalker(
     root || document.body,
     NodeFilter.SHOW_TEXT,
-    { acceptNode: n => (n.textContent.trim() && !_skip(n))
+    { acceptNode: n => (_worth(n.textContent) && !_skip(n))
         ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP }
   );
   const out = [];
@@ -170,7 +177,7 @@ function _startObserver(lang, gen) {
     const added = [];
     for (const m of muts) {
       for (const node of m.addedNodes) {
-        if (node.nodeType === Node.TEXT_NODE && node.textContent.trim() && !_skip(node)) {
+        if (node.nodeType === Node.TEXT_NODE && _worth(node.textContent) && !_skip(node)) {
           added.push(node);
         } else if (node.nodeType === Node.ELEMENT_NODE) {
           added.push(..._collect(node));
@@ -179,7 +186,7 @@ function _startObserver(lang, gen) {
     }
     if (!added.length) return;
     const pairs = added.map(node => {
-      if (!_orig.has(node)) _orig.set(node, node.textContent);
+      _orig.set(node, node.textContent);
       return { node, src: _orig.get(node) };
     }).filter(p => p.src.trim());
     _translateBatch(pairs, lang, gen);
@@ -264,14 +271,15 @@ export async function translate(lang) {
     return { node, src: _orig.get(node) };
   }).filter(p => p.src.trim());
 
+  // Watch for new text first: a show's summary and notes render while this
+  // first batch is in flight, and starting the observer only afterwards left
+  // them in English for good.
+  _startObserver(lang, gen);
   await _translateBatch(pairs, lang, gen);
   if (gen !== _gen) return;
 
   // Translate ARIA attributes (aria-label, placeholder, alt) for screen readers
   await _applyAttrTranslations(_collectAttrPairs(), lang, gen);
-  if (gen !== _gen) return;
-
-  _startObserver(lang, gen);
 }
 
 /** Map app language codes → Google Translate codes where they differ. */

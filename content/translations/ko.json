@@ -130,7 +130,7 @@
   "auth_delete_email_mismatch": "이메일이 일치하지 않아 삭제를 취소했습니다.",
   "auth_reauth_required": "세션이 만료되었습니다. 삭제하기 전에 다시 로그인해 주세요.",
   "note_critique_plain": "무엇을 뜻하나",
-  "note_strategy_plain": "어떻게 만들었나",
+  "note_strategy_plain": "무엇을 위한 쇼였나",
   "note_theory_plain": "그 뒤의 생각",
   "note_provenance_plain": "무슨 일이 있었나",
   "folder_unknown": "알 수 없는 폴더",

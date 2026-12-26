@@ -134,7 +134,7 @@
   "auth_delete_email_mismatch": "El correo no coincide: eliminación cancelada.",
   "auth_reauth_required": "La sesión ha caducado. Vuelve a iniciar sesión antes de eliminar.",
   "note_critique_plain": "qué significa",
-  "note_strategy_plain": "cómo se hizo",
+  "note_strategy_plain": "para qué servía",
   "note_theory_plain": "las ideas detrás",
   "note_provenance_plain": "qué pasó",
   "folder_unknown": "Carpeta desconocida",

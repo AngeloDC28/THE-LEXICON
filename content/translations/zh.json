@@ -135,7 +135,7 @@
   "auth_delete_email_mismatch": "邮箱不匹配，已取消删除。",
   "auth_reauth_required": "会话已过期。删除前请重新登录。",
   "note_critique_plain": "它意味着什么",
-  "note_strategy_plain": "它是如何做成的",
+  "note_strategy_plain": "它为何而做",
   "note_theory_plain": "背后的思想",
   "note_provenance_plain": "发生了什么",
   "folder_unknown": "未知文件夹",
