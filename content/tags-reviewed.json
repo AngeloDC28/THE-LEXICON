@@ -568,5 +568,229 @@
     "theories: Post-Colonial Critique": "the slave trade",
     "anatomy: Tailored Rigidity": "Tailoring in burgundy, olive and ochre",
     "anatomy: Topographic Layering": "Hand embroidery of palm trees"
+  },
+  "lacroix-aw09": {
+    "materials: Silk & Satin": "bunched taffeta party dresses",
+    "materials: Lace, Tulle & Sheers": "Black Lace Underskirt",
+    "theories: Consumer Culture & Capitalism": "put the business into administration",
+    "theories: Craft and Technology": "gave their work for nothing",
+    "anatomy: Tailored Rigidity": "short caped coats and coat-dresses",
+    "anatomy: Pleat and Fold Architecture": "Blue Satin Tiers",
+    "moment: Farewell": "might have been his last"
+  },
+  "lake-ss27": {
+    "materials: Leather & Skins": "leather printed or carved like snakeskin",
+    "materials: Denim": "denim with curling patterns",
+    "materials: Lace, Tulle & Sheers": "soft chiffon shapes",
+    "theories: Globalisation and Diaspora": "works between London and Kingston",
+    "theories: Class Distinctions and Signalling": "Kingston's poorer districts",
+    "anatomy: Monolithic Massing": "Two enormous skirts",
+    "anatomy: Historical Pastiche": "a postcard from 1919",
+    "anatomy: Bodily Obfuscation": "Chiffon Bell Hood",
+    "moment: Debut": "was her first runway show"
+  },
+  "lang-aw98": {
+    "materials: Leather & Skins": "Leather was given a high shine",
+    "materials: Cotton & Plant Fibres": "some cotton trousers",
+    "materials: Fur & Shearling": "Shearling Coat",
+    "theories: Institutional Critique": "so he cancelled the show",
+    "anatomy: Utilitarian Hardware": "drawcords and straps left hanging",
+    "anatomy: Topographic Layering": "thin and thick layers"
+  },
+  "lanvin-ss16": {
+    "materials: Wool & Tweed": "tweed is frayed into fringe",
+    "materials: Sequins, Crystals & Shine": "sequinned party clothes",
+    "materials: Silk & Satin": "satin is folded into large ruffles",
+    "theories: Craft and Technology": "White running stitches are left",
+    "theories: Consumer Culture & Capitalism": "people buy objects less for what they do",
+    "anatomy: Deconstructed Assembly": "White running stitches",
+    "anatomy: Suspended Drape": "draped evening gowns",
+    "moment: Farewell": "his last collection for Lanvin"
+  },
+  "lee-ss27": {
+    "materials: Knit & Jersey": "practice knits and woven legwarmers",
+    "materials: Technical & Stretch Fabrics": "Long-Sleeved Leotard",
+    "theories: Narrative Curation": "the myth of Sisyphus",
+    "theories: Institutional Critique": "the backstage was rebuilt in the open",
+    "anatomy: Pleat and Fold Architecture": "Pleated Midi Skirt",
+    "anatomy: Tailored Rigidity": "tailoring and pleated dresses",
+    "anatomy: Geometric Abstraction": "hooped and hollow"
+  },
+  "loewe-ss23": {
+    "materials: Leather & Skins": "coats with leather sleeves",
+    "materials: Velvet": "soft gowns tied with velvet bows",
+    "materials: Knit & Jersey": "knitted hoodie",
+    "theories: Hyperreality (Baudrillard)": "what is real and what is fake",
+    "theories: Surrealism and the Uncanny": "why some things feel eerie",
+    "anatomy: Monolithic Massing": "panniers jutting at the hips",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "look pixelated"
+  },
+  "marc-jacobs-ss08": {
+    "materials: Wool & Tweed": "Lilac Tweed Jacket",
+    "materials: Lace, Tulle & Sheers": "black tulle evening gown",
+    "materials: Sequins, Crystals & Shine": "dark sequined pieces",
+    "theories: Institutional Critique": "it ran backwards",
+    "theories: Identity and Subjectivity": "People perform a version of themselves",
+    "anatomy: Deconstructed Assembly": "constructed to look half-finished",
+    "anatomy: Membrane and Transparency": "Sheer Black Yoke"
+  },
+  "margiela-aw00": {
+    "materials: Wool & Tweed": "Double-Breasted Wool Coat",
+    "materials: Denim": "Jeans were enlarged",
+    "materials: Leather & Skins": "Leather Biker Jacket",
+    "theories: Deconstructionist Logic (Derrida)": "the house had taken standard garments",
+    "anatomy: Monolithic Massing": "the outline floats over the body",
+    "anatomy: Deconstructed Assembly": "scaled up with its details"
+  },
+  "matieres-fecales-aw25": {
+    "materials: Leather & Skins": "tailoring, leather and knitwear",
+    "materials: Wool & Tweed": "Black wool jackets",
+    "materials: Knit & Jersey": "Knitwear was finished",
+    "theories: Identity and Subjectivity": "through images of themselves",
+    "theories: The Grotesque and Abject": "insulted as unnatural",
+    "anatomy: Tailored Rigidity": "sharp tailoring",
+    "anatomy: Architectural Shielding and Armour": "square shoulders",
+    "moment: Debut": "their first runway show"
+  },
+  "matieres-fecales-aw26": {
+    "materials: Wool & Tweed": "darted wool dresses",
+    "materials: Lace, Tulle & Sheers": "full tulle skirts",
+    "materials: Knit & Jersey": "Ribbed Grey Knit",
+    "theories: Class Distinctions and Signalling": "the richest one per cent",
+    "anatomy: Monolithic Massing": "wide gowns with an Elizabethan outline",
+    "anatomy: Historical Pastiche": "refer openly to earlier fashion",
+    "anatomy: Tailored Rigidity": "round high shoulders"
+  },
+  "mcdowell-ss26": {
+    "materials: Silk & Satin": "pale silk suit",
+    "materials: Lace, Tulle & Sheers": "organza flowers",
+    "materials: Recycled & Found Materials": "taken apart and rebuilt",
+    "theories: Affect Theory": "about mourning",
+    "theories: Craft and Technology": "has a digital passport",
+    "anatomy: Tailored Rigidity": "Nipped Waist Flare",
+    "anatomy: Historical Pastiche": "wedding dresses of the period"
+  },
+  "mcdowell-ss27": {
+    "materials: Wool & Tweed": "green-striped silk-wool",
+    "materials: Silk & Satin": "green-striped silk that led",
+    "theories: Affect Theory": "love can bind you",
+    "theories: Radical Romanticism": "collection, titled Love",
+    "anatomy: Tailored Rigidity": "structured shoulders, drawn-in waists",
+    "anatomy: Historical Pastiche": "looks back to the 1940s"
+  },
+  "mcqueen-ss01": {
+    "materials: Feathers & Organic Matter": "dyed ostrich feathers",
+    "materials: Recycled & Found Materials": "glass and found objects",
+    "theories: Biopolitics and Surveillance (Foucault)": "a way of controlling people",
+    "theories: The Grotesque and Abject": "moths she had freed",
+    "anatomy: Clinical Exposure and Nudity": "a cell in a psychiatric hospital",
+    "anatomy: Bodily Obfuscation": "heads bound in bandages"
+  },
+  "mcqueen-ss10": {
+    "materials: Prints, Checks & Patchwork": "Every print was made digitally",
+    "materials: Sequins, Crystals & Shine": "covered in paillettes",
+    "theories: Post-Humanism": "evolve to live under water",
+    "theories: Techno-Optimism and Accelerationism": "streamed live on the internet",
+    "anatomy: Prosthetic Extension": "known as the Armadillo",
+    "anatomy: Displaced Anatomy and Padding": "skirt swelling at the hips"
+  },
+  "mcqueen-ss27": {
+    "materials: Silk & Satin": "walked beside satin gowns",
+    "materials: Metal & Hardware": "silver harnesses",
+    "materials: Leather & Skins": "thick leather collars",
+    "theories: Subcultural Resistance Theory": "the city's rave clubs",
+    "theories: Radical Romanticism": "angels in the dark",
+    "anatomy: Tailored Rigidity": "strict and sharp-shouldered",
+    "anatomy: Sartorial Restriction": "silver body harness",
+    "moment: Farewell": "last runway show for the house"
+  },
+  "mcqueen-ss99": {
+    "materials: Wood & Rigid Structures": "balsa wood cut into strips",
+    "materials: Leather & Skins": "moulded leather bodices",
+    "materials: Lace, Tulle & Sheers": "raffia, tiered lace",
+    "theories: Post-Humanism": "two industrial robots",
+    "anatomy: Prosthetic Extension": "prosthetic legs commissioned",
+    "anatomy: Sartorial Restriction": "buckled like medical corsetry"
+  },
+  "mithridate-aw26": {
+    "materials: Knit & Jersey": "There are Aran knits",
+    "materials: Wool & Tweed": "Magenta Tweed Coat",
+    "materials: Prints, Checks & Patchwork": "print of green glass bottles",
+    "theories: Globalisation and Diaspora": "brought from Guangzhou",
+    "theories: Narrative Curation": "follows the river",
+    "anatomy: Tailored Rigidity": "ends in tuxedos",
+    "anatomy: Topographic Layering": "Fishing flies hang"
+  },
+  "miu-miu-ss22": {
+    "materials: Cotton & Plant Fibres": "Low-Slung Chinos",
+    "materials: Leather & Skins": "Leather in looks 3 and 6",
+    "materials: Knit & Jersey": "the knits in looks 10",
+    "theories: Biopolitics and Surveillance (Foucault)": "docile bodies",
+    "theories: Identity and Subjectivity": "if there were no dress code",
+    "anatomy: Compressed Proportions": "cropped to just below the bust",
+    "anatomy: Deconstructed Assembly": "taken apart and put back"
+  },
+  "miyake-ss95": {
+    "materials: Technical & Stretch Fabrics": "pleated polyester dress",
+    "materials: Lace, Tulle & Sheers": "Sheer Hooded Robe",
+    "theories: Craft and Technology": "a heat press that sets the folds",
+    "anatomy: Monolithic Massing": "hoops sewn inside",
+    "anatomy: Pleat and Fold Architecture": "machine pleating",
+    "anatomy: Kinetic Movement": "stand out and bounce"
+  },
+  "moschino-aw14": {
+    "materials: Leather & Skins": "quilted leather suits",
+    "materials: Fur & Shearling": "gold chains, gilded bondage straps, a mink coat",
+    "materials: Metal & Hardware": "heaving with gold chains",
+    "theories: Postmodern Pastiche": "nods to Chanel",
+    "theories: Consumer Culture & Capitalism": "printed like food packaging",
+    "theories: Camp and Kitsch Subversion": "SpongeBob SquarePants",
+    "anatomy: Tailored Rigidity": "Quilted Pale Blue Jacket",
+    "anatomy: Monolithic Massing": "giant bows and trains",
+    "moment: New Creative Director": "first collection for Moschino"
+  },
+  "mowalola-ss27": {
+    "materials: Leather & Skins": "snakeskin suits",
+    "materials: Distressed & Coated Fabrics": "waxed and coated cloth",
+    "materials: Sequins, Crystals & Shine": "sequin gowns",
+    "theories: Subcultural Resistance Theory": "the party and the club",
+    "theories: Bodily Autonomy and Transgression": "find power in their sensuality",
+    "anatomy: Tailored Rigidity": "glossy leather tailoring",
+    "anatomy: Linear Elongation": "long navy gown"
+  },
+  "mugler-aw95": {
+    "materials: Plastics, Vinyl & Rubber": "latex and PVC",
+    "materials: Feathers & Organic Matter": "animal prints, feathers",
+    "materials: Metal & Hardware": "chrome from head to toe",
+    "theories: Camp and Kitsch Subversion": "theatrical extravaganza",
+    "theories: Post-Humanism": "science-fiction future",
+    "anatomy: Prosthetic Extension": "The robot suit",
+    "anatomy: Architectural Shielding and Armour": "corsetry and padding",
+    "moment: Anniversary": "20th anniversary"
+  },
+  "mugler-ss97": {
+    "materials: Plastics, Vinyl & Rubber": "dark blue Plexiglas",
+    "materials: Fur & Shearling": "striped with green fur",
+    "materials: Sequins, Crystals & Shine": "sequinned or striped",
+    "theories: Post-Humanism": "turning into an insect",
+    "theories: The Grotesque and Abject": "wakes up as an insect",
+    "anatomy: Prosthetic Extension": "headpieces stood out on wires",
+    "anatomy: Architectural Shielding and Armour": "built shoulders"
+  },
+  "mulberry-ss27": {
+    "materials: Leather & Skins": "Leather in grey, white",
+    "materials: Prints, Checks & Patchwork": "a country check",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "football fans wore on the terraces",
+    "theories: Consumer Culture & Capitalism": "Mulberry without a logo",
+    "anatomy: Geometric Abstraction": "built on one shape",
+    "moment: New Creative Director": "first collection for Mulberry"
+  },
+  "ouyang-ss27": {
+    "materials: Knit & Jersey": "Knitwear remains the base",
+    "materials: Silk & Satin": "silk and linen blends",
+    "materials: Leather & Skins": "Black Leather Bomber",
+    "theories: Subcultural Resistance Theory": "Subculture: The Meaning of Style",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "the high-street brand",
+    "anatomy: Deconstructed Assembly": "changed what they found"
   }
 }
