@@ -168,3 +168,7 @@ outcome is reasoned from what can be seen, and move on.
   the start (mithridate-aw26, fashion-east-aw19, dujancourt-aw25,
   5000-aw25). None publishes sales, so the outcomes rest on shops, prizes,
   team size and support. 123 shows on the new format.
+- 2026-12-26: round 20, four new shows written in this format from the
+  start (lake-ss27, dsquared2-aw15, fendi-aw16, fendi-aw19). Dsquared2 has
+  a sourced turnover, Fendi only broad results from its parent group, and
+  Francesca Lake publishes nothing. 127 shows on the new format.

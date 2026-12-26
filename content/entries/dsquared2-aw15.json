@@ -1,0 +1,593 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dsquared2-aw15",
+  "title": "Dsquared2 AW 2015",
+  "subtitle": "Fur, gold braid and a name that hurt",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Dean and Dan Caten mixed European uniforms with patterns taken from Indigenous peoples of Canada, and promoted the collection with a slur. The clothes were praised in the room. A year later the designers had to apologise.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 28,
+          "label": "Tweed Over Denim",
+          "description": "A small hunting jacket sits on a jean jacket, so the countryside meets the workshop."
+        },
+        {
+          "x": 43,
+          "y": 54,
+          "label": "Hanging Cargo Pocket",
+          "description": "A big pocket swings from the hip and breaks the line of slim white trousers."
+        },
+        {
+          "x": 51,
+          "y": 89,
+          "label": "Fur Laced Sandals",
+          "description": "Brown fur is tied around a high sandal like a winter boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 26,
+          "label": "Gold Braided Jacket",
+          "description": "Thick metal embroidery makes a tiny black jacket look like an officer's uniform."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Cream Corset Top",
+          "description": "Gathered pale cloth is held by seams and tied with long loose cords."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Khaki Riding Breeches",
+          "description": "The trousers swell at the thigh and close with buttons along the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 27,
+          "label": "Shrunken Tweed Jacket",
+          "description": "The jacket stops at the ribs and shows a dark waistcoat below."
+        },
+        {
+          "x": 58,
+          "y": 56,
+          "label": "Red Fringed Panels",
+          "description": "Strips of red and black hang over suede and move with each step."
+        },
+        {
+          "x": 36,
+          "y": 41,
+          "label": "Leopard Box Bag",
+          "description": "A stiff spotted case adds the neat manners of a rich traveller."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 24,
+          "label": "Long Pink Gloves",
+          "description": "Bright pink leather reaches past the elbow and laughs at the serious jacket."
+        },
+        {
+          "x": 56,
+          "y": 31,
+          "label": "White Buttoned Waistcoat",
+          "description": "A waistcoat borrowed from evening dress is worn against printed skin."
+        },
+        {
+          "x": 78,
+          "y": 71,
+          "label": "Silver Fur Tail",
+          "description": "A long fur piece hangs from the hand almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 43,
+          "label": "Gold Sleeve Stripes",
+          "description": "Four gold bands give a navy coat the rank of an admiral."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Checked Ruffle Dress",
+          "description": "Green wool is gathered into frills, which makes a farm cloth playful."
+        },
+        {
+          "x": 53,
+          "y": 69,
+          "label": "Printed Tattoo Tights",
+          "description": "Dark patterns cover the legs but come off with the tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 19,
+          "label": "White Neck Bow",
+          "description": "A large soft bow recalls an old portrait above a pair of jeans."
+        },
+        {
+          "x": 36,
+          "y": 53,
+          "label": "Red Leather Gloves",
+          "description": "Strong red gloves pull the eye away from the black jacket."
+        },
+        {
+          "x": 34,
+          "y": 62,
+          "label": "Fur Topped Backpack",
+          "description": "A small bag wears its own fur hat and swinging tassels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Silver Frogging",
+          "description": "White cord crosses the chest in rows, as on a cavalry jacket."
+        },
+        {
+          "x": 55,
+          "y": 24,
+          "label": "Fur Front",
+          "description": "A pale fur bib fills the open neck and softens the uniform."
+        },
+        {
+          "x": 54,
+          "y": 47,
+          "label": "Black Tiered Dress",
+          "description": "Light black cloth is gathered in rows and bounces below the stiff jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Grey Wool Cape",
+          "description": "A short cape hangs straight from the shoulders like a soldier's cloak."
+        },
+        {
+          "x": 37,
+          "y": 49,
+          "label": "Curly Fur Border",
+          "description": "Dark brown fur frames the hem and draws a tall shape up the front."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Crossed White Straps",
+          "description": "White bands cross over denim and red like part of a parade uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 25,
+          "label": "Heavy Fur Shoulders",
+          "description": "Golden brown fur sits on a jean jacket and makes the arms look small."
+        },
+        {
+          "x": 59,
+          "y": 37,
+          "label": "Red Lined Denim",
+          "description": "Red edges and gold cuffs turn a common jacket into a uniform."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Woven Pattern Bag",
+          "description": "A square bag shows geometric figures and red tassels, with no maker named."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 13,
+          "label": "Giant Fur Hood",
+          "description": "Long fur stands around the face like the rays of a sun."
+        },
+        {
+          "x": 44,
+          "y": 46,
+          "label": "Patterned Fur Coat",
+          "description": "Triangles and diamonds are pieced into the coat from differently coloured pelts."
+        },
+        {
+          "x": 56,
+          "y": 83,
+          "label": "Gold Striped Cuffs",
+          "description": "Naval stripes end the dark trousers just above a jewelled sandal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 23,
+          "label": "Fur Sleeve Tops",
+          "description": "Fluffy fur covers the shoulders of a smooth red coat."
+        },
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Big White Bow",
+          "description": "Crisp white cloth falls from the neck in the way of an old dandy."
+        },
+        {
+          "x": 62,
+          "y": 47,
+          "label": "Red Riding Coat",
+          "description": "A long red front recalls the coats worn for hunting on horseback."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 29,
+          "label": "White Sailor Coat",
+          "description": "Dark buttons and gold cuffs make this the cleanest coat of the show."
+        },
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Striped Knit Neck",
+          "description": "Gold lines climb a dark sweater like the braid on a uniform."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "Woven Pocket Panels",
+          "description": "Rough textured patches cover the pockets of plain army trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Blanket Stripe Poncho",
+          "description": "Strong stripes in green, red and yellow run down a wide wool square."
+        },
+        {
+          "x": 22,
+          "y": 45,
+          "label": "Eight Pointed Shape",
+          "description": "A stepped red star sits at the side, borrowed from woven blankets."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Fringed Lower Edge",
+          "description": "Loose threads end the poncho above rolled jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Shaggy Purple Sleeves",
+          "description": "Shining threads cover the arms like the coat of an animal."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Blanket Pattern Top",
+          "description": "Red and black steps fill the front between gold stripes."
+        },
+        {
+          "x": 35,
+          "y": 66,
+          "label": "Small Green Bag",
+          "description": "A hard green bag hangs from bright yellow gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 71,
+          "y": 30,
+          "label": "Slipped Shearling Jacket",
+          "description": "The jacket falls from one shoulder and shows its warm pale lining."
+        },
+        {
+          "x": 53,
+          "y": 55,
+          "label": "Swinging Blanket Skirt",
+          "description": "A striped blanket is wrapped into a skirt that opens at every step."
+        },
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Printed Second Skin",
+          "description": "A thin top is printed with dark patterns that imitate tattoos."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Shearling Bordered Collar",
+          "description": "A square frame of white fleece marks the neck of a black poncho."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Red Patterned Band",
+          "description": "A strip of stepped shapes circles the hem between two pale edges."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Shiny Red Trousers",
+          "description": "Red satin flashes under the dark wool like the lining of a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-17.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Feather Trimmed Sleeve",
+          "description": "Blue and grey feathers finish a simple white top."
+        },
+        {
+          "x": 61,
+          "y": 43,
+          "label": "Beaded Shoulder Pouch",
+          "description": "A small round bag carries a red and white beaded design and feathers."
+        },
+        {
+          "x": 58,
+          "y": 73,
+          "label": "Naval Striped Hem",
+          "description": "Rows of gold close the wide black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-18.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 13,
+          "label": "Striped Fur Hood",
+          "description": "Bands of light and dark fur surround the head completely."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Pieced Fur Jacket",
+          "description": "White triangles and a green band are set into brown fur with great care."
+        },
+        {
+          "x": 33,
+          "y": 56,
+          "label": "Pink Leather Gloves",
+          "description": "A sudden pink hand appears below the thick sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dsquared2-aw15/dsquared2-aw15-19.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 31,
+          "label": "Navy Coat on Shoulders",
+          "description": "A heavy coat is worn like a cape over a very light dress."
+        },
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Red Cord With Tassels",
+          "description": "A long red cord hangs from the neck and swings against the pale cloth."
+        },
+        {
+          "x": 54,
+          "y": 68,
+          "label": "Gathered Pale Gown",
+          "description": "Fine cream cloth falls in soft tiers and drags on the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Dsquared2",
+    "designer": "Dan Caten | Dean Caten",
+    "era": "2010s",
+    "politics": "Colonialism & Diaspora | Race & Representation",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Wool & Tweed | Denim",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering | Historical Pastiche | Trompe l'Oeil (Body Illusion)",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Dean and Dan Caten are twin brothers from Canada who built their label Dsquared2 in Italy. They showed this women's collection on 2 March 2015, the last day of Milan Fashion Week, in the year of the label's 20th anniversary. The set was a large zigzag staircase in changing light, much plainer than their earlier shows.\n\nThe designers told a story about the clothes. A suitcase full of old European dress and jewels falls from a plane over the frozen north, and an Inuit community finds it and wears it with its own things. The label's text spoke of Canadian Indian tribes and British aristocrats.\n\nOn the runway, short military jackets with gold braid (looks 2 and 7) meet naval coats with striped sleeves (looks 5 and 19). Trousers are cut like riding breeches or have big cargo pockets (looks 1 and 2). There are fur coats and hooded jackets with geometric patterns worked into the pelts (looks 10 and 18), striped blanket ponchos and skirts (looks 13 and 15), and beaded or woven bags (looks 9 and 17). Thin printed bodysuits and tights imitate tattoos (looks 5 and 7).\n\nThe label promoted the show online with the hashtag #Dsquaw. It joins the brand name to a slur for Indigenous women. People protested within days, and the posts were deleted. In February 2016, after Dsquared2 had been chosen to design the Canadian team's clothing for the Rio Olympics, the brothers published an open letter of apology.",
+    "strategy": "In January 2015 Dsquared2 was a business with a turnover of about 210 million euros and a birthday to celebrate. The brothers were known for loud shows and good jeans. This season they wanted to be taken seriously for their clothes, so they spent on fur, embroidery and tailoring and made the stage simple.\n\nAs a product plan it was sensible. The luxurious coats brought prestige, and the jeans, cargo trousers and bags could reach many more customers. The Canadian theme was also the label's own signature, used many times before.\n\nThe promotion ruined it. A hashtag is the cheapest advertising there is, and this one carried a word that wounds people. Within days there were calls for shops not to stock the collection and for customers to stay away. The label deleted the posts and at first gave no reply to the press. We found no public answer until a year later, when the Olympic contract brought the subject back. The apology came about two weeks after that contract was announced, which made it look like a business decision.\n\nWe found no figures for this one collection, so nobody can say what it lost. The Olympic partnership went ahead. Our verdict is that the show succeeded with the fashion audience and failed with the public. The price was a good name in the designers' own country. A single phone call to an Indigenous adviser would have cost almost nothing.",
+    "critique": "This collection is skilfully made and badly thought out, and the second fact matters more.\n\nThe skill is easy to see. Look 2 sets a black jacket heavy with gold against a cream corset and plain khaki breeches, and all three improve each other. Look 12 needs only a white coat and a few gold stripes. The naval coat over a long pale dress at the end (look 19) is lovely, because hard wool and soft pleats meet without any fuss. When the designers work with European uniforms, they know what each button used to mean.\n\nThey don't show the same knowledge about the other half. Beaded pouches, blanket stripes, northern fur and printed tattoos are poured together in looks 13, 15 and 17, although they come from many different peoples. Nobody is named and nobody is thanked. The officers get a rank, and the others get a pattern.\n\nA common defence says that only the hashtag was wrong. We disagree. The word was ugly, but it fitted a story in which European clothes fall from the sky and bring glamour to people who had none. Take the slur away and that idea is still there.\n\nThe fur coats of looks 10 and 18 are the hardest to judge. They are magnificent work, and they are also the pieces that borrow most. Beauty doesn't cancel the debt.\n\nWhat remains is a useful warning. A designer's country is not automatically a designer's property.",
+    "theory": "Philip Deloria is an American historian at Harvard. His family is part of his subject. One of his great-grandfathers was a Yankton Sioux leader, and his father, Vine Deloria Jr., was a famous Native writer.\n\nHis book Playing Indian (1998) looks at a strange habit. Again and again, white Americans have dressed up as Native people. They did it at the Boston Tea Party, in clubs and summer camps, and later in the hippie years. Deloria says that a costume lets people try out a new identity. By dressing as Indians, they could feel free, natural and truly American. But the game needed an imaginary Indian. Real Native people were pushed aside, or told that they belonged to the past.\n\nThink of a child's party with paper feathers. It feels harmless, and nobody at the table means any harm. The children learn that being Native is something you can put on at three o'clock and throw away at five.\n\nThis matters for clothes because dressing up is what fashion does best. The question is who gets to play, and who is turned into the costume.\n\nIn this show the game is written into the story. The designers called on their Canadian roots, and they expressed those roots through other people's symbols. The tattoos in looks 5 and 7 are printed on tights, so a mark that can belong to a person for life comes off with the stocking. The poncho in look 13 makes the wearer look adventurous, because the pattern suggests a people and names none.\n\nThere are limits. Deloria writes about the United States, and this is a Canadian story told in Milan. He also shows that playing Indian sometimes led to real contact, and that Native people used it for their own ends. So the theory explains the pattern. It doesn't tell us what the brothers intended, and their letter said that they had acted in good faith."
+  },
+  "vibes": [
+    "fur hoods",
+    "gold sleeve stripes",
+    "printed tattoos",
+    "blanket stripes",
+    "borrowed symbols"
+  ],
+  "photo_credit": "Monica Feudi / Feudiguaineri.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dsquared/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Tim Blanks",
+      "title": "Dsquared² Fall 2015 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2015-03-02",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dsquared",
+      "type": "review",
+      "note": "Review with the designers' story. Subscriber access."
+    },
+    {
+      "title": "Dsquared² Fall 2015 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-ready-to-wear/dsquared/slideshow/collection",
+      "type": "archive",
+      "note": "32 runway photos by Monica Feudi."
+    },
+    {
+      "author": "Colleen Barry",
+      "title": "Milan: Armani's all about trousers, DSquared2's clash of civilizations",
+      "publication": "Global News",
+      "date": "2015-03-02",
+      "url": "https://globalnews.ca/news/1858799/milan-armanis-all-about-trousers-dsquared2s-clash-of-civilizations",
+      "type": "review",
+      "note": "On the set, the lights and the clothes."
+    },
+    {
+      "title": "Canadian DSquared2 duo faces backlash over #dsquaw fashion line",
+      "publication": "Global News",
+      "date": "2015-03-04",
+      "url": "https://globalnews.ca/news/1864183/canadian-helmed-dsquared2-faces-backlash-over-fashion-line-dubbed-dsquaw",
+      "type": "article",
+      "note": "On the hashtag, the label's text and the calls for a boycott."
+    },
+    {
+      "author": "JJ Martin",
+      "title": "Dsquared2 A/W 2015",
+      "publication": "Wallpaper",
+      "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2015/milan/dsquared2-aw-2015",
+      "type": "review",
+      "note": "On materials, shoes and the anniversary."
+    },
+    {
+      "author": "Maxine Builder",
+      "title": "Dsquared2's #Dsquaw Debacle At Milan Fashion Week",
+      "publication": "Bustle",
+      "date": "2015-03-05",
+      "url": "https://www.bustle.com/articles/67953-dsquared2s-dsquaw-debacle-colonialism-and-cultural-appropriation-at-milan-fashion-week",
+      "type": "article",
+      "note": "Why the word is a slur and what the story implies."
+    },
+    {
+      "author": "Nahnda Garlow",
+      "title": "Fashion Designers apologize for insulting indigenous people",
+      "publication": "Two Row Times",
+      "date": "2016-02-29",
+      "url": "https://tworowtimes.com/?p=19416",
+      "type": "article",
+      "note": "An Indigenous newspaper on the open letter."
+    },
+    {
+      "author": "Caela Fenton",
+      "title": "Controversial Dsquared2 to create Canadian Olympic gear",
+      "publication": "Running Magazine",
+      "date": "2016-02-16",
+      "url": "https://runningmagazine.ca/?p=32733",
+      "type": "article",
+      "note": "On the Olympic contract."
+    },
+    {
+      "author": "Janice Forsyth",
+      "title": "'Dsquaw' Indicative Of Industry That Turns Prejudice Into Profit",
+      "publication": "HuffPost",
+      "date": "2016-04-11",
+      "url": "https://www.huffpost.com/archive/ca/entry/dsquaw_b_9660400.html",
+      "type": "article",
+      "note": "On the limits of the apology and its timing."
+    },
+    {
+      "author": "Imran Amed",
+      "title": "Inside DSquared2 at Twenty Years",
+      "publication": "The Business of Fashion",
+      "date": "2015-01-14",
+      "url": "https://businessoffashion.com/videos/finance/bof-exclusive-inside-dsquared2-twenty-years/",
+      "type": "interview",
+      "note": "Introduction with the turnover."
+    },
+    {
+      "author": "Philip J. Deloria",
+      "title": "Playing Indian",
+      "publication": "Yale University Press",
+      "url": "https://yalebooks.yale.edu/9780300264845/playing-indian",
+      "type": "book",
+      "note": "Publisher page for the book of 1998, with a new preface of 2022."
+    },
+    {
+      "author": "Marina N. Bolotnikova",
+      "title": "Profile of Philip Deloria",
+      "publication": "Harvard Magazine",
+      "date": "2018-12-06",
+      "url": "https://www.harvardmagazine.com/2018/12/philip-deloria",
+      "type": "article",
+      "note": "On his family and his ideas about disguise."
+    },
+    {
+      "author": "Jeremy MacClancy",
+      "title": "Wanna try this Sioux for size?",
+      "publication": "Times Higher Education",
+      "date": "1999-05-21",
+      "url": "https://www.timeshighereducation.com/books/wanna-try-this-sioux-for-size/158413.article",
+      "type": "review",
+      "note": "An anthropologist on Playing Indian."
+    }
+  ]
+}

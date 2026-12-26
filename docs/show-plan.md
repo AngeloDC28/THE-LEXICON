@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 123 on the site · 0 in progress · 137
-candidates · 260 in all. 89 candidates have a Vogue Runway gallery (10 of
+**Status (26 December 2026):** 127 on the site · 0 in progress · 133
+candidates · 260 in all. 85 candidates have a Vogue Runway gallery (9 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 27 of the 89, or swaps for any that drop out.
+150 takes 23 of the 85, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -46,7 +46,7 @@ Strategy and Critique rewrites. Every other rule on this page stands.
 
 1. London brands showing in February 2027 (the London Fashion Week table).
 2. Brands on the site's brand list (js/modules/core-state.js) that have no
-   show yet and have a candidate here: Dsquared2, Fendi (2), Off-White,
+   show yet and have a candidate here: Off-White,
    Y/Project, Sacai, Telfar, Bode, Kenzo, Diesel, Wales Bonner, Fear of God,
    Chloé, Tom Ford, Ralph Lauren. Then the reserve ones where a properly
    credited photo source can be found: Paco Rabanne, Kenzo Takada, Donna
@@ -64,7 +64,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (123)
+## On the site (127)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -125,6 +125,7 @@ small-photo shows.
 | 2015 | SS | Craig Green | | green-ss15 |
 | 2015 | SS | Dries Van Noten | | van-noten-ss15 |
 | 2015 | AW | Dolce & Gabbana | Viva la Mamma | dolce-gabbana-aw15 |
+| 2015 | AW | Dsquared2 | The collection promoted with a slur, women | dsquared2-aw15 |
 | 2015 | AW | Givenchy | | givenchy-aw15 |
 | 2015 | AW | Gucci | | gucci-aw15 |
 | 2015 | AW | Junya Watanabe | | watanabe-aw15 |
@@ -133,6 +134,7 @@ small-photo shows.
 | 2016 | SS | Lanvin | | lanvin-ss16 |
 | 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2016 | AW | Balenciaga | | balenciaga-aw16 |
+| 2016 | AW | Fendi | Legends and Fairy Tales, haute fourrure over the Trevi Fountain | fendi-aw16 |
 | 2016 | AW | Walter Van Beirendonck | Woest | van-beirendonck-aw16 |
 | 2017 | SS | Christian Dior | | dior-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
@@ -143,6 +145,7 @@ small-photo shows.
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
+| 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
 | 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
 | 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
@@ -191,6 +194,7 @@ small-photo shows.
 | 2027 | SS | Petra Fagerström | Swedish Summer, the 1950s housewife look with AI glitches, a first runway show | fagerstrom-ss27 |
 | 2027 | SS | Oscar Ouyang | Cygnet, the morning after a prom in a former school, for men and women | ouyang-ss27 |
 | 2027 | SS | Charlie Constantinou | Cypriot vraka and tailoring from a museum archive, made for anyone | constantinou-ss27 |
+| 2027 | SS | Francesca Lake | Wake the Town, the first runway show, a Jamaican procession | lake-ss27 |
 
 ## In progress (0)
 
@@ -199,7 +203,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (89)
+## Candidates with a Vogue Runway gallery (85)
 
 ### 1990s (0)
 
@@ -231,7 +235,6 @@ All the 1990s candidates are on the site.
 | 51 | Louis Vuitton by Virgil Abloh (2nd) | First menswear collection, SS19 | 56 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2019-menswear/louis-vuitton) |
 | 52 | Celine by Hedi Slimane (2nd) | First collection, SS19 | 96 · Kim Weston-Arnold | [Dazed](https://www.dazeddigital.com/fashion/article/41614/1/hedi-slimane-first-celine-show-paris-fashion-week-review-spring-summer-2019) |
 | 54 | Sacai | Menswear SS19, the Nike LDWaffle debut | 57 · Kim WestonArnold / Indigital.tv | [Hypebeast](https://hypebeast.com/2018/6/sacai-ss19-is-free-form-and-whimsical) |
-| 55 | Fendi | Karl Lagerfeld's last Fendi collection, AW19 | 43 · Alessandro Lucioni / Gorunway.com | [W](https://www.wmagazine.com/story/karl-lagerfeld-fendi-final-show) |
 | 56 | Chanel (2nd) | Karl Lagerfeld's last Chanel collection, AW19 | 73 · Alessandro Lucioni / Gorunway.com | [Dezeen](https://www.dezeen.com/2019/03/06/karl-lagerfeld-final-chanel-show-design/) |
 | 57 | Tomo Koizumi | New York debut, AW19 | 28 · Armando Grillo / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi) |
 | 58 | Telfar | "Country", AW19, Irving Plaza | 24 · Courtesy of Telfar | [Hypebeast](https://hypebeast.com/2019/2/telfar-country-collection-fall-winter-2019) |
@@ -282,7 +285,6 @@ All the 1990s candidates are on the site.
 | 95 | Christian Dior (2nd) | The collection shown days after John Galliano's dismissal, AW11 | 63 · Yannis Vlamos / GoRunway.com | [CBS News](https://www.cbsnews.com/news/dior-presents-last-collection-by-disgraced-designer-john-galliano) |
 | 96 | Kanye West | DW, his womenswear debut, panned by the critics, SS12 | 24 · Gianni Pucci / GoRunway.com | [The Week](https://theweek.com/articles/481318/kanye-wests-painful-fashion-debut) |
 | 97 | Saint Laurent by Hedi Slimane (2nd) | First collection, which split the critics, SS13 | 67 · Monica Feudi / Feudiguaineri.com | [BoF](https://www.businessoffashion.com/news/fashion-week/slimane-divides-with-anti-style-saint-laurent-show/) |
-| 98 | Dsquared2 | "#Dsquaw", AW15, named with a slur against Indigenous women | 32 · Monica Feudi / Feudiguaineri.com | [CBC](https://amp.cbc.ca/news/indigenous/dsquared2-under-fire-for-dsquaw-women-s-fashion-collection-1.2980136) |
 | 99 | Rick Owens (2nd) | "Sphinx", menswear AW15, with the models' genitals on show | 41 · Yannis Vlamos / Indigitalimages.com | [Wallpaper](https://www.wallpaper.com/fashion/fashionweeks/menswear-aw-2015/paris/rick-owens-aw-2015) |
 | 100 | Valentino (2nd) | The "wild, tribal Africa" collection on a mostly white cast, SS16 | 90 · Yannis Vlamos / Indigitalimages.com | [Dazed](https://www.dazeddigital.com/fashion/article/26895/1/valentino-show-inspired-by-wild-africa-sparks-controversy) |
 | 101 | Marc Jacobs | Faux dreadlocks on a mostly white cast, SS17 | 53 · Umberto Fratini / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/37002/1/marc-jacobs-admits-ss17-dreadlocks-were-insensitive-cultural-appropriation) |
@@ -296,7 +298,6 @@ All the 1990s candidates are on the site.
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 106 | Alexander McQueen (2nd) | "The Widows of Culloden", AW06, ending with the Kate Moss illusion | 53 · Marcio Madeira | [V&A](https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-the-widows-of-culloden/) |
-| 107 | Fendi | "Legends and Fairy Tales", couture on a glass runway over the Trevi Fountain, AW16 | 47 · Monica Feudi / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/31978/1/models-walk-on-water-at-fendi-s-trevi-fountain-show) |
 | 108 | Burberry | The first "see now, buy now" show, September 2016 (SS17) | 79 · Yannis Vlamos / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/32972/1/what-went-down-at-burberrys-september-2016-show) |
 | 109 | Moschino (2nd) | "No Strings Attached", the collection on marionettes, SS21 | 41 · Courtesy of Moschino | [V&A Dundee](https://www.vam.ac.uk/dundee/articles/puppet-on-a-string-fashion-shows-in-covid) |
 | 110 | JW Anderson (2nd) | The "show in a box" posted to editors and buyers, menswear SS21 | 35 · Courtesy of JW Anderson | [BoF](https://www.businessoffashion.com/articles/fashion-week/inside-jw-andersons-pandemic-proof-show-in-a-box) |
@@ -349,10 +350,13 @@ AW19, Pauline Dujancourt AW25 and 5000 AW25 to the site. Mark Fast SS10 is
 skipped for now: its only photos are 683×1024, below the site's minimum, and
 the owner has to decide on an exception.
 
+Round 20 (26 December 2026) moved Francesca Lake SS27, Dsquared2 AW15,
+Fendi couture AW16 and Fendi AW19 to the site. That finishes the London
+brands showing in February 2027, apart from Mark Fast.
+
 | # | Brand | Show | Photos | Source | Why this season |
 |---|---|---|---|---|---|
 | 143 | Mark Fast | SS10 | 31 · Marcio Madeira (only 683×1024: needs a `photo_limits` choice) | [Evening Standard via Yahoo](https://uk.news.yahoo.com/mark-fast-makes-triumphant-return-112824892.html) | Size 12 and 14 models in his knits started a national argument about body size, and he was still being measured against it ten years later. Reports differ on whether a stylist walked out over it. |
-| 148 | Francesca Lake | SS27, NewGen | 16 | [Dazed](https://www.dazeddigital.com/fashion/article/71029/1/london-fashion-week-ss27-lfw-round-up-selasi-mulberry-christopher-kane) | Stays at SS27: it is her first catwalk show, well reviewed, and her only gallery on Vogue. |
 
 **Showed in September 2026, not on the February 2027 line-up**
 
