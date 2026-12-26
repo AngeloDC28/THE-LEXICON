@@ -185,7 +185,7 @@
     },
     {
       "claim": "The collection drew on the Seattle grunge scene, whose bands (Nirvana and others) dominated radio and MTV",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis",
         "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis",
@@ -219,7 +219,7 @@
     },
     {
       "claim": "The clothes: flannel or plaid shirts (some tied around the waist), printed granny and chiffon dresses, nightdresses, thermals, cardigans, knitted skullcaps, Dr. Martens",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1993-ready-to-wear/perry-ellis",
         "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis",
@@ -258,21 +258,21 @@
     },
     {
       "claim": "Jacobs wanted the models to look as they do in the street, not dolled up; beautiful girls looked a little unconcerned about fashion (1993 interview)",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis"
       ]
     },
     {
       "claim": "Grunge grew out of working-class practicality in Seattle",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis"
       ]
     },
     {
       "claim": "The thermals were cashmere; the dresses were printed chiffon (flowers and pears)",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/7476/marc-jacobs-s-s93-nirvana-tribute-at-perry-ellis",
         "https://www.yahoo.com/lifestyle/clothes-1993-exactly-now-203000883.html"
@@ -280,14 +280,14 @@
     },
     {
       "claim": "The Met holds a spring/summer 1993 Perry Ellis dress by Marc Jacobs in rayon and Lycra, a 1993 gift of Perry Ellis International",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.metmuseum.org/art/collection/search/86737"
       ]
     },
     {
       "claim": "Jacobs calls it the first time he followed his instincts against instructions and saw his vision through without creative compromise",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.dazeddigital.com/fashion/article/26016/1/marc-jacobs-on-the-show-that-got-him-fired",
         "https://www.dazeddigital.com/fashion/article/42130/1/marc-jacobs-grunge-redux-perry-ellis-ss93-resort-2019",
@@ -329,6 +329,20 @@
       "in": "theory",
       "sources": [
         "https://www.rochester.edu/in_visible_culture/issue2/IVC-Subcultures/Geoff_Stahl.html"
+      ]
+    },
+    {
+      "claim": "The collection’s commercial failure led to Jacobs’s dismissal, and in February 1993 Perry Ellis decided to get out of manufacturing and shut down the designer collection",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marc_Jacobs"
+      ]
+    },
+    {
+      "claim": "Perry Ellis invested startup capital in Marc Jacobs International Company in exchange for a percentage of future licensing income",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marc_Jacobs"
       ]
     }
   ],

@@ -226,7 +226,7 @@
     },
     {
       "claim": "Venice was the collection's inspiration; Gigli made earrings falling below the shoulder and garments from rejected chandelier glass, the garments as show pieces; the earrings were later remade in Pyrex",
-      "in": "strategy, critique, hotspots 3.1, 17.2",
+      "in": "provenance, critique, hotspots 3.1, 17.2",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1990-ready-to-wear/romeo-gigli",
         "https://paperspast.natlib.govt.nz/newspapers/CHP19891023.2.55.9",
@@ -235,21 +235,21 @@
     },
     {
       "claim": "Gigli designed piece by piece rather than in outfits, and the cocoon shape came from draping fabric on a model",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1990-ready-to-wear/romeo-gigli"
       ]
     },
     {
       "claim": "The silhouette: cocoon coats, cutaway jackets with shawl collars and soft shoulders, high-waisted leggings-narrow trousers, tulip or heart-shaped skirts",
-      "in": "summary, strategy, hotspots 10.2, 12.1, 13.2, 15.2",
+      "in": "summary, provenance, hotspots 10.2, 12.1, 13.2, 15.2",
       "sources": [
         "https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-romeo-gigli-spring-summer-1990"
       ]
     },
     {
       "claim": "Fabrics included silks, velvets, crochet, chiffons and gauzes; many were said to be elasticised",
-      "in": "strategy, hotspots 3.3, 7.1",
+      "in": "provenance, hotspots 3.3, 7.1",
       "sources": [
         "https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-romeo-gigli-spring-summer-1990",
         "https://paperspast.natlib.govt.nz/newspapers/CHP19891023.2.55.9",
@@ -258,14 +258,14 @@
     },
     {
       "claim": "Reuters noted glossy riding jackets over slacks in reds, greens and oranges, and figure-hugging catsuits covered with dull sequins",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://paperspast.natlib.govt.nz/newspapers/CHP19891023.2.55.9"
       ]
     },
     {
       "claim": "The models wore flat (velvet) slippers throughout, giving the soft, silent step Gigli preferred",
-      "in": "summary, strategy, hotspot 4.3",
+      "in": "summary, provenance, hotspot 4.3",
       "sources": [
         "https://www.businessoffashion.com/reviews/fashion-week/tim-blanks-top-fashion-shows-of-all-time-romeo-gigli-spring-summer-1990",
         "https://www.vogue.com/fashion-shows/spring-1990-ready-to-wear/romeo-gigli"
@@ -333,6 +333,13 @@
       "in": "theory",
       "sources": [
         "https://www.lrb.co.uk/the-paper/v07/n21/angela-carter/angela-carter-on-the-latest-thing"
+      ]
+    },
+    {
+      "claim": "Gigli set up an own label, manufactured by the Novara company Zamasport, in 1983, and a separation from business partners Donato Maiano and Carla Sozzani in 1991 forced a restructuring, with a 1991 turnover of 200 billion lire",
+      "in": "strategy",
+      "sources": [
+        "https://www.made-in-italy.com/?p=453"
       ]
     }
   ],

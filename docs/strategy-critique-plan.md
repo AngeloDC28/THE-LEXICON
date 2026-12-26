@@ -160,3 +160,7 @@ outcome is reasoned from what can be seen, and move on.
   a later or earlier year, and each text says so. Where no sales figure was
   found the text says that. Miyake's Pleats Please date now follows the
   company's own history (early 1994). 115 shows on the new format.
+- 2026-12-26, batch 9: perry-ellis-ss93, versace-aw91, gigli-ss90,
+  westwood-aw81. Company figures (Versace, Gigli) cover years and not this
+  show, and each text says so. The rewrite backlog is finished: all 119 shows
+  are on the new format.

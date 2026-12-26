@@ -251,42 +251,42 @@
     },
     {
       "claim": "The staging: a white catwalk in a darkened hall, U-shaped seating, Gianni Versace in giant script on the back wall, backlighting that turned hair into halos",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/10063/the-gianni-versace-spectacle-that-revolutionised-the-runway"
       ]
     },
     {
       "claim": "Bright colours mixed with a heavy dose of black; Versace called it \"a very, very happy black\"",
-      "in": "strategy, hotspots 1.1, 3.3",
+      "in": "provenance, hotspots 1.1, 3.3",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/10063/the-gianni-versace-spectacle-that-revolutionised-the-runway"
       ]
     },
     {
       "claim": "The pieces: boxy and bolero cropped jackets, Lycra catsuits in baroque patterns, layered plaids, pleated tennis and skater skirts, studded leather, short laced or big-belted dresses, block-colour tights, thigh-high boots (some patent, some decorated)",
-      "in": "summary, strategy, hotspots 1.2, 1.3, 9.1, 10.1, 10.2, 11.2, 12.2",
+      "in": "summary, provenance, hotspots 1.2, 1.3, 9.1, 10.1, 10.2, 11.2, 12.2",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/10063/the-gianni-versace-spectacle-that-revolutionised-the-runway"
       ]
     },
     {
       "claim": "The original supermodels wore Versace baroque scarf-print shirts, which Donatella Versace revived for autumn/winter 2016",
-      "in": "strategy, critique, hotspot 15.1",
+      "in": "provenance, critique, hotspot 15.1",
       "sources": [
         "https://www.scmp.com/lifestyle/fashion-luxury/article/1919016/versace-show-flashback-supermodel-days-1990s"
       ]
     },
     {
       "claim": "Versace described the mood as happiness, modern and alive, a gift to women",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/10063/the-gianni-versace-spectacle-that-revolutionised-the-runway"
       ]
     },
     {
       "claim": "The Met holds a Versace evening dress dated fall/winter 1991–92, in silk and metal, that extends the line of the corset into a gown",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.metmuseum.org/art/collection/search/81106"
       ]
@@ -335,6 +335,13 @@
       "in": "theory",
       "sources": [
         "https://us.macmillan.com/books/9780809071944/mythologies/"
+      ]
+    },
+    {
+      "claim": "Gianni Versace SpA’s sales more than doubled, from 221 billion lire in 1990 to 510 billion lire in 1994, while net income rose from 14.2 billion to 39.7 billion lire",
+      "in": "strategy",
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/gianni-versace-spa-history/"
       ]
     }
   ],
