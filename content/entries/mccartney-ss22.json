@@ -1,0 +1,462 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mccartney-ss22",
+  "title": "Stella McCartney SS 2022",
+  "subtitle": "A handbag grown from mushrooms",
+  "year": 2022,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Stella McCartney made mushrooms the subject of a whole show in Paris, from the prints to the music. One black bag was made from their roots, the first of its kind on a runway, and its material went out of production within two years.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Wide Blue Blazer",
+          "description": "The large jacket falls straight and hides the waist."
+        },
+        {
+          "x": 56,
+          "y": 32,
+          "label": "Black Cut Out Top",
+          "description": "Round openings show skin under the formal jacket."
+        },
+        {
+          "x": 62,
+          "y": 83,
+          "label": "Long White Cords",
+          "description": "Thick cords hang from the trousers down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Open Black Knit",
+          "description": "Large holes make the heavy sweater look light."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Thin White Trousers",
+          "description": "The sheer cloth is divided into big squares."
+        },
+        {
+          "x": 34,
+          "y": 45,
+          "label": "Rounded Small Bag",
+          "description": "A thick chain runs around the edge of the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 25,
+          "label": "Net Panel",
+          "description": "Mesh is set into the shoulder of the white jacket."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Double Zip",
+          "description": "Two long zips run beside each other on the front."
+        },
+        {
+          "x": 56,
+          "y": 65,
+          "label": "Hanging White Belt",
+          "description": "A long belt swings between the wide trouser legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-04.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Black Jacket",
+          "description": "The big jacket is worn open like a coat."
+        },
+        {
+          "x": 56,
+          "y": 30,
+          "label": "White Top With Openings",
+          "description": "A curved hole changes the plain white top."
+        },
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Loose Belt End",
+          "description": "The white belt hangs far down over black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Green Net Sweater",
+          "description": "Thick loops in bright green cover the upper body."
+        },
+        {
+          "x": 30,
+          "y": 69,
+          "label": "Bag With Chain",
+          "description": "A pale chain runs down the middle of the bag."
+        },
+        {
+          "x": 37,
+          "y": 85,
+          "label": "Trailing Cords",
+          "description": "White cords swing around the ankles at each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Bright Blue Suit",
+          "description": "The jacket is long, loose and very clear in colour."
+        },
+        {
+          "x": 43,
+          "y": 70,
+          "label": "White Judo Belt",
+          "description": "The belt is tied once and left to hang."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Blue Crossed Top",
+          "description": "Small pieces of blue cloth cross below the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Drawn Mushroom Print",
+          "description": "Fine lines in blue and yellow cover the whole dress."
+        },
+        {
+          "x": 33,
+          "y": 70,
+          "label": "Bag in the Same Print",
+          "description": "The soft bag almost disappears into the dress."
+        },
+        {
+          "x": 35,
+          "y": 86,
+          "label": "Long Fringe",
+          "description": "Thin strips fly from the bag like roots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-08.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 47,
+          "label": "The Mushroom Bag",
+          "description": "This small black bag is made from fungal threads."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Pendants With Signs",
+          "description": "An eye and a hand hang on a long cord."
+        },
+        {
+          "x": 34,
+          "y": 65,
+          "label": "Black Fringe",
+          "description": "Loose cords move at both sides of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Red Jacket",
+          "description": "The wide red jacket has sharp and heavy shoulders."
+        },
+        {
+          "x": 34,
+          "y": 47,
+          "label": "Pale Chain Bag",
+          "description": "A light bag with a thick chain is held in the hand."
+        },
+        {
+          "x": 46,
+          "y": 60,
+          "label": "White Belt",
+          "description": "A white line runs down over the red suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Yellow Contour Lines",
+          "description": "Thin seams draw waves over the black top like a map."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Tied White Belt",
+          "description": "A simple knot at the waist closes the loose trousers."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Wide Dark Trousers",
+          "description": "Soft black cloth gathers in folds around the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Lines Like Ribs",
+          "description": "Yellow piping follows the body and changes its shape."
+        },
+        {
+          "x": 34,
+          "y": 68,
+          "label": "Bag With Yellow Chain",
+          "description": "A bright chain runs down the black bag."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Balloon Skirt",
+          "description": "The skirt is loose and closes again at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-12.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 65,
+          "label": "Coat Full of Air",
+          "description": "The thin black coat swells behind the body."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Piped Bodice",
+          "description": "Fine lines shape the front like an old corset."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Soft Pleated Trousers",
+          "description": "The trousers fall in many small dark folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Gathered Blue Dress",
+          "description": "Rows of tiny folds hold the cloth close to the body."
+        },
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Triangle Pendant",
+          "description": "A flat blue triangle hangs on a long cord."
+        },
+        {
+          "x": 31,
+          "y": 67,
+          "label": "Red Brown Bag",
+          "description": "A blue chain divides the tall red brown bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Apricot Suit",
+          "description": "A soft orange colour covers jacket and trousers."
+        },
+        {
+          "x": 54,
+          "y": 32,
+          "label": "Yellow Top",
+          "description": "A small yellow top crosses under the open jacket."
+        },
+        {
+          "x": 53,
+          "y": 90,
+          "label": "Orange Platform Sandals",
+          "description": "Thick soles lift the look with a stronger orange."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Wrapped Pink Jacket",
+          "description": "The jacket crosses in front like a training uniform."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Tied Cloth Belt",
+          "description": "A belt in the same cloth holds the loose shape."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Pale Wide Trousers",
+          "description": "Cream trousers in crumpled cloth end above the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mccartney-ss22/mccartney-ss22-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Mushroom Pendant",
+          "description": "A small metal mushroom hangs at the end of the chain."
+        },
+        {
+          "x": 35,
+          "y": 40,
+          "label": "White Wrapped Top",
+          "description": "Stitched edges frame the open and wide white jacket."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Swirling Print",
+          "description": "Curved lines turn around the wide trouser legs."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Stella McCartney",
+    "designer": "Stella McCartney",
+    "era": "2020s",
+    "politics": "Ecology & Resources",
+    "theories": "Ecocriticism (The Anthropocene) | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Technical & Stretch Fabrics | Knit & Jersey | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Kinetic Movement | Utilitarian Hardware",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Stella McCartney has worked without leather, fur, feathers and skins since she founded her label. It was twenty years old when this collection was shown in Paris on 4 October 2021.\n\nThe place was the Espace Niemeyer, a building by the Brazilian architect Oscar Niemeyer. The audience sat under its dome and was smaller than usual because of the pandemic. The decision to hold a live show had been made only about ten days before. The theme was the mushroom, which survives almost everywhere. Even the music was linked to it, because microphones had been placed on growing mushrooms.\n\nOne bag was the centre of the show. The black Frayme bag in look 8 was made of Mylo, a material that looks like leather. The American company Bolt Threads grows it from mycelium, the fine threads by which a mushroom lives in the ground. The threads need mulch, air and water. McCartney had worked with the company since 2017. A first bag had been shown in a London museum in 2018, and now 100 pieces were to be made. The large chain was made of aluminium that can be recycled.\n\nThe clothes were easy and sporty. Tops and jumpsuits had round openings like swimsuits (looks 1 and 4). Trousers and dresses carried long cords and fringe (looks 5 and 7). Wide jackets were worn with white belts like those of judo (looks 6 and 9). Thin lines of piping followed the body (looks 11 and 12). A print of mushrooms was drawn by hand (look 7), and swirling patterns remembered the 1970s (look 16).",
+    "strategy": "McCartney's label has one clear promise, and this show gave it an object. The promise is luxury without animals. The object is a black bag.\n\nFor years the weak point of such bags was the material. Many substitutes for leather are plastic, and customers know it. A material that grows from the roots of mushrooms offered a better story. It was new, it could be explained in one sentence, and it could be touched. The company told that story carefully. It named the partner, the years of research and the parts of the bag. By making only 100 pieces it turned a technical limit into something rare, and the price was higher than for a similar bag in leather.\n\nThe rest of the collection had a simpler task. Large suits, parachute coats and jumpsuits can be sold without any lesson about mushrooms. They kept the show from becoming a science fair.\n\nWhat followed is sobering. Bolt Threads had said in September 2021 that its material was ready for industrial production, and it had raised more than 300 million dollars. Less than two years later it stopped production, because new capital was hard to find. Other firms went on with similar materials. We did not find figures that show what the bag or the collection earned.\n\nOur verdict is that this was excellent communication and an unfinished product. It strengthened the reputation of the label as a place where new things are tried first. The cost was dependence. A fashion house can pay for a beautiful first bag, but it cannot build a factory for a hundred thousand more.",
+    "critique": "The mushroom bag got all the attention, and it deserved it as news. As design it is one of the least surprising things in this show.\n\nIn look 8 the bag is small, black and held in the hand. It looks like good leather with a thick chain. That is of course the aim, but it is also a missed chance. A material that has never existed before could have had a shape that has never existed before. Here it plays the role of a cow.\n\nThe clothes are braver. Look 5 combines a sweater of green loops with thin trousers that trail long white cords. It seems to have been pulled out of a pond, and it is funny and light. Look 12 has a huge black coat that fills with air and swings behind the body, while fine yellow lines draw the ribs on the dress. In these two looks we feel the damp and strange world that the theme promises.\n\nThe suits are very well cut. Looks 6 and 9 are generous and clear, and the plain white belt is a good joke about discipline. But they have little to do with the rest. The show sometimes feels like two collections, one for the forest and one for the office.\n\nPeople like to praise McCartney for her values, as if the clothes were only a wrapping. We think that this is unfair to her. The best looks here work without any label. The hand drawn print in look 7 turns an old idea of country life into something slightly poisonous.\n\nWhat remains is a designer who takes a question seriously and laughs at the same time. That is rarer than mushroom leather.",
+    "theory": "Anna Tsing is an American anthropologist. In The Mushroom at the End of the World (2015) she follows one expensive mushroom, the matsutake, from the forests of Oregon to the shops of Japan, and she learns something about our economy on the way.\n\nThe matsutake likes forests that people have damaged. It cannot be planted, so it has to be found. The pickers are a mixed group of refugees, veterans and others who do not want a boss. They work without contracts, and later the mushroom becomes a precious gift. Tsing says that large companies often live from such things. They earn money with goods and work that they did not create or organise themselves, and they do not feel responsible for them. She calls this salvage. You could think of a restaurant that is famous for its wild berries and never speaks of the people who carry them down the hill. Tsing also asks us to stop believing in endless progress. For her the question is how to live well among ruins, together with other species.\n\nThis helps us to look at the show in two ways. The first way is friendly. A handbag from fungal threads means that fashion takes a humble living thing as a partner, and look 8 makes it visible. The print in look 7 and the pendant shaped like a mushroom in look 16 celebrate it. The second way is less comfortable. Mylo is the opposite of a matsutake, because it grows in a controlled plant and is owned by a company. The wild partner becomes a supplier. The plan was to repeat it without end, and this belongs to the old dream of progress that Tsing no longer trusts.\n\nThen the money ran out, and the dream stopped. It would be too easy to call that a proof. Tsing does not write about fashion, and she does not say that technology is bad. A cow also pays a price, and a material that spares animals is worth trying. Her book gives us a better question for the next invention. Who does the work, who carries the risk, and what remains when the investors leave?"
+  },
+  "vibes": [
+    "animals and nature",
+    "unexpected materials",
+    "bare skin and cut-outs",
+    "bold colour",
+    "decade revival"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/stella-mccartney/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Stella McCartney Spring 2022 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2021-10-04",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/stella-mccartney"
+    },
+    {
+      "title": "Stella McCartney Spring 2022 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2021-10-04",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/stella-mccartney/slideshow/collection"
+    },
+    {
+      "title": "Stella McCartney Frayme is the world's first mushroom leather bag featured in a runway show",
+      "publication": "Stella McCartney",
+      "date": "2021-10-06",
+      "type": "press-release",
+      "url": "https://fashionunited.com/press/fashion/stella-mccartney-frayme-is-the-world-s-first-mushroom-leather-bag-featured-in-a-runway-show/2021100642616"
+    },
+    {
+      "title": "Paris Fashion Week SS22: Stella McCartney, Maitrepierre, Coperni, and More",
+      "publication": "Whitewall",
+      "date": "2021",
+      "type": "review",
+      "url": "https://whitewall.art/fashion/paris-fashion-week-ss22-stella-mccartney-maitrepierre-coperni-and-more/"
+    },
+    {
+      "title": "Stella McCartney channels mushrooms in trippy Paris show",
+      "publication": "Taiwan News",
+      "date": "2021-10-05",
+      "type": "review",
+      "url": "https://www.taiwannews.com.tw/news/4305988"
+    },
+    {
+      "title": "Mushroom leather was supposed to revolutionize fashion. Then a promising startup halted production",
+      "publication": "Fast Company",
+      "date": "2023",
+      "type": "article",
+      "url": "https://www.fastcompany.com/90927647/mushroom-leather-was-supposed-to-revolutionize-fashion-then-a-huge-factory-shut-down"
+    },
+    {
+      "title": "As Fragile as a Matsutake",
+      "author": "Riotor and Tasset",
+      "publication": "Books & Ideas",
+      "date": "2018-07-02",
+      "type": "review",
+      "url": "https://laviedesidees.fr/As-Fragile-as-a-Matsutake"
+    }
+  ]
+}

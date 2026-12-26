@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "max-mara-aw17",
+  "title": "Max Mara AW 2017",
+  "subtitle": "A camel coat and a hijab",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Ian Griffiths built whole outfits in one colour, from red to camel to black, with long coats and soft suits for work. Halima Aden walked in a belted camel coat and her hijab, a rare sight on a large Milan runway.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 22,
+          "label": "Huge Velvet Collar",
+          "description": "The wide collar stands around the shoulders like a frame."
+        },
+        {
+          "x": 49,
+          "y": 32,
+          "label": "Ribbed Red Sweater",
+          "description": "Fine ribs give the plain knit a second texture."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Red Velvet Trousers",
+          "description": "Soft velvet takes in the light and falls to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 28,
+          "label": "Red Knitted Top",
+          "description": "A simple sweater with a high neck fits loosely."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Velvet Pencil Skirt",
+          "description": "The narrow skirt opens below the knee for the step."
+        },
+        {
+          "x": 29,
+          "y": 72,
+          "label": "Bag With Shearling",
+          "description": "A fluffy panel covers the upper half of the leather bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Built In Cape",
+          "description": "The cape grows out of the dress and hides the arm."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Thin Tied Neck",
+          "description": "A narrow cord closes the opening below the collar."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Shining Red Wool",
+          "description": "The smooth cloth falls in one long curved line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 45,
+          "label": "Long Brown Coat",
+          "description": "The coat hangs from square shoulders without closing."
+        },
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Scarf With Fringe",
+          "description": "A flat scarf ends in thin fringe at the hip."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Wide Brown Trousers",
+          "description": "The trousers repeat the colour of the coat exactly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 65,
+          "label": "Curly Fur Coat",
+          "description": "A shaggy surface moves around the quiet clothes inside."
+        },
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Ribbed Brown Knit",
+          "description": "The plain sweater is a calm centre for the look."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Loose Cropped Trousers",
+          "description": "Soft folds make the wide trousers look like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 25,
+          "label": "Teddy Coat Lapel",
+          "description": "The thick camel pile rolls into a very wide collar."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Copper Velvet Trousers",
+          "description": "The velvet shines and shows each movement of the leg."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "Fur Pocket",
+          "description": "A large curly pocket stands out from the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Sleeveless Shearling",
+          "description": "A long vest in pale curls frames the body."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Cable Knit Scarf",
+          "description": "A thick knitted ring sits high around the neck."
+        },
+        {
+          "x": 25,
+          "y": 72,
+          "label": "Heavy Soft Bag",
+          "description": "The large bag joins smooth leather and fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pointed Double Closing",
+          "description": "The jacket crosses in front and ends in two points."
+        },
+        {
+          "x": 33,
+          "y": 25,
+          "label": "Trench Coat Over It",
+          "description": "A long coat in the same cloth lies on top."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Flowing Suit Trousers",
+          "description": "The wide trousers leave a lot of room to walk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 60,
+          "label": "Quilted Long Coat",
+          "description": "A cable pattern runs down the whole grey coat."
+        },
+        {
+          "x": 28,
+          "y": 70,
+          "label": "Shearling Bag",
+          "description": "The bag repeats the pale colours of the outfit."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Silver Grey Trousers",
+          "description": "Smooth cloth shines softly between the open coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 30,
+          "label": "Fuzzy Cardigan",
+          "description": "Long soft hairs blur the outline of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Pale Cable Sweater",
+          "description": "Twisted ribs give the light knit some depth."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Wide Shining Skirt",
+          "description": "The skirt falls like heavy silk in broad folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Thick Cable Sweater",
+          "description": "A dense pattern of cables covers the short sweater."
+        },
+        {
+          "x": 46,
+          "y": 60,
+          "label": "Pale Gold Trousers",
+          "description": "Metallic cloth reflects the light down the straight leg."
+        },
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Soft High Neck",
+          "description": "A thin rolled collar shows below the chin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 20,
+          "label": "Hijab in Sand",
+          "description": "The scarf falls over the collar in soft folds."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Tied Belt",
+          "description": "The wide belt is knotted and marks the waist."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Camel Coat",
+          "description": "The best known coat of the house reaches the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Fur Panel",
+          "description": "The lower part of the jacket changes to dense brown pile."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Hooded Jacket",
+          "description": "A sporty zip jacket is made in fine camel cloth."
+        },
+        {
+          "x": 28,
+          "y": 60,
+          "label": "Curly Shearling",
+          "description": "A long piece of curly brown shearling is held in the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 18,
+          "label": "Fur Edged Hood",
+          "description": "The hood lies on the shoulders like a second collar."
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Bow at the Waist",
+          "description": "A soft belt is tied over the jumpsuit."
+        },
+        {
+          "x": 70,
+          "y": 65,
+          "label": "Open Camel Coat",
+          "description": "The coat flies back and shows its dark lining."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Big Knitted Scarf",
+          "description": "A heavy cable scarf rests on the chest."
+        },
+        {
+          "x": 32,
+          "y": 42,
+          "label": "Cable Knit Sleeve",
+          "description": "The coat combines smooth cloth with knitted parts."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Camel Trousers",
+          "description": "Straight trousers complete the tone from top to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/max-mara-aw17/max-mara-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Slim Black Belt",
+          "description": "A small metal buckle is the only bright point."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Hidden Front Closing",
+          "description": "The plain front opens along one straight line."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Black Line",
+          "description": "Top and trousers join into one narrow dark shape."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Max Mara",
+    "designer": "Ian Griffiths",
+    "era": "2010s",
+    "politics": "Race & Representation | Class & Taste",
+    "theories": "Minimalism & Reduction | Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Velvet | Fur & Shearling",
+    "geography": "Milan",
+    "anatomy": "Linear Elongation | Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Max Mara is an Italian company that is best known for coats. Its creative director Ian Griffiths showed this winter collection in Milan on 23 February 2017.\n\nThe clothes were sorted by colour. The show began with red from head to foot (looks 1 to 3). Rust and brown followed (looks 4 to 6), then taupe, grey and pale gold (looks 7 to 11), then camel (looks 12 to 15), and black came at the end (look 16). Coat, sweater, trousers, shoes and bag often had the same tone, so the eye noticed the materials. Velvet stood beside ribbed wool, and shaggy fur beside smooth cloth.\n\nGriffiths had been looking at the Slöjdföreningen. This Swedish society for design was founded in 1845, and it wanted objects that look like nothing but themselves. That idea led to plain coats with two rows of buttons, straight skirts, thick cable knits and suits that leave room to move. The soft leather bags had shearling on the front. The music joined Vivaldi with a Scandinavian dance beat.\n\nOne model received special attention. Halima Aden was 19 years old, came from Minnesota and had a Somali family. She had become known when she wore a hijab and a burkini in a state contest for Miss USA. In the same month she had signed with a large agency and had walked for Yeezy, and the day before she had appeared for Alberta Ferretti. At Max Mara she wore the house's most famous garment, a camel coat, with a scarf in the same family of colour (look 12).",
+    "strategy": "Max Mara sells a promise that few fashion brands can keep. The coat you buy this winter will still be right in ten years.\n\nThis collection served that promise. Dressing in one colour is a very practical piece of advice, because it helps a busy person to buy several things that belong together. It also makes one coat into five sales, with the sweater, the trousers, the bag and the shoes. The designs change slowly, so old customers do not feel punished for what they already own. The clothes are for long working days, and that is a large market.\n\nHalima Aden in the camel coat fitted this plan better than any advertisement. The house did not design a special outfit for a Muslim woman. It showed that its normal product was already suitable. A long coat, a high neck and loose trousers offer cover without a separate label. At a time of loud arguments about migration, the picture went around the world and said something friendly about the brand. It also reached customers who are often ignored although they buy such clothes.\n\nThe company was doing well. The group had sales of about 1.55 billion euros in 2017, after 1.43 billion in the year before. The main company made a profit of 114 million. These numbers cover many labels and shops, so they do not show the effect of one show.\n\nOur verdict is that this was calm and very effective business. It cost no change of style at all. Exactly there lies the open question, because one model in one show is a beginning and not yet a policy.",
+    "critique": "Max Mara is often called safe, and that word misses the point. This show is severe. It asks how much a designer can take away before a rich outfit becomes a dull one.\n\nThe red opening gives the best answer. In look 1 a velvet coat, a ribbed sweater and velvet trousers share one strong colour, and only the surface changes. The light sinks into the velvet and jumps back from the knit. Nothing decorates the outfit, and it is still a feast. Look 3 is even simpler. A dress with a cape falls in one clean curve, and it has more authority than any gown with sequins.\n\nLook 12 is remembered because of the woman who wore it, but it is also a very good look. The scarf, the coat and the belt share the tone of sand, and dark brown trousers end the look. The cover seems natural and not added. The clothes and the person agree with each other, and this is what we hope for from casting.\n\nThe weak part is the length. By the third group in brown and grey we know the method, and the next coat with big shoulders teaches us little. The gold trousers in look 11 try to wake us up, and they look a bit nervous among so much calm. A shorter show would have been stricter and better.\n\nThe bags with fur are also too heavy for these lines. They hang beside the coats like a second, less certain idea.\n\nWhat remains is respect for the wearer. These clothes do not shout her name. They let her speak first, and in 2017 that felt both old fashioned and new.",
+    "theory": "Saba Mahmood was an anthropologist who was born in Pakistan and taught in the United States. For Politics of Piety (2005) she spent time with women in Cairo who met every week in mosques to study their religion. She had not expected to understand them. Her own background was secular and left wing, and some of their practices had troubled her at first.\n\nMany people in the West think of a covered woman in two ways only. Either she is forced, or she secretly resists. Mahmood says that this choice is too small. It assumes that a free person must always want to break rules. The women in Cairo described something else. They prayed and wore the veil in order to become more patient or more modest. The outside act was a way to train the inside. We know this from other parts of life. A musician does not practise because she already plays well. She practises to become someone who can.\n\nThat turns a common idea about clothes around. We usually say that dress expresses a person who is already complete. Mahmood shows that dress can also form a person, because what we do every day with our body changes how we feel and act. Look 12 can be read with this in mind. The hijab is worn with the same care as the coat, and nothing in the styling treats it as a problem or as a costume. Even the rest of the collection fits, because a coat like look 8 or look 14 also teaches the body something. It asks for a straight back and a slow step.\n\nWe must be careful here. Mahmood wrote about a certain group in Egypt, and Halima Aden was a young American at work. We do not know from a photograph what her scarf meant to her that day. A runway is also a shop window and not a mosque. The theory cannot speak for her. It can stop us from speaking too fast, and it reminds us that freedom does not have only one dress."
+  },
+  "vibes": [
+    "quiet and plain",
+    "sharp tailoring",
+    "soft neutral colours",
+    "unexpected casting",
+    "oversized shapes"
+  ],
+  "photo_credit": "Luca Tombolini / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/max-mara/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Max Mara Fall 2017 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2017-02-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/max-mara"
+    },
+    {
+      "title": "Max Mara Fall 2017 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2017-02-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/max-mara/slideshow/collection"
+    },
+    {
+      "title": "Max Mara A/W 2017",
+      "publication": "Wallpaper*",
+      "date": "2017",
+      "type": "review",
+      "url": "https://wallpaper.com/fashion/fashionweeks/womenswear-aw-2017/milan/max-mara-aw-2017"
+    },
+    {
+      "title": "Halima Aden at Milan Fashion Week",
+      "publication": "TIME",
+      "date": "2017",
+      "type": "article",
+      "url": "https://time.com/4680868/halima-aden-milan-fashion-week-shows/"
+    },
+    {
+      "title": "Max Mara Fashion Group: maxi dividend from fashion, profit soars",
+      "publication": "FIRSTonline",
+      "date": "2018-07-14",
+      "type": "article",
+      "url": "https://www.firstonline.info/en/max-mara-fashion-group-maxidividendo-dalla-moda-vola-lutile/"
+    },
+    {
+      "title": "Saba Mahmood: The Politics of Piety",
+      "author": "Michael Kamenicky",
+      "publication": "Emory University, Moral Worlds",
+      "date": "2024-10-16",
+      "type": "article",
+      "url": "https://scholarblogs.emory.edu/moralworlds/2024/10/16/saba-mahmood-the-politics-of-piety/"
+    }
+  ]
+}

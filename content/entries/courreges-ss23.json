@@ -1,0 +1,428 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "courreges-ss23",
+  "title": "Courrèges SS 2023",
+  "subtitle": "Sand falls and time runs out",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Nicolas Di Felice let sand stream from the ceiling onto a round white stage until the floor began to sink. Around it walked the morning after a beach party, with straps to carry jackets and shoes held in the hand.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Oversized White Shirt Jacket",
+          "description": "Large sleeves and metal buttons make a short dress of a jacket."
+        },
+        {
+          "x": 29,
+          "y": 66,
+          "label": "Spiked Small Bag",
+          "description": "Soft pale points cover the bag like a sea animal."
+        },
+        {
+          "x": 58,
+          "y": 22,
+          "label": "Raised Collar",
+          "description": "The wide collar stands open around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 20,
+          "label": "Knot on the Shoulder",
+          "description": "The top is twisted and fastened on one side only."
+        },
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Carried White Jacket",
+          "description": "A jacket hangs from a strap and swings beside the body."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Short White Dress",
+          "description": "Smooth white jersey wraps tightly around the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Silicone Spikes",
+          "description": "Hundreds of small soft points stand out from the dress."
+        },
+        {
+          "x": 71,
+          "y": 65,
+          "label": "Shoes in the Hand",
+          "description": "Black pointed shoes are carried and not worn."
+        },
+        {
+          "x": 38,
+          "y": 50,
+          "label": "Simple Flared Shape",
+          "description": "The outline widens gently like a dress from the 1960s."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Long Metal Zip",
+          "description": "One silver zip divides the dark leather dress."
+        },
+        {
+          "x": 57,
+          "y": 22,
+          "label": "Loose Black Strap",
+          "description": "A dark elastic band crosses the open shoulder."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Low Pockets",
+          "description": "Two flat pockets sit close to the short hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 24,
+          "label": "Strap Over the Arm",
+          "description": "A black band falls from the neck to the upper arm."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Plain White Front",
+          "description": "The dress is almost empty except for a small logo."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Hanging Layer",
+          "description": "A second white garment follows behind the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 22,
+          "label": "Carrying Strap",
+          "description": "The band across the chest holds the jacket behind it."
+        },
+        {
+          "x": 38,
+          "y": 50,
+          "label": "Blue Denim Jacket",
+          "description": "A pale jacket hangs at the side like a bag."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Brown Leather Skirt",
+          "description": "The skirt opens in front and ends in a curve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Long Leather Coat",
+          "description": "Seams of a diving jacket run over black leather."
+        },
+        {
+          "x": 69,
+          "y": 63,
+          "label": "Carried Heels",
+          "description": "A pair of shiny shoes hangs from one hand."
+        },
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Wide Sleeve",
+          "description": "The sleeve is large and ends in a loose cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Faded Logo Shirt",
+          "description": "The name is printed so darkly that it almost disappears."
+        },
+        {
+          "x": 53,
+          "y": 57,
+          "label": "Opening at the Thigh",
+          "description": "A curved hole shows the skin above the leg."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Snaps Down the Leg",
+          "description": "Rows of metal snaps can open the flared trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sleeveless White Dress",
+          "description": "A high collar and a round pocket recall the old house style."
+        },
+        {
+          "x": 41,
+          "y": 64,
+          "label": "Worn Edges",
+          "description": "Threads come loose along the side as if washed by water."
+        },
+        {
+          "x": 66,
+          "y": 65,
+          "label": "Pale Shoes Carried",
+          "description": "Light shoes hang from the fingers beside the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Liquid Silver Top",
+          "description": "A thin shining top reflects the light like water."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Raw White Skirt",
+          "description": "The straight skirt has small cuts and loose threads."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Jacket on the Arm",
+          "description": "A dark jacket is held against the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Deep Blue Vest",
+          "description": "A short vest with a pocket closes at the neck."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Black Leather Skirt",
+          "description": "The narrow skirt opens in the middle below the knee."
+        },
+        {
+          "x": 70,
+          "y": 62,
+          "label": "Pair of Black Shoes",
+          "description": "The shoes are carried by their thin straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Long Navy Tunic",
+          "description": "A plain sleeveless dress reaches below the knee."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "Trousers Below",
+          "description": "Wide trousers in the same blue continue the line."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Black Shoulder Bag",
+          "description": "A slim bag hangs low on a long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Orange Begins",
+          "description": "The colour starts bright and warm at the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Red to Pink",
+          "description": "The middle of the dress glows like a late sky."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Purple Shadow",
+          "description": "The last part turns dark toward the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Twisted Neckline",
+          "description": "Thick cream cloth turns softly around the shoulders."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Black Jacket Carried",
+          "description": "A heavy leather jacket rests over the arm."
+        },
+        {
+          "x": 69,
+          "y": 64,
+          "label": "Shoes at the Side",
+          "description": "Dark pointed shoes swing near the bare leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/courreges-ss23/courreges-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Row of Small Buttons",
+          "description": "A line of tiny buttons runs across the body in a curve."
+        },
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Leather Waist",
+          "description": "Straps, folds and pockets gather around the belt."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Flared Leather Leg",
+          "description": "The black trousers open slightly below the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Courrèges",
+    "designer": "Nicolas Di Felice",
+    "era": "2020s",
+    "politics": "The Body",
+    "theories": "Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Denim | Plastics, Vinyl & Rubber",
+    "geography": "Paris",
+    "anatomy": "Modular Componentry | Surface Erosion and Degradation | Radical Asymmetry",
+    "format": "Immersive Set"
+  },
+  "notes": {
+    "provenance": "Courrèges is a Paris house whose white boots and short dresses became famous in the 1960s. Nicolas Di Felice was in his fourth season on the runway when he showed this collection on 28 September 2022, in a white studio far from the centre of Paris.\n\nIn the middle lay a large circle of sand. During the show more sand ran down from the ceiling, as in an hourglass, and later the centre of the circle began to sink. Di Felice explained that he was thinking about time passing and about the balance between past and future.\n\nThe clothes told of people who come home after a night on the beach. Models walked barefoot and carried their shoes (looks 3, 7 and 9). Elastic straps were built into tops and dresses, so that a jacket could hang from the shoulder and leave the hands free (looks 2 and 6).\n\nMany pieces began in the archive. A jacket for divers became a long leather coat (look 7). White shorts from 1968 with a round opening led to jeans with holes at the thigh and snaps down the leg (look 8). A dress from 1974 had opened with a zip that turned around the body. The new version used a row of small buttons in a spiral, and it could be laid flat on a table.\n\nOther pieces looked touched by the sea. Soft silicone spikes covered a short dress like coral (look 3), and the edges of a white dress were worn away on purpose (look 9).",
+    "strategy": "Di Felice's plan for Courrèges is to sell the past in a size that fits young people today.\n\nThe house has a rare advantage. Its short vinyl jackets and plain mini dresses are easy to recognise, and new editions of them were already selling well. That gives a small company a steady income. The runway has another task. It must prove that the name is more than a souvenir. This show did it with one strong image, the falling sand, and with clothes that a person can wear to a club and on the way home.\n\nThe practical details are also good business. A strap that holds a jacket is a small idea, but it can be seen in every photo, and it gives an ordinary top a reason to cost more. The logo stays small. Leather jackets, denim and T-shirts keep the first purchase possible for customers who will never buy a couture coat.\n\nThe show was timed to an expansion. A shop in New York had opened that same month, and a third Paris shop was planned in Saint-Germain. The owner, the Pinault family company Artémis, had taken full control in 2018 and could afford to be patient. When a new chief executive was named in October 2024, the trade press still described a brand that pleased the young and was meant to keep growing. We did not find sales figures that we could open and check.\n\nOur verdict is that the strategy is clear and unusually honest. It costs the house some of its old optimism, since the future now looks like a tired morning. But it has made an old name useful again.",
+    "critique": "Everybody remembers the sand, and rightly, but the better idea in this show weighs only a few grams. It is the strap.\n\nIn look 6 a black band crosses the chest and holds a denim jacket that is not being worn. In look 2 a white jacket hangs in the same way. This is something that all of us do badly with a knot around the waist. Di Felice makes a system from it, and the body gets a loose diagonal line that changes with every step. It is useful and slightly wild. André Courrèges, who loved practical clothes for active women, would have understood it.\n\nLook 7 is the strongest single garment. The long leather coat has the seams of a diving jacket, and with bare feet below it seems both protected and exposed. Look 13 is simpler, and it works for a different reason. The colour goes from orange to purple like the end of a day, so it tells the story without any trick.\n\nThe worn edges convince us less. The dress in look 9 is torn very carefully, and one can see that no sea has ever touched it. Damage that is planned so well becomes decoration. The spikes in look 3 are more honest, because they do not pretend to be old.\n\nThe set has a risk of its own. An hourglass is not a subtle symbol, and for a few minutes the floor was more interesting than the clothes. Still, the show gave a cold and clean house a feeling that it had rarely allowed itself. It let the future be a little sad. We think that this was braver than another white boot.",
+    "theory": "Hartmut Rosa is a German sociologist who asks why we never seem to have enough time. His book Social Acceleration appeared in English in 2013. It begins with a riddle. Machines save us hours every day, and yet we feel more rushed than people did before.\n\nRosa describes three kinds of speed that push each other. Technology becomes faster. Society changes faster, so jobs, habits and knowledge grow old sooner. And we try to live faster, by doing more things in one hour. He speaks of a contraction of the present. This means that the time in which our experience is still useful becomes shorter. A grandmother could teach a recipe that stayed true for fifty years. The advice we give about a phone is wrong after two.\n\nFashion belongs to this world more than almost anything else, because it declares its own present to be over every few months. This show turned the feeling into a room. The sand fell while the models walked, and nobody could stop it. The clothes answer in a practical way. The straps in looks 2 and 6 are made for people who do not have a free hand and do not stop to pack a bag. The shoes in the hand of look 7 show a person between two places, no longer at the party and not yet at home. The worn hem of look 9 pretends that years have passed, although the dress is new. Even the old designs from 1968 and 1974 return as something for next week.\n\nThe theory has its limits here. Rosa writes about whole societies, and he is worried. The show is not only worried, because a long night is also a pleasure, and slow bare feet on sand are the opposite of rushing. We can also ask whether a house that sells two collections a year can really stand outside the speed that it shows. Rosa gives us the right question about the falling sand. He does not explain why it was so beautiful."
+  },
+  "vibes": [
+    "decade revival",
+    "bare skin and cut-outs",
+    "undone and unfinished",
+    "punk, grunge and club culture",
+    "sportswear"
+  ],
+  "photo_credit": "Courtesy of Courreges",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/courreges/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Courrèges Spring 2023 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2022-09-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/courreges"
+    },
+    {
+      "title": "Courrèges Spring 2023 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2022-09-28",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/courreges/slideshow/collection"
+    },
+    {
+      "title": "Courrèges RTW Spring 2023",
+      "author": "Joelle Diderich",
+      "publication": "WWD, via Yahoo",
+      "date": "2022-09-28",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/courr-ges-rtw-spring-2023-153304064.html"
+    },
+    {
+      "title": "Marie Leblanc est nommée PDG de la marque Courrèges",
+      "author": "Florence Julienne",
+      "publication": "FashionUnited",
+      "date": "2024-10-21",
+      "type": "article",
+      "url": "https://fashionunited.fr/actualite/people/marie-leblanc-est-nommee-pdg-de-la-marque-courreges/2024102136239"
+    },
+    {
+      "title": "Book Review: Social Acceleration, A New Theory of Modernity",
+      "author": "Kye Barker",
+      "publication": "LSE Review of Books",
+      "date": "2013-09-12",
+      "type": "review",
+      "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2013/09/12/book-review-social-acceleration-a-new-theory-of-modernity"
+    }
+  ]
+}

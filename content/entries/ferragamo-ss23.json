@@ -1,0 +1,458 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ferragamo-ss23",
+  "title": "Ferragamo SS 2023",
+  "subtitle": "A new red for an old house",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Maximilian Davis was 27 when he showed his first collection for Ferragamo in a courtyard covered with red sand. Calm tailoring, suede and draped dresses met colours of a Caribbean sunset, and the house dropped its founder's first name.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 40,
+          "label": "Beige Trench Coat",
+          "description": "The coat is light and wide and opens around the suit."
+        },
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Long Matching Jacket",
+          "description": "A plain jacket closes high and stays close to the body."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Straight Trousers",
+          "description": "The trousers continue the same sand colour to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Suit in One Tone",
+          "description": "Shirt, tie and jacket share the colour of the coat."
+        },
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Loose Coat Sleeve",
+          "description": "The coat falls from a soft and rounded shoulder."
+        },
+        {
+          "x": 33,
+          "y": 66,
+          "label": "Shiny Black Bag",
+          "description": "A large bag in polished leather breaks the beige."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Small Drawstring Bag",
+          "description": "A suede pouch sits at the waist like a belt."
+        },
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Suede Coat",
+          "description": "The soft yellow leather moves almost like cloth."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Suede Leggings",
+          "description": "Slim suede trousers follow the leg down to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Colour in Clouds",
+          "description": "Dark violet floats between two bands of bright red."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Tied Hood Neck",
+          "description": "Thin red cords hang from the open neckline."
+        },
+        {
+          "x": 33,
+          "y": 68,
+          "label": "Two Colour Bag",
+          "description": "A small boxy bag is red above and black below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Draped White Dress",
+          "description": "The front falls in soft folds from one shoulder."
+        },
+        {
+          "x": 66,
+          "y": 62,
+          "label": "Blue Like Ink",
+          "description": "A blue cloud spreads over the hanging part."
+        },
+        {
+          "x": 47,
+          "y": 80,
+          "label": "High Black Boots",
+          "description": "Smooth black boots ground the light and airy dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Zipped Suede Jacket",
+          "description": "A short jacket with a high collar ends at the waist."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Long Suede Skirt",
+          "description": "The skirt widens on one side below the knee."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Dark Slim Bag",
+          "description": "A narrow bag hangs close to the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Red Dress",
+          "description": "One red dress covers the body from neck to calf."
+        },
+        {
+          "x": 34,
+          "y": 53,
+          "label": "Curved Metal Handle",
+          "description": "A tiny red bag hangs from a round metal handle."
+        },
+        {
+          "x": 49,
+          "y": 87,
+          "label": "Thin Strapped Sandals",
+          "description": "Fine straps cross the foot and hold the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Wide White Sweater",
+          "description": "The heavy ribbed knit falls from an open neckline."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Suede Shoulder Bag",
+          "description": "A soft bag in two tones crosses the body."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Open Knitted Panels",
+          "description": "Small holes make the long knitted panels light and airy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 32,
+          "label": "White Shirt and Tie",
+          "description": "A strict collar and a dark tie sit under suede."
+        },
+        {
+          "x": 49,
+          "y": 51,
+          "label": "Very Short Shorts",
+          "description": "The suede shorts end at the top of the leg."
+        },
+        {
+          "x": 33,
+          "y": 66,
+          "label": "Beige Hook Bag",
+          "description": "The firm bag is closed with a flap and a strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Red Zipped Jacket",
+          "description": "A narrow jacket shines like satin in the light."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Pencil Skirt",
+          "description": "The skirt has the same red and a sharp line."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Slim Dark Bag",
+          "description": "A slim black bag hangs down from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Black Suede Coat",
+          "description": "The large coat takes in the light and looks very deep."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Layers of Black",
+          "description": "Knit and suede lie on top of each other without a pattern."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Soft Black Bag",
+          "description": "The bag folds at the top like a sack."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 17,
+          "label": "Hood in Two Colours",
+          "description": "Orange and white cloth covers the hair and the neck."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Sunset Across White",
+          "description": "Yellow and orange run down the middle of the dress."
+        },
+        {
+          "x": 37,
+          "y": 61,
+          "label": "Small Orange Bag",
+          "description": "A tiny bag in clear orange repeats the brightest tone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Red Coat",
+          "description": "The coat has the buttons and lapels of a suit jacket."
+        },
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Bare Neckline",
+          "description": "The coat is worn without a shirt and opens in a point."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Dark Blue Trousers",
+          "description": "Dark straight trousers show below the bright coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Red Sleeve",
+          "description": "The sleeves have another colour than the body of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black Jacket",
+          "description": "A sharp black jacket covers a black shirt and tie."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Wide Black Trousers",
+          "description": "The long trousers fold gently over polished shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 23,
+          "label": "Open Shoulder",
+          "description": "The neckline turns and leaves one shoulder free."
+        },
+        {
+          "x": 33,
+          "y": 60,
+          "label": "Bag With a Tassel",
+          "description": "A hard oval bag ends in a very long black tassel."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Narrow Black Gown",
+          "description": "The cloth follows the body and ends in a small train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ferragamo-ss23/ferragamo-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Scarf Like a Top",
+          "description": "White cloth is draped and fastened on the shoulder."
+        },
+        {
+          "x": 66,
+          "y": 50,
+          "label": "Red Printed Pattern",
+          "description": "A red ornament appears on the hanging end."
+        },
+        {
+          "x": 56,
+          "y": 57,
+          "label": "Red Border",
+          "description": "A red line draws the edge of the cloth across the hip."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Salvatore Ferragamo",
+    "designer": "Maximilian Davis",
+    "era": "2020s",
+    "politics": "Class & Taste | Colonialism & Diaspora",
+    "theories": "Minimalism & Reduction | Globalisation and Diaspora",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Knit & Jersey",
+    "geography": "Milan",
+    "anatomy": "Suspended Drape | Tailored Rigidity",
+    "format": "Site-Specific",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Salvatore Ferragamo was a shoemaker, and his house in Florence has always been known for shoes and leather more than for clothes. In March 2022 it named Maximilian Davis as its designer. He came from Britain, his family has roots in Trinidad and Tobago, and he had only a small label of his own.\n\nHis first show took place in Milan on 24 September 2022. Just before it the company took the first name Salvatore out of its logo, chose a new typeface and a new red, and emptied its Instagram page. The place was a former seminary from the seventeenth century that was being turned into a hotel. The courtyard was covered with red ground marble. The red also belongs to the flag of Trinidad and Tobago.\n\nWomen and men walked together. The show began quietly with beige trench coats and suits, which looked back to a collection of 1988 (looks 1 and 2). Suede followed as a coat with matching trousers, as a skirt suit and as very short shorts with a jacket (looks 3, 6 and 9). Narrow dresses and wide sweaters were kept in one colour (looks 7 and 8).\n\nColour came as a gradient. Davis had seen the Sunset Series by the artist Rachel Harrison, and he thought of evenings in the Caribbean. Orange, yellow and blue ran over white draped dresses (looks 5 and 12). A red beaded outfit remembered a glittering pair of shoes that Ferragamo had made for Marilyn Monroe in 1959. Some dresses were fastened with parts of the Gancini hook, the old metal sign of the house.",
+    "strategy": "Ferragamo had a famous past and a tired present. The company chose the fastest cure that exists, a very young designer and a new name on the door.\n\nEverything in the first weeks was made to look like a clean start. The shorter name is easier to read on a phone. The new red can fill a shop, a box and a runway. The hotel in the old seminary belongs to the family's own business, so even the place advertised the group. Because people knew the house for shoes and not for clothes, Davis was free to invent a wardrobe, and he had little to destroy.\n\nThe collection itself was careful. There were many bags with the old hook, simple suits and suede pieces that a customer can understand at once. It was built for shops and not only for photographs.\n\nThe result is mixed. The press gave Davis much attention, but sales did not follow. In 2024 revenue fell by 10.5 percent to 1.03 billion euros. Sales in the company's own shops went down by 5.8 percent, and sales to other shops by 21.2 percent. China was especially weak, and the whole luxury market was slow. The chief executive Marco Gobbetti, who had chosen Davis, left in early 2025. The chairman Leonardo Ferragamo said that the family still stood behind the designer.\n\nOur verdict is that the new image worked and the turnaround did not come in time. The show gave the house a clear face. It could not give it more customers in a bad market, and it asked older clients to follow a brand that had just changed its name.",
+    "critique": "Some people found this first show too plain. We disagree, because its plainness is the most confident thing about it.\n\nA designer of 27 gets a big house and a red courtyard, and he begins with a beige coat. Look 1 is a trench over a suit in the same cloth, and the colour does not change from collar to shoe. It gives the cut nowhere to hide. The proportions are right, and the wide coat swings around a slim body. This is how a person speaks who does not need to shout.\n\nLook 3 repeats the idea in suede, and the result is even better. The little drawstring bag sits at the waist in the same material, so clothes and leather goods become one thing. That is a truly useful thought for a house of shoes and bags. Look 9 adds some humour, with a proper shirt and tie above very short shorts.\n\nThe sunset dresses are the emotional part. In look 12 orange runs across white like spilled light, and the hood makes the figure solemn. The colour brings a private memory into an Italian company, and it does so without any explanation on a label.\n\nThere are weak places. The black evening dress in look 15 is elegant but familiar, and only the bag with its long tassel saves it. The red sleeves on the black jacket in look 14 seem like an idea for a poster. The show also has too many exits, and the quiet pieces begin to repeat each other.\n\nStill, it is a rare debut that does not confuse noise with character. Davis did not dress up as Salvatore. He put away the first name and kept the good leather.",
+    "theory": "Max Weber was one of the founders of sociology. In Economy and Society, published after his death in 1920, he asked why people obey. One of his answers is charisma.\n\nWe use this word for a person with charm. Weber means something more exact. A charismatic leader is followed because others believe that he or she has an extraordinary gift. The power lies in this belief and not in an office or a law. It can overturn old rules, but it is unstable, because it depends on one person. What happens when that person is gone? The followers must find a successor. They may look for signs, they may accept a choice made by the leader, or they may give the role to the family. In each case the gift slowly turns into an institution with rules and salaries. Think of a small restaurant with a brilliant cook. When she retires, the owners keep her name on the menu.\n\nA fashion house is exactly this kind of restaurant. Salvatore Ferragamo was a gifted maker of shoes, and people believed in his hands. After him the gift moved to a family, then to managers and at last to hired designers. This show makes the process visible. The house removes the first name of its founder, and at the same time it keeps his metal hook on the bags and brings back the memory of a famous pair of shoes. It lets the person go and holds on to his signs. Then a young man must win belief again. The strict beige of looks 1 and 2 asks us to trust his eye. The sunset of look 12 asks us to trust his memory.\n\nThe comparison is useful only up to a point. Weber thought of prophets and rulers, and customers do not obey a brand. They can leave whenever they like. A designer is also not free in the way a prophet is, because he can be dismissed after two bad years. The theory explains why houses need a new voice so badly. It cannot tell us whether this voice was the right one."
+  },
+  "vibes": [
+    "first show at a house",
+    "historic and grand venues",
+    "bold colour",
+    "statement bags",
+    "quiet and plain"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/salvatore-ferragamo/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Ferragamo Spring 2023 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2022-09-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/salvatore-ferragamo"
+    },
+    {
+      "title": "Ferragamo Spring 2023 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2022-09-24",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/salvatore-ferragamo/slideshow/collection"
+    },
+    {
+      "title": "Ferragamo RTW Spring 2023",
+      "author": "Miles Socha",
+      "publication": "WWD, via Yahoo",
+      "date": "2022-09-25",
+      "type": "review",
+      "url": "https://www.yahoo.com/entertainment/ferragamo-rtw-spring-2023-091100605.html"
+    },
+    {
+      "title": "Maximilian Davis's Fiery Debut At Ferragamo",
+      "author": "Shelton Boyd-Griffith",
+      "publication": "Essence",
+      "date": "2022-09-26",
+      "type": "review",
+      "url": "https://www.essence.com/fashion/maximilian-daviss-fiery-debut-at-ferragamo"
+    },
+    {
+      "title": "Ferragamo stands firm on Maximilian Davis",
+      "author": "Luisa Zargani",
+      "publication": "WWD, via Yahoo",
+      "date": "2025-03-06",
+      "type": "article",
+      "url": "https://au.lifestyle.yahoo.com/ferragamo-stands-firm-maximilian-davis-192943888.html"
+    },
+    {
+      "title": "Lecture 19: Weber on Charismatic Authority",
+      "publication": "Open Yale Courses",
+      "type": "article",
+      "url": "https://oyc.yale.edu/sociology/socy-151/lecture-19"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "herrera-aw18",
+  "title": "Carolina Herrera AW 2018",
+  "subtitle": "The founder leaves in a white shirt",
+  "year": 2018,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Carolina Herrera showed her last collection for her own house at the Museum of Modern Art in New York. It ended with a long line of white shirts and wide silk skirts, a tribute to the way she dresses herself.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Flared White Blouse",
+          "description": "Short sleeves open like small wings above the waist."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Black Satin Skirt",
+          "description": "Heavy satin turns around the body and catches the light."
+        },
+        {
+          "x": 33,
+          "y": 79,
+          "label": "Falling Side Point",
+          "description": "The hem drops much lower on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Open White Shirt",
+          "description": "A deep neckline and small buttons make the shirt relaxed."
+        },
+        {
+          "x": 69,
+          "y": 52,
+          "label": "Tied Cuffs",
+          "description": "Long white ribbons hang down from both of the wrists."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Wide Black Trousers",
+          "description": "The trousers fall in one straight and calm line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Pale High Collar",
+          "description": "A light blue scarf collar fills the dark opening."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Long Row of Buttons",
+          "description": "Few large buttons close the coat down the middle."
+        },
+        {
+          "x": 38,
+          "y": 22,
+          "label": "Rounded Shoulder",
+          "description": "The sleeve begins with a soft and full curve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 40,
+          "label": "Spotted White Coat",
+          "description": "Black spots of a wild cat cover the pale furry surface."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Plain Black Dress",
+          "description": "A simple dress keeps the middle of the look quiet."
+        },
+        {
+          "x": 57,
+          "y": 20,
+          "label": "Collarless Neck",
+          "description": "The coat ends in a clean round edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Spotted Collar",
+          "description": "The cat pattern appears only on this small round collar."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Clear Yellow Wool",
+          "description": "One bright colour covers the body from neck to calf."
+        },
+        {
+          "x": 36,
+          "y": 78,
+          "label": "Swinging Hem",
+          "description": "The coat opens below the knee and moves with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Yoke of White Flowers",
+          "description": "Small raised petals cover the shoulders like a short cape."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Folded Waist",
+          "description": "Soft folds are gathered on one side of the waist."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Black Satin Column",
+          "description": "The dark skirt narrows gently toward the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Running Cats",
+          "description": "Black and white wild cats move across the red cloth."
+        },
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Wide Short Sleeve",
+          "description": "The sleeve stands away from the arm like a bell."
+        },
+        {
+          "x": 54,
+          "y": 92,
+          "label": "Silver Boots",
+          "description": "Shining boots pick up the white in the print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-08.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 34,
+          "label": "Beaded Circle",
+          "description": "Many blue beads form one round patch near the shoulder."
+        },
+        {
+          "x": 38,
+          "y": 62,
+          "label": "Long Black Cape",
+          "description": "The cape hides the arms and falls straight down."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Slim Belt",
+          "description": "A narrow belt marks the waist inside the cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Loose Pink Blouse",
+          "description": "Fine cloth is gathered at the neck and falls softly."
+        },
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Shining Fringe",
+          "description": "Hundreds of thin strips move over the whole skirt."
+        },
+        {
+          "x": 47,
+          "y": 76,
+          "label": "Silver Edge",
+          "description": "The pink slowly changes into metal grey at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Diagonal Line",
+          "description": "White and black meet along one sharp slanted cut."
+        },
+        {
+          "x": 74,
+          "y": 48,
+          "label": "Hanging White Cuff",
+          "description": "A long loose end falls from the white sleeve."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Narrow Black Column",
+          "description": "The dress runs to the floor without decoration."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Bands of Tulle",
+          "description": "Red and pale blue strips lie side by side."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Thin Pink Ribbon",
+          "description": "A narrow ribbon gathers all the bands at the waist."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Transparent Pleats",
+          "description": "Many fine layers spread out like a fan."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Folded Sleeve",
+          "description": "Taffeta is crushed into a soft shape below the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Crossed Bodice",
+          "description": "Two pieces cross in front and form a deep neckline."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Wide Red Skirt",
+          "description": "The stiff silk keeps every fold it receives."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Meeting Stripes",
+          "description": "Blue and white bands meet in points at the centre."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Growing Pattern",
+          "description": "The stripes become wider as the skirt opens."
+        },
+        {
+          "x": 18,
+          "y": 80,
+          "label": "Huge Triangle",
+          "description": "The gown spreads from a small top to a very wide hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "White Shirt",
+          "description": "A plain shirt with an open collar begins each finale look."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Purple Belt",
+          "description": "A very wide belt joins the shirt and the skirt."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Yellow Taffeta Skirt",
+          "description": "The light silk swells and wrinkles while the model walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-15.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Rolled Sleeve",
+          "description": "The cuffs are turned up as if for work."
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Blue Belt",
+          "description": "A strong second colour separates white and yellow."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Full Pleated Skirt",
+          "description": "Deep folds begin at the waist and run to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/herrera-aw18/herrera-aw18-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Black Square Buckle",
+          "description": "A big buckle gives the soft outfit a hard centre."
+        },
+        {
+          "x": 63,
+          "y": 44,
+          "label": "Hand in the Pocket",
+          "description": "A hidden pocket makes the large gown feel casual."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Dark Green Silk",
+          "description": "The shiny cloth turns almost black in its folds."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Carolina Herrera",
+    "designer": "Carolina Herrera",
+    "era": "2010s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Prints, Checks & Patchwork | Sequins, Crystals & Shine",
+    "geography": "New York",
+    "anatomy": "Suspended Drape | Geometric Abstraction",
+    "format": "Runway",
+    "moment": "Farewell"
+  },
+  "notes": {
+    "provenance": "Carolina Herrera founded her house in New York in 1980. On 12 February 2018 she presented her last collection for it, at the age of 79. The news had come out only a few days before. She was to become the global ambassador of the brand, and Wes Gordon, who had already advised the house for a year, was to take over the design.\n\nThe show took place at the Museum of Modern Art. It opened with her personal uniform, a white shirt with a black skirt or black trousers (looks 1 and 2). Then came coats, dresses and gowns in clear colours. Wild cats replaced the usual flowers. Their spots covered a pale coat and a collar (looks 4 and 5), and whole animals ran over a red dress (look 7). Round beaded patches decorated a black cape (look 8), and a skirt was covered with shining fringe (look 9). The evening dresses were large and simple. One was strapless, with wide stripes like those of an awning (look 13).\n\nThe finale repeated one idea in many colours. Each model wore a white shirt, a wide belt and a full taffeta skirt with pockets (looks 14 to 16). The people of the workroom had watched from a floor above in their white coats. At the end they came down and stood with Herrera on the runway, and Gordon gave her red roses. Calvin Klein was among the guests.",
+    "strategy": "A house that carries the name of its founder has one great risk. One day the founder stops. This show was made to turn that risk into a celebration.\n\nThe finale did the main work. Herrera's own style is a white shirt and a long skirt. By putting it on a whole line of different women, the show moved it from one person to the brand. After that evening anyone can wear the uniform, and the next designer can use it. The museum gave the event weight, and the successor with his roses gave the public a clear picture of a peaceful change.\n\nBehind the picture there had been a fight. The Spanish group Puig owned the company. According to a trade report, an earlier attempt to place another designer had ended in a lawsuit in December 2016, and Herrera had defended her position until she chose Gordon. The happy ending was therefore also a piece of public relations. It told shops and customers that the quarrel was over.\n\nThe money explains why this mattered. Most of the income came from perfume, with 22 scents on the market. Retail sales of the whole brand were put at 1.3 billion dollars in 2011, and one source guessed about 1.5 billion in 2018. Very few of those customers buy a gown. They buy a name that stands for elegance, so the name must not look old or troubled.\n\nOur verdict is that this was a model of a good exit. It cost the house its strongest personality. It kept what she stood for, and it gave the successor a white shirt to begin with.",
+    "critique": "The end of this show is better than its beginning, because only there does Herrera stop designing for everybody and show us herself.\n\nThe skirts of the finale are the heart of it. Look 14 puts a plain shirt with rolled sleeves over a huge yellow skirt, and a purple belt holds the two together. The top could go to the office and the bottom could go to a ball. Both look relaxed, and the pockets help a lot. In look 16 the hands disappear into dark green silk, and the grand gown suddenly behaves like a pair of old trousers. That ease is hard to design.\n\nPeople often call her clothes safe. We think that this is only half true. Look 13 has a severe drawing of blue and white stripes that meet in the middle like arrows. It is as clear as a poster. Look 10 cuts a white shape across a black column with one line. These pieces are bold because they leave so much out.\n\nOther parts are weaker. The fringe in look 9 is loud and heavy, and it seems to come from a different wardrobe. The cats on the red dress in look 7 are charming, but the shape under them is ordinary. The middle of the show wants to prove that the house can still surprise, and that was not necessary.\n\nThe best moment has no gown in it. The workers in white coats stood beside the founder, and the whole room saw how many hands belong to one name. The white shirt and the white coat looked alike. We wish that more houses would end like this.",
+    "theory": "Norbert Elias was a German sociologist who studied how people learned to behave. In The Court Society (1969) he looked at life at the courts of kings and at old books of manners, and he asked why good taste became so important there.\n\nAt court, he says, a noble person had little real power. What counted was closeness to the king, and everybody read it from small signs. Who may stand where? Who knows how to sit, to eat and to dress? A mistake could cost a career. So people began to watch themselves. Pressure from outside slowly became control from inside. When others copied these manners, the court invented new and finer ones in order to stay ahead. Many of us know a small version of this. At a formal dinner we look at the others before we pick up a fork.\n\nDress is a perfect tool for such a system, because it shows self-control before anybody speaks. Herrera's uniform belongs here. The white shirt in looks 1 and 2 is simple, and exactly for this reason it is demanding. It must be clean, pressed and fitted, and there is no decoration that could hide a mistake. In looks 14 to 16 it is worn with a ball skirt, and the rolled sleeve seems careless. Elias helps us to understand why this is so elegant. The person who knows the rules best can afford to bend one of them.\n\nThe finale also changes the picture. At a court the ruler stands alone in the centre. Here the workroom joined the founder, and a hidden part of the ritual became visible for a moment. But we should not stretch the comparison. Nobody at a fashion show loses a castle, and a shirt can be bought. Elias explains the discipline inside this elegance. He does not tell us whether the women who wear it feel controlled or free, and many of them may simply enjoy the pockets."
+  },
+  "vibes": [
+    "farewell show",
+    "famous finale",
+    "grand evening gowns",
+    "bold colour",
+    "animals and nature"
+  ],
+  "photo_credit": "Monica Feudi / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/carolina-herrera/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Carolina Herrera Fall 2018 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2018-02-12",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/carolina-herrera"
+    },
+    {
+      "title": "Carolina Herrera Fall 2018 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2018-02-12",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/carolina-herrera/slideshow/collection"
+    },
+    {
+      "title": "Carolina Herrera's final show",
+      "author": "Charles Manning",
+      "publication": "Daily Front Row",
+      "date": "2018-02-13",
+      "type": "article",
+      "url": "https://fashionweekdaily.com/carolina-herrera-final-show/"
+    },
+    {
+      "title": "Puig's plan appears achieved at Carolina Herrera",
+      "author": "Rosemary Feitelberg",
+      "publication": "WWD, via Yahoo",
+      "date": "2018-02-10",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/puig-plan-appears-achieved-carolina-002011829.html"
+    },
+    {
+      "title": "Norbert Elias and the court society (course page)",
+      "author": "David Luebke",
+      "publication": "University of Oregon",
+      "type": "article",
+      "url": "https://pages.uoregon.edu/dluebke/301ModernEurope/301Elias.htm"
+    }
+  ]
+}

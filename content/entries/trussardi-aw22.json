@@ -1,0 +1,459 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "trussardi-aw22",
+  "title": "Trussardi AW 2022",
+  "subtitle": "Digging up a sleeping house",
+  "year": 2022,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Serhat Işık and Benjamin A. Huseby opened their first Trussardi show in the empty shell of the brand's own shop in Milan. Black puffer jackets, armour of shearling and coats like gowns gave an old glove maker a dark new legend.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Wrinkled Puffer Jacket",
+          "description": "Rows of small folds cover the short padded jacket."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Wide Black Trousers",
+          "description": "The trousers fall in a plain line and calm the top."
+        },
+        {
+          "x": 69,
+          "y": 62,
+          "label": "Small Rounded Bag",
+          "description": "A little black bag hangs low from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-02.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Quilted Dark Coat",
+          "description": "The surface is crushed like bark and has a dull shine."
+        },
+        {
+          "x": 49,
+          "y": 43,
+          "label": "Ring Buckle",
+          "description": "A round metal buckle closes the slim belt."
+        },
+        {
+          "x": 41,
+          "y": 61,
+          "label": "Waved Lower Edge",
+          "description": "The coat ends in soft and uneven curves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Plain Zipped Coat",
+          "description": "A simple black coat with big pockets covers the upper body."
+        },
+        {
+          "x": 32,
+          "y": 78,
+          "label": "Hanging Lower Half",
+          "description": "Long panels hang from a zip and open at each step."
+        },
+        {
+          "x": 55,
+          "y": 18,
+          "label": "Tight Black Hood",
+          "description": "A smooth hood frames the face like a helmet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-04.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 22,
+          "label": "Shearling Shoulder",
+          "description": "Dark curls stand up at the shoulder like small wings."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Narrow Waist",
+          "description": "Curved seams make the jacket slim in the middle."
+        },
+        {
+          "x": 54,
+          "y": 72,
+          "label": "Orange Leather Boots",
+          "description": "Very high boots in polished orange break the black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-05.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Brown Black Pile",
+          "description": "The soft shining surface moves like animal fur."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Front Zip",
+          "description": "A sporty zip runs through a coat with a royal shape."
+        },
+        {
+          "x": 76,
+          "y": 87,
+          "label": "Floor Length Train",
+          "description": "The coat spreads behind the feet in a wide curve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pinched Grey Coat",
+          "description": "The quilted coat grows wide again below the waist."
+        },
+        {
+          "x": 33,
+          "y": 30,
+          "label": "Large Curved Sleeve",
+          "description": "A padded sleeve stands away from the arm."
+        },
+        {
+          "x": 54,
+          "y": 21,
+          "label": "Big Quilted Lapel",
+          "description": "The collar is stitched with fine wavy lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Shiny Fitted Top",
+          "description": "Black padded cloth is pulled tight around the ribs."
+        },
+        {
+          "x": 33,
+          "y": 33,
+          "label": "Balloon Sleeve",
+          "description": "The upper sleeve swells like part of an old costume."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Loose Black Jeans",
+          "description": "Wide jeans bring the shape back to the street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Grey in the Black",
+          "description": "Pale streaks run through the furry surface like smoke."
+        },
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Belt With a Ring",
+          "description": "The metal ring marks the middle of the dark look."
+        },
+        {
+          "x": 30,
+          "y": 80,
+          "label": "Heavy Long Hem",
+          "description": "The coat reaches the floor and opens wide."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "White Knit With Holes",
+          "description": "Thick yarn leaves many gaps like a net."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Soft Ribbed Edge",
+          "description": "A closed border holds the loose sweater together."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Cargo Jeans",
+          "description": "Large pockets hang from the leg of the blue jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Yellow and Pink Yarn",
+          "description": "Two colours are knitted in thick and rough loops."
+        },
+        {
+          "x": 54,
+          "y": 62,
+          "label": "Uneven Edge",
+          "description": "The sweater is longer on one side than on the other."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Slim Black Trousers",
+          "description": "Dark trousers with pockets keep the colour on top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Cropped Quilted Jacket",
+          "description": "The short padded jacket ends at the waist."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Mustard Sweater",
+          "description": "A thin knitted collar brings warm light into the black."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Pocket at the Knee",
+          "description": "A big pocket sits low on the narrow trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Two Rows of Buttons",
+          "description": "Black buttons close the pale jacket on both sides."
+        },
+        {
+          "x": 45,
+          "y": 51,
+          "label": "Pleats Below the Waist",
+          "description": "Deep folds make the jacket open like a short skirt."
+        },
+        {
+          "x": 70,
+          "y": 65,
+          "label": "Pale Shoulder Bag",
+          "description": "The small bag has the same soft grey as the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Leather Gathered in Front",
+          "description": "The leather is drawn together below the chest."
+        },
+        {
+          "x": 55,
+          "y": 24,
+          "label": "Stitched Lapel",
+          "description": "A light seam draws the edge of the big collar."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Sweeping Leather Skirt",
+          "description": "The long coat falls to the floor like a gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Folded Grey Collar",
+          "description": "Soft grey material wraps the neck like a scarf."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Zip at the Hip",
+          "description": "A zip lets the lower part of the coat come off."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Grey Inner Skirt",
+          "description": "A second long layer shows through the open front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Leather Waist",
+          "description": "Light stitching follows the curve of the slim waist."
+        },
+        {
+          "x": 36,
+          "y": 47,
+          "label": "Raised Hip Pocket",
+          "description": "The pockets push the leather out like a short skirt."
+        },
+        {
+          "x": 41,
+          "y": 75,
+          "label": "Trousers With Pockets",
+          "description": "A square pocket stands out from the lower leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/trussardi-aw22/trussardi-aw22-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 21,
+          "label": "Fur on the Shoulder",
+          "description": "Black shearling sits on the shoulder like a plate."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Curved Front Seams",
+          "description": "Seams draw a breastplate on the dark jacket."
+        },
+        {
+          "x": 31,
+          "y": 53,
+          "label": "Fur Cuff",
+          "description": "A thick black cuff closes the wide sleeve."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Trussardi",
+    "designer": "Serhat Işık | Benjamin A. Huseby",
+    "era": "2020s",
+    "politics": "Gender & Fluidity | Race & Representation",
+    "theories": "Gender Deconstruction | Narrative Curation",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Fur & Shearling | Padding & Quilting",
+    "geography": "Milan",
+    "anatomy": "Architectural Shielding and Armour | Historical Pastiche | Modular Componentry",
+    "format": "Site-Specific",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Trussardi began in 1911 as a maker of gloves, and later it became an Italian fashion brand with a greyhound as its sign. Its last runway show had been in 2018. In the summer of 2021 the company hired Serhat Işık and Benjamin A. Huseby, who also run the Berlin label GmbH.\n\nTheir first show was on 26 February 2022, on the ground floor of the Trussardi palace in Milan. The shop and the café there had been stripped, so guests saw broken floors and bare walls. The designers spoke of an excavation and of a sleeping beauty. Long sheets of mirrored film shook along the walls. The soundtrack mixed noise from drills with a folk song from Naples and music by Einstürzende Neubauten.\n\nAbout forty looks came out, and most were black. The opening puffer jackets were gathered into thick wrinkles (look 1). The designers had seen many such jackets on the streets of Milan. At first they had disliked them, and then they began to love them. Other shapes came from the Middle Ages and the Renaissance. Shoulders stood up like armour (looks 4 and 16), jackets had a narrow waist and a wide hip (looks 7 and 15), and coats ended in long trains (looks 3 and 5). Heavy sweaters were knitted with large holes (looks 9 and 10).\n\nWomen and men wore the same kinds of clothes. The cast included trans models, models with larger bodies and models who wear a hijab. In the square outside, people were protesting against the attack on Ukraine, which had begun two days before.",
+    "strategy": "Trussardi was an old Italian name that had not held a runway show for four years. Its owners wanted to bring it back with one strong image.\n\nThe choice of designers was logical. Işık and Huseby had already built a label of their own with a clear look. They treated the brand as a blank page, and they said so. The ruined shop belonged to the house, and it turned an embarrassing fact into a story. Yes, this house is empty, and now we are digging.\n\nThe products were also chosen with some sense. Leather belongs to the history of a glove maker. The puffer jacket is what young people in Milan really wear. The greyhound came back as a ring that bites its own tail, a sign that can be put on buckles and bags.\n\nThe plan failed. The investment company QuattroR had controlled Trussardi since 2019, and the brand carried debts of about 70 million euros. The chief executive left in March 2023. In the same year the company had to ask for protection from its creditors, and its staff received public support. In March 2024 the Italian group Miroglio bought it. We do not know how the clothes from this show sold, and a debt of that size cannot be repaired by one collection.\n\nOur verdict is that the idea was good and the money was not there. The show brought respect and headlines. It also moved the brand far away from the customers it still had, before new ones could arrive.",
+    "critique": "Many debuts at old houses begin with a polite visit to the archive. This one breaks the floor open, and it is much more exciting for that.\n\nThe best clothes join two kinds of protection. Look 16 is a dark jacket with shearling at the neck, the shoulders and the wrists. From far away it could be a knight, and from close by it is a warm winter jacket for a cold bus stop. Look 7 does the same with a shiny quilted body and huge sleeves. The street and the castle meet in one garment, and neither looks like a joke.\n\nLook 3 has the smartest construction. A simple black coat is open at the hip, and its lower half hangs from a zip like a dark sail. The wearer can be practical above and theatrical below. Look 14 repeats the idea more softly.\n\nWe are less sure about the length of the spell. After thirty black looks the eye becomes tired, and it is a relief when a yellow and pink sweater enters in look 10. The orange boots in look 4 have the same effect. The show needs these moments, and there are too few of them.\n\nThere is also a question of belonging. Some of these shapes were already at home in the designers' own label. An older customer of Trussardi may have asked what was left of the brand except the dog.\n\nBut the casting gives the answer to this doubt some warmth. Very different people wear the same severe clothes with ease, and nobody is placed there as a decoration. The coat in look 13 is as grand as a royal robe. For one evening a dead shop had a court again.",
+    "theory": "Aleida Assmann is a German scholar who studies how groups remember. In Cultural Memory and Western Civilization (2011) she starts from a simple fact. When people die, their own memories die with them. If a society wants to keep something for longer, it has to put it into things, such as books, monuments, museums and archives.\n\nThis kind of memory does not grow by itself. Somebody must decide what is kept and what is shown. Assmann therefore separates two forms. Storage memory is like an attic. Everything lies there, quiet and without order, and most of it is not used. Functional memory is the small part that has been carried down to the living room. It has a meaning for us now, and it tells us who we are. A box of family photographs is storage. The one picture on the wall is functional memory. The border between the two can move, because each generation goes up to the attic again.\n\nAn old fashion house has a very full attic and must decide what belongs on the wall. This show turned the decision into a place. The guests sat in a former shop with an open floor, as if the store room itself had become the stage. The designers brought down only a few things. The leather of the glove maker returned as long dark coats, for example in look 13. The greyhound became a ring. Beside them they put memories that never belonged to the brand, such as the armour in look 16 and the train in look 5. That is honest in its way, because Assmann insists that memory is made of choices and not found like a stone.\n\nShe also reminds us of what such a choice costs. Whatever is not shown sinks back into the dark, and in this case that was most of the brand's own past. Her book is about whole cultures, and a company has a more selfish interest in its history, because it wants to sell. The theory can explain how a memory is built. It cannot promise that anyone will recognise it as their own."
+  },
+  "vibes": [
+    "dark and gothic",
+    "historical dress",
+    "armour",
+    "first show at a house",
+    "unexpected casting"
+  ],
+  "photo_credit": "Paolo Lanzi / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/trussardi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Trussardi Fall 2022 Ready-to-Wear Collection",
+      "author": "Steff Yotka",
+      "publication": "Vogue Runway",
+      "date": "2022-02-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/trussardi"
+    },
+    {
+      "title": "Trussardi Fall 2022 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2022-02-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/trussardi/slideshow/collection"
+    },
+    {
+      "title": "Serhat Işık and Benjamin A. Huseby on Their Bold New Vision for Trussardi",
+      "author": "Dominic Cadogan",
+      "publication": "AnOther Magazine",
+      "date": "2022-03-23",
+      "type": "interview",
+      "url": "https://www.anothermag.com/fashion-beauty/13982/serhat-iik-and-benjamin-a-huseby-on-their-bold-new-vision-for-trussardi"
+    },
+    {
+      "title": "Trussardi Ready-to-Wear AW22",
+      "publication": "10 Magazine",
+      "date": "2022",
+      "type": "review",
+      "url": "https://10magazine.com/trussardi-ready-to-wear-aw22/"
+    },
+    {
+      "title": "M&A Activity Heats Up in Italy With Trussardi",
+      "author": "Luisa Zargani",
+      "publication": "WWD, via Yahoo",
+      "date": "2024-03-13",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/m-activity-heats-italy-trussardi-155838620.html"
+    },
+    {
+      "title": "Cultural Memory and Western Civilization, introduction (excerpt)",
+      "author": "Aleida Assmann",
+      "publication": "Cambridge University Press",
+      "date": "2011",
+      "type": "book",
+      "url": "https://assets.cambridge.org/97805217/64377/excerpt/9780521764377_excerpt.htm"
+    }
+  ]
+}

@@ -5,12 +5,12 @@
  * window.location.origin, fixing the broken image issue where relative paths
  * resolved incorrectly depending on the current URL.
  */
-import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=cb6a503';
-import { AppState, isYearFiltered, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=cb6a503';
-import { getFilteredEntries } from './search-engine.js?v=cb6a503';
-import { getTranslation } from './translations.js?v=cb6a503';
-import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=cb6a503';
-import { safeCover } from './categories.js?v=cb6a503';
+import { $, pad, resolveImgSrc, imgAttrs, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, BROKEN_ASSET, viewportAtLeast, imgColor, smallSrc, applyPlaceholders } from './core-utils.js?v=8c36de06';
+import { AppState, isYearFiltered, gridIntersectionObserver, setGridIntersectionObserver, emptyFilters } from './core-state.js?v=8c36de06';
+import { getFilteredEntries } from './search-engine.js?v=8c36de06';
+import { getTranslation } from './translations.js?v=8c36de06';
+import { getTagCategory, categoryLabel, categoryPlain, seasonName } from './render-index-view.js?v=8c36de06';
+import { safeCover } from './categories.js?v=8c36de06';
 
 export function setupGridIntersectionObserver() {
   if (gridIntersectionObserver) {
