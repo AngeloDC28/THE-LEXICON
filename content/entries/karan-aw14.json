@@ -1,0 +1,440 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "karan-aw14",
+  "title": "Donna Karan AW 2014",
+  "subtitle": "Thirty years of dressing New York",
+  "year": 2014,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Donna Karan marked thirty years with a cold, dark evening on Wall Street. Belted jackets, long soft skirts and boots to the thigh walked in front of huge moving images of a body turning in light.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-01.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 20,
+          "label": "High Crossed Collar",
+          "description": "The jacket folds over and closes at the throat."
+        },
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Narrow Leather Belt",
+          "description": "A thin belt with a hanging end marks the waist."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Long Soft Skirt",
+          "description": "Light dark cloth moves around the boots below the strict jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-02.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 45,
+          "label": "Golden Block Cuff",
+          "description": "Rows of small gold and black blocks cover the lower sleeve."
+        },
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Smooth Black Jacket",
+          "description": "The front is plain, so the cuffs become the only ornament."
+        },
+        {
+          "x": 43,
+          "y": 64,
+          "label": "Skirt With Front Opening",
+          "description": "A long skirt parts at the front while walking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "City of Gold Blocks",
+          "description": "Metallic squares and lines spread over the coat like lit windows."
+        },
+        {
+          "x": 63,
+          "y": 33,
+          "label": "Shining Sleeve",
+          "description": "The pattern climbs the arm and breaks into dark gaps."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Boots Over the Knee",
+          "description": "Black suede covers the leg from heel to thigh."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Wide Coat Shoulder",
+          "description": "A long black coat hangs from a broad, straight shoulder."
+        },
+        {
+          "x": 34,
+          "y": 67,
+          "label": "Shaggy Fur Bag",
+          "description": "A small bag of long black hair swings from the hand."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Beaded Hem",
+          "description": "Dark beads glitter on a thin skirt below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-05.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 28,
+          "label": "Sharp Black Lapel",
+          "description": "A classic lapel opens in a deep, clean line."
+        },
+        {
+          "x": 57,
+          "y": 41,
+          "label": "Hanging Belt End",
+          "description": "The long end of the belt draws a line down the jacket."
+        },
+        {
+          "x": 56,
+          "y": 65,
+          "label": "Full Swinging Skirt",
+          "description": "Heavy smooth cloth opens like a bell at each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Long Haired Jacket",
+          "description": "Glossy dark fur covers the body up to the chin."
+        },
+        {
+          "x": 70,
+          "y": 72,
+          "label": "Giant Fur Bag",
+          "description": "The bag is almost as large as the jacket."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Loose Black Trousers",
+          "description": "One of the few pairs of trousers falls softly to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Dark Check Jacket",
+          "description": "A large grey check is almost hidden in the black wool."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Leather Belt and Buckle",
+          "description": "A small belt gives the wool a firm centre."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Uneven Light Skirt",
+          "description": "Thin layers hang at different lengths under the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Star of Seams",
+          "description": "Pale lines meet at the ribs and divide the bodice."
+        },
+        {
+          "x": 41,
+          "y": 45,
+          "label": "Pocket at the Hip",
+          "description": "Hands rest in deep pockets, which makes the dress relaxed."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Striped Flared Skirt",
+          "description": "Rough and smooth strips alternate down the wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Huge Ivory Collar",
+          "description": "Pale shearling folds around the neck and shoulders."
+        },
+        {
+          "x": 43,
+          "y": 57,
+          "label": "Long White Hair",
+          "description": "The lower half of the coat is made of long, straight hair."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Black Suede Boots",
+          "description": "High dark boots ground the bright coat like a shadow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "White Tufts",
+          "description": "Tufts of long white hair burst from the black fur."
+        },
+        {
+          "x": 46,
+          "y": 60,
+          "label": "Hanging White Strands",
+          "description": "More strands fall from the front of the coat."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "High Black Boots",
+          "description": "Tall suede boots continue the dark line to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Wide Red Lapels",
+          "description": "Large pointed collars open over the chest like wings."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Marbled Red Fur",
+          "description": "Light and dark patches make the red look painted."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Red Suede Boots",
+          "description": "Boots in the same colour complete the red figure."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Straight Red Neckline",
+          "description": "The top runs from shoulder to shoulder in one line."
+        },
+        {
+          "x": 55,
+          "y": 39,
+          "label": "Knotted Waist",
+          "description": "The cloth is tied at the side instead of being buttoned."
+        },
+        {
+          "x": 64,
+          "y": 65,
+          "label": "Floating Red Strips",
+          "description": "Loose panels of thin silk fly behind each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-13.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Camel Wool Coat",
+          "description": "Smooth brown wool is cut like a long version of the jacket."
+        },
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Large Flap Pocket",
+          "description": "A pocket with a wide flap sits low on the hip."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Brown Suede Boots",
+          "description": "Tall boots wrinkle a little around the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Padded Shawl Collar",
+          "description": "A thick collar with a rough edge wraps around the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Soft Down Coat",
+          "description": "Padding makes the coat round like a quilt."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Tied Leather Belt",
+          "description": "A thin belt gathers the volume at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/karan-aw14/karan-aw14-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Purple Silk Bodice",
+          "description": "Plain silk is cut straight across the collarbone."
+        },
+        {
+          "x": 38,
+          "y": 65,
+          "label": "Trailing Side Panel",
+          "description": "A long thin panel floats behind and reaches the floor."
+        },
+        {
+          "x": 62,
+          "y": 58,
+          "label": "Fine Gathered Silk",
+          "description": "Tiny folds open where the skirt begins to move."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Donna Karan",
+    "designer": "Donna Karan",
+    "era": "2010s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Minimalism & Reduction",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Fur & Shearling | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Tailored Rigidity | Kinetic Movement",
+    "format": "Runway",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Donna Karan started her company in 1984 with her husband Stephan Weiss. Her first idea was a small wardrobe called Seven Easy Pieces, in which a few garments could be combined for the whole working day and the evening after it. The label was sold to the French group LVMH in 2001, and Karan stayed as its designer.\n\nThe anniversary show took place in New York in February 2014. The address was Wall Street, in a raw building opposite the Stock Exchange that had once belonged to the banker J.P. Morgan. Brick and beams were left bare, and there was no heating. Karan was 65.\n\nBehind the runway ran a work by the artist Steven Sebring. He had photographed a moving body from every side with a ring of cameras, and the result was shown as large glowing images in orange, blue and red.\n\nThe clothes returned to the beginning. Jackets crossed over at the front, closed high at the collar and were tied with a narrow leather belt (looks 1 and 5). Most of them were worn with long, light skirts, and trousers were rare. Many models wore suede boots that covered the thigh (looks 3 and 10).\n\nThere were no prints. Black came first, then grey, white and a deep red (looks 11 and 12), with some camel brown (looks 13 and 14). Fur and shearling made the coats large and shaggy. One coat and a pair of cuffs were covered with small golden blocks that looked like lit windows (looks 2 and 3). The evening ended with long dresses in thin silk (look 15).",
+    "strategy": "An anniversary show is a sales argument in the form of a memory. It tells customers and owners that the name still means something. In 2014 this name needed the help.\n\nThe company had two halves. The expensive line, Donna Karan New York, carried the image. The younger line, DKNY, carried the money. Analysts put total sales in 2014 at a little over 400 million euros and believed that DKNY made more than nine tenths of it. The clothes on this runway were therefore a kind of flag for a business that lived from something else.\n\nThe message was well chosen. Wall Street recalls the woman with a job and a salary for whom Karan first designed. The belted jacket and the easy skirt recall the seven pieces. Sebring's images added something new, so that the evening did not look only backwards.\n\nIt did not change the figures. In the summer of 2015 Karan left her own label, and the collection and its shows were suspended so that the group could concentrate on DKNY. A year later LVMH sold the whole company to G-III for 650 million dollars. Offices had become more casual in the meantime, and the uniform she had invented was needed less often.\n\nOur verdict is that the show succeeded as a portrait and failed as a rescue. It reminded everybody why the name was great. It could not give the expensive line enough buyers to survive for two more years.",
+    "critique": "This is a moving farewell to an idea, although nobody called it a farewell at the time.\n\nThe jackets are the reason to remember it. In look 1 the front crosses, the collar closes at the throat and a thin belt pulls everything to the waist. It is strict and comfortable at once, which is what Karan always did better than her rivals. Look 7 repeats the trick in a dark check. These are clothes for somebody who has to be taken seriously before lunch.\n\nThe coats are more surprising. The golden blocks on look 3 could have become a joke about skyscrapers. They succeed because they are irregular, so the coat looks like the city at night and not like a postcard. Look 14 turns a padded coat into something as soft as a robe.\n\nThe skirts are where the show loses its way. Many of them, and several evening dresses that we do not show here, are so transparent that the underwear becomes the main subject. The working woman of 1985 had fought to be looked at for other reasons. Karan has always said that she celebrates the body, and we believe her. But look 5, with its full dark skirt, moves just as beautifully and leaves the wearer in control.\n\nThe received opinion was warm and a little careful, as it often is at a birthday. We would go further. The first half of this show proves that the original idea was not old. It had simply been copied by everyone, until its inventor seemed to be one voice among many.",
+    "theory": "Henri Bergson was a French philosopher who became famous for his ideas about time. In Time and Free Will (1889) and Creative Evolution (1907) he argues that we usually think about time in the wrong way.\n\nWe treat time as if it were space. We cut it into equal pieces, minutes and years, and set them next to each other like beads. Bergson says that lived time is different. In real experience the moments flow into each other, and the past stays active inside the present. He calls this duration. Listen to a melody. You do not hear separate notes in a row, because each note is coloured by the ones before it. If you stop the tune to count, the melody is gone.\n\nDress has a natural place here, because clothes are seen in passing and worn over years. This show puts both kinds of time in one room. The images behind the runway come from a ring of cameras, so they cut one movement into many positions. The skirts do the opposite. In look 12 the loose red strips never hold one shape, because each step carries on the swing of the last. An anniversary works in the same way. The belted jacket in look 1 is not a copy of 1985 that has been taken out of a box. It is an old idea with thirty years of wearing inside it, and it has changed because of them.\n\nBergson himself warned that every picture of duration is misleading, even his own comparisons. His opponents, Bertrand Russell among them, found the whole theory too vague. The doubt is fair in this case as well. A photograph of a skirt, like the ones on this page, can only show one bead of the string. The movement has to be imagined."
+  },
+  "vibes": [
+    "sharp tailoring",
+    "hometown and heritage",
+    "new technology",
+    "statement shoes",
+    "gold and silver"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/donna-karan/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Donna Karan Fall 2014 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2014-02-10",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/donna-karan"
+    },
+    {
+      "title": "Donna Karan Fall 2014 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2014-02-10",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/donna-karan/slideshow/collection"
+    },
+    {
+      "title": "A tearful Donna Karan marks 30 years in fashion",
+      "author": "Leanne Italie",
+      "publication": "Associated Press, via KSL",
+      "type": "review",
+      "url": "https://www.ksl.com/article/28695853/a-tearful-donna-karan-marks-30-years-in-fashion"
+    },
+    {
+      "title": "Body in motion and exposed: Donna Karan sexes up Wall Street for steamy 30th anniversary celebration",
+      "publication": "CultureMap Houston",
+      "date": "2014-02-16",
+      "type": "review",
+      "url": "https://houston.culturemap.com/news/fashion/02-16-14-body-in-motion-and-exposed-donna-karan-sexes-up-wall-street-for-steamy-30th-anniversary-celebration"
+    },
+    {
+      "title": "Donna Karan quits as designer of own name brand",
+      "publication": "Reuters, via Yahoo Finance UK",
+      "date": "2015-07-01",
+      "type": "article",
+      "url": "https://uk.finance.yahoo.com/news/lvmhs-donna-karan-quits-designer-141315324.html"
+    },
+    {
+      "title": "LVMH sells fashion label Donna Karan for $650 million",
+      "publication": "The Irish Times",
+      "type": "article",
+      "url": "https://www.irishtimes.com/business/retail-and-services/lvmh-sells-fashion-label-donna-karan-for-650-million-1.2734791"
+    },
+    {
+      "title": "Henri Bergson",
+      "author": "Leonard Lawlor and Valentine Moulard-Leonard",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2004-05-18",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/bergson/"
+    }
+  ]
+}

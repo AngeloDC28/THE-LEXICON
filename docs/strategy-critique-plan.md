@@ -184,3 +184,7 @@ outcome is reasoned from what can be seen, and move on.
   fear-of-god-aw23, chloe-aw24, tom-ford-aw25, ralph-lauren-aw18). Bode,
   Kenzo and Wales Bonner publish no sales, and the text says so. 140 shows on
   the new format.
+- 2026-12-26: round 23, eight new shows written in this format from the
+  start (ninomiya-aw18, rabanne-ss20, karan-aw14, acne-aw15, wang-aw14,
+  altuzarra-ss14, sui-ss94, balmain-ss22). No sales were found for the Anna
+  Sui season, and none for Acne menswear alone. 148 shows on the new format.

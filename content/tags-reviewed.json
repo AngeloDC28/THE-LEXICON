@@ -17,6 +17,14 @@
     "anatomy: Monolithic Massing": "the body reads as a single column",
     "anatomy: Suspended Drape": "a long coat that moves slowly"
   },
+  "acne-aw15": {
+    "materials: Wool & Tweed": "Harris Tweed from Scotland",
+    "materials: Knit & Jersey": "A sweater was built from patches with team numbers",
+    "materials: Fur & Shearling": "a pale shearling jacket",
+    "theories: Gender Deconstruction": "It is a set of possible men",
+    "anatomy: Topographic Layering": "Leggings were worn under shorts",
+    "anatomy: Modular Componentry": "a small skirt that could be taken off"
+  },
   "adrover-aw00": {
     "materials: Recycled & Found Materials": "coat cut from Quentin Crisp's mattress",
     "materials: Wool & Tweed": "draped robes in pale wool",
@@ -32,6 +40,14 @@
     "anatomy: Topographic Layering": "lace-edged tiers of a tulle skirt",
     "anatomy: Tailored Rigidity": "straight lines of seventeenth-century menswear",
     "theories: Feminist Theory & the Gaze": "women's lived experience can leave its mark"
+  },
+  "altuzarra-ss14": {
+    "materials: Silk & Satin": "printed or woven on silk skirts",
+    "materials: Prints, Checks & Patchwork": "A jacket was made of squares in many shades of indigo",
+    "materials: Cotton & Plant Fibres": "White cotton falls straight",
+    "theories: Class Distinctions and Signalling": "In this show the patch is a sign of taste",
+    "anatomy: Suspended Drape": "pulled into soft folds at the hip",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "Some dresses only pretended to be two garments"
   },
   "anderson-aw22": {
     "materials: Knit & Jersey": "cartoons, hairy knits",
@@ -67,6 +83,15 @@
     "anatomy: Prosthetic Extension": "look like artificial robot legs",
     "anatomy: Architectural Shielding and Armour": "gold metal at the knee like armour",
     "theories: Post-Humanism": "turn the whole figure into a machine"
+  },
+  "balmain-ss22": {
+    "materials: Knit & Jersey": "Tight knitted dresses had fine ribs",
+    "materials: Leather & Skins": "Shiny quilted leather becomes a wide round shell",
+    "materials: Metal & Hardware": "Square chain links became borders",
+    "theories: Consumer Culture & Capitalism": "the sacred object has a price",
+    "anatomy: Suspended Drape": "Soft jersey forms a hood and falls in deep folds",
+    "anatomy: Architectural Shielding and Armour": "a huge padded jacket framed by gold chains",
+    "moment: Anniversary": "celebrated his tenth anniversary"
   },
   "bode-ss20": {
     "materials: Cotton & Plant Fibres": "drawings on corduroy",
@@ -535,6 +560,15 @@
     "anatomy: Sartorial Restriction": "usually called a bandage dress",
     "moment: Debut": "his first collection at London Fashion Week"
   },
+  "karan-aw14": {
+    "materials: Wool & Tweed": "Smooth brown wool is cut like a long version of the jacket",
+    "materials: Fur & Shearling": "Fur and shearling made the coats large and shaggy",
+    "materials: Silk & Satin": "long dresses in thin silk",
+    "theories: Minimalism & Reduction": "a few garments could be combined",
+    "anatomy: Tailored Rigidity": "It is strict and comfortable at once",
+    "anatomy: Kinetic Movement": "each step carries on the swing of the last",
+    "moment: Anniversary": "The anniversary show took place in New York"
+  },
   "kenzo-aw22": {
     "materials: Denim": "stiff blue denim made in Japan",
     "materials: Prints, Checks & Patchwork": "A poppy print was drawn again",
@@ -795,6 +829,16 @@
     "anatomy: Geometric Abstraction": "built on one shape",
     "moment: New Creative Director": "first collection for Mulberry"
   },
+  "ninomiya-aw18": {
+    "materials: Lace, Tulle & Sheers": "Strips of tulle, organza and polyester",
+    "materials: Knit & Jersey": "It is a simple knitted dress",
+    "materials: Padding & Quilting": "a diamond quilted skirt that swung like a bell",
+    "theories: Craft and Technology": "We think it is closer to engineering",
+    "anatomy: Topographic Layering": "hundreds of folded edges throw small shadows on each other",
+    "anatomy: Monolithic Massing": "the large coats and dresses at the end",
+    "anatomy: Modular Componentry": "fixed to a grid of small metal snaps",
+    "moment: Debut": "one of the strongest first shows of its decade"
+  },
   "off-white-ss18": {
     "materials: Lace, Tulle & Sheers": "The pale tulle gown",
     "materials: Leather & Skins": "a fitted leather coat",
@@ -901,6 +945,14 @@
     "theories: Consumer Culture & Capitalism": "simply means spending",
     "anatomy: Historical Pastiche": "1980s glamour",
     "anatomy: Topographic Layering": "Ostrich-Feather Tiers"
+  },
+  "rabanne-ss20": {
+    "materials: Metal & Hardware": "Metal was treated as ordinary clothing",
+    "materials: Prints, Checks & Patchwork": "The poppy trousers appear under a white jacket",
+    "materials: Leather & Skins": "on leather coats the sky and the planets were cut and joined piece by piece",
+    "theories: Postmodern Pastiche": "the pop culture of the early 1970s",
+    "anatomy: Modular Componentry": "round metal flowers were linked into a skirt",
+    "anatomy: Historical Pastiche": "cheerful collections about the 1970s"
   },
   "ralph-lauren-aw18": {
     "materials: Velvet": "Velvet was cut into patchwork",
@@ -1032,6 +1084,13 @@
     "theories: Hauntology (Fisher)": "unresolved disappearance",
     "anatomy: Monolithic Massing": "huge silhouettes",
     "anatomy: Topographic Layering": "built by layering"
+  },
+  "sui-ss94": {
+    "materials: Denim": "Denim came with white stitching and stars",
+    "materials: Leather & Skins": "Jackets and skirts of silver cowhide",
+    "materials: Silk & Satin": "sequined silk organza",
+    "theories: Subcultural Resistance Theory": "Young women in the punk movement Riot Grrrl",
+    "anatomy: Compressed Proportions": "a short, loose dress with a high waist and small sleeves"
   },
   "telfar-aw19": {
     "materials: Denim": "denim, fringe and chaps",
@@ -1170,6 +1229,14 @@
     "theories: Globalisation and Diaspora": "a people scattered over many countries",
     "theories: Narrative Curation": "Her collections grow out of research into Black history",
     "anatomy: Linear Elongation": "The trousers run over the shoe and lengthen the leg"
+  },
+  "wang-aw14": {
+    "materials: Leather & Skins": "Their leather clothes had been treated to react to heat",
+    "materials: Fur & Shearling": "coats with shearling",
+    "materials: Wool & Tweed": "jackets in men's wool were covered with small pockets",
+    "theories: Craft and Technology": "The coat becomes an instrument that reads its surroundings",
+    "anatomy: Utilitarian Hardware": "small pockets that closed with snaps",
+    "anatomy: Architectural Shielding and Armour": "The boots had stiff front plates"
   },
   "watanabe-aw15": {
     "materials: Wool & Tweed": "stiff black wool felt",

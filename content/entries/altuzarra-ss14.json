@@ -1,0 +1,457 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "altuzarra-ss14",
+  "title": "Altuzarra SS 2014",
+  "subtitle": "Japanese patches and a shirt from the office",
+  "year": 2014,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Joseph Altuzarra looked at boro, the patched cloth of poor Japanese farmers and fishermen, and turned the idea into silk shirts, tied skirts and mended blue jackets. For the evening the same easy shapes were made in liquid metal.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 29,
+          "label": "Cream Stitched Jacket",
+          "description": "A short jacket shows its seams and small ties on the outside."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Striped Silk Hem",
+          "description": "A thin striped layer appears between knit and skirt."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "White Wrapped Skirt",
+          "description": "A plain skirt closes to one side like an apron."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 33,
+          "label": "White Jacket With Seams",
+          "description": "Lines of stitching run over the sleeve and shoulder."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Laced Front Opening",
+          "description": "A row of small loops closes the dress at the neck."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Long Shirt Dress",
+          "description": "White cotton falls straight and ends in a curved shirt hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black Striped Knit Band",
+          "description": "Black lines cross a cream top like the edge of a blanket."
+        },
+        {
+          "x": 34,
+          "y": 40,
+          "label": "Hanging Cape Sleeve",
+          "description": "Wide white panels fall from the arms with leather borders."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Pale Pink Shirt Skirt",
+          "description": "A skirt is buttoned at the front like a shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "White Blanket Cape",
+          "description": "A single wide shape covers the arms and chest."
+        },
+        {
+          "x": 30,
+          "y": 36,
+          "label": "Black Stripe Border",
+          "description": "Two dark bands draw the outline of the cape."
+        },
+        {
+          "x": 46,
+          "y": 19,
+          "label": "Spiral Metal Necklace",
+          "description": "Curled metal ends hang from a simple ring."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Dark Cropped Jacket",
+          "description": "A short indigo jacket has sharp shoulders and an open neck."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Layers at the Waist",
+          "description": "Grey cloth and a striped hem hang under the jacket."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Indigo Slim Skirt",
+          "description": "A dark skirt follows the hip and gathers at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Red Waistband",
+          "description": "A flat red band divides the white vest from the stripes."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Pale Blue Panel",
+          "description": "A strip of shirt cloth is added below the waist."
+        },
+        {
+          "x": 64,
+          "y": 68,
+          "label": "Loose Striped Ties",
+          "description": "Long ties hang from the skirt and move with the step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Thin Cream Sweater",
+          "description": "A plain knit seems to be worn over a separate skirt."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Red Mattress Stripe",
+          "description": "A large stripe from bed linen runs down the silk."
+        },
+        {
+          "x": 63,
+          "y": 60,
+          "label": "Flying Skirt Ties",
+          "description": "Thin ribbons lift from the side of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Dark Knitted Block",
+          "description": "Navy knit ends in a square shape over a grey one."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Wide Grey Stripe",
+          "description": "Grey and red lines run down a cream silk skirt."
+        },
+        {
+          "x": 31,
+          "y": 47,
+          "label": "Decorated Cuff",
+          "description": "A metal ornament closes the end of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-09.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 27,
+          "label": "Sharp Black Jacket",
+          "description": "A cropped jacket has a strong and square shoulder."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "White Pleated Shirt Tail",
+          "description": "A pale shirt hangs out below the jacket."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Slim Black Trousers",
+          "description": "Narrow trousers make the calmest line of the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-10.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 29,
+          "label": "Raised Blue Stitching",
+          "description": "Rows of stitches cover the dark jacket like repair work."
+        },
+        {
+          "x": 49,
+          "y": 43,
+          "label": "White Shirt Hem",
+          "description": "A curved white shirt separates jacket and skirt."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Long Black Skirt",
+          "description": "A narrow skirt opens at the side of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 25,
+          "label": "Patchwork of Blue Squares",
+          "description": "Pieces in many shades of indigo are joined into one jacket."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Wrapped Navy Dress",
+          "description": "Soft dark cloth crosses the front and folds at the hip."
+        },
+        {
+          "x": 64,
+          "y": 63,
+          "label": "Leather Fringe Ties",
+          "description": "Thin black strips swing from the hem of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 19,
+          "label": "Beaded Shoulder",
+          "description": "Small pale beads grow like a plant on the dark knit."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Plain Navy Sweater",
+          "description": "A fine dark sweater keeps the decoration quiet."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Gathered Blue Skirt",
+          "description": "Cords pull the skirt into soft creases at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Buttoned Grey Top",
+          "description": "A simple ribbed top looks like underwear for work."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Silver Fold at the Hip",
+          "description": "Shining cloth hangs over the waist in one deep swag."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Dull Metal Skirt",
+          "description": "The back of the silver cloth gives a softer shine."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Crossed Gold Top",
+          "description": "Gold cloth wraps over the chest like a robe."
+        },
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Paler Gold Layer",
+          "description": "A lighter metal layer hangs below the first one."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "White Straight Trousers",
+          "description": "Clean white trousers cool down the bright gold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/altuzarra-ss14/altuzarra-ss14-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Liquid Silver Drape",
+          "description": "Silver cloth falls from thin straps like water."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Bunched Metal Waist",
+          "description": "The cloth is gathered into thick folds at the hip."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Silver Slim Skirt",
+          "description": "The skirt reflects light from every small crease."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Altuzarra",
+    "designer": "Joseph Altuzarra",
+    "era": "2010s",
+    "politics": "Class & Taste | Globalisation & Mixed Cultures",
+    "theories": "Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Prints, Checks & Patchwork | Cotton & Plant Fibres",
+    "geography": "New York",
+    "anatomy": "Suspended Drape | Trompe l'Oeil (Body Illusion)",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Joseph Altuzarra founded his label in New York in 2008 and soon won the main American prizes for young designers. In September 2013, in the week of this show, the French group Kering announced that it had bought a minority share in his company. The collection had been finished before the news.\n\nIts starting point was boro. This is the Japanese name for clothes and blankets that poor families, among them farmers and fishermen, patched again and again so that they would last. Old pieces of blue cotton were laid over holes and fixed with rows of simple stitches. The notes of the house praised the beauty of useful things and the elegance of what is not perfect.\n\nThe runway began in white and cream. There were short jackets with visible seams and ties (looks 1 and 2) and wide capes with black stripes (looks 3 and 4). Stripes like those on French mattress cloth were enlarged and printed or woven on silk skirts (looks 6 to 8). Shirts borrowed the pale blue and the white collar of a banker.\n\nThe boro idea is clearest in the blue pieces. A jacket was made of squares in many shades of indigo (look 11), and a dark cropped jacket was covered with raised stitching (look 10).\n\nSome dresses only pretended to be two garments. They looked like a thin sweater worn over a skirt (looks 7 and 8). At the end the simple shapes returned in cloth woven with silver and gold thread, pulled into soft folds at the hip (looks 13 to 15).",
+    "strategy": "This collection had to speak to two audiences at once. Customers wanted clothes for real days. New investors wanted to see a brand that could grow.\n\nKering's share was later reported as 40 percent. For a label only five years old this was a strong sign of trust, and it came with help in making and selling. The clothes on the runway made the promise look reasonable. A shirt, a slim skirt, a short jacket and a thin sweater are things that women buy again and again. He kept the sharp shoulder and the high slit, but here he showed that he could also fill a wardrobe.\n\nThe Japanese reference helped in a second way. It gave simple garments a story, and a story allows a higher price. A silk shirt with a mattress stripe is easier to defend at a luxury level when it carries the memory of handwork.\n\nThe longer result was mixed. In 2016 the company was reported to have sales of less than 20 million dollars. Kering later turned away from its small labels, and in October 2020 Altuzarra bought the share back. He stayed independent and stayed in business, which many designers of his age did not manage.\n\nOur verdict is that the show was the right one for the week of the deal, because it made the label look useful as well as gifted. It created clothes with a long life. It did not create the giant that a group of this size was probably hoping for.",
+    "critique": "This is one of the most intelligent American collections of its decade, and it also has a blind spot.\n\nThe intelligence is in the restraint. A designer who discovers boro could easily send out a row of rags for rich people. Altuzarra takes the principle and mostly leaves the look alone. Look 6 is only a white vest, a striped skirt and a band of red, but every part seems to have been added when it was needed. The hanging ties are not decoration. They show that the skirt can be opened, adjusted and closed again.\n\nLook 11 is the finest single piece. The squares of blue change from sky to ink, and the jacket has the calm of a landscape seen from above. It proves that repair can organise colour better than many prints.\n\nThe metal pieces at the end were the most admired. We like them, with one doubt. In look 15 the folds of silver at the hip are beautiful in movement, but they add bulk where the rest of the show was light. Here the designer stops solving problems and starts to please.\n\nThe blind spot is money. Boro was the result of having no choice. A family patched a coat because there was no other coat. In this show the patch is a sign of taste, and the person who wears it has never needed one. The collection does not hide its source, and that is honest. It also does not ask what changes when poverty becomes a finish.\n\nEven so, the clothes have aged extremely well. Most of them could be worn tomorrow without explanation, and few shows from 2013 can say that.",
+    "theory": "Yuriko Saito is a philosopher who grew up in Japan and taught for many years at an art school in Rhode Island. In her book Everyday Aesthetics (2007) she asks why philosophers of beauty talk so much about paintings and so little about breakfast, laundry and old chairs.\n\nAesthetics is the study of how things look and feel to us, and why we care. Saito shows that we make such judgements all day long. We call a room messy, a shirt fresh and an apple ugly, and then we act on it. We clean, we iron, we throw away. Small tastes therefore have large results. If everybody wants perfect apples, good fruit is left to rot. She is also interested in age and wear. Every object changes, and we can look at a scratch as a defect or as a trace of life with somebody.\n\nThis is exactly the choice that boro asks us to make. A patch can be read as shame, or as care. Clothes are a good test, because they are the objects we wear out most closely. In look 11 the joined squares do not pretend to be one new cloth, so the eye follows the joins and enjoys them. Looks 1 and 10 leave stitches and ties on the outside, where the work can be seen. Look 6 looks almost improvised. The show teaches the eye to like repair, and Saito would say that such a lesson matters outside the show as well.\n\nBut she also warns that beauty can be used to sell anything. These jackets were new. Nobody had mended them, and buying a new garment that looks repaired does not keep an old one out of the bin. The idea becomes serious only if the owner later sews on a button, or a patch, with the same respect."
+  },
+  "vibes": [
+    "handcraft",
+    "everyday basics",
+    "gold and silver",
+    "trompe l'oeil",
+    "quiet and plain"
+  ],
+  "photo_credit": "Marcus Tondo / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/altuzarra/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Altuzarra Spring 2014 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2013-09-06",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/altuzarra"
+    },
+    {
+      "title": "Altuzarra Spring 2014 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2013-09-06",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/altuzarra/slideshow/collection"
+    },
+    {
+      "title": "Altuzarra Spring 2014",
+      "author": "Bobby Mozumder",
+      "publication": "FutureClaw",
+      "date": "2013-09-08",
+      "type": "review",
+      "url": "https://www.futureclaw.com/fashion/altuzarra-spring-2014.html"
+    },
+    {
+      "title": "Altuzarra Primavera-Verano 2014",
+      "author": "Natxo Sobrado",
+      "publication": "Trendencias",
+      "date": "2013-09-10",
+      "type": "review",
+      "url": "https://www.trendencias.com/nueva-york/altuzarra-primavera-verano-2014"
+    },
+    {
+      "title": "Altuzarra Spring 2014",
+      "publication": "W Magazine",
+      "date": "2013-09-08",
+      "type": "review",
+      "url": "https://www.wmagazine.com/story/altuzarra-spring-2014"
+    },
+    {
+      "title": "Kering Takes Minority Stake in Altuzarra",
+      "publication": "The Business of Fashion",
+      "date": "2013",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/news-analysis/kering-takes-minority-stake-in-altuzarra"
+    },
+    {
+      "title": "Joseph Altuzarra's Post-Kering Future",
+      "publication": "The Business of Fashion",
+      "date": "2022",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/luxury/joseph-altuzarras-post-kering-future/"
+    },
+    {
+      "title": "Aesthetics of the Everyday",
+      "author": "Yuriko Saito",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2015-09-30",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/aesthetics-of-everyday/"
+    },
+    {
+      "title": "Everyday Aesthetics",
+      "author": "Tom Leddy",
+      "publication": "Notre Dame Philosophical Reviews",
+      "date": "2009-02-15",
+      "type": "review",
+      "url": "https://ndpr.nd.edu/reviews/everyday-aesthetics/"
+    }
+  ]
+}

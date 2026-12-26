@@ -1,0 +1,197 @@
+{
+  "id": "acne-aw15",
+  "checked": "2026-12-26",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection",
+    "credit": "Courtesy of Acne Studios",
+    "ids": [
+      "55c651d308298d8be228c0d1",
+      "55c651d308298d8be228c0d2",
+      "55c651d308298d8be228c0d3",
+      "55c651d308298d8be228c0d4",
+      "55c651d308298d8be228c0d5",
+      "55c651d308298d8be228c0d6",
+      "55c651d308298d8be228c0d7",
+      "55c651d308298d8be228c0d8",
+      "55c651d308298d8be228c0d9",
+      "55c651d308298d8be228c0da",
+      "55c651d308298d8be228c0db",
+      "55c651d308298d8be228c0dc",
+      "55c651d308298d8be228c0dd",
+      "55c651d308298d8be228c0de",
+      "55c651d308298d8be228c0df"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "026810ec26f2267ba0cc40cf48cf00eec8c648de4dde4c9e0c78516210b404d0"
+    },
+    {
+      "look": 2,
+      "h": "c59a8a8ca4e80ccc51cca18c470c4b3846704cf045b444684c748d341cc03230"
+    },
+    {
+      "look": 3,
+      "h": "b9d04de04cf0231a423c80bc833c8b1c491c492c442ca06c58cc88c484e700d3"
+    },
+    {
+      "look": 4,
+      "h": "14d0c9c439f8391c01cd10dc09ad912c945e80868a968c96219e222d16320934"
+    },
+    {
+      "look": 5,
+      "h": "04d009e019d026f029f449b4a47445fa499a8d9c99cc494c4d2c258c118609b6"
+    },
+    {
+      "look": 6,
+      "h": "0268004c115c03ec218c25ac25ae6186218e40ce44cc4db84b7043c04b804300"
+    },
+    {
+      "look": 7,
+      "h": "c6804ec04f0065a044c04a60673841d8305c098e849646363333183187344138"
+    },
+    {
+      "look": 8,
+      "h": "00f000340038089c108d12bd123d107c127a22da25d827b84da04b500e803d00"
+    },
+    {
+      "look": 9,
+      "h": "26e026182398259e05a6058625862586238625c6213e191808f004f000600960"
+    },
+    {
+      "look": 11,
+      "h": "e0d019c819f0193813da33d831cd31ad319c0d9c192e19668dec04ac328f53c3"
+    },
+    {
+      "look": 12,
+      "h": "43504b9046e8446441f443fa41ac00f641724bb8499a49d841dc70bc4c4d124c"
+    },
+    {
+      "look": 13,
+      "h": "84e63067cd4716d63066303610b78a8303430343435b272f26211369134609d0"
+    },
+    {
+      "look": 14,
+      "h": "9634483430f440f48af406e806e8866887689be8816860e890742cb864cc04c8"
+    },
+    {
+      "look": 15,
+      "h": "12f03a72245a415c01dc41dc49dc49d84cf849b8419a039841cc46cc026c592c"
+    }
+  ],
+  "photos_verified": "2026-12-26",
+  "claims": [
+    {
+      "claim": "Designer of this show: Jonny Johansson",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios",
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+      ]
+    },
+    {
+      "claim": "Johansson was thinking about what it means to be male",
+      "in": "summary, provenance",
+      "sources": [
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+      ]
+    },
+    {
+      "claim": "The collection used football, Harris Tweed, jogging and waxed coats with a twist",
+      "in": "provenance, critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios"
+      ]
+    },
+    {
+      "claim": "Tweed suits referred to Gilbert and George",
+      "in": "provenance",
+      "sources": [
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+      ]
+    },
+    {
+      "claim": "Scarves and patches carried slogans on gender equality and feminism",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios",
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "Team numbers were used without the names of players",
+      "in": "provenance, critique",
+      "sources": [
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/",
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios"
+      ]
+    },
+    {
+      "claim": "Leggings were worn under shorts or detachable skirts",
+      "in": "summary, provenance, critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios",
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+      ]
+    },
+    {
+      "claim": "English mill cloth was mixed with nylon and fleece",
+      "in": "provenance",
+      "sources": [
+        "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+      ]
+    },
+    {
+      "claim": "A shearling coat with leather and a green coat were part of a theme of comfort and security",
+      "in": "critique, strategy",
+      "sources": [
+        "https://hypebeast.com/2015/1/acne-studios-2015-fall-winter-lookbook"
+      ]
+    },
+    {
+      "claim": "The collection was presented in Paris with the models lined up in front of a light installation, and photographed for a lookbook",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://www.wallpaper.com/fashion/paris-fashion-week-aw-2015-menswear-collections-editors-picks",
+        "https://hypebeast.com/2015/1/acne-studios-2015-fall-winter-lookbook",
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "Revenue was 920 million Swedish crowns in 2014, 1,092 million in 2015 and 1,396 million in 2016",
+      "in": "strategy",
+      "sources": [
+        "https://fashionbi.com/brands/acne-studios/financials"
+      ]
+    },
+    {
+      "claim": "The look numbers and garments described follow the lookbook photographs",
+      "in": "provenance, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "Hegemonic masculinity is the most honoured way of being a man, lived by a minority, and others are positioned against it",
+      "in": "theory",
+      "sources": [
+        "https://www.scielo.br/j/ref/a/cPBKdXV63LVw75GrVvH39NC"
+      ]
+    },
+    {
+      "claim": "Connell and Messerschmidt answer objections, stress several masculinities and the possibility of change, and point to sport as a model",
+      "in": "theory",
+      "sources": [
+        "https://www.scielo.br/j/ref/a/cPBKdXV63LVw75GrVvH39NC"
+      ]
+    }
+  ],
+  "conflicts": [
+    "The third scarf reads Woman Power in the photograph. The reviews name only the other slogans. The text follows the photograph."
+  ],
+  "unread": [
+    "Masculinities (1995) was not read in full. The argument comes from the article by Connell and Messerschmidt in its Portuguese edition of 2013.",
+    "No source shows the share of menswear or scarves in the sales."
+  ]
+}

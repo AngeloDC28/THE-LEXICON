@@ -1,0 +1,473 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "sui-ss94",
+  "title": "Anna Sui SS 1994",
+  "subtitle": "Babydoll dresses for girls and boys",
+  "year": 1994,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Anna Sui turned punk and grunge into a sweet and noisy children's party. Men and women wore small dresses, animal hats and silver leather, and three famous models closed the show with handbags shaped like cakes.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-01.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 8,
+          "label": "Panda Head Hat",
+          "description": "A soft white hat has round ears, eyes and a smile."
+        },
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Wide Denim Coat",
+          "description": "White stitches draw the pockets on a dark blue coat."
+        },
+        {
+          "x": 37,
+          "y": 83,
+          "label": "Glittering Knee Socks",
+          "description": "Silver socks climb out of heavy laced boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-02.jpg",
+      "hotspots": [
+        {
+          "x": 74,
+          "y": 25,
+          "label": "Star on the Vest",
+          "description": "A large shining star is pinned to the denim."
+        },
+        {
+          "x": 62,
+          "y": 50,
+          "label": "Striped Shirt Dress",
+          "description": "A blue striped shirt is long enough to be a dress."
+        },
+        {
+          "x": 52,
+          "y": 96,
+          "label": "Silver Laced Boots",
+          "description": "Heavy boots are covered with a shiny silver surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 50,
+          "label": "Denim Apron Dress",
+          "description": "A sleeveless denim dress swings over the trousers."
+        },
+        {
+          "x": 55,
+          "y": 29,
+          "label": "Doll Head Print",
+          "description": "A blue portrait looks out of the round neckline."
+        },
+        {
+          "x": 56,
+          "y": 82,
+          "label": "Striped Loose Trousers",
+          "description": "Blue and white stripes recall pyjamas or a baker."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Knitted Cap With Flaps",
+          "description": "A patterned wool cap covers the ears and ends in cords."
+        },
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Striped Knit Vest",
+          "description": "Bands of small patterns run across a short knitted vest."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Silver Shorts",
+          "description": "Tiny metallic shorts shine beside the matt wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 27,
+          "label": "Tassels of Wool",
+          "description": "Black and white tassels hang from the cap onto the shoulder."
+        },
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Painted Silver Jacket",
+          "description": "A cropped biker jacket is made of bright metallic leather."
+        },
+        {
+          "x": 28,
+          "y": 61,
+          "label": "Studded Silver Skirt",
+          "description": "Rows of round studs cover the sides of a short skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-06.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 14,
+          "label": "Blue Animal Hat",
+          "description": "A plush animal face sits on top of the head."
+        },
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Flower Print Top",
+          "description": "Large soft flowers cover a tight thin top."
+        },
+        {
+          "x": 57,
+          "y": 54,
+          "label": "Short Pleated Skirt",
+          "description": "A striped little skirt recalls a school uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-07.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 51,
+          "label": "Flowered Mini Dress",
+          "description": "A tight dress is covered with roses in soft colours."
+        },
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Grey Snap Waistcoat",
+          "description": "A small waistcoat with metal snaps makes the flowers tougher."
+        },
+        {
+          "x": 48,
+          "y": 93,
+          "label": "White Laced Boots",
+          "description": "Thick white boots stop the look from being too sweet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 10,
+          "label": "Floppy Dog Hat",
+          "description": "A grey plush dog has long ears and a wide grin."
+        },
+        {
+          "x": 53,
+          "y": 47,
+          "label": "Velvet Apron Dress",
+          "description": "A dark sleeveless dress with two pockets hangs over trousers."
+        },
+        {
+          "x": 29,
+          "y": 45,
+          "label": "Flowered Tight Sleeve",
+          "description": "A printed shirt covers the arm like a tattoo."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-09.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Loose Grey Babydoll",
+          "description": "A small grey dress falls loosely over long white sleeves."
+        },
+        {
+          "x": 80,
+          "y": 30,
+          "label": "Round White Collar",
+          "description": "A flat scalloped collar recalls a doll or a school dress."
+        },
+        {
+          "x": 35,
+          "y": 76,
+          "label": "Gathered White Leggings",
+          "description": "Long leggings fold around the leg above black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-10.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 45,
+          "label": "Purple Flowered Dress",
+          "description": "A purple dress is buttoned at the front and worn open."
+        },
+        {
+          "x": 62,
+          "y": 47,
+          "label": "Pale Matching Dress",
+          "description": "The same small dress appears in a lighter print."
+        },
+        {
+          "x": 69,
+          "y": 92,
+          "label": "Heavy Black Boots",
+          "description": "Dark boots give the light dresses a hard base."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-11.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 35,
+          "label": "Loose Silver Coat",
+          "description": "A wide coat crumples like metal foil in the light."
+        },
+        {
+          "x": 43,
+          "y": 44,
+          "label": "Silver Hot Shorts",
+          "description": "Tiny shorts are worn over thick white tights."
+        },
+        {
+          "x": 42,
+          "y": 93,
+          "label": "Pink Glitter Bow",
+          "description": "A large bow sits on the toe of a silver shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Cream Babydoll",
+          "description": "A pale dress opens from a high waist like a nightgown."
+        },
+        {
+          "x": 56,
+          "y": 25,
+          "label": "Ruffled Neckline",
+          "description": "Small ruffles run around the neck and the arms."
+        },
+        {
+          "x": 44,
+          "y": 97,
+          "label": "Golden Strap Shoes",
+          "description": "Shiny shoes with ankle socks look like party shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Large White Collar",
+          "description": "A clean pointed collar brightens the black dress."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Black Cutwork Dress",
+          "description": "Tiny holes make flowers in the short black dress."
+        },
+        {
+          "x": 43,
+          "y": 93,
+          "label": "Black Strap Shoes",
+          "description": "Patent shoes with white socks belong to a school day."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Yellow Racing Dress",
+          "description": "Glossy satin turns a sports shirt into a tiny dress."
+        },
+        {
+          "x": 33,
+          "y": 26,
+          "label": "Black Sleeve Stripes",
+          "description": "Two dark bands circle the arm like a team sign."
+        },
+        {
+          "x": 47,
+          "y": 16,
+          "label": "Studded Star Collar",
+          "description": "A black collar with metal stars sits tight at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Silver Cycling Shorts",
+          "description": "Tight metallic shorts look ready for a race."
+        },
+        {
+          "x": 70,
+          "y": 38,
+          "label": "Grey Sports Jacket",
+          "description": "A loose jacket with snaps falls open over the silver."
+        },
+        {
+          "x": 54,
+          "y": 93,
+          "label": "Silver Ankle Boots",
+          "description": "Metallic boots are worn with striped sports socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sui-ss94/sui-ss94-16.jpg",
+      "hotspots": [
+        {
+          "x": 76,
+          "y": 51,
+          "label": "Handbag Like a Cake",
+          "description": "A small hard bag is decorated with sugar flowers."
+        },
+        {
+          "x": 75,
+          "y": 16,
+          "label": "Feather Tiara",
+          "description": "Pale fluffy feathers stand up like the ears of a rabbit."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "White Sequined Babydoll",
+          "description": "Thin silk with tiny sequins falls from a high waist."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Anna Sui",
+    "designer": "Anna Sui",
+    "era": "1990s",
+    "politics": "Queer & Subculture | Gender & Fluidity",
+    "theories": "Subcultural Resistance Theory",
+    "gender": "Womenswear | Menswear",
+    "materials": "Denim | Leather & Skins | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Compressed Proportions",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Anna Sui started her label in New York in 1981. Friends in the fashion world encouraged her to hold her first runway show in 1991, and a year later she opened a shop in SoHo and won an American prize for new talent. This collection was shown in New York in the autumn of 1993.\n\nShe took the signs of punk and grunge and painted them in happier colours. Denim came with white stitching and stars (looks 1 to 3). Knitted caps and tops recalled the wool of Peru (look 4). Jackets and skirts of silver cowhide were painted by hand, printed and covered with studs (look 5). T-shirts carried doll heads and a portrait of Cleopatra, drawn by the artists Michael Economy and Terror.\n\nSoft hats in the form of a panda, a dog and other animals were made with the milliner James Coviello (looks 1, 6 and 8). They were inspired by the women's rock band L7.\n\nThe most important garment was the babydoll, a short, loose dress with a high waist and small sleeves. It came from two sources. Young women in the punk movement Riot Grrrl wore old childlike dresses on stage, and Kurt Cobain of Nirvana had worn dresses too. Sui therefore gave the babydoll to women and to men, with heavy boots (looks 9 and 10).\n\nRacing drivers in shining yellow and silver followed (looks 14 and 15). For the finale Linda Evangelista, Naomi Campbell and Christy Turlington wore white babydolls in sequined silk organza, feather tiaras, ankle socks and shoes with bows. Their hard little bags were decorated like cakes by a New York bakery (look 16).",
+    "strategy": "Sui sold a feeling that was easy to join. Her prices were lower than those of the grand houses, and her customers were young. For them a T-shirt or a hat could be the beginning of a whole world.\n\nThe world was the product. The shop in SoHo had been painted by friends and filled with doll heads, and in 1993 a second shop opened in Los Angeles. The runway worked as a poster for these rooms. Famous models gave a small independent company the glamour of a large one, and the cake bags gave the newspapers a picture that needed no explanation.\n\nThere was resistance as well. One newspaper found the season's little girl look sleazy and not innocent. Another thought that it made no sense for adult women, but made an exception for designers such as Sui, whose clients really were young and paid less. This is the right point. The same dress is a costume in an expensive salon and a normal purchase in a downtown shop.\n\nMoney came slowly. Sui has said that it was not a big business at the time. The larger growth came later, above all with perfume and make-up from 1999. By 2019 her name stood over more than 50 shops in eight countries, and the company still belonged to her.\n\nOur verdict is that this show was one of the best investments of her career. It cost jokes, friends and feathers, and it gave her a signature that she can still sell. The price was a label that grown women sometimes found hard to take seriously.",
+    "critique": "This is the happiest show of the grunge years, and it is much more clever than it looks.\n\nThe proof is the pair in look 9. Two people hold hands in almost the same small dress. One wears it with long white sleeves and leggings, the other with bare legs. Neither of them seems to be dressed as somebody else. Many designers have put men in skirts in order to shock. Sui does it as if there were nothing to discuss, and this calm is the brave part.\n\nThe silver leather in look 5 is just as good. The jacket keeps the hard shape of a biker, but it shines like the paper around a chocolate. Punk becomes sweet and still has its studs on.\n\nNot everything has the same strength. The show throws many ideas on the stage, from Peru to the racing track, and some of them stay only for a moment. The knitted cap in look 4 is charming, but the culture behind it is treated like one more toy in the box.\n\nThe question of the little girl cannot be waved away. Very short dresses, white socks and dolls on adult women can feed a fantasy that has little to do with freedom. In Riot Grrrl the childlike dress was an angry joke, because the singer shouted in it. On a famous model who smiles, a part of the anger is gone. The boots help. In the finale even they disappear.\n\nStill, the best looks survive every objection. They treat dressing up as a right and not as a phase. Fashion has often borrowed from youth, and it has rarely had such a good time while doing it.",
+    "theory": "Johan Huizinga was a Dutch historian. In 1938 he published Homo Ludens, a Latin title that means the human being who plays. His claim was large. He did not say that culture sometimes includes play. He said that culture grows out of it, and that law, trade, art, poetry and science all have roots in games.\n\nBy play we usually mean something that people do freely and for its own sake, by rules that they accept for a while. Think of children who decide that the sofa is a ship. Nobody is confused, and yet nobody may walk on the carpet, because the carpet is the sea. The game is not real, but it is serious. While it lasts, it can make new roles and new customs.\n\nDressing is close to this, because a garment lets us try a role in public. In look 8 an adult wears the head of a dog as a hat. The rule of the ordinary street is suspended, and another one begins. The babydolls in looks 9 and 10 go further. In this game a small dress does not belong to girls. It belongs to anybody who joins. The cake bag in look 16 is a perfect toy, since it pretends to be food and works as a handbag. Sui said that she wanted relief from reality, and play gives relief because it is allowed to invent.\n\nOne scholar has objected that Huizinga makes play too clean. He treats it as pleasure and as a sign of civilised, European life, and he forgets that games can also exclude, hurt and mock. The warning is useful here. It matters who may laugh, who is laughed at, and whose clothes become the costume. A dress that is a game on Tuesday may still be a trap for someone who is expected to look like a child every day."
+  },
+  "vibes": [
+    "punk, grunge and club culture",
+    "statement hats and headpieces",
+    "gold and silver",
+    "youth and school days",
+    "famous finale"
+  ],
+  "photo_credit": "Courtesy of Anna Sui ; Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/anna-sui/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Anna Sui Spring 1994 Ready-to-Wear Collection",
+      "author": "Laird Borrelli-Persson",
+      "publication": "Vogue Runway",
+      "date": "2017-05-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/anna-sui"
+    },
+    {
+      "title": "Anna Sui Spring 1994 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/anna-sui/slideshow/collection"
+    },
+    {
+      "title": "The World of Anna Sui: Garment Information",
+      "publication": "Phoenix Art Museum",
+      "type": "catalogue",
+      "url": "https://phxart.org/anna-sui-garment-information/"
+    },
+    {
+      "title": "1994 Spring: New York. There's plenty of fabric covering the runways, but little on the models",
+      "publication": "Deseret News",
+      "date": "1993-11-07",
+      "type": "review",
+      "url": "https://www.deseret.com/1993/11/7/19075273/1994-spring-new-york-there-s-plenty-of-fabric-covering-the-runways-but-little-on-the-models/"
+    },
+    {
+      "title": "New York Runways Hardly Inspire Praise",
+      "publication": "The Christian Science Monitor",
+      "date": "1993-11-18",
+      "type": "review",
+      "url": "https://www.csmonitor.com/1993/1118/18141.html"
+    },
+    {
+      "title": "About Anna Sui",
+      "publication": "Anna Sui",
+      "type": "press-release",
+      "url": "https://annasui.com/pages/anna-sui-about-page"
+    },
+    {
+      "title": "The Queen of '90s Fashion",
+      "publication": "SSENSE",
+      "type": "interview",
+      "url": "https://www.ssense.com/en-ps/editorial/fashion/anna-sui-nineties-rizzoli-interview"
+    },
+    {
+      "title": "8 Moments That Shaped Anna Sui",
+      "publication": "Footwear News, via Yahoo",
+      "date": "2019-09-10",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/8-moments-shaped-anna-sui-002735018.html"
+    },
+    {
+      "title": "The Dark Side of Play",
+      "author": "Aaron Trammell",
+      "publication": "The MIT Press Reader",
+      "date": "2023-06-15",
+      "type": "article",
+      "url": "https://thereader.mitpress.mit.edu/the-dark-side-of-play/"
+    }
+  ]
+}

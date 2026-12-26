@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 140 on the site · 0 in progress · 120
-candidates · 260 in all. 72 candidates have a Vogue Runway gallery (8 of
+**Status (26 December 2026):** 148 on the site · 0 in progress · 120
+candidates · 268 in all. 72 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 10 of the 72, or swaps for any that drop out.
+150 takes 2 of the 72, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -49,13 +49,17 @@ Strategy and Critique rewrites. Every other rule on this page stands.
    show yet and have a candidate here (done: the last eight went in with
    round 22). Then the reserve ones where a properly
    credited photo source can be found: Paco Rabanne, Kenzo Takada, Donna
-   Karan, Tom Ford SS11, The Row, Noir Kei Ninomiya.
+   Karan, Tom Ford SS11, The Row, Noir Kei Ninomiya. Checked on 26 December
+   2026: no credited photo set was found for any of these six shows, so they
+   stay in the reserve. Paco Rabanne, Donna Karan and Noir Kei Ninomiya went
+   in with another strong show instead (round 23). Kenzo and Tom Ford already
+   have one. The Row is the only one of these brands still without a show.
 3. Listed brands with no candidate yet. Research each one's best show and
-   add it to the plan: Acne Studios, Alexander Wang, Altuzarra, Anna Sui,
-   Balmain, Brunello Cucinelli, Carolina Herrera, Courrèges, Ermenegildo
-   Zegna, Etro, Ganni, Khaite, Kiko Kostadinov, Loro Piana, Max Mara, Michael
-   Kors, Missoni, Oscar de la Renta, Roberto Cavalli, Salvatore Ferragamo,
-   Stella McCartney, Tod's, Trussardi.
+   add it to the plan (done in round 23: Acne Studios, Alexander Wang,
+   Altuzarra, Anna Sui, Balmain). Still to do: Brunello Cucinelli, Carolina
+   Herrera, Courrèges, Ermenegildo Zegna, Etro, Ganni, Khaite, Kiko
+   Kostadinov, Loro Piana, Max Mara, Michael Kors, Missoni, Oscar de la Renta,
+   Roberto Cavalli, Salvatore Ferragamo, Stella McCartney, Tod's, Trussardi.
 4. Remaining menswear and unisex candidates, oldest first.
 5. Everything else, oldest first.
 
@@ -63,7 +67,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (140)
+## On the site (148)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -74,6 +78,7 @@ small-photo shows.
 | 1993 | AW | Vivienne Westwood | Anglomania | westwood-aw93 |
 | 1994 | SS | Jean Paul Gaultier | Les Tatouages | gaultier-ss94 |
 | 1994 | SS | Calvin Klein | The slip dresses | klein-ss94 |
+| 1994 | SS | Anna Sui | Babydoll dresses for women and men, and the cake bags | sui-ss94 |
 | 1994 | AW | John Galliano | Shown in São Schlumberger's Paris house | galliano-aw94 |
 | 1995 | SS | Xuly Bët | At Le Palace, Paris | xuly-bet-ss95 |
 | 1995 | SS | Issey Miyake | | miyake-ss95 |
@@ -117,10 +122,13 @@ small-photo shows.
 | 2013 | AW | Proenza Schouler | | proenza-aw13 |
 | 2013 | AW | Saint Laurent | | saint-laurent-aw13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
+| 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
 | 2014 | AW | Haider Ackermann | | ackermann-aw14 |
 | 2014 | AW | Hood By Air | | hood-by-air-aw14 |
 | 2014 | AW | Moschino | | moschino-aw14 |
+| 2014 | AW | Alexander Wang | The Brooklyn Navy Yard and the leather that changed colour | wang-aw14 |
+| 2014 | AW | Donna Karan | The 30th anniversary on Wall Street | karan-aw14 |
 | 2015 | SS | Chanel | Boulevard Chanel | chanel-ss15 |
 | 2015 | SS | Craig Green | | green-ss15 |
 | 2015 | SS | Dries Van Noten | | van-noten-ss15 |
@@ -131,6 +139,7 @@ small-photo shows.
 | 2015 | AW | Junya Watanabe | | watanabe-aw15 |
 | 2015 | AW | Vetements | The Breakout Era | vetements-aw15 |
 | 2015 | AW | Yeezy | Season 1 | yeezy-aw15 |
+| 2015 | AW | Acne Studios | Menswear with feminist football scarves | acne-aw15 |
 | 2016 | SS | Lanvin | | lanvin-ss16 |
 | 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2016 | AW | Balenciaga | | balenciaga-aw16 |
@@ -145,6 +154,7 @@ small-photo shows.
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2018 | AW | Ralph Lauren | The 50th anniversary in Central Park, shown in September 2018 | ralph-lauren-aw18 |
+| 2018 | AW | Noir Kei Ninomiya | The first full runway show, with flower heads by Makoto Azuma | ninomiya-aw18 |
 | 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
@@ -159,8 +169,10 @@ small-photo shows.
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
 | 2020 | SS | Stefan Cooke | Drama Major, menswear, the first show on their own | cooke-ss20 |
 | 2020 | SS | Bode | The first runway show, menswear, after a family of circus wagon builders | bode-ss20 |
+| 2020 | SS | Paco Rabanne | Hearts, suns and the first menswear on the runway, by Julien Dossena | rabanne-ss20 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
+| 2022 | SS | Balmain | Ten years of Olivier Rousteing, a festival and an archive show | balmain-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
@@ -364,6 +376,11 @@ Round 22 (26 December 2026), the first round of eight, moved Bode SS20,
 Kenzo AW22, Diesel AW23, Wales Bonner AW23, Fear of God AW23, Chloé AW24,
 Tom Ford AW25 and Ralph Lauren AW18 to the site. The owner asked for rounds
 of eight from here on.
+
+Round 23 (26 December 2026) added Noir Kei Ninomiya AW18, Paco Rabanne SS20,
+Donna Karan AW14, Acne Studios AW15, Alexander Wang AW14, Altuzarra SS14,
+Anna Sui SS94 and Balmain SS22. None of them was a row in the tables below:
+they were chosen for brands on the site's list that had no show yet.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

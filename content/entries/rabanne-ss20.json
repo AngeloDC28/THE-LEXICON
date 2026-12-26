@@ -1,0 +1,441 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rabanne-ss20",
+  "title": "Paco Rabanne SS 2020",
+  "subtitle": "Chain mail hearts and a kinder future",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Julien Dossena filled the runway with hearts, sunsets, daisies and rainbow stripes, and sent out men's clothes for the first time. The metal dresses that made Paco Rabanne famous came back soft, bright and full of hope.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Large Red Heart",
+          "description": "A flat red heart fills the front of the first dress."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Blurred Coloured Dots",
+          "description": "Soft dots in yellow, red and white glow on the black cloth."
+        },
+        {
+          "x": 33,
+          "y": 72,
+          "label": "Silver Fringe Bag",
+          "description": "A small metal bag drags a long tail of thin chains."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Setting Red Sun",
+          "description": "A red circle sinks into purple stripes on a white sweater."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Hearts on Denim",
+          "description": "Small hearts and stars are stitched below the belt of the jeans."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Long Leather Fringe",
+          "description": "Black strips swing from the bag almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 33,
+          "label": "Sharp White Jacket",
+          "description": "A tailored jacket has wide shoulders and a clean front."
+        },
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Giant Black Collar",
+          "description": "Long pointed collar tips lie over the white lapels."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Poppy Print Trousers",
+          "description": "Red and blue flowers sit on a black and white grid."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Net of Silver Lozenges",
+          "description": "Metal diamonds are linked into an open tunic."
+        },
+        {
+          "x": 41,
+          "y": 26,
+          "label": "Red Polo Shirt",
+          "description": "A simple knitted polo makes the metal look relaxed."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Moving Metal Hem",
+          "description": "Loose plates catch the light and swing at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Orange Striped Sweater",
+          "description": "Thin orange lines run around a tight black knit."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Checked Slim Trousers",
+          "description": "A fine check covers high trousers with a short leg."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Scarf in the Collar",
+          "description": "A patterned scarf fills the neck above the stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Rainbow Sweater",
+          "description": "Bands of red, yellow, green and blue circle the body."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Cream Pleated Trousers",
+          "description": "Calm wide trousers in one pale colour balance the loud stripes."
+        },
+        {
+          "x": 38,
+          "y": 55,
+          "label": "Brown Leather Fringe",
+          "description": "A long fringe hangs from the shoulder bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Red Leather Landscape",
+          "description": "Pieces of coloured leather form clouds and hills across the jacket."
+        },
+        {
+          "x": 61,
+          "y": 24,
+          "label": "Blue Planet",
+          "description": "A small ringed planet floats on the black leather chest."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Pink Dotted Skirt",
+          "description": "Pink roses and white dots cover a loose black skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Big Orange Flowers",
+          "description": "Yellow and orange flowers fill a curved dark panel."
+        },
+        {
+          "x": 61,
+          "y": 55,
+          "label": "Red Outer Edge",
+          "description": "Plain red cloth frames the print like a border."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Bright Blue Socks",
+          "description": "High blue socks add one more pure colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 35,
+          "label": "Silver Evening Suit",
+          "description": "The jacket has the cut of a classic suit in shining cloth."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Sunset Under Silver",
+          "description": "The red and purple sun appears again on the shirt."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Straight Silver Trousers",
+          "description": "Metallic cloth falls in a clean line to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Striped Metallic Biker",
+          "description": "Silver and black stripes cover a short leather jacket."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Red Studded Belt",
+          "description": "A thin belt holds the jacket at the waist."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Glowing Dotted Skirt",
+          "description": "Coloured dots shine through a dark, slightly transparent skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Leather Sun Rays",
+          "description": "Yellow and silver strips spread like light from the waist."
+        },
+        {
+          "x": 41,
+          "y": 44,
+          "label": "Orange Leather Clouds",
+          "description": "Rounded clouds are cut from coloured leather and joined by hand or machine."
+        },
+        {
+          "x": 47,
+          "y": 76,
+          "label": "Tall Blue Socks",
+          "description": "Blue socks rise to the knee above strapped sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Black Evening Jacket",
+          "description": "A satin lapel keeps the top half formal."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Grey Checked Shirt",
+          "description": "A casual check replaces the white dress shirt."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "The Same Poppies",
+          "description": "The flowered trousers of look 3 return under a dinner jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Round Cut Neckline",
+          "description": "A red ring frames an opening at the top of the sweater."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Linked Metal Flowers",
+          "description": "Round metal flowers are joined by chains into a skirt."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Red Knee Socks",
+          "description": "Bright socks bring warmth under the grey metal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 33,
+          "label": "Pale Checked Blazer",
+          "description": "A light check sharpens a slim tailored jacket."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Swirling Print Shirt",
+          "description": "A painted pattern in pink and blue fills the open jacket."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Silver Flower Trousers",
+          "description": "Embroidered flowers climb the leg of shining trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rabanne-ss20/rabanne-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Hearts in Metal",
+          "description": "Red plates form hearts inside the silver chain mail."
+        },
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Body of Small Plates",
+          "description": "Hundreds of tiny pieces follow the body like fish scales."
+        },
+        {
+          "x": 62,
+          "y": 72,
+          "label": "Uneven Metal Ruffle",
+          "description": "The chain mail ends in a loose wave on one side."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Paco Rabanne",
+    "designer": "Julien Dossena",
+    "era": "2020s",
+    "politics": "Gender & Fluidity",
+    "theories": "Postmodern Pastiche",
+    "gender": "Womenswear | Menswear",
+    "materials": "Metal & Hardware | Prints, Checks & Patchwork | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Modular Componentry | Historical Pastiche",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Paco Rabanne became famous in the 1960s for dresses made of metal and plastic pieces. Julien Dossena, the designer of the house at the time of this show, did not see that work as cold science fiction. He saw a founder who believed in a better world, and he built the collection on that belief.\n\nThe show took place in September 2019 at the Palais de Tokyo in Paris, after a change from the Grand Palais. Coloured lights moved over the room like a kaleidoscope, and the music included For You by Prince.\n\nIt opened with a dress covered in coloured dots and a large red heart (look 1). The heart returned at the end, this time built into chain mail (look 15). Between the two came the pop culture of the early 1970s. A red sun sank into purple water on a white sweater (look 2), and on leather coats the sky and the planets were cut and joined piece by piece (looks 7 and 11). There were poppies, daisies and a striped rainbow sweater (look 6).\n\nMetal was treated as ordinary clothing. A net of silver lozenges was worn over a red polo shirt (look 4), and round metal flowers were linked into a skirt (look 13).\n\nMen's clothes were part of a Paco Rabanne runway for the first time. They used the same fabrics as the women's. The poppy trousers appear under a white jacket in look 3 and under a black evening jacket in look 12.\n\nTwo other projects were shown with the clothes. The graphic designer Peter Saville had drawn T-shirts, and a chain mail bag from 1969 was made again.",
+    "strategy": "Paco Rabanne is a perfume giant with a small fashion house attached. The Spanish group Puig bought the label in 1987, long after its first scent, and for years the bottles did not need the dresses. This show belongs to a plan to join the two halves again.\n\nThe plan had two sides. The house wanted one image, because the loud gold bar of its scent 1 Million had little in common with Dossena's clothes. It also wanted fashion to become a real business. Sales of ready-to-wear had doubled in 2018 and were set to triple in 2019, and about half of them came from online shops.\n\nThe collection serves both aims. The hearts, suns and rainbows can be understood in one second on a screen. The 1969 bag gives new customers an easy way into the archive. Menswear opens a second wardrobe with fabrics that already exist, so the cost of the new line stays low. A pair of poppy trousers can be sold twice.\n\nThe scale should be kept in mind. Puig earned 1.9 billion euros in 2018, and all its fashion labels together were estimated at only a tenth of that. The dresses are there to give the perfume a soul.\n\nOur verdict is that the show did this job very well. It took a house known for one technique and gave it a mood. The price is a certain softness. When the future is this friendly, the danger that made the first metal dresses famous is gone.",
+    "critique": "This is the show in which Dossena stopped being a careful heir and became generous.\n\nThe usual way to honour this founder is to repeat the metal dress and add shine. Dossena asks what the metal was for. In look 4 the silver net hangs over a red polo shirt with a small collar, and suddenly it is a thing to wear to lunch. Look 13 goes further. The metal flowers swing around a plain black sweater, and the skirt seems to be made of both armour and lace.\n\nThe colours could easily have become a costume party. They hold together because each look has one strict element. The striped sweater in look 6 stands on perfectly cut cream trousers. The silver suit in look 9 has the clean line of a real tailor. The eye gets a rest before the next print begins.\n\nWe are less convinced by the message. Hearts and rainbows are the easiest signs of kindness that exist, and a heart on a dress costs its maker nothing. Look 1 is charming, but it says love in the way a greeting card does. The finale in look 15 is better, because there the heart has to be built from hundreds of small metal plates and becomes work as well as sign.\n\nThe arrival of menswear deserves more praise than it got. Nobody made it a separate, darker section. The clothes simply shared the prints, and that equality feels natural. Since then many houses have made cheerful collections about the 1970s. Few have shown so clearly that joy can also be well constructed.",
+    "theory": "Ernst Bloch was a German philosopher who lived from 1885 to 1977. His great work, The Principle of Hope (1954 to 1959), was written against a common habit. We tend to explain people by their past. Bloch wanted to explain them by what they are still waiting for.\n\nHis key term is the \"not yet\". He means that the world is unfinished, and that people feel this in daydreams, songs, fairs and stories long before they can put it into a plan. He took popular culture seriously for this reason. Think of a child who draws a house with a huge sun above it. The drawing is not a record of any real house. It is a wish with a roof. Bloch also made a distinction. An abstract utopia is only an escape, while a concrete one has some grip on real possibilities.\n\nFashion is full of such wishes, because buying a dress for the summer means imagining a summer. This show uses the signs of an older hope. The suns in looks 2 and 11 and the planet in look 7 come from years when many people expected the future to be open and shared. Bloch would not call this simple nostalgia, because an old dream that never came true still has something to ask of us. Look 12 is the most concrete example. The same poppy trousers serve different bodies here, so a small piece of the promised freedom is already real and has a waistband.\n\nThe limit is easy to see. Bloch was a Marxist, and he hoped for a changed society and not for a better season. A dress of silver plates offers its hope to very few people. Beautiful wishes can also keep us quiet. The show pictures a kinder world without saying who would have to give something up for it."
+  },
+  "vibes": [
+    "decade revival",
+    "bold colour",
+    "jewellery and metal details",
+    "clashing mixes",
+    "flowers"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/paco-rabanne/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Paco Rabanne Spring 2020 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2019-09-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/paco-rabanne"
+    },
+    {
+      "title": "Paco Rabanne Spring 2020 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2019-09-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/paco-rabanne/slideshow/collection"
+    },
+    {
+      "title": "Paco Rabanne Introduced Menswear in Paris",
+      "author": "Mario Abad",
+      "publication": "Paper",
+      "date": "2019-09-26",
+      "type": "review",
+      "url": "https://www.papermag.com/paco-rabanne-spring-2020"
+    },
+    {
+      "title": "Paco Rabanne S/S 2020 Paris Fashion Week Women's",
+      "publication": "Wallpaper*",
+      "date": "2019-09-27",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/womenswear-ss-2020/paris/paco-rabanne-ss-2020-paris-fashion-week-womens"
+    },
+    {
+      "title": "Puig Is Getting Serious About Fashion… to Sell More Fragrance",
+      "publication": "The Business of Fashion",
+      "date": "2019-09-27",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/luxury/puig-is-getting-serious-about-fashion-to-sell-more-fragrance"
+    },
+    {
+      "title": "Paco Rabanne unveils its debut men's collection",
+      "publication": "Esquire Middle East",
+      "date": "2020-02-06",
+      "type": "article",
+      "url": "https://www.esquireme.com/news/43342-paco-rabanne-unveils-its-debut-mens-collection"
+    },
+    {
+      "title": "Ernst Bloch",
+      "author": "Ivan Boldyrev",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2023-01-25",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/bloch/"
+    }
+  ]
+}

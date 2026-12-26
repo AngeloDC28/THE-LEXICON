@@ -1,0 +1,470 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balmain-ss22",
+  "title": "Balmain SS 2022",
+  "subtitle": "A birthday show for six thousand people",
+  "year": 2022,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "Olivier Rousteing celebrated ten years at Balmain with a music festival and a show for thousands of people. Bandage dresses, straps and gold chains spoke about wounds and healing, and famous models returned in his early designs.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Red Chain Collar",
+          "description": "Large links in red and gold hold the top at the neck."
+        },
+        {
+          "x": 34,
+          "y": 47,
+          "label": "Separate Long Sleeve",
+          "description": "The sleeve begins below a bare shoulder and hides the hand."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Ribbed Red Trousers",
+          "description": "Tight knitted trousers run into boots of the same colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Straight Open Neckline",
+          "description": "Black knit crosses the body below the shoulders."
+        },
+        {
+          "x": 27,
+          "y": 45,
+          "label": "Square Gold Cuffs",
+          "description": "Heavy gold links circle both wrists like small armour."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Ribbed Tight Skirt",
+          "description": "Fine open lines follow the curves of the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Wide Red Neckline",
+          "description": "A clear horizontal edge leaves the shoulders free."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Long Knitted Column",
+          "description": "Fine ribs change direction along a very long red dress."
+        },
+        {
+          "x": 46,
+          "y": 92,
+          "label": "Glossy Red Boots",
+          "description": "Shining boots extend the colour down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Frayed White Jacket",
+          "description": "Rough woven cloth hangs large with loose threads at the edges."
+        },
+        {
+          "x": 65,
+          "y": 26,
+          "label": "Torn Chest Pocket",
+          "description": "A hole with hanging threads looks like damage left on purpose."
+        },
+        {
+          "x": 52,
+          "y": 80,
+          "label": "Tall Laced Boots",
+          "description": "Black boots with many eyelets rise to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-05.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 28,
+          "label": "Turning Stripes",
+          "description": "Black and white stripes change direction across the body."
+        },
+        {
+          "x": 58,
+          "y": 45,
+          "label": "Knot at the Waist",
+          "description": "The cloth is twisted and tied at the hip."
+        },
+        {
+          "x": 49,
+          "y": 93,
+          "label": "Knotted Padded Slides",
+          "description": "Thick white straps cross the foot like a soft knot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Shaggy Striped Knit",
+          "description": "Long white and black threads make the stripes blurry."
+        },
+        {
+          "x": 66,
+          "y": 42,
+          "label": "Soft Black Bag",
+          "description": "A large bag with hanging straps is carried on the shoulder."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "High Laced Boots",
+          "description": "Heavy boots balance the short and fluffy dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Draped Hooded Top",
+          "description": "Soft jersey forms a hood and falls in deep folds."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Trousers With Zip Pockets",
+          "description": "Large pockets and zips recall the clothing of a pilot."
+        },
+        {
+          "x": 33,
+          "y": 82,
+          "label": "Long Loose Straps",
+          "description": "Flat ribbons trail behind the legs like opened bandages."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-08.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 42,
+          "label": "Quilted Camel Coat",
+          "description": "A huge padded coat wraps the body like a blanket."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "White Braided Skirt",
+          "description": "Thick white cords make a short and firm skirt."
+        },
+        {
+          "x": 49,
+          "y": 93,
+          "label": "White Padded Slides",
+          "description": "Large knotted slides repeat the softness of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-09.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Black Padded Jacket",
+          "description": "Shiny quilted leather becomes a wide round shell."
+        },
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Border of Gold Chain",
+          "description": "Chain is woven through leather along every edge."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Black Leather Trousers",
+          "description": "Narrow trousers make the jacket look even larger."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-10.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 24,
+          "label": "Wide Shawl Collar",
+          "description": "Shining ivory cloth folds around the neck like a robe."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Thin Gold Belt",
+          "description": "A metal coloured belt gathers the wide coat at the waist."
+        },
+        {
+          "x": 56,
+          "y": 57,
+          "label": "Crossed Front Skirt",
+          "description": "The coat closes in a curve and opens at the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "White and Gold Chain",
+          "description": "Heavy links close the simple top at the neck."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Gathered Gold Skirt",
+          "description": "Golden cloth is laced and pulled into many small folds."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Loose White Sleeve",
+          "description": "A soft wide sleeve hangs below the open shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Woven Bandage Dress",
+          "description": "Pale strips cross each other and leave small openings."
+        },
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Strips Over the Shoulders",
+          "description": "Flat bands wrap the upper arms like a dressing."
+        },
+        {
+          "x": 36,
+          "y": 70,
+          "label": "Hanging Loose Ends",
+          "description": "Long strips fly behind the body at each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Liquid Metal Drape",
+          "description": "Shining cloth crosses the front and falls in folds."
+        },
+        {
+          "x": 31,
+          "y": 36,
+          "label": "Bronze Stripes",
+          "description": "Dark and bright bands follow the wide sleeve."
+        },
+        {
+          "x": 24,
+          "y": 67,
+          "label": "Pointed Uneven Hem",
+          "description": "One corner of the dress flies far behind the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Braided Knit Bodice",
+          "description": "Raised cables run down the front like cords."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Stiff Pleated Skirt",
+          "description": "Deep folds swing out from a narrow waist."
+        },
+        {
+          "x": 49,
+          "y": 90,
+          "label": "Pale Laced Boots",
+          "description": "Short boots in the same colour finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balmain-ss22/balmain-ss22-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Embroidered Flower",
+          "description": "A dark flower sits in the centre of the pale dress."
+        },
+        {
+          "x": 66,
+          "y": 24,
+          "label": "Strong Beaded Shoulder",
+          "description": "Pearls and stones build a high firm shoulder."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Lines of Pearls",
+          "description": "Rows of beads divide the dress like the parts of a suit."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balmain",
+    "designer": "Olivier Rousteing",
+    "era": "2020s",
+    "politics": "The Body | Race & Representation",
+    "theories": "Consumer Culture & Capitalism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Knit & Jersey | Leather & Skins | Metal & Hardware",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Architectural Shielding and Armour",
+    "format": "Live Performance",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Olivier Rousteing became creative director of Balmain in 2011, when he was still very young. He was the first Black person to lead a historic French fashion house. In late September 2021 the house celebrated his tenth anniversary with a festival of two days at La Seine Musicale, a concert hall on an island in the river just outside Paris.\n\nThe show belonged to the second evening. About 6,000 people were present, and many of them were not professionals. Members of the public stood beside the runway. Tickets for the second day had been given to people who donated at least 15 euros to a fund against AIDS. Doja Cat and the band Franz Ferdinand played, and a recorded message from Beyoncé was heard.\n\nThe new collection was for women and men. Its notes spoke of burns, bandages, straps and freedom. Strips of pale cloth were wrapped around the body (look 12), and long straps hung from trousers (look 7). Tight knitted dresses had fine ribs and open lines (looks 2 and 3). Square chain links became borders, necklaces and buckles (looks 9 and 11). Tailored jackets for men were open at the back. The models had different ages and body sizes.\n\nThe second part looked back. Fifteen designs from the past ten years were shown again under coloured light (looks 13 to 15). Naomi Campbell opened this group and Carla Bruni closed it, and Milla Jovovich, Karen Elson, Lara Stone and Natalia Vodianova also took part.\n\nIn October 2021 the public learned the background of the bandages. A year earlier a fireplace had exploded in Rousteing's home in Paris. He had been badly burned, and he had hidden it.",
+    "strategy": "This event treated a fashion house like a pop star, and that was exactly the plan.\n\nMost luxury shows create desire by closing the door. Balmain opened it. People who could not buy a jacket could stand next to one and sing. For a small donation they received an evening, and the house received thousands of cameras, a good cause and a crowd that no advertisement can buy. The musicians brought their own followers, and the older supermodels brought the newspapers.\n\nThe anniversary also tied the name of the house to the name of its designer. Rousteing had been met with hostility at first, and a decade later he was its best known product. The products for sale were easy to see between the songs. There were padded bags with chains, tall laced boots and large knotted slides.\n\nThe later numbers are sober. According to a trade report, sales fell from 266 million euros to 200 million in 2024, and the company lost between about two and three million euros in each year from 2022 to 2024. The owner, Mayhoola, had to put in fresh money twice. The whole luxury market was weak in that period, so the festival cannot be blamed for it. But fame did not protect the house. In November 2025 Rousteing left after fourteen years.\n\nOur verdict is that the evening was a triumph of attention. It made Balmain feel larger and friendlier than its rivals. It did not solve the old problem of the house, which is that far more people love it than shop there.",
+    "critique": "The best part of this show is the wound, and the weakest part is the noise around it.\n\nThe bandage dress in look 12 is a strong and strange garment. It wraps the body as a nurse would, and it also shows it like a dancer. The strips cross without hiding that they are strips, and the loose ends follow the steps. When we know about the burns, the dress becomes almost a diary. Even without that knowledge it feels personal.\n\nLook 7 is nearly as good. A soft hood, a draped top and wide trousers with straps in one sandy colour suggest care and movement at once. Rousteing is often called a designer of armour. Here he admits that there is skin below the armour.\n\nLook 9 returns to the familiar language, with a huge padded jacket framed by gold chains. It is expertly made and very loud. Next to the bandages it seems to be a costume for a victory that has not been won yet. The show moves between these two moods and does not always connect them.\n\nThe archive group is generous to the models and less generous to the clothes. The embroidered dress in look 15 is still impressive. But fifteen greatest hits after a long new collection make the evening feel like a concert in which nobody wants to leave the stage.\n\nThe casting deserves real praise, because different bodies wore the central looks and not only the polite ones at the edge. Look 2 proves it. The tight black knit is as commanding as anything in the show. This confidence, more than the gold, is what Rousteing gave to the house.",
+    "theory": "Émile Durkheim was one of the founders of sociology in France. In The Elementary Forms of Religious Life (1912) he asked why people feel something holy when they come together, and he looked for the answer in the group and not in heaven.\n\nWhen many people meet and do the same thing at the same time, their feeling grows. Each person is carried by the others and seems to become stronger. Durkheim calls this collective effervescence, a sort of boiling over of shared emotion. You may know it from a stadium, when a song passes through thousands of voices. The feeling needs an object to hold on to, such as a flag. Afterwards the object seems to contain the power that really came from the crowd. And because the feeling fades, the meeting has to be repeated.\n\nFashion is full of such objects, because a badge or a jacket can keep a night alive. This show builds the whole process in front of us. First there is music and a crowd that stands close to the runway. Then the clothes pass, and the feeling settles on them. The gold chain in look 9 becomes a sign that even people in the back row can recognise. The archive looks 13 to 15 work like relics, because the audience greets them as old friends. An anniversary is a ritual in the strict sense. It repeats a beginning so that the group can believe in it again.\n\nThere is an important difference. Durkheim describes groups that worship, in the end, themselves. This group was invited by a company, and the sacred object has a price. The guests at a festival share one evening and then go home, and most of them will never own the jacket. We can also ask whether the emotion belongs to Balmain or to the songs. The theory explains the warmth of the night very well. It does not turn customers into a community."
+  },
+  "vibes": [
+    "live music and sound",
+    "gold and silver",
+    "jewellery and metal details",
+    "fashion about fashion",
+    "short and tight"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balmain/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Balmain Spring 2022 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2021-09-29",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balmain"
+    },
+    {
+      "title": "Balmain Spring 2022 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2021-09-29",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balmain/slideshow/collection"
+    },
+    {
+      "title": "Olivier Rousteing Celebrates 10 Years at Balmain",
+      "publication": "Hypebeast",
+      "date": "2021-09-30",
+      "type": "article",
+      "url": "https://hypebeast.com/2021/9/balmain-spring-2022-olivier-rousteing-ten-year-decade-anniversary-show-runway-collection-beyonce-doja-cat-naomi-campbell"
+    },
+    {
+      "title": "Balmain To Host Music Festival During Paris Fashion Week",
+      "publication": "Hypebeast",
+      "date": "2021-06-21",
+      "type": "article",
+      "url": "https://hypebeast.com/2021/6/balmain-music-festival-paris-fashion-week-olivier-rousteing"
+    },
+    {
+      "title": "A Most Glamorous 10th Anniversary Celebration at Balmain SS22",
+      "author": "Aleeza Zinn",
+      "publication": "V Magazine",
+      "date": "2021-09-29",
+      "type": "review",
+      "url": "https://vmagazine.com/article/a-most-glamorous-10th-anniversary-celebration-at-balmain-ss22/"
+    },
+    {
+      "title": "5 Big Takeaways From Olivier Rousteing's 10th Anniversary Show at Balmain",
+      "publication": "Footwear News, via Yahoo",
+      "date": "2021-09-30",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/5-big-takeaways-olivier-rousteing-092259558.html"
+    },
+    {
+      "title": "Olivier Rousteing recounts his frightening hospitalisation last year",
+      "author": "Daniel Rodgers",
+      "publication": "Dazed",
+      "date": "2021-10-11",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/54455/1/olivier-rousteing-hospitalised-fireplace-explosion-burns-bandages-balmain-runway"
+    },
+    {
+      "title": "Balmain Brings Together Iconic '90s Supermodels For Olivier Rousteing's 10th Anniversary Show",
+      "publication": "Grazia",
+      "date": "2021-10-01",
+      "type": "article",
+      "url": "https://graziamagazine.com/us/articles/balmain-olivier-rousteing-10th-anniversary-show/"
+    },
+    {
+      "title": "Mayhoola's onerous effort to keep Balmain on track",
+      "publication": "La Conceria",
+      "date": "2025-09-08",
+      "type": "article",
+      "url": "https://www.laconceria.it/en/finance/mayhoolas-onerous-effort-to-keep-balmain-on-track"
+    },
+    {
+      "title": "Olivier Rousteing Steps Down From Balmain",
+      "publication": "Hypebeast",
+      "date": "2025-11-05",
+      "type": "article",
+      "url": "https://hypebeast.com/2025/11/olivier-rousteing-steps-down-from-balmain"
+    },
+    {
+      "title": "Durkheim, Emile",
+      "author": "Paul Carls",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/durkheim/"
+    }
+  ]
+}

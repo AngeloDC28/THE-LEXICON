@@ -1,0 +1,415 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "acne-aw15",
+  "title": "Acne Studios AW 2015",
+  "subtitle": "Feminist slogans on football scarves",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Acne Studios asked what it means to be a man and answered with football scarves that say Gender Equality and Radical Feminist. Tweed jackets, shearling coats and patchwork team numbers met leggings and small skirts.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Gender Equality Scarf",
+          "description": "Yellow letters run down both ends of a green football scarf."
+        },
+        {
+          "x": 63,
+          "y": 42,
+          "label": "Checked Wool Jacket",
+          "description": "A soft double-breasted jacket keeps the outline of an office."
+        },
+        {
+          "x": 74,
+          "y": 62,
+          "label": "Mustard Skirt Panel",
+          "description": "A bright panel hangs below the jacket over dark leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Orange Wool Coat",
+          "description": "A straight coat glows in strong mustard orange."
+        },
+        {
+          "x": 74,
+          "y": 27,
+          "label": "Dark Leather Shoulder",
+          "description": "Smooth green leather covers the shoulders like a work jacket."
+        },
+        {
+          "x": 35,
+          "y": 67,
+          "label": "Numbered Leggings",
+          "description": "Team numbers are printed large on tight leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 40,
+          "label": "Patchwork of Numbers",
+          "description": "Numbers from different teams are knitted into one huge sweater."
+        },
+        {
+          "x": 58,
+          "y": 70,
+          "label": "Soft Grey Shorts",
+          "description": "Wide shorts end in a brown band above the knee."
+        },
+        {
+          "x": 54,
+          "y": 82,
+          "label": "Leggings Under Shorts",
+          "description": "Dark tight leggings cover the legs like sports kit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 60,
+          "label": "Plum Waxed Coat",
+          "description": "A very long coat in shiny dark cloth protects like a raincoat."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "White Glove",
+          "description": "A pale glove shines against the dark coat."
+        },
+        {
+          "x": 49,
+          "y": 22,
+          "label": "Striped Shirt Collar",
+          "description": "A striped collar and tie peep out at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 25,
+          "label": "Cream Fleece Jacket",
+          "description": "A short zipped jacket has the shape of a tracksuit top."
+        },
+        {
+          "x": 55,
+          "y": 41,
+          "label": "Brown Checked Edge",
+          "description": "A band of large checks appears under the jacket."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Creased Wool Trousers",
+          "description": "Tailored trousers take the place of the expected jogging trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 17,
+          "label": "Shearling Lined Hood",
+          "description": "A cream furry hood falls back over the shoulder."
+        },
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Navy Pullover Jacket",
+          "description": "A simple dark top looks like clothing for a boat."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Wide Olive Shorts",
+          "description": "Large shorts swing around legs in dark leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Navy Tailored Coat",
+          "description": "A formal dark coat leans with the body."
+        },
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Round Silver Brooch",
+          "description": "A flat metal disc sits on the lapel like a medal."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Grey Knitted Cuff",
+          "description": "A thick knitted cuff shows below the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Tweed Jacket With Patches",
+          "description": "Dark red panels strengthen the shoulders and elbows."
+        },
+        {
+          "x": 42,
+          "y": 59,
+          "label": "Small Dark Skirt",
+          "description": "A short skirt hangs under the jacket over leggings."
+        },
+        {
+          "x": 23,
+          "y": 93,
+          "label": "Heavy Brown Boot",
+          "description": "A thick sole and pale laces make the foot large."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Radical Feminist Scarf",
+          "description": "Blue letters cover a red and grey scarf made for a stadium."
+        },
+        {
+          "x": 29,
+          "y": 25,
+          "label": "Pink Knitted Vest",
+          "description": "A soft pink vest is worn over a checked shirt."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Plain Dark Trousers",
+          "description": "Simple trousers leave the message to the scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Grey Jacket on Top",
+          "description": "A buttoned grey jacket ends at the hip."
+        },
+        {
+          "x": 68,
+          "y": 64,
+          "label": "Black Coat Below",
+          "description": "The jacket continues as a longer black coat, as if two were joined."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Long Blue Shirt",
+          "description": "A blue panel falls between the coat and the leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Woman Power Scarf",
+          "description": "Dark letters read down a brown and green scarf."
+        },
+        {
+          "x": 67,
+          "y": 32,
+          "label": "Grey Tweed Suit",
+          "description": "A loose suit in rough wool follows the bent pose."
+        },
+        {
+          "x": 75,
+          "y": 92,
+          "label": "Laced Heavy Shoe",
+          "description": "White laces stand out on a dark thick shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 37,
+          "label": "Pale Shearling Jacket",
+          "description": "Curly cream wool makes a wide and warm jacket."
+        },
+        {
+          "x": 28,
+          "y": 22,
+          "label": "Navy Leather Shoulder",
+          "description": "Smooth leather crosses the shoulders above the rough wool."
+        },
+        {
+          "x": 41,
+          "y": 64,
+          "label": "Bleached Dark Skirt",
+          "description": "A short skirt with orange stains hangs under the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Olive Field Coat",
+          "description": "A practical green coat has deep pockets and metal snaps."
+        },
+        {
+          "x": 46,
+          "y": 20,
+          "label": "Dark Soft Collar",
+          "description": "A soft collar in a darker colour warms the neck."
+        },
+        {
+          "x": 55,
+          "y": 77,
+          "label": "Shining Leggings",
+          "description": "Dark leggings take the place of trousers under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/acne-aw15/acne-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Dusty Red Tweed Suit",
+          "description": "A neat two button jacket is made in rose red wool."
+        },
+        {
+          "x": 61,
+          "y": 18,
+          "label": "Hammered Round Brooch",
+          "description": "A beaten silver disc shines on the lapel like a medal."
+        },
+        {
+          "x": 53,
+          "y": 53,
+          "label": "Striped Hanging Panel",
+          "description": "Brown and black stripes appear between jacket and trousers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Acne Studios",
+    "designer": "Jonny Johansson",
+    "era": "2010s",
+    "politics": "Gender & Fluidity | Feminism & The Gaze",
+    "theories": "Gender Deconstruction",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Knit & Jersey | Fur & Shearling",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Modular Componentry",
+    "format": "Salon Presentation"
+  },
+  "notes": {
+    "provenance": "Jonny Johansson designed this collection for Acne Studios, the Swedish label of which he is creative director. It was presented during the Paris menswear week in January 2015. The models stood in a row in front of a large light installation instead of walking down a runway. The photographs on this page come from the lookbook. In them the models lean, bend and twist before a white wall, and hard light throws their shadows behind them.\n\nJohansson said that he had been thinking about what being male means. He collected the plainest signs of it. There was football, jogging, waxed country coats and Harris Tweed from Scotland. The boxy tweed suits also referred to the artists Gilbert and George, who have worn such suits together for decades.\n\nThen each sign was disturbed. Football scarves carried the words Gender Equality (look 1), Radical Feminist (look 9) and Woman Power (look 11). A sweater was built from patches with team numbers, but no name of a player or club (look 3). The numbers appeared again on leggings (look 2). Leggings were worn under shorts, and some looks added a small skirt that could be taken off.\n\nThe cloth was mixed in the same spirit. Wool from an English mill met nylon and fleece. Coats seemed to be cut and joined again, so that a grey jacket continued as a longer black coat (look 10). An orange coat and a pale shearling jacket had shoulders in smooth leather (looks 2 and 12). Large glasses, a single round brooch, long earrings and a little make-up completed the figures. On the feet were heavy shoes with thick soles and loud laces.",
+    "strategy": "Acne Studios grew out of denim and knows how to sell simple things with a strange detail. This collection is a clear example of the method.\n\nAt the centre are products that any man could buy without courage. There is a green field coat, a shearling jacket, a tweed suit, a knitted sweater and a scarf. Around them stands a story that makes them impossible to confuse with the same products from another shop. The slogans, the skirts and the make-up do the talking. The coat pays the bill.\n\nThe scarves are the cleverest piece of public relations. A scarf is easy to wear and easy to give as a present. It fits everybody and it can be read in a photograph. For the price of an accessory the customer buys an opinion as well.\n\nA still presentation and a strong lookbook asked for less than a full runway show, and they gave the house more control over the image. They also meant less noise in a crowded week.\n\nThe company was growing quickly at the time. Its sales rose from 920 million Swedish crowns in the financial year 2014 to 1,092 million in 2015 and 1,396 million in 2016. No source tells us how much of this came from menswear or from these scarves, so the link remains a guess.\n\nOur verdict is that the collection was commercially smart and modest in its staging. The cost is moral and not financial. When a political sentence becomes a souvenir, it has to be judged on whether anything follows it.",
+    "critique": "This is one of the wittiest menswear collections of its year, and its jokes have aged better than its slogans.\n\nThe scarves received most of the attention. Look 9 is funny because it uses the loudest language of male loyalty, the football scarf, for a cause that the stadium rarely sings about. But a slogan needs only one reading. After the smile, it has little more to say.\n\nThe clothes themselves are smarter. In look 3 the numbers from football shirts become a patchwork blanket. Numbers usually rank and separate players. Here they are sewn together until nobody can tell which team is winning. In look 10 a strict grey jacket suddenly turns into a black coat, as if the person had not decided between the office and the street. These pieces make the argument without words.\n\nThe leggings and skirts are less certain. They look fresh in look 8, where a dark skirt hangs quietly below a tweed jacket. In other pictures the styling pushes so hard that the figure seems to be in disguise. One could object that these are ordinary clothes for slim young models, and that the idea of masculinity stays rather narrow in body even when it is wide in dress.\n\nThe feeling of comfort deserves more praise than it got. The shearling in look 12 and the green coat in look 13 are generous, protective garments. They suggest that a man may want to be warm and safe, and that this is not a weakness. That quiet thought is more radical than the word printed on the scarf.",
+    "theory": "Raewyn Connell is an Australian sociologist who changed the way scholars speak about men. Her book Masculinities (1995) made one term famous, hegemonic masculinity. She looked at it again with James Messerschmidt in a long article of 2005.\n\nHegemonic means leading. The phrase describes the version of manhood that a society honours most at a certain time. It is not the most common version. Very few men live up to it. But others are measured against it, and many gain something from it without fighting for it. Think of the captain of a school football team. Most boys are not the captain, and yet his way of standing, joking and dressing becomes the rule for the corridor. Connell adds that there are always several masculinities, and that the leading one can change.\n\nClothes make these rules visible, because they show at a glance who fits. This collection picks up the uniforms of the leading model and gives each of them a fault. The scarf in look 1 belongs to the stands, but it asks for equality. The numbers in look 3 belong to the pitch, but they no longer count anything. Look 8 keeps the tweed jacket of a respectable gentleman and adds a skirt, so the jacket loses its power to command. The result is not one new man. It is a set of possible men, and this fits Connell's plural very well.\n\nThere are limits. Researchers have objected that the term can become too neat, as if men came in fixed types. Connell also insists that masculinity is made by work, money and power, and not only by style. A house can print Radical Feminist on wool in one afternoon. The scarf cannot say who is paid what in the office where it was designed, and we found no answer to that question."
+  },
+  "vibes": [
+    "protest",
+    "sportswear",
+    "clashing mixes",
+    "statement shoes",
+    "bold colour"
+  ],
+  "photo_credit": "Courtesy of Acne Studios",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Acne Studios Fall 2015 Menswear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2015-01-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios"
+    },
+    {
+      "title": "Acne Studios Fall 2015 Menswear, lookbook photographs",
+      "publication": "Vogue Runway",
+      "date": "2015-01-24",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/acne-studios/slideshow/collection"
+    },
+    {
+      "title": "Acne Studios Fall/Winter 2015 Menswear Collection: Leggings & Shearling Join the Style Conversation",
+      "publication": "The Fashionisto",
+      "date": "2015-01-24",
+      "type": "review",
+      "url": "https://www.thefashionisto.com/acne-studios-fallwinter-2015-menswear-collection-leggings-shearling-join-style-conversation/"
+    },
+    {
+      "title": "Acne Studios 2015 Fall/Winter Lookbook",
+      "publication": "Hypebeast",
+      "date": "2015-01-25",
+      "type": "article",
+      "url": "https://hypebeast.com/2015/1/acne-studios-2015-fall-winter-lookbook"
+    },
+    {
+      "title": "Paris Fashion Week A/W 2015: menswear collections editor picks",
+      "publication": "Wallpaper*",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/paris-fashion-week-aw-2015-menswear-collections-editors-picks"
+    },
+    {
+      "title": "Acne Studios, financials",
+      "publication": "Fashionbi",
+      "type": "article",
+      "url": "https://fashionbi.com/brands/acne-studios/financials"
+    },
+    {
+      "title": "Masculinidade hegemônica: repensando o conceito",
+      "author": "Robert W. Connell and James W. Messerschmidt",
+      "publication": "Revista Estudos Feministas",
+      "date": "2013",
+      "type": "article",
+      "url": "https://www.scielo.br/j/ref/a/cPBKdXV63LVw75GrVvH39NC"
+    }
+  ]
+}

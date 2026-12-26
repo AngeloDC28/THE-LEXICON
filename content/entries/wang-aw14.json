@@ -1,0 +1,431 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wang-aw14",
+  "title": "Alexander Wang AW 2014",
+  "subtitle": "City clothes for extreme weather",
+  "year": 2014,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Alexander Wang took New York fashion across the river to a cold hall in Brooklyn. His clothes had pockets for every tool of city life, and at the end hot air turned black leather blue, yellow and purple.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 47,
+          "label": "Pockets Shaped for Tools",
+          "description": "Raised pockets with snaps sit on the hip like small bags."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Leather Shirt Collar",
+          "description": "A dark leather shirt closes high under the soft wool."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Brown Boot Plate",
+          "description": "A stiff brown panel rises above the knee like a shin guard."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-02.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 33,
+          "label": "Bag on a Harness",
+          "description": "A dark leather bag is strapped flat against the chest."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Plum Wool Dress",
+          "description": "A short dress has the square shoulders of a jacket."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Tall Riding Boot",
+          "description": "A black boot climbs over the knee on a white rubber sole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 17,
+          "label": "Neon Yellow Collar",
+          "description": "A bright collar flashes on the grey coat like a warning."
+        },
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Column of Pockets",
+          "description": "Pockets in many sizes cover the front in neat rows."
+        },
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Flap With a Snap",
+          "description": "Each pocket has its own flap and closing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 32,
+          "label": "Rust Wool Coat",
+          "description": "A straight coat in warm brown wool has wide lapels."
+        },
+        {
+          "x": 57,
+          "y": 48,
+          "label": "Stacked Side Pockets",
+          "description": "Two pockets with flaps sit one above the other."
+        },
+        {
+          "x": 76,
+          "y": 52,
+          "label": "Folded Leather Case",
+          "description": "A flat case with a key ring is carried like a document."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-05.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 38,
+          "label": "Bright Blue Parka",
+          "description": "A light technical jacket hangs open over the wool."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Dark Suit Coat",
+          "description": "A double-breasted jacket with satin edges stays formal inside."
+        },
+        {
+          "x": 68,
+          "y": 68,
+          "label": "Small Box Bag",
+          "description": "A black bag with zips and hanging straps swings from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Blue Rope Knit",
+          "description": "A thick blue band crosses the chest like a braided rope."
+        },
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Heavy Grey Cables",
+          "description": "Large twists of grey yarn protect the arms and body."
+        },
+        {
+          "x": 49,
+          "y": 51,
+          "label": "White Leather Skirt",
+          "description": "A short white skirt keeps the lower half clean."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Green Shearling Jacket",
+          "description": "A thick jacket has soft furry edges at cuff and collar."
+        },
+        {
+          "x": 35,
+          "y": 18,
+          "label": "High Pink Collar",
+          "description": "A bright collar stands up around the face against wind."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Pink Zipped Dress",
+          "description": "A zip runs down the whole front of a pink wool dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-08.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 48,
+          "label": "Mountain Pattern Skirt",
+          "description": "Red and blue landscapes run in bands around a full skirt."
+        },
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Black Wind Jacket",
+          "description": "A light hooded top fills with air at the back."
+        },
+        {
+          "x": 65,
+          "y": 33,
+          "label": "Strapped Chest Bag",
+          "description": "A bag with buckles crosses the shoulder like climbing gear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 49,
+          "label": "Green Mountain Range",
+          "description": "Purple and green peaks circle the hem and the cuffs."
+        },
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Wide Standing Collar",
+          "description": "A pale collar opens around the neck like a hood."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Long Front Zip",
+          "description": "A single zip closes the smooth dark coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-10.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 38,
+          "label": "Yellow Harness Bag",
+          "description": "A bright bag hangs flat from a wide strap with buckles."
+        },
+        {
+          "x": 46,
+          "y": 17,
+          "label": "Green Furry Collar",
+          "description": "Curled green pile covers the collar of a grey coat."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Raw Suede Edge",
+          "description": "The hem follows the natural uneven border of the skin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Padded Black Jacket",
+          "description": "A short down jacket gives the body a round shape."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Neon Cuff",
+          "description": "A yellow cuff shines at the end of the sleeve."
+        },
+        {
+          "x": 41,
+          "y": 64,
+          "label": "Cargo Pocket on Trousers",
+          "description": "A large pocket interrupts the line of the wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Huge Shearling Collar",
+          "description": "Black curly wool covers the chest and shoulders."
+        },
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Violet Cut Leather",
+          "description": "A paisley pattern is cut through leather that turned violet."
+        },
+        {
+          "x": 47,
+          "y": 61,
+          "label": "Violet Patterned Shorts",
+          "description": "The pattern grows darker and finer towards the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Leather Before the Heat",
+          "description": "Blue lines are only beginning to show in the dark leather."
+        },
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Folded Dark Collar",
+          "description": "A stiff collar crosses the neck like a storm flap."
+        },
+        {
+          "x": 35,
+          "y": 90,
+          "label": "Pointed Dark Boot",
+          "description": "A pointed boot stands wide on the turning floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wang-aw14/wang-aw14-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Grid of Raised Squares",
+          "description": "Small leather squares have turned a glowing yellow green."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Black Top Edge",
+          "description": "Smooth black cloth frames the shoulders above the grid."
+        },
+        {
+          "x": 37,
+          "y": 88,
+          "label": "Coloured Boot Cutouts",
+          "description": "Yellow shows through leaf shaped holes in the boot."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander Wang",
+    "designer": "Alexander Wang",
+    "era": "2010s",
+    "politics": "Technology & Surveillance",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Fur & Shearling | Wool & Tweed",
+    "geography": "New York",
+    "anatomy": "Utilitarian Hardware | Architectural Shielding and Armour",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "On Saturday 8 February 2014 the audience of New York Fashion Week had to leave Manhattan. Alexander Wang, who was 30 and also designed for Balenciaga in Paris, showed his own label in a huge industrial greenhouse in the Brooklyn Navy Yard. Guests could take a free ferry or bus. The traffic was bad all the same, and the show began about half an hour late. It lasted fifteen minutes.\n\nThe theme was survival under extreme conditions. Thunder and lightning filled the room, and metal structures looked like large air ducts.\n\nThe first clothes were grey and strict. Dresses, coats and jackets in men's wool were covered with small pockets that closed with snaps (looks 1 and 3). They were shaped for the things that a person in the city carries, such as a phone, a notebook, a lighter and a lipstick. Leather shirts with a high collar were worn below.\n\nThen came protection against cold and wind. There were coats with shearling (look 7), a knitted sweater like a thick rope (look 6) and light jackets in a silk pattern of mountains (looks 8 and 9). Bags were strapped to the body like the equipment of a climber (look 10). The boots had stiff front plates and white rubber soles.\n\nFor the finale about a dozen models stood on a slowly turning circle in front of the metal vents. Their leather clothes had been treated to react to heat. At first they looked almost black (look 13). When warm air reached them they turned blue, yellow or violet (looks 12 and 14), and then the colour faded again.",
+    "strategy": "Wang's business was built on speed, and this show was built to be talked about.\n\nBy 2013 the company had sales of more than 100 million dollars. It ran 26 shops, 24 of them in Asia, and over 60 percent of the sales came from outside the United States. A cheaper line called T brought in people who could not pay for the runway. According to one report the company grew by about 20 percent a year in this period. Such a business does not need polite applause. It needs images that travel.\n\nEverything here worked for that aim. Brooklyn made the evening an adventure, even for those who complained about the trip. The finale was a trick that anyone could understand in ten seconds of video. The bags with straps and hooks were products that could be sold at once, and drinking flasks with a printed hashtag invited the guests to post.\n\nThe practical clothes also placed the label well. Many rivals sold evening dreams. Wang sold the hours between the train, the office and the party, with a pocket for each of them. The young customer in Seoul or Beijing could understand that as easily as one in New York.\n\nThe risk was distance between show and product. Leather that changes colour is hard to sell and hard to keep, and we found no evidence that it became a regular part of the range.\n\nOur verdict is that the evening was excellent marketing at a high but sensible cost. It showed a company at its most confident, just before the question of what comes after growth.",
+    "critique": "This is Wang's most complete show, because for once the spectacle and the clothes have the same subject.\n\nThe pockets are the best idea. In look 3 they sit all over a neat grey coat like small drawers. They change the outline, so the body seems to carry its own office. Fashion usually hides the things that women carry, or it gives them a bag. Here the dress admits that life has equipment. Look 10 takes this to the limit with a yellow harness bag that is half luggage and half warning sign.\n\nThe finale is famous for its magic, and the magic is real. What matters more is the design of the pieces. The leather in look 12 is cut in a paisley pattern with fine holes, and it would be a strong jacket without any heat. A weaker designer would have trusted the effect and forgotten the garment.\n\nSome guests found the long trip vain. We agree that nothing in the clothes needed Brooklyn. A hall in Manhattan would have done the same work with fewer lost hours.\n\nThe theme itself is thin in places. Survival is a serious word, and a short wool dress with bare thighs will not help anybody in a storm. Look 8, with its mountain print on a balloon of silk, plays at weather more than it prepares for it.\n\nBut the show saw something early. A few years later technical coats, chest bags and climbing gear filled the streets of every large city. Wang did not invent that taste. He gave it an elegant shape before most people knew that they wanted it.",
+    "theory": "Ulrich Beck was a German sociologist. His book Risk Society appeared in 1986, and it became one of the most widely read works of sociology in his country.\n\nBeck starts from a simple observation. For a long time people believed that science and industry would make life safer. They did, but they also created new dangers, such as polluted air and nuclear accidents. These dangers are side effects of progress. They do not stop at the door of a rich house, although money and knowledge still help people to avoid some of them. A second change goes with this. Risk is passed on to the single person. Think of an airport screen that says \"delayed\". Nobody explains the cause, and each traveller begins to make a private plan.\n\nClothes are one of the oldest private plans, because a coat is the first answer to bad weather. In this show the plan has become the design. The pockets in looks 1 and 3 suppose a wearer who may not get home before night and must carry everything. The high collar in look 7 and the straps in look 10 prepare for trouble without saying which trouble it will be. The finale is the clearest picture. In looks 13 and 14 the leather reacts to a change in the air before the person inside does. The coat becomes an instrument that reads its surroundings.\n\nThe comparison should not go too far. Beck wrote about catastrophes and about work, and he hoped that shared danger would push people towards common political action. Wang offers equipment for one. The customer who can afford a warning system made of leather is not the person who is most exposed. The show makes risk look exciting, and Beck wanted us to notice how ordinary it has become."
+  },
+  "vibes": [
+    "new technology",
+    "workwear and utility",
+    "famous finale",
+    "statement bags",
+    "bold colour"
+  ],
+  "photo_credit": "Marcus Tondo / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/alexander-wang/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander Wang Fall 2014 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2014-02-08",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/alexander-wang"
+    },
+    {
+      "title": "Alexander Wang Fall 2014 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2014-02-08",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-ready-to-wear/alexander-wang/slideshow/collection"
+    },
+    {
+      "title": "NY fashion show held in Brooklyn Navy Yard",
+      "publication": "Associated Press, via Fox News",
+      "type": "article",
+      "url": "https://www.foxnews.com/entertainment/ny-fashion-show-held-in-brooklyn-navy-yard"
+    },
+    {
+      "title": "Alexander Wang A/W 2014",
+      "publication": "Wallpaper*",
+      "date": "2014-08-07",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/womenswear-aw-2014/new-york/alexander-wang-aw-2014"
+    },
+    {
+      "title": "Alexander Wang AW14",
+      "publication": "Dazed",
+      "date": "2014-02-09",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/18776/1/alexander-wang-aw14"
+    },
+    {
+      "title": "What's Next for Alexander Wang's Democratic Empire?",
+      "author": "Kate Abnett",
+      "publication": "The Business of Fashion",
+      "date": "2015-10-07",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/finance/alexander-wang-democratic-empire"
+    },
+    {
+      "title": "Did Alexander Wang Improve Balenciaga?",
+      "publication": "Hypebeast",
+      "date": "2015-08-09",
+      "type": "article",
+      "url": "https://hypebeast.com/2015/8/did-alexander-wang-improve-balenciaga"
+    },
+    {
+      "title": "Living in the Risk Society: An interview with Ulrich Beck",
+      "author": "Jeffrey Wimmer and Thorsten Quandt",
+      "publication": "Journalism Studies",
+      "date": "2006",
+      "type": "interview",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14616700600645461"
+    },
+    {
+      "title": "Ulrich Beck: an appreciation",
+      "publication": "openDemocracy",
+      "date": "2015-01-05",
+      "type": "article",
+      "url": "https://www.opendemocracy.net/en/ulrich-beck-appreciation/"
+    }
+  ]
+}

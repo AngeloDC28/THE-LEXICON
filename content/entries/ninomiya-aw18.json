@@ -1,0 +1,426 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ninomiya-aw18",
+  "title": "Noir Kei Ninomiya AW 2018",
+  "subtitle": "Black clothes built without sewing",
+  "year": 2018,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "For his first full runway show, Kei Ninomiya sent out almost nothing but black. Clouds of tulle were fixed to grids of snaps instead of being sewn, and the models' heads disappeared inside dark red flowers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 11,
+          "label": "Mask of Dark Flowers",
+          "description": "Red and purple flowers hide the whole head, with green stems hanging to the chest."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Folded Black Edges",
+          "description": "Hundreds of pleated strips stand up from the body and throw shadows on each other."
+        },
+        {
+          "x": 66,
+          "y": 64,
+          "label": "Round Pleated Fans",
+          "description": "Larger folded circles make the lower part of the dress swell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Coat of Black Ruffles",
+          "description": "Rows of crushed cloth build a thick rounded back and sleeves."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Smooth Satin Front",
+          "description": "A plain shining panel runs through the middle of the rough coat."
+        },
+        {
+          "x": 55,
+          "y": 27,
+          "label": "Hanging Green Stems",
+          "description": "Long stems fall from the flowers like a loose veil."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 27,
+          "label": "Loops of Organza",
+          "description": "Thin transparent strips curl into a cloud around the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Dense Lower Layer",
+          "description": "Where the loops overlap, the grey haze turns to deep black."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Plain Black Trousers",
+          "description": "Narrow trousers keep the bottom half simple and dry."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Cropped Biker Jacket",
+          "description": "Imitation leather is cut short and closed with a slanted zip."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Shining Gathered Skirt",
+          "description": "The skirt falls in soft folds with a wet looking surface."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Deep Furry Hem",
+          "description": "A wide band of false fur makes the hem heavy and round."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Furry Chest Panel",
+          "description": "A strip of soft pile crosses the hard front of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Row of Small Buckles",
+          "description": "Straps and buckles hold the short jacket at the ribs."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Wide Flowing Trousers",
+          "description": "Loose black cloth swings to one side with the step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Heavy Open Knit",
+          "description": "Thick yarn is knitted loosely, so small holes show in the black."
+        },
+        {
+          "x": 48,
+          "y": 54,
+          "label": "Stiff Tulle Skirt",
+          "description": "Many layers of net stand away from the hips."
+        },
+        {
+          "x": 62,
+          "y": 75,
+          "label": "Second Layer of Net",
+          "description": "A longer transparent skirt follows below the first one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-07.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Rolled Knitted Shoulders",
+          "description": "Big ropes of wool circle the neck and widen the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Dress Like a Bell",
+          "description": "The knit grows wider towards the floor without touching the legs."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Hoop Inside the Hem",
+          "description": "A hidden ring holds the wool open like the frame of a lamp."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-08.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 23,
+          "label": "Large Soft Hood",
+          "description": "A round hood rests on the shoulders of the coat."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Balloon Sleeve",
+          "description": "Light shining cloth fills with air down to the cuff."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Gathered Coat Hem",
+          "description": "The coat swells and is drawn in again at the bottom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Quilted Biker Jacket",
+          "description": "Diamond stitching turns a hard jacket into a padded one."
+        },
+        {
+          "x": 57,
+          "y": 20,
+          "label": "Black Furry Collar",
+          "description": "A soft collar frames the neck above the shiny quilting."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Matt Quilted Skirt",
+          "description": "The same diamonds continue on dull cloth down to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Small Quilted Jacket",
+          "description": "A neat buttoned jacket stops high above the waist."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Swinging Quilted Skirt",
+          "description": "Padded shiny cloth keeps its wide shape while the model walks."
+        },
+        {
+          "x": 75,
+          "y": 60,
+          "label": "Lifted Skirt Edge",
+          "description": "The hem floats to the side, light in spite of its thickness."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Short Buttoned Jacket",
+          "description": "A plain wool jacket ends at the ribs with neat pockets."
+        },
+        {
+          "x": 65,
+          "y": 47,
+          "label": "Very Wide Sleeve",
+          "description": "The sleeve opens like a cape around the hand."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Pleated Dark Trousers",
+          "description": "High trousers with a belt give the calmest line of the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 55,
+          "label": "Coat of Snapped Pieces",
+          "description": "Small rounded pieces are joined by metal points into a thick surface."
+        },
+        {
+          "x": 66,
+          "y": 43,
+          "label": "Visible Metal Snaps",
+          "description": "Tiny silver dots show where the pieces meet."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Soft Pleated Dress",
+          "description": "A light black dress falls quietly inside the heavy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Spiky Raised Shoulder",
+          "description": "Short strips stand up around the shoulders like feathers."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Rows of Cut Strips",
+          "description": "The surface is built in bands, with no smooth cloth on top."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Swollen Round Hem",
+          "description": "Longer strips gather at the bottom and make the dress a ball."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Giant Knitted Folds",
+          "description": "Thick knit is folded over itself until the shoulders vanish."
+        },
+        {
+          "x": 35,
+          "y": 37,
+          "label": "Drooping Knitted Sleeve",
+          "description": "The short sleeve hangs like a heavy bag from the arm."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Padded Cocoon Skirt",
+          "description": "Deep folds keep the knit far away from the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ninomiya-aw18/ninomiya-aw18-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 11,
+          "label": "Ball of Pink Flowers",
+          "description": "Small red and pink flowers close completely around the head."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Shining Black Roses",
+          "description": "Strips of glossy cloth are rolled into roses over the whole coat."
+        },
+        {
+          "x": 75,
+          "y": 48,
+          "label": "Enormous Rose Sleeve",
+          "description": "The sleeve is as wide as the body and ends in a cluster."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Noir Kei Ninomiya",
+    "designer": "Kei Ninomiya",
+    "era": "2010s",
+    "politics": "The Body",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Knit & Jersey | Padding & Quilting",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Monolithic Massing | Modular Componentry",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Kei Ninomiya was born in Oita, in the south of Japan. He left his studies at the academy in Antwerp in 2008, aged 24, to cut patterns for Rei Kawakubo at Comme des Garçons. In 2012 she suggested that he start a label of his own inside the company. He called it Noir and made it entirely in black.\n\nFor years he showed in Paris in a quiet way, with small and silent presentations at the company's headquarters. In March 2018 that changed. The show moved to the pharmacy faculty of the university, where stone busts of French chemists look down from the walls. There was music, a real runway and about three times as many guests.\n\nThe most striking pieces were not sewn. Strips of tulle, organza and polyester were folded or crushed, then fixed to a grid of small metal snaps. The grid carries the cloth in the way that girders carry a building. The method shaped the opening dress (look 1) and the large coats and dresses at the end (looks 13 and 15).\n\nBetween them came clothes with a simpler outline. There were short biker jackets in imitation leather (looks 4 and 9), a diamond quilted skirt that swung like a bell (look 10), a hooded coat (look 8) and knitwear pushed away from the body by hoops (look 7). A small blue flower was the first decoration in the label's history that was not black.\n\nThe flowers on the heads were made by the botanical artist Makoto Azuma. Some sat on the hair like a hat. Others covered the whole face.",
+    "strategy": "A label with one colour sounds like a business mistake. Inside Comme des Garçons it is a clear position. The parent company sells everything from perfume to T-shirts, so a small line can stay narrow, slow and strange without having to pay for the whole house.\n\nThe numbers show the scale. A year after this show the group turned over about 320 million dollars a year, and Noir was only a small part of it. Ninomiya worked with a team of five. One of his coats could need around 4,000 snapped pieces, which means that it can never be produced in large numbers or sold cheaply.\n\nThe move to a full show was therefore an investment in attention. The flower heads were the smartest part of it. They made each picture recognisable at once, even at the size of a phone, while the clothes stayed difficult and serious. In the same season Ninomiya also designed for Moncler's new series of guest collections, which carried his name to shoppers who had never entered a Comme des Garçons shop.\n\nIt worked as a step up in rank. A year later another label moved its own show by half an hour to avoid a clash with his. We found no separate sales figures for Noir, so the financial result cannot be judged.\n\nOur verdict is that the show turned a respected secret into a name that the industry had to plan around. The cost is a limit on size. Clothes made this way can grow in fame much faster than in number.",
+    "critique": "This is one of the strongest first shows of its decade, because the way the clothes are made is also the way they look.\n\nMany designers decorate a dress with flowers or ruffles. Here the ruffles are the dress. In look 13 there is no smooth cloth underneath waiting to be covered. If you removed the strips, only a net of metal points would be left. That gives the shape a strange honesty, and it is why the piece looks alive and not merely trimmed.\n\nThe common view is that the show is a poem in black. We think it is closer to engineering. Look 7 makes this clear. It is a simple knitted dress, but hoops hold it away from the legs, so that wool behaves like the frame of a lamp. Look 15 does the same with shining petals and becomes a walking thicket.\n\nThe middle of the show is weaker. The biker jackets in looks 4 and 9 are handsome, but Comme des Garçons and its family of labels had already used that jacket many times. They remind the viewer of the parent at the moment when the child should be speaking. The flower heads are also so beautiful that they sometimes win against the clothes.\n\nStill, the show left a clear mark. It proved that a designer trained under Kawakubo could keep her courage without copying her shapes. Look 11, a plain short jacket with dark trousers, matters for the same reason. It shows that the calm pieces were cut by someone who could do anything, and chose to be quiet.",
+    "theory": "Jun'ichirō Tanizaki was a Japanese novelist who lived from 1886 to 1965. In a famous essay, In Praise of Shadows (1933), he asks why modern life is so fond of bright light, and what is lost when every corner is lit.\n\nHis answer is that some kinds of beauty only exist in the dark. He admires the alcove of a traditional Japanese room, where almost nothing is on display and the shadow itself does the work. He also prefers a deep, quiet shine to a brilliant one. Think of an old wooden table. A lamp above it shows the scratches. In the evening the same table seems warm and deep, because the eye has to search and the mind fills in the rest.\n\nFor clothes this is a useful idea, because black is often treated as an absence. Noir treats it as a place with depth. In look 1 hundreds of folded edges throw small shadows on each other, so one colour breaks into many. Look 3 does it with air, because the loops of organza are almost transparent and grow darker only where they overlap. Look 14 does it with thick knitted folds. Look 10 shows the quiet shine that Tanizaki liked, because its quilted surface catches the light in small dull diamonds and not in one flash.\n\nThe match has limits. Tanizaki wrote with regret about a Japan that he thought was vanishing, and he liked old things that had been touched for years. Ninomiya uses polyester, metal snaps and imitation leather, and nothing here is worn or old. We also found no source in which he names the essay. What they share is a method. Both ask the viewer to slow down and to look into the dark instead of at it."
+  },
+  "vibes": [
+    "dark and gothic",
+    "flowers",
+    "covered or painted faces",
+    "handcraft",
+    "reshaped body"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/noir-kei-ninomiya/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Noir Kei Ninomiya Fall 2018 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2018-03-03",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/noir-kei-ninomiya"
+    },
+    {
+      "title": "Noir Kei Ninomiya Fall 2018 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2018-03-03",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/noir-kei-ninomiya/slideshow/collection"
+    },
+    {
+      "title": "The (Surrealist) Phantom Within: Noir Kei Ninomiya A/W18",
+      "publication": "Irenebrination",
+      "date": "2018-03-14",
+      "type": "review",
+      "url": "https://www.irenebrination.com/2018/03/14/noir-kei-ninomiya-aw18/"
+    },
+    {
+      "title": "Kei Ninomiya: The Latest Star in the Universe of Comme des Garçons",
+      "publication": "The Business of Fashion",
+      "date": "2019-03-02",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/news-analysis/kei-ninomiya-the-latest-star-in-the-universe-of-comme-des-garcons"
+    },
+    {
+      "title": "Japanese Aesthetics",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2005-12-12",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/japanese-aesthetics/"
+    }
+  ]
+}

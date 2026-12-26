@@ -131,16 +131,16 @@ const FORMAT_V2 = new Set(existsSync(join(ROOT, 'content', 'format-v2.json')) ? 
 // someone new; the list is a check on spelling and variety, not a canon.
 const THEORISTS = [
   'Adorno', 'Agamben', 'Sara Ahmed', 'Anzaldúa', 'Appadurai', 'Appiah', 'Arendt', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
-  'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Howard Becker', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Berlant', 'Bhabha', 'Boltanski',
-  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Canetti', 'Chiapello', 'Cixous', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
-  'de Certeau', 'Debord', 'Deleuze', 'Deloria', 'Derrida', 'Mary Douglas', 'Du Bois', 'Eco', 'Edelman', 'Brent Hayes Edwards', 'Entwistle',
+  'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Ulrich Beck', 'Howard Becker', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Bergson', 'Berlant', 'Bhabha', 'Bloch', 'Boltanski',
+  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Canetti', 'Chiapello', 'Cixous', 'Connell', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
+  'de Certeau', 'Debord', 'Deleuze', 'Deloria', 'Derrida', 'Mary Douglas', 'Du Bois', 'Durkheim', 'Eco', 'Edelman', 'Brent Hayes Edwards', 'Entwistle',
   'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Freud', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',
   'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Stuart Hall', 'Haraway', 'Saidiya Hartman', 'Hebdige', 'Heidegger', 'Hobsbawm', 'Hollander',
-  'hooks', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
+  'hooks', 'Huizinga', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kristeva', 'Lacan', 'Latour',
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
   'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Pierre Nora', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere', 'Gayle Rubin',
-  'Edward Said', 'Sedgwick', 'Sennett', 'Christina Sharpe', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
-  'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
+  'Edward Said', 'Saito', 'Sedgwick', 'Sennett', 'Christina Sharpe', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
+  'Tanizaki', 'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
   'Iris Marion Young', 'Žižek',
 ];
 const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\function auditShow(e) {');
