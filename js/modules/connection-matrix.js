@@ -3,10 +3,10 @@
  * Nexus connections panel with force-directed graph and list views.
  */
 
-import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=cb6a503';
-import { AppState } from './core-state.js?v=cb6a503';
-import { getTranslation } from './translations.js?v=cb6a503';
-import { safeCover } from './categories.js?v=cb6a503';
+import { $, resolveImgSrc, BROKEN_ASSET, shortBrand, escapeHtml } from './core-utils.js?v=b6f98659';
+import { AppState } from './core-state.js?v=b6f98659';
+import { getTranslation } from './translations.js?v=b6f98659';
+import { safeCover } from './categories.js?v=b6f98659';
 
 // The graph is drawn in white on a dark ground in both themes, so it uses
 // the accent's dark-theme value (oxide lifted to 6.3:1 on black).

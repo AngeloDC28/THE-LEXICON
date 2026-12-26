@@ -140,7 +140,7 @@ const THEORISTS = [
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
   'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Pierre Nora', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere',
   'Edward Said', 'Sedgwick', 'Sennett', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
-  'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
+  'Thornton', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
   'Iris Marion Young', 'Žižek',
 ];
 const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\function auditShow(e) {');

@@ -176,3 +176,6 @@ outcome is reasoned from what can be seen, and move on.
   start (off-white-ss18, y-project-ss18, sacai-ss19, telfar-aw19). Telfar,
   Y/Project and the parent group of Off-White have sourced sales. Sacai
   publishes none. 131 shows on the new format.
+- 2026-12-26: fast-ss10, a new show written in this format from the start.
+  No sales figures are published, and the text says so. 132 shows on the new
+  format.
