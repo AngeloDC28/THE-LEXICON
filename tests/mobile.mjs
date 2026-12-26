@@ -29,7 +29,7 @@ import { startServer } from './serve.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const SHOTS = join(ROOT, 'tests', 'screenshots');
-const PORT = 4179;
+const PORT = Number(process.env.TEST_PORT) || 4179; // set TEST_PORT when two checkouts test at once
 const BASE = `http://localhost:${PORT}`;
 const args = process.argv.slice(2);
 const only = args.find(a => a.startsWith('--only='))?.slice(7);

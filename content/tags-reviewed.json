@@ -332,5 +332,231 @@
     "theories: Signs and Myths (Barthes)": "dress has a vocabulary and a grammar",
     "anatomy: Topographic Layering": "has a second sweatshirt folded over it",
     "anatomy: Suspended Drape": "can hang like a shawl"
+  },
+  "esh-ss27": {
+    "materials: Leather & Skins": "dark leather and loose tailoring",
+    "materials: Feathers & Organic Matter": "a feathered pink mini",
+    "materials: Knit & Jersey": "grey zip-up sweatshirt",
+    "theories: Class Distinctions and Signalling": "the tastes of French people of different classes",
+    "anatomy: Compressed Proportions": "Short jackets sit over trousers",
+    "anatomy: Linear Elongation": "trousers that pool on the floor"
+  },
+  "fagerstrom-ss27": {
+    "materials: Leather & Skins": "floral black leather",
+    "theories: Post-Humanism": "a creature that is both animal and machine",
+    "theories: Gender Deconstruction": "how women present themselves",
+    "anatomy: Pleat and Fold Architecture": "full pleated skirts",
+    "anatomy: Tailored Rigidity": "a version of Dior's Bar jacket"
+  },
+  "fashion-east-aw19": {
+    "materials: Leather & Skins": "glued leather to stretch cloth",
+    "materials: Knit & Jersey": "hand-cut knits",
+    "materials: Technical & Stretch Fabrics": "fleece and tracksuit cloth",
+    "theories: Craft and Technology": "glued leather to stretch cloth and sliced it",
+    "theories: Narrative Curation": "recall her father, his friends",
+    "anatomy: Surface Erosion and Degradation": "Other pieces have holes cut into argyle knits",
+    "anatomy: Tailored Rigidity": "Long Black Leather Coat"
+  },
+  "fendi-aw16": {
+    "materials: Fur & Shearling": "many of them cut from fur",
+    "materials: Lace, Tulle & Sheers": "cut from shaved mink and placed on lace",
+    "theories: Narrative Curation": "Legends and Fairy Tales",
+    "theories: Consumer Culture & Capitalism": "under the name haute fourrure",
+    "anatomy: Topographic Layering": "Flowers were cut from shaved mink",
+    "anatomy: Historical Pastiche": "a book of 1914",
+    "moment: Anniversary": "the house's 90th birthday"
+  },
+  "fendi-aw19": {
+    "materials: Leather & Skins": "Leather and fur are cut by laser",
+    "materials: Fur & Shearling": "There is real fur as well",
+    "materials: Silk & Satin": "Copper Silk Blouse",
+    "theories: Signs and Myths (Barthes)": "He was answering Roland Barthes",
+    "theories: Narrative Curation": "repeat things that he loved",
+    "anatomy: Tailored Rigidity": "Stiff collars, sharp shoulders",
+    "anatomy: Geometric Abstraction": "Coats are cut in clean panels",
+    "anatomy: Membrane and Transparency": "Leather and fur are cut by laser into nets",
+    "moment: Farewell": "the last collection that he had designed"
+  },
+  "galliano-aw94": {
+    "materials: Silk & Satin": "black satin-backed crepe",
+    "materials: Fur & Shearling": "Upturned Shearling Jacket",
+    "theories: Post-Colonial Critique": "a fixed picture of the East",
+    "theories: Postmodern Pastiche": "crossed Japanese kimonos with 1940s tailoring",
+    "anatomy: Compressed Proportions": "Kimono shapes were cut short and close",
+    "anatomy: Suspended Drape": "Long Black Slip Dress"
+  },
+  "galliano-dior-ss00": {
+    "materials: Silk & Satin": "silk printed with newspaper pages",
+    "materials: Lace, Tulle & Sheers": "Silk, chiffon and tulle were torn",
+    "materials: Prints, Checks & Patchwork": "a print reproducing pages",
+    "theories: Post-Colonial Critique": "a founding text of postcolonial theory",
+    "theories: Class Distinctions and Signalling": "rich Parisians dressed as beggars",
+    "anatomy: Deconstructed Assembly": "torn, frayed, knotted and pinned on purpose",
+    "anatomy: Suspended Drape": "Draped Grey Top",
+    "moment: Controversy": "attacked as tasteless"
+  },
+  "garcons-ss97": {
+    "materials: Padding & Quilting": "down-filled pads",
+    "materials: Technical & Stretch Fabrics": "tight stretch dresses",
+    "materials: Prints, Checks & Patchwork": "Gingham cotton in red and lilac",
+    "theories: The Grotesque and Abject": "clean and unclean",
+    "theories: Feminist Theory & the Gaze": "why one body shape should count as beautiful",
+    "anatomy: Radical Asymmetry": "the two sides of a figure differ",
+    "anatomy: Displaced Anatomy and Padding": "lumps sat on the hips, back and shoulders"
+  },
+  "gaultier-ss94": {
+    "materials: Lace, Tulle & Sheers": "see-through mesh tops",
+    "materials: Denim": "denim was pieced into a crinoline skirt",
+    "materials: Metal & Hardware": "nose rings joined by chains",
+    "theories: Postmodern Pastiche": "copying a style without any point of view",
+    "theories: Post-Colonial Critique": "with Indian and African references",
+    "theories: Identity and Subjectivity": "tattoo and body-piercing culture",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "the models appeared tattooed",
+    "anatomy: Historical Pastiche": "eighteenth-century silhouettes cut in denim",
+    "anatomy: Architectural Shielding and Armour": "Joan of Arc-style armour"
+  },
+  "gigli-ss90": {
+    "materials: Sequins, Crystals & Shine": "fringes of Venetian glass",
+    "materials: Silk & Satin": "Glossy Gold Trousers",
+    "theories: Radical Romanticism": "a gentle, romantic mood",
+    "theories: Feminist Theory & the Gaze": "fashion deserves serious study",
+    "anatomy: Suspended Drape": "wrapping lengths of cloth around a model",
+    "anatomy: Monolithic Massing": "rounded cocoon coats"
+  },
+  "givenchy-aw15": {
+    "materials: Lace, Tulle & Sheers": "Lace is set into velvet",
+    "materials: Fur & Shearling": "fur is worked into jackets and coats",
+    "materials: Leather & Skins": "leather coats with fur tails",
+    "theories: Identity and Subjectivity": "Victorian gothic with chola style",
+    "theories: Post-Colonial Critique": "treats other ethnic groups like a spice",
+    "anatomy: Anatomical Interaction": "corseted coats and tailcoats",
+    "anatomy: Sartorial Restriction": "shaped tight at the waist"
+  },
+  "givenchy-ss97": {
+    "materials: Sequins, Crystals & Shine": "Gold embroidery climbs the gowns",
+    "materials: Leather & Skins": "a leather dress made by Whitaker Malem",
+    "materials: Feathers & Organic Matter": "arrangements of hair and feathers",
+    "theories: Class Distinctions and Signalling": "a field split between orthodoxy and heterodoxy",
+    "theories: Institutional Critique": "it baffled the couture audience",
+    "anatomy: Tailored Rigidity": "suits were tailored with sharp shoulders",
+    "anatomy: Architectural Shielding and Armour": "moulded or sculpted in gold",
+    "moment: Debut": "first haute couture show for Givenchy",
+    "moment: New Creative Director": "Givenchy appointed Alexander McQueen"
+  },
+  "goddard-aw17": {
+    "materials: Lace, Tulle & Sheers": "big tulle dresses",
+    "materials: Sequins, Crystals & Shine": "silver sequinned stockings",
+    "materials: Silk & Satin": "pink satin cargo trousers",
+    "theories: Feminist Theory & the Gaze": "what is now called the male gaze",
+    "anatomy: Monolithic Massing": "a huge electric blue dress",
+    "anatomy: Pleat and Fold Architecture": "Rows of ruching hold white cloth"
+  },
+  "green-ss15": {
+    "materials: Padding & Quilting": "quilted jackets",
+    "materials: Wood & Rigid Structures": "angular frames of plywood",
+    "materials: Cotton & Plant Fibres": "sheets of cotton voile",
+    "theories: Gender Deconstruction": "changes in the history of men's dress",
+    "anatomy: Kinetic Movement": "floating like flags or sails",
+    "anatomy: Deconstructed Assembly": "exploded quilted jackets",
+    "moment: Debut": "his first solo show"
+  },
+  "gucci-aw15": {
+    "materials: Leather & Skins": "Leather is tailored into a slim suit",
+    "materials: Fur & Shearling": "fur is cut into zigzags",
+    "materials: Lace, Tulle & Sheers": "Lace Trousers",
+    "theories: Gender Deconstruction": "gender is not something a person is",
+    "theories: Postmodern Pastiche": "gathered from vintage shops",
+    "anatomy: Pleat and Fold Architecture": "pleats and ruffles are stacked in tiers",
+    "anatomy: Topographic Layering": "raised flowers and creatures",
+    "moment: New Creative Director": "first women's collection as creative director"
+  },
+  "gucci-aw18": {
+    "materials: Silk & Satin": "a floral silk tunic",
+    "materials: Plastics, Vinyl & Rubber": "one coat is clear plastic",
+    "materials: Sequins, Crystals & Shine": "Sequined Tunic",
+    "theories: Post-Humanism": "human, machine and animal",
+    "theories: Postmodern Pastiche": "layered from separate parts",
+    "anatomy: Topographic Layering": "Looks are layered from separate parts",
+    "anatomy: Prosthetic Extension": "lifelike replicas of their own heads"
+  },
+  "gucci-aw95": {
+    "materials: Silk & Satin": "satin shirts open to the chest",
+    "materials: Leather & Skins": "glossy patent leather",
+    "materials: Knit & Jersey": "satin and silk jersey",
+    "theories: Feminist Theory & the Gaze": "how sexual fantasy has shaped the history of clothes",
+    "theories: Consumer Culture & Capitalism": "It revived a struggling house",
+    "anatomy: Linear Elongation": "long enough to cover the heel"
+  },
+  "hermes-aw98": {
+    "materials: Wool & Tweed": "Cashmere, camel cloth and leather",
+    "materials: Leather & Skins": "Leather Vareuse",
+    "materials: Knit & Jersey": "Knitted High-Neck Tunic",
+    "theories: Class Distinctions and Signalling": "he called it conspicuous consumption",
+    "theories: Minimalism & Reduction": "quiet, beautifully made clothes",
+    "anatomy: Suspended Drape": "cut long and loose to hang open",
+    "anatomy: Linear Elongation": "Long Black Skirt",
+    "moment: New Creative Director": "first collection for Hermès"
+  },
+  "hood-by-air-aw14": {
+    "materials: Leather & Skins": "embossed into leather",
+    "materials: Denim": "zipped denim met tailoring",
+    "materials: Knit & Jersey": "jersey is laced with rows of eyelets",
+    "theories: Subcultural Resistance Theory": "New York's ballroom scene",
+    "theories: Identity and Subjectivity": "people outside the racial and sexual mainstream",
+    "anatomy: Utilitarian Hardware": "Padlocks on chains",
+    "anatomy: Topographic Layering": "White Layers"
+  },
+  "jacquemus-ss20": {
+    "materials: Sequins, Crystals & Shine": "a crystal mesh polo shirt",
+    "materials: Leather & Skins": "Leather Bustier Dress",
+    "theories: Hyperreality (Baudrillard)": "organised more and more around simulation",
+    "theories: The Society of the Spectacle (Debord)": "built to travel as an image",
+    "anatomy: Monolithic Massing": "Jackets are cut large and soft",
+    "anatomy: Suspended Drape": "Skirts puff, pleat or fade",
+    "moment: Anniversary": "tenth anniversary"
+  },
+  "kane-ss07": {
+    "materials: Technical & Stretch Fabrics": "bands of stretch fabric",
+    "materials: Lace, Tulle & Sheers": "covered in lace",
+    "materials: Plastics, Vinyl & Rubber": "plastic clip buckles",
+    "theories: Camp and Kitsch Subversion": "Camp, she said, is a sensibility",
+    "anatomy: Compressed Proportions": "tight, short dresses",
+    "anatomy: Sartorial Restriction": "usually called a bandage dress",
+    "moment: Debut": "his first collection at London Fashion Week"
+  },
+  "klein-aw17": {
+    "materials: Denim": "indigo denim",
+    "materials: Plastics, Vinyl & Rubber": "clear protective plastic",
+    "materials: Leather & Skins": "leather bomber jackets",
+    "theories: Postmodern Pastiche": "incredulity toward metanarratives",
+    "theories: Signs and Myths (Barthes)": "the big symbols of Americana",
+    "anatomy: Displaced Anatomy and Padding": "parkas lined with heirloom-style quilts",
+    "anatomy: Modular Componentry": "Quilt panels line a parka",
+    "moment: New Creative Director": "debut collections for Calvin Klein"
+  },
+  "klein-ss94": {
+    "materials: Silk & Satin": "slips in satin and matte silk jersey",
+    "materials: Knit & Jersey": "open knits and sheer layers",
+    "materials: Lace, Tulle & Sheers": "Sheer Grey Tank Dress",
+    "theories: Feminist Theory & the Gaze": "linked women with the body and men with the mind",
+    "theories: Minimalism & Reduction": "1990s minimalism",
+    "anatomy: Topographic Layering": "layering one thin piece over another",
+    "anatomy: Membrane and Transparency": "sheer knits and loose jackets"
+  },
+  "labrum-ss24": {
+    "materials: Feathers & Organic Matter": "Raffia, a palm fibre",
+    "materials: Prints, Checks & Patchwork": "patched onto long coats",
+    "theories: Post-Colonial Critique": "slavery and what it left behind",
+    "theories: Narrative Curation": "built this Labrum show on nomoli",
+    "anatomy: Tailored Rigidity": "British suits",
+    "anatomy: Topographic Layering": "a huge skirt of raffia"
+  },
+  "labrum-ss27": {
+    "materials: Prints, Checks & Patchwork": "cream cloth printed with overlapping rectangles",
+    "materials: Leather & Skins": "Brown Leather Jacket",
+    "theories: Globalisation and Diaspora": "how migration has shaped British culture",
+    "theories: Post-Colonial Critique": "the slave trade",
+    "anatomy: Tailored Rigidity": "Tailoring in burgundy, olive and ochre",
+    "anatomy: Topographic Layering": "Hand embroidery of palm trees"
   }
 }

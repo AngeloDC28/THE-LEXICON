@@ -25,7 +25,7 @@
 import { chromium } from 'playwright-core';
 import { startServer } from './serve.mjs';
 
-const PORT = 4180;
+const PORT = Number(process.env.FLOWS_PORT) || 4180;
 const BASE = `http://localhost:${PORT}`;
 const PHONE = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 
