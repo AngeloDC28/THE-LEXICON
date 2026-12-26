@@ -158,7 +158,7 @@
     },
     {
       "claim": "Black leather was used for jackets, corset tops and coats",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
@@ -184,7 +184,7 @@
     },
     {
       "claim": "Some models wore headpieces shaped like mannequin hands gripping the head or face",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
@@ -193,7 +193,7 @@
     },
     {
       "claim": "Red veins, arteries and hearts were embroidered on the clothes, including a dress with a red lace heart over the breast and veins running down the body",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
@@ -210,7 +210,7 @@
     },
     {
       "claim": "Gowns with trains, coat dresses with rows of fastenings, a pink and red striped coat dress with raised shoulders",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
@@ -219,7 +219,7 @@
     },
     {
       "claim": "A figure covered in shaggy black fur with the face hidden",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s",
@@ -236,7 +236,7 @@
     },
     {
       "claim": "The collection drew on older periods of dress and on anatomy",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/olivier-theyskens",
         "https://www.wmagazine.com/fashion/olivier-theyskens-fall-1998-show-goth-new-wave-90s"
@@ -269,6 +269,13 @@
       "in": "theory",
       "sources": [
         "https://doi.org/10.3366/para.2012.0064"
+      ]
+    },
+    {
+      "claim": "Theyskens’s own line continued until 2002, the year the designer became creative director of Rochas",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olivier_Theyskens"
       ]
     }
   ],

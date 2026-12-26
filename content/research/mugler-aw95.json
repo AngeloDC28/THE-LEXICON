@@ -27,6 +27,20 @@
         "https://www.radicalphilosophy.com/article/cracking-the-cultural-code",
         "https://www.hup.harvard.edu/books/9780674551633"
       ]
+    },
+    {
+      "claim": "Clarins took a 34 percent share in Thierry Mugler Couture in 1990 with a fragrance deal, raised it to 83.5 percent by 1997, and closed the ready-to-wear in 2003 because of financial losses",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mugler"
+      ]
+    },
+    {
+      "claim": "The Angel perfume was launched in 1992 and became one of the best-selling perfumes of the century",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mugler"
+      ]
     }
   ],
   "conflicts": [],

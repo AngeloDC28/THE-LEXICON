@@ -204,7 +204,7 @@
     },
     {
       "claim": "Women fused with insects: hard shells, antennae, fly-eye glasses, wasp-like looks and butterfly wings (also visible in the photos)",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://numero.com/en/non-classifiee-2/thierry-mugler-in-9-cult-collections-2/",
         "https://www.polyesterzine.com/features/beauty-archivist-mugler-fw-97-and-why-couture-needs-to-be-separate-from-reality",
@@ -214,7 +214,7 @@
     },
     {
       "claim": "The show closed with a butterfly (gallery look 77)",
-      "in": "summary, provenance, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1997-couture/mugler",
         "https://numero.com/en/non-classifiee-2/thierry-mugler-in-9-cult-collections-2/",
@@ -223,7 +223,7 @@
     },
     {
       "claim": "Ant suits and beetle (chafer) capes were part of the collection",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.palaisgalliera.paris.fr/en/fly-sunglasses",
         "https://www.vogue.com/fashion-shows/spring-1997-couture/mugler/slideshow/collection"
@@ -288,6 +288,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/deleuze/"
+      ]
+    },
+    {
+      "claim": "Clarins took a 34 percent share in Thierry Mugler Couture in 1990 with a fragrance deal, raised it to 83.5 percent by 1997, and closed the ready-to-wear in 2003 because of financial losses",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mugler"
+      ]
+    },
+    {
+      "claim": "The Angel perfume was launched in 1992 and became one of the best-selling perfumes of the century",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mugler"
       ]
     }
   ],

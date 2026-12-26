@@ -199,7 +199,7 @@
     },
     {
       "claim": "The collection was pale, built on lingerie-like layered slip dresses",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection",
         "https://cfda.com/news/cfda-decades-fashion-in-the-nineties/",
@@ -208,7 +208,7 @@
     },
     {
       "claim": "Nearly every look used a tank dress or tank top, often two worn one over the other",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.csmonitor.com/1993/1118/18141.html",
         "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection/slideshow/collection"
@@ -239,7 +239,7 @@
     },
     {
       "claim": "Klein said of the collection that \"nothing is stiff\"; the clothes were lounge-ready, for any place and any time of day",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection",
         "https://cfda.com/news/cfda-decades-fashion-in-the-nineties/"
@@ -247,7 +247,7 @@
     },
     {
       "claim": "Klein said the 1990s were about the personal, staying in and being alone, and not flaunting what you wear",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1994-ready-to-wear/calvin-klein-collection",
         "https://cfda.com/news/cfda-decades-fashion-in-the-nineties/"
@@ -255,7 +255,7 @@
     },
     {
       "claim": "The slip dress resembles undergarments; it is sleeveless, light and usually in neutral colours that recall slips",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.moma.org/audio/playlist/43/693",
         "https://cfda.com/news/cfda-decades-fashion-in-the-nineties/"
@@ -263,7 +263,7 @@
     },
     {
       "claim": "The slip had been a fashion idea for about three years, worn out by young women and performers before this show",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.csmonitor.com/1993/1118/18141.html",
         "https://www.moma.org/audio/playlist/43/693"
@@ -271,14 +271,14 @@
     },
     {
       "claim": "Two slip dresses from the show, lent by PVH Corp./Calvin Klein Inc. Archives, were shown in MoMA's Items: Is Fashion Modern?, one in silk matte jersey",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.moma.org/audio/playlist/43/693"
       ]
     },
     {
       "claim": "The RISD Museum holds a spring 1994 Calvin Klein dress in rayon, a gift of Calvin Klein Inc. (1998.8.10)",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://risdmuseum.org/art-design/collection/dress-1998810"
       ]
@@ -325,6 +325,27 @@
       "in": "theory",
       "sources": [
         "https://www.ucpress.edu/books/unbearable-weight/paper"
+      ]
+    },
+    {
+      "claim": "David Geffen bought 62 million dollars of the company’s debt at a discount in 1992 and was repaid in 1993 with a 58 million dollar Citibank loan, which was then paid off by licensing the underwear business to Warnaco",
+      "in": "strategy",
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/Calvin-Klein-Inc-company-History.html"
+      ]
+    },
+    {
+      "claim": "Most Calvin Klein goods were manufactured and sold by other companies under licence",
+      "in": "strategy",
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/Calvin-Klein-Inc-company-History.html"
+      ]
+    },
+    {
+      "claim": "In 1994 the underwear business was licensed to Warnaco and the unisex fragrance cKone was introduced",
+      "in": "strategy",
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/Calvin-Klein-Inc-company-History.html"
       ]
     }
   ],

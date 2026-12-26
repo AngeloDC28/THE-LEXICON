@@ -153,3 +153,10 @@ outcome is reasoned from what can be seen, and move on.
   later sale or investment is the only outcome on record (Chalayan, Kane, McQueen,
   Margiela, Lang), the text does not tie it to the collection. 99 shows on the
   new format.
+- 2026-12-26, batch 8: theyskens-aw98, yamamoto-aw98, chalayan-ss98,
+  demeulemeester-ss97, garcons-ss97, givenchy-ss97, mugler-ss97, prada-ss96,
+  gucci-aw95, mugler-aw95, miyake-ss95, xuly-bet-ss95, galliano-aw94,
+  gaultier-ss94, klein-ss94, westwood-aw93. Most figures describe a company in
+  a later or earlier year, and each text says so. Where no sales figure was
+  found the text says that. Miyake's Pleats Please date now follows the
+  company's own history (early 1994). 115 shows on the new format.

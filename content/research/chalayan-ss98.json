@@ -183,7 +183,7 @@
     },
     {
       "claim": "The show ended with models in black chadors of varying lengths, the first reaching the floor and the last covering only the face, with the model naked underneath",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan",
         "https://www.dazeddigital.com/fashion/article/36995/1/lets-get-spiritual-five-times-religion-inspired-the-runway"
@@ -191,7 +191,7 @@
     },
     {
       "claim": "The show dealt with the status of Muslim women and with cultural divides between East and West, and with how a hemline carries meaning",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan",
         "https://www.dazeddigital.com/fashion/article/36995/1/lets-get-spiritual-five-times-religion-inspired-the-runway"
@@ -215,7 +215,7 @@
     },
     {
       "claim": "Models wear black boards, a box, a dark shell, small masks and painted stripes over or on their faces; dresses have cut-outs, open sides and line patterns (visible in the photos)",
-      "in": "provenance, strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan/slideshow/collection",
         "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/chalayan"
@@ -269,6 +269,27 @@
       "in": "theory",
       "sources": [
         "https://doi.org/10.1093/fs/knm128"
+      ]
+    },
+    {
+      "claim": "Chalayan launched the label in 1994 and has since twice been named British Designer of the Year",
+      "in": "strategy",
+      "sources": [
+        "https://designmuseum.org/designers/hussein-chalayan"
+      ]
+    },
+    {
+      "claim": "In March 2008 Puma acquired a majority stake in Hussein Chalayan’s company and brand",
+      "in": "strategy",
+      "sources": [
+        "https://www.sgieurope.com/puma-acquires-chalayans-fashion-house/12853.article"
+      ]
+    },
+    {
+      "claim": "In January 2010 Chalayan acquired Puma’s stake and took over managing the brand independently",
+      "in": "strategy",
+      "sources": [
+        "https://about.puma.com/en/newsroom/news/pumas-creative-director-hussein-chalayan-acquire-stake-fashion-company-chalayan-llp"
       ]
     }
   ],

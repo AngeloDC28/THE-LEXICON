@@ -115,7 +115,7 @@
     },
     {
       "claim": "Stephen Jones made hats; Amanda Harlech was Galliano's muse and collaborator",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano",
         "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection"
@@ -138,7 +138,7 @@
     },
     {
       "claim": "The collection fused Japanese kimonos with 1940s tailoring; a mini kimono dress was tailored like a double-breasted man's jacket with batwing kimono sleeves",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano",
         "https://www.metmuseum.org/art/collection/search/839643",
@@ -148,14 +148,14 @@
     },
     {
       "claim": "The National Gallery of Victoria holds Look 1, Minimono, in wool, from the Black collection, autumn-winter 1994–95; on the runway the pieces were worn with vintage kimono obis",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.ngv.vic.gov.au/explore/collection/work/144883"
       ]
     },
     {
       "claim": "A report from the season described a black organza jacket sashed with a wide obi, with sheer seamed stockings and high heels",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.csmonitor.com/1994/0317/17101.html",
         "https://www.ngv.vic.gov.au/explore/collection/work/144883"
@@ -163,7 +163,7 @@
     },
     {
       "claim": "The collection was mostly black, with accents of pink and yellow; Kate Moss and Christy Turlington wore the colourful looks",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection",
         "https://www.ngv.vic.gov.au/explore/collection/work/144883",
@@ -172,7 +172,7 @@
     },
     {
       "claim": "Slip dresses, 1940s smoking jackets, micro-kimonos with obi belts and shearling jackets (Nadja Auermann in an upside-down shearling jacket and a felt cloche pinned with a diamond sprig)",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection",
         "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano/slideshow/collection"
@@ -180,14 +180,14 @@
     },
     {
       "claim": "The Fine Arts Museums of San Francisco hold an autumn/winter 1994 evening dress in viscose and acetate satin with an applied flower",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.famsf.org/artworks/evening-dress-42617"
       ]
     },
     {
       "claim": "Headpieces of coloured plastic strips appeared alongside black hats",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection",
         "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/john-galliano/slideshow/collection"
@@ -195,7 +195,7 @@
     },
     {
       "claim": "Poiret introduced the kimono style in Paris (1908); the Met and the National Gallery of Victoria read the pieces through Poiret's 1910s Orientalism and 1940s glamour",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.metmuseum.org/art/collection/search/839643",
         "https://www.ngv.vic.gov.au/explore/collection/work/144883",
@@ -237,6 +237,20 @@
       "in": "theory",
       "sources": [
         "https://www.penguinrandomhouse.com/books/159783/orientalism-by-edward-w-said/"
+      ]
+    },
+    {
+      "claim": "The work began with a bolt of black satin-backed crepe, inexpensive, lightweight and able to read as two different fabrics",
+      "in": "provenance",
+      "sources": [
+        "https://www.anothermag.com/fashion-beauty/8687/the-impact-of-john-gallianos-a-w94-japonisme-collection"
+      ]
+    },
+    {
+      "claim": "Galliano was named designer for Givenchy in 1995, the first British designer to lead an established French fashion house, and was moved to Christian Dior by October 1996",
+      "in": "strategy",
+      "sources": [
+        "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/galliano-john"
       ]
     }
   ],

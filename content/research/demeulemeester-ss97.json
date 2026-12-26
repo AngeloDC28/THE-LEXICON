@@ -174,7 +174,7 @@
     },
     {
       "claim": "Her autumn/winter 1996 collection used tricky fastenings and one-sleeved pieces and looked clumsy; she said it was too strict",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
         "https://www.anothermag.com/fashion-beauty/9242/ann-demeulemeesters-fiercely-independent-ss97-collection"
@@ -198,7 +198,7 @@
     },
     {
       "claim": "Patti Smith was her muse; the models had tousled hair like Smith",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
         "https://www.anothermag.com/fashion-beauty/9242/ann-demeulemeesters-fiercely-independent-ss97-collection"
@@ -206,7 +206,7 @@
     },
     {
       "claim": "Diagonal cuts instead of buttons; baggy jackets and men's trousers; shirts pulled off the shoulder, held by a thin cloth strap; long draped jersey dresses pulled to one side; white shirts wrapped to the side (also visible in the photos)",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
         "https://www.anothermag.com/fashion-beauty/9242/ann-demeulemeesters-fiercely-independent-ss97-collection",
@@ -215,7 +215,7 @@
     },
     {
       "claim": "Men's neckties knotted at the neck and tucked under sheer T-shirts (also visible in gallery looks 57 and 58)",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
         "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/ann-demeulemeester/slideshow/collection"
@@ -223,7 +223,7 @@
     },
     {
       "claim": "The collection was largely black and white; sand, grey and tweed looks also appear in the gallery",
-      "in": "summary, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.nytimes.com/1996/10/11/style/the-look-tough-maybe-tattered.html",
         "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/ann-demeulemeester/slideshow/collection"
@@ -268,6 +268,20 @@
       "in": "theory",
       "sources": [
         "https://ndpr.nd.edu/reviews/on-female-body-experience-throwing-like-a-girl-and-other-essays/"
+      ]
+    },
+    {
+      "claim": "Ann Demeulemeester approached Anne Chapelle in 1994 for help building the brand, and in under ten years Chapelle turned Ann Demeulemeester and Haider Ackermann into substantial global businesses whose parent company, BVBA32, had a yearly turnover of over 35 million dollars",
+      "in": "strategy",
+      "sources": [
+        "https://businessoffashion.com/community/people/anne-chapelle"
+      ]
+    },
+    {
+      "claim": "The label was launched in 1985 as a collaboration between Demeulemeester and Patrick Robyn",
+      "in": "strategy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ann_Demeulemeester"
       ]
     }
   ],

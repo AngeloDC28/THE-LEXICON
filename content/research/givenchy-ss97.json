@@ -170,7 +170,7 @@
     },
     {
       "claim": "McQueen used shock in his own London shows",
-      "in": "provenance, strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1997-couture/givenchy",
         "https://www.dazeddigital.com/fashion/article/58468/1/big-bang-1997-palais-galliera-paris-exhibition-gaultier-margiela-mcqueen"
@@ -211,7 +211,7 @@
     },
     {
       "claim": "The collection was in gold and white, with strict tailoring, corsetry, gold embroidery with a military feel, a sculpted gold corset and ram's horns (also visible in the photos)",
-      "in": "summary, strategy, critique, hotspots",
+      "in": "summary, provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1997-couture/givenchy",
         "https://www.dazeddigital.com/fashion/article/58468/1/big-bang-1997-palais-galliera-paris-exhibition-gaultier-margiela-mcqueen",
@@ -277,6 +277,13 @@
       "in": "theory",
       "sources": [
         "https://www.bloomsbury.com/uk/japanese-revolution-in-paris-fashion-9781859738153/"
+      ]
+    },
+    {
+      "claim": "In December 2000 Gucci Group bought 51 percent of Alexander McQueen’s business, with McQueen becoming creative director of the venture and continuing at Givenchy until the contract ended",
+      "in": "strategy",
+      "sources": [
+        "https://www.rte.ie/entertainment/2000/1205/392639-mcqueen/"
       ]
     }
   ],

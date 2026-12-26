@@ -214,7 +214,7 @@
     },
     {
       "claim": "Velvet hip-huggers and jewel-toned satin shirts unbuttoned down the chest",
-      "in": "summary, strategy, critique, hotspots",
+      "in": "summary, provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci",
         "https://www.dazeddigital.com/fashion/article/24492/1/tom-ford-opens-up-about-his-landmark-gucci-aw95-collection",
@@ -224,7 +224,7 @@
     },
     {
       "claim": "Horsebit loafers with a glossy finish, a house classic",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci",
         "https://www.complex.com/style/a/skylar-bergl/tom-ford-cathy-horyn-gucci-interview-the-cut",
@@ -233,14 +233,14 @@
     },
     {
       "claim": "Ford said the waist had been stressed for several seasons by retro collections, that showing the hip looked new, and called it 'a very anti-retro collection'",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.nytimes.com/1995/03/07/style/review-fashion-a-retreat-from-retro-glamour.html"
       ]
     },
     {
       "claim": "Trousers low on the hips, close at the thigh, looser at the calf, covering the heel; few skirts; low-waisted dresses with hip belts and deep necklines; a thin chain belt with a charm (all also visible in the photos)",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.nytimes.com/1995/03/07/style/review-fashion-a-retreat-from-retro-glamour.html",
         "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/gucci/slideshow/collection"
@@ -285,6 +285,20 @@
       "in": "theory",
       "sources": [
         "https://www.timeshighereducation.com/books/arousal-la-mode/163413.article"
+      ]
+    },
+    {
+      "claim": "Investcorp took full ownership of Gucci in 1993 and in October 1995 made an initial public offering, selling a 30 percent stake",
+      "in": "strategy",
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/gucci-group-n-v-history/"
+      ]
+    },
+    {
+      "claim": "Gucci had revenues of about 500 million dollars in 1995",
+      "in": "strategy",
+      "sources": [
+        "https://www.khaleejtimes.com/lifestyle/fashion/how-tom-ford-redefined-brand-gucci"
       ]
     }
   ],

@@ -25,9 +25,18 @@
       "sources": [
         "https://www.abdn.ac.uk/people/tim.ingold/"
       ]
+    },
+    {
+      "claim": "The company dates its first fragrance to March 1992 and the launch of Pleats Please Issey Miyake to February 1994, with the first overseas Pleats Please store in Paris in March 1996 and a New York store in May 1998",
+      "in": "strategy",
+      "sources": [
+        "https://us.isseymiyake.com/blogs/corporate/history"
+      ]
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "The line’s date is given as 1993 in some accounts and February 1994 in the company’s own history"
+  ],
   "unread": [],
   "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
 }

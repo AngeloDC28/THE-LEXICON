@@ -164,7 +164,7 @@
     },
     {
       "claim": "French couture technique set beside English tailoring, with clashing clan tartans; double-breasted suiting with tartan mini kilts and oversized tam o'shanters",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.viviennewestwood.com/westwood-world/heritage/westwood-heritage--tartan/",
         "https://sites.fitnyc.edu/depts/museum/Arbitersofstyle/westwood.htm",
@@ -188,7 +188,7 @@
     },
     {
       "claim": "Naomi Campbell fell on the runway during the show, in bright blue imitation crocodile platform shoes tied with silk ribbons",
-      "in": "summary, provenance, strategy, hotspot 12.3",
+      "in": "summary, provenance, hotspot 12.3",
       "sources": [
         "https://collections.vam.ac.uk/item/O85360/super-elevated-gillie-pair-of-platform-vivienne-westwood",
         "https://www.vam.ac.uk/articles/unboxing-naomi-campbells-platform-shoes",
@@ -231,7 +231,7 @@
     },
     {
       "claim": "The shoe is the 'Super Elevated Gillie'; it draws on raised shoes of the 18th and 19th centuries; heel over 20 cm (21 or 28 cm, see conflicts)",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://collections.vam.ac.uk/item/O85360/super-elevated-gillie-pair-of-platform-vivienne-westwood",
         "https://krdo.com/news/2025/06/19/towering-heels-epic-fall-remember-when-naomi-campbell-turned-a-catwalk-catastrophe-into-career-gold/"
@@ -239,7 +239,7 @@
     },
     {
       "claim": "A V&A curator described the platforms as putting women on a pedestal; the shoes needed a courageous wearer",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://krdo.com/news/2025/06/19/towering-heels-epic-fall-remember-when-naomi-campbell-turned-a-catwalk-catastrophe-into-career-gold/",
         "https://collections.vam.ac.uk/item/O85360/super-elevated-gillie-pair-of-platform-vivienne-westwood"
@@ -247,7 +247,7 @@
     },
     {
       "claim": "Campbell and Westwood both blamed the rubber stockings for the fall",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://collections.vam.ac.uk/item/O85360/super-elevated-gillie-pair-of-platform-vivienne-westwood",
         "https://krdo.com/news/2025/06/19/towering-heels-epic-fall-remember-when-naomi-campbell-turned-a-catwalk-catastrophe-into-career-gold/"
@@ -255,7 +255,7 @@
     },
     {
       "claim": "Museum pieces: a suit in multicoloured wool tartans and black velvet, asymmetric, with mixed tartans (FIT); a jacket, waistcoat, kilt, shawl, leg warmers and shoes in tartan wool, velvet and metallic thread (NGV)",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://sites.fitnyc.edu/depts/museum/Arbitersofstyle/westwood.htm",
         "https://www.ngv.vic.gov.au/explore/collection/work/155688"
@@ -263,7 +263,7 @@
     },
     {
       "claim": "The visible looks: floor-length coats, tall hats, stoles and capes, ball gowns with boned bodices and tulle skirts, a bride in a tartan wedding dress, a shopping bag reading \"Open 24 hrs\" in the opening look",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-1993-ready-to-wear/vivienne-westwood/slideshow/collection"
       ]
@@ -294,6 +294,13 @@
       "in": "theory",
       "sources": [
         "https://www.bloomsbury.com/uk/fashioning-london-9781350400276/"
+      ]
+    },
+    {
+      "claim": "The house dates its Davies Street boutique to December 1990 and records that Westwood was British Designer of the Year in 1990 and 1991",
+      "in": "strategy",
+      "sources": [
+        "https://www.viviennewestwood.com/westwood-world/the-story-so-far"
       ]
     }
   ],

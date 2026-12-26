@@ -189,7 +189,7 @@
     },
     {
       "claim": "Kouyaté recycled sports fabrics, synthetics that do not biodegrade; he wanted a sports wardrobe for women; football shirts became blouses or jackets, a dress became a jumpsuit, a T-shirt became a skirt; he prized stretch for comfort",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet/slideshow/collection"
@@ -197,7 +197,7 @@
     },
     {
       "claim": "He collaborated with Puma in 1995 (for spring 1995), an early crossover between a designer label and a sportswear brand",
-      "in": "summary, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
         "https://www.interviewmagazine.com/fashion/keke-palmer-talks-to-designer-lamine-kouyate-about-his-prophetic-label",
@@ -206,7 +206,7 @@
     },
     {
       "claim": "His practice is rooted in African traditions of reuse, alteration and customisation of clothes made elsewhere",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
         "https://andam.fr/en/laureats/xuly-bet/",
@@ -216,7 +216,7 @@
     },
     {
       "claim": "He built clothes from flea-market and thrift-shop clothing, often one of a kind; visible seams and outside labels became trademarks",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://fashionmuseum.fitnyc.edu/people/5095/xulybet/objects",
         "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/kouyate-lamine"
@@ -224,7 +224,7 @@
     },
     {
       "claim": "Prints: the baby's head with the band FFF; the dog of the artist Aurèle Ricard; a skirt with the dictionary definitions of chien; a crop top reading N'Doumbelane, the city of animals in West African stories; a skirt with 100 Dakar, Senegalese graphic artists",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet/slideshow/collection"
@@ -232,7 +232,7 @@
     },
     {
       "claim": "The label's motto was Funkin' Fashion; Kouyaté links funk to music made by Black people for themselves, a freeing energy",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/xulybet",
         "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/kouyate-lamine",
@@ -275,6 +275,13 @@
       "in": "theory",
       "sources": [
         "https://www.ucpress.edu/books/the-practice-of-everyday-life/paper"
+      ]
+    },
+    {
+      "claim": "In 1996 Kouyaté opened boutiques in Paris and New York, was included in the 3 Suisses catalogue, and won an ANDAM fellowship that enabled mass production of some designs that had been one of a kind",
+      "in": "strategy",
+      "sources": [
+        "https://andam.fr/en/laureats/xuly-bet/"
       ]
     }
   ],
