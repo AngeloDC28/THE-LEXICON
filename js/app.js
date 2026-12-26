@@ -10,31 +10,31 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=bce42da1';
+import { imageDimensions } from './modules/image-dimensions.js?v=932d18b1';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=bce42da1';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=932d18b1';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=bce42da1';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=bce42da1';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=bce42da1';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=bce42da1';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=bce42da1';
+import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=932d18b1';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=932d18b1';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=932d18b1';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=932d18b1';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=932d18b1';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=bce42da1';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=bce42da1';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=bce42da1';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=bce42da1';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=bce42da1';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=bce42da1';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=bce42da1';
-import { getTranslation, supportedLanguages, loadLanguage, translations } from './modules/translations.js?v=bce42da1';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=bce42da1';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=bce42da1';
-import { renderGlossaryModal } from './modules/glossary.js?v=bce42da1';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=bce42da1';
-import { pickHeroEntries } from './modules/hero-picks.js?v=bce42da1';
-import { safeCover } from './modules/categories.js?v=bce42da1';
+import { switchView } from './modules/navigation.js?v=932d18b1';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=932d18b1';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=932d18b1';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=932d18b1';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=932d18b1';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=932d18b1';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=932d18b1';
+import { getTranslation, supportedLanguages, loadLanguage, translations } from './modules/translations.js?v=932d18b1';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=932d18b1';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=932d18b1';
+import { renderGlossaryModal } from './modules/glossary.js?v=932d18b1';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=932d18b1';
+import { pickHeroEntries } from './modules/hero-picks.js?v=932d18b1';
+import { safeCover } from './modules/categories.js?v=932d18b1';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,7 +83,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=bce42da1');
+  const { archiveData: staticData } = await import('../database.js?v=932d18b1');
   archiveData = staticData;
   setYearBounds(archiveData);
   for (const id of ['mbs-year-min', 'mbs-year-max']) {
@@ -778,7 +778,7 @@ async function fillAboutModal() {
   if (!body || _aboutFilled) return;
   _aboutFilled = true;
   try {
-    const { aboutHtml } = await import('./modules/about-content.js?v=bce42da1');
+    const { aboutHtml } = await import('./modules/about-content.js?v=932d18b1');
     const years = archiveData.map(e => e.year).filter(Boolean);
     const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
     body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });
@@ -1745,15 +1745,17 @@ function setupEventListeners() {
   $('mobile-sheet-backdrop')?.addEventListener('click', closeMobileSheet);
 
   // Chip toggle in bottom sheet
-  document.querySelectorAll('.mbs-chip').forEach(chip => {
+  document.querySelectorAll('.mbs-chip[data-mbs-filter]').forEach(chip => {
     chip.addEventListener('click', () => {
       const filterKey = chip.dataset.mbsFilter;
       const val = chip.dataset.mbsVal;
       const current = AppState.filters[filterKey] || '';
       const activeVals = current.split('|').map(s => s.trim()).filter(Boolean);
-      const idx = activeVals.indexOf(val);
-      if (idx >= 0) { activeVals.splice(idx, 1); } else { activeVals.push(val); }
-      AppState.filters[filterKey] = activeVals.length ? activeVals.join('|') : null;
+      // A theme button's value lists every topic filed under it, pipe-separated.
+      const parts = val.split('|');
+      const on = parts.every(p => activeVals.includes(p));
+      const next = activeVals.filter(v => !parts.includes(v)).concat(on ? [] : parts);
+      AppState.filters[filterKey] = next.length ? next.join('|') : null;
       syncMobileSheetChips();
       updateMobileSheetUrl();
       updateMbsResultCount();
@@ -1803,12 +1805,12 @@ function setupEventListeners() {
 
 // ── Mobile bottom-sheet helpers ──────────────────────────────────────
 function syncMobileSheetChips() {
-  document.querySelectorAll('.mbs-chip').forEach(chip => {
+  document.querySelectorAll('.mbs-chip[data-mbs-filter]').forEach(chip => {
     const filterKey = chip.dataset.mbsFilter;
     const val = chip.dataset.mbsVal;
     const current = AppState.filters[filterKey] || '';
     const activeVals = current.split('|').map(s => s.trim()).filter(Boolean);
-    const isActive = activeVals.includes(val);
+    const isActive = val.split('|').every(p => activeVals.includes(p));
     chip.classList.toggle('active', isActive);
     chip.setAttribute('aria-pressed', String(isActive));
   });

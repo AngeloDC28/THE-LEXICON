@@ -182,7 +182,7 @@ function _resetEntryMetaTags() {
   setMeta('meta[property="og:type"]',        'content', 'website');
   setMeta('meta[name="description"]',        'content', 'A research archive mapping fashion history, visual culture, and the lineage of ideas — indexed by analytical category, not just designer.');
   setMeta('meta[name="twitter:title"]',      'content', 'THE LEXICON — fashion history, indexed analytically');
-  setMeta('meta[name="twitter:description"]','content', '45 landmark collections, decoded by category, designer, era, and movement. A research archive for fashion history and visual culture.');
+  setMeta('meta[name="twitter:description"]','content', 'Landmark collections, decoded by category, designer, era, and movement. A research archive for fashion history and visual culture.');
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.setAttribute('href', window.location.origin + '/');
 }

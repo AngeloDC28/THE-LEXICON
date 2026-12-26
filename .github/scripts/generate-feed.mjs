@@ -58,7 +58,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
   <channel>
     <title>THE LEXICON</title>
     <link>${BASE}/</link>
-    <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. 45 landmark collections annotated by analytical category, designer, era, and movement.</description>
+    <description>A research archive mapping fashion history, visual culture, and the lineage of ideas. Landmark collections annotated by analytical category, designer, era, and movement.</description>
     <language>en-gb</language>
     <atom:link href="${BASE}/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>${BUILT}</lastBuildDate>
