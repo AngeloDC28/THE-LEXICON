@@ -1,0 +1,464 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lake-ss27",
+  "title": "Francesca Lake SS 2027",
+  "subtitle": "Wake the Town",
+  "year": 2027,
+  "season": "SS",
+  "published": "2026-12-26",
+  "summary_plain": "For her first runway show, Francesca Lake sent a Jamaican procession past two heavy church doors. Market women carried bananas like parasols, soldiers wore denim, and a funeral wake turned into a party for the living.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Chiffon Bell Hood",
+          "description": "Cream chiffon covers the head and swells to the elbows like a closed flower."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Finely Pleated Column",
+          "description": "Hundreds of narrow folds run down to the bare feet."
+        },
+        {
+          "x": 33,
+          "y": 68,
+          "label": "Loose Side Train",
+          "description": "A sheer white panel drifts from the hip and trails behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Black Satin Ruff",
+          "description": "Shiny folds stand around the neck like the petals of a dark flower."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Tooled Leather Waist",
+          "description": "Carved lettering and stitching decorate a deep waistband."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Snake Leather Trousers",
+          "description": "A scaled surface catches the light down long, flared legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Yellow Balloon Top",
+          "description": "Gathered chiffon floats around the arms and ends above the waist."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Crinkled Skirt",
+          "description": "Thin ridges run down the cloth like the veins of a leaf."
+        },
+        {
+          "x": 51,
+          "y": 79,
+          "label": "Gathered Round Hem",
+          "description": "The skirt fills with air and closes softly above the ankles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 12,
+          "label": "Feathered Black Tricorne",
+          "description": "A three-cornered hat with tall feathers brings an old uniform to a denim suit."
+        },
+        {
+          "x": 55,
+          "y": 35,
+          "label": "Ribbed Denim Folds",
+          "description": "Bands of blue cloth are pulled across the chest like ribs."
+        },
+        {
+          "x": 63,
+          "y": 66,
+          "label": "Lace Edged Handkerchief",
+          "description": "A white handkerchief hangs from the back pocket and softens the jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Face High Collar",
+          "description": "A stiff leather collar rises to the mouth and hides half the face."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Ripped Peplum",
+          "description": "The jacket is cut to the waist and torn at the edge like bark."
+        },
+        {
+          "x": 41,
+          "y": 79,
+          "label": "Ragged Leather Hem",
+          "description": "Long shreds of orange leather flutter around the calves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-06.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 24,
+          "label": "Giant Veined Hood",
+          "description": "A huge yellow hood falls past the shoulders and becomes part of the jacket."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "White Zip Panel",
+          "description": "Pale panels run through the marbled surface like roots."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Wide Black Trousers",
+          "description": "Very loose trousers make a calm base for the loud top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 16,
+          "label": "Stacked Shirt Collars",
+          "description": "Two pale collars stand up around the chin like folded paper."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Scaled Ivory Jacket",
+          "description": "Strong shoulders and a small waist give a reptile surface the cut of a good suit."
+        },
+        {
+          "x": 30,
+          "y": 62,
+          "label": "Dark Woven Bag",
+          "description": "A large soft bag hangs from the hand like a market basket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-08.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 9,
+          "label": "Three Cornered Hat",
+          "description": "Black feathers burst from one side of a stiff military hat."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Strapped Yellow Front",
+          "description": "Rows of tabs close the marbled jacket in the way of an old uniform."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Barrel Shaped Jeans",
+          "description": "Curved seams push the denim outward around each leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pearl Covered Bodice",
+          "description": "White and yellow beads are packed so tightly that they look like coral."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Pale Blue Gloves",
+          "description": "Long smooth gloves add the manners of a formal ball."
+        },
+        {
+          "x": 57,
+          "y": 63,
+          "label": "Crocheted Tablecloth Skirt",
+          "description": "Doily patterns and torn cream strips are tied around the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Pearl and Tulle Collar",
+          "description": "A yellow and white collar spreads over the shoulders above a frill of net."
+        },
+        {
+          "x": 34,
+          "y": 39,
+          "label": "Long Black Gloves",
+          "description": "Leather gloves reach the upper arm like armour."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Curved Leather Trousers",
+          "description": "Seams bend around the legs and open at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 11,
+          "label": "White Crochet Cap",
+          "description": "A lace cap covers the eyes and turns a household craft into a mask."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Orange Corset Waist",
+          "description": "Tight panels press the crumpled jacket against the body."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Bursting White Net",
+          "description": "Net escapes from under the jacket as if something inside had grown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Black Shoulder Ruffles",
+          "description": "Two deep frills cover the arms and leave the shoulders free."
+        },
+        {
+          "x": 61,
+          "y": 45,
+          "label": "Black Banana Bunch",
+          "description": "A sculpted bunch of bananas is held like an evening bag."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Mourning Crinoline",
+          "description": "Dark cloth stretches over a skirt so wide that it fills the runway."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lake-ss27/lake-ss27-13.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 33,
+          "label": "Bananas as Parasol",
+          "description": "A white bunch of bananas is lifted daintily, like a lady's sunshade."
+        },
+        {
+          "x": 21,
+          "y": 70,
+          "label": "Pillow Under the Tiers",
+          "description": "A frilled pillow sits on the hip and makes the great skirt even wider."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "White Cotton Tiers",
+          "description": "Rows of lace and frills recall Sunday dress on an enormous scale."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Francesca Lake",
+    "designer": "Francesca Lake",
+    "era": "2020s",
+    "politics": "Colonialism & Diaspora | Class & Taste",
+    "theories": "Globalisation and Diaspora | Class Distinctions and Signalling",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Leather & Skins | Lace, Tulle & Sheers | Denim | Feathers & Organic Matter",
+    "geography": "London",
+    "anatomy": "Monolithic Massing | Historical Pastiche | Bodily Obfuscation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Francesca Lake was born in Kingston, Jamaica. She studied cultural studies at the University of the West Indies, then took a master's degree in fashion at Central Saint Martins in London. Her graduate collection of 2023 was called Church and the Dancehall. She started her label in 2024 and works between London and Kingston.\n\nTwo earlier collections appeared in the DiscoveryLab programme of the British Fashion Council, and Wake the Town was her first runway show. It opened London Fashion Week in September 2026, in the basement of 180 The Strand, with support from the council's NEWGEN programme. The show ran twice. Around the runway stood an exhibition of her sculptures and poems, although half of the sculptures were still held at customs about an hour before the start.\n\nThe title comes from a Jamaican toasting song, and it also points to the wake, a gathering for the dead that celebrates a life. The models came out of a pair of oak church doors against red walls. The first looks are soft chiffon shapes (looks 1 and 3). Then come leather printed or carved like snakeskin (looks 2 and 7), denim with curling patterns (looks 4 and 8), pearl embroidery (looks 9 and 10) and torn orange leather (look 5). Two enormous skirts close the procession (looks 12 and 13).\n\nThe woman in white holds a bunch of bananas. Lake based her on a postcard from 1919 that shows market women in Kingston. Other pieces refer to Marcus Garvey and to a Jamaican militia of the 18th century.",
+    "strategy": "Lake did things in an unusual order. Famous people wore her clothes before most shops had heard of her. Erykah Badu contacted her directly and wore her pieces around the Met Gala in 2024, and Rihanna has worn her work too. That brought attention that a young label could never pay for.\n\nThe shop side came next. The autumn 2025 collection was sold by H. Lorenzo, with dyed peplums, sandblasted denim and shiny durags. Lake has also built a small business in denim, carved leather tailoring and private orders.\n\nThe runway show brought these two sides together. The big skirts are made for photographs and for museums. The jeans, the snake leather and the ivory jacket (looks 2, 4 and 7) are things that a customer can actually wear. Placing her poems and sculptures around the room told guests that the label is about ideas as well as products, and people stayed to read.\n\nIt was still a risky plan. A show like this costs a great deal in work, and sculptures stuck at customs are the kind of problem that a small team has to solve alone.\n\nNo sales figures have been published. Our verdict is that the debut worked as an introduction, because it gave the name Lake a clear picture and a clear subject. The harder part is ahead. She has said that she wants more simple ready-to-wear, menswear and T-shirts, and those will have to carry the same voice at a much lower volume.",
+    "critique": "This is one of the strongest first shows in our archive, because it is funny and serious at the same moment.\n\nThe proof is the last pair. Look 13 has all the signs of an elegant lady, with a high frill, a tight bodice and a skirt as wide as a carriage. Then you see that the skirt is stuffed with pillows and that the parasol is a bunch of bananas. The joke is not on the woman. It is on the idea that grace belongs to those who never carried anything. Look 12, in black, repeats the shape for mourning and gives it a different weight.\n\nIt would be easy to describe this as costume. We don't agree, because the plain pieces hold up without the hats. The orange leather suit (look 5) is cut to a sharp waist and then ripped along every edge, so control and damage sit in one garment. The denim jacket in look 4 pulls its folds across the chest like ribs.\n\nThe weak spot is quantity. Tricornes, veils, coloured wigs, gloves and pearls compete in the middle of the show, and look 9 carries almost all of them. A few of the references are also hard to see without help. Nobody will guess an 18th century militia from a yellow jacket.\n\nStill, Lake makes the working women of Kingston the most splendid people in the room, and she does it without pity. We expect this show to be remembered as the beginning of something.",
+    "theory": "Carolyn Cooper is a Jamaican scholar of literature who taught at the University of the West Indies. She shocked many people by treating dancehall, the loud music of Kingston's poorer districts, as something worth studying as closely as poetry.\n\nHer best-known book is Noises in the Blood (1993). It asks who decides what is vulgar. In Jamaica, songs and dances that speak openly about sex are called slackness, which means loose or indecent behaviour. Cooper answers that this word does a job. It marks the culture of poor Black people, and above all of women, as low, and so it keeps respectable people at the top. She followed it with Sound Clash (2004), where she reads dancehall as an argument about class.\n\nHer simplest example is a dance. When wealthier people move their hips in a carnival parade, it is called sexy. When women do the same downtown, it is called slack. The movement hasn't changed. The address has.\n\nFashion works like this every day. The same tight trousers or long nails can look daring on one person and cheap on another, because we judge the wearer's class along with the clothes.\n\nLake studied cultural studies at the university where Cooper taught, and this show plays with the same border. Look 13 gives a market woman the skirt of an aristocrat, because Lake wants to show how thin the line between them is. Look 11 puts a crocheted cap, which belongs to a tidy home, above a tight orange corset. The church doors stand behind all of it, so the respectable place and the noisy one share a single stage.\n\nThere are limits. Cooper writes about words and songs, and she has said herself that lyrics are her subject, not costume. One reader who admired her courage also found some of her arguments thin. No source tells us that Lake had these books in mind."
+  },
+  "vibes": [
+    "banana bunches",
+    "church doors",
+    "feathered tricornes",
+    "torn orange leather",
+    "celebration of life"
+  ],
+  "photo_credit": "Courtesy of Francesca Lake",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/francesca-lake/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Francesca Lake Spring 2027 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-09-18",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/francesca-lake",
+      "type": "review",
+      "note": "Review with the designer on the title, the postcard and her aims. Subscriber access."
+    },
+    {
+      "title": "Francesca Lake Spring 2027 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/francesca-lake/slideshow/collection",
+      "type": "archive",
+      "note": "16 runway photos, courtesy of the label."
+    },
+    {
+      "author": "Isobel Van Dyke, Elliot Hoste",
+      "title": "Here's everything you missed at London Fashion Week SS27",
+      "publication": "Dazed",
+      "date": "2026-09-23",
+      "url": "https://www.dazeddigital.com/fashion/article/71029/1/london-fashion-week-ss27-lfw-round-up-selasi-mulberry-christopher-kane",
+      "type": "review",
+      "note": "On the room, the two runs and the clothes."
+    },
+    {
+      "author": "Elliot Hoste",
+      "title": "Francesca Lake's Jamaican maximalism is here to transform fashion",
+      "publication": "Dazed",
+      "date": "2025-08-13",
+      "url": "https://www.dazeddigital.com/fashion/article/68413/1/francesca-lake-central-saint-martins-grad-jamaica-erykah-badu-met-gala",
+      "type": "interview",
+      "note": "On her studies, first shop and Erykah Badu."
+    },
+    {
+      "author": "Miriam Bouteba",
+      "title": "Francesca Lake",
+      "publication": "Nataal",
+      "date": "2024-02-15",
+      "url": "https://nataal.com/francesca-lake",
+      "type": "interview",
+      "note": "On her graduate work and two studios."
+    },
+    {
+      "author": "Youngkyoung Cho",
+      "title": "Interview with Francesca Lake (in Korean)",
+      "publication": "Vogue Korea",
+      "date": "2026-10-20",
+      "url": "https://www.vogue.co.kr/?p=879180",
+      "type": "interview",
+      "note": "On the exhibition, customs and headpieces."
+    },
+    {
+      "author": "Manish Mishra",
+      "title": "Fashion's Newest Stars Sparkle In London",
+      "publication": "ELLE India",
+      "date": "2026-10-06",
+      "url": "https://elle.in/fashion/fashions-newest-stars-sparkle-in-london-12624622",
+      "type": "article",
+      "note": "On NEWGEN and the themes of the show."
+    },
+    {
+      "author": "Sylvia Shoshan",
+      "title": "The Emerging Designers To Watch at London Fashion Week SS27",
+      "publication": "Hypebae",
+      "date": "2026-09-15",
+      "url": "https://hypebae.com/2026/9/emerging-designers-fashion-week-ss27-leo-prothmann-geordie-campbell-agro-studio",
+      "type": "article",
+      "note": "On her media and famous wearers."
+    },
+    {
+      "author": "Gee NY",
+      "title": "Profile of Francesca Lake",
+      "publication": "Shine My Crown",
+      "date": "2026-01-08",
+      "url": "https://shinemycrown.com/?p=84563",
+      "type": "article",
+      "note": "On the start of the label and plans for simpler clothes."
+    },
+    {
+      "title": "DiscoveryLab presents Francesca Lake",
+      "publication": "British Fashion Council",
+      "url": "https://londonfashionweek.co.uk/schedule/1940/discoverylab-presents-francesca-lake",
+      "type": "press-release",
+      "note": "Schedule page for an earlier collection."
+    },
+    {
+      "author": "Kwame Dawes",
+      "title": "Sound and fury",
+      "publication": "Caribbean Beat",
+      "date": "2005-05",
+      "url": "https://www.caribbean-beat.com/online-exclusives/sound-and-fury",
+      "type": "review",
+      "note": "A long, mixed review of Sound Clash."
+    },
+    {
+      "author": "Jérémie Kroubo Dagnini",
+      "title": "An insight into Jamaican music: interview with Carolyn Cooper",
+      "publication": "Small Axe",
+      "date": "2010-10",
+      "url": "https://smallaxe.net/sxsalon/interviews/insight-jamaican-music-interview-carolyn-cooper",
+      "type": "interview",
+      "note": "Cooper on her books and her university."
+    },
+    {
+      "author": "Carolyn Cooper",
+      "title": "Noises in the Blood",
+      "publication": "Duke University Press",
+      "url": "https://www.dukeupress.edu/Noises-in-the-Blood",
+      "type": "book",
+      "note": "Publisher page for the American edition of the book of 1993."
+    },
+    {
+      "author": "Cecile Clayton",
+      "title": "Celebrating 20th anniversary of Carolyn Cooper's book Sound Clash",
+      "publication": "The Gleaner",
+      "date": "2024-09-22",
+      "url": "https://past.jamaica-gleaner.com/article/art-leisure/20240922/celebrating-20th-anniversary-carolyn-coopers-book-sound-clash",
+      "type": "article",
+      "note": "On slackness uptown and downtown, and on her focus on lyrics."
+    }
+  ]
+}

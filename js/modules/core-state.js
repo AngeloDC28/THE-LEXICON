@@ -102,7 +102,7 @@ export const taxonomyData = {
     'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dolce & Gabbana','Donna Karan',
     'Dries Van Noten','Dsquared2','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fashion East','Fear of God',
-    'Fendi','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
+    'Fendi','Francesca Lake','Ganni','Gareth Pugh','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci',
     'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Issey Miyake',
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lanvin','Loewe','Loro Piana',
@@ -119,11 +119,11 @@ export const taxonomyData = {
     'Aaron Esh','Alber Elbaz','Alessandra Rich','Alessandro Michele',
     'Alexander McQueen','Ann Demeulemeester','Arnaud Vaillant','Becca McCharen-Tran',
     'Bora Aksu','Calvin Klein','Charlie Constantinou','Christian Lacroix',
-    'Christopher Kane','Craig Green','Daniel Fletcher','Daniel Lee',
-    'Daniel Roseberry','Demna Gvasalia','Dimitra Petsa','Domenico Dolce',
+    'Christopher Kane','Craig Green','Dan Caten','Daniel Fletcher','Daniel Lee',
+    'Daniel Roseberry','Dean Caten','Demna Gvasalia','Dimitra Petsa','Domenico Dolce',
     'Dries Van Noten','Edeline Lee','Elie Saab','Emilia Wickstead',
     'Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Foday Dumbuya',
-    'Gareth Pugh','Gianni Versace','Giorgio Armani','Gosha Rubchinskiy',
+    'Francesca Lake','Gareth Pugh','Gianni Versace','Giorgio Armani','Gosha Rubchinskiy',
     'Haider Ackermann','Hannah Rose Dalton','Harris Reed','Hedi Slimane',
     'Helmut Lang','Hussein Chalayan','Iris van Herpen','Issey Miyake',
     'Jack McCollough','Jake Burt','Jean Paul Gaultier','Jeremy Scott',
@@ -178,7 +178,7 @@ export const taxonomyData = {
     'Distressed & Coated Fabrics','3D Printing & Smart Textiles'
   ],
   geography: [
-    'London', 'Paris', 'Milan', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad'
+    'London', 'Paris', 'Milan', 'Rome', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad'
   ],
   format: [
     'Runway', 'Theatrical Show', 'Live Performance', 'Site-Specific', 'Immersive Set', 'Street Show', 'Salon Presentation', 'Lookbook', 'Digital Release'

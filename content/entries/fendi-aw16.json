@@ -1,0 +1,616 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fendi-aw16",
+  "title": "Fendi Haute Fourrure AW 2016",
+  "subtitle": "Legends and Fairy Tales",
+  "year": 2016,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "For its 90th birthday Fendi built a clear runway over the water of the Trevi Fountain in Rome. Karl Lagerfeld filled it with fairy tale forests, castles and princesses, many of them cut from fur.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Velvety Blue Coat",
+          "description": "A small buttoned bodice gives the coat the shape of an old doll."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Skirt of Dark Petals",
+          "description": "Rows of leaf shapes and tiny pink flowers cover the round skirt."
+        },
+        {
+          "x": 27,
+          "y": 61,
+          "label": "Striped Round Bag",
+          "description": "A ribbed ball hangs from the wrist like a lantern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 18,
+          "label": "Blue Frilled Collar",
+          "description": "A thick blue frill closes a cape so thin that it nearly disappears."
+        },
+        {
+          "x": 57,
+          "y": 50,
+          "label": "Embroidered Castle",
+          "description": "A yellow tower with many windows stands on the side of the skirt."
+        },
+        {
+          "x": 37,
+          "y": 66,
+          "label": "Climbing Pink Flowers",
+          "description": "Raised blossoms run down the front like a plant on a wall."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 24,
+          "label": "Pink Ribbon Ties",
+          "description": "Soft ribbons close the coat in place of buttons."
+        },
+        {
+          "x": 28,
+          "y": 48,
+          "label": "Fluffy Fur Cuff",
+          "description": "A ball of pink fur ends a sleeve with a flat, wavy shine."
+        },
+        {
+          "x": 35,
+          "y": 63,
+          "label": "Jewelled Hip Panel",
+          "description": "Coloured stones form a pattern like the clasp of an old book."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Leaf Pattern in Fur",
+          "description": "Golden leaves curl over a pale ground and look like carved wood."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Tied Gold Belt",
+          "description": "A simple bow holds the small waist between two full shapes."
+        },
+        {
+          "x": 38,
+          "y": 64,
+          "label": "Double Layered Skirt",
+          "description": "A shorter coat opens over a longer one in the same pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Pink Spotted Fur",
+          "description": "Lynx is dyed pale pink, and its black marks look like brush strokes."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Daisy Covered Crochet",
+          "description": "Little white flowers are scattered on an open, stretchy skirt."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Large Fur Blossoms",
+          "description": "Big soft flowers gather near the hem, as if they had fallen there."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "White Fluffy Tiers",
+          "description": "Bands of long hair circle a cape that hides the arms."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Sinking Pink Colour",
+          "description": "The white turns slowly pink, like snow at sunset."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Black Curly Hem",
+          "description": "A thick dark edge gives the light cape a firm ending."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Roses on the Lapel",
+          "description": "Pink roses cut from fur bloom at the neck of a slim coat."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Trailing Green Leaves",
+          "description": "Flat leaves wander down the front in a loose line."
+        },
+        {
+          "x": 34,
+          "y": 65,
+          "label": "Small Beaded Pouch",
+          "description": "A green net bag swings from two thin handles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Lace Cut From Lamb",
+          "description": "Thousands of small holes turn a heavy skin into something like lace."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Flower Tracery Yoke",
+          "description": "Pale flowers climb over the bare shoulders and down the arms."
+        },
+        {
+          "x": 50,
+          "y": 87,
+          "label": "Curled Rose Hem",
+          "description": "The fur is rolled into small roses just above the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-09.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 21,
+          "label": "Blue and Brown Patches",
+          "description": "Dark pieces are set into the white collar like stains of ink."
+        },
+        {
+          "x": 33,
+          "y": 43,
+          "label": "Wide Spotted Sleeve",
+          "description": "Long spotted fur makes the arm as broad as the body."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Black Fur Band",
+          "description": "One dark stripe divides the coat and stops it from floating away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Coloured Fur Spots",
+          "description": "Green, red and gold circles glow in a short black jacket."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Trees on Black Net",
+          "description": "Pale trunks appear through dark cloth like a wood at night."
+        },
+        {
+          "x": 52,
+          "y": 84,
+          "label": "Flower Meadow Hem",
+          "description": "Blue and white flowers grow upwards from the edge of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Velvet Cloud Yoke",
+          "description": "Curved black lines on the chest look like clouds before a storm."
+        },
+        {
+          "x": 53,
+          "y": 50,
+          "label": "Mosaic Bird",
+          "description": "Small pieces of colour form a proud bird, like glass in a window."
+        },
+        {
+          "x": 50,
+          "y": 81,
+          "label": "Tufted Flower Border",
+          "description": "Red and pink tufts stand out from a green and gold ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 43,
+          "label": "White Drawn Figure",
+          "description": "Thick white lines draw a figure whose hair becomes the whole dress."
+        },
+        {
+          "x": 26,
+          "y": 65,
+          "label": "Red Net Bag",
+          "description": "A round red bag adds one strong dot of colour."
+        },
+        {
+          "x": 52,
+          "y": 81,
+          "label": "Poppies Among Threads",
+          "description": "Red flowers grow between long white strands near the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-13.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Patterned Short Cape",
+          "description": "A dark cape with slanting marks opens like a pair of curtains."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Pale Standing Trees",
+          "description": "Tall grey lines rise on the dress like figures or trunks in fog."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Tufts at the Hem",
+          "description": "White, red and blue tufts turn the edge into a flower bed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Green Fur Collar",
+          "description": "A broad striped collar rests on the shoulders and ties at the side."
+        },
+        {
+          "x": 61,
+          "y": 44,
+          "label": "Fur Moon",
+          "description": "A round white shape shines between dark trunks."
+        },
+        {
+          "x": 43,
+          "y": 66,
+          "label": "Budding Branch",
+          "description": "A thin branch with pink buds is set into the coat piece by piece."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Orange Flower Neckline",
+          "description": "Bright petals gather at the neck and shoulders of a grey dress."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Grey Branches",
+          "description": "Bare branches cross the dress like shadows on a wall."
+        },
+        {
+          "x": 46,
+          "y": 88,
+          "label": "Rising Tulips",
+          "description": "Soft pink buds on green stems grow up from the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 24,
+          "label": "White Fur Scarf",
+          "description": "A thin tube of white fur is tied in a bow and flies out sideways."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Dark Dripping Shapes",
+          "description": "Long green points run down the pale coat like wet paint or grass."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Spiked Fur Flowers",
+          "description": "Large flowers with sharp petals fill the lower part of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Night Blue Fading",
+          "description": "Deep blue fur becomes lighter towards the hem, like a sky before morning."
+        },
+        {
+          "x": 43,
+          "y": 56,
+          "label": "Curled Brown Shape",
+          "description": "A thick brown curve lies on the pale ground like the neck of an animal."
+        },
+        {
+          "x": 64,
+          "y": 55,
+          "label": "Leaves and Roses",
+          "description": "Dark leaves and pale roses frame the coat on both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Yellow Crowned Bird",
+          "description": "A bright crested figure rises across the chest of a pink coat."
+        },
+        {
+          "x": 57,
+          "y": 63,
+          "label": "Pale Princess",
+          "description": "A white gown is drawn in fur and seems to move as the coat does."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Branches at the Shoulders",
+          "description": "Brown twigs lie around the neck like a nest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-19.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Castle on the Bodice",
+          "description": "Red roofs and towers climb from the waist to the chest."
+        },
+        {
+          "x": 43,
+          "y": 61,
+          "label": "Knight on Horseback",
+          "description": "A rider with a red cross moves through the front of the skirt."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Dark Flower Ground",
+          "description": "Small flowers cover the black hem like the edge of an old carpet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw16/fendi-aw16-20.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Green Fur Shoulders",
+          "description": "Smooth dark green fur covers the top like a hill above a wood."
+        },
+        {
+          "x": 68,
+          "y": 43,
+          "label": "Hidden Great Bird",
+          "description": "A bird with a fan of feathers looks out from pale trees."
+        },
+        {
+          "x": 66,
+          "y": 75,
+          "label": "Pink Bell Flowers",
+          "description": "Rows of small pink flowers stand at the hem of the last cape."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Fendi",
+    "designer": "Karl Lagerfeld",
+    "era": "2010s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Narrative Curation | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Lace, Tulle & Sheers | Feathers & Organic Matter",
+    "geography": "Rome",
+    "anatomy": "Topographic Layering | Historical Pastiche",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Fendi was founded in Rome in the 1920s and became famous for fur. Karl Lagerfeld had designed for the house since 1965. In July 2015 it showed a couture collection of fur in Paris, under the name haute fourrure. For the house's 90th birthday the second one went home. It took place on 7 July 2016 at the Trevi Fountain, just after the couture shows in Paris, and guests were flown to Rome.\n\nFendi had paid for the restoration of the fountain. The work took about 17 months, cost around 2.2 million euros and ended in November 2015. For the show, a transparent runway was built over the pool, so the models seemed to walk on the water. There were 46 looks.\n\nLagerfeld called it Legends and Fairy Tales. He started from a book of 1914, East of the Sun and West of the Moon, with pictures by the Danish artist Kay Nielsen, and said that such northern stories were part of the mood of his childhood. The pictures appear on the clothes as woods, castles, knights and birds (looks 2, 11, 14 and 19).\n\nThe workmanship is extreme. A dress of rose Persian lamb was cut by hand with about 5,000 holes until it looked like lace (look 8). Tiny squares of mink were sewn into a forest in 1,200 hours. Flowers were cut from shaved mink and placed on lace, and a lynx jacket was dyed pale pink (look 5). High laced boots appear with nearly every outfit.",
+    "strategy": "Coats like these can only be sold to a few people, and that was never the point. This show was advertising for the name, and the fountain was the best part of the plan.\n\nThe house had been moving back to its Roman roots for some years. In 2015 it opened a new headquarters in a famous building in the city, and it paid for the Trevi repairs. Two million euros is a modest sum for a luxury group. For that price Fendi became part of the story of the city, and then received a stage that no rival had. It promised another 300,000 euros for four more fountains in 2016, and later supported the Borghese gallery.\n\nAn exhibition about the craft of the house opened in the headquarters at the same time. More than 100,000 people visited. That is important, because it let ordinary visitors into a birthday whose party was for invited guests.\n\nThe risk was fur. A small group protested near the show, and a birthday built on mink could only please people who already accepted it. Lagerfeld said openly that these clothes were for people with a special kind of life.\n\nThe parent group LVMH doesn't publish Fendi's sales, so no figure can be tied to the evening. Our verdict is that it worked extremely well. The cost was moderate and the pictures still travel. The price was a deeper bond with a material that many younger customers were starting to refuse.",
+    "critique": "This is one of the few big spectacles in which the clothes are better than the stage, and hardly anyone could see it.\n\nThe guests sat too far away. From there, look 14 is a dark coat with a pattern. Up close it is a wood at night, with a moon, thin trunks and pink buds, all made by joining pieces of fur. Look 20 hides a great bird among pale trees on a cape. This is painting with a material that has its own direction, shine and depth, and it is hard to think of anyone who did it better.\n\nThe best pieces keep a simple shape and let the picture speak. The yellow dress in look 19 is a plain bell with a castle on it, and that is enough. Look 6 has no story at all, only colour that sinks from white through pink to black, and it is just as magical.\n\nSome looks try too hard. Look 2 puts castles, flowers, dots and a frilled collar on a sheer cape. In look 13 the cape, the bow and the tufted hem all want to be first.\n\nMany people remember the walk on water as the achievement. We think that it was the easier part, because the fountain would make anything look important. The real achievement is that fur stops looking like wealth and starts looking like illustration.\n\nThat doesn't answer the hardest question. These are dead animals, used for wonder. The skill makes the question sharper, since so much patience was spent on a thing that didn't have to exist.",
+    "theory": "Pierre Nora was a French historian. Between 1984 and 1992 he edited a huge work in seven volumes called Les Lieux de mémoire, which means places of memory.\n\nHis idea is simple and a little sad. In the past, he says, people lived inside their memory. Traditions passed from parents to children, and nobody had to protect them. Modern life broke that chain. So we choose special places and things to hold the past for us. A place of memory can be a monument, but also a flag, a book or a recipe. We need such places because the living memory is gone.\n\nYou may have one at home. A grandmother's ring that nobody wears any more is kept in a box and shown on birthdays. The ring matters more now than when she used it every day.\n\nFashion houses do this all the time. They keep archives, celebrate anniversaries and go back to a founder's street, because a name with a past is worth more than a new one.\n\nThe Trevi Fountain was already a place of memory for Rome. By repairing it and then walking across it, Fendi tied its own 90 years to a much older story. The clothes do the same on a smaller scale. Look 11 and look 19 carry pictures from a children's book of 1914 in fur and thread, because a tale that parents once read aloud has become something precious to look at.\n\nThere are limits. Nora wrote about France and the nation, not about companies, and historians have said that his line between memory and history is too neat. His work also warns us. A monument can take the place of remembering. A beautiful evening at a fountain tells us what a house wants to be remembered for, and leaves out the rest."
+  },
+  "vibes": [
+    "walking on water",
+    "fur mosaics",
+    "fairy tale forests",
+    "laced boots",
+    "Roman summer night"
+  ],
+  "photo_credit": "Monica Feudi / indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2016-couture/fendi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Nicole Phelps",
+      "title": "Fendi Fall 2016 Couture",
+      "publication": "Vogue Runway",
+      "date": "2016-07-07",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-couture/fendi",
+      "type": "review",
+      "note": "Review with Lagerfeld on the book and the technique. Subscriber access."
+    },
+    {
+      "title": "Fendi Fall 2016 Couture: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2016-couture/fendi/slideshow/collection",
+      "type": "archive",
+      "note": "47 photos by Monica Feudi."
+    },
+    {
+      "author": "Ted Stansfield",
+      "title": "Models walk on water at Fendi's Trevi Fountain show",
+      "publication": "Dazed",
+      "date": "2016-07-08",
+      "url": "https://www.dazeddigital.com/fashion/article/31978/1/models-walk-on-water-at-fendi-s-trevi-fountain-show",
+      "type": "review",
+      "note": "On the punctured lamb coat, mink pieces and protesters."
+    },
+    {
+      "author": "Paige Reddinger",
+      "title": "Couture's Chic Finale: Fendi at the Trevi Fountain",
+      "publication": "Fashion Week Daily",
+      "date": "2016-07-08",
+      "url": "https://fashionweekdaily.com/coutures-chic-finale-fendi-at-the-trevi-fountain",
+      "type": "review",
+      "note": "On the book and the mood of childhood."
+    },
+    {
+      "author": "Kenneth Goh",
+      "title": "Couture Diaries: Celebrating #Fendi90Years At The Trevi Fountain",
+      "publication": "Harper's Bazaar Singapore",
+      "date": "2016-07-12",
+      "url": "https://www.harpersbazaar.com.sg/fashion/couture-diaries-fendi90years-at-the-trevi-fountain",
+      "type": "review",
+      "note": "On the evening and the 46 looks."
+    },
+    {
+      "author": "Gerald Tan",
+      "title": "Strokes Of Genius: Fendi Heads Into The Woods For Haute Fourrure",
+      "publication": "Harper's Bazaar Singapore",
+      "date": "2016-10-25",
+      "url": "https://www.harpersbazaar.com.sg/bazaar-15-years/15th-anniversary-fendi-haute-fourrure",
+      "type": "article",
+      "note": "On the fountain project and the exhibition."
+    },
+    {
+      "title": "Fendi takes over Rome's Trevi Fountain",
+      "publication": "Euronews",
+      "date": "2016-07-08",
+      "url": "https://www.euronews.com/culture/2016/07/08/fendi-takes-over-rome-s-trevi-fountain",
+      "type": "article",
+      "note": "On the anniversary and the exhibition."
+    },
+    {
+      "author": "Dora Fung",
+      "title": "Report on the Fendi show at the Trevi Fountain",
+      "publication": "Yahoo Style",
+      "date": "2016-07-07",
+      "url": "https://www.yahoo.com/style/legendary-karl-lagerfeld-just-showed-1467131611734070.html",
+      "type": "article",
+      "note": "On single pieces and gifts for guests."
+    },
+    {
+      "title": "Fendi to finance more fountain restorations after Trevi",
+      "publication": "ANSA",
+      "date": "2015-11-06",
+      "url": "https://ansa.it/amp/english/news/2015/11/06/fendi-to-finance-more-fountain-restorations-after-trevi_742227f9-63aa-449c-82b0-1fe4b2c78522.html",
+      "type": "article",
+      "note": "On the reopening and the next four fountains."
+    },
+    {
+      "author": "Ian Thorley",
+      "title": "Fendi's Return to Rome",
+      "publication": "The Week",
+      "date": "2017-10-10",
+      "url": "https://theweek.com/uk/88915/fendis-return-to-rome",
+      "type": "article",
+      "note": "On the cost, the headquarters and visitor numbers."
+    },
+    {
+      "title": "Fendi: why the fashion house is investing in Rome's patrimony",
+      "publication": "The Week",
+      "date": "2018-03-05",
+      "url": "https://theweek.com/92079/fendi-why-the-fashion-house-is-investing-in-romes-patrimony",
+      "type": "article",
+      "note": "On the Borghese gallery."
+    },
+    {
+      "author": "Tony Judt",
+      "title": "À la Recherche du Temps Perdu",
+      "publication": "The New York Review of Books",
+      "date": "1998-12-03",
+      "url": "https://www.nybooks.com/articles/1998/12/03/a-la-recherche-du-temps-perdu/",
+      "type": "review",
+      "note": "A historian on the project of Pierre Nora and its problems."
+    },
+    {
+      "author": "Robert Tombs",
+      "title": "Placed memories",
+      "publication": "Times Higher Education",
+      "date": "1997-04-18",
+      "url": "https://www.timeshighereducation.com/books/placed-memories/160180.article",
+      "type": "review",
+      "note": "A historian on what counts as a place of memory."
+    }
+  ]
+}

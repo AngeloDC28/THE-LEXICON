@@ -1,0 +1,611 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fendi-aw19",
+  "title": "Fendi AW 2019",
+  "subtitle": "The last collection of Karl Lagerfeld for Fendi",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-26",
+  "summary_plain": "Two days after Karl Lagerfeld died, Fendi showed the last collection that he had designed for the house. Stiff collars, sharp shoulders and his own handwritten letters made 54 years of work look clear, light and unfinished.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Oversized White Bow",
+          "description": "A huge stiff bow sits at the neck like a present waiting to be opened."
+        },
+        {
+          "x": 58,
+          "y": 50,
+          "label": "White Edged Pocket",
+          "description": "Pale piping draws the outline of the jacket as if with chalk."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Lettered Tights",
+          "description": "The double F repeats on thin tights in small dark marks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 17,
+          "label": "High Pointed Collar",
+          "description": "A tall white collar stands straight up under the chin."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Brown Flannel Trousers",
+          "description": "Soft wool falls from a high waist into wide legs with a pale side stripe."
+        },
+        {
+          "x": 32,
+          "y": 61,
+          "label": "Folded Cream Bag",
+          "description": "A flat bag folds over the hand like a letter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Yellow Shiny Jacket",
+          "description": "A short glossy jacket brightens the calm browns around it."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "Fleece Turned Cuff",
+          "description": "Thick pale fleece folds back and makes the sleeve end like a mitten."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Pleated Grey Trousers",
+          "description": "Deep folds at the waist give the wool plenty of room."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Stiff White Neck",
+          "description": "The collar closes tightly and copies the one that the designer always wore."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Small Check Coat",
+          "description": "A long double-breasted coat stays narrow and flat like a drawing."
+        },
+        {
+          "x": 31,
+          "y": 65,
+          "label": "Dark Frame Bag",
+          "description": "A large shiny bag closes with a metal bar and carries a ribbon."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 48,
+          "label": "Letters Worked in Fleece",
+          "description": "The handwritten double F is set into brown fur in darker lines."
+        },
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Striped Inner Edge",
+          "description": "Blue, white and purple bands flash along the opening of the jacket."
+        },
+        {
+          "x": 49,
+          "y": 67,
+          "label": "Burnt Orange Trousers",
+          "description": "Smooth wide trousers bring a strong warm colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Cream Leather Shirt",
+          "description": "Thin leather is sewn like cotton and buttoned to the neck."
+        },
+        {
+          "x": 53,
+          "y": 69,
+          "label": "Uneven Wool Skirt",
+          "description": "The pleats fall to different lengths and swing apart."
+        },
+        {
+          "x": 31,
+          "y": 67,
+          "label": "White Buckled Bag",
+          "description": "A small hard bag hangs from a chain and a wide strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Finger Shaped Openings",
+          "description": "Long slots in the knit reveal a paler layer, like light through a hand."
+        },
+        {
+          "x": 61,
+          "y": 40,
+          "label": "Side Buckle",
+          "description": "One small buckle holds the wrapped skirt at the waist."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Two Toned Wrap",
+          "description": "Pale and grey panels cross and open as the wearer walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Long Camel Jacket",
+          "description": "A plain jacket with a low closing hides the waist completely."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Green Shiny Pleats",
+          "description": "Glossy sea green folds move like wet leaves."
+        },
+        {
+          "x": 27,
+          "y": 61,
+          "label": "Small Brown Bag",
+          "description": "A soft bag hangs from a very long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 29,
+          "label": "Leather Storm Flap",
+          "description": "A loose flap covers the chest of a rust red coat like a short cape."
+        },
+        {
+          "x": 44,
+          "y": 48,
+          "label": "Hanging Belt Pocket",
+          "description": "A flat pouch hangs from a thin belt and takes the place of a bag."
+        },
+        {
+          "x": 53,
+          "y": 66,
+          "label": "Yellow Thin Pleats",
+          "description": "Light yellow folds glow between the two sides of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Pointed Coat Collar",
+          "description": "The collar is sharp and flat even in thick shiny leather."
+        },
+        {
+          "x": 60,
+          "y": 51,
+          "label": "Pierced Pocket",
+          "description": "Small holes turn the pocket into a net and leave the coat solid."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Glossy Yellow Surface",
+          "description": "The bright surface reflects the lamps like a wet road."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 33,
+          "label": "Outlined Fur Pocket",
+          "description": "A yellow line around the pocket makes a mink shirt look like a sketch."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Contrast Collar Edge",
+          "description": "A second colour follows the collar like a shadow."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Rounded Shirt Hem",
+          "description": "The fur ends in a curve, as an ordinary shirt would."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Leather Cut to Net",
+          "description": "A laser opens the leather into a white grid that moves like cloth."
+        },
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Narrow Cross Strap",
+          "description": "A thin strap runs over the chest and carries a tiny bag."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Lettered Black Socks",
+          "description": "Sheer socks carry the same sign as the tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 20,
+          "label": "Raised Pointed Shoulder",
+          "description": "The shoulder climbs above the arm like the corner of a roof."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Hidden Palm Leaves",
+          "description": "Large leaves appear in black on black when the light turns."
+        },
+        {
+          "x": 51,
+          "y": 86,
+          "label": "Shiny Tan Boots",
+          "description": "High polished boots end the dark suit in a lighter tone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Crossed Star Yoke",
+          "description": "Pointed panels meet at the zip and form half a star."
+        },
+        {
+          "x": 34,
+          "y": 35,
+          "label": "Thin Dark Sleeve",
+          "description": "A see-through sleeve takes the weight out of the heavy dress."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Crinkled Black Skirt",
+          "description": "The cloth is pressed into tiny creases like bark or paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 25,
+          "label": "Handwritten Double F",
+          "description": "Brown letters in the designer's own writing cover a black fur coat."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Wrapped Black Skirt",
+          "description": "A marked dark cloth folds over itself in wide pleats."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Buttoned Dark Neck",
+          "description": "A plain high neck keeps the loud coat calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Small Fur Collar",
+          "description": "A short dark collar closes the coat close to the throat."
+        },
+        {
+          "x": 66,
+          "y": 46,
+          "label": "Fur Cuff",
+          "description": "A dark ring of fur ends the narrow sleeve."
+        },
+        {
+          "x": 49,
+          "y": 67,
+          "label": "Swinging Lower Half",
+          "description": "Wide panels open from the hip like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Carved Fur Pattern",
+          "description": "Golden lines are cut into dark brown fur like grass in the wind."
+        },
+        {
+          "x": 35,
+          "y": 70,
+          "label": "Striped Frame Bag",
+          "description": "The old brown and beige stripe of the house returns in fur."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Dotted Sheer Socks",
+          "description": "Letters are scattered over thin socks above a pointed shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Copper Silk Blouse",
+          "description": "Shiny silk with small letters is gathered into a high neck."
+        },
+        {
+          "x": 33,
+          "y": 36,
+          "label": "Loose Gathered Sleeve",
+          "description": "The sleeve fills with air and closes at the wrist."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Wide Brown Trousers",
+          "description": "Heavy smooth cloth drops straight from the waist to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Long Pointed Lapels",
+          "description": "Two long points lie on a pale yoke like folded wings."
+        },
+        {
+          "x": 65,
+          "y": 23,
+          "label": "Square Dark Shoulder",
+          "description": "The sleeve starts high and keeps a hard edge."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Dark Pleated Front",
+          "description": "Deep hidden folds let the straight coat move."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fendi-aw19/fendi-aw19-20.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Diamond Shaped Panel",
+          "description": "Pieces of black cloth meet at the chest and form a neat diamond."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Loose Side Panel",
+          "description": "A free piece of dark silk lifts at the side like a wing."
+        },
+        {
+          "x": 49,
+          "y": 87,
+          "label": "Bright Teal Boots",
+          "description": "Strong blue green boots stop the black dress from looking like mourning."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Fendi",
+    "designer": "Karl Lagerfeld",
+    "era": "2010s",
+    "politics": "Labour & Industry",
+    "theories": "Cultural Semiotics | Consumer Culture & Capitalism | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Fur & Shearling | Wool & Tweed | Lace, Tulle & Sheers",
+    "geography": "Milan",
+    "anatomy": "Tailored Rigidity | Membrane and Transparency | Geometric Abstraction",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Karl Lagerfeld began to work for Fendi in Rome in 1965, when five sisters ran the house. He stayed for 54 years. He died on 19 February 2019. The show took place as planned in Milan two days later. Silvia Venturini Fendi, who designed with him at the house and had known him since she was four, said that he had overseen every look.\n\nGuests found a sketch and a card with the date on their seats. The words Love Karl shone in his handwriting above the runway, and gold letters ran along the pale floor.\n\nThe clothes repeat things that he loved. Shirts have high, stiff collars like the ones that he wore himself (looks 2 and 4). Shoulders rise to a point, a shape called the pagoda shoulder (looks 13, 16 and 19). Coats are cut in clean panels that open towards the hem. Leather and fur are cut by laser into nets (looks 10 and 12). The double F, a sign that he invented for the house, returns in his handwriting on coats, tights and thin silk (looks 1, 5, 15 and 18). Wide ribbons are tied at the back of many dresses.\n\nThere is real fur as well, such as a mink shirt with the outline of its own pockets (look 11) and a black suit covered with palm leaves (look 13).\n\nDavid Bowie's song Heroes closed the show. Then a short clip played in which Lagerfeld draws the outfit that he wore on his first day at Fendi. Venturini Fendi came out alone.",
+    "strategy": "Fendi had two days to answer a difficult question. Should the show go on? It did, and the house changed almost nothing. That was the right choice, because the collection was finished and the man himself was known for never stopping.\n\nThe message was kept small. A card, a sketch, two words on the wall and one short clip at the end were enough. There was no speech and no announcement about a successor. For a business, this avoided the worst mistake, which would have been to look as if it were selling a death.\n\nThe products were strong at the same time. Bags were in almost every look, from the frame bag with fur stripes (look 17) to small ones on chains (look 19). The letters in his handwriting gave the house a sign that customers could buy and that already belonged to it.\n\nThe results are known in broad terms. The parent group LVMH reported strong growth for Fendi in 2019 in all product lines, led by the Peekaboo and Baguette bags. It gives no separate sales figure, and nobody can say how much of that came from this show. In July the house held a larger tribute in Rome with 54 looks.\n\nOur verdict is that it worked with dignity. The cost came later. The post stayed open until Kim Jones was named in September 2020, and a house that had been guided by one hand for so long had to learn to speak without it.",
+    "critique": "This is a very good collection, and it would be very good if nobody had died. That is the best thing that we can say about it.\n\nIts strength is discipline. Look 1 sets the tone with a brown double-breasted jacket, white edges and one enormous bow. Everything is exact, and the bow is a joke. Look 16 is even better. A black coat fits like a glove at the chest and then swings out, and only the line does the work. In look 12 leather is cut into a net, so a hard skin becomes as light as a summer shirt.\n\nThe colour is the surprise. Shiny yellow, sea green and burnt orange (looks 3, 8 and 10) burst into a calm group of browns. They stop the show from feeling like a memorial.\n\nNot everything is needed. The double F appears on tights, socks, chokers, blouses and coats, and by the end it feels more like a stamp than a signature. The fur also looks heavier than the ideas around it. Look 17 is beautifully worked, but it belongs to an older Fendi than look 12 does.\n\nMany people described the show as a farewell full of tears. The tears were real, but the clothes are not sad, and they don't look back. They are quick, neat and a little cold, like their maker's drawings.\n\nWhat remains is a lesson about work. A last collection is usually read as a message. This one says something simpler, that he had come in and done his job.",
+    "theory": "Michel Foucault was a French philosopher who loved to question things that seem obvious. In 1969 he asked one that sounds almost silly. What is an author?\n\nHe was answering Roland Barthes, another French thinker. In an essay of 1967, The Death of the Author, Barthes had said that a text is woven from many older texts, and that the reader gives it meaning. The person who wrote it shouldn't have the last word. Foucault went further in What Is an Author? He says that an author is more than a living person. The name is a tool that we use. It holds many works together, tells us how to read them and hides the places where they don't fit. He calls this the author function.\n\nThink of a handwritten note on the fridge. Without a name it is only a list. If you learn that your grandfather wrote it, you read every word differently, although nothing on the paper has changed.\n\nFashion depends on this. A label is a name sewn into a coat, and we pay for it. Yet the coat was made by cutters, knitters and leather workers whose names we never hear.\n\nThis show makes the author function visible. The words Love Karl hang above the runway, and his handwriting is on the coat in look 15 and on the silk of look 18. The name can go on speaking, because it had already become a pattern. We look at the stiff collar of look 4 and see the man, even though somebody else is wearing it.\n\nThe idea has limits. Foucault and Barthes wrote about books, and clothes are made by whole teams. Barthes chose death as a figure of speech. Here a man had really died, and his colleagues were grieving. To say that an author is a function doesn't make that loss any smaller."
+  },
+  "vibes": [
+    "high white collars",
+    "sharp shoulders",
+    "yellow patent",
+    "handwritten letters",
+    "a quiet goodbye"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/fendi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Hamish Bowles",
+      "title": "Fendi Fall 2019 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2019-02-21",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/fendi",
+      "type": "review",
+      "note": "Review with Silvia Venturini Fendi backstage. Subscriber access."
+    },
+    {
+      "title": "Fendi Fall 2019 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/fendi/slideshow/collection",
+      "type": "archive",
+      "note": "43 runway photos by Alessandro Lucioni."
+    },
+    {
+      "author": "Marie-Louise Gumuchian",
+      "title": "Ciao Karl: Fendi says goodbye to Lagerfeld at Milan show",
+      "publication": "Reuters",
+      "date": "2019-02-21",
+      "url": "https://ca.style.yahoo.com/ciao-karl-fendi-says-goodbye-lagerfeld-milan-show-190122761.html",
+      "type": "article",
+      "note": "News report, read on Yahoo Style Canada."
+    },
+    {
+      "author": "Penny Goldstone",
+      "title": "Report on Karl Lagerfeld's last Fendi show",
+      "publication": "Marie Claire UK",
+      "date": "2019-02-22",
+      "url": "https://marieclaire.co.uk/news/fashion-news/karl-lagerfeld-last-fendi-show-646934",
+      "type": "article",
+      "note": "On the card, the song and the clip."
+    },
+    {
+      "author": "Dominic Cadogan",
+      "title": "Karl Lagerfeld's final Fendi show paid tribute to the late designer",
+      "publication": "Dazed",
+      "date": "2019-02-21",
+      "url": "https://www.dazeddigital.com/fashion/article/43427/1/karl-lagerfeld-designer-final-fendi-show-milan-fashion-week-autumn-winter-2019",
+      "type": "review",
+      "note": "On the room, the floor and the hair."
+    },
+    {
+      "author": "Steph Eckardt",
+      "title": "Everyone Cried at Karl Lagerfeld's Final Show for Fendi",
+      "publication": "W Magazine",
+      "date": "2019-02-21",
+      "url": "https://www.wmagazine.com/story/karl-lagerfeld-fendi-final-show",
+      "type": "article",
+      "note": "On the words above the runway, the sketches and the open post."
+    },
+    {
+      "title": "Karl Lagerfeld's final Fendi collection was filled with his personal style tics",
+      "publication": "Kuwait Times",
+      "date": "2019-02-21",
+      "url": "https://kuwaittimes.com/karl-lagerfelds-final-fendi-collection-was-filled-with-his-personal-style-tics",
+      "type": "review",
+      "note": "On the bow, the first jacket and the yellow patent."
+    },
+    {
+      "author": "Nadera Rajab",
+      "title": "Report on Karl Lagerfeld's final designs for Fendi",
+      "publication": "Harper's Bazaar Arabia",
+      "date": "2019-02-21",
+      "url": "https://www.harpersbazaararabia.com/fashion/the-news/karl-lagerfeld-fendi-final-designs",
+      "type": "article",
+      "note": "On his work until the end."
+    },
+    {
+      "title": "Fendi bids a final farewell to Karl Lagerfeld at Milan Fashion Week",
+      "publication": "The Nation Thailand",
+      "date": "2019-02-26",
+      "url": "https://www.nationthailand.com/life/30364801",
+      "type": "article",
+      "note": "Detailed list of cuts, colours and bags."
+    },
+    {
+      "title": "2019 Annual Report: Fashion and Leather Goods",
+      "publication": "LVMH",
+      "url": "https://hosting.fluidbook.com/LVMH/2019interactiveannualreport/en/65-LVMH-RA2019-EN.html",
+      "type": "press-release",
+      "note": "The parent group on Fendi in 2019."
+    },
+    {
+      "author": "Brooke Marine",
+      "title": "Report on Kim Jones and Fendi",
+      "publication": "W Magazine",
+      "date": "2020-09-09",
+      "url": "https://wmagazine.com/story/kim-jones-fendi-appointment-karl-lagerfeld-takeover",
+      "type": "article",
+      "note": "On the appointment that filled the post."
+    },
+    {
+      "title": "Artists and authorship: 1.3 Foucault, 'What is an author?'",
+      "publication": "The Open University",
+      "url": "https://www.open.edu/openlearn/history-the-arts/artists-and-authorship-the-case-raphael/content-section-1.3",
+      "type": "article",
+      "note": "Course text on Foucault and Barthes with the dates of both essays."
+    },
+    {
+      "title": "Artists and authorship: 1.4 Foucault's author function",
+      "publication": "The Open University",
+      "url": "https://www.open.edu/openlearn/history-the-arts/artists-and-authorship-the-case-raphael/content-section-1.4",
+      "type": "article",
+      "note": "Course text on the author function."
+    }
+  ]
+}
