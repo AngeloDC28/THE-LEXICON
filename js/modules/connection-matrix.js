@@ -14,25 +14,50 @@ const accent = () => '#C4807A';
 
 // Track active simulation cleanup across re-opens
 let _cancelSim = null;
-let _currentView = 'graph'; // 'graph' | 'list'
+let _currentView = 'list'; // 'list' | 'timeline' | 'graph'
 let _lastEntry = null;
 let _lastConnections = null;
 let _lastCallbacks = null;
 let _lastArchiveData = null;
 
+// How much each kind of shared tag counts towards two shows being close.
+const WEIGHTS = { brand: 1.5, theories: 1.3, politics: 1, anatomy: 1, materials: 0.9, format: 0.5, era: 0.4, geography: 0.3 };
+const REASONS = {
+  brand: v => `Same house: ${v}`,
+  theories: v => `Both draw on ${v}`,
+  politics: v => `Both are about ${v}`,
+  anatomy: v => `Similar shape: ${v}`,
+  materials: v => `Both use ${v}`,
+  format: v => `Staged the same way: ${v}`,
+  era: v => `Same period: ${v}`,
+  geography: v => `Both shown in ${v}`,
+};
+const valuesOf = (e, key) => String(e.tags?.[key] || '').split('|').map(v => v.trim()).filter(Boolean);
+
+export function rankRelated(entry, archiveData, limit = 8) {
+  const uses = new Map();
+  archiveData.forEach(e => Object.keys(WEIGHTS).forEach(key => {
+    new Set(valuesOf(e, key)).forEach(v => uses.set(key + v, (uses.get(key + v) || 0) + 1));
+  }));
+  return archiveData.filter(e => e.id !== entry.id).map(rel => {
+    const shared = [];
+    Object.keys(WEIGHTS).forEach(key => {
+      const theirs = new Set(valuesOf(rel, key));
+      valuesOf(entry, key).filter(v => theirs.has(v)).forEach(value => {
+        shared.push({ key, value, score: WEIGHTS[key] * Math.log(archiveData.length / uses.get(key + value)) });
+      });
+    });
+    shared.sort((a, b) => b.score - a.score);
+    return { rel, shared, score: shared.reduce((n, x) => n + x.score, 0) };
+  }).filter(x => x.score > 0)
+    .sort((a, b) => b.score - a.score || String(a.rel.id).localeCompare(String(b.rel.id)))
+    .slice(0, limit);
+}
+
 export function openConnectionMatrix(entryId, archiveData, callbacks) {
   const entry = archiveData.find(e => e.id === entryId);
   if (!entry) return;
-
-  const tagKeys = ['politics', 'theories', 'era', 'format', 'brand', 'materials', 'geography', 'anatomy'];
-  const connections = new Map();
-
-  tagKeys.forEach(key => {
-    const val = entry.tags[key];
-    if (!val) return;
-    const matches = archiveData.filter(e => e.id !== entryId && e.tags[key] === val);
-    if (matches.length > 0) connections.set(val, { key, entries: matches });
-  });
+  const connections = rankRelated(entry, archiveData);
 
   _lastEntry = entry;
   _lastConnections = connections;
@@ -60,7 +85,7 @@ export function openConnectionMatrix(entryId, archiveData, callbacks) {
   setNexusView(_currentView, true);
 }
 
-const TABS = ['graph', 'timeline', 'list'];
+const TABS = ['list', 'timeline', 'graph'];
 function setNexusView(view, force = false) {
   if (view === _currentView && !force) return;
   _currentView = view;
@@ -71,13 +96,6 @@ function setNexusView(view, force = false) {
     if (!el) return;
     const active = t === view;
     el.setAttribute('aria-selected', active ? 'true' : 'false');
-    if (active) {
-      el.classList.add('border-white/30', 'bg-white/10', 'text-white');
-      el.classList.remove('border-white/10', 'text-white/40');
-    } else {
-      el.classList.remove('border-white/30', 'bg-white/10', 'text-white');
-      el.classList.add('border-white/10', 'text-white/40');
-    }
   });
 
   if (_cancelSim) { _cancelSim(); _cancelSim = null; }
@@ -120,36 +138,20 @@ function renderGraph(entry, connections, callbacks, container) {
   nodes.push(anchor);
   nodeMap.set(entry.id, anchor);
 
-  // Tag category → colour for link colouring
-  const TAG_COLORS = {
-    politics:  '#FF6B6B', theories: '#FFB347', era: '#87CEEB',
-    format:    '#DDA0DD', brand:    '#98FB98', materials: '#F0E68C',
-    geography: '#87CEFA', anatomy: '#FFB6C1',
-  };
-
-  connections.forEach(({ key, entries: relEntries }, tagValue) => {
-    relEntries.slice(0, 10).forEach(rel => {
-      if (!nodeMap.has(rel.id)) {
-        const angle = Math.random() * 2 * Math.PI;
-        const r = 100 + Math.random() * 120;
-        const node = {
-          id: rel.id,
-          brand: (rel.tags?.brand || rel.id).toUpperCase(),
-          year: rel.year || '',
-          isCurrent: false,
-          x: W / 2 + Math.cos(angle) * r,
-          y: H / 2 + Math.sin(angle) * r,
-          vx: 0, vy: 0, degree: 0,
-        };
-        nodes.push(node);
-        nodeMap.set(rel.id, node);
-      }
-      const src = nodeMap.get(entry.id);
-      const tgt = nodeMap.get(rel.id);
-      src.degree++;
-      tgt.degree++;
-      links.push({ source: src, target: tgt, key, color: TAG_COLORS[key] || '#ffffff' });
-    });
+  connections.forEach(({ rel }) => {
+    const angle = (nodes.length / connections.length) * 2 * Math.PI;
+    const node = {
+      id: rel.id,
+      brand: (rel.tags?.brand || rel.id).toUpperCase(),
+      year: rel.year || '',
+      isCurrent: false,
+      x: W / 2 + Math.cos(angle) * 160,
+      y: H / 2 + Math.sin(angle) * 160,
+      vx: 0, vy: 0, degree: 1,
+    };
+    nodes.push(node);
+    nodeMap.set(rel.id, node);
+    links.push({ source: anchor, target: node });
   });
 
   // SVG
@@ -165,11 +167,11 @@ function renderGraph(entry, connections, callbacks, container) {
   svg.appendChild(svgTitle);
 
   // Link elements — rendered first so nodes appear on top
-  const linkEls = links.map(({ source, target, color }) => {
+  const linkEls = links.map(() => {
     const line = document.createElementNS(NS, 'line');
-    line.setAttribute('stroke', color);
+    line.setAttribute('stroke', 'currentColor');
     line.setAttribute('stroke-width', '1');
-    line.setAttribute('stroke-opacity', '0.25');
+    line.setAttribute('stroke-opacity', '0.35');
     svg.appendChild(line);
     return line;
   });
@@ -181,19 +183,19 @@ function renderGraph(entry, connections, callbacks, container) {
     g.setAttribute('role', 'button');
     g.setAttribute('aria-label', `${node.brand} ${node.year}`);
 
-    const radius = node.isCurrent ? 16 : Math.max(5, 5 + node.degree * 1.2);
+    const radius = node.isCurrent ? 16 : 8;
     const circle = document.createElementNS(NS, 'circle');
     circle.setAttribute('r', radius);
-    circle.setAttribute('fill', node.isCurrent ? accent() : 'rgba(255,255,255,0.85)');
-    circle.setAttribute('stroke', node.isCurrent ? accent() : 'rgba(255,255,255,0.2)');
+    circle.setAttribute('fill', node.isCurrent ? accent() : 'currentColor');
+    circle.setAttribute('stroke', node.isCurrent ? accent() : 'currentColor');
     circle.setAttribute('stroke-width', node.isCurrent ? '3' : '1');
     g.appendChild(circle);
 
     const label = document.createElementNS(NS, 'text');
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('dy', `${radius + 10}px`);
-    label.setAttribute('fill', node.isCurrent ? accent() : 'rgba(255,255,255,0.5)');
-    label.setAttribute('font-size', '7');
+    label.setAttribute('fill', node.isCurrent ? accent() : 'currentColor');
+    label.setAttribute('font-size', '11');
     label.setAttribute('font-family', 'ui-monospace,monospace');
     label.setAttribute('pointer-events', 'none');
     label.textContent = shortBrand(node.brand);
@@ -217,8 +219,8 @@ function renderGraph(entry, connections, callbacks, container) {
         label.setAttribute('fill', accent());
       });
       g.addEventListener('mouseleave', () => {
-        circle.setAttribute('fill', 'rgba(255,255,255,0.85)');
-        label.setAttribute('fill', 'rgba(255,255,255,0.5)');
+        circle.setAttribute('fill', 'currentColor');
+        label.setAttribute('fill', 'currentColor');
       });
     }
 
@@ -230,7 +232,7 @@ function renderGraph(entry, connections, callbacks, container) {
 
   // ── Vanilla force simulation ──────────────────────────────────────────────
   const REPULSION    = 3000;
-  const LINK_DIST    = 110;
+  const LINK_DIST    = Math.min(170, Math.min(W, H) / 2 - 50);
   const LINK_STR     = 0.04;
   const CENTER_STR   = 0.015;
   const DAMPING      = 0.72;
@@ -303,7 +305,7 @@ function renderGraph(entry, connections, callbacks, container) {
   _cancelSim = () => { if (frame) cancelAnimationFrame(frame); };
 
   // Empty state — show peer suggestions by same era or analytical category
-  if (connections.size === 0) {
+  if (connections.length === 0) {
     container.innerHTML = '';
     container.style.overflow = '';
     renderNexusEmptyState(entry, container);
@@ -368,16 +370,7 @@ function renderTimeline(entry, connections, callbacks, container) {
   container.innerHTML = '';
   container.style.overflow = 'auto';
 
-  // Collect all connected entries with their years, de-duped
-  const seen = new Map(); // id → { entry, sharedKeys }
-  connections.forEach(({ key, entries: relEntries }) => {
-    relEntries.forEach(rel => {
-      if (!seen.has(rel.id)) seen.set(rel.id, { rel, keys: new Set() });
-      seen.get(rel.id).keys.add(key);
-    });
-  });
-
-  if (seen.size === 0) {
+  if (!connections.length) {
     container.innerHTML = `<div class="matrix-section"><p class="t-mono-xs uppercase tracking-[0.15em] opacity-40 text-center py-8">${getTranslation('nexus_no_connections', AppState.language)}</p></div>`;
     return;
   }
@@ -386,24 +379,17 @@ function renderTimeline(entry, connections, callbacks, container) {
   const byYear = new Map();
   // Include current entry
   const currentYear = parseInt(entry.year) || 0;
-  byYear.set(currentYear, [{ rel: entry, keys: new Set(['current']), isCurrent: true }]);
+  byYear.set(currentYear, [{ rel: entry, shared: [], isCurrent: true }]);
 
-  seen.forEach(({ rel, keys }) => {
+  connections.forEach(({ rel, shared }) => {
     const yr = parseInt(rel.year) || 0;
     if (!byYear.has(yr)) byYear.set(yr, []);
-    byYear.get(yr).push({ rel, keys, isCurrent: false });
+    byYear.get(yr).push({ rel, shared, isCurrent: false });
   });
 
   const years = [...byYear.keys()].sort((a, b) => a - b);
   const minYear = years[0];
   const maxYear = years[years.length - 1];
-
-  // Tag category → colour
-  const TAG_COLORS = {
-    politics: '#FF6B6B', theories: '#FFB347', era: '#87CEEB',
-    format: '#DDA0DD', brand: '#98FB98', materials: '#F0E68C',
-    geography: '#87CEFA', anatomy: '#FFB6C1',
-  };
 
   // Render as a scrollable vertical timeline
   let html = `<div class="nexus-tl-wrap">`;
@@ -414,13 +400,12 @@ function renderTimeline(entry, connections, callbacks, container) {
 
   years.forEach(yr => {
     const items = byYear.get(yr);
-    items.forEach(({ rel, keys, isCurrent }) => {
+    items.forEach(({ rel, shared, isCurrent }) => {
       const isCur = isCurrent || rel.id === entry.id;
       const brand = rel.tags?.brand || rel.id;
       const season = rel.season || '';
-      const keyArr = isCur ? [] : [...keys];
-      const dotClass = isCur ? 'nexus-tl-dot--current' : (keyArr[0] ? `nexus-tl-dot--${keyArr[0]}` : '');
-      const keyLabels = keyArr.map(k => `<span class="nexus-tl-key">${k}</span>`).join('');
+      const dotClass = isCur ? 'nexus-tl-dot--current' : `nexus-tl-dot--${shared[0]?.key || 'era'}`;
+      const reason = !isCur && shared[0] ? `<span class="nexus-tl-key">${escapeHtml(REASONS[shared[0].key](getTranslation(shared[0].value, AppState.language)))}</span>` : '';
 
       html += `<div class="nexus-tl-item${isCur ? '' : ' nexus-tl-item--clickable'}" ${isCur ? '' : `data-tl-id="${rel.id}"`} role="${isCur ? 'presentation' : 'button'}" tabindex="${isCur ? '-1' : '0'}" aria-label="${isCur ? '' : `Open ${brand} ${yr}`}">`;
       // Dot on timeline
@@ -429,7 +414,7 @@ function renderTimeline(entry, connections, callbacks, container) {
       html += `<div class="nexus-tl-year${isCur ? ' nexus-tl-year--current' : ''}">${yr}${season ? ' · ' + season.toUpperCase() : ''}</div>`;
       // Brand
       html += `<div class="nexus-tl-brand${isCur ? ' nexus-tl-brand--current' : ''}">${brand}</div>`;
-      if (keyLabels) html += `<div class="nexus-tl-keys">${keyLabels}</div>`;
+      if (reason) html += `<div class="nexus-tl-keys">${reason}</div>`;
       html += `</div>`;
     });
   });
@@ -464,34 +449,27 @@ function renderList(entry, connections, callbacks, container) {
   const lang = AppState.language;
   const t = k => getTranslation(k, lang);
 
-  let html = `<div class="matrix-center">
-    <p class="t-mono-xs uppercase tracking-[0.2em] opacity-40 mb-2">${t('nexus_viewing')}</p>
-    <p class="text-base md:text-lg font-bold font-mono uppercase tracking-[0.1em]">${escapeHtml(entry.tags.brand)}</p>
-    <p class="text-xs font-mono uppercase opacity-60 mt-1">${escapeHtml(entry.year)} &middot; ${escapeHtml(entry.season)}</p>
-    <div class="mt-3">
-      ${Object.entries(entry.tags).map(([, v]) => v ? `<span class="matrix-tag">${t(v)}</span>` : '').join('')}
-    </div>
-  </div>`;
+  let html = `<div class="matrix-section">
+    <p class="matrix-section-title">Shows closest to ${escapeHtml(entry.tags.brand)}, ${escapeHtml(entry.season)} ${escapeHtml(entry.year)}</p>`;
 
-  if (connections.size === 0) {
-    html += `<div class="matrix-section"><p class="t-mono-xs uppercase tracking-[0.15em] opacity-40 text-center py-8">${t('nexus_no_connections')}</p></div>`;
+  if (!connections.length) {
+    html += `<p class="t-mono-xs uppercase tracking-[0.15em] opacity-60 text-center py-8">${t('nexus_no_connections')}</p>`;
   } else {
-    connections.forEach(({ key, entries: relEntries }, tagValue) => {
-      html += '<div class="matrix-section">';
-      html += `<p class="matrix-section-title">${t('nexus_shared')}: ${tagValue}</p>`;
-      html += '<div class="matrix-entries">';
-      relEntries.slice(0, 12).forEach(rel => {
-        const thumbSrc = resolveImgSrc(safeCover(rel));
-        const label = `${rel.tags.brand || ''} ${rel.year || ''}`;
-        html += `<button type="button" class="matrix-entry focus-ring" data-matrix-entry-id="${rel.id}" aria-label="Open ${label}">
-          <img src="${thumbSrc}" alt="" class="matrix-entry-thumb" loading="lazy" />
-          <p class="t-mono-xs font-bold font-mono uppercase tracking-wide">${escapeHtml(rel.tags.brand)}</p>
-          <p class="t-mono-xs font-mono uppercase opacity-50 mt-0.5">${rel.year}</p>
-        </button>`;
-      });
-      html += '</div></div>';
+    html += '<ul class="nexus-related">';
+    connections.forEach(({ rel, shared }) => {
+      const reasons = shared.slice(0, 3).map(x => `<span class="nexus-related-why">${escapeHtml(REASONS[x.key](t(x.value)))}</span>`).join('');
+      html += `<li><button type="button" class="matrix-entry nexus-related-card focus-ring" data-matrix-entry-id="${rel.id}">
+        <img src="${resolveImgSrc(safeCover(rel))}" alt="" class="nexus-related-thumb" />
+        <span class="nexus-related-text">
+          <span class="nexus-related-name">${escapeHtml(rel.tags.brand)}</span>
+          <span class="nexus-related-year">${escapeHtml(rel.season)} ${escapeHtml(rel.year)}</span>
+          ${reasons}
+        </span>
+      </button></li>`;
     });
+    html += '</ul>';
   }
+  html += '</div>';
 
   container.innerHTML = html;
 
