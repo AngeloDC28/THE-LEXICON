@@ -13,7 +13,7 @@ const API = 'https://translate.googleapis.com/translate_a/single';
 const CHAR_LIMIT = 3500;   // per-request character budget (GET URL stays well under limits)
 const SEP = '\n';          // batch separator — sources are whitespace-normalised, so they never contain one
 const CONCURRENCY = 4;     // requests in flight at once
-const CACHE_PFX = 'lx-tx2:'; // bumped: v1 entries could hold misaligned results
+const CACHE_PFX = 'lx-tx3:'; // bumped: v2 entries could hold English left untranslated
 
 // Tags whose content should never be translated
 const SKIP_TAGS = new Set([
@@ -43,12 +43,21 @@ function _skip(node) {
   return false;
 }
 
-// The site is written in English. A text node with no Latin letters is
-// either already in the reader's language (a label from the site's own
-// translation files, such as 전략) or only numbers and symbols. Sending it
-// to the service again wastes a request and has replaced correct labels
-// with wrong ones (전략 came back as 행동).
-function _worth(text) { return /[A-Za-z]/.test(text || ''); }
+// The site is written in English, so the service is told the source is
+// English (asked to guess, it read a batch holding many French labels as
+// French and handed the English back unchanged). That makes it important
+// never to send text that is already in the reader's language: it would be
+// read as English and mistranslated. Two checks cover that: no Latin
+// letters (전략, or only numbers and symbols), or a string that came from
+// the site's own translation file (Spanish "Carpetas" came back as rugs).
+let _own = new Set();
+
+// Compare ignoring case, spacing, and surrounding brackets or symbols.
+function _key(s) {
+  return String(s).replace(/\s+/g, ' ').toLowerCase().replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+}
+
+function _worth(text) { return /[A-Za-z]/.test(text || '') && !_own.has(_key(text)); }
 
 function _collect(root) {
   const walker = document.createTreeWalker(
@@ -72,7 +81,7 @@ function _hash(str) {
 // ─── API ────────────────────────────────────────────────────────────────────
 
 async function _apiFetch(text, lang) {
-  const url = `${API}?client=gtx&sl=auto&tl=${encodeURIComponent(lang)}&dt=t&q=${encodeURIComponent(text)}`;
+  const url = `${API}?client=gtx&sl=en&tl=${encodeURIComponent(lang)}&dt=t&q=${encodeURIComponent(text)}`;
   const r = await fetch(url);
   if (!r.ok) throw new Error(r.status);
   const data = await r.json();
@@ -212,7 +221,7 @@ function _collectAttrPairs(root) {
     if (skip) continue;
     for (const attr of TRANSLATE_ATTRS) {
       const val = el.getAttribute(attr);
-      if (!val?.trim()) continue;
+      if (!val?.trim() || !_worth(val)) continue;
       let map = _origAttrs.get(el);
       if (!map) { map = {}; _origAttrs.set(el, map); }
       if (!map[attr]) map[attr] = val;
@@ -258,11 +267,16 @@ export function restoreAll() {
  * Translate the entire visible DOM to `lang`.
  * If lang === 'en', calls restoreAll() and returns.
  * Safe to call repeatedly; a generation counter aborts stale in-flight fetches.
+ * `ownStrings` are the site's own translations for this language, which the
+ * page already shows and which must be left alone.
  */
-export async function translate(lang) {
+export async function translate(lang, ownStrings = []) {
   if (lang === 'en') { restoreAll(); return; }
 
   const gen = ++_gen;
+  // Language names stay as each language writes itself ("Français ✓" came
+  // back as "ENGLISH ✓").
+  _own = new Set([...ownStrings, ...ALL_LANGS.map(l => l.label)].map(_key));
 
   // Snapshot originals for all current text nodes
   const allNodes = _collect();

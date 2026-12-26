@@ -10,31 +10,31 @@
 let archiveData = [];
 
 const FOCUSABLE_SELECTORS = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
-import { imageDimensions } from './modules/image-dimensions.js?v=7267a48';
+import { imageDimensions } from './modules/image-dimensions.js?v=c243a02';
 // Must load before the popstate listener below: phone Back closes an open sheet first.
 import './modules/sheet-history.js?v=b082dfc';
-import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=7267a48';
+import { $, $$, debounce, initCustomCursor, showToast, resolveImgSrc, setImageDimensions, webpSrc, thumbSrc, escapeHtml, excerpt, entrySummary, seasonLong, shortBrand, pageScroller, scrollMotion, focusRegion, viewportAtLeast, imgColor, smallSrc, imgAttrs, applyPlaceholders } from './modules/core-utils.js?v=c243a02';
 setImageDimensions(imageDimensions);
-import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=7267a48';
-import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=7267a48';
-import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=7267a48';
-import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=7267a48';
-import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=7267a48';
+import { AppState, emptyFilters, FILTER_KEYS, YEAR_BOUNDS, setYearBounds, isYearFiltered } from './modules/core-state.js?v=c243a02';
+import { renderTaxonomyGrid, renderTaxonomySub, getFilteredEntries, setActiveTaxonomy, invalidateSearchCache } from './modules/search-engine.js?v=c243a02';
+import { renderImageGrid, renderEntryList, renderFeaturedStrip } from './modules/render-grid.js?v=c243a02';
+import { openDetail, closeDetail, navigateEntry, updateStatusBar } from './modules/render-detail.js?v=c243a02';
+import { initHotspotInteractions, cleanupHotspots, toggleMobileHotspots } from './modules/hotspots.js?v=c243a02';
 // sticky-notes module reserved for future use; previous exports were dead.
-import { switchView } from './modules/navigation.js?v=7267a48';
-import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=7267a48';
-import { initHeaderTypewriter } from './modules/telemetry.js?v=7267a48';
-import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=7267a48';
-import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=7267a48';
-import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=7267a48';
-import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=7267a48';
-import { getTranslation, supportedLanguages, loadLanguage } from './modules/translations.js?v=7267a48';
-import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=7267a48';
-import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=7267a48';
-import { renderGlossaryModal } from './modules/glossary.js?v=7267a48';
-import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=7267a48';
-import { pickHeroEntries } from './modules/hero-picks.js?v=7267a48';
-import { safeCover } from './modules/categories.js?v=7267a48';
+import { switchView } from './modules/navigation.js?v=c243a02';
+import { openConnectionMatrix, closeConnectionMatrix } from './modules/connection-matrix.js?v=c243a02';
+import { initHeaderTypewriter } from './modules/telemetry.js?v=c243a02';
+import { initAuth, toggleAuth, sendSignInLink, signOut, createArchivalFolder, saveToFolder, deleteAccount, currentUser, fetchArchivalFolders, requireAuth } from './modules/auth.js?v=c243a02';
+import { addRecentlyViewed, toggleBookmark, isBookmarked, getBookmarks, getSavedSearches, saveSearch, deleteSavedSearch } from './modules/storage.js?v=c243a02';
+import { toggleCmdPalette, handleCmdKeydown, renderCmdResults } from './modules/command-palette.js?v=c243a02';
+import { renderTimeline, renderFilterChips, updateMetaForEntry, resetMeta, extractAccentColor } from './modules/ui-extras.js?v=c243a02';
+import { getTranslation, supportedLanguages, loadLanguage, translations } from './modules/translations.js?v=c243a02';
+import { translate as domTranslate, restoreAll as domRestore, ALL_LANGS, GOOGLE_LANG } from './modules/dom-translator.js?v=c243a02';
+import { renderIndexView, setViewMode, getViewMode, applyViewMode, indexNavigateRow, indexActivateRow, getTagCategory, categoryLabel, categoryPlain, CATEGORY_PLAIN } from './modules/render-index-view.js?v=c243a02';
+import { renderGlossaryModal } from './modules/glossary.js?v=c243a02';
+import { loadFullEntry, isFullEntry, loadSearchText, searchTextLoaded } from './modules/entry-data.js?v=c243a02';
+import { pickHeroEntries } from './modules/hero-picks.js?v=c243a02';
+import { safeCover } from './modules/categories.js?v=c243a02';
 
 const INTRO_DISMISSED_KEY = 'lexicon-intro-dismissed-v2';
 
@@ -83,7 +83,7 @@ const callbacks = {
  * email + folders (data minimisation), never entry content.
  */
 async function loadArchiveData() {
-  const { archiveData: staticData } = await import('../database.js?v=7267a48');
+  const { archiveData: staticData } = await import('../database.js?v=c243a02');
   archiveData = staticData;
   setYearBounds(archiveData);
   for (const id of ['mbs-year-min', 'mbs-year-max']) {
@@ -220,7 +220,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Restore DOM translation if a non-English language was saved
   if (AppState.language && AppState.language !== 'en') {
     const googleCode = GOOGLE_LANG[AppState.language] || AppState.language;
-    domTranslate(googleCode);
+    domTranslate(googleCode, ownStrings(AppState.language));
   }
 
   // Shorten search placeholder on mobile — full query syntax hint overflows at 375px
@@ -778,7 +778,7 @@ async function fillAboutModal() {
   if (!body || _aboutFilled) return;
   _aboutFilled = true;
   try {
-    const { aboutHtml } = await import('./modules/about-content.js?v=7267a48');
+    const { aboutHtml } = await import('./modules/about-content.js?v=c243a02');
     const years = archiveData.map(e => e.year).filter(Boolean);
     const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : '';
     body.innerHTML = aboutHtml(archiveData.length, span, { headingTag: 'p' });
@@ -2683,6 +2683,14 @@ const LANG_DISPLAY = {
   'pt':    'Português', 'ru': 'Русский', 'zh': '中文', 'ja': '日本語', 'ko': '한국어'
 };
 
+// The strings this language's file actually translates (not English copies).
+// Some entries are lists of paragraphs, such as the legal text.
+function ownStrings(code) {
+  const english = new Set(Object.entries(translations.en).flat(2));
+  return Object.values(translations[code] || {}).flat()
+    .filter(s => typeof s === 'string' && !english.has(s));
+}
+
 /**
  * Central language-change handler.
  * 1. Restores DOM to English originals.
@@ -2717,9 +2725,9 @@ async function applyLanguage(code) {
 
   // Show a loading indicator so users know translation is in progress
   if (labelEl) labelEl.textContent = '⋯ ▾';
-  showToast(langName + ' — translating…');
+  showToast('Translating…');
   try {
-    await domTranslate(googleCode);
+    await domTranslate(googleCode, ownStrings(code));
     if (labelEl) labelEl.textContent = code.toUpperCase() + ' ▾';
     showToast(langName + ' ✓');
   } catch (_) {
