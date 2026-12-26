@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 131 on the site · 0 in progress · 129
-candidates · 260 in all. 81 candidates have a Vogue Runway gallery (9 of
+**Status (26 December 2026):** 132 on the site · 0 in progress · 128
+candidates · 260 in all. 80 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 19 of the 81, or swaps for any that drop out.
+150 takes 18 of the 80, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -63,7 +63,7 @@ Azzedine Alaïa is also a listed brand with no show, but its candidate only
 has small photos. It stays held for the owner's decision with the other
 small-photo shows.
 
-## On the site (131)
+## On the site (132)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -110,6 +110,7 @@ small-photo shows.
 | 2009 | Couture AW | Christian Lacroix | | lacroix-aw09 |
 | 2010 | SS | Alexander McQueen | Plato's Atlantis | mcqueen-ss10 |
 | 2010 | SS | Celine | | celine-ss10 |
+| 2010 | SS | Mark Fast | Three models in sizes 12 and 14 | fast-ss10 |
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
 | 2012 | AW | Thom Browne | | browne-aw12 |
@@ -206,7 +207,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (81)
+## Candidates with a Vogue Runway gallery (80)
 
 ### 1990s (0)
 
@@ -322,7 +323,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | 117 | Ralph Lauren | The 50th-anniversary show at Bethesda Fountain, Central Park, September 2018 (Vogue files it as Fall 2018) | 111 · Yannis Vlamos / Indigital.tv | [AP via KATU](https://katu.com/news/entertainment/ralph-lauren-marks-50th-anniversary-with-glamorous-central-park-bash) |
 | 118 | Fear of God | The first runway show, the Eighth Collection, at the Hollywood Bowl, AW23 | 59 · Courtesy of Fear of God | [Dazed](https://www.dazeddigital.com/fashion/article/59704/1/jerry-lorenzo-fear-of-god-kanye-west-justin-bieber-hollywood-bowl-fashion-show) |
 
-### London Fashion Week (9)
+### London Fashion Week (8)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -345,9 +346,8 @@ were checked on 24 December, the ones in the tables on 25 December.
 **Showing in February 2027**
 
 Round 19 (26 December 2026) moved Mithridate AW26, Fashion East menswear
-AW19, Pauline Dujancourt AW25 and 5000 AW25 to the site. Mark Fast SS10 is
-skipped for now: its only photos are 683×1024, below the site's minimum, and
-the owner has to decide on an exception.
+AW19, Pauline Dujancourt AW25 and 5000 AW25 to the site. Mark Fast SS10
+waited, because its only photos are 683×1024, below the site's minimum.
 
 Round 20 (26 December 2026) moved Francesca Lake SS27, Dsquared2 AW15,
 Fendi couture AW16 and Fendi AW19 to the site. That finishes the London
@@ -356,9 +356,9 @@ brands showing in February 2027, apart from Mark Fast.
 Round 21 (26 December 2026) moved Off-White SS18, Y/Project SS18 menswear,
 Sacai SS19 menswear and Telfar AW19 to the site.
 
-| # | Brand | Show | Photos | Source | Why this season |
-|---|---|---|---|---|---|
-| 143 | Mark Fast | SS10 | 31 · Marcio Madeira (only 683×1024: needs a `photo_limits` choice) | [Evening Standard via Yahoo](https://uk.news.yahoo.com/mark-fast-makes-triumphant-return-112824892.html) | Size 12 and 14 models in his knits started a national argument about body size, and he was still being measured against it ten years later. Reports differ on whether a stylist walked out over it. |
+Mark Fast SS10 (26 December 2026) moved to the site at the smaller photo
+size, with a `photo_limits` exception in its research file. That finishes the
+London brands showing in February 2027.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

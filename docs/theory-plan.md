@@ -152,3 +152,4 @@ will be expanded to it in a later pass.
 | Round 19 (26 Dec 2026) | New London shows, written with Theory from the start: Mithridate AW26, Fashion East menswear AW19, Pauline Dujancourt AW25, 5000 AW25 | Appiah, Howard Becker, Rozsika Parker, Henry Louis Gates |
 | Round 20 (26 Dec 2026) | New shows, written with Theory from the start: Francesca Lake SS27, Dsquared2 AW15, Fendi couture AW16, Fendi AW19 | Carolyn Cooper, Philip Deloria, Pierre Nora, Foucault with Barthes |
 | Round 21 (26 Dec 2026) | New shows, written with Theory from the start: Off-White SS18, Y/Project SS18, Sacai SS19, Telfar AW19 | Nicolas Bourriaud, Alison Lurie, Koichi Iwabuchi, Elias Canetti |
+| Mark Fast (26 Dec 2026) | New show, written with Theory from the start: Mark Fast SS10 | Paolo Volonté |
