@@ -32,7 +32,7 @@
  *     90–300 words (120–300 once a show is on the second format,
  *     content/format-v2.json, docs/strategy-critique-plan.md)
  *   - 1–3 hotspots per photo, labels up to 7 words, descriptions 8–70 words
- *   - all nine tags filled, exactly 5 vibes
+ *   - all nine tags filled; 3 to 5 chips ("vibes") from content/chips.json
  * Research (content/research/<id>.json, made by `npm run new-entry`):
  *   - every photo matched to its look in the show's gallery, and unchanged
  *     since (fingerprints)
@@ -238,7 +238,6 @@ function auditShow(e) {
   if (v2 && !research?.claims?.some((c) => /strategy/.test(c.in || ''))) add('second format: no research claim with "in": "strategy" (the business case needs sources, or say in the text that it reasons from what is visible and add a claim for what it reasons from)');
   const missingTags = TAGS.filter((t) => !String(e.tags?.[t] || '').trim());
   if (missingTags.length) add(`tags missing: ${missingTags.join(', ')}`);
-  if ((e.vibes || []).length !== 5) add(`${(e.vibes || []).length} vibes (exactly 5)`);
   const theory = e.notes?.theory;
   if (!theory) {
     if (THEORY_REQUIRED_FROM && String(e.published || '') >= THEORY_REQUIRED_FROM) add('no Theory section (notes.theory): docs/theory-plan.md');
@@ -373,6 +372,7 @@ const offList = entries.filter((e) => !only || e.id === only).flatMap((e) => TAG
 // year. A reviewed show quotes its own text as evidence for each material,
 // theory, silhouette and moment tag; new shows must be reviewed.
 const TAGS_REVIEWED_FROM = '2026-12-27';
+const CHIPS = new Set(JSON.parse(readFileSync(join(ROOT, 'content', 'chips.json'), 'utf8')));
 const reviewedPath = join(ROOT, 'content', 'tags-reviewed.json');
 const reviewed = existsSync(reviewedPath) ? JSON.parse(readFileSync(reviewedPath, 'utf8')) : {};
 const EVIDENCE = ['materials', 'theories', 'anatomy', 'moment'];
@@ -384,6 +384,9 @@ for (const e of entries.filter((x) => !only || x.id === only)) {
   const decade = `${Math.floor(e.year / 10) * 10}s`;
   if (e.tags?.era !== decade) bad(`tags.era is "${e.tags?.era}", the year ${e.year} is in the ${decade}`);
   for (const v of list(e.tags?.moment)) if (!taxonomyData.moment.includes(v)) bad(`tags.moment "${v}" is not on the list`);
+  const chips = e.vibes || [];
+  if (chips.length < 3 || chips.length > 5) bad(`${chips.length} chips (3 to 5)`);
+  for (const c of chips) if (!CHIPS.has(c)) bad(`chip "${c}" is not in content/chips.json`);
   const proof = reviewed[e.id];
   if (!proof) {
     if (String(e.published || '') >= TAGS_REVIEWED_FROM) bad('tags not reviewed: add its evidence to content/tags-reviewed.json');

@@ -33,6 +33,7 @@ for (const f of files) {
   add(e.title);
   add(e.subtitle);
   add(e.summary_plain);
+  for (const v of e.vibes || []) add(v);
   if (e.notes) {
     add(e.notes.provenance);
     add(e.notes.critique);

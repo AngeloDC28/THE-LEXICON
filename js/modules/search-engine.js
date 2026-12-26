@@ -142,7 +142,10 @@ export function getFilteredEntries(archiveData) {
     // Extract field operators
     const opRe = /(tag|brand|year|designer|era|format|movement):([^\s]+)/gi;
     const ops = {};
-    let freeText = q;
+    // A chip click asks for exactly the shows carrying that chip.
+    const chip = q.match(/chip:"([^"]*)"/);
+    if (chip) entries = entries.filter(e => (e.vibes || []).includes(chip[1]));
+    let freeText = chip ? q.replace(chip[0], '').trim() : q;
     let m;
     while ((m = opRe.exec(q)) !== null) {
       ops[m[1].toLowerCase()] = m[2].toLowerCase();

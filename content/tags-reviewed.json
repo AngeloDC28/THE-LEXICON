@@ -14,7 +14,6 @@
     "materials: Leather & Skins": "python was set into a leather jacket",
     "materials: Fur & Shearling": "Fur was added as sleeves and panels",
     "theories: Gender Deconstruction": "keeps the materials of that authority and drops the rules",
-    "theories: Aesthetic Philosophy": "get their seriousness from length, weight and calm",
     "anatomy: Monolithic Massing": "the body reads as a single column",
     "anatomy: Suspended Drape": "a long coat that moves slowly"
   },
@@ -29,10 +28,10 @@
     "materials: Lace, Tulle & Sheers": "lace-trimmed pastoral dresses",
     "materials: Silk & Satin": "draw threads out of silk cloth",
     "materials: Wool & Tweed": "Tweed Waistcoat",
-    "theories: Feminist Theory": "women's lived experience can leave its mark",
     "theories: Narrative Curation": "Its story starts with Mary Beale",
     "anatomy: Topographic Layering": "lace-edged tiers of a tulle skirt",
-    "anatomy: Tailored Rigidity": "straight lines of seventeenth-century menswear"
+    "anatomy: Tailored Rigidity": "straight lines of seventeenth-century menswear",
+    "theories: Feminist Theory & the Gaze": "women's lived experience can leave its mark"
   },
   "anderson-aw22": {
     "materials: Knit & Jersey": "cartoons, hairy knits",
@@ -65,9 +64,9 @@
     "materials: Metal & Hardware": "handmade from metal",
     "materials: Plastics, Vinyl & Rubber": "moulded in wet-look PVC",
     "materials: Leather & Skins": "stiffened leather jackets",
-    "theories: Cyborg Theory (Donna Haraway)": "turn the whole figure into a machine",
     "anatomy: Prosthetic Extension": "look like artificial robot legs",
-    "anatomy: Architectural Shielding and Armour": "gold metal at the knee like armour"
+    "anatomy: Architectural Shielding and Armour": "gold metal at the knee like armour",
+    "theories: Post-Humanism": "turn the whole figure into a machine"
   },
   "bottega-veneta-aw19": {
     "materials: Leather & Skins": "the house's woven leather",

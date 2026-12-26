@@ -152,17 +152,17 @@ export const taxonomyData = {
     'Queer & Subculture', 'Gender & Fluidity', 'The Body', 'Class & Taste', 'Colonialism & Diaspora', 'Against the Fashion System', 'Activism & Crisis', 'Globalisation & Mixed Cultures', 'Technology & Surveillance', 'Ecology & Resources', 'Labour & Industry', 'Feminism & The Gaze', 'Race & Representation'
   ],
   theories: [
-    'Aesthetic Philosophy','Minimalism & Reduction','Affect Theory',
+    'Minimalism & Reduction','Affect Theory',
     'Radical Romanticism','Bodily Autonomy and Transgression','Camp and Kitsch Subversion',
     'The Grotesque and Abject','Surrealism and the Uncanny','Class Distinctions and Signalling',
     'Trickle-Down and Bubble-Up Dynamics','Consumer Culture & Capitalism','Subcultural Resistance Theory',
-    'Institutional Critique','Cultural Semiotics','Mythology and Contemporary Lore (Barthes)',
+    'Institutional Critique','Signs and Myths (Barthes)',
     'Narrative Curation','Deconstructionist Logic (Derrida)','Postmodern Pastiche',
     'Hauntology (Fisher)','Hyperreality (Baudrillard)','The Society of the Spectacle (Debord)',
-    'Identity and Subjectivity','Intersectionality','Feminist Theory',
-    'The Subverted Gaze','Gender Deconstruction','Post-Colonial Critique',
+    'Identity and Subjectivity','Intersectionality','Feminist Theory & the Gaze',
+    'Gender Deconstruction','Post-Colonial Critique',
     'Globalisation and Diaspora','Biopolitics and Surveillance (Foucault)','Post-Humanism',
-    'Cyborg Theory (Donna Haraway)','Techno-Optimism and Accelerationism','Craft and Technology',
+    'Techno-Optimism and Accelerationism','Craft and Technology',
     'Ecocriticism (The Anthropocene)'
   ],
   gender: [

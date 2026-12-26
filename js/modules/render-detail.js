@@ -321,7 +321,7 @@ function renderSidebarHeader(entry) {
 
   const vibes = Array.isArray(entry.vibes) ? entry.vibes.slice(0, 6) : [];
   const vibesHtml = vibes.length
-    ? `<div class="detail-vibes" aria-label="Aesthetic tags">${vibes.map(v => `<button type="button" class="detail-vibe" data-vibe="${escapeHtml(v)}" aria-label="Find entries with the vibe: ${escapeHtml(v)}">${escapeHtml(v)}</button>`).join('')}</div>`
+    ? `<div class="detail-vibes" aria-label="Related themes">${vibes.map(v => `<button type="button" class="detail-vibe" data-vibe="${escapeHtml(v)}" aria-label="Show every show tagged: ${escapeHtml(getTranslation(v, lang))}">${escapeHtml(getTranslation(v, lang))}</button>`).join('')}</div>`
     : '';
 
   // The entry's one <h1>. It used to be print-only, which left entry pages
