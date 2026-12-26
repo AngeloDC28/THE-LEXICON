@@ -23,7 +23,7 @@ export function aboutDescription(_count, span) {
  */
 export function aboutHtml(_count, span, { headingTag = 'h1' } = {}) {
   const ideas = Object.keys(CATEGORY_PLAIN).map((k) =>
-    `<li><strong>${esc(CATEGORY_PLAIN[k].title)}</strong> <span class="theory">${esc(CATEGORY_LABELS[k])}</span><br>${esc(CATEGORY_PLAIN[k].blurb)}</li>`).join('\n      ');
+    `<li><strong>${esc(CATEGORY_PLAIN[k].title)}</strong> ${CATEGORY_LABELS[k].toLowerCase() === CATEGORY_PLAIN[k].title.toLowerCase() ? '' : `<span class="theory">${esc(CATEGORY_LABELS[k])}</span>`}<br>${esc(CATEGORY_PLAIN[k].blurb)}</li>`).join('\n      ');
   const H = headingTag;
   // the pop-up already has "About" as its title, so the label is page-only
   const label = H === 'h1' ? '<p class="eyebrow">About</p>\n    ' : '';
@@ -34,7 +34,10 @@ export function aboutHtml(_count, span, { headingTag = 'h1' } = {}) {
     <p>THE LEXICON is researched and written by Angelo Sanchez Dela Cruz, a researcher and cultural analyst based in London. It is independent: no brand pays to appear, there are no ads, and nothing you do on the site is tracked.</p>
 
     <h2>Who it's for</h2>
-    <p>Anyone curious about why clothes look the way they do, from a student starting an essay to a designer checking where an idea came from. Every show starts with a short, plain summary; the longer notes underneath go into the detail for people who want it. Stylists, historians and critics use it for references that hold up.</p>
+    <p>Anyone curious about why clothes look the way they do, from a student starting an essay to a designer checking where an idea came from. Every show starts with a short, plain summary; the longer notes underneath go into the detail for people who want it. Stylists, historians and critics can use it for references that hold up.</p>
+
+    <h2>How shows are chosen</h2>
+    <p>A show earns a place if it changed what fashion did or argued about afterwards, or marks a turning point for its designer, and if its photos can be credited and its claims sourced. New-season shows are also included as current coverage, before anyone can know what they will change.</p>
 
     <h2>How each show is written up</h2>
     <ul>
@@ -46,7 +49,7 @@ export function aboutHtml(_count, span, { headingTag = 'h1' } = {}) {
     </ul>
 
     <h2>The six big ideas</h2>
-    <p>Every show is filed under one big idea. The plain name comes first; the theory name underneath is the one used in fashion writing.</p>
+    <p>Every show is filed under one big idea. The plain name comes first; where a theory name sits underneath, it is the one used in fashion writing.</p>
     <ul class="ideas">
       ${ideas}
     </ul>

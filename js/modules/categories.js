@@ -30,9 +30,9 @@ export const CATEGORY_LABELS = {
   corporeal: 'Corporeal Intervention',
   critique: 'Institutional Critique',
   subculture: 'Subcultural Codification',
-  strategy: 'Strategic Appropriation',
-  semiotic: 'Semiotic Sabotage',
-  provenance: 'Historical Lineage',
+  strategy: 'Borders and Belonging',
+  semiotic: 'Technology and the Future',
+  provenance: 'Who Is Looking',
 };
 
 export function categoryLabel(cat) {

@@ -6,6 +6,13 @@
  */
 
 export const GLOSSARY = {
+  'the gaze': 'Who is looking, and what that looking does to the person looked at. Laura Mulvey named the \'male gaze\' in 1975: women shown as things to be looked at, from a man\'s point of view. A show can serve that look, refuse it or stare back.',
+  'spectacle': 'An event made to be watched and shared. Guy Debord argued in The Society of the Spectacle (1967) that images had come to stand between people and real life. A runway built for the photograph is a clear case.',
+  'biopolitics': 'Michel Foucault\'s word for the ways institutions manage bodies and whole populations: health, size, sex, birth. In fashion it helps explain who decides what a normal or acceptable body is.',
+  'affect': 'The feeling that reaches you before you can explain it. Affect theory, in writers such as Brian Massumi, Sara Ahmed and Eve Kosofsky Sedgwick, asks how a room, a sound or a garment moves people.',
+  'diaspora': 'People spread from a homeland who keep a tie to it while making lives elsewhere. Stuart Hall argued in \'Cultural Identity and Diaspora\' (1990) that identity is something still being made, not only recovered.',
+  'ecocriticism': 'Reading culture for what it says about the natural world: what is used up, who pays for it, and whether nature is treated as scenery or as something alive. Cheryll Glotfelty helped define the field in the 1990s.',
+  'orientalism': 'Edward Said\'s term, from Orientalism (1978), for the way the West pictures the East as exotic, timeless and unlike itself, and uses that picture as a form of power. It is a key test for borrowed dress.',
   'post-humanism':       'The idea that humans and technology are merging — that our bodies, identities, and futures are shaped by machines, prosthetics, and digital systems. In fashion: clothes that blur the line between skin and machine.',
   'deconstruction':      'Taken apart on purpose. A method of design (borrowed from philosophy) that exposes a garment\'s seams, structure, and construction instead of hiding them. The "unfinished" look is a deliberate statement.',
   'deconstructionism':   'The theory behind deconstruction — questioning whether anything has a fixed or "correct" meaning. In fashion, it means dismantling the rules of what clothes should look like or how they should be made.',
