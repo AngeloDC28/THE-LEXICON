@@ -8,11 +8,11 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (25 December 2026):** 113 on the site · 0 in progress · 141
-candidates · 254 in all. 93 candidates have a Vogue Runway gallery (14 of
+**Status (25 December 2026):** 117 on the site · 0 in progress · 141
+candidates · 258 in all. 93 candidates have a Vogue Runway gallery (14 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. Reaching
-150 takes 37 of the 93, or swaps for any that drop out.
+150 takes 33 of the 93, or swaps for any that drop out.
 
 **Key:** **2nd** = another show for a brand already in the archive (a
 different designer or a different moment).
@@ -116,22 +116,26 @@ by what has been reviewed since, the same way.
 | 2017 | AW | Molly Goddard | | goddard-aw17 |
 | 2017 | AW | Erdem | | erdem-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
+| 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
 | 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
+| 2020 | SS | Stefan Cooke | Drama Major, menswear, the first show on their own | cooke-ss20 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
+| 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
 | 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
+| 2026 | AW | Tolu Coker | Survivor's Remorse, the King in the front row | coker-aw26 |
 | 2027 | SS | Yaku | Chapter 8: Can't Rush Cooked Food | yaku-ss27 |
 | 2027 | SS | Alexander McQueen | Angels in the Dark, the return to London | mcqueen-ss27 |
 | 2027 | SS | Mulberry | Christopher Kane's first collection | mulberry-ss27 |
@@ -348,14 +352,13 @@ Every London show on the site stays. Where an earlier show is clearly
 stronger, it is added **next to** the current one, with its own research, in
 the second format and with Theory.
 
+Added so far (round 17): Richard Quinn AW18, Chopova Lowena SS23, Stefan
+Cooke menswear SS20 and Tolu Coker AW26.
+
 **To add, in this order**
 
 | Brand | On the site | Add | Photos | Source | Why |
 |---|---|---|---|---|---|
-| Richard Quinn | SS27 | AW18 | 29 · Courtesy of Richard Quinn | [10 Magazine](https://10magazine.com/richard-quinn-ready-to-wear-aw18/) | Queen Elizabeth II sat in the front row and gave him the first award in her name for British design. It is the show he is known for, and at least one reviewer doubted the clothes. |
-| Chopova Lowena | SS27 | SS23 | 40 · Filippo Fior / Gorunway.com | [W](https://www.wmagazine.com/fashion/chopova-lowena-spring-2023-london-fashion-week-review) | The first runway show, and one of the most talked about of that week. |
-| Stefan Cooke | SS27 | Menswear SS20 | 21 · Alessandro Lucioni / Gorunway.com | [i-D](https://i-d.co/?p=76945) | The first show on their own after Fashion East, as LVMH Prize finalists. Also adds menswear. |
-| Tolu Coker | SS27 | AW26 "Survivor's Remorse" | 29 · Umberto Fratini / Gorunway.com | [Our Culture](https://ourculturemag.com/2026/02/24/tolu-cokers-london-fashion-week-aw26-show-was-so-good-even-king-charles-showed-up/) | King Charles III came, eight years after a trust he founded helped fund her start. The show is about social mobility. |
 | Labrum | SS27 | SS24 "Nomoli Odyssey" | 35 · Isidore Montag / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/9/labrum-spring-summer-2024-menswear-womenswear-london-fashion-week-runway) | The first show after the Queen Elizabeth II Award, built on a carved figure from Sierra Leone. |
 | Patrick McDowell | SS27 | SS26 "The Lancashire Rose" | 26 · Alessandro Lucioni / Gorunway.com | [TheIndustry.fashion](https://www.theindustry.fashion/lfw-ss26-patrick-mcdowell-turns-scraps-into-sustainable-showstoppers/) | The first ready-to-wear, in small numbered runs, months after the same award. |
 

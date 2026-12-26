@@ -1,0 +1,537 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "cooke-ss20",
+  "title": "Stefan Cooke SS 2020",
+  "subtitle": "Drama Major",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "Stefan Cooke and Jake Burt imagined drama students raiding the costume store. Photographs of antique clothes were printed on plain cotton and jersey, jackets were laced like corsets, and diamond patterns were cut right out of the knitwear.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Corset Lacing Jacket",
+          "description": "Four rows of cord gather a plain cream jacket and shape it like a corset worn on the outside."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Net Diamond Trousers",
+          "description": "Dark net is tied over pale trousers so that soft diamonds stand up from the leg."
+        },
+        {
+          "x": 65,
+          "y": 68,
+          "label": "Small Black Handbag",
+          "description": "A small old-fashioned handbag makes the student look as if he has borrowed from a relative."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Button Chain Strap",
+          "description": "Pale buttons are linked into a wide strap that crosses the chest like a soldier's belt."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Curved Knee Cut",
+          "description": "A curved opening at each knee shows skin and takes the seriousness out of red trousers."
+        },
+        {
+          "x": 49,
+          "y": 44,
+          "label": "Boxy Grey Jacket",
+          "description": "A short-sleeved grey jacket keeps the outline plain so that the strap can be the event."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Printed Vest Smock",
+          "description": "A photograph of an old pleated garment falls down the front of a simple white shirt."
+        },
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Button Handle Bag",
+          "description": "White buttons are gathered into a handle on a black bag that seems to come from a jumble sale."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Net Hem Layer",
+          "description": "Thin net hangs past the print and looks like the cloth used to protect museum pieces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Cut-Out Diamond Knit",
+          "description": "A classic diamond pattern is made by leaving the diamonds out, so skin finishes the design."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Pink Pointed Hem",
+          "description": "The missing diamonds stop near the waist and leave a solid pink edge."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Pink Net Trousers",
+          "description": "Pink net is caught over white trousers in long, soft lozenges."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Printed Ruffle Front",
+          "description": "An orange ruffled costume is printed on a plain top and stops where the picture ends."
+        },
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Slit Checked Coat",
+          "description": "A long grey coat opens at the chest with a slit that shows a strip of another cloth."
+        },
+        {
+          "x": 51,
+          "y": 60,
+          "label": "Grey Sweatpants",
+          "description": "Plain sweatpants bring the student back into the room with the actor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Printed Blue Jacket",
+          "description": "The front of the jacket is a picture of an old striped coat with its folds already in place."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "White Net Waistband",
+          "description": "Net gathered in diamonds circles the hips over plain white trousers."
+        },
+        {
+          "x": 33,
+          "y": 60,
+          "label": "Hanging Button Strap",
+          "description": "A strap of linked buttons swings from the bag like a chain made at a kitchen table."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Printed Costume Top",
+          "description": "A flowered historical bodice is printed on jersey as simply as a band T-shirt."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Dark Tapered Trousers",
+          "description": "Dark trousers with gathered ankles keep the top from becoming fancy dress."
+        },
+        {
+          "x": 67,
+          "y": 65,
+          "label": "Brown Box Bag",
+          "description": "A stiff brown bag looks like something carried by an older generation."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Bright Red Jacket",
+          "description": "A short red jacket has the clean cut of a workman's coat and the colour of a stage curtain."
+        },
+        {
+          "x": 30,
+          "y": 38,
+          "label": "Diamond Knit Sleeves",
+          "description": "Red diamonds show through the sleeves and let the pattern escape from the jumper."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Loose Grey Trousers",
+          "description": "Soft grey trousers give the bright top a sleepy, off-duty base."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Loose Chest Lacing",
+          "description": "Cords are strung across the chest of a cream jacket and left to hang to the hips."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Printed Costume Trousers",
+          "description": "The rust-coloured folds on the trousers are printed, while the leg itself is straight."
+        },
+        {
+          "x": 63,
+          "y": 68,
+          "label": "Pale Leather Bag",
+          "description": "A soft pale bag matches the jacket and adds one more thing from another time."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Printed Red Bodice",
+          "description": "A red satin bodice is printed with its shine and its laces, all of it flat."
+        },
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Gathered White Strap",
+          "description": "A strap of gathered white cloth cuts across the picture and proves how flat it is."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Plain White Trousers",
+          "description": "Slim white trousers act like the blank page below an illustration."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Yellow Cape Jacket",
+          "description": "Wide short sleeves turn a yellow wool jacket into something close to a cape."
+        },
+        {
+          "x": 43,
+          "y": 29,
+          "label": "White Button Strap",
+          "description": "White buttons run across the chest and give the soft jacket a hard line."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Full White Trousers",
+          "description": "Full white trousers gather at the ankle over red socks, like clothes for a rehearsal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Laced Shirt Waist",
+          "description": "Cords pull a cream shirt in at the waist and leave the collar as neat as an office shirt."
+        },
+        {
+          "x": 66,
+          "y": 62,
+          "label": "Trailing Cord Ends",
+          "description": "Long cord ends fall past the knee and move after the walker has passed."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Red Slim Trousers",
+          "description": "Clear red trousers keep attention on the line of the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Printed Frock Coat",
+          "description": "A grey historical coat, with every crease, is printed across a loose canvas smock."
+        },
+        {
+          "x": 55,
+          "y": 41,
+          "label": "Blank Square Patch",
+          "description": "A blank cream square interrupts the print like a label left empty in a museum."
+        },
+        {
+          "x": 43,
+          "y": 95,
+          "label": "Pale Blue Shoes",
+          "description": "Pale blue laced shoes with sharp square toes look both old and invented."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Pale Button Strap",
+          "description": "A broad strap of buttons decorates a plain cream shirt the way a sash does."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Printed Blue Trousers",
+          "description": "Blue and white folds are printed down the leg, so the trousers seem draped and are not."
+        },
+        {
+          "x": 53,
+          "y": 52,
+          "label": "Gold Trim Print",
+          "description": "A printed line of gold trim crosses at the hip where a real costume would fasten."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Red Net Top",
+          "description": "Red net gathered in diamonds sits close to the body under a very plain coat."
+        },
+        {
+          "x": 41,
+          "y": 20,
+          "label": "Bright Pink Collar",
+          "description": "A bright pink collar lies on a cream coat like a flower pinned there by a friend."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Rust Print Trousers",
+          "description": "Rust and orange folds are printed on loose trousers that gather at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Cut Cable Jumper",
+          "description": "Long pointed holes are knitted into a traditional cable jumper, and it still holds together."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Open Knit Sleeve",
+          "description": "The gaps run down the arm and turn a warm jumper into a light one."
+        },
+        {
+          "x": 52,
+          "y": 90,
+          "label": "White Laced Boots",
+          "description": "Tall white boots lace up the front and repeat the corset idea at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cooke-ss20/cooke-ss20-17.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Black Ribbon Ties",
+          "description": "Black ribbons close a slit in the jacket and hang down like loose bootlaces."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Red Dotted Shirt",
+          "description": "A red pattern shows in the open front and warms up the plain cream jacket."
+        },
+        {
+          "x": 66,
+          "y": 68,
+          "label": "Folded Cream Bag",
+          "description": "A soft cream bag hangs from the hand, as useful as it is out of date."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Stefan Cooke",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Gender Deconstruction & Fluidity",
+    "theories": "Gender Deconstruction | Trompe l'Oeil",
+    "gender": "Menswear",
+    "materials": "Printed Jersey | Tulle",
+    "geography": "London (BFC) | Historical Revisionist / Period Archive",
+    "anatomy": "Trompe l'Oeil (Body Illusion) | Negative Space and Void",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Stefan Cooke and Jake Burt started their label in London in 2017. After three seasons in the group shows of Fashion East, this was the first show they held alone. It was part of the men's fashion week of June 2019, a few months after they had been named finalists for the LVMH Prize.\n\nA trip to New York gave them the subject. They were interested in small theatres and in drama students, who go to class in sweatpants and put on a king's coat an hour later. The two designers visited costume collections and scanned old garments. The scans were enlarged and printed on ordinary jersey and canvas, so a grand coat became a picture of itself on a simple smock (look 13).\n\nOther details were made by hand. Rows of cord pull jackets and shirts in at the waist, as on a corset (looks 1, 9 and 12). Net is tied over trousers in a pattern of soft diamonds, after the decoration on a dress of the 1920s (looks 1 and 4). It also recalls the fine net that museums sew over fragile cloth. In the knitwear the diamonds are simply missing, and skin or a shirt fills the gaps (looks 4 and 16).\n\nThe set, by Zechariah Miah, was a row of washing lines hung with white sheets. They looked like laundry and like stage curtains. Marko Bakovic worked on the shoes and Tom Davies-Kent on the sunglasses.",
+    "strategy": "The label came to this show with praise and very little money. Its position was unusual for menswear at the time. It offered patient handwork to young men who mostly wore sports clothes, and it kept the shapes easy enough for them to try.\n\nPrizes did much of the early work. A graduate award in 2017, a design award from H&M in 2018 and a place in the LVMH final in 2019 brought attention that a small label could not have bought. Support from the British Fashion Council's scheme for new designers helped it to stand alone.\n\nThe product plan is clever. A laced jacket takes hours, but a bag can carry the same idea at a smaller size. The label put straps made of buttons on old bags, and similar straps cross the body here (looks 2, 13 and 14). When 50 of those bags went on sale at Matchesfashion they were gone in two hours, and so were the next 50. A printed jersey top works the same way, since it gives the look of a costume without the cost of one.\n\nThe difficulty has never gone away. Handwork is slow and costs have risen. Burt said in 2026 that there is a gap between the people they design for and those who can pay. The company has published no sales or profit, so we can't measure its size.\n\nOur verdict is that the show worked as an introduction and set up a lasting signature. The cost is that the label has stayed small. It seems partly a choice, and partly the price of making things this way.",
+    "critique": "This is a clever collection that never makes a point of being clever, and that is why it lasts.\n\nClothes about theatre usually turn into theatre. Here the drama is kept flat. In look 13 a historical coat is only a print, and its folds don't move when the wearer does. The result is funny and a little sad, as if history were a poster you could put on. Look 5 does the same with a ruffled front under a plain checked coat, and it is the best outfit in the show, because the fake thing and the real thing need each other.\n\nThe lacing deserves more credit than it usually gets. Corset cords on a man's jacket might look like a dare. On look 1 they look like good tailoring, since they do a job and give shape to a boxy cut. The label found a way to make decoration on a man seem ordinary.\n\nNot everything holds. The cut-out trousers (look 2) feel like a trick beside the knits, where the holes belong to the pattern. The headbands and sunglasses push the student story harder than it needs. With so many prints, laces, nets and straps in 17 looks, a few outfits are lists of ideas.\n\nThe show's influence is easy to miss because it was gentle. Holes, ribbons and handwork are now common in menswear, and this label helped to make them wearable. Its real achievement is a mood. It treats dressing up as something you might do on a weekday, without needing a stage to excuse it.",
+    "theory": "Eve Kosofsky Sedgwick was an American scholar of literature and one of the founders of queer theory, which asks how ideas about sex and gender are made and who they leave out.\n\nIn Touching Feeling, a book of 2003, she thinks about texture, the way a surface looks and feels. She borrows a distinction from another scholar, Renu Bora. Some surfaces are full of information about their own past. You can see how they were made and what has happened to them. Others are smooth and shiny and tell you nothing, and hiding that history is part of their effect. For Sedgwick, touch and feeling are also linked. To sense a surface is already to begin having a feeling about it.\n\nCompare a wooden spoon with a new phone. The spoon has marks from the knife and from years of soup. The phone is made to look as if no hand ever touched it.\n\nClothes play with this all the time. A visible hand stitch tells you that somebody spent time. A sealed, shiny coat keeps quiet about its makers.\n\nThis show uses both kinds in one outfit. The cords on look 12 are honest texture, because you can follow each one and work out how it pulls the shirt in. The print on look 13 is the opposite. It shows every crease of an old coat, but your fingers would find only flat cloth. It is a picture of a history that this garment never had. Placing the two together lets men's clothes be tender about the past without pretending to be old. It also makes delicacy, often expected only of women's dress, a normal pleasure.\n\nThere are limits. Later writers have objected that Sedgwick writes about touch as if every body met the world in the same way, and says too little about race. And a photograph of a show can't be touched, so we are partly guessing."
+  },
+  "vibes": [
+    "drama students",
+    "printed costumes",
+    "corset lacing",
+    "cut-out diamonds",
+    "white washing lines"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/stefan-cooke/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Stefan Cooke Spring 2020 Menswear",
+      "publication": "Vogue Runway",
+      "date": "2019-06-09",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/stefan-cooke",
+      "type": "review",
+      "note": "Review of the show. Subscriber access."
+    },
+    {
+      "title": "Stefan Cooke Spring 2020 Menswear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/stefan-cooke/slideshow/collection",
+      "type": "archive",
+      "note": "21 runway photos by Alessandro Lucioni, the last of the designers."
+    },
+    {
+      "author": "Dal Chodha",
+      "title": "Stefan Cooke S/S 2020",
+      "publication": "Wallpaper",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2020/london/stefan-cooke-ss-2020-london-fashion-week-mens",
+      "type": "review",
+      "note": "On the set, the costume scans and the net."
+    },
+    {
+      "author": "Helena Fletcher",
+      "title": "Stefan Cooke: Menswear SS20",
+      "publication": "10 Magazine",
+      "date": "2019-06-10",
+      "url": "https://10magazine.com/stefan-cooke-menswear-ss20/",
+      "type": "review",
+      "note": "On the drama students and the set."
+    },
+    {
+      "author": "Steve Salter",
+      "title": "Stefan Cooke spring/summer 20 review",
+      "publication": "i-D",
+      "date": "2019-06-11",
+      "url": "https://i-d.co/?p=76945",
+      "type": "interview",
+      "note": "On the lacing, the prints on jersey and the hand-tied net."
+    },
+    {
+      "author": "Danielle Wightman-Stone",
+      "title": "New talent drives London Fashion Week Men's SS20",
+      "publication": "FashionUnited",
+      "date": "2019-06-12",
+      "url": "https://fashionunited.com/news/fashion/new-talent-drives-london-fashion-week-men-s-ss20/2019061228255",
+      "type": "article",
+      "note": "On the title, the first show alone and the support scheme."
+    },
+    {
+      "author": "Jessica Bumpus",
+      "title": "Talent spotting: Stefan Cooke and Jake Burt",
+      "publication": "The Week",
+      "date": "2020-11-09",
+      "url": "https://theweek.com/108377/talent-spotting-stefan-cooke-and-jake-burt",
+      "type": "interview",
+      "note": "On the bags, the prizes and prices."
+    },
+    {
+      "author": "Paul Toner",
+      "title": "Stefan Cooke interview, 10 Men Issue 54",
+      "publication": "10 Magazine",
+      "date": "2021-11-03",
+      "url": "https://10magazine.com/stefan-cooke-10-men-issue-54-interview/",
+      "type": "interview",
+      "note": "On the start of the label, shops and the first full-time assistant."
+    },
+    {
+      "title": "In a world of fast fashion and the mainstream, one label thrives on rarity",
+      "publication": "The Star (via The New York Times)",
+      "date": "2026-04-20",
+      "url": "https://www.thestar.com.my/lifestyle/style/2026/04/20/in-a-world-of-fast-fashion-and-the-mainstream-one-label-thrives-on-rarity",
+      "type": "interview",
+      "note": "On rising costs and the gap between admirers and buyers."
+    },
+    {
+      "author": "Orla Brennan",
+      "title": "Jake's, the east London store by Jake Burt",
+      "publication": "Wallpaper",
+      "date": "2025-02-24",
+      "url": "https://wallpaper.com/fashion-beauty/jakes-jake-burt-east-london-store-stefan-cooke",
+      "type": "article",
+      "note": "On the small shop that Burt opened in 2024."
+    },
+    {
+      "author": "Eve Kosofsky Sedgwick",
+      "title": "Touching Feeling: Affect, Pedagogy, Performativity",
+      "publication": "Duke University Press",
+      "date": "2003-01-17",
+      "url": "https://www.dukeupress.edu/touching-feeling",
+      "type": "book",
+      "note": "Publisher's page."
+    },
+    {
+      "author": "Rizvana Bradley",
+      "title": "The Vicissitudes of Touch: Annotations on the Haptic",
+      "publication": "boundary 2 online",
+      "url": "https://www.boundary2.org/?p=7760",
+      "type": "article",
+      "note": "Scholarly essay. Explains the two kinds of texture and objects to parts of the idea."
+    }
+  ]
+}

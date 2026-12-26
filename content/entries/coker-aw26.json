@@ -1,0 +1,613 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "coker-aw26",
+  "title": "Tolu Coker AW 2026",
+  "subtitle": "Survivor's Remorse",
+  "year": 2026,
+  "season": "AW",
+  "published": "2026-12-25",
+  "summary_plain": "Tolu Coker rebuilt the west London housing estate of her childhood as a runway, with a mural and basketball lines. King Charles III watched from the front row as sharp tailoring, British checks and long cuffs told a story about moving up.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Double-Breasted Short Jacket",
+          "description": "Round shoulders and a tight waist turn black wool into a small, firm shield."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Flared Black Skirt",
+          "description": "The skirt springs out from the hips in deep waves and lets a strict jacket dance."
+        },
+        {
+          "x": 49,
+          "y": 85,
+          "label": "White Ankle Socks",
+          "description": "White socks in pointed shoes bring the school playground to a formal suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Ribbed Cream Knit",
+          "description": "Thick ribs follow the arm and waist and shape the body the way tailoring would."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Long Pointed Collar",
+          "description": "A brown collar with very long points sits on the knit like a pair of folded wings."
+        },
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Extended Brown Cuff",
+          "description": "A long buttoned cuff hangs below the sleeve and covers half of the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 28,
+          "label": "Short Tartan Tie",
+          "description": "A small checked tie lies on a red shirt, half school uniform and half joke."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Full Satin Tartan",
+          "description": "Pink, orange and blue checks shine on a wide skirt that moves like a ball dress."
+        },
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Gathered Red Sleeve",
+          "description": "The sleeve swells at the elbow and is caught in again by a long cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Curved Red Jacket",
+          "description": "The front is cut in a curve that opens over a dark shirt like a theatre curtain."
+        },
+        {
+          "x": 36,
+          "y": 43,
+          "label": "Beige Side Panels",
+          "description": "Pale panels run under the arm and make the red shape look even narrower."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Flared Wool Skirt",
+          "description": "Firm red wool stands away from the leg in the short shape of the 1960s."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Strapless Grey Bodice",
+          "description": "Suit cloth is seamed into a strapless top, so office fabric does the work of evening wear."
+        },
+        {
+          "x": 49,
+          "y": 47,
+          "label": "Wide Flared Hem",
+          "description": "The hem of the top opens like a bell and hides the join with the trousers."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Loose Grey Trousers",
+          "description": "The trousers fall in soft folds and give the strict top somewhere to relax."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-06.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Curving Front Zip",
+          "description": "A zip travels across the jacket in a curve and draws the waist with a single line."
+        },
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Pink Scarf Neck",
+          "description": "Soft pink cloth fills the open collar and calms the dark denim."
+        },
+        {
+          "x": 38,
+          "y": 53,
+          "label": "Pleated Jacket Hem",
+          "description": "Small pleats kick out at the hip and give a work jacket the manners of a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-07.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 42,
+          "label": "Wine Leather Coat",
+          "description": "A long, glossy leather coat falls almost to the ankle and frames everything inside."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Knotted Shirt Front",
+          "description": "A striped shirt with its own tie is knotted at the waist as if the working day were over."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Tiered Dark Skirt",
+          "description": "Gathered tiers widen towards the hem and move against the heavy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Oversized Red Collar",
+          "description": "A huge collar folds down over bare shoulders and turns a shirt into an evening top."
+        },
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Open Hip Cut",
+          "description": "A small opening at the hip shows skin where a pocket might be."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Wide Red Trousers",
+          "description": "Full trousers in the same red curve out at the knee and narrow at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Brown Wool Hood",
+          "description": "A zipped, hooded top is made in brown wool, so a tracksuit gets the cloth of a coat."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "Cream Long Coat",
+          "description": "A clean cream coat lies over the sports shape and keeps both ideas in view."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Curved Tracksuit Trousers",
+          "description": "Wide curved legs give soft sports trousers the careful outline of tailoring."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Built-In Shirt Tie",
+          "description": "A tie in the same blue cotton grows out of the shirt and looks almost like armour."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Gathered Low Waist",
+          "description": "Cords draw the cloth together at the hip before it opens into the skirt."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Swinging Blue Skirt",
+          "description": "Crisp blue cotton spreads into points that move with each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "High Neck Bodice",
+          "description": "A small blue check runs up to a high neck and leaves the shoulders bare."
+        },
+        {
+          "x": 61,
+          "y": 42,
+          "label": "Slit at Waist",
+          "description": "A narrow slit marks the place where the tight top meets the loose skirt."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Rounded Balloon Skirt",
+          "description": "The skirt fills like a sail and curves back in at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-12.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 33,
+          "label": "Slanted Metal Zip",
+          "description": "A long zip crosses rose-coloured denim and leaves the jacket partly open."
+        },
+        {
+          "x": 38,
+          "y": 53,
+          "label": "Pleated Side Panel",
+          "description": "Pleats open at one hip only and break the line of a workwear jacket."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Panelled Wide Jeans",
+          "description": "Curved seams with pale stitching build wide legs out of many pieces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Green Checked Tie",
+          "description": "A green and white patterned tie stands out on plain blue like a badge."
+        },
+        {
+          "x": 40,
+          "y": 37,
+          "label": "Corset Waist Seams",
+          "description": "Curved seams pull a cotton shirt close to the waist without any lacing."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Pleated Shirt Skirt",
+          "description": "The shirt ends in small pleats and becomes a very short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Mustard Shirt Front",
+          "description": "A bright mustard shirt fills a dark denim jacket and is tied at the waist."
+        },
+        {
+          "x": 65,
+          "y": 54,
+          "label": "Very Long Cuff",
+          "description": "The shirt cuff falls past the fingers, as if the arm had not grown into it yet."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Curved Dark Jeans",
+          "description": "Dark jeans bend outwards at the knee and give the legs a shape of their own."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Pink Shirt Tie",
+          "description": "A pink collar and tie soften the grey suit and look slightly undone."
+        },
+        {
+          "x": 39,
+          "y": 46,
+          "label": "Loose Pink Shirttail",
+          "description": "The shirt escapes at one side, a planned mistake in a careful outfit."
+        },
+        {
+          "x": 67,
+          "y": 54,
+          "label": "Pink Buttoned Cuff",
+          "description": "A long pink cuff with a row of buttons drops out of the jacket sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Checked Baker Cap",
+          "description": "A round cap in the same check turns a suit into a full uniform."
+        },
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Rounded Wide Sleeves",
+          "description": "The sleeves swell from shoulder to wrist and make a short outfit look powerful."
+        },
+        {
+          "x": 51,
+          "y": 53,
+          "label": "Fluted Check Skirt",
+          "description": "Triangles of cloth open the hem, and the lines of the check bend with them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Matching Tartan Hat",
+          "description": "A small brimmed hat in purple check completes the dress like Sunday best."
+        },
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Satin Puff Sleeve",
+          "description": "A round satin sleeve catches the light above a bare arm."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Gathered Hip Seam",
+          "description": "The shiny check is pulled together at the hip and bursts into a long skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-18.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Diamond Print Cap",
+          "description": "The green and blue diamonds of the dress go on over a small brimmed cap."
+        },
+        {
+          "x": 36,
+          "y": 29,
+          "label": "High Puffed Sleeve",
+          "description": "Large sleeves widen the shoulder above long gloves in the same print."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Short Box Pleats",
+          "description": "Folded pleats keep a very short dress firm and give it a school outline."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-19.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Matching Collar Tie",
+          "description": "Collar, tie and coat share one check, so the layers melt into each other."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Fitted Tartan Waist",
+          "description": "Seams close the coat at the ribs, and below them it opens to show black trousers."
+        },
+        {
+          "x": 44,
+          "y": 70,
+          "label": "Floor-Length Coat Skirt",
+          "description": "The long sides of the coat sweep down like the robe of an official."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/coker-aw26/coker-aw26-20.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 30,
+          "label": "Square Shouldered Coat",
+          "description": "A long yellow-green coat has square shoulders and almost no decoration."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Hidden Front Closing",
+          "description": "The front crosses over and closes at one point, and the clean line stays unbroken."
+        },
+        {
+          "x": 53,
+          "y": 75,
+          "label": "Matching Slim Trousers",
+          "description": "Trousers in the same cloth carry the colour from collar to shoe."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Tolu Coker",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Post-Colonialism & Diasporic Narratives",
+    "theories": "Intersectionality | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Tartan | Deadstock Leather and Denim",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Tailored Rigidity | Pleat and Fold Architecture",
+    "format": "Traditional Runway | Immersive Environment"
+  },
+  "notes": {
+    "provenance": "Tolu Coker is a British-Nigerian designer who grew up on the Mozart Estate, a group of council flats in west London. She started her label in 2018, after a degree at Central Saint Martins and a four-day course run by the charity then called the Prince's Trust.\n\nFor this show in February 2026 she brought the estate indoors. The space at 180 The Strand had the painted lines of a basketball court, a street sign, fencing and fallen leaves. Behind it stood a mural by the artist Dreph, painted from photographs that her late father had taken. Little Simz performed live with the band The Compozers, and during the show the musician placed a book by bell hooks, All About Love, in a model's hands.\n\nThe founder of that charity, now King Charles III, sat in the front row.\n\nThe clothes are built from British wool, leftover denim, reused leather and reclaimed satin. Coker connects the satin checks to Yoruba cloth as well as to Scottish tartan (looks 3, 17 and 19). Tailoring gives the collection its frame, with narrow waists, short flared skirts in the manner of the 1960s (looks 1 and 4), and trousers cut wide. Collars are long and pointed. Shirt cuffs reach far beyond the jacket sleeve (looks 2, 7 and 14). A tracksuit appears in brown wool under a cream coat (look 9).\n\nCoker said that she was thinking about what happens to a wardrobe when its owner moves between social worlds. The title names the uneasy feeling of having got out when others did not.",
+    "strategy": "Coker's label sits at the point where a young designer has more fame than size. She had been a finalist for the LVMH Prize in 2025, and she showed here with the support of the British Fashion Council. The question for this season was how to turn attention into a business.\n\nThe answer was to make the story impossible to separate from her. Many labels can offer a good jacket. Only one can place it on this estate, in front of this mural. The King's visit then took the pictures far outside the fashion press. It wasn't a stunt with a stranger, since his charity had helped her at the start, and that made it easy to believe.\n\nThere was also a direct commercial step. An 18-piece collection for Topshop was previewed on the same runway. It lets people who saw the show buy something from her at a high-street price, while the main line stays expensive. In October 2026 a cotton blouse from the label was listed at 935 dollars. The two prices sit awkwardly beside a show about council housing, but together they are a sensible plan.\n\nThe label has published no sales or profit, and its list of shops comes only from its own account. So the effect of this show on orders can't be measured.\n\nOur verdict is that it succeeded as a public introduction. A royal design award followed in the same year, and the Princess of Wales wore an earlier coat dress in March. The cost is expectation. Coker said later that she didn't want each show to be louder than the last, and chose a presentation for the next season.",
+    "critique": "The King got the headlines, but the cuffs are the reason to remember this show.\n\nThey look like a small thing. In look 14 a mustard shirt pushes out of a denim jacket and swallows the hand, and in look 15 a pink one does the same under a grey suit. Cuffs are where a worker rolls up and where an office worker shows clean cotton. Coker makes them too long for either job. It is a precise picture of someone who has learnt the dress code and still feels that it doesn't quite fit.\n\nThe usual praise is that the show was moving because of its set. The set was generous, and at times it did too much. With a mural, leaves, street signs, a live band and a monarch, the clothes had to fight to be seen. They mostly won, because the cutting is so clear. Look 5 needs nothing around it. A grey strapless top flares over plain trousers, and the whole idea of discipline and softness is there in one cloth.\n\nThe checks are less even. Look 19 is splendid, a long coat that turns tartan into something ceremonial. In look 18 the matching cap, gloves and dress become a costume, and the person inside disappears.\n\nOne question stays open. A poor childhood shown to a king can make inequality look like a happy ending. The clothes are wiser than the photograph. They keep the strain of moving up visible, in stiff collars and sleeves that never sit still. That honesty is what will last after the guest list has been forgotten.",
+    "theory": "Kimberlé Crenshaw is an American legal scholar. She gave the word intersectionality its present meaning in an essay of 1989, \"Demarginalizing the Intersection of Race and Sex\".\n\nHer starting point was a gap in the law. At a General Motors plant, Black men could get factory jobs and white women could get office jobs, but Black women were hired for neither. A court that looked at race alone could point to the Black men. A court that looked at sex alone could point to the white women. The people actually shut out became invisible. Intersectionality means that different kinds of disadvantage can meet in one life, and that studying each of them separately can miss what happens where they cross.\n\nImagine a hospital with one desk for children and another for people who don't speak English. A child who speaks no English is sent from one to the other, and each desk says that its own service works well.\n\nDress is read in the same way, all at once. The same tracksuit can look sporty, rich or suspicious. It depends on the race, sex, age and accent of the person wearing it.\n\nCoker's show is about a wearer who meets several rules together. The brown tracksuit under a cream coat (look 9) puts the estate and the office on one body. The satin tartans (looks 3 and 17) are Scottish and Yoruba in the same cloth, so no part can be taken away as the foreign one. The long cuffs (look 14) show the effort of fitting in. These clothes make sense only if class, race and gender are looked at together.\n\nThe idea has limits. It began as a tool for law, and Crenshaw herself has worried that the word now travels widely without much depth. A coat can show a crossing. It can't prove discrimination or repair it."
+  },
+  "vibes": [
+    "home estate",
+    "sharp tailoring",
+    "satin tartans",
+    "long cuffs",
+    "royal guest"
+  ],
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/tolu-coker/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Mahoro Seward",
+      "title": "Tolu Coker Fall 2026 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2026-02-19",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/tolu-coker",
+      "type": "review",
+      "note": "Review of the show, with the designer on the charity course. Subscriber access."
+    },
+    {
+      "title": "Tolu Coker Fall 2026 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/tolu-coker/slideshow/collection",
+      "type": "archive",
+      "note": "29 runway photos by Umberto Fratini, the last of the designer."
+    },
+    {
+      "author": "Emily Phillips",
+      "title": "Tolu Coker: Ready-to-Wear AW26",
+      "publication": "10 Magazine",
+      "date": "2026-02-20",
+      "url": "https://10magazine.com/?p=443025",
+      "type": "review",
+      "note": "On the mural, the music, the book and the materials."
+    },
+    {
+      "author": "Lara Owen",
+      "title": "Designer Tolu Coker on dressing Kate and having the King front row",
+      "publication": "The Irish News",
+      "date": "2026-09-18",
+      "url": "https://www.irishnews.com/life/what-do-you-do-after-that-designer-tolu-coker-on-dressing-kate-and-having-the-king-front-row-SMOBKIJA7VIDXMECQ3JCSNHC3Y/",
+      "type": "interview",
+      "note": "Interview seven months later. On the set, the royal guests and the next season."
+    },
+    {
+      "author": "Ayomide Bakare",
+      "title": "On the runway: Tolu Coker's Survivor's Remorse and the cost of becoming British",
+      "publication": "Deeds Magazine",
+      "url": "https://www.deedsmag.com/stories/on-the-runway-tolu-cokers-survivors-remorse-and-the-cost-of-becoming-british",
+      "type": "review",
+      "note": "On satin that joins Yoruba cloth and tartan. Undated."
+    },
+    {
+      "author": "Navi Ahluwalia",
+      "title": "Tolu Coker at London Fashion Week FW26",
+      "publication": "Hypebae",
+      "date": "2026-02-19",
+      "url": "https://hypebae.com/2026/2/tolu-coker-london-fashion-week-fw26-king-charles-little-simz",
+      "type": "review",
+      "note": "Gives the date and the guests."
+    },
+    {
+      "title": "Royal stamp of approval at Tolu Coker",
+      "publication": "PROTOChic",
+      "date": "2026-02-26",
+      "url": "https://www.protochic.com/stories/2026/2/26/royal-stamp-of-approval-at-tolu-coker",
+      "type": "review",
+      "note": "On social mobility and the shops. Asks what the royal visit does to class differences."
+    },
+    {
+      "author": "Vera Adamidou",
+      "title": "Tolu Coker's London Fashion Week AW26 show",
+      "publication": "Our Culture",
+      "date": "2026-02-24",
+      "url": "https://ourculturemag.com/2026/02/24/tolu-cokers-london-fashion-week-aw26-show-was-so-good-even-king-charles-showed-up/",
+      "type": "review",
+      "note": "Counts 28 looks and describes the set."
+    },
+    {
+      "title": "Topshop announces capsule collection with designer Tolu Coker",
+      "publication": "ASOS plc",
+      "date": "2026-02-19",
+      "url": "https://www.asosplc.com/news-and-media/latest-news/topshop-announces-capsule-collection-with-designer-tolu-coker-with-preview-revealed-during-tolu-coker-s-defining-london-fashion-week-show/",
+      "type": "press-release",
+      "note": "The partner company's own announcement."
+    },
+    {
+      "title": "Tolu Coker Spring 2027 Ready-to-Wear",
+      "publication": "The Cool Hour",
+      "url": "https://www.thecoolhour.com/tolu-coker-spring-2027-ready-to-wear/",
+      "type": "article",
+      "note": "On the start of the label, the 2026 design award and listed prices in October 2026."
+    },
+    {
+      "author": "Kimberlé Crenshaw",
+      "title": "Demarginalizing the Intersection of Race and Sex",
+      "publication": "University of Chicago Legal Forum",
+      "date": "1989",
+      "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/",
+      "type": "article",
+      "note": "Record of the original essay."
+    },
+    {
+      "author": "Kathryn Norlock and Jordan Pascoe",
+      "title": "Feminist Ethics",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-08-22",
+      "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+      "type": "article",
+      "note": "Explains the General Motors example."
+    },
+    {
+      "author": "Amy Allen",
+      "title": "Feminist Perspectives on Power",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2021-10-28",
+      "url": "https://plato.stanford.edu/entries/feminist-power/",
+      "type": "article",
+      "note": "On single-axis thinking, the history of the term and doubts about its wide use."
+    }
+  ]
+}

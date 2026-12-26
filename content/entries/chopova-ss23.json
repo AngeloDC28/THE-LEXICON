@@ -1,0 +1,607 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chopova-ss23",
+  "title": "Chopova Lowena SS 2023",
+  "subtitle": "Rose Is a Rose",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-25",
+  "summary_plain": "For their first runway show, Emma Chopova and Laura Lowena joined a Bulgarian rose festival to an American school lacrosse match. Friends and family walked in pleated skirts hung from metal clips, rose prints, scribbled T-shirts and tinsel vests.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Clip Button Front",
+          "description": "Round metal buttons run down a dark coat like medals from a school that never existed."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Small Black Rucksack",
+          "description": "A tiny buckled bag swings from the hand, part schoolbag and part armour."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Tinsel Furry Boots",
+          "description": "Grey tinsel covers the lower leg and brings party decoration to a serious coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Tinsel Rose Vest",
+          "description": "Gold tinsel is knitted into a sports vest with a blue flower where a number should be."
+        },
+        {
+          "x": 47,
+          "y": 46,
+          "label": "Charm Belt Jeans",
+          "description": "Small bright charms hang along the waist of the jeans and move with every step."
+        },
+        {
+          "x": 31,
+          "y": 72,
+          "label": "Blue Crochet Cord",
+          "description": "A knotted blue cord dangles from one hand like a home-made lucky charm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Red Buckle Belt",
+          "description": "A wide red belt with a green jewelled buckle carries the whole weight of the skirt."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Three-Check Skirt",
+          "description": "Blue, black and red checks are pleated separately and hang from loops along the belt."
+        },
+        {
+          "x": 47,
+          "y": 80,
+          "label": "Swan Knee Socks",
+          "description": "White swans swim up black football socks and make the kilt feel like team kit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Beaded Neck Tie",
+          "description": "Wooden beads finish a dark cord tie on a white school shirt."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Pink Satin Bows",
+          "description": "Large satin bows sit around the hips where a plain waistband would normally go."
+        },
+        {
+          "x": 47,
+          "y": 88,
+          "label": "Orange Slouched Socks",
+          "description": "Loose orange socks stop the pink satin from becoming too sweet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 32,
+          "label": "Red Rose Print",
+          "description": "Thick red roses and swirls cover one half of a white denim jacket."
+        },
+        {
+          "x": 41,
+          "y": 40,
+          "label": "Black Rose Half",
+          "description": "The other half carries the same roses in black, so the jacket argues with itself."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Matching Printed Trousers",
+          "description": "The split print continues down the trousers and turns the body into two flags."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Heart Badge Front",
+          "description": "A small jewelled heart is pinned to the chest like an award for affection."
+        },
+        {
+          "x": 38,
+          "y": 26,
+          "label": "Gathered Black Sleeves",
+          "description": "Dark shiny sleeves are bunched into rosettes at the shoulder."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Pink Print Skirt",
+          "description": "Small pink marks repeat over tiers of black cloth that swing like a festival dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 12,
+          "label": "Lacrosse Stick Case",
+          "description": "A blue case for a lacrosse stick is worn across the back like a quiver."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Scribbled Name Top",
+          "description": "The label is written by hand across a T-shirt covered in marker drawings."
+        },
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Two-Colour Kilt",
+          "description": "Blue and orange pleats meet at the front, each printed as loudly as the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Wavy Rose Stripes",
+          "description": "Roses climb along wavy black lines from the neck to the hem."
+        },
+        {
+          "x": 32,
+          "y": 32,
+          "label": "Stacked Ruffle Sleeve",
+          "description": "Rows of ruffles widen the shoulder like petals opening."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Small Woven Patch",
+          "description": "A bright patch sits low on the dress like a label sewn on the outside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Red Leather Belt",
+          "description": "A red belt cuts the dress in two and gives soft cotton a hard centre."
+        },
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Chain and Pendant",
+          "description": "A heavy chain with a red pendant sits against the square neckline."
+        },
+        {
+          "x": 53,
+          "y": 83,
+          "label": "Printed Trouser Leg",
+          "description": "Rose-print trousers show under the skirt, as if two outfits had been put on at once."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Yellow Cat Shirt",
+          "description": "A cartoon cat fills a small striped T-shirt and refuses to be elegant."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Chain-Hung Belt",
+          "description": "Chains and clips circle the waist and hold the light skirt below."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Fine Striped Pleats",
+          "description": "Narrow pleats in soft stripes open like a paper fan at each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 31,
+          "label": "Drawn-On Hooded Top",
+          "description": "Pale green figures are drawn on a plain black hooded top like doodles on a desk."
+        },
+        {
+          "x": 59,
+          "y": 58,
+          "label": "Red Rosette Panel",
+          "description": "Ruched red roses build up on one side of the skirt until they stand off the body."
+        },
+        {
+          "x": 47,
+          "y": 84,
+          "label": "Red Tinsel Boots",
+          "description": "Bright red tinsel boots catch the light and pull the eye to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Striped Button Dress",
+          "description": "Black velvety roses sit over thin stripes, with metal buttons down the middle."
+        },
+        {
+          "x": 75,
+          "y": 45,
+          "label": "Large Black Bag",
+          "description": "A soft black bag is almost the size of the wearer's body and closes with a jewelled buckle."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Striped Leg Covers",
+          "description": "The stripes continue over the legs and turn a dress into a complete kit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Green Stone Necklace",
+          "description": "Large green stones sit high on the neck like a festival garland."
+        },
+        {
+          "x": 35,
+          "y": 40,
+          "label": "Striped Arm Covers",
+          "description": "Separate striped sleeves leave the shoulder bare and look like sports supports."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Long Rose Pleats",
+          "description": "A long pleated skirt mixes thin yellow lines with grey roses."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Red Pig Shirt",
+          "description": "A shiny red pig takes the place of a team mascot on a many-coloured T-shirt."
+        },
+        {
+          "x": 46,
+          "y": 44,
+          "label": "Heavy Chain Belt",
+          "description": "A thick chain with a round charm hangs at the hip of plain white trousers."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Drawn Rose Trousers",
+          "description": "A blue face and black flowers are drawn on the legs in two different hands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Buckled Black Corset",
+          "description": "Straps and eyelets shape a black top that holds firmly and still looks comfortable."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Row of Clips",
+          "description": "Metal clips along the waist carry the pleats and let the skirt fit many bodies."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Orange Check Kilt",
+          "description": "Orange checks and black roses swing out in a short, full circle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Checked School Jacket",
+          "description": "A grey checked jacket has the cut of a uniform and the size of a borrowed coat."
+        },
+        {
+          "x": 44,
+          "y": 50,
+          "label": "Matching Draped Skirt",
+          "description": "The same check is pulled and folded into a skirt, so half of the suit loses its manners."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "Orange Knee Socks",
+          "description": "Bright patterned socks finish the outfit like a player who forgot to change."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-17.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 26,
+          "label": "Gathered Puff Sleeves",
+          "description": "Full sleeves are tied with ribbon ends that fly out as the model walks."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Split Print Kilt",
+          "description": "One side is dark and one side pale, both hanging from the same black belt."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Furry Rose Boots",
+          "description": "Red roses are worked into white tinsel boots that look like prizes from a fair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-18.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Dark Tinsel Rose",
+          "description": "A deep red tinsel flower sits at the centre of a grey knitted vest."
+        },
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Black Tinsel Bonnet",
+          "description": "A furry bonnet ties under the chin with a pompom at one side."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Two-Check Kilt",
+          "description": "Red and green checks hang side by side, each still looking like the cloth it came from."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-19.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red Rose Vest",
+          "description": "A huge red rose edged in green glows on a black tinsel vest."
+        },
+        {
+          "x": 57,
+          "y": 62,
+          "label": "Chain Trouser Seams",
+          "description": "Silver chains run down the trousers in the place of a sports stripe."
+        },
+        {
+          "x": 46,
+          "y": 81,
+          "label": "Chain Trim Loafers",
+          "description": "More chain edges the shoes, so the hardware reaches the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chopova-ss23/chopova-ss23-20.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 30,
+          "label": "Dark Cut Jacket",
+          "description": "A shiny black jacket curves away at the front and gives the show its quietest outline."
+        },
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Clip and Chain Pocket",
+          "description": "A chain with a flower charm hangs across the pocket and breaks the formality."
+        },
+        {
+          "x": 68,
+          "y": 55,
+          "label": "White Cuff Ribbons",
+          "description": "White ribbons trail from the sleeves like the ends of a parcel."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chopova Lowena",
+    "era": "2020 to Present; The Post-Pandemic and Surrealist Current",
+    "politics": "Globalisation & Cultural Hybridity",
+    "theories": "Globalisation and Diaspora | Subcultural Resistance Theory",
+    "gender": "Unisex / Neutral",
+    "materials": "Deadstock & Surplus Inventory | Assembled Non-Textile Hardware",
+    "geography": "London (BFC) | Diasporic Narrative / Hybrid Identity",
+    "anatomy": "Pleat and Fold Architecture | Modular Componentry",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Emma Chopova grew up in New Jersey in a Bulgarian family. Laura Lowena is English. They met as students in London and had sold clothes for about five years before they held a runway show. It took place in September 2022 at Porchester Hall, an old public hall in west London, after the death of Queen Elizabeth II had upset the fashion week calendar.\n\nTwo memories were put together. One is the yearly rose festival in Kazanlak, the part of Bulgaria that Chopova's family comes from. The other is lacrosse, the sport of the popular girls at her American high school. The room was dark, the path through it twisted, and the music mixed Bulgarian choirs with metal and shouting from a match.\n\nThe label's best-known piece appears throughout. Pleated cloth hangs from a row of metal climbing clips on a heavy leather belt (looks 3, 15 and 17). Much of the cloth is old or left over. Chopova's mother helps to find it in Bulgaria, and a workshop there does part of the sewing.\n\nNew things were built around the skirt. Knitted tinsel turned team vests into something for a parade (looks 2, 18 and 19), and there was tailoring (looks 1, 16 and 20). The cast came largely from friends, family and people found outside the agencies, and outfits were made to each person's measurements over several months. The show was dedicated to Chopova's grandmothers.",
+    "strategy": "Most young labels hold a show first and look for customers afterwards. Chopova Lowena did it the other way round, and not entirely by choice. The two usual London schemes for new designers had turned them down, and a runway was too expensive. So they worked on one product that people could recognise across a street.\n\nThe skirt was that product. In 2018 the online shop Matches ordered 30 and sold them in a day. By the time of this show the label was reported to have sold to more than 60 shops around the world. The skirt also solves a costly problem. Because the belt adjusts, two sizes cover roughly a British 6 to 24, which means less unsold stock and more possible customers.\n\nThe show was therefore a second step. It had to prove that the label was a world and not just a skirt, which is why it introduced suits, denim and jewellery beside the kilts. Casting friends of many ages and sizes supported the message, and the clothes were cut for them.\n\nThere are real limits. Old fabric runs out, so a popular piece can't simply be repeated, and the designers have kept to one show a year because two would cost too much. They have not published sales or profit, so we can't say what the show earned.\n\nOur verdict is that it worked. A fashion award followed in 2023 and a first shop in 2026. The price was a long wait, and a skirt so famous that everything else still has to stand beside it.",
+    "critique": "This is one of the happiest first shows London has seen, and its happiness is well made.\n\nIt is easy to call the clothes a jumble. They aren't. Nearly every outfit has the same plan, with a strong belt or hard metal line in the middle and noise above and below. Look 3 shows it best. A flowered blouse, a red belt and three different checks should fight, but the belt gives them a border to stand on either side of.\n\nThe idea of joining Bulgaria to New Jersey could have become a costume party. It doesn't, because neither place is treated as the exotic one. A tinsel sports vest (look 19) and a rose print (look 5) are both slightly silly and both loved. That fairness is the show's real intelligence. It says that folk dress and school uniform do the same work, which is to tell people who is on your team.\n\nThere are weaker moments. The scribbled T-shirts (looks 7 and 14) look like something to sell on the way out, and they need the skirts more than the skirts need them. The black suit (look 20) is handsome, but with its clips taken off it could belong to several labels. The designers were still finding out how to be themselves without pleats.\n\nThe legacy is a tone. Many labels now cast their friends and pile on charms. Few have a construction underneath that is as clear as the clip and the belt. Joy photographs well, but it is the engineering that lets these clothes last.",
+    "theory": "Bruno Latour was a French sociologist who studied how science and technology work. He is linked with actor-network theory, a way of describing society that counts things as well as people.\n\nIn an essay of 1992 about ordinary objects, \"Where Are the Missing Masses?\", he asks why accounts of social life mention only humans. His example is the small device that closes a door. Without it, someone must be paid or trained to shut the door each time. Once the device is fitted, the job has been handed to a thing. Latour calls this delegation. The thing then makes demands in return, since a stiff door is hard work for a child or an old person. He calls such built-in demands prescription.\n\nA supermarket trolley that needs a coin is a familiar case. Nobody stands there asking you to bring it back. The lock asks, and most people obey.\n\nClothes are full of delegated work. A zip closes a back that another person once had to lace. A garment also prescribes, because its size decides who may wear it at all.\n\nThe skirt in this show hands over a decision that usually belongs to a size label. The belt and metal clips (looks 3, 15 and 17) let the waist move, so the skirt adapts to the person and not the other way round. The clips do social work too. They hold together cloth from different places, such as the two unlike halves of look 18, and they make a wearer easy to recognise for others who own one. The group is partly built by hardware.\n\nThe idea has limits. Some scholars say that treating things as actors blurs the question of who holds power and who is responsible. A clip did not choose this cast or pay the sewers. The two designers did, and praise or blame belongs with them."
+  },
+  "vibes": [
+    "clip-hung kilts",
+    "rose festival",
+    "lacrosse team",
+    "tinsel vests",
+    "folk punk"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/chopova-lowena/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Sarah Mower",
+      "title": "Chopova Lowena Spring 2023 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2022-09-16",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/chopova-lowena",
+      "type": "review",
+      "note": "Review of the show, with the designers on the rose festival and lacrosse. Subscriber access."
+    },
+    {
+      "title": "Chopova Lowena Spring 2023 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/chopova-lowena/slideshow/collection",
+      "type": "archive",
+      "note": "40 runway photos by Filippo Fior, the last of the designers."
+    },
+    {
+      "author": "Anna Cafolla",
+      "title": "Chopova Lowena pitch their runway debut",
+      "publication": "Dazed",
+      "date": "2022-09-18",
+      "url": "https://www.dazeddigital.com/fashion/article/56987/1/chopova-lowena-skirt-ecstatic-pageant-pitch-runway-debut-ss23-london-fashion",
+      "type": "interview",
+      "note": "Interview before the show with a short account of it. On the title, casting, music and dedication."
+    },
+    {
+      "author": "Kristen Bateman",
+      "title": "Chopova Lowena spring 2023 at London Fashion Week",
+      "publication": "W Magazine",
+      "date": "2022-09-19",
+      "url": "https://www.wmagazine.com/fashion/chopova-lowena-spring-2023-london-fashion-week-review",
+      "type": "review",
+      "note": "Review. Names the venue and the tinsel sports vests."
+    },
+    {
+      "author": "Tianwei Zhang",
+      "title": "Chopova Lowena RTW Spring 2023",
+      "publication": "WWD (via Yahoo)",
+      "date": "2022-09-17",
+      "url": "https://www.yahoo.com/lifestyle/chopova-lowena-rtw-spring-2023-000024276.html",
+      "type": "review",
+      "note": "Gives the number of shops and says outfits were made to measure."
+    },
+    {
+      "author": "Victoria Moss",
+      "title": "Chopova Lowena: meet the duo from Deptford",
+      "publication": "Evening Standard (via Yahoo)",
+      "date": "2024-02-16",
+      "url": "https://ca.news.yahoo.com/chopova-lowena-meet-duo-deptford-120017230.html",
+      "type": "interview",
+      "note": "On the first order, the rejected applications, sizing, the yearly show and the 2023 award."
+    },
+    {
+      "title": "Chopova Lowena and the reality of owning a brand",
+      "publication": "1 Granary",
+      "date": "2020-12-13",
+      "url": "https://1granary.com/interviews/designers/chopova-lowena-and-the-reality-of-owning-a-brand/",
+      "type": "interview",
+      "note": "On running the business before the first show."
+    },
+    {
+      "author": "Julia Guerra",
+      "title": "Chopova Lowena created a grungy mix",
+      "publication": "InStyle (via Yahoo)",
+      "date": "2022-09-21",
+      "url": "https://www.yahoo.com/lifestyle/chopova-lowena-created-grungy-mix-180059435.html",
+      "type": "article",
+      "note": "On old and left-over fabrics."
+    },
+    {
+      "author": "Steph Eckardt",
+      "title": "Chopova Lowena, the English and Bulgarian label behind the skirts",
+      "publication": "W Magazine",
+      "date": "2019-10-06",
+      "url": "https://wmagazine.com/story/chopova-lowena-english-bulgaria-street-style-skirts",
+      "type": "interview",
+      "note": "Early profile. On how the skirt is built and the first order."
+    },
+    {
+      "author": "Rose Dodd",
+      "title": "Enter the Clubhouse: Chopova Lowena store news",
+      "publication": "AnOther",
+      "date": "2026-09-01",
+      "url": "https://www.anothermag.com/fashion-beauty/17427/enter-the-clubhouse-chopova-lowena-store-news",
+      "type": "article",
+      "note": "On the first shop."
+    },
+    {
+      "author": "Bruno Latour",
+      "title": "Where Are the Missing Masses? The Sociology of a Few Mundane Artifacts",
+      "publication": "MIT Press, in Shaping Technology/Building Society (copy hosted by the Open University)",
+      "date": "1992",
+      "url": "https://www.open.edu/openlearn/pluginfile.php/877054/mod_resource/content/3/dd308_1_missing_masses.pdf",
+      "type": "book",
+      "note": "The essay itself. On door closers, seat belts, delegation and prescription."
+    },
+    {
+      "author": "Javier Lezaun",
+      "title": "Actor-Network Theory",
+      "publication": "Oxford University Research Archive",
+      "url": "https://ora.ox.ac.uk/objects/uuid:2b73676c-ef0f-4de7-a7fa-131ac74e10e2/files/mfb4e620d5abc57eb5596f463e43a8958",
+      "type": "article",
+      "note": "Scholarly chapter on the theory and the objections to it."
+    }
+  ]
+}

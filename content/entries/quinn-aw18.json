@@ -1,0 +1,597 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "quinn-aw18",
+  "title": "Richard Quinn AW 2018",
+  "subtitle": "The Queen in the Front Row",
+  "year": 2018,
+  "season": "AW",
+  "published": "2026-12-25",
+  "summary_plain": "Queen Elizabeth II sat in the front row in February 2018 and gave Richard Quinn the first design award in her name. He showed clashing florals, foil ballgowns, motorcycle helmets and headscarves that covered the whole face.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 47,
+          "label": "Brown Pleated Print",
+          "description": "Fine pleats run through a brown floral cloth, so the whole front of the dress moves like a fan."
+        },
+        {
+          "x": 33,
+          "y": 30,
+          "label": "Purple Floral Sleeve",
+          "description": "White cloth with purple flowers breaks in at the shoulder and argues with the brown."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Pink Shoe Boots",
+          "description": "Pale pink boots with red beads at the ankle finish the outfit in a third mood."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Floral Puffer Jacket",
+          "description": "Padding turns an outdoor jacket into a floral cushion worn on the body."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Lattice Print Top",
+          "description": "A small orange lattice pattern fills the open neck and adds a second print to the first."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Blue Pleated Hem",
+          "description": "A torn-looking blue pleated skirt hangs under the jacket and swings out to one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-03.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Long Padded Coat",
+          "description": "A turquoise printed coat falls almost to the floor, somewhere between a duvet and a dressing gown."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Brown Print Top",
+          "description": "A close brown top with a dark leaf pattern holds the centre of a very large outline."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Striped Tights Boots",
+          "description": "Green and purple stripes cover leg and shoe without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 14,
+          "label": "Fully Covered Face",
+          "description": "A patterned mask sits under a tied headscarf, so the wearer has no features at all."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Knotted Silk Scarves",
+          "description": "Scarves are knotted and joined into a coat, each square still showing its own border."
+        },
+        {
+          "x": 47,
+          "y": 78,
+          "label": "Polka-Dot Legs",
+          "description": "White dots on black calm the lower half and make the scarves look richer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 14,
+          "label": "Mask and Headscarf",
+          "description": "The scarf ties under the chin in the ordinary way, but the face behind it is printed cloth."
+        },
+        {
+          "x": 44,
+          "y": 45,
+          "label": "Rose Print Dress",
+          "description": "Pink and brown roses cover a straight dress as neatly as wallpaper."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Black Banded Hem",
+          "description": "A plain black band ends the dress like the edge of a silk scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Joined Floral Prints",
+          "description": "Blue, green, purple and gold flowers meet at hard seams and none of them gives way."
+        },
+        {
+          "x": 33,
+          "y": 64,
+          "label": "Scarf Bundle Bag",
+          "description": "A bag made from gathered scarf cloth hangs from the hand like a full parcel."
+        },
+        {
+          "x": 54,
+          "y": 64,
+          "label": "Mixed Polka-Dot Trousers",
+          "description": "Large and small dots share a trouser leg before the flowers begin again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 14,
+          "label": "Dotted Face Mask",
+          "description": "Small white dots replace the face and stare out of a tied brown headscarf."
+        },
+        {
+          "x": 53,
+          "y": 57,
+          "label": "Patchwork Cape",
+          "description": "Panels of different flowers swing out from the shoulder in one wide triangle."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "Lattice Print Legs",
+          "description": "Orange lattice covers the legs and shoes, borrowed from another outfit in the show."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-08.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 12,
+          "label": "Sparkling Blue Headpiece",
+          "description": "A bright blue headpiece sits close to the head and shines like a beaded bathing cap."
+        },
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Purple Flower Panel",
+          "description": "Large purple flowers fill one side of the open cape and gold ones fill the other."
+        },
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Green Printed Centre",
+          "description": "A narrow green print runs down the middle and keeps the two sides apart."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Yellow Rose Helmet",
+          "description": "A crash helmet is covered in yellow roses, so safety equipment matches the blouse."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Long Brown Coat",
+          "description": "A plain brown satin coat opens wide and gives the eye somewhere to rest."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "White Zipped Trousers",
+          "description": "White trousers with slanting zips bring motorcycle clothing down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-10.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 11,
+          "label": "Bright Yellow Helmet",
+          "description": "The helmet is one flat, sharp yellow, the only plain colour as loud as the prints."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Black Leather Coatdress",
+          "description": "Zips and a tight belt shape black leather into a dress with a full, formal skirt."
+        },
+        {
+          "x": 73,
+          "y": 40,
+          "label": "Gathered Leather Gloves",
+          "description": "Long shiny gloves crumple along the arm like something pulled on in a hurry."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 14,
+          "label": "Black Shiny Helmet",
+          "description": "The dark visor hides the face as completely as the masks do, with less politeness."
+        },
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Sculpted Leather Jacket",
+          "description": "White seams trace a tiny waist and round hips on a black patent jacket."
+        },
+        {
+          "x": 63,
+          "y": 62,
+          "label": "Draped Dotted Skirt",
+          "description": "Dots of several sizes are pulled to one side in heavy folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 16,
+          "label": "Snake-Pattern Helmet",
+          "description": "The same snakeskin pattern climbs from the dress onto the helmet."
+        },
+        {
+          "x": 54,
+          "y": 45,
+          "label": "Zipped Bodice Dress",
+          "description": "Vertical zips follow the curves of a strapless dress and act as decoration."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Matching Box Bag",
+          "description": "A small box bag repeats the pattern again, as if the set could go on for ever."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Green Floral Helmet",
+          "description": "Green flowers spread from the sleeve to the helmet as though it had been left in a garden."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Large Dotted Bow",
+          "description": "A flat bow in black and white dots crosses the chest from one shoulder."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Floating Dotted Layer",
+          "description": "A thin dotted layer trails from the arm and softens the hard helmet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-14.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Printed Foil Gown",
+          "description": "Green and pink foil catches the light in hundreds of small creases."
+        },
+        {
+          "x": 76,
+          "y": 28,
+          "label": "Stiff Foil Ruffle",
+          "description": "A ruffle stands up at the shoulder and keeps the shape it was crushed into."
+        },
+        {
+          "x": 40,
+          "y": 75,
+          "label": "Ballgown Volume",
+          "description": "The skirt is as wide as court dress, though the material looks almost weightless."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Foil Neck Bow",
+          "description": "A large bronze bow ties the cape at the throat and frames the head."
+        },
+        {
+          "x": 28,
+          "y": 65,
+          "label": "Trailing Foil Cape",
+          "description": "The cape streams behind like metal leaf, with roses still visible in the shine."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Floral Foil Trousers",
+          "description": "Trousers in a brighter flower print keep the grand cape from feeling like a costume."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Balloon Foil Top",
+          "description": "Black foil with bright flowers puffs into a round shape that hides the arms."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Metallic Blue Trousers",
+          "description": "Blue metallic trousers shine like water under the dark top."
+        },
+        {
+          "x": 25,
+          "y": 65,
+          "label": "Yellow Cape Lining",
+          "description": "A yellow patterned lining shows as the back of the cape swings open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 15,
+          "label": "Swirling Green Mask",
+          "description": "Lines swirl across the covered face like the grain in a piece of marble."
+        },
+        {
+          "x": 54,
+          "y": 40,
+          "label": "Hydrangea Print Coat",
+          "description": "Blue and green flowers cover coat, scarf and dress in one continuous garden."
+        },
+        {
+          "x": 57,
+          "y": 75,
+          "label": "Matching Printed Boots",
+          "description": "The print runs down the boots, so the outfit ends only at the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-18.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 13,
+          "label": "Rose-Covered Face",
+          "description": "The same roses cover head, face and body, and the person almost turns into furniture."
+        },
+        {
+          "x": 56,
+          "y": 45,
+          "label": "Rose Print Cape",
+          "description": "A stiff cape falls straight from the shoulders and shows the print like a hung curtain."
+        },
+        {
+          "x": 80,
+          "y": 73,
+          "label": "Long Trailing Hem",
+          "description": "The back of the cape brushes the carpet and gives old-fashioned roses a royal length."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-19.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Gold Flower Column",
+          "description": "Gold flowers on brown cover a long straight dress that would be plain without them."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Printed Sleeve Gloves",
+          "description": "Pale printed sleeves cover the arms and leave the shoulders open."
+        },
+        {
+          "x": 76,
+          "y": 78,
+          "label": "Pale Floral Train",
+          "description": "A pink and yellow train spreads behind the dress in a print from another decade."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/quinn-aw18/quinn-aw18-20.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Gathered Floral Dress",
+          "description": "Flowers on black are pulled into tight folds across the hip and hold the last look close."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Two-Print Gloves",
+          "description": "One long glove joins purple flowers to white dots, a small version of the whole show."
+        },
+        {
+          "x": 54,
+          "y": 83,
+          "label": "Orange Flower Boots",
+          "description": "Orange flowers continue over the shoes and end the show in full colour."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Richard Quinn",
+    "era": "2010 to 2019; The Digital and Streetwear Pivot",
+    "politics": "Class Dynamics & Anti-Elitism",
+    "theories": "The Society of the Spectacle (Debord) | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Metallic Foil | Printed Silk",
+    "geography": "London (BFC) | British Eccentricity",
+    "anatomy": "Bodily Obfuscation | Topographic Layering",
+    "format": "Traditional Runway"
+  },
+  "notes": {
+    "provenance": "Richard Quinn finished his master's degree at Central Saint Martins less than two years before this show. He had used prize money of 50,000 euros from a student award to help set up a print studio under the railway arches in Peckham, south London. It was open to students and other designers, and it printed cloth for several London labels as well as his own.\n\nThat studio explains the clothes. Quinn could print almost anything onto almost anything, so one pattern runs over a dress, its tights and its shoes until the body looks upholstered (look 18). Other outfits set four or five patterns against each other (looks 6 and 7). Padded jackets were printed as well (looks 2 and 3), and evening gowns were made in printed foil that crackles with light (looks 14, 15 and 16).\n\nThe faces are the second subject. Headscarves are tied over masks in matching or clashing prints (looks 4 to 7, 17 and 18), and five models wear motorcycle helmets, two of them flowered (looks 9 to 13). Look 4 is assembled from silk scarves.\n\nThe show was held at 180 The Strand during London Fashion Week in February 2018, on a runway lined with carpets and faded floral hangings. Quinn said he had learnt only days earlier that he would receive the Queen Elizabeth II Award for British Design. A blue cushion on a front-row seat told him that the Queen was coming to present it herself.",
+    "strategy": "Quinn arrived at this show as a young label with one unusual asset. Most new designers rent their skills to others or go without income between seasons. He owned a print studio with an industrial printer supplied by Epson, and he could sell its time. It kept his own costs down and made him useful to other designers.\n\nThe award turned that practical set-up into a public story. It honours a designer who gives something to the community as well as making good clothes, and an open studio fits that description exactly. No advertising budget could have bought the picture that followed, a reigning monarch beside the front row's most powerful editor, watching models in crash helmets.\n\nThe commercial deals show a careful range. Within weeks he had signed a line with the department store Debenhams, with twelve dresses due in May. Liberty, which had hosted his previous show, sold bags in his prints, and an H&M collection had sold out the autumn before. Expensive gowns brought attention, and cheaper goods carried the same flowers to people who would never buy one.\n\nNo sales figures for the label were found, so its growth can't be measured here. We also can't say how much was due to the royal visit, since some partners were in place before it.\n\nOur verdict is that the business idea was sound and the timing was lucky. The danger was becoming the designer the Queen went to see. Quinn avoided it by staying with print and evening wear, which he still shows in London.",
+    "critique": "This is a thrilling show with a borrowed vocabulary, and both halves of that sentence matter.\n\nThe usual story is that a young talent was crowned and deserved it. The picture is so good that it discourages anyone from looking closely at the clothes. Look closely, and other designers appear. Covered faces in one all-over print belong to Margiela, and the sculpted black leather (look 11) has Mugler in its waist. Quinn doesn't hide these debts, but he had not yet paid them all off.\n\nWhat is his own is the excess. He takes the politest pattern in Britain, the faded rose of curtains and tea towels, and uses so much of it that it becomes slightly frightening (look 18). The helmets do the opposite job. Something hard and fast is given the skin of a sofa (look 9), and the joke works because the match is exact. The foil gowns (looks 14 and 16) are the best invention. They move like crushed sweet wrappers, and they make grandeur look both cheap and magnificent.\n\nThe weak point is cut. Many shapes are simple tents or capes that exist to carry print (looks 7, 8 and 17), and when the pattern is taken away there is less to say.\n\nThe show's legacy is partly an image of royal approval, which is a pity, because the more lasting lesson is about means. Quinn proved that a designer who controls the printing press can look rich before being rich. The collection is not the finished statement it was taken for. It is something livelier, a designer with too many ideas and the machine to print them all.",
+    "theory": "Giorgio Agamben is an Italian philosopher, born in Rome in 1942, who writes about law, religion and political power.\n\nIn The Kingdom and the Glory, published in English in 2011, he asks a question that sounds simple. If power is mainly the everyday business of running things, why does it need thrones, crowns, robes and cheering crowds? He calls this side of power glory, and the public cheering acclamation. Many people see ceremony as decoration left over from the past. Agamben thinks it is one of the things that power is built on, and that in modern democracies much of the work of glory has passed to the media.\n\nThink of a school prize-giving. The marks were decided weeks before, and a letter would do. Yet there is a stage, a handshake and applause. The clapping makes the result feel real, and it also confirms that the person handing out prizes has the right to do so.\n\nFashion shows are ceremonies of this kind. Seats are ranked, the audience claps at the end, and a designer becomes important partly because important people were seen watching.\n\nThis show put the two systems in one room. The Queen's presence gave glory to a new designer. The cameras also gave something back to her, a monarchy that looked curious and modern. The clothes seem to know about it. The foil gown with its huge skirt (look 14) has the outline of state dress in a material like gift wrap. The headscarf, which the Queen herself often wore, grows until it hides the face (look 18), so that we see the sign of a person and no person.\n\nThere are limits. Agamben builds his case mainly from early Christian writing, and a fashion award is a small thing beside a coronation. His idea also says little about skill. Applause can explain why this show became famous. It can't explain why the prints are good."
+  },
+  "vibes": [
+    "royal front row",
+    "clashing florals",
+    "covered faces",
+    "floral crash helmets",
+    "foil ballgowns"
+  ],
+  "photo_credit": "Courtesy of Richard Quinn",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn/slideshow/collection"
+  },
+  "sources": [
+    {
+      "author": "Chioma Nnadi",
+      "title": "Richard Quinn Fall 2018 Ready-to-Wear",
+      "publication": "Vogue Runway",
+      "date": "2018-02-21",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn",
+      "type": "review",
+      "note": "Review of the show. Subscriber access."
+    },
+    {
+      "title": "Richard Quinn Fall 2018 Ready-to-Wear: collection slideshow",
+      "publication": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn/slideshow/collection",
+      "type": "archive",
+      "note": "29 runway photos, credited Courtesy of Richard Quinn."
+    },
+    {
+      "author": "Finn Blythe",
+      "title": "Richard Quinn: Ready-to-Wear AW18",
+      "publication": "10 Magazine",
+      "date": "2018-02-21",
+      "url": "https://10magazine.com/richard-quinn-ready-to-wear-aw18/",
+      "type": "review",
+      "note": "On the front row, the award and the print studio."
+    },
+    {
+      "author": "Lily Rimmer",
+      "title": "LFW AW18: Richard Quinn, the royal seal of approval",
+      "publication": "The Glass Magazine",
+      "date": "2018-02-21",
+      "url": "https://theglassmagazine.com/lfw-aw18-richard-quinn-the-royal-seal-of-approval/",
+      "type": "review",
+      "note": "Warm review of the show."
+    },
+    {
+      "author": "Anna Battista",
+      "title": "The Quest for the Next Big Thing or The Queen Vs Richard Quinn",
+      "publication": "Irenebrination",
+      "date": "2018-02-22",
+      "url": "https://www.irenebrination.com/2018/02/22/richard-quinn-aw18/",
+      "type": "review",
+      "note": "The most doubtful review read, on the borrowings and the cut. Names the venue."
+    },
+    {
+      "author": "Lauretta Roberts",
+      "title": "Fashion's brightest rising star Richard Quinn rips up the rule book",
+      "publication": "TheIndustry.fashion",
+      "date": "2018-03-20",
+      "url": "https://www.theindustry.fashion/fashions-brightest-rising-star-richard-quinn-rips-up-the-rule-book/",
+      "type": "interview",
+      "note": "On the studio, the printing and the deals of early 2018."
+    },
+    {
+      "author": "Laura Jordan",
+      "title": "The Emerging Designer Bringing Back Fashion as Spectacle",
+      "publication": "AnOther",
+      "date": "2017-05-18",
+      "url": "https://anothermag.com/fashion-beauty/9826/the-emerging-designer-bringing-back-fashion-as-spectacle",
+      "type": "interview",
+      "note": "Before this show. On the student prize and the print studio."
+    },
+    {
+      "author": "Charlie de la Haye",
+      "title": "Epson champions new generation designer Richard Quinn",
+      "publication": "Epson",
+      "date": "2018-01-15",
+      "url": "https://press.epson.eu/en_GB/customer-stories/epson-champions-new-generation-designer-richard-quinn/",
+      "type": "press-release",
+      "note": "The printer company's own account."
+    },
+    {
+      "author": "Kate Farley",
+      "title": "Designer Brand Watch: Richard Quinn",
+      "publication": "Fashion Capital",
+      "date": "2018-05-24",
+      "url": "https://www.fashioncapital.co.uk/insights/designer-brand-watch-richard-quinn/",
+      "type": "article",
+      "note": "Profile. On the prints and the partners."
+    },
+    {
+      "author": "Giorgio Agamben",
+      "title": "The Kingdom and the Glory: For a Theological Genealogy of Economy and Government",
+      "publication": "Stanford University Press",
+      "url": "https://www.sup.org/books/theory-and-philosophy/kingdom-and-glory",
+      "type": "book",
+      "note": "Publisher's page. English edition, September 2011."
+    },
+    {
+      "title": "Giorgio Agamben",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/agamben/",
+      "type": "article",
+      "note": "Peer-reviewed encyclopedia entry on his life and work."
+    }
+  ]
+}

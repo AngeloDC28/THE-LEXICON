@@ -89,3 +89,8 @@ easiest to find), then the most famous older shows, then the rest.
   SS26). None of the three labels publishes sales, so the outcomes rest on
   sourced investments, stockist counts, prices, commissions and
   appointments. 13 shows on the new format.
+- 2026-12-25: round 17, four earlier London shows written in this format from
+  the start (Richard Quinn AW18, Chopova Lowena SS23, Stefan Cooke SS20,
+  Tolu Coker AW26). None of the labels publishes sales, so the outcomes rest
+  on orders, stockist counts, partners, prices and awards. 17 shows on the
+  new format.
