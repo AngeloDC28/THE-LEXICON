@@ -5328,4 +5328,6 @@ export const imageDimensions = {"THE-LEXICON-ASSETS/balenciaga-ss07/balenciaga-s
 "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-15.jpg":{"w":1000,"h":1500,"c":"#59524f","v":"e372c948"},
 "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-15.webp":{"w":1000,"h":1500,"c":"#59524f","v":"55c8ca3e"},
 "THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-16.jpg":{"w":1000,"h":1500,"c":"#685f60","v":"36dc943d"},
-"THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-16.webp":{"w":1000,"h":1500,"c":"#685f60","v":"8158f056"}};
+"THE-LEXICON-ASSETS/zegna-ss20/zegna-ss20-16.webp":{"w":1000,"h":1500,"c":"#685f60","v":"8158f056"},
+"THE-LEXICON-ASSETS/withheld/withheld-01.jpg":{"w":1000,"h":1500,"c":"#e6e4d9","v":"22724365"},
+"THE-LEXICON-ASSETS/withheld/withheld-01.webp":{"w":1000,"h":1500,"c":"#e6e4d9","v":"fec38368"}};

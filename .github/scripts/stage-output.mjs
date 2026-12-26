@@ -18,7 +18,7 @@
  * Runs as the last step of `npm run preflight` (Vercel's build command).
  * Zero dependencies.
  */
-import { cpSync, existsSync, rmSync, mkdirSync, readdirSync, statSync } from 'node:fs';
+import { cpSync, existsSync, rmSync, mkdirSync, readdirSync, statSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -54,8 +54,14 @@ for (const name of [...FILES, ...DIRS]) {
     if (REQUIRED.includes(name)) missing.push(name);
     continue;
   }
-  cpSync(src, join(OUT, name), { recursive: true });
-  files += count(src);
+  // Photos still waiting for a credit (entry.withheld_images) are not published.
+  const held = name === 'public/THE-LEXICON-ASSETS'
+    ? readdirSync(join(ROOT, 'content', 'entries')).filter(f => f.endsWith('.json') && !f.startsWith('_'))
+      .filter(f => JSON.parse(readFileSync(join(ROOT, 'content', 'entries', f), 'utf8')).withheld_images)
+      .map(f => join(src, f.replace(/\.json$/, '')))
+    : [];
+  cpSync(src, join(OUT, name), { recursive: true, filter: (from) => !held.includes(from) });
+  files += count(src) - held.filter(existsSync).reduce((n, dir) => n + count(dir), 0);
 }
 
 if (missing.length) {

@@ -15,7 +15,7 @@ const PER_IDEA = 2;
  *  in rotation order: one per idea, then the second per idea. */
 export function pickHeroEntries(archiveData) {
   const sorted = [...archiveData].sort((a, b) => (b.year || 0) - (a.year || 0));
-  const hasNotes = (e) => (e.note_keys || []).some((k) => k === 'critique' || k === 'provenance');
+  const hasNotes = (e) => !e.images?.[0]?.src?.includes('/withheld/') && (e.note_keys || []).some((k) => k === 'critique' || k === 'provenance');
   const byCat = HERO_CATS.map((cat) =>
     sorted.filter((e) => getTagCategory(e.tags?.politics || '') === cat && hasNotes(e)).slice(0, PER_IDEA));
   const picks = [];

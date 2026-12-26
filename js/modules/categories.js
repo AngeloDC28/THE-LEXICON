@@ -48,7 +48,7 @@ export function categoryLabel(cat) {
 // theory names.
 export const CATEGORY_PLAIN = {
   corporeal:  { title: 'Changing the body',         blurb: 'Clothes that reshape, exaggerate or question what a "normal" body looks like.' },
-  critique:   { title: 'Fashion vs. fashion',       blurb: 'Shows that mock, or protest against, the fashion industry itself.' },
+  critique:   { title: 'Fashion vs. fashion',       blurb: 'Shows that question the rules of fashion: its industry, its taste and its class codes.' },
   subculture: { title: 'Street to runway',          blurb: 'Youth culture, queer scenes and protest turned into designer clothes.' },
   strategy:   { title: 'Borders and belonging',     blurb: 'Migration, home and identity: what you carry with you, and who decides.' },
   semiotic:   { title: 'Technology and the future', blurb: 'Machines, screens and the planet: the body in a high-tech world.' },

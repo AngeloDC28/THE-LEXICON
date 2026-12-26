@@ -205,6 +205,13 @@
       "items": {
         "$ref": "#/$defs/source"
       }
+    },
+    "withheld_images": {
+      "type": "array",
+      "description": "Photos kept out of the published site until their credit is confirmed. Not staged or shown. To restore: move them back into images.",
+      "items": {
+        "type": "object"
+      }
     }
   },
   "$defs": {

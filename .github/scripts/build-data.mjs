@@ -48,7 +48,7 @@ if (orphan.length)  throw new Error('entries on disk but not in order.json: ' + 
 if (missing.length) throw new Error('ids in order.json but no entry file: ' + missing.join(', '));
 
 const archive = order.map(id => {
-  const { $schema, ...entry } = JSON.parse(readFileSync(join(ENTRIES, id + '.json'), 'utf8'));
+  const { $schema, withheld_images, ...entry } = JSON.parse(readFileSync(join(ENTRIES, id + '.json'), 'utf8'));
   return entry;
 });
 
