@@ -121,6 +121,20 @@
         "https://blog.oup.com/2016/01/bodies-of-culture-knowledge-vsi/",
         "https://periodicos.fclar.unesp.br/estudos/en/article/view/12063"
       ]
+    },
+    {
+      "claim": "The company built by Owens and Michèle Lamy was projected to generate 120 million dollars in 2014",
+      "in": "strategy",
+      "sources": [
+        "https://www.businessoffashion.com/articles/news-analysis/constructing-rick-owens-creative-bubble"
+      ]
+    },
+    {
+      "claim": "Owens said the company generated more than 120 million euros in 2015",
+      "in": "strategy",
+      "sources": [
+        "https://cfda.com/news/rick-owens-the-american-in-paris/"
+      ]
     }
   ],
   "conflicts": [],

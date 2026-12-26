@@ -141,7 +141,7 @@
     },
     {
       "claim": "A dinner-party set of tables with food and wine",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
@@ -150,7 +150,7 @@
     },
     {
       "claim": "Models sat at the tables to eat, drink and talk after walking",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
@@ -159,7 +159,7 @@
     },
     {
       "claim": "Known for tulle dresses, smocking and ruffles",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://www.dazeddigital.com/fashion/article/34787/1/molly-goddards-girls-crash-their-parents-dinner-party-aw17",
@@ -168,7 +168,7 @@
     },
     {
       "claim": "A huge electric blue dress in tiers of tulle",
-      "in": "provenance, strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
@@ -177,7 +177,7 @@
     },
     {
       "claim": "Ballet flats throughout",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
@@ -194,7 +194,7 @@
     },
     {
       "claim": "More daywear, including trousers and jumpers",
-      "in": "summary, provenance, strategy, critique",
+      "in": "summary, provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/molly-goddard",
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
@@ -211,7 +211,7 @@
     },
     {
       "claim": "The clothes look like children's clothes in adult sizes",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://showstudio.com/collections/autumn-winter-2017/molly_goddard_london_womenswear_a_w_17/lou_stoppard_reports_on_the_molly_goddard_show",
         "https://www.dazeddigital.com/fashion/article/34787/1/molly-goddards-girls-crash-their-parents-dinner-party-aw17"
@@ -237,6 +237,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/beauty/"
+      ]
+    },
+    {
+      "claim": "By May 2018 the label had more than 50 stockists",
+      "in": "strategy",
+      "sources": [
+        "https://i-d.co/?p=102197"
+      ]
+    },
+    {
+      "claim": "In May 2018 Goddard won the BFC/Vogue Designer Fashion Fund, 200,000 pounds with 12 months of mentoring",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/molly-goddard-wins-bfc-vogue-designer-fashion-fund/"
       ]
     }
   ],

@@ -18,9 +18,32 @@
       "sources": [
         "https://doi.org/10.1590/0100-512X2017n13916yl"
       ]
+    },
+    {
+      "claim": "The first collection launched in March 2014 and drew 44 stockists, and several of the collective had worked at Maison Martin Margiela",
+      "in": "strategy",
+      "sources": [
+        "https://interviewmagazine.com/fashion/vetements-fw-2015"
+      ]
+    },
+    {
+      "claim": "In 2015 the team reported stockists up from 46 to 80, named production capacity as the main challenge and said it aimed for a stable clientele",
+      "in": "strategy",
+      "sources": [
+        "https://1granary.com/interviews/designers/vetements/"
+      ]
+    },
+    {
+      "claim": "A 2017 account put Vetements at 200 stockists",
+      "in": "strategy",
+      "sources": [
+        "https://wallpaper.com/fashion/critic-alexander-fury-ponders-the-power-of-the-post-catwalk-generation"
+      ]
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Early stockist counts differ: 44 for the first collection (Interview), 46 rising to 80 (1 Granary) and 27 after one collection (Wallpaper*)."
+  ],
   "unread": [],
   "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
 }

@@ -151,7 +151,7 @@
     },
     {
       "claim": "The collection brought the Turkish and English sides together",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://showstudio.com/collections/autumn-winter-2017/erdem_london_womenswear_a_w_17/lou_stoppard_reports_on_the_erdem_show",
@@ -169,7 +169,7 @@
     },
     {
       "claim": "Folk influences in the details and shoes",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://www.wallpaper.com/fashion/fashionweeks/womenswear-aw-2017/london/erdem-aw-2017"
@@ -195,7 +195,7 @@
     },
     {
       "claim": "The English side: florals, lace and long dresses",
-      "in": "summary, provenance, strategy",
+      "in": "summary, provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://theglassmagazine.com/lfw-aw17-erdem/",
@@ -204,7 +204,7 @@
     },
     {
       "claim": "Some pieces combined both sides in one garment",
-      "in": "provenance, strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://theglassmagazine.com/lfw-aw17-erdem/",
@@ -240,7 +240,7 @@
     },
     {
       "claim": "The show came during arguments about migration in Britain, the US and Europe",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://showstudio.com/collections/autumn-winter-2017/erdem_london_womenswear_a_w_17/lou_stoppard_reports_on_the_erdem_show"
@@ -248,7 +248,7 @@
     },
     {
       "claim": "Erdem is not usually a political, slogan-making designer",
-      "in": "strategy, critique",
+      "in": "provenance, critique",
       "sources": [
         "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/erdem",
         "https://showstudio.com/collections/autumn-winter-2017/erdem_london_womenswear_a_w_17/lou_stoppard_reports_on_the_erdem_show"
@@ -266,6 +266,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/aesthetics-race/"
+      ]
+    },
+    {
+      "claim": "Erdem was founded in 2005, was stocked at Bergdorf Goodman and Harvey Nichols among others and won the 2014 BFC Womenswear Designer of the Year award",
+      "in": "strategy",
+      "sources": [
+        "https://www.theindustry.fashion/erdem-revealed-as-next-hm-collaborator/"
+      ]
+    },
+    {
+      "claim": "In July 2017 H&M announced a collaboration with Erdem, on sale from 2 November and including menswear for the first time",
+      "in": "strategy",
+      "sources": [
+        "https://hmgroup.com/?p=22792"
       ]
     }
   ],

@@ -249,7 +249,7 @@
     },
     {
       "claim": "The collection was long and varied, with 88 looks and no single story",
-      "in": "strategy",
+      "in": "provenance",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel",
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel/slideshow/collection"
@@ -257,7 +257,7 @@
     },
     {
       "claim": "Watercolour prints appeared on coats, linings and boots",
-      "in": "summary, strategy, hotspots",
+      "in": "summary, provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel",
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel/slideshow/collection"
@@ -265,7 +265,7 @@
     },
     {
       "claim": "Navy tailoring had its seams outlined in white",
-      "in": "strategy, hotspots",
+      "in": "provenance, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel",
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel/slideshow/collection"
@@ -282,7 +282,7 @@
     },
     {
       "claim": "Tweed trouser suits, flat shoes, safari suits, sailor stripes, pinstripe shorts, ruffled white blouses, gold belts and a red bag printed \"Je ne suis pas en solde\"",
-      "in": "strategy, critique, hotspots",
+      "in": "provenance, critique, hotspots",
       "sources": [
         "https://www.vogue.com/fashion-shows/spring-2015-ready-to-wear/chanel/slideshow/collection"
       ]
@@ -299,6 +299,20 @@
       "in": "theory",
       "sources": [
         "https://plato.stanford.edu/entries/baudrillard/notes.html"
+      ]
+    },
+    {
+      "claim": "Chanel is privately held, and its audited accounts showed 2014 revenue of about 7.51 billion dollars, up 9.4 percent, at a 27.8 percent operating margin",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.ca/news/business/chanel-comes-out-triumphant-from-china-when-rivals-struggle/20150916560"
+      ]
+    },
+    {
+      "claim": "In 2015 Chanel revenue fell 17 percent to 6.24 billion dollars and operating profit fell 23 percent, attributed to weaker luxury spending",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.com/executive/report/chanel-posts-sharp-decline-in-annual-revenues-and-profit/2016083012686"
       ]
     }
   ],
