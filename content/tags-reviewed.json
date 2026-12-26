@@ -1023,5 +1023,161 @@
     "theories: Minimalism & Reduction": "one shade of hot pink",
     "anatomy: Suspended Drape": "Plunging Chiffon Gown",
     "anatomy: Monolithic Massing": "Long Padded Coat"
+  },
+  "valentino-ss08": {
+    "materials: Wool & Tweed": "ice blue and yellow wool coats",
+    "materials: Silk & Satin": "long satin and chiffon",
+    "materials: Prints, Checks & Patchwork": "Flower prints followed",
+    "theories: Class Distinctions and Signalling": "loyal clients, friends and former models",
+    "theories: Narrative Curation": "The ending was planned around the colour",
+    "anatomy: Tailored Rigidity": "pastel suits",
+    "anatomy: Suspended Drape": "draped from one shoulder",
+    "moment: Farewell": "his last couture collection"
+  },
+  "van-beirendonck-aw16": {
+    "materials: Wool & Tweed": "brushed blanket coats",
+    "materials: Plastics, Vinyl & Rubber": "shiny plastic coats",
+    "materials: Fur & Shearling": "plastic coats with fur collars",
+    "theories: Camp and Kitsch Subversion": "bright, toy-like clothes",
+    "theories: Affect Theory": "feelings are weak and lingering",
+    "anatomy: Modular Componentry": "Soft felt shapes are stitched",
+    "anatomy: Topographic Layering": "tall ruffles over one shoulder"
+  },
+  "van-herpen-aw11": {
+    "materials: 3D Printing & Smart Textiles": "made not by sewing but by 3D printing",
+    "materials: Plastics, Vinyl & Rubber": "glossy tubes",
+    "materials: Leather & Skins": "polyamide, leather and acrylic",
+    "theories: Post-Humanism": "blurred the old line between humans",
+    "theories: Techno-Optimism and Accelerationism": "technologies such as advanced prosthetics",
+    "anatomy: Prosthetic Extension": "a 3D-printed dress shaped like a skeleton",
+    "anatomy: Architectural Shielding and Armour": "Radiating Halo Collar"
+  },
+  "van-noten-ss15": {
+    "materials: Silk & Satin": "shimmering silks",
+    "materials: Sequins, Crystals & Shine": "metallic batik prints",
+    "materials: Prints, Checks & Patchwork": "Balinese block prints",
+    "theories: Postmodern Pastiche": "a patchwork of jacquards",
+    "theories: Identity and Subjectivity": "carnival as a second life",
+    "anatomy: Suspended Drape": "sarong skirts",
+    "anatomy: Topographic Layering": "layered over striped trousers"
+  },
+  "versace-aw91": {
+    "materials: Technical & Stretch Fabrics": "catsuits were made in Lycra",
+    "materials: Leather & Skins": "leather was studded",
+    "theories: The Society of the Spectacle (Debord)": "defining image of the supermodel era",
+    "theories: Postmodern Pastiche": "baroque scrolls",
+    "theories: Signs and Myths (Barthes)": "how they carry meaning",
+    "anatomy: Linear Elongation": "thigh-high boots",
+    "anatomy: Compressed Proportions": "Jackets were cropped at the waist"
+  },
+  "vetements-aw15": {
+    "materials: Denim": "acid-wash jeans",
+    "materials: Leather & Skins": "motocross leathers",
+    "materials: Fur & Shearling": "Giant Shearling Aviator",
+    "theories: Class Distinctions and Signalling": "ordinary, everyday clothes",
+    "theories: Hyperreality (Baudrillard)": "every object is as significant",
+    "theories: Institutional Critique": "not professional models",
+    "anatomy: Monolithic Massing": "blown up and cut loose",
+    "anatomy: Deconstructed Assembly": "hems left raw"
+  },
+  "viktor-rolf-aw99": {
+    "materials: Cotton & Plant Fibres": "coarse jute throughout",
+    "materials: Silk & Satin": "silk satin, cotton lace",
+    "materials: Sequins, Crystals & Shine": "crystals, sequins",
+    "theories: Postmodern Pastiche": "like a ballerina in a music box",
+    "anatomy: Monolithic Massing": "steadily in width and stiffness",
+    "anatomy: Architectural Shielding and Armour": "shoulders that stood up around the head"
+  },
+  "vuitton-aw17": {
+    "materials: Wool & Tweed": "in camel wool",
+    "materials: Leather & Skins": "brown leather (look 20)",
+    "materials: Denim": "denim woven with both brands",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "brought in Supreme",
+    "theories: Consumer Culture & Capitalism": "a cease-and-desist letter",
+    "anatomy: Suspended Drape": "long and unstructured",
+    "anatomy: Topographic Layering": "Red Waist Bag",
+    "moment: Debut": "also launched a collaboration"
+  },
+  "vuitton-ss08": {
+    "materials: Silk & Satin": "crumpled taffeta",
+    "materials: Sequins, Crystals & Shine": "glittering Lurex",
+    "materials: Lace, Tulle & Sheers": "sheer organza coats",
+    "theories: Postmodern Pastiche": "the king of appropriation",
+    "anatomy: Suspended Drape": "strapless one in blue tulle"
+  },
+  "watanabe-aw15": {
+    "materials: Wool & Tweed": "stiff black wool felt",
+    "materials: Leather & Skins": "Laser-Cut Leather Jacket",
+    "materials: Sequins, Crystals & Shine": "a shiny pleated fabric",
+    "theories: Craft and Technology": "folds and mathematical patterns",
+    "anatomy: Geometric Abstraction": "Connected pyramid shapes",
+    "anatomy: Monolithic Massing": "sculptural coats and skirts",
+    "anatomy: Kinetic Movement": "opened into honeycomb holes"
+  },
+  "westwood-aw81": {
+    "materials: Cotton & Plant Fibres": "Plain cotton was screenprinted",
+    "materials: Leather & Skins": "buckled leather knee boots",
+    "theories: Subcultural Resistance Theory": "New Romantic look and left punk behind",
+    "theories: Camp and Kitsch Subversion": "pirates and dandies",
+    "anatomy: Suspended Drape": "draped sashes",
+    "anatomy: Historical Pastiche": "17th- and 18th-century portrait painting",
+    "moment: Debut": "first collection Vivienne Westwood"
+  },
+  "westwood-aw93": {
+    "materials: Prints, Checks & Patchwork": "Tartans were clashed",
+    "materials: Silk & Satin": "lace with silk ribbons",
+    "materials: Lace, Tulle & Sheers": "held out with tulle",
+    "theories: Postmodern Pastiche": "clashing Scottish tartans",
+    "theories: Class Distinctions and Signalling": "marks one group off from another",
+    "theories: The Society of the Spectacle (Debord)": "caused a media sensation",
+    "anatomy: Tailored Rigidity": "nineteenth-century tailoring",
+    "anatomy: Sartorial Restriction": "boned bodices",
+    "anatomy: Historical Pastiche": "eighteenth-century ball gowns"
+  },
+  "wickstead-ss27": {
+    "materials: Wool & Tweed": "A light cotton tweed",
+    "materials: Silk & Satin": "black chiffon",
+    "materials: Feathers & Organic Matter": "Feathers, also new",
+    "theories: Narrative Curation": "one reference and hold to it",
+    "anatomy: Tailored Rigidity": "Cropped Tweed Jacket",
+    "anatomy: Suspended Drape": "Draped Neckline",
+    "anatomy: Pleat and Fold Architecture": "Pleated Tweed Skirt"
+  },
+  "xuly-bet-ss95": {
+    "materials: Technical & Stretch Fabrics": "recycled stretch fabrics",
+    "materials: Recycled & Found Materials": "clothes were cut from things that already existed",
+    "materials: Knit & Jersey": "T-shirts from flea markets",
+    "theories: Post-Colonial Critique": "born in Bamako, Mali",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "guerrilla pop-ups",
+    "anatomy: Deconstructed Assembly": "taken apart and sewn close",
+    "anatomy: Linear Elongation": "Long Shiny Skirt"
+  },
+  "yaku-ss27": {
+    "materials: Leather & Skins": "brown leather trousers",
+    "materials: 3D Printing & Smart Textiles": "3D-printed foam amplifiers",
+    "materials: Cotton & Plant Fibres": "Frayed Wide Jeans",
+    "theories: Globalisation and Diaspora": "cultural identity is not a fixed essence",
+    "theories: Narrative Curation": "a running series",
+    "anatomy: Displaced Anatomy and Padding": "padded tops that exaggerated the muscles",
+    "anatomy: Monolithic Massing": "mostly baggy tracksuits"
+  },
+  "yamamoto-aw98": {
+    "materials: Knit & Jersey": "There were a lot of knits",
+    "materials: Wood & Rigid Structures": "a bamboo cage",
+    "materials: Silk & Satin": "white silk wedding dress",
+    "theories: Postmodern Pastiche": "silhouette from before the Second World War",
+    "anatomy: Kinetic Movement": "experiment with the",
+    "anatomy: Suspended Drape": "draped into folds",
+    "anatomy: Architectural Shielding and Armour": "frame of bamboo canes"
+  },
+  "yeezy-aw15": {
+    "materials: Distressed & Coated Fabrics": "Knits are shredded with holes",
+    "materials: Padding & Quilting": "padded in quilted bands",
+    "materials: Knit & Jersey": "Shredded Sweater",
+    "theories: The Society of the Spectacle (Debord)": "the culture industry",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "first collection with adidas",
+    "anatomy: Monolithic Massing": "Wide Tan Top",
+    "anatomy: Membrane and Transparency": "skin-toned bodysuits",
+    "moment: Debut": "first collection with adidas Originals"
   }
 }
