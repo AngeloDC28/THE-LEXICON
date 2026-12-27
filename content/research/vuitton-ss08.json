@@ -1,9 +1,165 @@
 {
   "id": "vuitton-ss08",
   "checked": "2026-12-25",
-  "gallery": {},
-  "photos": [],
-  "photos_verified": "",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/louis-vuitton/slideshow/collection",
+    "credit": "Alessandro Lucioni and Matteo Volta",
+    "ids": [
+      "55c6518408298d8be2231755",
+      "55c6518408298d8be2231756",
+      "55c6518408298d8be2231757",
+      "55c6518408298d8be2231758",
+      "55c6518408298d8be2231759",
+      "55c6518408298d8be223175a",
+      "55c6518408298d8be223175b",
+      "55c6518408298d8be223175c",
+      "55c6518408298d8be223175d",
+      "55c6518408298d8be223175e",
+      "55c6518408298d8be223175f",
+      "55c6518408298d8be2231760",
+      "55c6518408298d8be2231761",
+      "55c6518408298d8be2231762",
+      "55c6518408298d8be2231763",
+      "55c6518408298d8be2231764",
+      "55c6518408298d8be2231765",
+      "55c6518408298d8be2231766",
+      "55c6518408298d8be2231767",
+      "55c6518408298d8be2231768",
+      "55c6518408298d8be2231769",
+      "55c6518408298d8be223176a",
+      "55c6518408298d8be223176b",
+      "55c6518408298d8be223176c",
+      "55c6518408298d8be223176d",
+      "55c6518408298d8be223176e",
+      "55c6518408298d8be223176f",
+      "55c6518408298d8be2231770",
+      "55c6518408298d8be2231771",
+      "55c6518408298d8be2231772",
+      "55c6518408298d8be2231773",
+      "55c6518408298d8be2231774",
+      "55c6518408298d8be2231775",
+      "55c6518408298d8be223183e",
+      "55c6518408298d8be223183f",
+      "55c6518408298d8be2231840",
+      "55c6518408298d8be2231841",
+      "55c6518408298d8be2231842",
+      "55c6518408298d8be2231843",
+      "55c6518408298d8be2231844",
+      "55c6518408298d8be2231845",
+      "55c6518408298d8be2231846",
+      "55c6518408298d8be2231847",
+      "55c6518408298d8be2231848",
+      "55c6518408298d8be2231849",
+      "55c6518408298d8be223184a",
+      "55c6518408298d8be223184b",
+      "55c6518408298d8be223184c",
+      "55c6518408298d8be223184d",
+      "55c6518408298d8be223184e",
+      "55c6518408298d8be223184f",
+      "55c6518408298d8be2231850",
+      "55c6518408298d8be2231851",
+      "55c6518408298d8be2231852",
+      "55c6518408298d8be2231853",
+      "55c6518408298d8be2231854",
+      "55c6518408298d8be2231855",
+      "55c6518408298d8be2231856",
+      "55c6518408298d8be2231857",
+      "55c6518408298d8be2231858",
+      "55c6518408298d8be2231859",
+      "55c6518408298d8be223185a",
+      "55c6518408298d8be223185b",
+      "55c6518408298d8be223185c",
+      "55c6518408298d8be223185d",
+      "55c6518408298d8be223185e",
+      "55c6518408298d8be223185f",
+      "55c6518408298d8be2231860",
+      "55c6518408298d8be2231861",
+      "55c6518408298d8be2231862"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "d124a326648878c5db820b2106904790e79023980198409820e001b80465fc90"
+    },
+    {
+      "look": 2,
+      "h": "f92b5900318831851602c76104608970886076c05280c180a160416341a9fe80"
+    },
+    {
+      "look": 6,
+      "h": "60217a8879c5336210c11d905f182708a79cae9d0e194f18ca146672834381d3"
+    },
+    {
+      "look": 12,
+      "h": "398796924610033a1c860acc0d060f000e804c470e41cf04cf068322c330623c"
+    },
+    {
+      "look": 13,
+      "h": "f321d71849401d42e601c700d790779047104320c1b044f084f194f030e0ff88"
+    },
+    {
+      "look": 14,
+      "h": "f201f3381964186293219160e16061606360633047b086f086c085e001f4fe40"
+    },
+    {
+      "look": 18,
+      "h": "7cc4699189688140eb80f390f358f36c766c7260a2c0a2c0a0f4e6dc89da9988"
+    },
+    {
+      "look": 24,
+      "h": "13181b384b3221c8c984c924e9b6721752165312a718a5daa1f9c0fc80fc91d0"
+    },
+    {
+      "look": 26,
+      "h": "398822c5e362eb81a660a6602720286049e00b6018c08bc003e1d1f0e582ef41"
+    },
+    {
+      "look": 31,
+      "h": "61c0310d3111c970f0fcf178b178d138d338a970d078c0f0c0f0a27084ee7ce1"
+    },
+    {
+      "look": 34,
+      "h": "784379e3e163f33093305330d3b09330f0f0e2e8e360876086f8ccf08ce031f1"
+    },
+    {
+      "look": 40,
+      "h": "684c2b8c84e0f8e0eb30f392f331db31d236e470446065c061f849e872c47390"
+    },
+    {
+      "look": 46,
+      "h": "43c52e846d80f9f1d2d8d2f0f260a1e0a1e0e0e0c1c0c9c0c9c0c9d061b47b01"
+    },
+    {
+      "look": 48,
+      "h": "8622c4c18c60f020f930e170d170d330d238631865f864c064f049b4399632d8"
+    },
+    {
+      "look": 54,
+      "h": "018dc0e8f4e2f8e1e9b1e9b1e9b0c930c831f031707660686068626c42547990"
+    },
+    {
+      "look": 55,
+      "h": "036106e0496ce94ae951d15850f0d0f0a2f0b2f0d3c0c0c0c4e0c0d0c1d0d521"
+    },
+    {
+      "look": 61,
+      "h": "235c27184941c944ecc3cf02e9c2d2e35263866482c082d0c0c1c0e090a019a0"
+    },
+    {
+      "look": 65,
+      "h": "18d43d861f1ce1c6d0c2f2c5f0c2d360a360c330c3b0c3c8c5b085b6fdced829"
+    },
+    {
+      "look": 68,
+      "h": "68344e670fc40766f166d370e2f0e4b842f8e23cb27c837c82fca0fe90fbf749"
+    },
+    {
+      "look": 69,
+      "h": "4b2123010702c920f9b0ece0e868f97cd3bc62bc413c93763132207d00fc20e1"
+    }
+  ],
+  "photos_verified": "2026-12-26",
   "claims": [
     {
       "claim": "Benjamin defines aura as the unique appearance or semblance of distance, however close it may be, and saw its destruction by reproducibility as a salutary estrangement",
@@ -44,5 +200,10 @@
   ],
   "conflicts": [],
   "unread": [],
-  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section."
+  "note": "Older show, not yet brought up to the standard in docs/adding-a-show.md. This file holds only the research behind its Theory section.",
+  "photo_limits": {
+    "min_long_side": 480,
+    "min_short_side": 320,
+    "why": "Vogue Runway only holds 320x480 copies of this gallery. The maintainer asked for Vogue photos to replace an uncredited set (26 December 2026)."
+  }
 }

@@ -9,7 +9,464 @@
   "summary_plain": "Marc Jacobs opened Louis Vuitton's show with twelve nurses taken from Richard Prince's paintings, in white uniforms, lace masks and caps spelling out the brand, carrying Prince's reworked monogram bags. The rest was a riot of colour, taffeta, sequins and tulle bows.",
   "images": [
     {
-      "src": "THE-LEXICON-ASSETS/withheld/withheld-01.jpg"
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 9,
+          "label": "Cap with L",
+          "description": "A white nurse cap with a red letter L, the first of the letters spelling the house name."
+        },
+        {
+          "x": 49,
+          "y": 44,
+          "label": "Sheer Nurse Coat",
+          "description": "A translucent white coat, buttoned and belted, with a pale dress showing through."
+        },
+        {
+          "x": 68,
+          "y": 64,
+          "label": "Reworked Monogram Bag",
+          "description": "A bag with the monogram washed over in soft colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Cap with O",
+          "description": "The nurse cap carries a red letter O."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Blue Painted Bag",
+          "description": "A small bag painted in blue, held in front of the body."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "White Nurse Coat",
+          "description": "A glossy sheer coat with a narrow belt, worn over white tights and shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 11,
+          "label": "Cap with V",
+          "description": "The cap marked V, worn over waved hair."
+        },
+        {
+          "x": 69,
+          "y": 54,
+          "label": "Orange Satchel",
+          "description": "A small structured bag in orange and cream, carried under the arm."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Peach Under the White",
+          "description": "A peach dress shows through the sheer nurse coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 10,
+          "label": "Cap with N",
+          "description": "The last letter of the name, N."
+        },
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Lace Mask",
+          "description": "A black lace mask covers the nose and mouth, as on each of the nurses."
+        },
+        {
+          "x": 78,
+          "y": 76,
+          "label": "Painted Monogram Tote",
+          "description": "A large tote with the monogram washed in green, yellow and red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 18,
+          "label": "Red Collar",
+          "description": "A sharp red collar against an all-white coat."
+        },
+        {
+          "x": 34,
+          "y": 41,
+          "label": "Long Red Gloves",
+          "description": "Red gloves reach up under the coat sleeves."
+        },
+        {
+          "x": 28,
+          "y": 60,
+          "label": "Gathered Bag",
+          "description": "A soft bag in peach with painted panels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Grey Knit Top",
+          "description": "A sleeveless grey knit worn with a heavy necklace."
+        },
+        {
+          "x": 49,
+          "y": 54,
+          "label": "Pleated Grey Skirt",
+          "description": "A full pleated skirt under a deep black waistband."
+        },
+        {
+          "x": 28,
+          "y": 72,
+          "label": "Purple Bag",
+          "description": "A large slouched bag in purple and white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Yellow Blouse",
+          "description": "A yellow blouse with gathered sleeves, worn with dark glasses and a veil."
+        },
+        {
+          "x": 51,
+          "y": 54,
+          "label": "Pale Blue Tweed Skirt",
+          "description": "A straight skirt with a yellow sash tied at the hips."
+        },
+        {
+          "x": 33,
+          "y": 66,
+          "label": "Clear-Panelled Bag",
+          "description": "A boxy bag with glossy panels over the monogram."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Blue Tulle Headpiece",
+          "description": "A knot of blue tulle standing high on the head."
+        },
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Pale Blue Dress",
+          "description": "A soft dress with a brooch at the bodice, trailing rainbow tulle behind."
+        },
+        {
+          "x": 34,
+          "y": 70,
+          "label": "Glossy Printed Bag",
+          "description": "A yellow and blue bag with a shiny surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 11,
+          "label": "Tulle Veil",
+          "description": "A loose net veil over the hair."
+        },
+        {
+          "x": 45,
+          "y": 28,
+          "label": "White Sequin Top",
+          "description": "A short-sleeved top covered in white sequins."
+        },
+        {
+          "x": 46,
+          "y": 50,
+          "label": "Pink Skirt with Lace Hem",
+          "description": "A straight pink skirt finished with a band of white embroidery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Outsize Tulle Bow",
+          "description": "A bow of dark net wider than the head."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Sheer Black Coat",
+          "description": "A see-through coat with coloured patches, over a black dress."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Belt",
+          "description": "A thin red belt with a flower at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Orange Sequin Jacket",
+          "description": "A short jacket in orange sequins over a coral top."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Matching Slit Skirt",
+          "description": "A sequinned skirt split up the thigh."
+        },
+        {
+          "x": 32,
+          "y": 69,
+          "label": "Orange Trimmed Bag",
+          "description": "A tall glossy bag trimmed in orange."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Brocade Cape Jacket",
+          "description": "A short cape-like jacket woven in pastel and metallic squares."
+        },
+        {
+          "x": 53,
+          "y": 52,
+          "label": "Orange Panel Skirt",
+          "description": "A skirt that joins a flat orange panel to shimmering brocade."
+        },
+        {
+          "x": 30,
+          "y": 63,
+          "label": "Yellow Bag",
+          "description": "A small gathered bag in yellow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 11,
+          "label": "Cream Tulle Headpiece",
+          "description": "A large cloud of pale net sits high on the head."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Ruffled Front",
+          "description": "Rows of blue ruffles run down the chest."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Grey Lace",
+          "description": "A sheer grey lace layer falls to below the knee, with long gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Lilac Tulle",
+          "description": "A small puff of lilac net on the head."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Strapless Dusty Pink Dress",
+          "description": "A strapless dress with ragged, layered panels and a gold brooch."
+        },
+        {
+          "x": 33,
+          "y": 66,
+          "label": "Orange Bag",
+          "description": "A rounded orange bag carried low."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Knitted Panel",
+          "description": "A knitted collar-like panel buttoned over a royal blue top."
+        },
+        {
+          "x": 57,
+          "y": 67,
+          "label": "Sheer Blue Trousers",
+          "description": "Narrow trousers in sheer royal blue."
+        },
+        {
+          "x": 37,
+          "y": 71,
+          "label": "Monogram Case",
+          "description": "A tall printed case with orange handles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Plunging Black Jacket",
+          "description": "A sleeveless black jacket cut deep and pinned with badges."
+        },
+        {
+          "x": 33,
+          "y": 43,
+          "label": "Long Sheer Gloves",
+          "description": "Dark sheer gloves to above the elbow."
+        },
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Fuchsia Sequin Skirt",
+          "description": "A slit skirt in bright pink sequins."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-17.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Jewelled Collar",
+          "description": "A large coloured necklace worn over a plain white shirt."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Gold Sequin Skirt",
+          "description": "A dark gold sequinned skirt with a high slit."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Mint Stockings",
+          "description": "Pale green stockings with black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 11,
+          "label": "Wide Tulle Bow",
+          "description": "A broad bow of beige net spreads across the head."
+        },
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Black Halter Dress",
+          "description": "A loose black dress gathered at the waist, with a trailing hem."
+        },
+        {
+          "x": 27,
+          "y": 63,
+          "label": "Blue Bag",
+          "description": "A soft pale blue bag, the one bright note."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-19.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 29,
+          "label": "Dark Sheer Gloves",
+          "description": "Long dark gloves against bare shoulders."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Strapless Blue Gown",
+          "description": "Layers of royal blue tulle wrapped from the bodice."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Open Tulle Hem",
+          "description": "The net parts to show blue stockings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-20.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 8,
+          "label": "Rust Tulle Bow",
+          "description": "A tall knot of rust-coloured net."
+        },
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Sheer Yoke and Corset",
+          "description": "A black corset bodice under a sheer top."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Full Tulle Skirt",
+          "description": "A spreading black tulle skirt scattered with sparkle."
+        }
+      ]
     }
   ],
   "tags": {
@@ -27,8 +484,8 @@
   "notes": {
     "provenance": "Marc Jacobs showed Louis Vuitton's Spring/Summer 2008 collection in Paris in October 2007, in a tent in the Cour Carrée of the Louvre whose ceiling was lined with giant covers of pulp romance novels. The show opened with twelve models dressed as nurses, among them Naomi Campbell, Stephanie Seymour, Eva Herzigova and Nadja Auermann. They wore white nurse coats over dip-dyed dresses, black lace masks over their mouths and prim caps, each with a letter so that together they spelled out LOUIS VUITTON. The nurses came from Richard Prince's Nurse paintings, which were based on the covers of mid-century pulp novels, and they carried the real point of the exercise: handbags on which Prince had reworked the monogram, washed out, faded and painted, some printed with his jokes. Jacobs, who called Prince 'the king of appropriation', had been drawn to him through his retrospective at the Guggenheim, where the collaboration was later celebrated.\n\nRichard Prince reworked the house monogram on the bags, washing, fading and painting the canvas and printing some with jokes. The nurses wore sheer white coats over dip-dyed dresses with black lace masks and lettered caps. After them came short jackets and full skirts in yellow, orange, violet, teal and red, made in crumpled taffeta, glittering Lurex, sequins, brocade and woven tweeds, with sheer organza coats and pinstripes, large tulle bows on the hair, long gloves and patterned tights. The last gown was a strapless one in blue tulle.",
     "strategy": "Louis Vuitton is the engine of LVMH's fashion and leather goods, and its money is in bags that carry a very familiar pattern. Familiarity is also the risk. The job was to make the monogram desirable again to people who already owned one.\n\nCollaboration with a known artist was the method, and the nurses were the public relations: a line of famous models in masks and caps spelling the house name, built to be photographed before anything else appeared. The product plan was plain. The painted and faded bags opened the show in the first three looks, and a bag stayed in hand in look after look, so the clothes served as a moving display. A limited artist version gives an owner of the old bag a reason to buy another.\n\nLVMH reported 2007 fashion and leather goods revenue of 5,628 million euros, up 14 percent on an organic basis. That figure covers the whole division and a year mostly before these bags reached shops, so it shows strength rather than this show's result. As strategy it worked as attention and renewal. The cost is that a logo painted by an artist still depends on the logo.",
-    "critique": "This is a very enjoyable collection that is mainly a setting for its bags, and it is best judged as that. The received view praises Jacobs for bringing art into luxury. The art here is real, but the bag is the oldest product in the house, and the borrowing flatters the business as much as the artist.\n\nThe nurses are the sharpest image: sheer coats, coloured dresses beneath and a mask that turns a sales parade into something uneasy. Their subject is male fantasy drawn from pulp covers, and the show repeats it with little to complicate it. The colour section after them is rich and uneven. The orange and yellow looks 9 and 10 and the woven suit of look 11 are cheerful and well made, while the grey opening group and the layered sheer coats feel like fillers between bags. Tulle bows on every head give unity at the cost of difference. What lasts is the model of the artist collaboration as a repeatable event, one that later shows across the industry used often, though rarely with this much wit.",
-    "theory": "Walter Benjamin was a German philosopher of the 1920s and 1930s, and Fredric Jameson is an American literary theorist. In 'The Work of Art in the Age of Its Technological Reproducibility' (1936) Benjamin described the aura of an artwork, the sense of a unique original that keeps its distance however close you stand. Photography and film, which make endless identical copies, wear the aura away, and he thought that loss could be healthy. In 'Postmodernism, or the Cultural Logic of Late Capitalism' (1984) Jameson named a newer habit, pastiche: copying a style with no point of view about it, which he called blank parody, because unlike parody it mocks nothing.\n\nA museum shop shows both ideas. It sells a poster of a famous painting, then a mug printed with the poster. Each copy is further from the original, yet the mug still sells, because the name of the painting is on it.\n\nFor clothes the problem is built in. A monogram is a pattern printed thousands of times, yet a luxury bag has to feel singular. Luxury is a trade in aura made by machines.\n\nJacobs's show turned that problem into a game of copies. The nurses who opened it (looks 1 to 3) came from Richard Prince's Nurse paintings, which were copies of pulp novel covers, so each nurse is a copy of a copy of a copy. Their caps spelled out the house's name one letter at a time (looks 2 and 3). The bags carried the real point. Prince washed out and painted over the printed monogram (looks 1 to 3), adding an artist's hand to a mass pattern, as if to give the copy back its aura. The colour section that followed reads as Jameson's pastiche: taffeta skirts, brocade and tulle bows quoting 1950s couture without comment (looks 6, 9, 10 and 14), ending in a blue tulle gown (look 15).\n\nThe reading has limits. Benjamin hoped reproduction would free art for politics, not that a luxury house would borrow an artist to restore aura. Jameson's pastiche has no point of view, but this show had a clear one, which was selling bags. Neither thinker wrote about dress."
+    "critique": "This is a very enjoyable collection that is mainly a setting for its bags, and it is best judged as that. The received view praises Jacobs for bringing art into luxury. The art here is real, but the bag is the oldest product in the house, and the borrowing flatters the business as much as the artist.\n\nThe nurses are the sharpest image: sheer coats, coloured dresses beneath and a mask that turns a sales parade into something uneasy. Their subject is male fantasy drawn from pulp covers, and the show repeats it with little to complicate it. The colour section after them is rich and uneven. The orange sequin suit of look 11 and the brocade of look 12 are cheerful and well made, while the grey opening group and the layered sheer coats feel like fillers between bags. Tulle bows on every head give unity at the cost of difference. What lasts is the model of the artist collaboration as a repeatable event, one that later shows across the industry used often, though rarely with this much wit.",
+    "theory": "Walter Benjamin was a German philosopher of the 1920s and 1930s, and Fredric Jameson is an American literary theorist. In 'The Work of Art in the Age of Its Technological Reproducibility' (1936) Benjamin described the aura of an artwork, the sense of a unique original that keeps its distance however close you stand. Photography and film, which make endless identical copies, wear the aura away, and he thought that loss could be healthy. In 'Postmodernism, or the Cultural Logic of Late Capitalism' (1984) Jameson named a newer habit, pastiche: copying a style with no point of view about it, which he called blank parody, because unlike parody it mocks nothing.\n\nA museum shop shows both ideas. It sells a poster of a famous painting, then a mug printed with the poster. Each copy is further from the original, yet the mug still sells, because the name of the painting is on it.\n\nFor clothes the problem is built in. A monogram is a pattern printed thousands of times, yet a luxury bag has to feel singular. Luxury is a trade in aura made by machines.\n\nJacobs's show turned that problem into a game of copies. The nurses who opened it (looks 1 to 4) came from Richard Prince's Nurse paintings, which were copies of pulp novel covers, so each nurse is a copy of a copy of a copy. Their caps spelled out the house's name one letter at a time (looks 1 and 2). The bags carried the real point. Prince washed out and painted over the printed monogram (looks 1 to 4), adding an artist's hand to a mass pattern, as if to give the copy back its aura. The colour section that followed reads as Jameson's pastiche: taffeta skirts, brocade and tulle bows quoting 1950s couture without comment (looks 8, 12, 14 and 18), ending in tulle gowns in blue and black (looks 19 and 20).\n\nThe reading has limits. Benjamin hoped reproduction would free art for politics, not that a luxury house would borrow an artist to restore aura. Jameson's pastiche has no point of view, but this show had a clear one, which was selling bags. Neither thinker wrote about dress."
   },
   "sources": [
     {
@@ -114,7 +571,7 @@
       "note": "Includes LVMH's 2007 division figures."
     }
   ],
-  "photo_credit": "",
+  "photo_credit": "Alessandro Lucioni and Matteo Volta",
   "vibes": [
     "art and artists",
     "collaborations",
@@ -124,7 +581,7 @@
   ],
   "withheld_images": [
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-01.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-01.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -147,7 +604,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-02.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-02.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -170,7 +627,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-03.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-03.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -193,7 +650,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-04.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-04.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -216,7 +673,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-05.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-05.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -239,7 +696,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-06.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-06.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -262,7 +719,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-07.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-07.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -285,7 +742,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-08.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-08.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -308,7 +765,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-09.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-09.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -331,7 +788,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-10.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-10.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -354,7 +811,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-11.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-11.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -377,7 +834,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-12.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-12.jpg",
       "hotspots": [
         {
           "x": 65,
@@ -400,7 +857,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-13.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-13.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -423,7 +880,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-14.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-14.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -446,7 +903,7 @@
       ]
     },
     {
-      "src": "THE-LEXICON-ASSETS/vuitton-ss08/vuitton-ss08-15.jpg",
+      "src": "THE-LEXICON-ASSETS/withheld/vuitton-ss08/vuitton-ss08-15.jpg",
       "hotspots": [
         {
           "x": 50,
@@ -468,5 +925,9 @@
         }
       ]
     }
-  ]
+  ],
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/louis-vuitton/slideshow/collection"
+  }
 }

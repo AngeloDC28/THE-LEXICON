@@ -58,7 +58,13 @@ for (const name of [...FILES, ...DIRS]) {
   const held = name === 'public/THE-LEXICON-ASSETS'
     ? readdirSync(join(ROOT, 'content', 'entries')).filter(f => f.endsWith('.json') && !f.startsWith('_'))
       .filter(f => JSON.parse(readFileSync(join(ROOT, 'content', 'entries', f), 'utf8')).withheld_images)
-      .map(f => join(src, f.replace(/\.json$/, '')))
+      .flatMap(f => {
+        // Photos moved aside live in withheld/<id>/; a show still on the
+        // placeholder also keeps them in its own folder.
+        const e = JSON.parse(readFileSync(join(ROOT, 'content', 'entries', f), 'utf8'));
+        const aside = join(src, 'withheld', e.id);
+        return e.images[0]?.src.includes('/withheld/') ? [aside, join(src, e.id)] : [aside];
+      })
     : [];
   cpSync(src, join(OUT, name), { recursive: true, filter: (from) => !held.includes(from) });
   files += count(src) - held.filter(existsSync).reduce((n, dir) => n + count(dir), 0);
