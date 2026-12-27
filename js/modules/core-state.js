@@ -97,7 +97,7 @@ export function updateHash(id, replace = false) {
 export const taxonomyData = {
   brand: [
     '5000','Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
-    'Anna Sui','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
+    'Anna Sui','Anrealage','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel','Charlie Constantinou',
     'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher Kane','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dolce & Gabbana','Donna Karan',
@@ -111,7 +111,7 @@ export const taxonomyData = {
     'Oscar de la Renta','Oscar Ouyang','Paco Rabanne','Patrick McDowell','Pauline Dujancourt','Perry Ellis','Petra Fagerström','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Ralph Lauren',
     'Richard Quinn','Rick Owens','Roberto Cavalli','Roksanda','Romeo Gigli','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha', 'Stefan Cooke','Stella McCartney','Telfar',
-    'The Row','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Trussardi',
+    'The Row','Thebe Magugu','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Trussardi',
     'Undercover','Valentino','Versace','Vetements','Viktor & Rolf','Vivienne Westwood',
     'Wales Bonner','Walter Van Beirendonck','Willy Chavarria','Xuly Bët','Y/Project','Yaku','Yeezy','Yohji Yamamoto'
   ],
@@ -128,7 +128,7 @@ export const taxonomyData = {
     'Helmut Lang','Hussein Chalayan','Ian Griffiths','Iris van Herpen','Issey Miyake',
     'Jack McCollough','Jake Burt','Jean Paul Gaultier','Jeremy Scott','Jerry Lorenzo',
     'John Galliano','Jonathan Anderson','Jonny Johansson','Joseph Altuzarra','Julien Dossena','Jun Takahashi','Junya Watanabe',
-    'Kanye West','Karl Lagerfeld','Kei Ninomiya','Kenneth Ize','Kerby Jean-Raymond','Kim Jones',
+    'Kanye West','Karl Lagerfeld','Kei Ninomiya','Kenneth Ize','Kerby Jean-Raymond','Kim Jones','Kunihiko Morinaga',
     'Lamine Badian Kouyaté','Laura Lowena','Lazaro Hernandez','Marc Jacobs',
     'Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose','Matthieu Blazy','Maximilian Davis',
     'Miguel Adrover','Miuccia Prada','Molly Goddard','Mowalola Ogunlesi',
@@ -138,7 +138,7 @@ export const taxonomyData = {
     'Rick Owens','Robyn Lynch','Rolf Snoeren','Romeo Gigli',
     'Seán McGirr','Sébastien Meyer','Serhat Işık','Shayne Oliver','Simon Porte Jacquemus',
     'Simone Rocha','Stefan Cooke','Stefano Gabbana','Stella McCartney','Steven Raj Bhaskaran',
-    'Taylor Thompson','Telfar Clemens','Thierry Mugler','Thom Browne','Tolu Coker',
+    'Taylor Thompson','Telfar Clemens','Thebe Magugu','Thierry Mugler','Thom Browne','Tolu Coker',
     'Tom Ford','Valentino Garavani','Viktor Horsting','Virgil Abloh','Vivienne Westwood',
     'Walter Van Beirendonck','Willy Chavarria','Yaku Stapleton','Yohji Yamamoto','Yves Saint Laurent'
   ],
@@ -178,7 +178,7 @@ export const taxonomyData = {
     'Distressed & Coated Fabrics','3D Printing & Smart Textiles'
   ],
   geography: [
-    'London', 'Paris', 'Milan', 'Rome', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad', 'Los Angeles'
+    'London', 'Paris', 'Milan', 'Rome', 'New York', 'Tokyo', 'Shanghai', 'Copenhagen', 'Provence', 'Kaliningrad', 'Los Angeles', 'Mumbai'
   ],
   format: [
     'Runway', 'Theatrical Show', 'Live Performance', 'Site-Specific', 'Immersive Set', 'Street Show', 'Salon Presentation', 'Lookbook', 'Digital Release'

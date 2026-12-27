@@ -1,0 +1,427 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "anrealage-aw23",
+  "title": "Anrealage AW 2023",
+  "subtitle": "The clothes that change colour",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Kunihiko Morinaga's models came out in plain pale clothes. Then two ultraviolet lamps moved over them, and yellow checks, pink fur and blue lace appeared on the cloth. The same coat, the show says, is different in every light.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 23,
+          "y": 42,
+          "label": "Pattern of Letters",
+          "description": "The letter A is repeated in pink and yellow over the top."
+        },
+        {
+          "x": 77,
+          "y": 38,
+          "label": "Pale Blue Suit",
+          "description": "The same pattern appears in another colour on a large jacket."
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "label": "Woolly Cap",
+          "description": "A curly cap in pink and white hides all the hair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Tied Trench Coat",
+          "description": "The belt is knotted into a large soft bow."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Yellow and Pink Check",
+          "description": "Thin lines cross on the coat like on a light blanket."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Striped High Collar",
+          "description": "A striped sweater shows under the open wide lapels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Blue and Pink Plaid",
+          "description": "The check looks as soft as if water had touched it."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Round Cape Shoulder",
+          "description": "A second layer lies over the shoulders and closes with one button."
+        },
+        {
+          "x": 53,
+          "y": 85,
+          "label": "Bright Blue Trousers",
+          "description": "The blue trousers show only below the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 20,
+          "label": "High Folded Collar",
+          "description": "The cloth is pulled up around the neck like a big scarf."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Large Pale Dots",
+          "description": "White dots of the same size cover the grey lilac cloth."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Two Rows of Buttons",
+          "description": "Dark buttons run down the narrow coat in two straight lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Bow of Imitation Fur",
+          "description": "Two long furry ends fall from the neck to the waist."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Loose Heavy Sleeve",
+          "description": "The sleeve is wide and thick like the arm of a soft toy."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Strong Pink Coat",
+          "description": "The deep pink becomes lighter where the light meets the hair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Crochet Flowers",
+          "description": "Many small round flowers are joined into one long dress."
+        },
+        {
+          "x": 48,
+          "y": 20,
+          "label": "Knitted Collar Layers",
+          "description": "Blue and pink edges lie on each other around the neck."
+        },
+        {
+          "x": 63,
+          "y": 54,
+          "label": "Chains at the Wrist",
+          "description": "Thick bracelets move freely around the bare arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Crochet Cape",
+          "description": "Rows of thick wool lie over the shoulders like waves."
+        },
+        {
+          "x": 68,
+          "y": 55,
+          "label": "Knitted Mittens",
+          "description": "The long mittens are as open as a net."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Pattern on Satin",
+          "description": "A small repeated pattern in blue and lilac shines on the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 24,
+          "label": "Cloth Rose",
+          "description": "A big rose in three colours sits on the pale collar."
+        },
+        {
+          "x": 68,
+          "y": 40,
+          "label": "Sleeves in Layers",
+          "description": "Frills in yellow, pink and blue fall down the arm."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Plain Blue Dress",
+          "description": "The smooth blue front lets the wild sleeves speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Square Dotted Collar",
+          "description": "The flat collar is as wide as the shoulders."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Bow at the Waist",
+          "description": "A dotted ribbon closes the high waist of the dress."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Wide Lilac Skirt",
+          "description": "Deep folds open below the belt with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 26,
+          "label": "Cape With Cross Stripes",
+          "description": "The stripes of the cape run from side to side."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Skirt With Long Stripes",
+          "description": "On the skirt the same stripes turn and run down."
+        },
+        {
+          "x": 69,
+          "y": 47,
+          "label": "Orange Furry Cuff",
+          "description": "A thick soft cuff ends the narrow striped sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Wide Striped Jacket",
+          "description": "Dark stripes run down a jacket that is much too large."
+        },
+        {
+          "x": 38,
+          "y": 46,
+          "label": "Slanting Pocket",
+          "description": "The stripes on the pocket flap meet the jacket exactly."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Matching Skirt",
+          "description": "The skirt repeats the stripes and stops above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Blue Lace Coat",
+          "description": "Several layers of lace hang over each other like curtains."
+        },
+        {
+          "x": 45,
+          "y": 10,
+          "label": "Satin Headscarf",
+          "description": "A shining scarf is wrapped tightly around head and neck."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pale Inner Dress",
+          "description": "A light dress glows between the two dark sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 32,
+          "label": "Short Furry Jacket",
+          "description": "Green and white letters are hidden in the soft hair."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Diamonds on the Vest",
+          "description": "Black and blue diamonds recall an old school sweater."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Long Red Skirt",
+          "description": "The pattern becomes smaller and darker on the long skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Coat Without a Front",
+          "description": "No button or zip breaks the big blue surface."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Furry High Collar",
+          "description": "A thick white and blue roll closes the neck."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Letters in the Hair",
+          "description": "The letter A is drawn again and again in the imitation fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anrealage-aw23/anrealage-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 43,
+          "label": "Blue Belted Coat",
+          "description": "A soft belt ties the coat like a warm bathrobe."
+        },
+        {
+          "x": 78,
+          "y": 45,
+          "label": "Pink Twin Coat",
+          "description": "The second coat has the same length in a loud pink."
+        },
+        {
+          "x": 22,
+          "y": 30,
+          "label": "Giant Pointed Collar",
+          "description": "The wide collar covers half of the chest and shoulders."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Anrealage",
+    "designer": "Kunihiko Morinaga",
+    "era": "2020s",
+    "politics": "Technology & Surveillance",
+    "theories": "Craft and Technology | Post-Humanism",
+    "gender": "Womenswear",
+    "materials": "3D Printing & Smart Textiles | Fur & Shearling | Lace, Tulle & Sheers",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Geometric Abstraction",
+    "format": "Runway | Live Performance"
+  },
+  "notes": {
+    "provenance": "Kunihiko Morinaga started the label Anrealage in 2003 after studying social sciences at Waseda University in Tokyo. The show of this collection took place in Paris at the Théâtre de la Madeleine, at the end of February 2023.\n\nThe models came onto the dark stage in pairs. Their clothes were white or very pale. Two long lamps with ultraviolet light came down from above and moved slowly past the bodies, while the Bolero of Ravel became louder. Under the light colours and patterns grew on the cloth. Then the models turned around, and the other side changed too.\n\nThe secret is a photochromic material. It reacts to ultraviolet light, which is also a part of sunlight. Morinaga had worked with it for about ten years. New in this season were the kinds of cloth. The effect now appeared in imitation fur, velvet, lace, knitwear, jacquard and satin, and the range of colours had grown with yellow, red and purple.\n\nWe see checked trench coats (looks 2 and 3), the letter A of the label (looks 1 and 14), large dots (look 4), long coats of imitation fur (looks 5 and 14) and a dress of crochet flowers (look 6). After about three minutes without the light the colours go away again.\n\nMorinaga named the idea of the Umwelt as the base of the collection. It comes from the biologist Jakob von Uexküll.",
+    "strategy": "Anrealage is a small label with a big trick, and a trick is a good servant and a bad master.\n\nThe advantage is easy to see. In the week of Paris there are many shows in one day, and most of them are forgotten by the evening. Clothes that change their colour in front of the audience need no explanation in any language. They also work perfectly in a short video. A label without a large budget for advertising receives attention that others must buy.\n\nThe technique is also hard to copy quickly. The label has worked on it for ten years, and each season adds new cloth. This time the step to imitation fur, lace and satin is important for the business, because these are real clothes for the winter. A customer can buy a pink coat that is beautiful even when nothing happens.\n\nThe weak point is the shop. Indoors, under normal lamps, the coat stays pale, and the seller must explain what the sun will do later. The effect ends after a few minutes. Somebody who buys the coat for its colour may be disappointed on a grey day.\n\nWe found no sales figures for the label, so we cannot judge whether the attention becomes money.\n\nOur verdict is positive. The show turned research into a memory that everybody could repeat in one sentence. The next task is harder, because the label must become known for its coats and not only for its lamp.",
+    "critique": "The moment when the colour arrives is pure joy, and we are not ashamed to enjoy it.\n\nIt works because it is slow. The lamp moves past the body, and the pattern follows like a blush. In look 3 a white trench coat becomes a soft plaid in blue and pink. In look 10 yellow and green stripes run in two directions, and suddenly we see how carefully the cape and the skirt were cut. The plain cloth had hidden this work.\n\nThe best pieces do not need the lamp. The imitation fur in look 5 has a wonderful pink, and its big bow is a little silly in a good way. The crochet dress in look 6 looks like something that a very patient grandmother could have made on another planet. It is good that high technology appears here in soft and old materials and not in silver plastic.\n\nBut the collection has a problem with taste. Pink, light blue and yellow come back again and again, and all together they are as sweet as a birthday cake. The shapes are often large and simple, because the pattern should be seen. After ten looks we know the game, and the surprise becomes smaller.\n\nThe woolly caps in the same colours are too much for us.\n\nStill, few shows use technology with so much warmth. We usually see machines that make people look cold. Here a machine makes a coat bloom.",
+    "theory": "Jakob von Uexküll was a biologist from the Baltic region who wrote in German. In 1934 he published A Foray into the Worlds of Animals and Humans.\n\nUexküll asks a question that sounds like a child's question. What does the world look like for a tick? His answer is that there is no single world for everybody. Each animal takes from its surroundings only the few things that it can perceive. The tick knows almost nothing about the forest, the flowers or the sky. It waits for one smell, and this smell means a warm animal. Uexküll calls this private world the Umwelt. We can test the idea on a walk with a dog. We look at the shop windows, and the dog reads the corner of the wall. We walk down the same street, and we are in two different streets.\n\nMorinaga uses this idea directly, and the clothes make it visible. Ultraviolet light is always around us in the day, but our eyes cannot see it. Many people would say that nothing is there. The cloth in look 2 knows better. It answers the light with a yellow check, because it can receive something that we cannot. In this sense the coat has its own Umwelt, and for three minutes it lets us look inside. The pairs of models help as well. In look 15 two people wear almost the same coat in two colours, as if two animals had met in one place.\n\nWe must add two limits. A coat does not perceive anything. It only reacts, and Uexküll would insist on the difference. And the man himself was no model of openness. In 1933 he signed a declaration of professors for Hitler. The idea that every creature has its own world can teach respect, but it can also be used to keep people apart."
+  },
+  "vibes": [
+    "new technology",
+    "performance on the runway",
+    "bold colour",
+    "tartan and checks",
+    "unexpected materials"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/anrealage/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Anrealage Fall 2023 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-02-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/anrealage"
+    },
+    {
+      "title": "Anrealage Fall 2023 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2023-02-28",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/anrealage/slideshow/collection"
+    },
+    {
+      "title": "Anrealage A/W 23",
+      "author": "Anna Battista",
+      "publication": "Irenebrination",
+      "date": "2023-03-02",
+      "type": "review",
+      "url": "https://www.irenebrination.com/2023/03/02/anrealage-aw23/"
+    },
+    {
+      "title": "Japanese label Anrealage unveils colour-changing collection in Paris",
+      "publication": "Inside Retail Asia",
+      "date": "2023-03-13",
+      "type": "article",
+      "url": "https://insideretail.asia/2023/03/13/japanese-label-anrealage-unveils-colour-changing-collection-in-paris-2/"
+    },
+    {
+      "title": "Jakob von Uexküll, A Foray into the Worlds of Animals and Humans (1934), extract with introduction",
+      "author": "Jakob von Uexküll",
+      "publication": "German History Intersections",
+      "date": "1934",
+      "type": "book",
+      "url": "https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-143"
+    }
+  ]
+}

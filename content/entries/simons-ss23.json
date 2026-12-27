@@ -1,0 +1,434 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "simons-ss23",
+  "title": "Raf Simons SS 2023",
+  "subtitle": "The last show of the label",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "In a former printing hall in London, Raf Simons turned a long bar into a runway and invited about a thousand people to stand around it. Nobody knew that it was the last show of the label. Five weeks later he closed it.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Shirt Like a Playsuit",
+          "description": "The green shirt ends in short legs instead of a hem."
+        },
+        {
+          "x": 37,
+          "y": 41,
+          "label": "Pink Long Gloves",
+          "description": "Tight pink sleeves come out below the short shirt sleeves."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Thin Belt",
+          "description": "A narrow belt draws the loose shirt to the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Shining Yellow Front",
+          "description": "The smooth yellow dress reflects the light of the club."
+        },
+        {
+          "x": 65,
+          "y": 35,
+          "label": "Brown Cardigan",
+          "description": "A soft cardigan slips away from the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Uneven Short Hem",
+          "description": "The shorts under the dress end at two different heights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 33,
+          "label": "White Leather Jacket",
+          "description": "The biker jacket is long, clean and almost without decoration."
+        },
+        {
+          "x": 43,
+          "y": 65,
+          "label": "Yellow Leggings",
+          "description": "Bright leggings end in black boots below the knee."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Plain Brown Sweater",
+          "description": "A simple sweater keeps the loud colours calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Jacket Without Sleeves",
+          "description": "The white jacket is cut away and lies on the dark knit."
+        },
+        {
+          "x": 49,
+          "y": 19,
+          "label": "Thick Rolled Collar",
+          "description": "The high dark collar hides the neck completely."
+        },
+        {
+          "x": 47,
+          "y": 81,
+          "label": "Tall Black Boots",
+          "description": "Smooth riding boots stop just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Handwriting on the Vest",
+          "description": "Thin nervous letters run over the white cotton."
+        },
+        {
+          "x": 39,
+          "y": 40,
+          "label": "Open Grey Waistcoat",
+          "description": "A long tailored jacket has lost its sleeves."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "Grey Leggings",
+          "description": "The tight legs make the open jacket look even wider."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Black Shining Dress",
+          "description": "The straight dress is as smooth as a wet road."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "Loose Hanging Belt",
+          "description": "A belt hangs far below the waist and does no work."
+        },
+        {
+          "x": 56,
+          "y": 76,
+          "label": "Dotted Leggings",
+          "description": "Small black dots sit on the thin white cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Dark Blue Sweater",
+          "description": "The sweater is long and ends in a loose edge."
+        },
+        {
+          "x": 66,
+          "y": 31,
+          "label": "Bag Over the Shoulder",
+          "description": "A soft pale bag is carried like a sports bag."
+        },
+        {
+          "x": 41,
+          "y": 63,
+          "label": "Yellow Legs",
+          "description": "The bright colour begins where the dark wool stops."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Brown Short Shirt",
+          "description": "The shirt has a normal collar and a very short hem."
+        },
+        {
+          "x": 66,
+          "y": 41,
+          "label": "Yellow Sleeve",
+          "description": "A tight yellow arm comes out of the wide brown sleeve."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Dots on the Tights",
+          "description": "Dark dots are scattered over thin brown tights."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Grey Buttoned Cardigan",
+          "description": "A cardigan from any wardrobe is worn as a short dress."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Long Yellow Line",
+          "description": "The leggings run from the hip to the shoe without a break."
+        },
+        {
+          "x": 49,
+          "y": 93,
+          "label": "Small Heeled Shoe",
+          "description": "A low pointed heel ends the sporty legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Lines of Red Words",
+          "description": "The same word is written many times like a list."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Second Shirt Below",
+          "description": "Another written shirt shows under the first one."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Red Leggings",
+          "description": "The legs repeat the red of the handwriting."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 32,
+          "label": "Yellow Knitted Top",
+          "description": "The soft top is folded at one shoulder."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Black Folded Skirt",
+          "description": "The skirt is wrapped and falls in deep dark folds."
+        },
+        {
+          "x": 64,
+          "y": 74,
+          "label": "Net and Leather Bag",
+          "description": "A yellow net stands on a shining leather base."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Red Scratched Words",
+          "description": "The red letters look as if they were cut into the cloth."
+        },
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Small Black Label",
+          "description": "The label sits outside on the chest like a badge."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Narrow Brown Skirt",
+          "description": "A thin skirt lies over tights in the same colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Blue Letters",
+          "description": "Blue handwriting covers the white dress from neck to foot."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Plain White Band",
+          "description": "A plain band without words marks the waist."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Long Straight Skirt",
+          "description": "The words continue down and become harder to read."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Long Double Coat",
+          "description": "Six buttons close the grey coat in two rows."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Little Necklace",
+          "description": "A small dark pendant hangs in the open collar."
+        },
+        {
+          "x": 54,
+          "y": 80,
+          "label": "Black Boots",
+          "description": "A bit of red appears between the coat and the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss23/simons-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Wide Grey Jacket",
+          "description": "The strict jacket stands away from the narrow neck."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Straight Grey Skirt",
+          "description": "A simple skirt turns the suit into something new."
+        },
+        {
+          "x": 49,
+          "y": 78,
+          "label": "Yellow Under Grey",
+          "description": "Bright yellow legs flash below the serious suit."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "moment": "Farewell",
+    "brand": "Raf Simons",
+    "designer": "Raf Simons",
+    "era": "2020s",
+    "politics": "Queer & Subculture | Gender & Fluidity",
+    "theories": "Minimalism & Reduction | Subcultural Resistance Theory",
+    "gender": "Womenswear | Menswear",
+    "materials": "Technical & Stretch Fabrics | Leather & Skins | Knit & Jersey",
+    "geography": "London",
+    "anatomy": "Anatomical Interaction | Linear Elongation | Compressed Proportions",
+    "format": "Runway | Site-Specific"
+  },
+  "notes": {
+    "provenance": "Raf Simons founded the label in 1995 in Antwerp. It became known for clothes that look closely at young people and their music. This show took place in London in October 2022, in the same week as the Frieze art fair.\n\nThe place was Printworks, a former printing hall that had become a club. A long bar ran through the room. First the guests stood at it with their drinks. Then it was cleared, and the models walked on it. There were around a thousand people, and many were students. There were no seats, because Simons did not want any hierarchy in the room.\n\nWomen and men wore the same clothes. The base was a tight body or a pair of bright leggings, and above it came a shirt, a leather jacket or a plain sweater (looks 1, 3 and 9). Dance was the main idea. Many trousers were cut short or opened into something like a mini skirt.\n\nSome shirts and dresses carry the handwriting of the Belgian painter Philippe Vandenberg. The words run across the white cloth like messages on a wall (looks 5, 10 and 13).\n\nOn 21 November 2022 Simons announced that the label would close after 27 years and that this had been its last collection. He gave no reason.",
+    "strategy": "Seen from the evening itself, this show looks like the start of something. It moved to a new city, opened the doors to students and showed women and men with equal weight. Seen from November, it looks like a farewell party to which nobody had been invited by that name.\n\nThe label was famous and small. Its past was admired so much that in 2020 Simons produced a hundred archive designs again. But a label that lives from its past has a problem with the present. The young people who once found themselves in these clothes had grown older, and a new generation did not automatically follow. One expert in marketing argued after the end that the brand had lost its contact with youth. The designer also worked for Prada at the same time, with four collections a year. Two such jobs are too much for one head.\n\nThe house published no sales figures and no reason, so every explanation is a guess, ours as well.\n\nThe show did one thing very well. It gave a thousand young people a personal memory of the label, and this cannot be bought later. It did not give them many things that they could afford.\n\nOur verdict is that the strategy was generous and came too late. Closing in a good moment was the better business decision, because the name kept its value and nobody had to watch it become weak.",
+    "critique": "We like this collection more each time, although it says very little.\n\nIt has the courage to be simple. Look 9 is a grey cardigan and yellow leggings, and that is all. The proportions do the work. The upper part is long and quiet, the legs are bright, and the person looks like somebody who left a rehearsal and went straight to the club. Look 3 adds a white leather jacket, and suddenly the same idea is strong and a little dangerous.\n\nThe best thing is that the clothes do not ask who may wear them. Women and men come out in the same tight shapes, and after a few minutes we stop comparing. Many brands write long texts about this. Simons simply does it.\n\nThe painted words are less convincing. Vandenberg's lines are full of pain, and on look 13 they become a pattern for a pretty white dress. We doubt that everybody in the room read them.\n\nThere are also weak looks. The hard yellow dress with loose shorts (look 2) seems unfinished, and some short trousers look like an accident with scissors.\n\nFor a last collection it is surprisingly light. There is no summary of 27 years, no famous parka and no tears. At first we missed this. Now we find it right, because a label about youth should not end by looking at old photographs. It ended in a club, standing up, with the music on.",
+    "theory": "Victor Turner was a British anthropologist who lived with the Ndembu people in what is now Zambia. His most famous book is The Ritual Process, from 1969.\n\nTurner studied rituals in which a person leaves one place in life and has not yet reached the next one. A boy is no longer a child and is not yet a man. He called this time in between liminal, from the Latin word for a threshold. In it the usual ranks do not count. The son of the chief and the son of a poor family sleep on the same floor. Out of this grows a strong feeling of being equal and together, and Turner named it communitas. We know it from smaller moments. When a train stops for hours in the snow, strangers share their sandwiches. As soon as it moves again, everybody looks at the telephone.\n\nThe evening in London was built like such a threshold. There were no seats, so there was also no first row, and a student could stand beside an editor. The bar changed from a table for drinks into a stage. The clothes in looks 1 to 9 belong to the same state. They are half underwear and half street, they are for women and for men, and they come from the time between the rehearsal and the performance.\n\nTurner also knew that communitas never lasts. Order always comes back. In the morning there were again people with invitations and people without, and a leather jacket still had its price. Five weeks later we also learned that the label itself had been standing on a threshold. The guests thought that they were at a beginning. In truth they had been dancing in the doorway of an end."
+  },
+  "vibes": [
+    "farewell show",
+    "punk, grunge and club culture",
+    "art and artists",
+    "short and tight",
+    "quiet and plain"
+  ],
+  "photo_credit": "Giovanni Giannoni / Courtesy of Raf Simons",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/raf-simons/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Raf Simons Spring 2023 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2022-10-13",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/raf-simons"
+    },
+    {
+      "title": "Raf Simons Spring 2023 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2022-10-13",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/raf-simons/slideshow/collection"
+    },
+    {
+      "title": "Raf Simons to close eponymous label",
+      "publication": "Wallpaper*",
+      "date": "2022-11",
+      "type": "article",
+      "url": "https://www.wallpaper.com/fashion-beauty/raf-simons-to-close-eponymous-label"
+    },
+    {
+      "title": "Raf Simons is closing his fashion brand after 27 years",
+      "publication": "Dazed",
+      "date": "2022-11",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/57504/1/raf-simons-closing-shutting-his-menswear-womenswear-fashion-brand-27-years"
+    },
+    {
+      "title": "Raf Simons to close: a fashion marketing expert explains how the brand lost relevance",
+      "author": "Sharon Hughes",
+      "publication": "The Conversation",
+      "date": "2022-12-01",
+      "type": "article",
+      "url": "https://theconversation.com/raf-simons-to-close-a-fashion-marketing-expert-explains-how-the-brand-lost-relevance-195686"
+    },
+    {
+      "title": "Victor W. Turner",
+      "publication": "EBSCO Research Starters",
+      "date": "2024",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/history/victor-w-turner/"
+    }
+  ]
+}

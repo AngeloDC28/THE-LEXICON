@@ -57,6 +57,15 @@
     "theories: Postmodern Pastiche": "The clothes mixed Carrie posters",
     "anatomy: Displaced Anatomy and Padding": "an inflatable balloon top"
   },
+  "anrealage-aw23": {
+    "materials: 3D Printing & Smart Textiles": "It reacts to ultraviolet light",
+    "materials: Fur & Shearling": "long coats of imitation fur",
+    "materials: Lace, Tulle & Sheers": "Several layers of lace hang over each other like curtains",
+    "theories: Craft and Technology": "high technology appears here in soft and old materials",
+    "theories: Post-Humanism": "the coat has its own Umwelt",
+    "anatomy: Topographic Layering": "Rows of thick wool lie over the shoulders like waves",
+    "anatomy: Geometric Abstraction": "White dots of the same size cover the grey lilac cloth"
+  },
   "armani-prive-ss05": {
     "materials: Sequins, Crystals & Shine": "many beaded with crystal",
     "materials: Silk & Satin": "in satin, tulle, lace",
@@ -75,6 +84,16 @@
     "anatomy: Tailored Rigidity": "the house's tailoring",
     "anatomy: Displaced Anatomy and Padding": "Collars slipped off the shoulders",
     "moment: New Creative Director": "first Balenciaga collection"
+  },
+  "balenciaga-aw22": {
+    "materials: Technical & Stretch Fabrics": "One tight red piece covers everything from neck to toe",
+    "materials: Fur & Shearling": "Thick white hair makes the coat look like the snow itself",
+    "materials: Prints, Checks & Patchwork": "Large flowers shine through the snow like a last fire",
+    "theories: The Society of the Spectacle (Debord)": "When we enjoy the storm, we enjoy a picture of something",
+    "theories: Narrative Curation": "Then the war changed the meaning",
+    "anatomy: Suspended Drape": "The thin dress is twisted into a knot at the waist",
+    "anatomy: Monolithic Massing": "Body and coat become a single block in the grey air",
+    "anatomy: Bodily Obfuscation": "The coat has round heavy shoulders and hides the body"
   },
   "balenciaga-ss07": {
     "materials: Metal & Hardware": "handmade from metal",
@@ -166,6 +185,16 @@
     "theories: Consumer Culture & Capitalism": "modern consumption is a system of signs",
     "theories: Postmodern Pastiche": "The supermarket is the pop art of today",
     "anatomy: Sartorial Restriction": "drawn in by wide corset bands"
+  },
+  "chanel-aw19": {
+    "materials: Wool & Tweed": "tweed coats, chain bags, knitwear and warm boots",
+    "materials: Knit & Jersey": "Knitwear with patterns from the north",
+    "materials: Leather & Skins": "Pale leather covers the shoulders of a dark denim coat",
+    "theories: Signs and Myths (Barthes)": "the tweed and the chain bags belong to the other body, which is called Chanel",
+    "theories: Hauntology (Fisher)": "the voice of Lagerfeld was heard from a recording",
+    "anatomy: Linear Elongation": "The trousers have the same colour and make one long line",
+    "anatomy: Topographic Layering": "Short sleeves of the vest lie over the longer sleeves",
+    "moment: Farewell": "Chanel showed his last collection"
   },
   "chanel-ss15": {
     "materials: Wool & Tweed": "Tweed is woven in blurred colour",
@@ -311,6 +340,15 @@
     "theories: Bodily Autonomy and Transgression": "Variety should be accepted without shame",
     "theories: Consumer Culture & Capitalism": "the show, the gift and the product were one plan",
     "anatomy: Surface Erosion and Degradation": "jeans dissolve into a thin net in places"
+  },
+  "dior-aw23": {
+    "materials: Silk & Satin": "The raw silk catches the light along each fold",
+    "materials: Sequins, Crystals & Shine": "Small mirrors and stones shone in the embroidery",
+    "materials: Prints, Checks & Patchwork": "prints with tigers, peacocks and palm trees",
+    "theories: Post-Colonial Critique": "Whoever describes and sorts a country also claims a right over it",
+    "theories: Globalisation and Diaspora": "A show in Mumbai is an invitation to a new customer",
+    "anatomy: Suspended Drape": "The skirt is wrapped and tied at one side like a sari",
+    "anatomy: Linear Elongation": "The skirt shines like metal and falls straight to the foot"
   },
   "dior-ss17": {
     "materials: Leather & Skins": "quilted black leather",
@@ -477,6 +515,17 @@
     "theories: Feminist Theory & the Gaze": "why one body shape should count as beautiful",
     "anatomy: Radical Asymmetry": "the two sides of a figure differ",
     "anatomy: Displaced Anatomy and Padding": "lumps sat on the hips, back and shoulders"
+  },
+  "gaultier-ss20": {
+    "materials: Recycled & Found Materials": "Many were made from pieces of the archive and from old clothes",
+    "materials: Denim": "Strips of jeans form a cage around the hips",
+    "materials: Prints, Checks & Patchwork": "The houndstooth is cut out and becomes an open net",
+    "theories: Postmodern Pastiche": "Look 3 repeats the famous narrow jacket of the late 1940s",
+    "theories: Camp and Kitsch Subversion": "He began with his own funeral, and he made it funny",
+    "anatomy: Deconstructed Assembly": "two people wear a jacket that stops in the middle",
+    "anatomy: Historical Pastiche": "it is a crinoline from the nineteenth century",
+    "anatomy: Architectural Shielding and Armour": "a denim jacket grows into a cage around the hips",
+    "moment: Farewell": "showed his last couture collection"
   },
   "gaultier-ss94": {
     "materials: Lace, Tulle & Sheers": "see-through mesh tops",
@@ -734,6 +783,15 @@
     "theories: Surrealism and the Uncanny": "why some things feel eerie",
     "anatomy: Monolithic Massing": "panniers jutting at the hips",
     "anatomy: Trompe l'Oeil (Body Illusion)": "look pixelated"
+  },
+  "magugu-aw20": {
+    "materials: Prints, Checks & Patchwork": "Red flowers sit inside the squares of a light blue check",
+    "materials: Knit & Jersey": "Wide ribs run evenly across the front of the sweater",
+    "materials: Leather & Skins": "Red Leather Boots",
+    "theories: Narrative Curation": "Many of its patterns come from home",
+    "theories: Identity and Subjectivity": "The people of the town are not decoration",
+    "anatomy: Pleat and Fold Architecture": "The pleats of the green skirt open like a fan",
+    "anatomy: Tailored Rigidity": "The jacket in look 8 is sharp and short"
   },
   "marc-jacobs-ss08": {
     "materials: Wool & Tweed": "Lilac Tweed Jacket",
@@ -1029,6 +1087,16 @@
     "anatomy: Prosthetic Extension": "Inflated Bunny Ears",
     "moment: Debut": "his solo debut"
   },
+  "pyer-moss-aw21": {
+    "materials: Plastics, Vinyl & Rubber": "Hair rollers cover the whole head like a crown",
+    "materials: Silk & Satin": "Yellow Satin",
+    "materials: Prints, Checks & Patchwork": "Brown squares cover the jacket and the trousers",
+    "theories: Narrative Curation": "each one stands for an invention or an improvement by a Black American",
+    "theories: Surrealism and the Uncanny": "In look 12 a telephone is too large to hold",
+    "theories: Craft and Technology": "The air conditioner in look 13 no longer cools a room",
+    "anatomy: Prosthetic Extension": "the hair rollers cover the head and then grow into a long cape",
+    "anatomy: Monolithic Massing": "The body is wrapped in brown rolls like a giant knot"
+  },
   "pyer-moss-ss19": {
     "materials: Silk & Satin": "white silk gown",
     "materials: Sequins, Crystals & Shine": "rebuilt in beads",
@@ -1195,6 +1263,17 @@
     "theories: Hauntology (Fisher)": "unresolved disappearance",
     "anatomy: Monolithic Massing": "huge silhouettes",
     "anatomy: Topographic Layering": "built by layering"
+  },
+  "simons-ss23": {
+    "materials: Technical & Stretch Fabrics": "a tight body or a pair of bright leggings",
+    "materials: Leather & Skins": "Look 3 adds a white leather jacket",
+    "materials: Knit & Jersey": "Look 9 is a grey cardigan and yellow leggings",
+    "theories: Minimalism & Reduction": "It has the courage to be simple",
+    "theories: Subcultural Resistance Theory": "clothes that look closely at young people and their music",
+    "anatomy: Anatomical Interaction": "A narrow belt draws the loose shirt to the body",
+    "anatomy: Linear Elongation": "The leggings run from the hip to the shoe without a break",
+    "anatomy: Compressed Proportions": "The shirt has a normal collar and a very short hem",
+    "moment: Farewell": "this had been its last collection"
   },
   "sui-ss94": {
     "materials: Denim": "Denim came with white stitching and stars",

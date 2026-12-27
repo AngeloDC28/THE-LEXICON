@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (26 December 2026):** 164 on the site · 0 in progress · 115
-candidates · 279 in all. 67 candidates have a Vogue Runway gallery (8 of
+**Status (27 December 2026):** 172 on the site · 0 in progress · 105
+candidates · 277 in all. 57 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -88,7 +88,7 @@ docs/adding-a-show.md, section 3.
 fashion did or argued afterwards, or marks a turning point for its designer,
 and its photos can be credited and its claims sourced.
 
-**Where the first list stands after round 25.** Done: Yves Saint Laurent AW65,
+**Where the first list stands after round 26.** Done: Yves Saint Laurent AW65,
 Louis Vuitton SS19, Dior SS26, Chanel SS26, Guo Pei AW19, Kenneth Ize AW20.
 Held, and why:
 - Dior SS47: only about three openly licensed photos of garments were found.
@@ -98,10 +98,12 @@ Held, and why:
 - Alexander McQueen AW95 and Margiela SS90: no Vogue Runway page. The Widows
   of Culloden (AW06) and the Artisanal show of SS24 were added for these two
   houses in their place.
-- Thebe Magugu AW20: its Vogue Runway page gives an error. Try again.
+- Cecilie Bahnsen's Copenhagen show (#113): the SS26 gallery on Vogue Runway
+  is her Paris show at the Palais de Tokyo, not the one in Copenhagen.
+- Shushu/Tong in Shanghai (#86): no Vogue Runway page.
 Not checked yet: Yves Saint Laurent SS71 and Versailles 1973.
 
-## On the site (164)
+## On the site (172)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -198,6 +200,7 @@ Not checked yet: Yves Saint Laurent SS71 and Versailles 1973.
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
+| 2019 | AW | Chanel | Karl Lagerfeld's last collection | chanel-aw19 |
 | 2019 | Couture AW | Guo Pei | Alternate Universe | guo-pei-aw19 |
 | 2019 | AW | Telfar | Country, a concert at Irving Plaza, unisex | telfar-aw19 |
 | 2019 | SS | Pyer Moss | American, Also. Lesson 2 | pyer-moss-ss19 |
@@ -212,7 +215,14 @@ Not checked yet: Yves Saint Laurent SS71 and Versailles 1973.
 | 2020 | SS | Bode | The first runway show, menswear, after a family of circus wagon builders | bode-ss20 |
 | 2020 | SS | Paco Rabanne | Hearts, suns and the first menswear on the runway, by Julien Dossena | rabanne-ss20 |
 | 2020 | SS | Ermenegildo Zegna | Menswear from leftover wool, in the former Falck steel works | zegna-ss20 |
+| 2020 | Couture SS | Jean Paul Gaultier | The farewell show | gaultier-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
+| 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
+| 2021 | Couture AW | Pyer Moss | Wat U Iz, at Villa Lewaro | pyer-moss-aw21 |
+| 2022 | AW | Balenciaga | The snow show | balenciaga-aw22 |
+| 2023 | SS | Raf Simons | The last show of the label, in London | simons-ss23 |
+| 2023 | AW | Anrealage | The clothes that change colour | anrealage-aw23 |
+| 2023 | AW | Christian Dior | Maria Grazia Chiuri's show in Mumbai | dior-aw23 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | SS | Balmain | Ten years of Olivier Rousteing, a festival and an archive show | balmain-ss22 |
@@ -277,7 +287,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (67)
+## Candidates with a Vogue Runway gallery (57)
 
 ### 1990s (0)
 
@@ -293,7 +303,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (11)
+### 2010s (9)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -303,30 +313,21 @@ All the 1990s candidates are on the site.
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 50 | Richard Quinn | AW18, with Queen Elizabeth II in the front row | 29 · Courtesy of Richard Quinn | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2018-ready-to-wear/richard-quinn) |
 | 52 | Celine by Hedi Slimane (2nd) | First collection, SS19 | 96 · Kim Weston-Arnold | [Dazed](https://www.dazeddigital.com/fashion/article/41614/1/hedi-slimane-first-celine-show-paris-fashion-week-review-spring-summer-2019) |
-| 56 | Chanel (2nd) | Karl Lagerfeld's last Chanel collection, AW19 | 73 · Alessandro Lucioni / Gorunway.com | [Dezeen](https://www.dezeen.com/2019/03/06/karl-lagerfeld-final-chanel-show-design/) |
 | 57 | Tomo Koizumi | New York debut, AW19 | 28 · Armando Grillo / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi) |
 | 59 | Charles Jeffrey Loverboy | Menswear AW19 | 31 · Filippo Fior / Gorunway.com | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2019/charles_jeffrey_london_a_w_19/live-review-charles-jeffrey-w-19) |
 
-### 2020s (23)
+### 2020s (16)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 61 | Rahul Mishra | Paris couture debut, SS20 | 32 · Filippo Fior / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2020-couture/rahul-mishra) |
-| 62 | Jean Paul Gaultier (2nd) | His last show, couture SS20 | 174 · Alessandro Lucioni / Gorunway.com | [AnOther](https://anothermag.com/fashion-beauty/12197/jean-paul-gaultier-puts-on-an-uproarious-final-show-at-couture-week) |
 | 63 | Christopher John Rogers | Runway debut, SS20 | 36 · Alessandro Lucioni / Gorunway.com | [Refinery29](https://refinery29.com/en-us/2019/09/8367071/christopher-john-rogers-spring-2020-collection) |
-| 65 | Thebe Magugu | Paris debut, AW20 | 11 · Courtesy of Thebe Magugu (under 13: needs a `photo_limits` reason) | [TimesLIVE](https://www.timeslive.co.za/sunday-times/lifestyle/fashion-and-beauty/2020-02-26-sas-thebe-magugu-makes-a-stunning-debut-at-paris-fashion-week/) |
-| 67 | Pyer Moss (2nd) | "Wat U Iz", couture AW21 | 26 · David Prutting / BFA | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2021-couture/pyer-moss) |
-| 69 | Balenciaga (2nd) | The snowstorm, AW22 | 69 · Courtesy of Balenciaga | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/balenciaga) |
 | 70 | Bottega Veneta by Matthieu Blazy (2nd) | First runway show, the leather "denim", AW22 | 70 · Alessandro Lucioni / Imaxtree | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta) |
 | 71 | Schiaparelli (2nd) | The faux animal heads, couture SS23 | 32 | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2023-couture/schiaparelli) |
 | 72 | Lukhanyo Mdingi | Paris debut, menswear SS23 | 32 · Courtesy of Lukhanyo Mdingi | [OkayAfrica](https://www.okayafrica.com/lukhanyo-mdingi-on-making-his-paris-fashion-week-debut/272957) |
-| 73 | Raf Simons (2nd) | His label's last show, SS23, Printworks London | 64 · Giovanni Giannoni / Courtesy of Raf Simons | [FashionNetwork](https://bd.fashionnetwork.com/news/Raf-Simons-shutters-his-own-label-after-27-years-of-independence,1460975.html) |
-| 74 | Anrealage | AW23, the clothes that change colour under UV light | 22 · Daniele Oberrauch / Gorunway.com | [Dezeen](https://www.dezeen.com/2023/03/10/anrealage-colour-changing-clothes-paris-fashion-week/) |
 | 76 | Luar | "Calle Pero Elegante", AW23 | 58 · Isidore Montag / Gorunway.com | [CFDA](https://cfda.com/news/luar-fall-winter-2023/) |
 | 77 | Dilara Findikoglu | "Not a Man's Territory", AW23 | 35 · Filippo Fior / Gorunway.com | [The Impression](https://theimpression.com/dilara-findikoglu-fall-2023-fashion-show-review/) |
-| 79 | Maison Margiela Artisanal by John Galliano (2nd) | Couture SS24 | 44 · Filippo Fior / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2024-couture/maison-martin-margiela) |
 | 80 | Robert Wun | "For Love", couture SS24 | 25 · Courtesy of Robert Wun | [Whitewall](https://whitewall.art/?p=111235) |
 | 81 | Gaurav Gupta | Couture SS24 | 32 · Oryx Production / Courtesy of brand | [WWD via Yahoo](https://ca.style.yahoo.com/gaurav-gupta-couture-spring-2024-172321188.html) |
 | 83 | Collina Strada | AW24, the fitness show | 38 · Daniele Oberrauch / Gorunway.com | [CFDA](https://cfda.com/news/collina-strada-fall-winter-2024/) |
@@ -352,11 +353,10 @@ All the 1990s candidates are on the site.
 | 104 | Gucci (2nd) | The straitjackets, and Ayesha Tan-Jones's protest on the runway, SS20 | 110 · Filippo Fior / Gorunway.com | [W](https://www.wmagazine.com/story/model-protests-straightjackets-at-gucci-show) |
 | 105 | Comme des Garçons Homme Plus (2nd) | The cornrow wigs, menswear AW20 | 32 · Filippo Fior / Gorunway.com | [Dazed](https://www.dazeddigital.com/fashion/article/47544/1/comme-des-garcons-apologise-wigs-cultural-appropriation-paris-fashion-week) |
 
-### Landmark shows (5)
+### Landmark shows (4)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 106 | Alexander McQueen (2nd) | "The Widows of Culloden", AW06, ending with the Kate Moss illusion | 53 · Marcio Madeira | [V&A](https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-the-widows-of-culloden/) |
 | 108 | Burberry | The first "see now, buy now" show, September 2016 (SS17) | 79 · Yannis Vlamos / Indigital.tv | [Dazed](https://www.dazeddigital.com/fashion/article/32972/1/what-went-down-at-burberrys-september-2016-show) |
 | 109 | Moschino (2nd) | "No Strings Attached", the collection on marionettes, SS21 | 41 · Courtesy of Moschino | [V&A Dundee](https://www.vam.ac.uk/dundee/articles/puppet-on-a-string-fashion-shows-in-covid) |
 | 110 | JW Anderson (2nd) | The "show in a box" posted to editors and buyers, menswear SS21 | 35 · Courtesy of JW Anderson | [BoF](https://www.businessoffashion.com/articles/fashion-week/inside-jw-andersons-pandemic-proof-show-in-a-box) |
@@ -438,6 +438,13 @@ Laurent AW65 couture, Alexander McQueen AW06, Louis Vuitton SS19 menswear,
 Guo Pei AW19 couture, Kenneth Ize AW20, Maison Margiela SS24 couture, Chanel
 SS26 and Christian Dior SS26. The Saint Laurent show is the oldest on the
 site and the first with museum photos (four, with a `photo_limits` reason).
+
+Round 26 (27 December 2026), the second history round, added Jean Paul
+Gaultier SS20 couture, Chanel AW19, Thebe Magugu AW20, Pyer Moss AW21 couture,
+Balenciaga AW22, Anrealage AW23, Raf Simons SS23 and Christian Dior AW23, the
+show in Mumbai. Magugu has 11 photos, because the collection was shown as an
+exhibition of photographs (`photo_limits` gives the reason). The Dior show is
+the first on the site that was staged in India.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

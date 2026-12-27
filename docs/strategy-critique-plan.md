@@ -198,3 +198,8 @@ outcome is reasoned from what can be seen, and move on.
   margiela-ss24, chanel-ss26, dior-ss26). No sales could be read for Yves
   Saint Laurent or Guo Pei, and none of the eight has figures for the one
   collection. 164 shows on the new format.
+- 2026-12-27: round 26, eight new shows written in this format from the
+  start (gaultier-ss20, chanel-aw19, magugu-aw20, pyer-moss-aw21,
+  balenciaga-aw22, anrealage-aw23, simons-ss23, dior-aw23). Only Chanel and
+  Kering published figures that we could use, and none of the eight has
+  figures for the one collection. 172 shows on the new format.

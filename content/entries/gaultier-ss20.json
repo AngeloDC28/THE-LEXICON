@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gaultier-ss20",
+  "title": "Jean Paul Gaultier SS 2020 Couture",
+  "subtitle": "The farewell show",
+  "year": 2020,
+  "season": "Couture-SS",
+  "published": "2026-12-27",
+  "summary_plain": "After fifty years in fashion, Jean Paul Gaultier said goodbye with a party of more than 200 looks. Old ties, jeans, gloves and scarves from the archive became new couture, and the evening began with a funeral and ended in cheers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 22,
+          "label": "Huge Puffed Sleeve",
+          "description": "The white sleeve swells like a balloon next to the thin arm."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Rows of Little Ruffles",
+          "description": "Many small white layers sit on top of each other like a cake."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Thick White Tights",
+          "description": "White tights and flat shoes make the look childlike and strange."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Shirt and Black Tie",
+          "description": "A strict office shirt stands above a very wild skirt."
+        },
+        {
+          "x": 27,
+          "y": 27,
+          "label": "Open Net Sleeve",
+          "description": "Black net covers the arm like the stocking of a dancer."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Skirt of Loose Loops",
+          "description": "Pieces of dark cloth are tied on net and stand out widely."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Jacket Without a Body",
+          "description": "The pink jacket is fixed to the front and covers no back."
+        },
+        {
+          "x": 65,
+          "y": 38,
+          "label": "Empty Sleeve",
+          "description": "The sleeve hangs free because the arm stays outside it."
+        },
+        {
+          "x": 27,
+          "y": 68,
+          "label": "Black Loose Ends",
+          "description": "Thin dark strips swing from the hip like empty gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Ties Side by Side",
+          "description": "Red and grey ties lie next to each other like stripes."
+        },
+        {
+          "x": 41,
+          "y": 21,
+          "label": "Overall Strap",
+          "description": "The strap of a work overall holds the silk together."
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "label": "Swinging Points",
+          "description": "The ends of the ties hang free and move with the step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 5,
+          "label": "Crooked Top Hat",
+          "description": "A black top hat sits at an angle above a tight hood."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Bodysuit of Old Ties",
+          "description": "Silk ties are sewn over the whole body in different directions."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Patchwork Down to the Shoe",
+          "description": "The patches run over the leg and do not stop at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Embroidered Disc",
+          "description": "A bunch of red flowers fills a small round frame."
+        },
+        {
+          "x": 53,
+          "y": 49,
+          "label": "White Open Cage",
+          "description": "Thin white bars form a skirt that hides almost nothing."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Flowers on the Leg",
+          "description": "The same embroidery climbs down the pale trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Folded Blue Neckline",
+          "description": "A flat bow lies across the bare shoulders."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Middle",
+          "description": "The dress follows the order of a flag with blue, white and red."
+        },
+        {
+          "x": 75,
+          "y": 56,
+          "label": "Red Flying Hem",
+          "description": "The long red frill lifts on both sides while walking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 23,
+          "label": "Giant White Collar",
+          "description": "The points of the collar rise above the chin like sails."
+        },
+        {
+          "x": 67,
+          "y": 43,
+          "label": "Striped Sleeve",
+          "description": "The blue and white sailor shirt appears only at the arms."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "High Black Trousers",
+          "description": "The trousers begin above the waist and become narrow below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Tied Neckline",
+          "description": "A thin blue cord closes the front of the wide dress."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Sailor Stripes",
+          "description": "Blue bands turn a work shirt into an evening dress."
+        },
+        {
+          "x": 56,
+          "y": 87,
+          "label": "Last Wide Frill",
+          "description": "The bottom layer spreads over the floor like a wave."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Denim Jacket Top",
+          "description": "The collar, pockets and metal buttons come from an ordinary jacket."
+        },
+        {
+          "x": 62,
+          "y": 46,
+          "label": "Denim Crinoline",
+          "description": "Strips of jeans form a cage around the hips."
+        },
+        {
+          "x": 20,
+          "y": 62,
+          "label": "Matching Denim Bag",
+          "description": "Even the little bag is made from the same blue cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Sleeveless Denim Vest",
+          "description": "The sleeves were cut away and only their seams stay."
+        },
+        {
+          "x": 30,
+          "y": 43,
+          "label": "Drawn Sleeve",
+          "description": "Thin loops of denim show where the sleeve used to be."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Tattoo-Like Leg",
+          "description": "A dark pattern covers the thin cloth on the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Leaves of Thread",
+          "description": "Embroidered leaves make a camouflage out of an autumn garden."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Net Over the Jacket",
+          "description": "A thin dark net lies above the military jacket."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pleated Wide Trousers",
+          "description": "Narrow stripes and soft folds hang straight to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Check With Holes",
+          "description": "The houndstooth is cut out and becomes an open net."
+        },
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Hood in the Same Check",
+          "description": "A tight hood carries the check over the whole head."
+        },
+        {
+          "x": 74,
+          "y": 60,
+          "label": "Checked Handbag",
+          "description": "Bag, umbrella and trousers repeat the pattern in different sizes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Green Dotted Edge",
+          "description": "A small collar with dots frames the printed top."
+        },
+        {
+          "x": 44,
+          "y": 60,
+          "label": "Printed Panels",
+          "description": "Pictures in blue and white are joined like squares of a scarf."
+        },
+        {
+          "x": 40,
+          "y": 89,
+          "label": "Orange Border",
+          "description": "A thick bright edge keeps the coat away from the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Plaited Silk",
+          "description": "Printed strips are woven together like a thick braid."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Loose Gold Ends",
+          "description": "The braids end above the knee and leave little loops."
+        },
+        {
+          "x": 69,
+          "y": 68,
+          "label": "Yellow Bag and Umbrella",
+          "description": "Both hang from the arm in the colour of the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gaultier-ss20/gaultier-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Half a Jacket",
+          "description": "The jacket covers one side and leaves the other side plain."
+        },
+        {
+          "x": 65,
+          "y": 31,
+          "label": "Long Crossing Lapel",
+          "description": "One sharp line runs from the shoulder to the waist."
+        },
+        {
+          "x": 68,
+          "y": 66,
+          "label": "Skirt Over One Leg",
+          "description": "The cream cloth wraps one leg and opens over the other."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "moment": "Farewell",
+    "brand": "Jean Paul Gaultier",
+    "designer": "Jean Paul Gaultier",
+    "era": "2020s",
+    "politics": "Queer & Subculture | Ecology & Resources",
+    "theories": "Postmodern Pastiche | Camp and Kitsch Subversion",
+    "gender": "Womenswear | Menswear",
+    "materials": "Recycled & Found Materials | Denim | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly | Historical Pastiche | Architectural Shielding and Armour",
+    "format": "Theatrical Show | Live Performance"
+  },
+  "notes": {
+    "provenance": "Jean Paul Gaultier showed his last couture collection on 22 January 2020 at the Théâtre du Châtelet in Paris. He had worked in fashion for fifty years. At 18 he began as an assistant of Pierre Cardin, and in 1976 he presented the first collection under his own name.\n\nThe evening opened with a funeral on the stage. The mourners wore black, and the coffin carried a pair of cones like those on his most famous corset. The dancer and choreographer Blanca Li arranged the movements, and Boy George sang Back to Black.\n\nThen came more than 200 looks. Many were made from pieces of the archive and from old clothes. The first was a white baby doll dress sewn together from many little dresses for infants (look 1). Jackets in the shape of the New Look were laid flat on the front of the body, with the sleeves hanging empty (look 3). Men's ties became a whole bodysuit (look 5), jeans were opened into the hoops of a crinoline (look 10), and silk scarves were woven into a coat. Sailor stripes returned again and again. The house also used 70,000 crystals.\n\nAt the end the friends, models and dancers of five decades filled the stage around him.",
+    "strategy": "This was the farewell of a man and not the end of a company, and the difference is important for the business.\n\nThe house had already become much smaller. The Spanish perfume maker Puig bought control from Hermès in 2011. In September 2014 it closed the ready-to-wear for women and men and kept only the couture, the perfumes and work with partners. From then on the clothes had one main task. They had to keep the name exciting, so that the bottles could be sold.\n\nA last show does this better than a normal one. A new season asks people to want something. A farewell asks them to remember, and nearly everybody remembers the corset, the sailor shirt and the kilt. With more than 200 looks the house reminded the public of each of its signs in one evening. It also said at once that the couture would continue with a new idea, so the door stayed open.\n\nThe old material was clever as well. It told a story about waste, and it used a stock that the house already owned. We found no published figure for the cost of the evening or for the couture, and Puig did not name one in our sources.\n\nOur verdict is that the plan was very strong. The show turned the past of one designer into a possession that the company can use without him.",
+    "critique": "This is a wonderful party and a slightly unequal collection, and we would not want to lose either part.\n\nThe best looks take one ordinary thing and refuse to let it rest. In look 10 a denim jacket grows into a cage around the hips. It is still plainly a jacket with metal buttons, and at the same time it is a crinoline from the nineteenth century. The joke is quick, but the construction is serious. Look 13 does the same with houndstooth. The check leaves the cloth and becomes an open net over the body. Look 16 is the quietest and perhaps the most beautiful, because two people wear a jacket that stops in the middle.\n\nOther pieces need the party. The dress in blue, white and red (look 7) is charming on a stage and says little without it. With so many looks the eye becomes tired, and some good ideas pass before we have understood them. Half the number would have been a stronger last word.\n\nWe also notice how kind the evening was to its maker. Gaultier borrowed from many cultures in his career, and a farewell does not ask questions about that.\n\nStill, very few designers leave with so much humour. He began with his own funeral, and he made it funny. This is a generous way to go.",
+    "theory": "Linda Hutcheon is a Canadian scholar of literature. In 1985 she published A Theory of Parody, a book about artists of the twentieth century who repeat older works.\n\nWe usually think that a parody makes fun of something. Hutcheon says that this is too narrow. For her, parody is a repetition with a difference. The artist copies a known form and changes it, so that we see the old and the new together. The tone can be mocking, but it can also be full of love. A simple example is a grandson who wears his grandfather's formal jacket with trainers. He does not laugh at the old man. But the jacket is no longer the same, because we notice the distance between the two lives.\n\nGaultier's last show works in this way from beginning to end. Look 3 repeats the famous narrow jacket of the late 1940s, but it hangs on the front of the body like a paper dress on a doll. We recognise it because the shape is so well known, and we smile because nobody is really inside it. Look 13 repeats the English check and blows it up until the pattern has holes. Hutcheon also says that parody lets art look at itself. Here a designer repeats his own work. The cones on the coffin quote his corset, and so he is the author and the target of the same joke.\n\nHer idea has a limit in this room. A parody needs a public that knows the original. The guests of the theatre knew every reference. Somebody who sees look 9 for the first time finds only a pleasant striped dress, and perhaps that is enough."
+  },
+  "vibes": [
+    "farewell show",
+    "remade and reused",
+    "live music and sound",
+    "corsets and cages",
+    "famous finale"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/jean-paul-gaultier/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Jean Paul Gaultier Spring 2020 Couture Collection",
+      "author": "Hamish Bowles",
+      "publication": "Vogue Runway",
+      "date": "2020-01-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/jean-paul-gaultier"
+    },
+    {
+      "title": "Jean Paul Gaultier Spring 2020 Couture, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2020-01-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/jean-paul-gaultier/slideshow/collection"
+    },
+    {
+      "title": "Jean Paul Gaultier puts on an uproarious final show at couture week",
+      "publication": "AnOther",
+      "date": "2020-01-23",
+      "type": "review",
+      "url": "https://anothermag.com/fashion-beauty/12197/jean-paul-gaultier-puts-on-an-uproarious-final-show-at-couture-week"
+    },
+    {
+      "title": "Jean-Paul Gaultier to quit ready-to-wear",
+      "author": "Reuters",
+      "publication": "GMA News Online",
+      "date": "2014-09-16",
+      "type": "article",
+      "url": "https://www.gmanetwork.com/news/lifestyle/content/379343/jean-paul-gaultier-to-quit-ready-to-wear/story/"
+    },
+    {
+      "title": "A Theory of Parody: The Teachings of Twentieth-Century Art Forms",
+      "author": "Linda Hutcheon",
+      "publication": "University of Illinois Press",
+      "date": "1985",
+      "type": "book",
+      "url": "https://www.press.uillinois.edu/books/?id=p069383"
+    }
+  ]
+}

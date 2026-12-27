@@ -1,0 +1,440 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balenciaga-aw22",
+  "title": "Balenciaga AW 2022",
+  "subtitle": "The snow show",
+  "year": 2022,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Ten days after the war in Ukraine began, Demna sent models through a snowstorm behind glass. They carried bags that looked like rubbish sacks and fought against the wind. The show had been planned about the climate and became a memory of flight.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-01.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 35,
+          "label": "Wind in the Black Cloth",
+          "description": "The wide dress is pulled to one side by the wind."
+        },
+        {
+          "x": 27,
+          "y": 69,
+          "label": "Bag Like a Rubbish Sack",
+          "description": "The shining black bag is tied at the top like household waste."
+        },
+        {
+          "x": 45,
+          "y": 80,
+          "label": "Long Skirt in Snow",
+          "description": "The dark cloth falls down to the pointed boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Tight Black Dress",
+          "description": "The dress follows the body and lets the wind do the rest."
+        },
+        {
+          "x": 24,
+          "y": 71,
+          "label": "Pale Heavy Sack",
+          "description": "The big light bag hangs from one hand and pulls it down."
+        },
+        {
+          "x": 72,
+          "y": 48,
+          "label": "Sleeve Into Glove",
+          "description": "The sleeve covers the hand, so almost no skin is free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-03.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 42,
+          "label": "Cape Full of Air",
+          "description": "One side of the cape swells like a dark sail."
+        },
+        {
+          "x": 42,
+          "y": 24,
+          "label": "High Closed Neck",
+          "description": "The collar reaches the chin and protects the throat."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "One Dark Shape",
+          "description": "Body and coat become a single block in the grey air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Lace Edge of a Slip",
+          "description": "A thin dark slip lies above a pale suit for the whole body."
+        },
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Pale Second Skin",
+          "description": "The light sleeves make the arms look cold and bare."
+        },
+        {
+          "x": 36,
+          "y": 54,
+          "label": "Small Dark Bag",
+          "description": "A soft black bag is pressed against the side of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Orange Flowers",
+          "description": "Large flowers shine through the snow like a last fire."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Gathered Waist",
+          "description": "The cloth is drawn together in the middle in many folds."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Print Down to the Boot",
+          "description": "The same flowers cover the legs and the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Knot in the Middle",
+          "description": "The thin dress is twisted into a knot at the waist."
+        },
+        {
+          "x": 67,
+          "y": 45,
+          "label": "Flying Side Piece",
+          "description": "A loose part of the dress blows away from the arm."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "Little Red Flowers",
+          "description": "Small roses from a summer dress walk through deep snow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Red Suit for the Body",
+          "description": "One tight red piece covers everything from neck to toe."
+        },
+        {
+          "x": 33,
+          "y": 69,
+          "label": "Dark Soft Sack",
+          "description": "The heavy bag almost touches the snow beside the leg."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "Suit Becomes a Boot",
+          "description": "The red cloth runs over the foot and ends in a pointed boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-08.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Huge Black Coat",
+          "description": "The coat has round heavy shoulders and hides the body."
+        },
+        {
+          "x": 37,
+          "y": 43,
+          "label": "Bright Green Bag",
+          "description": "A sharp yellow green bag cuts through the grey picture."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Belt of Tape",
+          "description": "A light band is tied around the coat like packing tape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 48,
+          "label": "White Furry Coat",
+          "description": "Thick white hair makes the coat look like the snow itself."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Tied at the Waist",
+          "description": "A narrow belt holds the heavy front together."
+        },
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Black Bag Strap",
+          "description": "A dark bag disappears in the long white hair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Round Black Jacket",
+          "description": "The short jacket is blown up like a small balloon."
+        },
+        {
+          "x": 58,
+          "y": 70,
+          "label": "Boot That Is a Bag",
+          "description": "The wide dark top of the boot stands open like a tote."
+        },
+        {
+          "x": 49,
+          "y": 52,
+          "label": "Pale Jeans",
+          "description": "Grey jeans vanish inside the enormous boots below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Turning Arrow",
+          "description": "The shirt promises a view of 360 degrees with an arrow."
+        },
+        {
+          "x": 33,
+          "y": 75,
+          "label": "Black Sack",
+          "description": "A string closes the bag, and the hand holds only the string."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Loose Black Trousers",
+          "description": "Wide trousers hang over the boots in soft folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pink Cape Dress",
+          "description": "The strong pink cloth covers the arms like closed wings."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Swinging Dark Bag",
+          "description": "The wind lifts the bag away from the body."
+        },
+        {
+          "x": 52,
+          "y": 78,
+          "label": "Black High Boots",
+          "description": "Tight black boots appear below the open pink hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "White Work Jacket",
+          "description": "Four large pockets come from the uniform of a worker."
+        },
+        {
+          "x": 31,
+          "y": 68,
+          "label": "Large Shining Sack",
+          "description": "The black bag is the only dark thing beside the white suit."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Loose White Trousers",
+          "description": "The trousers are soft and wrinkled like after a long trip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Yellow Tracksuit Top",
+          "description": "The wide yellow top is the first half of the flag."
+        },
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Small Dark Logo",
+          "description": "A little sign sits under the collar like on real sportswear."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Trousers Over the Shoe",
+          "description": "The yellow trousers are so long that they drag in the snow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw22/balenciaga-aw22-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Blue Closed Dress",
+          "description": "The clear blue dress covers the arms and the hands."
+        },
+        {
+          "x": 80,
+          "y": 68,
+          "label": "Train in the Wind",
+          "description": "The long train flies behind the body like a flag."
+        },
+        {
+          "x": 46,
+          "y": 72,
+          "label": "Narrow Long Skirt",
+          "description": "The skirt is tight and makes each step in the snow small."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balenciaga",
+    "designer": "Demna Gvasalia",
+    "era": "2020s",
+    "politics": "Activism & Crisis | Ecology & Resources",
+    "theories": "The Society of the Spectacle (Debord) | Narrative Curation",
+    "gender": "Womenswear | Menswear",
+    "materials": "Technical & Stretch Fabrics | Fur & Shearling | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Monolithic Massing | Bodily Obfuscation",
+    "format": "Immersive Set | Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Balenciaga showed this collection on 6 March 2022, during the fashion week of Paris. The Russian attack on Ukraine had started on 24 February.\n\nThe set was a round field of snow behind a high wall of glass. The guests sat outside in the dark and looked in, as if they were looking into a giant snow globe. Demna had first planned a warning about the climate. In a warmer future, the idea said, people may know snow only from virtual reality.\n\nThen the war changed the meaning. As a child Demna had fled from Abkhazia in 1993, and the family found safety for some time in Odesa. The designer thought about cancelling the show and decided against it, because giving up would have felt like surrender. On every chair lay a T-shirt in the blue and yellow of Ukraine and a written statement. At the start Demna's own voice read a poem by the Ukrainian writer Oleksandr Oles. It was not translated.\n\nThe models leaned into a hard wind. Many wore black, and many dragged big soft bags (looks 1, 2 and 7). Some boots were joined to a bag and became one object (look 10). The show ended with a yellow tracksuit (look 14) and a blue dress with a very long train (look 15).",
+    "strategy": "A luxury house normally avoids a war. Here the house put it at the centre, and this was a real risk.\n\nThere were good reasons to do it. The set was already built, and a party in the snow would have looked blind and stupid in that week. The house also had a designer who could speak from experience and not from a press office. It emptied its Instagram page and left only the Ukrainian flag. So the message was short, clear and connected with a person.\n\nAt the same time the shop did not disappear. The bags in the shape of a rubbish sack were easy to recognise and easy to photograph. A famous guest came wrapped in yellow tape with the name of the brand, and this tape was sold as well. Many clothes were shapes that customers of the house already knew. For a buyer this is safe, and for the message it is uncomfortable.\n\nThe company does not publish the sales of Balenciaga alone. The group of smaller houses to which it belongs earned about 3.9 billion euros in 2022, which was 16 percent more on a comparable basis. In the last quarter the same group fell by 4 percent, after another Balenciaga campaign caused anger. We cannot say how much this one show helped.\n\nOur verdict is that the decision was right and the shop window was too close to it. The show gave the house respect, but it also taught the public to watch the house more strictly.",
+    "critique": "This is one of the few fashion shows of its time that people remember for a feeling and not for a dress. We think it earns this place, although it also makes us uneasy.\n\nThe strongest idea is the wind. Clothes are usually shown as if nothing could happen to them. Here the cape in look 3 fills with air and pulls the body sideways, and the long hair in look 2 flies across the face. We understand at once what a coat is for. The colours help. In grey light the red suit of look 7 looks like the only warm thing in the world.\n\nThe bags are harder to judge. On a person who fights through snow they look like everything that somebody could save in one night. In a shop they are an expensive joke about rubbish. Both readings are possible, and the show never decides between them. This is honest, but it is also comfortable for the seller.\n\nMany of the clothes are not new. The large black coat and the body stocking had been seen in earlier seasons, and without the storm several looks would be ordinary.\n\nThe end is simple and good. Yellow and blue come one after the other, and nobody has to explain them. The poem without a translation is just as strong. For once the audience of fashion was asked to listen to something that it did not understand.",
+    "theory": "Edmund Burke was an Irish writer and politician. In 1757, as a young man, he published A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful.\n\nBurke asks why we enjoy things that frighten us. Beautiful things are small, smooth and friendly, he says. The sublime is different. It comes from size, darkness, noise and danger. But there is a condition. If the danger comes too near, it is only terrible. We need some distance, and then fear can change into a strange kind of delight. Everybody knows this from a storm. It is wonderful to watch the lightning from a warm kitchen, and it is not wonderful at all to stand under a tree in the same minute. Burke adds that dark and unclear things frighten us more, because we cannot see where the danger ends.\n\nThe set of this show builds exactly this distance. The guests sit in a dry room, and a wall of glass keeps the snow away from them. Behind it look 3 almost disappears in the grey air, and we do not know how far the person still has to go. We feel fear, and because we are safe we also find it beautiful. The black glasses in most looks make it stronger, since we cannot read the eyes.\n\nHere Burke becomes a problem for the show, and this makes him useful. The people on the roads out of Kyiv had no glass in front of them. When we enjoy the storm, we enjoy a picture of something that others could not leave. The untranslated poem seems to know this. It reminds the guests that they were watching, and that watching is the easy part."
+  },
+  "vibes": [
+    "protest",
+    "performance on the runway",
+    "oversized shapes",
+    "statement bags",
+    "dark and gothic"
+  ],
+  "photo_credit": "Courtesy of Balenciaga",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/balenciaga/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Balenciaga Fall 2022 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2022-03-06",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/balenciaga"
+    },
+    {
+      "title": "Balenciaga Fall 2022 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2022-03-06",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/balenciaga/slideshow/collection"
+    },
+    {
+      "title": "Demna on the refugee experience and Ukraine at Balenciaga AW22",
+      "publication": "Dazed",
+      "date": "2022-03-07",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/55607/1/demna-gvasalia-balenciaga-refugee-experience-ukraine-paris-fashion-week-aw22"
+    },
+    {
+      "title": "Balenciaga Fall 2022 collection review",
+      "publication": "W Magazine",
+      "date": "2022-03-07",
+      "type": "review",
+      "url": "https://www.wmagazine.com/fashion/balenciaga-fall-2022-collection-paris-fashion-week-review"
+    },
+    {
+      "title": "Kering reports $21.8 billion in 2022 revenue despite difficulties for Gucci, Balenciaga",
+      "publication": "The Fashion Law",
+      "date": "2023-02",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/kering-reports-21-8-billion-in-2022-revenue-despite-difficulties-for-gucci-balenciaga/"
+    },
+    {
+      "title": "Kering decelerated in the last quarter of 2022",
+      "publication": "Luxus Plus",
+      "date": "2023-02",
+      "type": "article",
+      "url": "https://luxus-plus.com/en/kering-decelerated-in-the-last-quarter-of-2022/"
+    },
+    {
+      "title": "Edmund Burke, On the Sublime, from A Philosophical Enquiry (1757)",
+      "author": "Edmund Burke",
+      "publication": "Oklahoma State University Libraries",
+      "date": "1757",
+      "type": "book",
+      "url": "https://open.library.okstate.edu/introphilosophy/chapter/edmund-burke-on-the-sublime/"
+    }
+  ]
+}

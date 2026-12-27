@@ -1,0 +1,454 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-aw23",
+  "title": "Christian Dior AW 2023",
+  "subtitle": "The Mumbai show",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Maria Grazia Chiuri took a complete Dior collection to the Gateway of India in Mumbai. It honoured the embroiderers who have worked for Paris for decades. Behind the models stood a huge door hanging, and it was made entirely by hand in the city.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Dark Open Coat",
+          "description": "The wide coat swings around a plain dark shirt."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Woven Trousers",
+          "description": "A small pattern in gold and black covers the straight trousers."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Rows of Pearls",
+          "description": "Several rows of pearls lie close around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 37,
+          "label": "Embroidered Border",
+          "description": "A light border runs around the edge of the short jacket."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Plain Shirt Dress",
+          "description": "The dark dress stays quiet, so the border can shine."
+        },
+        {
+          "x": 51,
+          "y": 79,
+          "label": "Flat Sandals",
+          "description": "Simple flat sandals keep the look close to the street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 40,
+          "label": "Light Trench Coat",
+          "description": "The coat hangs open and is lined with a printed pattern."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Drawn Landscape",
+          "description": "Palm trees and leaves are drawn in grey on the trousers."
+        },
+        {
+          "x": 63,
+          "y": 65,
+          "label": "Dark Small Bag",
+          "description": "The bag is held low beside the moving coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Green Silk Shirt",
+          "description": "The shirt has a small collar and closes almost to the neck."
+        },
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Gathers at the Hip",
+          "description": "The skirt is wrapped and tied at one side like a sari."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Shining Long Folds",
+          "description": "The raw silk catches the light along each fold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Tie-Dyed Jacket",
+          "description": "Yellow rings and stains spread over a white jeans jacket."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Matching Wide Trousers",
+          "description": "The yellow pattern runs on over the loose legs."
+        },
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Pearl Collar",
+          "description": "Fine pearls make the simple jacket more festive."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Bright Checked Shirt",
+          "description": "Green, yellow and pink squares meet on the shining silk."
+        },
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Knot at the Side",
+          "description": "The checked cloth is knotted at the hip."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Long Wrapped Skirt",
+          "description": "The squares turn with the cloth and become diagonal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Deep V Neckline",
+          "description": "The front opens in a clean line to the waist."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Crossed Folds",
+          "description": "The cloth is laid across the body in fine folds."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Thin Shining Stripes",
+          "description": "Light lines run down the dark blue dress like rain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 43,
+          "label": "Sleeve Full of Pictures",
+          "description": "Animals and flowers cover the wide sleeves of the coat."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Long White Shirt",
+          "description": "The plain shirt gives the eye a place to rest."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Trousers With Peacocks",
+          "description": "Birds and plants are placed in coloured fields."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Orange Tie-Dye",
+          "description": "Orange clouds spread over the short white jacket."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "White and Orange Trousers",
+          "description": "The orange stains become lighter towards the hem."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pearls Over the Collar",
+          "description": "Pearls and jeans cloth meet without any problem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 42,
+          "label": "Pink Coat",
+          "description": "The strong pink coat is worn like a cape."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "White Buttoned Shirt",
+          "description": "A long shirt hangs open over the pink trousers."
+        },
+        {
+          "x": 29,
+          "y": 60,
+          "label": "Swinging Coat Edge",
+          "description": "The light cloth flies far away from the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Pink Printed Tunic",
+          "description": "Trees and animals are drawn on the bright pink silk."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Embroidered Trousers",
+          "description": "Big flowers with gold lines climb up the legs."
+        },
+        {
+          "x": 60,
+          "y": 67,
+          "label": "Little Bag With Tassels",
+          "description": "The stiff bag repeats the pink and carries small tassels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Blue Printed Tunic",
+          "description": "The same landscape appears in the colours of water."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Blue Flower Trousers",
+          "description": "Large flowers fill the cloth from hip to ankle."
+        },
+        {
+          "x": 62,
+          "y": 66,
+          "label": "Blue Box Bag",
+          "description": "Two blue tassels hang from the small embroidered bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Mirror-Like Pattern",
+          "description": "Green and purple forms are the same on both sides."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Narrow Collar",
+          "description": "A thin light band closes the dress at the neck."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Dress to the Floor",
+          "description": "The straight dress shows the pattern like a carpet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 43,
+          "label": "Knot of Purple Silk",
+          "description": "All folds of the skirt meet in one point."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Plain Purple Shirt",
+          "description": "The smooth upper part has only a small standing collar."
+        },
+        {
+          "x": 57,
+          "y": 75,
+          "label": "Pink Shine",
+          "description": "The purple silk turns pink where the cloth bends."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Upper Part",
+          "description": "The white dress closes with a small collar at the neck."
+        },
+        {
+          "x": 56,
+          "y": 41,
+          "label": "Gathered Side",
+          "description": "Soft folds start at the hip and run across the body."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Long Loose Band",
+          "description": "A thin white band falls from the waist and swings freely."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw23/dior-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Top of Stones and Flowers",
+          "description": "Coloured flowers cover the top like a small garden."
+        },
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Tied Silk",
+          "description": "The grey silk is pulled together at one side."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Silver Grey Skirt",
+          "description": "The skirt shines like metal and falls straight to the foot."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "Maria Grazia Chiuri",
+    "era": "2020s",
+    "politics": "Labour & Industry | Colonialism & Diaspora",
+    "theories": "Post-Colonial Critique | Globalisation and Diaspora",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Sequins, Crystals & Shine | Prints, Checks & Patchwork",
+    "geography": "Mumbai",
+    "anatomy": "Suspended Drape | Linear Elongation",
+    "format": "Site-Specific | Runway"
+  },
+  "notes": {
+    "provenance": "Dior showed this collection on Thursday, 30 March 2023, in front of the Gateway of India in Mumbai. It was the first time that the house presented a complete new collection in India. In the 1960s Marc Bohan had already brought Dior clothes to the country.\n\nThis is not the collection that Dior showed in Paris in the same season. The house calls it Fall 2023, and it was made with India in mind.\n\nBehind the runway hung a giant toran. In India such a cloth is placed above a door to welcome guests. Artisans of the Chanakya ateliers and of the Chanakya School of Craft made it by hand with about 25 techniques. The house speaks of 35,000 hours of work. Karishma Swali leads both places. The school teaches women a trade that was traditionally kept for men. Maria Grazia Chiuri had worked with Indian embroiderers for around thirty years, long before Dior.\n\nAbout 100 models walked to the tabla of Anuradha Pal. The clothes were loose and simple in form. There were shirts with wrapped skirts that recall a sari (looks 4, 6 and 14), coats over long white shirts (looks 8 and 10), tie-dyed cotton (looks 5 and 9) and prints with tigers, peacocks and palm trees (looks 11 and 12). Small mirrors and stones shone in the embroidery.",
+    "strategy": "A show in Mumbai is an invitation to a new customer and a thank-you to an old supplier. It is clever that one evening can be both.\n\nThe first purpose, as we read it, is growth. A house that comes with its whole show, and not only with a dinner, tells the customers in India that they are important. The clothes were made for this. Long shirts, coats and wrapped skirts can be worn in the heat and at a wedding.\n\nThe second purpose is trust. Luxury must explain why a dress is so expensive, and 35,000 hours of hand embroidery are a very good explanation. By naming the ateliers and their director, Dior also showed something that the industry usually hides.\n\nThere is a harder side. In 2016 several large luxury companies, LVMH among them, joined a pact for better conditions in the embroidery workshops of Mumbai. A report of 2020 said that it was not binding and not public, that embroiderers earned about 225 dollars a month with benefits, and that brands still pressed for lower prices. The report was not about the ateliers of this show. But it makes the open question louder.\n\nWe found no figure for the cost of the evening or for sales in India.\n\nOur verdict is that the plan was strong and that it created a duty. After such a public thank-you, the house will be asked what it pays.",
+    "critique": "This is a beautiful and careful collection, and its care is both its strength and its limit.\n\nWe are grateful for what it does not do. There are no turbans, no elephants and no fairy tale about a maharaja. The shapes are calm. Look 4 is only a green silk shirt and a wrapped skirt, and the way the cloth is gathered at the hip is enough. In look 14 the purple silk changes to pink when the leg moves. These clothes trust the material.\n\nThe embroidery is placed with good sense. In look 2 a short jacket with a bright border lies over a plain dark shirt dress. The eye goes to the border because everything else is silent. The last long dress in our choice, look 16, has a top of flowers and stones that looks heavy and fresh at the same time.\n\nBut the collection is very polite. With around a hundred looks, many of them are friendly variations of a shirt and a skirt. The tie-dyed jeans jackets (looks 5 and 9) could hang in any holiday shop. We also miss the voice of the artisans in the design itself. They made the surface and the great toran, but the silhouette still came from Paris.\n\nThe cloth behind the models was the best piece of the evening. It was larger, bolder and more joyful than the clothes in front of it. This was surely not planned, and it says something true about who the masters were that night.",
+    "theory": "Edward Said was a Palestinian American scholar of literature. His book Orientalism from 1978 changed the way in which people speak about East and West.\n\nSaid studied how writers, painters and officials in Europe had described the Orient. He found that these pictures say little about real places and much about Europe. The East is shown as rich, dreamy, old and unable to speak for itself, and so the West can feel modern and strong. For Said this knowledge is a form of power. Whoever describes and sorts a country also claims a right over it. We see it in small things. A restaurant hangs up a picture of a camel, and the guest believes that he has learned something about Morocco.\n\nFashion has done this for more than a hundred years, usually with sequins. The show in Mumbai can be read as an attempt to stop. It travelled to the place instead of building a copy of it in Paris. It named Karishma Swali and the school. The toran behind look 1 is not a dream about India by a French painter. It was made by people who work in the same city and know what it means. Looks 4 and 14 take the idea of a wrapped cloth and leave out the costume.\n\nBut Said would keep asking. Who chose the picture? The prints with tigers and palms in looks 11 and 12 come from a French tradition of drawn landscapes, and there the East is again a garden full of animals.\n\nGayatri Spivak continued his work in 1988 with the essay Can the Subaltern Speak? She warns people with good intentions. We cannot simply step aside and let others speak for themselves, because somebody still chooses the words, the stage and the moment. In Mumbai the invitation came from Paris, and so did the shape of the clothes. The artisans were praised and named as a school, but it was the house that told their story. This does not make the evening false. It only means that a thank-you is also a kind of speech about somebody else, and that we should listen to who is holding the microphone."
+  },
+  "vibes": [
+    "handcraft",
+    "historic and grand venues",
+    "collaborations",
+    "bold colour",
+    "animals and nature"
+  ],
+  "photo_credit": "Courtesy of Christian Dior",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/pre-fall-2023/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Pre-Fall 2023 Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2023-03-31",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2023/christian-dior"
+    },
+    {
+      "title": "Christian Dior Pre-Fall 2023, photographs of the show in Mumbai",
+      "publication": "Vogue Runway",
+      "date": "2023-03-31",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2023/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "Dior show in Mumbai pays homage to India's rich culture, colours and craftsmanship",
+      "publication": "The National",
+      "date": "2023-03-31",
+      "type": "article",
+      "url": "https://thenationalnews.com/lifestyle/luxury/2023/03/31/dior-show-in-mumbai-pays-homage-to-indias-rich-culture-colours-and-craftsmanship"
+    },
+    {
+      "title": "Dior Fall 2023: from Paris to Mumbai",
+      "publication": "LVMH",
+      "date": "2023-04-07",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/news-lvmh/dior-fall-2023-de-paris-a-mumbai"
+    },
+    {
+      "title": "A 4-year-old pact aims to improve luxury manufacturing in Mumbai, but is it working?",
+      "publication": "The Fashion Law",
+      "date": "2020-03-11",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/a-4-year-old-pact-aims-to-improve-luxury-manufacturing-in-mumbai-but-is-it-working/"
+    },
+    {
+      "title": "Colonialism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    }
+  ]
+}

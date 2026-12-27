@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "pyer-moss-aw21",
+  "title": "Pyer Moss AW 2021 Couture",
+  "subtitle": "Wat U Iz",
+  "year": 2021,
+  "season": "Couture-AW",
+  "published": "2026-12-27",
+  "summary_plain": "Kerby Jean-Raymond turned 25 inventions by Black Americans into couture and showed them at the house of Madam C. J. Walker, who grew rich with hair products. A fridge, a mop, a telephone and a jar of peanut butter became dresses with a serious message.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-01.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 54,
+          "label": "Name in Gold Thread",
+          "description": "The label writes its name like the logo of a cold drink."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Tight Red Top",
+          "description": "The thin red body and gloves form the centre of the big disc."
+        },
+        {
+          "x": 82,
+          "y": 72,
+          "label": "Black Pleated Edge",
+          "description": "A frill runs around the bottle cap like its metal teeth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Curtain Rod",
+          "description": "The cloth hangs from a real rod above the head."
+        },
+        {
+          "x": 65,
+          "y": 54,
+          "label": "Golden Tassels",
+          "description": "Thick tassels hold the curtain like in an old theatre."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Woven Green Pattern",
+          "description": "The green fabric has the heavy flowers of a living room."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Red Lid",
+          "description": "The ribbed lid closes the jar just below the chin."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Printed Label",
+          "description": "The name of the brand replaces the name on the jar."
+        },
+        {
+          "x": 42,
+          "y": 80,
+          "label": "Thin Red Straps",
+          "description": "Red straps climb up the bare leg below the heavy jar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 44,
+          "label": "Melting Cream",
+          "description": "Red and white waves run down the top like ice cream."
+        },
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Coloured Sprinkles",
+          "description": "Little bright pieces cover the ruffle at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Waffle Trousers",
+          "description": "The hips become wide like the cone and have its pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Chessboard Suit",
+          "description": "Brown squares cover the jacket and the trousers."
+        },
+        {
+          "x": 62,
+          "y": 53,
+          "label": "Red Chess Piece",
+          "description": "Small figures stick to the suit as if a game had started."
+        },
+        {
+          "x": 57,
+          "y": 90,
+          "label": "Checked Boots",
+          "description": "The board continues in black and white down to the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Yellow Raincoat Jacket",
+          "description": "The large jacket has the colour of a rubber coat."
+        },
+        {
+          "x": 41,
+          "y": 66,
+          "label": "Water Pistol",
+          "description": "The green toy hangs from the waist like a long bag."
+        },
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Orange Bucket Hat",
+          "description": "The hat has the same bright orange as the toy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Thick Brown Rolls",
+          "description": "Padded tubes wind around the body like a tight knot."
+        },
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Wooden Handle",
+          "description": "The handle of the mop comes out behind the shoulder."
+        },
+        {
+          "x": 64,
+          "y": 82,
+          "label": "White Mop",
+          "description": "Long white threads hang down almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 31,
+          "label": "Red Light",
+          "description": "A shining red dome sits in front of the face."
+        },
+        {
+          "x": 45,
+          "y": 52,
+          "label": "Green Light",
+          "description": "The green lamp marks the waist of the short dress."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Yellow Satin",
+          "description": "Smooth yellow fabric imitates the painted metal of the box."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-09.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 33,
+          "label": "Black Stars on Green",
+          "description": "Black stars stand on a green field in one corner."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Red and Black Stripes",
+          "description": "The stripes of a flag run down the whole shape."
+        },
+        {
+          "x": 35,
+          "y": 75,
+          "label": "Shape Like a Shell",
+          "description": "The stiff cover hides the person inside it completely."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Iron Balcony",
+          "description": "A small railing surrounds the chest like a balcony."
+        },
+        {
+          "x": 24,
+          "y": 64,
+          "label": "Hanging Ladder",
+          "description": "A little ladder falls from the lower platform."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Fire Red Suit",
+          "description": "Orange and dark red cover the body from head to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 25,
+          "label": "White Pleated Hat",
+          "description": "The hat hides the eyes under its soft wide edge."
+        },
+        {
+          "x": 66,
+          "y": 39,
+          "label": "Legs of a Chair",
+          "description": "White rods stick out behind the shoulder and the hip."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Long White Trousers",
+          "description": "The trousers fall straight and end in a small train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-12.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 35,
+          "label": "Giant Loudspeaker",
+          "description": "The holes of the telephone are as large as coins."
+        },
+        {
+          "x": 53,
+          "y": 49,
+          "label": "Number Keys",
+          "description": "Every key is there, and the call button is red."
+        },
+        {
+          "x": 35,
+          "y": 41,
+          "label": "Black Shining Top",
+          "description": "A dark leather-like top looks out from behind the telephone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Air Conditioner",
+          "description": "The front of the machine covers the waist like a belt."
+        },
+        {
+          "x": 26,
+          "y": 28,
+          "label": "White Window Frame",
+          "description": "The frame turns the wearer into a portrait."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Yellow Silk Skirt",
+          "description": "Soft yellow fabric falls down below the hard box."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Lampshade Hat",
+          "description": "Pink cloth is stretched over the shade in fine folds."
+        },
+        {
+          "x": 58,
+          "y": 48,
+          "label": "Strings of Beads",
+          "description": "Long beads hang from the edge and cover the arms."
+        },
+        {
+          "x": 46,
+          "y": 57,
+          "label": "Gathered Pink Dress",
+          "description": "The narrow dress is pressed into many small folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Hood of Rollers",
+          "description": "Hair rollers cover the whole head like a crown."
+        },
+        {
+          "x": 68,
+          "y": 72,
+          "label": "Cape of Rollers",
+          "description": "Hundreds of small tubes seem to flow over the floor."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Orange Robe",
+          "description": "A quilted robe with blue edges recalls a morning at home."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/pyer-moss-aw21/pyer-moss-aw21-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Letter Magnets",
+          "description": "The magnets ask a hard question in the colours of a toy."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "White Fridge Box",
+          "description": "The big white box leaves only the head and the legs free."
+        },
+        {
+          "x": 68,
+          "y": 50,
+          "label": "Blue Ruffles",
+          "description": "Soft blue frills break out at the back like cold air."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Pyer Moss",
+    "designer": "Kerby Jean-Raymond",
+    "era": "2020s",
+    "politics": "Race & Representation | Activism & Crisis",
+    "theories": "Narrative Curation | Surrealism and the Uncanny | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Plastics, Vinyl & Rubber | Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "New York",
+    "anatomy": "Prosthetic Extension | Monolithic Massing",
+    "format": "Site-Specific | Live Performance"
+  },
+  "notes": {
+    "provenance": "Kerby Jean-Raymond founded Pyer Moss in 2013. In 2021 the designer became the first Black American to be invited onto the official calendar of the couture week in Paris. The show itself did not take place in Paris. It was sent there as a live stream from Irvington in the state of New York.\n\nThe place was Villa Lewaro, a house with 34 rooms. It was built for Madam C. J. Walker, the daughter of formerly enslaved parents, who became rich with hair products for Black women. About 9,000 people asked for the 100 public tickets. On Thursday heavy rain ended the evening after a wait of around three hours. The show was repeated on Saturday, 10 July.\n\nThe collection has 25 looks, and each one stands for an invention or an improvement by a Black American. The team worked from a list of the Library of Congress. It spent about two months in Los Angeles with people who normally build props for the entertainment industry. We see a traffic light (look 8), a fire escape (look 10), a mobile telephone (look 12) and a cape of hair rollers (look 15).\n\nBefore the clothes appeared, Elaine Brown, a former leader of the Black Panther Party, gave a speech. The rapper 22Gz performed with strings.",
+    "strategy": "Couture hardly ever earns money with its dresses, and here nobody even pretended that it would. A dress in the form of a fridge is not made for a customer. The question is what the label received in exchange.\n\nIt received a place. Nobody from Black America had stood on this calendar before, and the name Pyer Moss will always be connected with that first time. The live stream and the pictures were made for telephones, and each look can be understood in a second. This is important for a label that sold about 70 percent of its goods directly to its customers. It does not need a department store to explain it. It needs people who remember the name and visit the site.\n\nThe risk was equally large. The work took two months in special workshops, and the rain forced the team to do everything twice. The cost was not published. The label also had no simple product in the show that a fan could buy the next morning. A shirt or a shoe with the same humour would have closed this gap.\n\nOur verdict is mixed. As an event it was brilliant, because few young labels have ever won so much attention with one evening. As a business plan it was only half finished. A door was opened with great effort, and there was nothing behind it to sell.",
+    "critique": "This show is loud, funny and angry, and it is much better than it looks in a quick joke on the telephone.\n\nAt first the pictures are close to a costume party. The jar of peanut butter (look 3) is exactly what it says, and when we have understood it we are finished. The same is true for the traffic light. If all 25 looks were like this, the collection would be a good advertisement for a museum shop.\n\nOther pieces go further. In look 15 the hair rollers cover the head and then grow into a long cape. A thing from the bathroom becomes the coat of an empress, and in the house of a woman who earned her money with hair this is very moving. Look 14 is a lampshade with long strings of beads, and it is also simply a beautiful pink dress. Look 7 is dark. The body is wrapped in brown rolls like a giant knot, and a mop hangs from it like a chain.\n\nThe sharpest line is on the fridge. The coloured magnets on look 16 ask who invented Black trauma. We come to smile at a kitchen object, and suddenly we have to answer.\n\nNot every garment has the finish that the word couture promises. Some look like very good props. But the idea is worth more than perfect seams. This country used the inventions and forgot the names, and nobody who saw the show will do it again so easily.",
+    "theory": "Rayvon Fouché is an American historian of technology. In September 2006 he published an essay about Black Americans and the things that they use. Its title begins with a line by James Brown, Say It Loud, I'm Black and I'm Proud.\n\nFouché is tired of the picture of the great inventor alone in a room. He asks what ordinary people do with machines that were not made with them in mind. He calls the answer Black vernacular technological creativity. The word vernacular means everyday speech, so the idea is a kind of dialect for objects. He describes three steps. People use a thing in a way that was not planned. They turn its purpose around. Or they build something new from what was old or thrown away. His example is the record player. It was sold for quiet listening at home, and the first DJs in hip hop made an instrument out of it.\n\nJean-Raymond's collection goes through the same steps. The rollers in look 15 are still rollers, but nobody will curl hair with them now. The air conditioner in look 13 no longer cools a room. It frames a person like a portrait. In look 12 a telephone is too large to hold, and so it stops being a tool and becomes a monument. The show says that the invention belongs to a culture, with its music, its kitchen and its humour, and not only to a patent.\n\nBut the two do not agree completely. The show starts from a list of inventors with names, and this is close to the story of heroes that Fouché wanted to leave behind. He would perhaps look more carefully at the aunt who used the same rollers every Saturday. She also knew something about technology, and no library has written her down."
+  },
+  "vibes": [
+    "protest",
+    "pop culture",
+    "unexpected materials",
+    "live music and sound",
+    "historic and grand venues"
+  ],
+  "photo_credit": "David Prutting / BFA / Courtesy of Pyer Moss",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2021-couture/pyer-moss/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Pyer Moss Fall 2021 Couture Collection",
+      "author": "Chioma Nnadi",
+      "publication": "Vogue Runway",
+      "date": "2021-07-10",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-couture/pyer-moss"
+    },
+    {
+      "title": "Pyer Moss Fall 2021 Couture, photographs of the looks",
+      "publication": "Vogue Runway",
+      "date": "2021-07-10",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-couture/pyer-moss/slideshow/collection"
+    },
+    {
+      "title": "Pyer Moss at Paris Haute Couture Week: Wat U Iz",
+      "publication": "CNN Style",
+      "date": "2021-07",
+      "type": "article",
+      "url": "https://edition.cnn.com/style/article/pyer-moss-paris-haute-couture-wat-u-iz"
+    },
+    {
+      "title": "Say It Loud, I'm Black and I'm Proud: African Americans, American Artifactual Culture, and Black Vernacular Technological Creativity",
+      "author": "Rayvon Fouché",
+      "publication": "IDEALS, University of Illinois",
+      "date": "2006-09",
+      "type": "article",
+      "url": "https://www.ideals.illinois.edu/items/3658"
+    },
+    {
+      "title": "The Practices and Positionings of a Postcolonial Counterpublic: An Analysis of Black Lives Matter in Denmark",
+      "publication": "Humanities",
+      "date": "2023",
+      "type": "article",
+      "url": "https://www.mdpi.com/2076-0787/12/4/61"
+    },
+    {
+      "title": "Black Vernacular Technological Creativity",
+      "publication": "Beats, Rhymes and Life",
+      "date": "2011-05-19",
+      "type": "article",
+      "url": "https://globalnoise.wordpress.com/2011/05/19/black-vernacular-technological-creativity/"
+    }
+  ]
+}

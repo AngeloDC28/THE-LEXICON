@@ -1,0 +1,356 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "magugu-aw20",
+  "title": "Thebe Magugu AW 2020",
+  "subtitle": "Anthro 1, Ipopeng Ext.",
+  "year": 2020,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "For a first presentation in Paris, Thebe Magugu hung photographs instead of sending models down a runway. They show the streets, the church and the people of a neighbourhood in Kimberley, South Africa, and clothes that carry the memories of a family.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pale Tied Belt",
+          "description": "A soft belt is wrapped twice around the loose shirt."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Lines of an Iron Roof",
+          "description": "Grey and green lines run down the suit like metal in the sun."
+        },
+        {
+          "x": 36,
+          "y": 60,
+          "label": "Feathery Edge",
+          "description": "A long white fringe follows the side of the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Mustard Overcoat",
+          "description": "The long coat hangs open like something borrowed from a parent."
+        },
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Small Checked Shirt",
+          "description": "The collar and pockets come from a simple work shirt."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Slanting Pleated Skirt",
+          "description": "The thin pleats end in a point and not in a straight line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Separate Red Collar",
+          "description": "The thick knitted collar sits alone around the neck."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Ribbed Red Knit",
+          "description": "Wide ribs run evenly across the front of the sweater."
+        },
+        {
+          "x": 17,
+          "y": 62,
+          "label": "Square Open Neckline",
+          "description": "The wide neckline leaves the shoulders almost free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 50,
+          "label": "Coat With Carnations",
+          "description": "Red flowers sit inside the squares of a light blue check."
+        },
+        {
+          "x": 20,
+          "y": 28,
+          "label": "Red Shirt Below",
+          "description": "A dark red collar shows between the wide lapels."
+        },
+        {
+          "x": 12,
+          "y": 86,
+          "label": "Red Leather Boots",
+          "description": "The pointed boots have the colour of the flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 38,
+          "label": "Hairy Blue Knit",
+          "description": "Thin loose threads make the surface look like mist."
+        },
+        {
+          "x": 32,
+          "y": 47,
+          "label": "Two Metal Rings",
+          "description": "Two pale rings close the belt over the soft dress."
+        },
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Lilac Shirt With Cape",
+          "description": "The sleeves open and fall behind the arm like a small cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Striped Tight Knit",
+          "description": "The green top follows the raised arm like a second skin."
+        },
+        {
+          "x": 57,
+          "y": 46,
+          "label": "Scarf With a Drawing",
+          "description": "The white sign of the label is placed on the green scarf."
+        },
+        {
+          "x": 55,
+          "y": 63,
+          "label": "Fan of Pleats",
+          "description": "White lines open between the green folds of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 80,
+          "y": 47,
+          "label": "Cord at the Waist",
+          "description": "A thin cord gathers the pale blue jacket."
+        },
+        {
+          "x": 79,
+          "y": 32,
+          "label": "Shell Brooches",
+          "description": "Shining pieces lie on the lapel like shells from the beach."
+        },
+        {
+          "x": 28,
+          "y": 44,
+          "label": "Checked Insert",
+          "description": "A small check breaks into the dark blue jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Shimmering Jacket",
+          "description": "Blue threads change in the light like water."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Green High Collar",
+          "description": "A thin knitted collar closes the open jacket."
+        },
+        {
+          "x": 44,
+          "y": 80,
+          "label": "Green High Boots",
+          "description": "Soft boots reach over the knee and match the collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Black Shirt Dress",
+          "description": "White seams draw the pockets and the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Ring Belt",
+          "description": "A small light buckle marks the waist of the dress."
+        },
+        {
+          "x": 41,
+          "y": 74,
+          "label": "Large Folded Bag",
+          "description": "The stiff bag has a round handle and a pressed drawing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 48,
+          "label": "White Shirt With Pockets",
+          "description": "The shirt repeats the school uniforms on both sides."
+        },
+        {
+          "x": 57,
+          "y": 36,
+          "label": "Green Beret",
+          "description": "A small beret gives the plain shirt a military tone."
+        },
+        {
+          "x": 58,
+          "y": 68,
+          "label": "Dark Fringed Skirt",
+          "description": "Long black threads move over a skirt with blue spots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/magugu-aw20/magugu-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 50,
+          "label": "Drawing on the Scarf",
+          "description": "Two white figures form the sign of the label."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Belt of Rings",
+          "description": "Pale rings hold the dark knitted dress at the waist."
+        },
+        {
+          "x": 31,
+          "y": 80,
+          "label": "Brown Leather Bag",
+          "description": "The narrow bag almost disappears in the high grass."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Thebe Magugu",
+    "designer": "Thebe Magugu",
+    "era": "2020s",
+    "politics": "Race & Representation | Feminism & The Gaze",
+    "theories": "Narrative Curation | Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Knit & Jersey | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Pleat and Fold Architecture | Tailored Rigidity",
+    "format": "Salon Presentation | Lookbook"
+  },
+  "notes": {
+    "provenance": "Thebe Magugu comes from Kimberley in South Africa and studied fashion in Johannesburg, where the label is based. In 2019 the designer became the first African winner of the LVMH Prize. In February 2020, at the age of 27, came the first presentation in Paris, at the Palais de Tokyo.\n\nIt was an exhibition of photographs with the title Ipopeng Ext. This is the name of an area in Kimberley, and the word means to make oneself beautiful. Kristin-Lee Moolman took the pictures there and Ib Kamara was the stylist. We see models next to people of the place, in front of a painted wall, in a hair salon and in a dry field.\n\nThe collection is called Anthro 1. Many of its patterns come from home. The corrugated iron roof of an aunt became a print that looks like worn denim (look 1). The old tablecloth of a grandmother, with its carnations, became the pattern of a coat (look 4). A drawing by Phathu Nembilwi shows two women who comfort each other. It refers to the killing of women in South Africa, and it returns as a small sign on scarves and leather.\n\nAll the clothes were made in South Africa. The bags came from Johannesburg and the knitwear from Cape Town.",
+    "strategy": "A young label with a famous prize has a short time in which everybody listens. The question is how to use it without losing all the money at once.\n\nMagugu chose the cheaper and the more personal way. An exhibition in Paris needs no runway, no large team of models and no music. It also stays open longer than ten minutes, so buyers can come close to the clothes and ask questions. At the same time a small series of pieces was made for the Paris shop 24S, which belongs to LVMH. The prize therefore led to a real order and not only to a photograph with a cheque.\n\nThe hard part is at home. In an earlier interview Magugu said that South Africa has too few proper factories and too few boutiques, and that the brand wanted to grow in Europe and in America. This makes the decision to produce everything in the country both brave and useful. It costs effort, but it gives the label something that a larger house cannot copy.\n\nWe found no sales figures for the label, so nobody outside can say how well the plan paid. A few weeks later the pandemic also closed shops around the world.\n\nOur verdict is that the strategy was wise. It put the money into the clothes and the story, and it asked Paris to come to Kimberley instead of the other way round.",
+    "critique": "This is one of the warmest collections in our archive, and its warmth is not an accident. It comes from exact looking.\n\nThe best idea is the roof. In look 1 grey, white and green lines run down a loose suit like the shadows on corrugated iron. Without the story we would take it for a nice stripe. With the story it becomes the house of an aunt. Look 6 is just as good. The pleats of the green skirt open like a fan and show white inside, and the big shell on the floor makes the room proud and a little funny.\n\nThe clothes are also useful, and this is not always so with a strong concept. The jacket in look 8 is sharp and short. The black shirt dress in look 9 could go to an office tomorrow.\n\nWe have one doubt. The photographs are so strong that they sometimes win against the garments. In look 10 we look first at the row of girls in school uniform and only later at the dark fringed skirt. A visitor who wants to know how a coat moves learns little here.\n\nBut we prefer this problem to the usual one. Many labels send a beautiful dress into an empty studio. Here each dress has neighbours. The people of the town are not decoration, because they stand beside the models as equals and look straight at us.",
+    "theory": "Njabulo Ndebele is a South African writer who was born in 1948, the year in which apartheid became the policy of the state. In 1984 he gave a talk that became the essay The Rediscovery of the Ordinary. In 1991 it gave its name to a book.\n\nNdebele looked at the stories that Black writers told about life under apartheid. Most of them were about the spectacle, he said. They showed police raids, cruel masters and helpless victims. All of this was true, but the reader saw it only from outside and learned very little about the people. Such stories can leave us with a feeling of weakness. Ndebele asked for something quieter. A writer should also look at how somebody cooks, hopes, quarrels or puts on a good coat, because this is where a person thinks and decides. We know it from the news. Ten pictures of a disaster tell us less about a town than one hour in its hairdresser's shop.\n\nMagugu's photographs seem to follow this advice. The hair salon in look 8, the hat for church in look 4 and the school uniforms in look 10 are ordinary things, and because they are ordinary they are full of knowledge. The roof and the tablecloth in the prints are not symbols of poverty. They are details that somebody has loved for years. Even the drawing against the killing of women does not show the crime. It shows two women and an embrace.\n\nThere is a limit. Ndebele wrote about literature, and a story can go inside a head in a way that a dress cannot. A fashion picture also makes everything a little more beautiful than it is. In Paris, far away from Kimberley, the ordinary street can easily become a new kind of spectacle."
+  },
+  "vibes": [
+    "family and memory",
+    "hometown and heritage",
+    "pictures on clothes",
+    "bold colour",
+    "art and artists"
+  ],
+  "photo_credit": "Courtesy of Thebe Magugu",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/thebe-magugu/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Thebe Magugu Fall 2020 Ready-to-Wear Collection",
+      "author": "Chioma Nnadi",
+      "publication": "Vogue Runway",
+      "date": "2020-02-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/thebe-magugu"
+    },
+    {
+      "title": "Thebe Magugu Fall 2020 Ready-to-Wear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2020-02-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/thebe-magugu/slideshow/collection"
+    },
+    {
+      "title": "Thebe Magugu shines at Paris Fashion Week",
+      "publication": "Daily Maverick",
+      "date": "2020-03-01",
+      "type": "article",
+      "url": "https://www.dailymaverick.co.za/article/2020-03-01-thebe-magugu-shines-at-paris-fashion-week/"
+    },
+    {
+      "title": "Thebe Magugu interview",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "interview",
+      "url": "https://www.metmuseum.org/perspectives/thebe-magugu-interview"
+    },
+    {
+      "title": "Thebe Magugu: 'I come from a very rich culture'",
+      "author": "CNN",
+      "publication": "MyJoyOnline",
+      "date": "2020-11-09",
+      "type": "interview",
+      "url": "https://www.myjoyonline.com/thebe-magugu-i-come-from-a-very-rich-culture/"
+    },
+    {
+      "title": "Imagining the ordinary",
+      "author": "Tonje Vold",
+      "publication": "LitFestBergen",
+      "date": "2020-02-25",
+      "type": "article",
+      "url": "https://www.litfestbergen.no/en/litfestbergen-2020/essays/imagining-the-ordinary/"
+    },
+    {
+      "title": "The Cry of Winnie Mandela meets \"minor literature\"",
+      "publication": "Safundi",
+      "date": "2025",
+      "type": "article",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17533171.2025.2526911"
+    },
+    {
+      "title": "Rediscovery of the Ordinary",
+      "author": "Njabulo S. Ndebele",
+      "publication": "Pan Macmillan South Africa",
+      "date": "1991",
+      "type": "book",
+      "url": "https://www.panmacmillan.co.za/authors/njabulo-s-ndebele/rediscovery-of-the-ordinary/9781869140793"
+    }
+  ]
+}

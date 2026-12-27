@@ -132,15 +132,15 @@ const FORMAT_V2 = new Set(existsSync(join(ROOT, 'content', 'format-v2.json')) ? 
 const THEORISTS = [
   'Adorno', 'Agamben', 'Sara Ahmed', 'Anzaldúa', 'Appadurai', 'Appiah', 'Arendt', 'Assmann', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
   'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Ulrich Beck', 'Ernest Becker', 'Howard Becker', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Bergson', 'Berlant', 'Bhabha', 'Bloch', 'Harold Bloom', 'Boltanski',
-  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Butler', 'Caillois', 'Canetti', 'Chiapello', 'Cixous', 'Connell', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
+  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Edmund Burke', 'Butler', 'Caillois', 'Canetti', 'Chiapello', 'Cixous', 'Connell', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
   'de Certeau', 'Debord', 'Deleuze', 'Deloria', 'Derrida', 'Mary Douglas', 'Du Bois', 'Durkheim', 'Eco', 'Edelman', 'Brent Hayes Edwards', 'Norbert Elias', 'Entwistle',
-  'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Nancy Fraser', 'Freud', 'Gadamer', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',
+  'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Fouché', 'Nancy Fraser', 'Freud', 'Gadamer', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Gramsci',
   'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Stuart Hall', 'Haraway', 'Saidiya Hartman', 'Hebdige', 'Heidegger', 'Hobsbawm', 'Hollander',
-  'hooks', 'Huizinga', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kleist', 'Krauss', 'Kristeva', 'Lacan', 'Latour',
+  'hooks', 'Huizinga', 'Hutcheon', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Kantorowicz', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kleist', 'Krauss', 'Kristeva', 'Lacan', 'Latour',
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Lurie', 'Lyotard', 'Mahmood', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
-  'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ngai', 'Nietzsche', 'Pierre Nora', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere', 'Hartmut Rosa', 'Gayle Rubin',
+  'McRobbie', 'Merleau-Ponty', 'Mulvey', 'Muñoz', 'Ndebele', 'Ngai', 'Nietzsche', 'Pierre Nora', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Rancière', 'Riviere', 'Hartmut Rosa', 'Gayle Rubin',
   'Edward Said', 'Saito', 'Sedgwick', 'Sennett', 'Christina Sharpe', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Stryker', 'Svendsen',
-  'Tanizaki', 'Michael Thompson', 'Thornton', 'Tsing', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Max Weber', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
+  'Tanizaki', 'Michael Thompson', 'Thornton', 'Tsing', 'Victor Turner', 'Uexküll', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Max Weber', 'Raymond Williams', 'Elizabeth Wilson', 'Wittig', 'Wollen',
   'Iris Marion Young', 'Žižek',
 ];
 const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\function auditShow(e) {');

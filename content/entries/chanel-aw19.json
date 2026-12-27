@@ -1,0 +1,434 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chanel-aw19",
+  "title": "Chanel AW 2019",
+  "subtitle": "The last collection of Karl Lagerfeld",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Two weeks after the death of Karl Lagerfeld, Chanel showed his last collection in a snowy mountain village inside the Grand Palais. A minute of silence came first. Then wide tweed trousers, long coats and round white skirts walked calmly through the snow.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 34,
+          "label": "Blanket-Wide Coat",
+          "description": "The black and white coat is wider than the person inside it."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Checked Wide Trousers",
+          "description": "The large check runs without a break down to the floor."
+        },
+        {
+          "x": 57,
+          "y": 24,
+          "label": "Loose White Blouse",
+          "description": "Soft white folds fall between the two strong patterns."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 28,
+          "label": "Fringed Tweed Edge",
+          "description": "The edge of the brown coat is left rough and curly."
+        },
+        {
+          "x": 46,
+          "y": 31,
+          "label": "Cream Ruffles",
+          "description": "A white blouse with thin ruffles shines out of the dark wool."
+        },
+        {
+          "x": 63,
+          "y": 40,
+          "label": "Flat Black Bag",
+          "description": "The bag is held under the arm like a book."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 31,
+          "label": "Transparent Black Sleeve",
+          "description": "The arm can be seen through the thin dark organza."
+        },
+        {
+          "x": 49,
+          "y": 61,
+          "label": "Heavy Houndstooth Skirt",
+          "description": "The skirt is thick and straight and reaches the boots."
+        },
+        {
+          "x": 38,
+          "y": 30,
+          "label": "White Soft Bag",
+          "description": "The round bag is pressed against the chest like a pillow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Long Zipped Jacket",
+          "description": "A plain zip runs down the dark blue wool."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Patterned Knit Collar",
+          "description": "A small winter pattern appears at the neck and at the wrists."
+        },
+        {
+          "x": 52,
+          "y": 79,
+          "label": "Wide Blue Trousers",
+          "description": "The trousers have the same colour and make one long line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Jewelled Buckle",
+          "description": "A square buckle holds the black jacket at the waist."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "White Curls in Wool",
+          "description": "A big curling pattern grows from the hem like frost."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Folded White Collar",
+          "description": "A light ruffle lies around the neck like a scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Camel Sweater",
+          "description": "The plain sweater is short and loose above the wide belt."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Knitted Diamonds",
+          "description": "White diamonds and lines cover the full black skirt."
+        },
+        {
+          "x": 52,
+          "y": 88,
+          "label": "Shearling Boots",
+          "description": "Dark laces cross over the curly pale sheepskin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Round Double Collar",
+          "description": "The large collar is cut in curves like the petals of a flower."
+        },
+        {
+          "x": 58,
+          "y": 52,
+          "label": "Curved Pocket Flap",
+          "description": "The pockets repeat the round line of the collar."
+        },
+        {
+          "x": 38,
+          "y": 86,
+          "label": "Hem Open in Front",
+          "description": "The red coat is short in front and long behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 21,
+          "label": "Leather Shoulders",
+          "description": "Pale leather covers the shoulders of a dark denim coat."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Round Buckle",
+          "description": "A round silver buckle closes the soft black belt."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Leather Trousers",
+          "description": "Light brown trousers appear below the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Quilted Purple Top",
+          "description": "Large pockets with press buttons recall a ski jacket."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Shining Trousers",
+          "description": "The purple surface reflects the light like wet paint."
+        },
+        {
+          "x": 63,
+          "y": 30,
+          "label": "Little Round Bag",
+          "description": "A small bag hides in the same purple at the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Short Pink Cape",
+          "description": "The cape ends above the elbow in a perfect half circle."
+        },
+        {
+          "x": 56,
+          "y": 47,
+          "label": "Belt Bag",
+          "description": "The small bag sits at the hip and leaves the hands free."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Checked Pink Trousers",
+          "description": "A fine check runs through the bright wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 34,
+          "label": "Padded Purple Jacket",
+          "description": "The thick jacket slips off the shoulder like a blanket."
+        },
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Striped Knit Dress",
+          "description": "Red bands and black and white patterns follow the body."
+        },
+        {
+          "x": 61,
+          "y": 46,
+          "label": "Bag With Two Cs",
+          "description": "Curly wool draws the sign of the house on the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Transparent Collar",
+          "description": "A thin printed frill opens over the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Edges",
+          "description": "Red bands draw the front and the waist of the black jacket."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Floating Skirt",
+          "description": "Small flowers are scattered over many thin layers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 74,
+          "y": 62,
+          "label": "Cape to the Floor",
+          "description": "The black wool falls from the shoulders and touches the snow."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Black Ribbon",
+          "description": "A black bow lies on the soft white blouse."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Chains at the Waist",
+          "description": "Several rows of pearls and chain cross the black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 30,
+          "label": "Quilted White Jacket",
+          "description": "Short sleeves of the vest lie over the longer sleeves."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "White Belt",
+          "description": "Even the belt and its buckle stay almost white."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Corduroy Trousers",
+          "description": "Thin ribs run down the wide white leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw19/chanel-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Crystal Flowers",
+          "description": "Small dark stones form snowflakes on the white top."
+        },
+        {
+          "x": 49,
+          "y": 46,
+          "label": "Snowball Skirt",
+          "description": "The round white skirt is as soft as fresh snow."
+        },
+        {
+          "x": 51,
+          "y": 88,
+          "label": "White Laced Boots",
+          "description": "Flat boots keep the short dress simple and young."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "moment": "Farewell",
+    "brand": "Chanel",
+    "designer": "Karl Lagerfeld",
+    "era": "2010s",
+    "politics": "Class & Taste",
+    "theories": "Signs and Myths (Barthes) | Hauntology (Fisher)",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Knit & Jersey | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Topographic Layering",
+    "format": "Runway | Immersive Set"
+  },
+  "notes": {
+    "provenance": "Chanel presented this collection on 5 March 2019 at the Grand Palais in Paris. Karl Lagerfeld had died in February at the age of 85. He had led the design of the house since 1983, and he had prepared the clothes together with Virginie Viard, the director of the studio.\n\nInside the glass hall stood a village in the Alps. There were wooden chalets with smoking chimneys, fir trees, skis against the walls and deep white snow. The models gathered in front of the houses, and everybody kept silent for a minute. After that the voice of Lagerfeld was heard from a recording.\n\nThe first looks were wide trousers and long coats in big checks (looks 1 and 2). Sheer blouses met heavy skirts (look 3). Knitwear with patterns from the north came with boots of shearling (looks 5 and 6). In the middle the colours became loud, with pink, purple and red. Near the end everything turned white, and the short skirts looked like snowballs (look 15).\n\nThe last walk was accompanied by the song Heroes. Some models cried, and the guests stood up to applaud. Each of them took home a drawing of Lagerfeld with Coco Chanel and the words \"The beat goes on\".",
+    "strategy": "A house that loses its designer after 36 years has a simple problem. The customers must not feel that the shop has closed.\n\nChanel answered quickly. Virginie Viard, who had led the studio beside Lagerfeld, took over, and nobody from outside was called. This show was the first public proof of that answer. It was full of things that people already buy, for example tweed coats, chain bags, knitwear and warm boots. It did not try to surprise. In a moment of doubt this was the right kind of boredom.\n\nThe figures support the choice. The sales of Chanel in 2019 were 12.3 billion dollars, after 11.28 billion in the year before. The operating profit rose by almost 17 percent to 3.49 billion. Ready-to-wear grew by 28 percent and was the best line of the house. The company itself pointed to this number when it said that the change had gone well. We must be careful, because one year contains several collections, and prices and new shops also play a part. The house did not publish the result of this single collection.\n\nOur verdict is that the show was a careful and successful handover. It protected the most valuable thing that Chanel owns, which is the feeling that it will always be there. The price was a lack of new ideas, and that bill arrives later.",
+    "critique": "This is not Lagerfeld's most exciting collection, but it is one of his most graceful, and we are glad that it was the last.\n\nThe beginning is excellent. In look 1 the houndstooth coat is as wide as a blanket and the checked trousers fall over the shoe. Two patterns should fight here, and instead they walk together. Look 2 has the same calm. The brown squares look like something that a farmer could wear, until we see the soft white blouse. These clothes are warm, large and comfortable, and still they have style. For a house with so many tight little suits this is a real pleasure.\n\nThe middle is weaker. The shining purple suit (look 9) and the pink cape (look 10) are cheerful, but they seem to come from another party. The bags with the big logo speak too loudly after a minute of silence.\n\nThe snow set is beautiful and a little too sweet. It shows a holiday that only a few people can pay for, and it hides the sadness of the day behind a postcard. Perhaps this lightness was the point, but we would have liked one darker moment.\n\nThe white looks at the end bring everything back. Look 15 is short, round and light, and it is almost silly. A goodbye that ends with a snowball is better than one that ends with a monument.",
+    "theory": "Ernst Kantorowicz was a historian of the Middle Ages, born in Posen, who later taught in America. His best-known book, The King's Two Bodies, appeared in 1957.\n\nIt begins with a strange idea of English lawyers in the sixteenth century. They said that a king has two bodies. The first is natural. It can be a child, it can be ill, and one day it dies. The second is the body of the office. Nobody can see or touch it, and it never dies. When the first body ends, the second moves at once into another person. This is why people could call out that the king was dead and in the same breath wish the king a long life. We know something similar from daily life. A teacher retires, and on Monday the class still has a teacher.\n\nThe show can be read as such a moment. The natural body of the designer was gone, and the minute of silence was for him. But the voice from the recording, the tweed and the chain bags belong to the other body, which is called Chanel. In looks 1 to 4 the cut is so familiar that we cannot say where Lagerfeld ends and where Viard begins. This is not a mistake. The office must look the same on the day of the change, because otherwise the people begin to doubt it. The drawing with the words \"The beat goes on\" says this almost openly.\n\nThe comparison also has a weak point. A king receives the office by birth and law. A designer is hired, and the owners may choose again. Lagerfeld himself was the second great body in this house, after Coco Chanel, and he changed her style a great deal. So the office is not as eternal as the ceremony wants us to believe."
+  },
+  "vibes": [
+    "farewell show",
+    "everyday places recreated",
+    "tartan and checks",
+    "famous finale",
+    "bold colour"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/chanel/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Chanel Fall 2019 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2019-03-05",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/chanel"
+    },
+    {
+      "title": "Chanel Fall 2019 Ready-to-Wear, runway photographs",
+      "publication": "Vogue Runway",
+      "date": "2019-03-05",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/chanel/slideshow/collection"
+    },
+    {
+      "title": "Karl Lagerfeld's Final Chanel Show Was a Snowy Winter Wonderland",
+      "author": "Lucy Wood",
+      "publication": "Marie Claire",
+      "date": "2019-03-05",
+      "type": "article",
+      "url": "https://marieclaire.com/fashion/a26643260/karl-lagerfeld-final-chanel-show-winter-wonderland"
+    },
+    {
+      "title": "In its third-ever financial report, Chanel says it generated $12.8 billion in sales in 2019",
+      "publication": "The Fashion Law",
+      "date": "2020-06-18",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/in-third-ever-financial-report-chanel-says-it-generated-12-8-billion-in-sales-in-2019/"
+    },
+    {
+      "title": "The King's Two Bodies: A Study in Medieval Political Theology",
+      "author": "Ernst Kantorowicz",
+      "publication": "Princeton University Press",
+      "date": "1957",
+      "type": "book",
+      "url": "https://press.princeton.edu/isbn/9781400880782"
+    },
+    {
+      "title": "Kantorowicz and the king's 2 bodies",
+      "publication": "University of Oregon",
+      "type": "article",
+      "url": "https://pages.uoregon.edu/kimball/Kantorowicz.htm"
+    }
+  ]
+}
