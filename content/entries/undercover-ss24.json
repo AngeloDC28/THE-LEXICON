@@ -1,0 +1,479 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "undercover-ss24",
+  "title": "Undercover SS 2024",
+  "subtitle": "Deep Mist",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Jun Takahashi covered suits and paintings with thin veils in a dark car park in Paris. At the end three dresses glowed like lamps, with roses and living butterflies inside. The picture went around the world, and an apology followed.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Flower Below the Cloth",
+          "description": "A pink flower lies behind the thin surface of the lapel."
+        },
+        {
+          "x": 51,
+          "y": 49,
+          "label": "Dark Pieces at the Hem",
+          "description": "Small black shapes rest inside the jacket like lost things."
+        },
+        {
+          "x": 57,
+          "y": 36,
+          "label": "Two Layers of White",
+          "description": "The veil makes the seams and pockets look far away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 50,
+          "label": "Trench Coat Like Smoke",
+          "description": "The thin brown coat shows the pale clothes below it."
+        },
+        {
+          "x": 56,
+          "y": 32,
+          "label": "Small Red Shapes",
+          "description": "Red pieces are caught between the two layers."
+        },
+        {
+          "x": 49,
+          "y": 94,
+          "label": "High Pale Platform",
+          "description": "A thick sole gives weight to the light coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 24,
+          "label": "Spiders on the Collar",
+          "description": "Small dark spiders seem to climb over the lapels."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Veil Over the Suit",
+          "description": "Black gauze turns the grey jacket into a shadow."
+        },
+        {
+          "x": 63,
+          "y": 66,
+          "label": "Loose Coat Tails",
+          "description": "The open coat moves away from the narrow suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Open White Sleeves",
+          "description": "The sleeves stand off like small folded wings."
+        },
+        {
+          "x": 46,
+          "y": 55,
+          "label": "Veiled Work Trousers",
+          "description": "Green gauze covers simple trousers with side pockets."
+        },
+        {
+          "x": 72,
+          "y": 62,
+          "label": "Floating Side Panels",
+          "description": "Thin green cloth trails behind the trousers at each step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 23,
+          "label": "Painted Sky",
+          "description": "A bright blue landscape begins at the collar."
+        },
+        {
+          "x": 39,
+          "y": 42,
+          "label": "Pink Tree Trunk",
+          "description": "One pink stripe divides the picture from top to hem."
+        },
+        {
+          "x": 56,
+          "y": 56,
+          "label": "Turned Painted Head",
+          "description": "A large face from the painting lies on its side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Scene in Small Pieces",
+          "description": "People and colours are cut apart by the folds."
+        },
+        {
+          "x": 43,
+          "y": 67,
+          "label": "Yellow Painted Leg",
+          "description": "A strip of the picture runs down the trousers."
+        },
+        {
+          "x": 62,
+          "y": 63,
+          "label": "Loose Yellow Band",
+          "description": "A free piece of cloth hangs outside the print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Man in a Dark Suit",
+          "description": "A painted figure floats over the front of the shirt."
+        },
+        {
+          "x": 26,
+          "y": 66,
+          "label": "Trailing Painted Cloth",
+          "description": "The wide shirt ends in long uneven points."
+        },
+        {
+          "x": 45,
+          "y": 79,
+          "label": "Clear Yellow Trousers",
+          "description": "The thin trousers repeat the yellow of the painting."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Figure in Blue",
+          "description": "A painted figure with tall ears looks out of the top."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Skirt Like Water",
+          "description": "Light and dark blue run into each other."
+        },
+        {
+          "x": 47,
+          "y": 87,
+          "label": "Yellow Laced Shoes",
+          "description": "Bright shoes break the cool blue of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Velvety Flower Jacket",
+          "description": "Cream flowers cover a dark and boxy jacket."
+        },
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Red Border",
+          "description": "A red line runs down both sides of the opening."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Black Gauze Skirt",
+          "description": "We can see shorts with flowers through the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Suit Inside a Suit",
+          "description": "A thin black jacket covers a solid black one."
+        },
+        {
+          "x": 32,
+          "y": 57,
+          "label": "Small Black Bag",
+          "description": "The shiny bag is the hardest thing in the look."
+        },
+        {
+          "x": 33,
+          "y": 75,
+          "label": "Tails of Mist",
+          "description": "Long thin ends follow the trousers through the air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Pale Shoulder Veil",
+          "description": "A light cape makes the plain shirt look half erased."
+        },
+        {
+          "x": 35,
+          "y": 41,
+          "label": "Bag With Metal Studs",
+          "description": "The small bag shines against the dull grey."
+        },
+        {
+          "x": 43,
+          "y": 60,
+          "label": "Broken Trouser Line",
+          "description": "The veil stops at the knee and shows the wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Shaggy Black Top",
+          "description": "Long threads make the top look like fur."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Woven Portrait",
+          "description": "A blurred head appears on the thick skirt."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Heavy Chain",
+          "description": "Large links lie on the soft black threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Red Woolly Top",
+          "description": "The short top has a surface like a carpet."
+        },
+        {
+          "x": 42,
+          "y": 52,
+          "label": "Face Without Eyes",
+          "description": "Blond hair and red lips frame an empty face."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Red Border at the Hem",
+          "description": "The skirt ends in the colour of the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Smooth Black Bodice",
+          "description": "Plain satin makes the garden below look brighter."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "White Silk Roses",
+          "description": "The flowers sit inside a clear black skirt."
+        },
+        {
+          "x": 42,
+          "y": 60,
+          "label": "Clear Band",
+          "description": "An empty strip at the hem shows how the skirt is built."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Lamp in the Skirt",
+          "description": "Warm light falls from the waist onto the flowers."
+        },
+        {
+          "x": 43,
+          "y": 51,
+          "label": "Pale Roses",
+          "description": "Flowers and leaves stand at the bottom like in a garden."
+        },
+        {
+          "x": 64,
+          "y": 37,
+          "label": "Tulle Over the Case",
+          "description": "Thin dark folds soften the hard transparent box."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/undercover-ss24/undercover-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Simple Strapless Top",
+          "description": "The pale bodice catches the light from the skirt below."
+        },
+        {
+          "x": 53,
+          "y": 52,
+          "label": "Pink Roses in Light",
+          "description": "The flowers glow behind a thin white veil."
+        },
+        {
+          "x": 60,
+          "y": 42,
+          "label": "Round Glowing Case",
+          "description": "The skirt keeps its shape because it is a closed box."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Undercover",
+    "designer": "Jun Takahashi",
+    "era": "2020s",
+    "politics": "The Body | Ecology & Resources",
+    "theories": "Affect Theory | Radical Romanticism | Ecocriticism (The Anthropocene)",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Prints, Checks & Patchwork | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Membrane and Transparency | Topographic Layering | Suspended Drape",
+    "format": "Runway | Site-Specific",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Jun Takahashi started Undercover in Tokyo in 1990, while still a student. The collection for spring 2024 is called Deep Mist. It was shown in Paris in late September 2023, in a car park with bare concrete pillars. Broken chandeliers lay on the floor under dark tulle, and their lamps were still burning.\n\nTakahashi made the clothes in a time of grief. Many of them are ordinary things, such as a suit, a trench coat, a shirt or cargo trousers, but each one wears a second skin of transparent cloth. Between the layers there are small objects. We can find flowers of silk, playing cards, razors and spiders, and we can also see how a jacket is built inside.\n\nTwo kinds of painting appear on the clothes. The bright scenes come from the German painter Neo Rauch. The heads without eyes come from pictures that Takahashi painted for an exhibition in Tokyo.\n\nAt the end the lights went out. Three strapless dresses came slowly out of the dark. Each skirt was a closed transparent case with light, roses and living butterflies inside, and soft tulle lay over it. An animal rights group complained, and Takahashi answered with a letter of apology and a promise not to use living animals again. One of these dresses is now in the Metropolitan Museum of Art in New York.",
+    "strategy": "Undercover is not part of a large luxury group. It is run from Tokyo, and this gives the designer freedom but not much protection.\n\nIn an interview from 2015 Takahashi was open about it. The designer said that making money was not the first interest, and that this sometimes led to problems. Most of the income came from Japan, where simpler and cheaper pieces sell well. Work with Nike since 2010 and with Uniqlo helped the company in difficult times. The runway in Paris therefore has a special task. It keeps the name important, so that the T-shirts, the sports shoes and the partners at home become more interesting.\n\nDeep Mist does this job very well. Three dresses that nobody can buy were seen by people who had never heard of the label. The museum gave them a second life. Behind them there are also things for a shop, such as the jackets with veils, the printed shirts and the yellow hoodies.\n\nThe butterflies are the weak point. A small company needs a good name more than anything else, and the living animals put it at risk for one beautiful minute. The quick apology limited the damage.\n\nWe found no sales figures, so nobody outside can measure the result. Our verdict is that the show was worth the effort for a label of this size. But the same glow with butterflies made of silk would have cost less trust.",
+    "critique": "This is the most beautiful collection that we have seen from Takahashi, and the famous dresses are not even the main reason.\n\nThe real invention is the veil. In look 10 a black suit wears another black suit made of almost nothing. The thin tails move after the body, like something that cannot leave. In look 2 the trench coat is so light that we see the shirt, the pockets and small red shapes below it. A normal coat hides a person. This one shows what the person carries around.\n\nThe paintings are also used with care. Look 7 lets a man in a dark suit float over the front of a wide shirt, and yellow paint seems to run into the trousers. The skirt with a face in look 13 is stranger. It is woolly like a toy, but the face has no eyes, and so it stays silent.\n\nLooks 15 and 16 are unforgettable. The skirts are small gardens with their own weather. Yet we cannot look at them without thinking about the insects. A butterfly in a lit box is a prisoner, however lovely the box may be. The idea was tenderness, and here it needed force. We think that this contradiction makes the image weaker and not deeper.\n\nThe middle of the show is a little long, because the veil returns many times. But grief also repeats itself, and we did not want the show to end earlier.",
+    "theory": "Robert Pogue Harrison is a professor of literature. In 2003 he published The Dominion of the Dead, a book about the ways in which the living stay connected with the people who died before them.\n\nHarrison starts from burial. He follows an old idea that to be human means to bury our dead. A grave gives the dead a place, and it gives us a place too, because we know where we come from. He also writes about grief. It can destroy a person, so every culture gives it a form, for example a song, a certain dress or a day in the year. Houses and small objects do the same work. Many families keep the coat of somebody who has died. Nobody wears it, but nobody can give it away, and sometimes a child puts a face into the sleeve.\n\nDeep Mist looks like a wardrobe of such coats. The suit in look 10 is covered as we cover furniture in a house where nobody lives now. In look 1 a flower and small dark pieces lie under the thin cloth of the jacket, and they look like things found in a pocket and kept. The skirt in look 15 goes further. It holds flowers, light and a closed lid, and so it is close to both a garden and a grave. In each case the clothes give grief a form that can walk.\n\nThere is a limit. Some readers of Harrison have said that he builds too much on old meanings of words, and that a theory about the dead often tells us more about its author. The same is true of our reading. Takahashi did not write a book about burial. And real butterflies are not symbols. They were alive, so the image of death was not only an image."
+  },
+  "vibes": [
+    "flowers",
+    "animals and nature",
+    "art and artists",
+    "famous finale",
+    "pictures on clothes"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/undercover/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Undercover Spring 2024 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2023-09-27",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/undercover"
+    },
+    {
+      "title": "Undercover Spring 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-09-27",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/undercover/slideshow/collection"
+    },
+    {
+      "title": "UNDERCOVER SS24 Is Faceless, Haunted, and Mystified",
+      "author": "Andrea Sacal",
+      "publication": "Hypebeast",
+      "date": "2023-09-27",
+      "type": "review",
+      "url": "https://hypebeast.com/2023/9/undercover-spring-summer-2024-paris-fashion-week-menswear-womenswear-runway"
+    },
+    {
+      "title": "Undercover's Jun Takahashi sent glowing terrariums down the runway at Paris Fashion Week",
+      "author": "Lea Zeitoun",
+      "publication": "Designboom",
+      "date": "2023-09-28",
+      "type": "article",
+      "url": "https://www.designboom.com/design/undercover-jun-takahashi-sent-glowing-terrariums-down-the-runway-at-paris-fashion-week-ss24-09-28-2023/"
+    },
+    {
+      "title": "PFW SS24: Undercover",
+      "author": "Nicole Pereira",
+      "publication": "The Glass Magazine",
+      "date": "2023-09-29",
+      "type": "review",
+      "url": "https://theglassmagazine.com/pfw-ss24-undercover/"
+    },
+    {
+      "title": "Ensemble, Undercover, spring/summer 2024 (Metropolitan Museum of Art, 2024.159a–e)",
+      "publication": "Objects of Desire, Pratt Institute School of Information",
+      "type": "catalogue",
+      "url": "https://omekas.prattsi.org/s/objects-of-desire/item/11446"
+    },
+    {
+      "title": "Jun Takahashi Reveals Undercover's Secrets To Success In Rare Interview",
+      "author": "Skylar Bergl",
+      "publication": "Complex",
+      "date": "2015-11-03",
+      "type": "article",
+      "url": "https://www.complex.com/style/2015/11/jun-takahashi-undercover-profile-business-of-fashion"
+    },
+    {
+      "title": "Fashion Brand Profile: Undercover",
+      "publication": "Umbrex",
+      "type": "article",
+      "url": "https://umbrex.com/resources/fashion-brand-profiles/undercover/"
+    },
+    {
+      "title": "You Can Take It With You",
+      "author": "W. S. Merwin",
+      "publication": "The New York Review of Books",
+      "date": "2004-04-08",
+      "type": "review",
+      "url": "https://www.nybooks.com/articles/2004/04/08/you-can-take-it-with-you/"
+    }
+  ]
+}

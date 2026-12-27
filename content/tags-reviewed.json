@@ -85,6 +85,15 @@
     "anatomy: Displaced Anatomy and Padding": "Collars slipped off the shoulders",
     "moment: New Creative Director": "first Balenciaga collection"
   },
+  "balenciaga-aw21": {
+    "materials: Metal & Hardware": "The high armour boots are real metal work",
+    "materials: Recycled & Found Materials": "A shaggy coat is made of old unused cloth that was cut into strips",
+    "materials: Distressed & Coated Fabrics": "Suits are already wrinkled, jeans are torn",
+    "theories: Hyperreality (Baudrillard)": "placed into the digital world",
+    "theories: Techno-Optimism and Accelerationism": "The game says that the future is a walk and not a war",
+    "anatomy: Architectural Shielding and Armour": "a yellow safety jacket meets the legs of a knight",
+    "anatomy: Monolithic Massing": "The dark blue coat could fit two people at once"
+  },
   "balenciaga-aw22": {
     "materials: Technical & Stretch Fabrics": "One tight red piece covers everything from neck to toe",
     "materials: Fur & Shearling": "Thick white hair makes the coat look like the snow itself",
@@ -340,6 +349,16 @@
     "theories: Bodily Autonomy and Transgression": "Variety should be accepted without shame",
     "theories: Consumer Culture & Capitalism": "the show, the gift and the product were one plan",
     "anatomy: Surface Erosion and Degradation": "jeans dissolve into a thin net in places"
+  },
+  "dior-aw00": {
+    "materials: Fur & Shearling": "strips of fur were knitted into sweaters",
+    "materials: Leather & Skins": "Its pages were printed on leather coats",
+    "materials: Prints, Checks & Patchwork": "Bleached denim met spotted prints",
+    "theories: Class Distinctions and Signalling": "The first scandal was about poor people",
+    "theories: Consumer Culture & Capitalism": "turned the noise into a product",
+    "theories: Postmodern Pastiche": "Galliano had invented a newspaper",
+    "anatomy: Suspended Drape": "Some of these dresses hung from gold chain links",
+    "anatomy: Topographic Layering": "small jackets with open edges were worn over pale pink skirts"
   },
   "dior-aw23": {
     "materials: Silk & Satin": "The raw silk catches the light along each fold",
@@ -611,6 +630,17 @@
     "theories: Consumer Culture & Capitalism": "It revived a struggling house",
     "anatomy: Linear Elongation": "long enough to cover the heel"
   },
+  "gucci-ss20": {
+    "materials: Cotton & Plant Fibres": "These first looks were all pale canvas",
+    "materials: Plastics, Vinyl & Rubber": "black vinyl collars",
+    "materials: Sequins, Crystals & Shine": "Flowers of Sequins",
+    "theories: Biopolitics and Surveillance (Foucault)": "a French thinker who wrote about the power over life and bodies",
+    "theories: Institutional Critique": "He called them total institutions",
+    "theories: Identity and Subjectivity": "we see how many small objects a self needs",
+    "anatomy: Sartorial Restriction": "some were straitjackets with buckles and very long sleeves",
+    "anatomy: Linear Elongation": "The plain dress has one colour and a very clean line",
+    "moment: Controversy": "it also gave the newspapers a scandal"
+  },
   "guo-pei-aw19": {
     "materials: Cotton & Plant Fibres": "Much of the pale fabric was made from the fibres of pineapple leaves",
     "materials: Feathers & Organic Matter": "The dress ends in a soft ring of feathers",
@@ -802,6 +832,16 @@
     "anatomy: Deconstructed Assembly": "constructed to look half-finished",
     "anatomy: Membrane and Transparency": "Sheer Black Yoke"
   },
+  "marc-jacobs-ss17": {
+    "materials: Leather & Skins": "There were metal coloured leather jackets",
+    "materials: Sequins, Crystals & Shine": "shoulders of blue and red sequins",
+    "materials: Silk & Satin": "Pale Satin Trousers",
+    "theories: Subcultural Resistance Theory": "of raves, of London clubs in the 1980s",
+    "theories: Identity and Subjectivity": "Black hairstyles are creative answers to problems that history has made",
+    "anatomy: Linear Elongation": "The models crossed it on enormous platform shoes",
+    "anatomy: Compressed Proportions": "tiny skirts and long striped socks",
+    "moment: Controversy": "The protest came at once"
+  },
   "margiela-aw00": {
     "materials: Wool & Tweed": "Double-Breasted Wool Coat",
     "materials: Denim": "Jeans were enlarged",
@@ -916,6 +956,15 @@
     "anatomy: Prosthetic Extension": "prosthetic legs commissioned",
     "anatomy: Sartorial Restriction": "buckled like medical corsetry"
   },
+  "mishra-ss20": {
+    "materials: Lace, Tulle & Sheers": "The base is mostly tulle and organza",
+    "materials: Sequins, Crystals & Shine": "landscapes made of tiny sequins",
+    "theories: Craft and Technology": "All of this was sewn by hand",
+    "theories: Ecocriticism (The Anthropocene)": "The designer started to think about the nature that children may lose",
+    "anatomy: Topographic Layering": "Leaves in Layers",
+    "anatomy: Membrane and Transparency": "We can see the leg between the blue stripes",
+    "moment: Debut": "The first couture show"
+  },
   "missoni-aw17": {
     "materials: Knit & Jersey": "The company made hundreds of its own version in its zigzag knit",
     "materials: Wool & Tweed": "A checked trouser suit was worn over a knitted top",
@@ -961,6 +1010,15 @@
     "anatomy: Tailored Rigidity": "Quilted Pale Blue Jacket",
     "anatomy: Monolithic Massing": "giant bows and trains",
     "moment: New Creative Director": "first collection for Moschino"
+  },
+  "moschino-ss21": {
+    "materials: Silk & Satin": "Smooth satin falls straight to a border of feathers",
+    "materials: Lace, Tulle & Sheers": "The large skirt needs many layers of thin tulle",
+    "theories: Craft and Technology": "Every one of the 40 looks was first made for a human body",
+    "theories: Deconstructionist Logic (Derrida)": "Scott also turned the clothes inside out",
+    "theories: Narrative Curation": "More than a dozen other puppets sat in the front row as famous editors",
+    "anatomy: Deconstructed Assembly": "Seams, tapes, corset bones and pieces of lining lie on the outside",
+    "anatomy: Historical Pastiche": "make the great couture shapes look fresh again"
   },
   "mowalola-ss27": {
     "materials: Leather & Skins": "snakeskin suits",
@@ -1246,6 +1304,17 @@
     "anatomy: Anatomical Interaction": "six-pack muscles",
     "anatomy: Prosthetic Extension": "Gold is used as sculpture"
   },
+  "schiaparelli-ss23": {
+    "materials: Fur & Shearling": "covered with false fur made of wool and silk",
+    "materials: Velvet": "The velvet was painted with colours that change in the light",
+    "materials: Wood & Rigid Structures": "a stiff front made of thin pieces of wood",
+    "theories: Surrealism and the Uncanny": "but millions of people saw real animals",
+    "theories: Narrative Curation": "most of the collection follows this plan with three looks for each circle",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "the body changes its form without any padding that we can see",
+    "anatomy: Sartorial Restriction": "A person inside look 9 can hardly bend",
+    "anatomy: Tailored Rigidity": "The jacket of look 1 stands around the body like a vase",
+    "moment: Controversy": "Many people were angry"
+  },
   "serre-ss20": {
     "materials: Recycled & Found Materials": "used recycled materials",
     "materials: Plastics, Vinyl & Rubber": "plastic bottles recovered",
@@ -1333,6 +1402,18 @@
     "anatomy: Surface Erosion and Degradation": "hanging shreds",
     "moment: Debut": "made his Paris debut",
     "moment: Controversy": "shocked the audience"
+  },
+  "undercover-ss24": {
+    "materials: Lace, Tulle & Sheers": "each one wears a second skin of transparent cloth",
+    "materials: Prints, Checks & Patchwork": "Two kinds of painting appear on the clothes",
+    "materials: Feathers & Organic Matter": "roses and living butterflies inside",
+    "theories: Affect Theory": "Takahashi made the clothes in a time of grief",
+    "theories: Radical Romanticism": "The idea was tenderness",
+    "theories: Ecocriticism (The Anthropocene)": "A butterfly in a lit box is a prisoner",
+    "anatomy: Membrane and Transparency": "the trench coat is so light that we see the shirt",
+    "anatomy: Topographic Layering": "Between the layers there are small objects",
+    "anatomy: Suspended Drape": "The thin tails move after the body",
+    "moment: Controversy": "An animal rights group complained"
   },
   "valentino-aw22": {
     "materials: Sequins, Crystals & Shine": "sparkling tweed",

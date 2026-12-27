@@ -1,0 +1,482 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "marc-jacobs-ss17",
+  "title": "Marc Jacobs SS 2017",
+  "subtitle": "",
+  "year": 2017,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Marc Jacobs built a rave under thousands of small lights, with giant platforms, sequins and army jackets. All models wore wool dreadlocks in bright colours, and most of these models were white. The hair started an argument that is still useful today.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Fur on the Sleeves",
+          "description": "Grey fur makes the shoulders of the silver jacket huge."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Pale Satin Trousers",
+          "description": "The high trousers shine like water in the blue light."
+        },
+        {
+          "x": 48,
+          "y": 89,
+          "label": "Platform With Straps",
+          "description": "The sole is so thick that the foot stands on a tower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Lilac Satin Jacket",
+          "description": "Beads and metal thread draw curls on the lapel."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Silver Leather Trousers",
+          "description": "The narrow trousers look like liquid metal on the leg."
+        },
+        {
+          "x": 70,
+          "y": 48,
+          "label": "Lace at the Wrist",
+          "description": "Frills fall out of the sleeve like on an old uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 25,
+          "label": "Feathers on Tweed",
+          "description": "White feathers grow from the shoulder of the short jacket."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Clouds on Satin",
+          "description": "Soft shapes in grey and pink cover the trousers."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Black and White Stripes",
+          "description": "Below the knee the picture changes into bold lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Embroidered Picture",
+          "description": "Cactus, rose and rocks are sewn on the big sweater."
+        },
+        {
+          "x": 53,
+          "y": 22,
+          "label": "Shirt and Tie",
+          "description": "A neat yellow collar looks out of the hood."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "High Laced Boots",
+          "description": "Blue green boots climb almost to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 31,
+          "label": "Short Denim Jacket",
+          "description": "Pins and small flowers cover the dark denim."
+        },
+        {
+          "x": 43,
+          "y": 48,
+          "label": "Tiny Dark Skirt",
+          "description": "The skirt is short and has folds like shorts."
+        },
+        {
+          "x": 43,
+          "y": 70,
+          "label": "Socks in Many Colours",
+          "description": "Long stripes in red, yellow and pink fill the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 29,
+          "label": "Sequins on the Shoulder",
+          "description": "Red and blue sequins turn a sports jacket into a party."
+        },
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Zigzag of Colours",
+          "description": "Orange and grey pieces meet like arrows on the jacket."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "White Sport Socks",
+          "description": "Two stripes remind us of a school team."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Green Army Jacket",
+          "description": "The jacket has small puffed shoulders and round buttons."
+        },
+        {
+          "x": 46,
+          "y": 47,
+          "label": "Camouflage Skirt",
+          "description": "A pattern made for hiding becomes a miniskirt."
+        },
+        {
+          "x": 44,
+          "y": 68,
+          "label": "Socks With Studs",
+          "description": "Little metal flowers sit on the brown knit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 45,
+          "label": "Long Army Coat",
+          "description": "The green coat is open and has a printed lining."
+        },
+        {
+          "x": 53,
+          "y": 44,
+          "label": "Desert in Thread",
+          "description": "A sun and a cactus are embroidered on the stripes."
+        },
+        {
+          "x": 31,
+          "y": 64,
+          "label": "Brown Leather Bag",
+          "description": "The round bag swings on a short handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "White Biker Jacket",
+          "description": "Studs follow the edges of the clean white leather."
+        },
+        {
+          "x": 35,
+          "y": 51,
+          "label": "Large Tan Bag",
+          "description": "The simple bag hangs on a wide leather strap."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Green Work Trousers",
+          "description": "High trousers with side pockets come from the army."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Glittering Jacket",
+          "description": "Small flowers and sequins cover the short jacket."
+        },
+        {
+          "x": 46,
+          "y": 47,
+          "label": "Bright Red Jeans",
+          "description": "The jeans are high, narrow and very loud."
+        },
+        {
+          "x": 57,
+          "y": 55,
+          "label": "Leopard Patch",
+          "description": "A small piece of spotted cloth covers a hole."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Coat of Sequins",
+          "description": "Many colours change with every step under the lamps."
+        },
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Blue Fur Collar",
+          "description": "A dark blue collar closes the shining coat."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Painted Boots",
+          "description": "Red and yellow pictures cover the high boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 31,
+          "label": "Dark Camouflage Jacket",
+          "description": "The wide jacket falls loosely over the thin dress."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "White Ruffled Front",
+          "description": "Small frills and a black bow look almost old."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Boots Full of Pictures",
+          "description": "Lips, eyes and shapes are sewn over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Black and White Flowers",
+          "description": "Thick lines draw large flowers on the short coat."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pink Lace Dress",
+          "description": "A thin dress can be seen in the open coat."
+        },
+        {
+          "x": 43,
+          "y": 68,
+          "label": "Metal Coloured Boots",
+          "description": "Pieces of gold and green leather reach over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Rows of Small Hearts",
+          "description": "The knit changes its colour from line to line."
+        },
+        {
+          "x": 41,
+          "y": 45,
+          "label": "Moon on the Jeans",
+          "description": "A silver moon and stars decorate the violet denim."
+        },
+        {
+          "x": 59,
+          "y": 40,
+          "label": "Long Striped Scarf",
+          "description": "The thin scarf falls from the neck to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 34,
+          "label": "Patterned Sleeves",
+          "description": "Red and brown flowers fill the wide sleeves."
+        },
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Lilac Satin Bow",
+          "description": "Long ribbons hang down from the small collar."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Short Violet Skirt",
+          "description": "The full skirt stands out like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marc-jacobs-ss17/marc-jacobs-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 57,
+          "label": "Coat of Many Pieces",
+          "description": "Red, pink and brown pieces are sewn into one coat."
+        },
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Belt With Studs",
+          "description": "A black belt gives the wide coat a waist."
+        },
+        {
+          "x": 47,
+          "y": 94,
+          "label": "Red Platform",
+          "description": "The thick red sole lifts the whole figure."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Marc Jacobs",
+    "designer": "Marc Jacobs",
+    "era": "2010s",
+    "politics": "Race & Representation | Queer & Subculture",
+    "theories": "Subcultural Resistance Theory | Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Sequins, Crystals & Shine | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Linear Elongation | Compressed Proportions",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Marc Jacobs showed this collection on 15 September 2016 in the Hammerstein Ballroom in New York. Stefan Beckman had built a high dark stage and hung thousands of small lamps above it. The models crossed it on enormous platform shoes.\n\nThe clothes came from a night out. There were metal coloured leather jackets, satin trousers, sequins, tiny skirts and long striped socks. Between them stood quieter things like jeans, army jackets and hooded sweaters. The artist Julie Verhoeven drew pictures for the collection, and they were embroidered on sweaters, bags and shoes.\n\nEvery model wore dreadlocks made of wool. The hairdresser Guido used 12,500 pieces. They had been coloured by hand by Jena, a hairdresser from Florida. Guido spoke of Lana Wachowski, of raves, of London clubs in the 1980s and of young people in Harajuku. Black culture was not named.\n\nThe show had 52 looks, and fewer than ten were worn by models of colour. The protest came at once. Jacobs first answered that women of colour also straighten their hair. A few days later the designer wrote an apology for a lack of sensitivity, but also defended the freedom to be inspired. In 2017 Jacobs said in an interview that perhaps it had been insensitive.",
+    "strategy": "This show had to solve a difficult problem. In 2015 the company had closed Marc by Marc Jacobs, the cheaper line that many young people knew and bought. Analysts believed that it had brought up to 80 per cent of the sales in the shops. From then on one collection had to speak to rich clients and to students at the same time.\n\nWe can see this plan on the runway. Next to a coat full of sequins there are jeans, sweaters and army jackets. The drawings by Verhoeven connect both worlds, because the same picture can decorate an expensive boot and a simple sweatshirt.\n\nThe plan did not work well enough. By 2018 the sales in the shops were estimated at about 300 million dollars, only half of the figure three years before. The owner, LVMH, had once promised to bring the brand to the stock market, when its sales were about one billion dollars. This never happened. In 2017 Bernard Arnault said openly that the brand was a worry.\n\nThe argument about the hair did not cause these problems, which were older. But it did not help. Young customers were the group that the brand needed most, and many of them were the people who protested online.\n\nOur verdict is negative. The clothes tried to bring two lines together, and the show gave everybody something else to talk about.",
+    "critique": "The clothes are full of life, and the hair is a mistake. We think that both things are true, and that one does not excuse the other.\n\nJacobs is one of the best stylists in fashion, and it shows. In look 6 a sports jacket has shoulders of blue and red sequins and is worn with a neat shirt and tie. Look 11 puts a fur collar on a coat that glitters like oil on water. In look 16 a patchwork coat with a strong belt makes the 1970s look new. The shoes are absurd, and they are also the reason why every short skirt looks like a drawing.\n\nThe simple pieces are weaker. The army jackets and cargo trousers in looks 7 and 9 are good clothes, but on this stage they look like the things that somebody wore on the way to the party.\n\nNow to the hair. It was beautiful as colour and careless as an idea. When Black people wear dreadlocks, they have often been told that they look unprofessional, so this is not a neutral decoration. A designer may borrow, but should know the price that others have paid and should say their name. Here the list of inspirations was long, and the most important one was missing. The first answer made this worse, because it treated a question about history as a question about taste.\n\nWe would like to look at look 16 and think only about the coat. We cannot do it, and this is the fault of the show and not of the people who complained.",
+    "theory": "Kobena Mercer is a British scholar of art and Black culture. In 1987 he published the essay Black Hair/Style Politics, which looks at the Afro, at dreadlocks and at the conk, an old style of straightened hair.\n\nMercer takes hairstyles seriously. For him the care of hair is a cultural practice, a thing that people do with skill and with meaning. Hair grows by itself, but a haircut never does. Mercer argues that Black hairstyles are creative answers to problems that history has made, because racism has filled hair with judgements about what is good and what is bad. Many people know a small version of this. A person who is going to a job interview stands in front of the mirror and asks what the hair will say before the first word is spoken. For some people this question is much heavier than for others.\n\nOn this runway the hair has lost its question. In look 4 pink and white wool is piled up like whipped cream, and in look 10 it matches the red jeans. It becomes a colour among other colours, because it can be taken off after the show. The wearer never needs to explain it at work. The clothes know better how borrowing can be done. The army jacket in look 7 changes its meaning too, but few soldiers have been insulted because of a green jacket.\n\nWe have to be fair to Mercer as well. The essay is almost thirty years older than this show and does not speak about it. Mercer also warns against explaining hair only with psychology, as if straightened hair always told us what a person feels. Styles do travel. His essay helps us to ask what happens on the way, who gets the praise, and who had to pay before."
+  },
+  "vibes": [
+    "punk, grunge and club culture",
+    "hair as a statement",
+    "statement shoes",
+    "bold colour",
+    "clashing mixes"
+  ],
+  "photo_credit": "Umberto Fratini / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/marc-jacobs/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Marc Jacobs Spring 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2016-09-15",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/marc-jacobs"
+    },
+    {
+      "title": "Marc Jacobs Spring 2017 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2016-09-15",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/marc-jacobs/slideshow/collection"
+    },
+    {
+      "title": "Marc Jacobs Finally Responds To The Dreadlocks Controversy From Spring '17",
+      "author": "Alix Tunell",
+      "publication": "Refinery29",
+      "date": "2016-09-15",
+      "type": "article",
+      "url": "https://www.refinery29.com/2016/09/123351/marc-jacobs-white-models-dreadlocks-nyfw-ss17-photos"
+    },
+    {
+      "title": "Marc Jacobs Show Comes Under Fire For Featuring White Models With Dreadlocks",
+      "author": "Kate Samuelson",
+      "publication": "TIME",
+      "date": "2016-09-16",
+      "type": "article",
+      "url": "https://time.com/4496861/marc-jacobs-show-comes-under-fire-for-featuring-white-models-with-dreadlocks"
+    },
+    {
+      "title": "Marc Jacobs admits SS17 dreadlocks were 'insensitive'",
+      "author": "Dominic Cadogan",
+      "publication": "Dazed",
+      "date": "2017-08-08",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/37002/1/marc-jacobs-admits-ss17-dreadlocks-were-insensitive-cultural-appropriation"
+    },
+    {
+      "title": "'It cut itself off at the legs': What happened to Marc Jacobs",
+      "publication": "Glossy",
+      "date": "2018-04-19",
+      "type": "article",
+      "url": "https://www.glossy.co/fashion/it-cut-itself-off-at-the-legs-what-happened-to-marc-jacobs"
+    },
+    {
+      "title": "Black hair/style politics (abstract)",
+      "author": "Kobena Mercer",
+      "publication": "New Formations",
+      "date": "1987",
+      "type": "article",
+      "url": "https://journals.lwbooks.co.uk/newformations/vol-1987-issue-3/abstract-7704/"
+    },
+    {
+      "title": "FILM/TEACHING: Good Hair (and a Lesson Plan)",
+      "author": "Minh-Ha T. Pham and Mimi Thi Nguyen",
+      "publication": "Threadbared",
+      "date": "2009-08-05",
+      "type": "article",
+      "url": "https://threadbared.blogspot.com/2009/08/filmteaching-good-hair-and-lesson-plan.html"
+    },
+    {
+      "title": "The Black Hair Fantastic",
+      "author": "Rebecca Wanzo",
+      "publication": "The Common Reader, Washington University in St. Louis",
+      "date": "2021-03-02",
+      "type": "article",
+      "url": "https://commonreader.wustl.edu/the-black-hair-fantastic/"
+    }
+  ]
+}
