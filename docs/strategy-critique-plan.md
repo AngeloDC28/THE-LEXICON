@@ -218,3 +218,8 @@ outcome is reasoned from what can be seen, and move on.
   loverboy-aw19, kors-aw21, bottega-aw22, mdingi-ss23, etro-ss23,
   luar-aw23). Where no figures exist for a label the text says so. 198
   shows on the new format.
+- 2026-12-27: round 30, ten new shows written in this format from the
+  start (findikoglu-aw23, wun-ss24, gupta-ss24, collina-strada-aw24,
+  fang-aw24, valentino-ss25, lantink-aw25, balenciaga-ss26, loewe-ss26,
+  wooyoungmi-aw23). Where no figures exist for a label the text says so.
+  208 shows on the new format.

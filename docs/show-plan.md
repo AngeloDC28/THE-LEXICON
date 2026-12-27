@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (27 December 2026):** 198 on the site · 0 in progress · 84
-candidates · 282 in all. 36 candidates have a Vogue Runway gallery (8 of
+**Status (27 December 2026):** 208 on the site · 0 in progress · 74
+candidates · 282 in all. 26 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -111,7 +111,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (198)
+## On the site (208)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -272,19 +272,29 @@ Held, and why:
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
 | 2023 | AW | Fear of God | The eighth collection, the first runway show, at the Hollywood Bowl | fear-of-god-aw23 |
 | 2023 | AW | Luar | "Calle Pero Elegante" | luar-aw23 |
+| 2023 | AW | Dilara Findikoglu | "Not a Man's Territory" | findikoglu-aw23 |
+| 2023 | AW | Wooyoungmi | Menswear with smoke and fire prints | wooyoungmi-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2024 | SS | Undercover | The glowing dresses with live butterflies | undercover-ss24 |
+| 2024 | SS | Robert Wun | "For Love", couture | wun-ss24 |
+| 2024 | SS | Gaurav Gupta | Couture | gupta-ss24 |
 | 2024 | Couture SS | Maison Margiela | Artisanal, under the Pont Alexandre III, by John Galliano | margiela-ss24 |
 | 2024 | AW | Chloé | Chemena Kamali's first collection | chloe-aw24 |
+| 2024 | AW | Collina Strada | The fitness show | collina-strada-aw24 |
+| 2024 | AW | Susan Fang | Air and bubbles | fang-aw24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2025 | AW | Tom Ford | Haider Ackermann's first collection | tom-ford-aw25 |
 | 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
 | 2025 | AW | 5000 | Bootsy, the first runway show, in New York | 5000-aw25 |
 | 2025 | AW | Lagos Space Programme | Rock & Roll Consciousness | lagos-aw25 |
+| 2025 | AW | Duran Lantink | "Duranimal" | lantink-aw25 |
+| 2025 | SS | Valentino | Alessandro Michele's first show | valentino-ss25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
 | 2026 | SS | Patrick McDowell | The Lancashire Rose, the first ready-to-wear, in a former power station | mcdowell-ss26 |
 | 2026 | SS | Chanel | Matthieu Blazy's first collection | chanel-ss26 |
 | 2026 | SS | Christian Dior | Jonathan Anderson's first women's collection | dior-ss26 |
+| 2026 | SS | Balenciaga | Pierpaolo Piccioli's first show | balenciaga-ss26 |
+| 2026 | SS | Loewe | Jack McCollough and Lazaro Hernandez's first show | loewe-ss26 |
 | 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
 | 2026 | AW | Tolu Coker | Survivor's Remorse, the King in the front row | coker-aw26 |
 | 2026 | AW | Mithridate | The wisteria from Guangzhou, at Tate Britain | mithridate-aw26 |
@@ -321,7 +331,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (36)
+## Candidates with a Vogue Runway gallery (26)
 
 ### 1990s (0)
 
@@ -348,20 +358,11 @@ All the 1990s candidates are on the site.
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
 
-### 2020s (10)
+### 2020s (1)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 77 | Dilara Findikoglu | "Not a Man's Territory", AW23 | 35 · Filippo Fior / Gorunway.com | [The Impression](https://theimpression.com/dilara-findikoglu-fall-2023-fashion-show-review/) |
-| 80 | Robert Wun | "For Love", couture SS24 | 25 · Courtesy of Robert Wun | [Whitewall](https://whitewall.art/?p=111235) |
-| 81 | Gaurav Gupta | Couture SS24 | 32 · Oryx Production / Courtesy of brand | [WWD via Yahoo](https://ca.style.yahoo.com/gaurav-gupta-couture-spring-2024-172321188.html) |
-| 83 | Collina Strada | AW24, the fitness show | 38 · Daniele Oberrauch / Gorunway.com | [CFDA](https://cfda.com/news/collina-strada-fall-winter-2024/) |
-| 84 | Susan Fang | AW24 | 32 · Umberto Fratini / Gorunway.com | [Country & Town House](https://www.countryandtownhouse.com/style/fashion/susan-fang-aw24-interview) |
-| 85 | Valentino by Alessandro Michele (2nd) | First collection, SS25 | 86 · Courtesy of Valentino | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/valentino) |
 | 86 | Shushu/Tong | Tenth-anniversary show, SS25, Shanghai | 60 · Courtesy of Shushu/Tong | [NSS Magazine](https://www.nssmag.com/en/article/40609) |
-| 88 | Duran Lantink | "Duranimal", AW25 | 54 · Umberto Fratini / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/3/duran-lantink-fw25-duranimals-paris-fashion-week-runway-collection) |
-| 91 | Balenciaga by Pierpaolo Piccioli (2nd) | First collection, SS26 | 54 · Isidore Montag / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga) |
-| 92 | Loewe by Jack McCollough and Lazaro Hernandez (2nd) | First collection, SS26 | 55 · Umberto Fratini / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe) |
 
 ### Controversial and badly received (3)
 
@@ -376,11 +377,10 @@ All the 1990s candidates are on the site.
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 
-### Filling the gaps (4)
+### Filling the gaps (3)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 112 | Wooyoungmi | Menswear AW23 (South Korea) | 48 · Daniele Oberrauch / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/1/wooyoungmi-fall-winter-2023-collection-mens-paris-fashion-week-runway) |
 | 113 | Cecilie Bahnsen | "Hana-Bi", the tenth-anniversary show, Copenhagen, SS26 | 33 · Daniele Schiavello / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/8/cecilie-bahnsen-10-year-anniversary-collection-runway-copenhagen-fashion-week-info) |
 | 114 | Ashi Studio | "Ink Sculpture", couture SS24 (Saudi Arabia) | 21 · no credit on the first photo | [The National](https://www.thenationalnews.com/lifestyle/luxury/2024/01/25/saudi-fashion-label-ashi-studio-presents-ink-sculpture-haute-couture-show-in-paris) |
 | 115 | Barragán | SS23 (Mexico) | 27 · Daniele Oberrauch / Gorunway.com | [Remezcla](https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/) |
@@ -476,8 +476,14 @@ Rick Owens AW15, Oscar de la Renta AW17, Kiko Kostadinov SS19, Charles Jeffrey
 Loverboy AW19, Michael Kors AW21, Bottega Veneta AW22, Lukhanyo Mdingi SS23,
 Etro SS23 and Luar AW23. The nudity in Rick Owens AW15 is told in the text and
 is not among the photos. The owner asked for rounds of ten from here on.
-Two of the 198 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 196 shows.
+
+Round 30 (27 December 2026) added Dilara Findikoglu AW23, Wooyoungmi AW23,
+Robert Wun SS24 and Gaurav Gupta SS24 (both couture), Collina Strada AW24,
+Susan Fang AW24, Valentino SS25, Duran Lantink AW25, Balenciaga SS26 and Loewe
+SS26. The rubber chests in Duran Lantink AW25 are told in the text and are not
+among the photos.
+Two of the 208 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
+since 27 December 2026, so the site lists 206 shows.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

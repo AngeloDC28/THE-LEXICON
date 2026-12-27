@@ -1,0 +1,199 @@
+{
+  "id": "wun-ss24",
+  "checked": "2026-12-27",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun/slideshow/collection",
+    "credit": "Courtesy of Robert Wun",
+    "ids": [
+      "65b3f2725fe58631327394a1",
+      "65b3f2723507acafb1973d06",
+      "65b3f2712a26ad5902ba4534",
+      "65b3f275ec0165406101e47b",
+      "65b3f2767e7951b63b3a45b9",
+      "65b3f27551ed6af5492bacfb",
+      "65b3f27a7e7951b63b3a45bb",
+      "65b3f279a7b37770ca5e8c1b",
+      "65b3f27a23fc3785fa6aca7a",
+      "65b3f27d9d3f4040b1bf1b29",
+      "65b3f27e3c86c51c21391528",
+      "65b3f27e3c86c51c21391529",
+      "65b3f280b512ea021d81fba5",
+      "65b3f2837e7951b63b3a45bd",
+      "65b3f283e4dddcd6be4b366f",
+      "65b3f283e087698b89c18b66",
+      "65b3f287abe001b4b04ca6e8",
+      "65b3f28723fc3785fa6aca7c",
+      "65b3f2878b9e574f12ce2b2c",
+      "65b3f28bec0165406101e47f",
+      "65b3f28b1046d3bb3fbdbcc6",
+      "65b3f28b51ed6af5492bacfe",
+      "65b3f28e5fe58631327394a6",
+      "65b3f28ff556219344d20451",
+      "65b3f28fa7b37770ca5e8c1e"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "fb00f140f4c0fc40f360e4b0e4b0f970f960fcd8fcd8f8c0f9c0f8e0f968c0f8"
+    },
+    {
+      "look": 2,
+      "h": "ff00fe80f4c0fcc0f130e558e558f170f160d330d330e318e278f960e1788038"
+    },
+    {
+      "look": 3,
+      "h": "f1e0ff00ff84f0e0fe00f720f700ee80fe80f600ee00ed08fd20f920f1b0c0f8"
+    },
+    {
+      "look": 6,
+      "h": "f861ff00f680f710ef80db30d334e120e960c860f8c0c960d2b0e0b8e0f811e0"
+    },
+    {
+      "look": 7,
+      "h": "fc80ff00fb20f700ec80e4c4ec72f172f060f168f0e8f0e898e498ec18e759f9"
+    },
+    {
+      "look": 9,
+      "h": "fc40ff80ff80fe10ee08ef24ef30ef90ef92ef32dd32df30ff41cd34cd76e167"
+    },
+    {
+      "look": 10,
+      "h": "fe80fd40fb20ff20f730f130f8e0e960f860f0e0f1a0e2f8e4d8e53cc62c03ec"
+    },
+    {
+      "look": 11,
+      "h": "fd00fb00fec0f0e0c3e089e08760ccf0ecd8f4e0e4e0f4e0f060f060f060f1f8"
+    },
+    {
+      "look": 12,
+      "h": "fcc0fb30ee80dcc4d924db24eb24ff08ff80fda4dd00df40fec0fc60837886fc"
+    },
+    {
+      "look": 14,
+      "h": "f8c0f700f680eec8fd84d924fe20ff20ff00ff00f600f600e780e480e6f081fc"
+    },
+    {
+      "look": 17,
+      "h": "fe80ff00fb20f710ef08fb24fe80faa0da60d960d960d820f3b0e318c37c91ec"
+    },
+    {
+      "look": 18,
+      "h": "ff00fc00fd40fb20f330e4c8e4c8e158f2d0f2b0e060e960f8c0fcc0e0ecc167"
+    },
+    {
+      "look": 20,
+      "h": "fcc0fd00fb20ef88fb04fb22ef32f6d2f6b2e7b2f7b0f698fe98f6b0f2379863"
+    },
+    {
+      "look": 22,
+      "h": "f400ff00fc40f310e330ed58c698c9b8c92cc864f860f8c0f960f070f0f019eb"
+    },
+    {
+      "look": 23,
+      "h": "fc80f300f620ec90fe48fb24ff84f680f600f600fb00fb00fd00fd30f83480fe"
+    },
+    {
+      "look": 24,
+      "h": "f980f6c0fe00f980f680ff08f648f6c8fce8fda0f390f390f390e398e59881b8"
+    }
+  ],
+  "photos_verified": "2026-12-27",
+  "claims": [
+    {
+      "claim": "Designer of this show: Robert Wun",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun",
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+      ]
+    },
+    {
+      "claim": "Born in Hong Kong, works in London, label started in 2014",
+      "in": "provenance",
+      "sources": [
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears",
+        "https://jingdaily.com/posts/paris-couture-week-the-rebirth-of-robert-wun"
+      ]
+    },
+    {
+      "claim": "Special prize of 100,000 euros in Paris in 2022, and the first couture show Fear in January 2023, announced to him in November",
+      "in": "provenance",
+      "sources": [
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+      ]
+    },
+    {
+      "claim": "The first show was built on accidents such as stains, burns and rain",
+      "in": "provenance",
+      "sources": [
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+      ]
+    },
+    {
+      "claim": "This was the second show in the couture week, marked ten years of the label and was made in a spirit of thanks",
+      "in": "summary, provenance, strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun"
+      ]
+    },
+    {
+      "claim": "Ideas came from favourite horror stories",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun"
+      ]
+    },
+    {
+      "claim": "A black gown with crystals like rain, a wedding dress with red spatters and a finale with a human figure attached",
+      "in": "summary, provenance, critique, theory, hotspots",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun"
+      ]
+    },
+    {
+      "claim": "Selling through shops was tried and given up, and pieces are made to order",
+      "in": "strategy",
+      "sources": [
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+      ]
+    },
+    {
+      "claim": "Wun said that the business is obsessed with growing and asked what couture can do that ready-to-wear cannot",
+      "in": "strategy",
+      "sources": [
+        "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+      ]
+    },
+    {
+      "claim": "Burnt wide hats and umbrella pieces come back, and fans in China like the repetition",
+      "in": "strategy",
+      "sources": [
+        "https://jingdaily.com/posts/paris-couture-week-the-rebirth-of-robert-wun"
+      ]
+    },
+    {
+      "claim": "Noël Carroll: monsters are impossible for science, dangerous and impure, because they mix categories",
+      "in": "theory",
+      "sources": [
+        "https://caitlinduffy.hcommons.org/2018/07/09/the-philosophy-of-horror-or-paradoxes-of-the-heart-1990/"
+      ]
+    },
+    {
+      "claim": "Noël Carroll: curiosity explains why people enjoy horror, and a thought is enough to cause fear",
+      "in": "theory",
+      "sources": [
+        "https://caitlinduffy.hcommons.org/2018/07/09/the-philosophy-of-horror-or-paradoxes-of-the-heart-1990/"
+      ]
+    },
+    {
+      "claim": "Photographs show 16 looks from the runway",
+      "in": "provenance, hotspots",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun/slideshow/collection"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": []
+}

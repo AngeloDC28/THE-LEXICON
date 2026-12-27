@@ -1,0 +1,405 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "findikoglu-aw23",
+  "title": "Dilara Findikoglu AW 2023",
+  "subtitle": "Not a Man’s Territory",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "In a London chapel Dilara Findikoglu sent out women in chains, corsets and finally a dress covered with old knives. The show answered the protests in Iran and said that nobody else may decide about a woman's body.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 22,
+          "label": "High Black Collar",
+          "description": "The knitted top closes at the throat and has small raised shoulders."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Window at the Waist",
+          "description": "A thin piece of cloth shows where a corset would sit."
+        },
+        {
+          "x": 67,
+          "y": 43,
+          "label": "Long Shiny Gloves",
+          "description": "The black gloves are smooth like oil and reach over the elbow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 28,
+          "label": "Chains on the Blazer",
+          "description": "Chains and pins hang from the dark jacket like strange medals."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Laced Corset",
+          "description": "A black corset is tied over the white shirt."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Torn Mini Skirt",
+          "description": "The hem is open and rough, and more chains swing over it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 20,
+          "label": "Pink Fluffy Jacket",
+          "description": "The short jacket has high round shoulders and long soft hair."
+        },
+        {
+          "x": 63,
+          "y": 31,
+          "label": "Red Gloves",
+          "description": "The bright red hands look as if they had touched something forbidden."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Skirt With Scars",
+          "description": "The pale wool is torn open and held together by small metal parts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "One Long Zip",
+          "description": "The zip runs from the collar down to the open hem."
+        },
+        {
+          "x": 35,
+          "y": 27,
+          "label": "Wide Leather Shoulders",
+          "description": "The black leather makes the upper body broad like a wall."
+        },
+        {
+          "x": 33,
+          "y": 60,
+          "label": "Laces at the Side",
+          "description": "Thin cords pull the dress together and hang down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 28,
+          "label": "Wild White Coat",
+          "description": "The long curls look like the coat of a mountain sheep."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Hard Leather Belt",
+          "description": "A black corset belt gives the wild coat a very small waist."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Pale Thin Socks",
+          "description": "Light socks in open shoes make the end of the look fragile."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Chain Around the Waist",
+          "description": "Fine metal chains hang over the hip like loose jewellery."
+        },
+        {
+          "x": 31,
+          "y": 48,
+          "label": "Red to the Fingers",
+          "description": "The gloves have the same red as the dress and hide the hands."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Long Red Folds",
+          "description": "The soft cloth falls straight to the floor in deep folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "White Inside",
+          "description": "The white top with lace seems to climb out of the grey dress."
+        },
+        {
+          "x": 46,
+          "y": 46,
+          "label": "Grey Wool Dress",
+          "description": "Cloth for an office suit has become a very short dress."
+        },
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Long Cream Gloves",
+          "description": "The gloves belong to a ball, not to the grey wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Round Denim Shoulders",
+          "description": "The sleeves rise at the shoulder like those of an old portrait."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Zip and Seams",
+          "description": "The dark denim is cut close like a corset."
+        },
+        {
+          "x": 48,
+          "y": 54,
+          "label": "Black Fringe",
+          "description": "Loose threads fall from the hem of the short skirt like feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Black Satin Jacket",
+          "description": "The smooth jacket closes with a zip up to the chin."
+        },
+        {
+          "x": 43,
+          "y": 50,
+          "label": "Grey Cloth Around the Hip",
+          "description": "A band of cloth is pulled across the body and tied."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "White Ruffled Hem",
+          "description": "The light skirt looks like a petticoat from another century."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Metal at the Throat",
+          "description": "A collar of silver parts sits tightly around the neck."
+        },
+        {
+          "x": 45,
+          "y": 41,
+          "label": "Pins in a Row",
+          "description": "Dark pins hang in small groups on the white cloth."
+        },
+        {
+          "x": 72,
+          "y": 70,
+          "label": "Coat on the Floor",
+          "description": "A grey coat with pink lining is dragged behind like a memory."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Dark Soft Sweater",
+          "description": "The wide top looks like something for a quiet day at home."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Pink Laced Corset",
+          "description": "The corset is worn over the sweater, where everybody can see it."
+        },
+        {
+          "x": 68,
+          "y": 75,
+          "label": "Dragged Grey Coat",
+          "description": "The heavy coat is pulled along the floor and not worn."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 16,
+          "label": "Tall Black Feathers",
+          "description": "Long feathers rise behind the head like two dark horns."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Black Gloves",
+          "description": "The shiny gloves are longer than the arm seems to be."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Narrow Black Skirt",
+          "description": "The rough dark surface runs down to the ankle without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Dress of Metal Pieces",
+          "description": "Many small silver parts cover the short dress like leaves of ice."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Matching Neck Piece",
+          "description": "The metal goes on around the throat like a piece of armour."
+        },
+        {
+          "x": 56,
+          "y": 46,
+          "label": "Uneven Edge",
+          "description": "The hem is not straight, so the metal seems to grow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/findikoglu-aw23/findikoglu-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Ribs of Cutlery",
+          "description": "Old silver cutlery lies across the chest like a second skeleton."
+        },
+        {
+          "x": 35,
+          "y": 22,
+          "label": "Black Puffed Shoulders",
+          "description": "The round sleeves are the only soft part of the look."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Skirt Full of Knives",
+          "description": "The blades hang close together and move with every step."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Dilara Findikoglu",
+    "designer": "Dilara Findikoglu",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze | Activism & Crisis",
+    "theories": "Feminist Theory & the Gaze | Bodily Autonomy and Transgression",
+    "gender": "Womenswear",
+    "materials": "Metal & Hardware | Leather & Skins | Recycled & Found Materials",
+    "geography": "London",
+    "anatomy": "Sartorial Restriction | Architectural Shielding and Armour",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Dilara Findikoglu works in London and has Turkish roots. In February 2023 both facts mattered. A few days before the show a terrible earthquake had struck Turkey, and the guests were asked to give money for help before anything else began.\n\nThe show took place in a chapel. An old iron gate stood behind the models, and the floor was dark.\n\nThe collection was called Not a Man's Territory. The territory in the title is the body of a woman. Findikoglu had started to work on it after the death of Mahsa Amini, a young woman who died in custody in Iran in September 2022. Many people there went into the streets, and women cut their hair as a sign of protest.\n\nEvery model had a name and a role to play, and a movement director worked with them. One came in under a black cloth. It fell to the floor, and below it was an outfit of braided hair and Victorian jewellery. Another took off her skirt in the middle of the walk and simply went on.\n\nThe last look was called Joan's Knives, after Joan of Arc. It was a narrow black dress covered with old cutlery. Much of the rest was also made from things that had lived before, such as vintage cloth, feathers and mohair that other companies had left over.\n\nThese photographs show 14 looks from the runway.",
+    "strategy": "A dress made of knives is not a product. It is a message with a price that nobody asks about, and for a small label this can be a clever plan. The picture goes around the world, and the name goes with it.\n\nFindikoglu has no logo that people could recognise. She has a world instead. Corsets, chains, black leather and a certain anger belong together so well that a fan knows a piece without a label. This is worth a lot, because a world cannot be copied as quickly as a print.\n\nBut a show costs money before it brings any. In September 2023, only half a year later, Findikoglu had to cancel the next one shortly before it should have happened. There was not enough money for a runway. She came back in February 2024. At that time even a simple show in London cost about 50,000 pounds, and a well known grant for young designers there was worth about 80,000 pounds over three years. Anybody can do this sum.\n\nWe found no sales figures for the label. So our verdict stays careful. As advertising the show was a great success, because people still speak about the last dress. As a business it shows how thin the ice is. Fame came quickly, and the bills came quickly too. The corsets and the leather are the part that can pay for the knives, and they deserve a more regular place in the plan.",
+    "critique": "This is a show with a clear voice, and we remember it because the clothes do the talking.\n\nLook 14 is the best example. Knives and other cutlery lie on the chest like ribs and hang down the skirt like the scales of a fish. It is beautiful, and nobody would like to hug it. A dress is normally made to invite the eye. This one invites the eye and then warns the hand.\n\nThe quieter looks are just as strong. Look 4 is only black leather, a zip and laces at the side. It could protect a person or hold a person, and we are never sure which. Look 5 puts a hard belt around a soft white coat, so that the wild animal gets a waist. These are good ideas, because each of them needs only two materials.\n\nOur problem is the amount. Chains, pins, fringe, gloves, veils and laces all want to be the most important detail. In look 2 so much metal hangs on the jacket that the good cut below it is hard to see.\n\nThere is also a question that the show does not answer completely. It speaks for women who are punished because of a headscarf, but it speaks with corsets and very little cloth. For some viewers that is freedom. For others it is only the other half of the same old picture. We think the knives win the argument, because they are the one thing here that nobody could mistake for an invitation.",
+    "theory": "Silvia Federici is an Italian thinker who has lived in the United States for a long time. Her best known book is Caliban and the Witch from 2004. It asks why so many women were killed as witches in Europe in the 16th and 17th centuries.\n\nThe usual answer is that people were stupid and afraid. Federici does not believe it. She says that the hunts had a use. A new economy was growing, and it needed workers with obedient bodies and women who gave birth to more of them. Women who knew about herbs, who lived alone or who said no were in the way. So the punishment took place in public, and even daughters had to watch. Fear did the rest.\n\nWe know a small version of this from school. If one pupil is made to stand in front of the class, the teacher speaks to one person, but thirty people learn the lesson.\n\nFindikoglu turns this scene around. A chapel with rows of people is also a place where everybody watches one woman. But in look 14 the woman is armed, because the blades that could hurt her are now her own skin. In look 2 the chains hang on the jacket like medals, because they no longer hold anybody. And Joan of Arc, who gave the last dress its name, was burned by a court of men.\n\nThe book has weak spots. Readers have praised its power and also complained that it jumps through time and has serious mistakes. One big reason for everything is always a little suspicious. A show has the same problem. It cannot explain Iran, Turkey and the history of Europe in 15 minutes.\n\nStill, Federici helps us to see why the show is so angry about clothes. Whoever decides what a body may wear has already begun to decide what it may do."
+  },
+  "vibes": [
+    "protest",
+    "corsets and cages",
+    "unexpected materials",
+    "dark and gothic",
+    "historic and grand venues"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/dilara-findikoglu/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Dilara Findikoglu Fall 2023 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-02-20",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/dilara-findikoglu"
+    },
+    {
+      "title": "Dilara Findikoglu Fall 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-02-20",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/dilara-findikoglu/slideshow/collection"
+    },
+    {
+      "title": "Dilara Fındıkoğlu Is Ready for Revolution",
+      "author": "Steff Yotka",
+      "publication": "SSENSE",
+      "date": "2023-02-23",
+      "type": "interview",
+      "url": "https://www.ssense.com/en-gb/editorial/fashion/dilara-findikoglu-interview-fall-2023-runway-show"
+    },
+    {
+      "title": "Young creators face cost dilemma at London Fashion Week",
+      "author": "Emeline Burckel",
+      "publication": "Philstar",
+      "date": "2024-02-21",
+      "type": "article",
+      "url": "https://www.philstar.com/lifestyle/fashion-and-beauty/2024/02/21/2335045/young-creators-face-cost-dilemma-london-fashion-week"
+    },
+    {
+      "title": "Book Review: Caliban and the Witch: Women, the Body and Primitive Accumulation",
+      "author": "Safiyyah Esat",
+      "publication": "Essex Student Journal",
+      "date": "2024",
+      "type": "review",
+      "url": "https://publications.essex.ac.uk/esj/article/id/347/"
+    }
+  ]
+}

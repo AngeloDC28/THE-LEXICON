@@ -1,0 +1,450 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "fang-aw24",
+  "title": "Susan Fang AW 2024",
+  "subtitle": "A home that you can carry",
+  "year": 2024,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "A small sea snail that travels under its own bubbles gave Susan Fang the idea for this London show. Soap bubbles, padded coats and flowers of thin cloth spoke about home at a time when many people were losing theirs.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 31,
+          "label": "Brown Knitted Top",
+          "description": "The narrow sweater is calm and closes high at the neck."
+        },
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Striped Mini Skirt",
+          "description": "Pink, mint and brown stripes make a very short band."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Crochet Boots With Ribbons",
+          "description": "The boots are full of holes and tied with blue ribbons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Coat Like a Shell",
+          "description": "The pink padded cloth swells into round forms and protects the body."
+        },
+        {
+          "x": 39,
+          "y": 8,
+          "label": "Padded Hood",
+          "description": "The hood belongs to the coat and frames the face like a nest."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "Pink Tulle Skirt",
+          "description": "A light skirt looks out where the heavy coat opens."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Rows of Small Petals",
+          "description": "White pieces of cloth are sewn on clear lines like birds on a wire."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Bag Like a Shell",
+          "description": "The smooth black bag was formed like an object from the sea."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Wide White Hem",
+          "description": "The petals become longer and the dress opens toward the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Blue Jacket With Petals",
+          "description": "Small white pieces stand up from the padded blue surface."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "White Flower Skirt",
+          "description": "The short skirt is covered with petals and trembles with every step."
+        },
+        {
+          "x": 46,
+          "y": 82,
+          "label": "Striped Leg Warmers",
+          "description": "The soft knit brings the colours of a sunset to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Flowers on a Black Jacket",
+          "description": "White and violet cloth flowers climb over the dark sleeves."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Clear Striped Skirt",
+          "description": "Green and blue lines lie on cloth as thin as water."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Green Drop Bag",
+          "description": "The bag looks like a large drop with a handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Cloud of Ribbons",
+          "description": "The bag is a large ball of coloured cloth in front of the body."
+        },
+        {
+          "x": 56,
+          "y": 24,
+          "label": "Clover on the Sweater",
+          "description": "A pink clover sits on the plain white sweater."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Warm Striped Leg",
+          "description": "Thick knitted bands fall softly over the sports shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Quilted Flowers",
+          "description": "Blue flowers and stars are drawn into the padded coat by the seams."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "White Fluffy Collar",
+          "description": "The soft collar frames the neck like fresh snow."
+        },
+        {
+          "x": 44,
+          "y": 42,
+          "label": "Silver Little Bag",
+          "description": "A shining bag hangs from a chain like a crushed star."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Net of Knots",
+          "description": "White threads cross the dark body like a net for fish."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Pink Tulle at the Hem",
+          "description": "Hundreds of thin strips make a bright cloud around the feet."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "White Band Over the Arms",
+          "description": "A soft band holds the dress just below the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Dress With Stars",
+          "description": "Star shaped holes are cut into the firm white cotton."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Petals at the Neck",
+          "description": "Large round petals hang from the collar like a white flower."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Thin Veil",
+          "description": "The veil falls from the head behind the short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Grey Striped Knit",
+          "description": "Wide bands move from white to black like evening light."
+        },
+        {
+          "x": 55,
+          "y": 22,
+          "label": "Black Clover",
+          "description": "Small dark clovers are sewn on the soft wool."
+        },
+        {
+          "x": 47,
+          "y": 80,
+          "label": "Black Net Boots",
+          "description": "The high boots are open like lace and strong like rope."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "White Padded Jacket",
+          "description": "The seams draw soft hills on the short warm jacket."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Round Dark Skirt",
+          "description": "The blue skirt stands out like a bell with a padded edge."
+        },
+        {
+          "x": 40,
+          "y": 9,
+          "label": "Beaded Hood",
+          "description": "Small stones and beads lie on the hair like frost."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Black Lines in the Pink",
+          "description": "Dark ribbons draw a sharp flower on the light dress."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Flowers of Ribbon",
+          "description": "Pink and white rings are put together without heavy cloth."
+        },
+        {
+          "x": 60,
+          "y": 82,
+          "label": "Wide Floating Hem",
+          "description": "The dress grows toward the floor and moves like foam."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Sunset Sweater",
+          "description": "Blue and pink run into each other in the big soft hoodie."
+        },
+        {
+          "x": 51,
+          "y": 55,
+          "label": "White Cut Hem",
+          "description": "A short white edge with holes shows below the wool."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Pink Crochet Boots",
+          "description": "The boots cover the leg with a pattern of small knots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Striped Stretch Top",
+          "description": "Many thin stripes are pulled together over a violet shirt."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Clear Skirt in Stripes",
+          "description": "The colours seem to swim on the thin cloth."
+        },
+        {
+          "x": 30,
+          "y": 68,
+          "label": "Black Flower Bags",
+          "description": "Two small bags hang from strings of dark beads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Blue Petal Lines",
+          "description": "Rows of blue flowers divide the clear dress like waves."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "White Foam",
+          "description": "Thin ruffles lie between the flowers and hide the seams."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Wide Pale Hem",
+          "description": "The light tulle spreads around the shoes like water on a beach."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/fang-aw24/fang-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Dress of Lilac Flowers",
+          "description": "Light blue and lilac ribbons turn into stars on the body."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "White Veil",
+          "description": "The big veil stands around the head and shoulders like air."
+        },
+        {
+          "x": 47,
+          "y": 80,
+          "label": "White High Boots",
+          "description": "The boots have knots and ribbons and end above the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Susan Fang",
+    "designer": "Susan Fang",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures | Activism & Crisis",
+    "theories": "Radical Romanticism | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Padding & Quilting | Knit & Jersey",
+    "geography": "London",
+    "anatomy": "Membrane and Transparency | Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Susan Fang was born in Ningbo in China and has her base in London. She founded her label in 2017. Her mother works with her, and so does the woman who taught her art as a child. Together they make many of the materials by hand, and one piece of cloth can take a month.\n\nThe show for autumn 2024 was held in February in the Yeomanry House, an old hall of the army in Bloomsbury. Large fans stood on the wooden floor. Coloured windmills of resin hung from above, and a machine blew soap bubbles between the models.\n\nFang had read about a snail that lives on the sea. It makes a raft of bubbles, hangs below it and is carried by the waves. In this way it always has its home with it. She thought of the people who were losing their homes because of war.\n\nShe had also just been married, and this can be seen. There were white dresses, veils and a lot of light flowers. A new technique was called air-whirl. For this, rings of organza ribbon are put together until they stand in the air like a cage for a skirt, but one that weighs almost nothing.\n\nThere were also things for a cold day. Padded jackets had stars and clovers sewn into them, striped sweaters carried flowers, and high crochet boots were made from left-over material.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "How does a label live when one piece of cloth takes a month? Susan Fang answers with other people's factories.\n\nHer own line stays small and slow. Next to it she designs for big companies, and the list is long. Zara was the first in 2022. After that came Nike, Ugg, & Other Stories and the Chinese part of Victoria's Secret. In this show 13 pairs of Nike shoes carried small flowers. Two of the other projects were planned for the shops only two months later. So the runway was a window for the slow dresses and for the quick goods at the same time.\n\nThis is sensible because both sides get what they are missing. The company gets a dream and a hand that it does not have. The label gets money, a name in many cities and time for the month of work. Fang has said that the business covered its costs in its third year, and that the partnerships began then.\n\nThe rest of the collection also has steps. A flower dress is for a wedding or a museum. A striped sweater, a printed bag or a padded jacket is for a normal customer. Most of the interest came from America and Europe, and only a little from China, Japan and Korea.\n\nWe found no exact sales figures. Our verdict is that this is one of the healthiest plans among the young labels in London. There is one danger. If the flowers can soon be bought everywhere, the month of work will be harder to explain.",
+    "critique": "Susan Fang makes clothes that seem to have no weight, and in a hall full of soap bubbles this could easily become too sweet. Mostly it does not, because she is so precise.\n\nLook 12 is the most beautiful one. Pink and black ribbons turn into flowers, and the flowers turn into a dress that gets wider toward the floor. From far away it is a cloud. From close up it is a drawing with hard black lines, and these lines save it from sugar.\n\nThe padded pieces are the surprise. In look 2 a pink coat swells around the body like a brain or a shell. It is funny and a little bit ugly, and it says more about the need for protection than all the veils. In look 7 the quilted flowers are quieter, and one could take the bus in this coat.\n\nWe also like that the shoes are real shoes. The models could walk and even hurry.\n\nNot every idea needed to be here. The sweaters in look 10 and look 13 are pleasant, but we have seen many like them in good shops. The striped looks 5 and 14 are so busy that the fine work disappears.\n\nAnd the big subject stays very soft. A home that is lost in a war is not a bubble that bursts with a small sound. The show knows this, but it does not want to hurt anybody. We understand the wish. Still, one dark or broken look would have made the tenderness of the others stronger, because then we would know what they are protecting us from.",
+    "theory": "Peter Sloterdijk is a German philosopher who likes large ideas and long books. In 1998 he published Bubbles, the first of three volumes called Spheres. The English version followed in 2011.\n\nHe begins with a simple observation. No human being starts alone. We begin inside another person, and after birth we look for new insides all our life. A couple, a family, a church and a kitchen with friends are such rooms, even if they have no walls. He calls them spheres. They work like a skin or like the defence of the body, because they keep something out and something in.\n\nEveryone knows the feeling. You sit in a train with your best friend, you talk quietly, and the whole noisy carriage is suddenly far away. That is a bubble. When a stranger sits down between you, it bursts.\n\nFor Sloterdijk the modern world is a time in which the big shared bubbles have broken. The old heaven no longer protects us. So people build many small shelters and pull old ideas around themselves for warmth. Culture, he thinks, is the work of making such rooms and repairing them.\n\nFang's snail could be the animal on the cover of this book. In look 2 the hood and the coat close around the wearer, because this is a room with sleeves. In look 16 the veil draws a thin border that everybody can see through and still respects. In look 11 the skirt keeps its own circle of air around the legs, because nobody can come closer than the hem.\n\nThe philosopher has many opponents. His book is like a cabinet full of strange things, more rich than orderly, and some of his other speeches caused loud quarrels. A bubble can also be a place for people who do not want to know what happens outside.\n\nThis question touches the show too. A warm coat protects one person. A home protects several, and it needs more than cloth."
+  },
+  "vibes": [
+    "romance",
+    "flowers",
+    "handcraft",
+    "family and memory",
+    "animals and nature"
+  ],
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/susan-fang/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Susan Fang Fall 2024 Ready-to-Wear Collection",
+      "author": "Alex Kessler",
+      "publication": "Vogue Runway",
+      "date": "2024-02-19",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/susan-fang"
+    },
+    {
+      "title": "Susan Fang Fall 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-02-19",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/susan-fang/slideshow/collection"
+    },
+    {
+      "title": "Designer Susan Fang On Her AW24 Presentation At London Fashion Week",
+      "author": "Charlie Colville",
+      "publication": "Country & Town House",
+      "type": "interview",
+      "url": "https://www.countryandtownhouse.com/style/fashion/susan-fang-aw24-interview"
+    },
+    {
+      "title": "Designer Susan Fang on Shanghai, feminism, and China’s K-pop love",
+      "author": "Sadie Bargeron",
+      "publication": "Jing Daily",
+      "date": "2024-03-10",
+      "type": "interview",
+      "url": "https://jingdaily.com/posts/designer-susan-fang-on-shanghai-feminism-kpop"
+    },
+    {
+      "title": "Bubbles: Spheres Volume I: Microspherology by Peter Sloterdijk",
+      "author": "John Ganz",
+      "publication": "The Brooklyn Rail",
+      "date": "2012-02",
+      "type": "review",
+      "url": "https://brooklynrail.org/2012/02/art_books/bubbles-spheres-volume-i-microspherology-by-peter-sloterdijk/"
+    }
+  ]
+}

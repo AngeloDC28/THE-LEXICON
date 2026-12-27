@@ -1,0 +1,465 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wooyoungmi-aw23",
+  "title": "Wooyoungmi Menswear AW 2023",
+  "subtitle": "The flowering knights of Silla",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "After twenty years in Paris, Woo Youngmi told the story of young Korean knights who were trained to be both strong and beautiful. Silver balls shone on soft wide coats, and a volcano broke out on sweaters and jeans.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Silver Ball on the Lapel",
+          "description": "The large ball shines on the white coat like a small moon."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Long White Coat",
+          "description": "The soft wool falls straight and has almost no details."
+        },
+        {
+          "x": 29,
+          "y": 49,
+          "label": "Bag Like a Case",
+          "description": "A narrow case with a snake pattern is held under the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Ball on the Suit",
+          "description": "The same silver ball sits on a light double breasted jacket."
+        },
+        {
+          "x": 34,
+          "y": 50,
+          "label": "Pink Case",
+          "description": "A stiff pink case looks like a box for an instrument."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Curved Trousers",
+          "description": "The wide leg bends out at the knee and comes in again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Suit Like Jade",
+          "description": "The grey green cloth has the colour of an old stone."
+        },
+        {
+          "x": 39,
+          "y": 28,
+          "label": "Mirror of Silver",
+          "description": "The whole room can be seen in the round piece on the chest."
+        },
+        {
+          "x": 57,
+          "y": 72,
+          "label": "Soft Wide Leg",
+          "description": "The trousers follow the leg in a gentle curve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Hanging Jewellery",
+          "description": "Small silver parts hang from the ball like leaves from a branch."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Caramel Coat",
+          "description": "The long coat closes with one button and has a strong shoulder."
+        },
+        {
+          "x": 51,
+          "y": 19,
+          "label": "High Knitted Neck",
+          "description": "A thin collar in the same brown covers the throat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 38,
+          "label": "Large Padded Jacket",
+          "description": "The warm jacket hangs open like a sleeping bag with sleeves."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Three Layers of Cream",
+          "description": "A short cardigan lies over a long shirt in almost the same tone."
+        },
+        {
+          "x": 42,
+          "y": 83,
+          "label": "Balls on the Shoes",
+          "description": "The silver balls have moved from the chest to the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 23,
+          "label": "Ball at the Throat",
+          "description": "The jewel closes the coat where a tie would normally be."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Chocolate Brown Coat",
+          "description": "The coat is long, wide and very quiet."
+        },
+        {
+          "x": 36,
+          "y": 71,
+          "label": "Blue Bag",
+          "description": "A bright blue bag is the only strong colour of the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Silver on Blue",
+          "description": "The ball is even colder on the dusty blue wool."
+        },
+        {
+          "x": 34,
+          "y": 54,
+          "label": "Fluffy Black Cuffs",
+          "description": "The soft edge of a sweater looks out below the sleeve."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Coat With One Button",
+          "description": "The front is smooth and closes low on the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Volcano on Denim",
+          "description": "Fire and smoke are printed around the hip like a landscape."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Blue Denim Shirt",
+          "description": "The simple shirt gives the picture a quiet sky."
+        },
+        {
+          "x": 47,
+          "y": 83,
+          "label": "Second Fire",
+          "description": "The print comes back at the bottom of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Knitted Volcano",
+          "description": "The mountain is made of coloured wool on a tight black top."
+        },
+        {
+          "x": 46,
+          "y": 60,
+          "label": "Long Snake Belt",
+          "description": "The end of the belt hangs down almost to the knee."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Loose Pale Jeans",
+          "description": "The wide jeans fall in deep folds over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Dark Velvet Collar",
+          "description": "The collar comes from the jacket of a hunter."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Rust Brown Work Jacket",
+          "description": "The big pockets are made for tools or for a telephone."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Trousers in the Same Brown",
+          "description": "One colour from top to bottom makes the look calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Volcano on Wool",
+          "description": "The brown picture covers the front of a soft cream jacket."
+        },
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Black Hood",
+          "description": "A dark hood stands up behind the light collar."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wide Cream Trousers",
+          "description": "The thick cloth bends at the knee and lies on the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Shining Blue Sweater",
+          "description": "Fine glittering threads make the wool look like water."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Long Blue Belt",
+          "description": "The bright belt is tied and hangs far down."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "Wide Dark Coat",
+          "description": "The strong shoulders of the coat frame the narrow blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Blue Sweater With Glitter",
+          "description": "The big soft sweater shines a little with every step."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Black Wide Trousers",
+          "description": "The trousers fall straight and look like a long skirt."
+        },
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Fluffy Edge",
+          "description": "The rough edge of the sleeve almost hides the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Black Leather Belt",
+          "description": "The heavy belt is part of the jacket and holds it close."
+        },
+        {
+          "x": 43,
+          "y": 31,
+          "label": "Shining Leather Jacket",
+          "description": "The smooth leather shows every movement as a line of light."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Leather Trousers",
+          "description": "The same black leather goes down to the round boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Smoke on Black",
+          "description": "The brown clouds rise from the hem over the whole front."
+        },
+        {
+          "x": 46,
+          "y": 10,
+          "label": "Printed Hood",
+          "description": "The hood has the same picture and closes around the head."
+        },
+        {
+          "x": 53,
+          "y": 88,
+          "label": "Fire at the Foot",
+          "description": "The print ends in dark flames above the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wooyoungmi-aw23/wooyoungmi-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Wide Leather Jacket",
+          "description": "The black jacket is twice as wide as the body."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Volcano Skirt",
+          "description": "A printed piece hangs over the trousers like an apron."
+        },
+        {
+          "x": 34,
+          "y": 68,
+          "label": "Black Bottle",
+          "description": "A bottle with a silver ball on top is carried like a bag."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Wooyoungmi",
+    "designer": "Woo Youngmi",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures | Gender & Fluidity",
+    "theories": "Globalisation and Diaspora | Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Denim | Metal & Hardware",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Topographic Layering",
+    "format": "Runway",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Woo Youngmi is often called Madame Woo. In 1988 she opened Solid Homme in Seoul, a label for men. In 2002 she came to Paris with a second label that carries her own name. In 2011 she became the first Korean designer who was a full member of the French fashion association.\n\nSo this show in January 2023 looked back at twenty years in Paris. It took place in the Palais de Tokyo. On the walls one could see pictures of Gyeongju, a Korean city with large round hills of grass. Under these hills lie the kings of Silla, an old kingdom that ended in the year 935.\n\nIn Silla there was a group of young men who are called the flowering knights. They had to learn to fight, but beauty and good manners were also part of their education. Woo took them as her heroes. She also looked at the fine gold jewellery that has been found in the graves of that time.\n\nOn the runway this became large silver balls on lapels and shoes, and heavy earrings on one ear. The coats were wide at the shoulder and came in cream, caramel, jade and chocolate. The trousers were curved like a banana, a form that comes from old Korean trousers. A picture of a volcano appeared on jackets, sweaters and denim.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Wooyoungmi is a good example of patience. The label did not become big in one season. It is the second child of a business that already worked at home.\n\nThis order is important. Solid Homme had earned money in Korea since 1988. So the label in Paris could be a window for the world and did not have to feed the family alone. In 2024 the two labels together were sold in more than 90 shops around the world, among them one of the finest department stores of Paris. We found no sales figures for this year.\n\nThe collection is made for this kind of shop. A cream coat, a grey green suit and a padded jacket need no explanation. They can hang next to an Italian brand and win, because the cut is a little more interesting. The silver ball is the sign that makes the coat different. It works like a logo, but it does not shout, and it can be taken off for the office.\n\nThe Korean story comes at the right time. Music and television from Korea had made many young people curious. Woo does not sell them a costume from a drama. She gives them one word, one jewel and one kind of trousers, and all of these can be worn on a Monday.\n\nOur verdict is good. The plan is calm and clever. The only risk is that it is too polite. The wide coat was everywhere in 2023, and a customer who only sees the coat may not remember who made it.",
+    "critique": "Here is a show that you would like to put on immediately. That sounds small, but it is rare.\n\nLook 3 is the best proof. The suit is grey green like an old piece of jade, the shoulder is strong, and the trousers bend softly around the leg. On the chest sits a silver ball as big as an orange. Without the ball it is a good suit. With it the wearer becomes a person with a secret.\n\nThe first looks are the finest because they are almost empty. In look 1 the white coat has one ball and nothing else. In look 7 the coat is dusty blue, and the black fluffy cuffs come out like the paws of a cat. Woo knows how much a coat can carry.\n\nThe volcano is a different matter. On the denim in look 8 it is beautiful, as if somebody had painted the end of the world on a pair of work trousers. In look 15 it is spread over the whole black suit, and there it looks like a print from any large sports shop.\n\nWe would also like to know more. The knights are a wonderful subject, because they show that beauty was once a duty for men. In the clothes this idea is present only in the jewels. Most of the looks are simply well made clothes for the city. The leather look 14 is excellent, and it has nothing to do with Silla.\n\nSo the story is bigger than the show. We forgive it, because the coats are so good. But a flowering knight should be allowed to flower more.",
+    "theory": "Sun Jung is a researcher who has written about Korean pop culture and its fans in other countries. Her book Korean Masculinities and Transcultural Consumption came out in 2011. She wanted to understand why women in Japan, Singapore and elsewhere fell in love with Korean actors and singers.\n\nHer answer is a kind of man that she calls soft. He is not made from one piece. One part is the old scholar, who was polite and preferred books to fighting. A second part is the pretty boy from Japanese comics. A third part is the modern man of the big cities, who uses a good cream and knows his size. These three were mixed until something new appeared that people in many countries could enjoy. She also describes another type with hard muscles, so there was never only one Korean man.\n\nYou can see such a mixture in many bathrooms. The grandfather had one piece of soap. The grandson has seven small bottles, and he does not feel less like a man.\n\nWoo's knights fit into this picture, but they move the date. In look 4 the jewellery hangs on a severe brown coat, because strength and decoration are not enemies here. In look 7 a soft black cuff looks out of a stern shoulder. In look 9 a delicate knitted volcano is worn with a heavy belt of snake pattern. The show seems to say that the soft man is not an invention of pop music. He is more than a thousand years old.\n\nWe should be careful with this. The knights are known to us through old texts that were written much later, and every time makes its own picture of them. Sun Jung studied fans, not knights. And a type that sells well can become a new rule. Then the young man must have perfect skin, and that is not freedom either.\n\nStill, the idea is helpful. A man in a cream coat with a silver ball is not half a man. He is a mixture, as everybody is."
+  },
+  "vibes": [
+    "hometown and heritage",
+    "jewellery and metal details",
+    "sharp tailoring",
+    "pictures on clothes",
+    "soft neutral colours"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wooyoungmi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Wooyoungmi Fall 2023 Menswear Collection",
+      "author": "Ellie Pithers",
+      "publication": "Vogue Runway",
+      "date": "2023-01-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wooyoungmi"
+    },
+    {
+      "title": "Wooyoungmi Fall 2023 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-01-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-menswear/wooyoungmi/slideshow/collection"
+    },
+    {
+      "title": "Wooyoungmi: Menswear AW23",
+      "publication": "10 Magazine",
+      "type": "review",
+      "url": "https://10magazine.com/wooyoungmi-menswear-aw23/"
+    },
+    {
+      "title": "WOOYOUNGMI Fall/Winter 2023 at Paris Fashion Week",
+      "publication": "Hypebeast",
+      "date": "2023-01",
+      "type": "article",
+      "url": "https://hypebeast.com/2023/1/wooyoungmi-fall-winter-2023-collection-mens-paris-fashion-week-runway"
+    },
+    {
+      "title": "Less ‘clean cut’: Designer Woo Young-mi revitalizes brand Solid Homme through collaboration",
+      "author": "Kim Ji-ye",
+      "publication": "Korea JoongAng Daily",
+      "date": "2024-08-16",
+      "type": "article",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/less-clean-cut-designer-woo-young-mi-revitalizes-brand-solid-homme-through-collaboration/12028515"
+    },
+    {
+      "title": "Un-designing masculinities: K-pop and the new global man?",
+      "author": "Elizabeth Dori Tunstall",
+      "publication": "The Conversation",
+      "date": "2014-01-22",
+      "type": "article",
+      "url": "https://theconversation.com/un-designing-masculinities-k-pop-and-the-new-global-man-22335"
+    },
+    {
+      "title": "Korean Masculinities and Transcultural Consumption",
+      "author": "Sun Jung",
+      "publication": "Hong Kong University Press",
+      "date": "2011",
+      "type": "book",
+      "url": "https://www.overdrive.com/media/4333412/korean-masculinities-and-transcultural-consumption"
+    }
+  ]
+}

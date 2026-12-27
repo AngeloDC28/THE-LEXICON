@@ -1,0 +1,457 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gupta-ss24",
+  "title": "Gaurav Gupta Couture SS 2024",
+  "subtitle": "Aarohanam",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Gaurav Gupta from Delhi builds evening gowns that rise around the body like waves. This Paris couture show used the picture of a sleeping snake to speak about growing, and it showed how strong Indian embroidery can be.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 27,
+          "label": "Neckline Like a Wing",
+          "description": "The stiff black edge rises on one side as if it wanted to fly."
+        },
+        {
+          "x": 56,
+          "y": 50,
+          "label": "Snake of Beads",
+          "description": "A dark shining line runs down the simple gown."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Plain Black Column",
+          "description": "The long skirt has no decoration and shows only the cut."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Black Velvet Top",
+          "description": "The smooth velvet drinks the light and makes the red louder."
+        },
+        {
+          "x": 32,
+          "y": 62,
+          "label": "Red Satin Wave",
+          "description": "A large piece of satin rolls around the hip like a curtain."
+        },
+        {
+          "x": 65,
+          "y": 58,
+          "label": "Second Red Side",
+          "description": "The other half answers and leaves a dark road in the middle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Golden Buttons",
+          "description": "Round metal pieces hold the black cape together in a line."
+        },
+        {
+          "x": 30,
+          "y": 55,
+          "label": "Closed Black Cape",
+          "description": "The cape hides the arms and makes one tall shape."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Skirt to the Floor",
+          "description": "The heavy cloth falls straight and gives the look its calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Straight Black Bodice",
+          "description": "The shiny top ends in a simple line without straps."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Short Bead Fringe",
+          "description": "Dark beads hang all over the gown like wet grass."
+        },
+        {
+          "x": 49,
+          "y": 85,
+          "label": "Narrow Hem",
+          "description": "The gown stays close to the legs down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 20,
+          "label": "Huge Pleated Collar",
+          "description": "The black collar opens around the head like a dark shell."
+        },
+        {
+          "x": 46,
+          "y": 27,
+          "label": "Golden Hands",
+          "description": "Two metal hands with long fingers rest on the chest."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Velvet Skirt",
+          "description": "The soft dark skirt keeps the lower half very quiet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Hammered Gold",
+          "description": "The top looks like metal that was beaten into the form of a body."
+        },
+        {
+          "x": 56,
+          "y": 43,
+          "label": "Uneven Golden Edge",
+          "description": "The gold ends in a slanting line at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Long Black Skirt",
+          "description": "The black skirt lets the metal shine alone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 24,
+          "label": "Blue Wave",
+          "description": "Narrow blue folds rise from the shoulder to the hood."
+        },
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Wave at the Hip",
+          "description": "The same blue line swings out and comes back to the body."
+        },
+        {
+          "x": 60,
+          "y": 60,
+          "label": "Black Half",
+          "description": "The plain black side makes the wave look even lighter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 21,
+          "label": "One High Shoulder",
+          "description": "The silver cloth climbs over the shoulder like a small flame."
+        },
+        {
+          "x": 36,
+          "y": 46,
+          "label": "Round Hip",
+          "description": "A stiff curve stands away from the body on one side."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Silver Scales",
+          "description": "Thousands of small shiny parts look like the skin of a fish."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Short Red Top",
+          "description": "The top and its long gloves are covered with red crystals."
+        },
+        {
+          "x": 30,
+          "y": 42,
+          "label": "Red Gloves",
+          "description": "The stones run down to the fingers without a break."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Lines of Red Stones",
+          "description": "The embroidery follows the leg like flowing water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Red Bodice",
+          "description": "The strapless top is built like a corset and carries the weight."
+        },
+        {
+          "x": 74,
+          "y": 48,
+          "label": "Red Wave in the Air",
+          "description": "Thin wires hold the cloth away from the body."
+        },
+        {
+          "x": 40,
+          "y": 82,
+          "label": "Wide Red Train",
+          "description": "The light red cloth spreads over the floor like a fire."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 22,
+          "label": "Silver Leaves",
+          "description": "The embroidery lies on the shoulders like frost on a branch."
+        },
+        {
+          "x": 30,
+          "y": 55,
+          "label": "White Cape",
+          "description": "The light cape falls from the shoulders almost to the floor."
+        },
+        {
+          "x": 62,
+          "y": 75,
+          "label": "Round White Folds",
+          "description": "The cloth turns back at the hem and makes a soft bow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Crystals in Rows",
+          "description": "The strapless top carries long lines of silver and blue stones."
+        },
+        {
+          "x": 70,
+          "y": 55,
+          "label": "Blue Waterfall",
+          "description": "Hundreds of narrow folds roll away from the hip."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Clear Lower Skirt",
+          "description": "The stones go on over thin cloth down to the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Silver on White",
+          "description": "Fine metal embroidery spreads over the chest like ice."
+        },
+        {
+          "x": 38,
+          "y": 44,
+          "label": "Pointed Hip",
+          "description": "The stiff edge stands out like the corner of folded paper."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Wrapped White Skirt",
+          "description": "Soft folds turn around the legs below the hard top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Silver Hood",
+          "description": "A tight shining hood covers the hair completely."
+        },
+        {
+          "x": 62,
+          "y": 28,
+          "label": "Crystals on a Jacket",
+          "description": "Stones climb over the shoulders of a simple grey jacket."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Embroidered High Boots",
+          "description": "The boots continue the pattern up over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Dark Pattern on the Shoulder",
+          "description": "The embroidery curls over the grey cloth like smoke."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Grey Coat Closed Low",
+          "description": "The large collar crosses the body and closes at the waist."
+        },
+        {
+          "x": 40,
+          "y": 78,
+          "label": "Coat That Becomes a Gown",
+          "description": "The coat grows longer and ends in a small train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gupta-ss24/gupta-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Long White Veil",
+          "description": "The thin veil covers the whole body like morning mist."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Draped Gown",
+          "description": "Below the veil the cloth is folded closely around the body."
+        },
+        {
+          "x": 13,
+          "y": 74,
+          "label": "Veil on the Floor",
+          "description": "The edge spreads out and makes a wide circle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gaurav Gupta",
+    "designer": "Gaurav Gupta",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures | Labour & Industry",
+    "theories": "Affect Theory | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Sequins, Crystals & Shine | Silk & Satin | Metal & Hardware",
+    "geography": "Paris",
+    "anatomy": "Pleat and Fold Architecture | Architectural Shielding and Armour",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Gaurav Gupta has his studio in Delhi. He had worked in India for almost twenty years before Paris invited him to show as a guest in its couture week. The first time was in January 2023. This show, in January 2024, was the third.\n\nThe guests sat in a church and had to wait for a long time. Then the models came down from the altar, first in black, then in red, and later in white, silver and pale blue.\n\nThe collection was called Aarohanam. This Sanskrit word means going up. Gupta took his main picture from an old Indian teaching. It says that a power lies at the lower end of the spine, rolled up like a snake, and that it can wake up and rise. A snake also takes off its skin, so it is a good sign for a new beginning. The colours had meanings too. Black stood for nothing, orange red for fire, a sand tone for light and blue for the endless sky.\n\nMany people in India worked on the embroidery. They used old techniques with metal threads, mirrors and crystals, and some of the surfaces look like the skin of a snake. In one look golden hands were placed on the chest. They make a gesture that is known from dance and prayer. The high waves of cloth are held by thin wires like those in a corset.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Gaurav Gupta sells two things that seem far apart. In India he makes clothes for weddings and big feasts. In the rest of the world he makes gowns for stars. Paris is the bridge between them.\n\nThe order of events was clever. First came the famous customers. Megan Thee Stallion wore him to the Oscars in 2022, and Cardi B to the Grammys in 2023. Such a picture explains the wave on the shoulder faster than any lookbook. After this the invitation to Paris made him a couture house, and then two well known American department stores took his first ready-to-wear line for the West.\n\nAt home the ground is solid. Indian weddings were worth about 159 billion dollars, and big Indian companies have bought large parts of other designer labels. So a designer from Delhi does not need Paris to survive. He needs it to be looked at in a different way. This is a comfortable position, and few young houses in Europe have it.\n\nThe collection helps the plan because it is calmer than usual. A black column gown or a grey coat can be sold to a woman who has no red carpet in front of her house. The big waves bring the photographs, and the calm pieces bring the orders.\n\nWe did not find any sales figures for the label. Our verdict is still good. He is building from strength, and he does not hide where the work is done. The next step has to be a piece that people can wear on a Tuesday.",
+    "critique": "When Gupta trusts one line, he is wonderful.\n\nLook 7 is the proof. A blue wave starts behind the head, runs over the shoulder and dives down to the hip. The rest of the gown is black and says nothing. We see one movement, and it stays in the mind like a melody. Look 12 is as good. The blue cloth rolls away to the side as if the sea had decided to leave the party.\n\nThe embroidery is even better from close up. In look 14 a simple grey jacket is full of crystals that seem to have crawled there during the night. This is great work, and it never looks like a souvenir.\n\nThe trouble begins when there are three ideas at the same time. Look 10 has a corset, a train and several red waves around the legs. The dress is so busy that the woman in it seems to be waiting for her turn. And the gold hands in look 5 are a beautiful thought about a sacred gesture, but on the chest they also look like a joke, and we are not sure that he wanted one.\n\nWe like the restraint in look 1 and in the grey coat of look 15. They prove that he can cut and not only decorate. A little less noise would make the waves higher.\n\nWhat we miss is surprise. Snakes, light and rising power are big words. The gowns show power very well. They show doubt nowhere, and a climb without any doubt is not very exciting.",
+    "theory": "Abhinavagupta lived in Kashmir about a thousand years ago. He was a spiritual teacher and also loved the theatre. His most famous work about art, the Abhinavabharati, explains a much older Indian book on drama, dance and music. Scholars read it today in printed editions such as the one from Baroda of 1956. The two men share a part of their name, but this is only a nice accident.\n\nAt the centre is the word rasa. It means juice or taste. A play is not finished on the stage, he says. It is finished in the person who watches. All of us carry old feelings inside, such as love, fear or grief. A good performance wakes them, but in a gentle way, without our own private worries. So we can taste sadness and even enjoy it.\n\nYou know this if you have ever cried at the wedding of people whom you hardly know. It was not your story, and yet the feeling was real.\n\nFor Abhinavagupta the highest taste is peace. He thought that the joy of art and the freedom that a holy person looks for are close relatives.\n\nGupta's show is built like such a rise. The black gowns in look 1 and look 4 are quiet, because the feeling still sleeps. The red of look 9 and look 10 is the fire. Look 16, all in white under a long veil, brings the calm, because every other colour has gone. We do not have to know the teaching to feel this order. Our eyes go up with the lines.\n\nBut there are limits. The old theory speaks of an evening of theatre with actors, music and time. A fashion show has only a few minutes, and most people see it as single photographs. And peace is a difficult goal for a dress that costs so much and wants to be noticed.\n\nPerhaps the best taste here is wonder, which is also on the old list. It does not make us holy. It only makes us open our mouths a little."
+  },
+  "vibes": [
+    "grand evening gowns",
+    "handcraft",
+    "hometown and heritage",
+    "myth and folklore",
+    "historic and grand venues"
+  ],
+  "photo_credit": "Oryx Production / Courtesy of brand",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/gaurav-gupta/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gaurav Gupta Spring 2024 Couture Collection",
+      "author": "Tina Isaac-Goizé",
+      "publication": "Vogue Runway",
+      "date": "2024-01-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/gaurav-gupta"
+    },
+    {
+      "title": "Gaurav Gupta Spring 2024 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-01-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/gaurav-gupta/slideshow/collection"
+    },
+    {
+      "title": "Gaurav Gupta Haute Couture S/S 2024: A serpentine journey to ascension",
+      "author": "Nur Rezai-Mah",
+      "publication": "Metal Magazine",
+      "type": "review",
+      "url": "https://metalmagazine.eu/en/post/gaurav-gupta-haute-couture-ss-2024-a-serpentine-journey-to-ascension"
+    },
+    {
+      "title": "The incredible rise of Indian haute couture brands",
+      "author": "Shilpa Dhamija",
+      "publication": "Luxury Tribune",
+      "date": "2023-06-27",
+      "type": "article",
+      "url": "https://www.luxurytribune.com/en/the-incredible-rise-of-indian-haute-couture-brands"
+    },
+    {
+      "title": "Abhinavagupta",
+      "author": "Sudha Gopalakrishnan",
+      "publication": "Sahapedia",
+      "type": "article",
+      "url": "https://www.sahapedia.org/abhinavagupta"
+    },
+    {
+      "title": "Natyasastra of Bharatamuni, with the commentary Abhinavabharati by Abhinavaguptacarya, second revised edition",
+      "author": "M. Ramakrishna Kavi and K. S. Ramaswami Sastri",
+      "publication": "CiNii Books",
+      "date": "1956",
+      "type": "catalogue",
+      "url": "https://ci.nii.ac.jp/ncid/BA1303266X?l=en"
+    }
+  ]
+}

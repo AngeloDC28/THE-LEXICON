@@ -1,0 +1,470 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lantink-aw25",
+  "title": "Duran Lantink AW 2025",
+  "subtitle": "Duranimal",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "In a half finished office in Paris, Duran Lantink mixed zebra, snake, cow and tartan and pushed shoulders and hips far away from the body. A few weeks later he won a big wool prize and a famous job.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Hip Like a Bell",
+          "description": "The jacket stands far away from the body below the small waist."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Snake Pattern",
+          "description": "The scales run over the whole jacket in brown and cream."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "High Brick Red Boots",
+          "description": "The smooth boots reach over the knee and calm the wild print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Cow Pattern on Top",
+          "description": "Large black spots lie on the short thick jacket."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Zebra Below",
+          "description": "The narrow stripes of the trousers fight with the spots above."
+        },
+        {
+          "x": 38,
+          "y": 17,
+          "label": "Black Fluffy Collar",
+          "description": "A soft dark collar stands up around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Leopard Coat",
+          "description": "The coat with the belt could belong to a rich aunt."
+        },
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Snake at the Neck",
+          "description": "A second animal looks out between the collars."
+        },
+        {
+          "x": 49,
+          "y": 83,
+          "label": "Cow Trousers",
+          "description": "Black and white hide appears under the elegant coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Zebra Tent",
+          "description": "The coat is wide and has lines like a drawing in black ink."
+        },
+        {
+          "x": 54,
+          "y": 85,
+          "label": "Violet Trousers",
+          "description": "The strong violet is a surprise below the black and white."
+        },
+        {
+          "x": 52,
+          "y": 19,
+          "label": "High Black Collar",
+          "description": "A knitted collar holds the big coat in place."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Cap With Ear Flaps",
+          "description": "The brown knitted cap is bigger than a cap needs to be."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Red Camouflage",
+          "description": "The tight shirt hides nobody because its red is so bright."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Zebra Trousers",
+          "description": "The stripes make the leg look even longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Hip Like a Vase",
+          "description": "The violet wool curves in and then stands out sharply."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "High Closed Neck",
+          "description": "The wool rises to the chin and has no collar at all."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Zebra Trousers",
+          "description": "The wild pattern is hidden below the calm violet form."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 11,
+          "label": "Tall Felt Hat",
+          "description": "Two long flaps hang from the hat like the ears of a dog."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Snake Blouse",
+          "description": "The blouse of a secretary has the skin of a reptile."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Red Pleated Skirt",
+          "description": "The skirt stands flat before the body like a red board."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Yellow Hood With Cables",
+          "description": "One knitted piece covers the head, the shoulders and the arms."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Tartan Skirt",
+          "description": "The pleated skirt hangs low as if it had slipped."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Tartan Trousers",
+          "description": "The same checks go on under the skirt down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Tartan Jacket With High Shoulders",
+          "description": "The short jacket pushes the shoulders up toward the ears."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Flat Black Skirt",
+          "description": "The front of a skirt is worn over a pair of trousers."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Checked Trousers",
+          "description": "The orange lines come back below the dark skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Round Tartan Hip",
+          "description": "The checks bend over a hidden form around the hip."
+        },
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Cap of Brown Wool",
+          "description": "The large flaps turn up like two handles."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Red Leather Boots",
+          "description": "The boots are high and make the short dress braver."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Jeans That Do Not Touch",
+          "description": "The waist of the jeans stands in the air before the body."
+        },
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Old Leather Jacket",
+          "description": "The jacket of a student looks as if it had been worn for years."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Snake Shirt",
+          "description": "A line of scales is visible between the open zips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Collar Like a Cape",
+          "description": "A thick knitted ring lies around the shoulders and the head."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Skirt That Floats",
+          "description": "The checked skirt sits crooked and leaves a gap at the waist."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Cable Sweater",
+          "description": "The sweater below is simple and made in the same wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 27,
+          "label": "White Knitted Roll",
+          "description": "A thick stuffed ring crosses the chest from one side to the other."
+        },
+        {
+          "x": 62,
+          "y": 58,
+          "label": "Second Roll at the Hip",
+          "description": "The lower ring makes a skirt that nobody can sit in."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Knitted Dress Below",
+          "description": "A tight white dress holds the two large rings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Checked Jacket Up to the Chin",
+          "description": "The wide collar and the shoulders swallow the neck."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Snake Trousers",
+          "description": "The pattern runs down to the floor in light brown."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Belt in the Same Cloth",
+          "description": "A small belt pulls the big jacket together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Leather Jacket Like a Cushion",
+          "description": "The black jacket is round and stands away from the neck."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Straight Green Skirt",
+          "description": "The long skirt has the colour and the pocket of a uniform."
+        },
+        {
+          "x": 48,
+          "y": 90,
+          "label": "Zebra Sandals",
+          "description": "The small striped shoes keep the animal joke alive."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lantink-aw25/lantink-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Knitted Ring",
+          "description": "The dark blue wool swells into a wide ring around the hip."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Narrow Cable Knit",
+          "description": "The cables run straight down and make the waist small."
+        },
+        {
+          "x": 50,
+          "y": 10,
+          "label": "Blue Cap With Flaps",
+          "description": "The cap has the same blue as the dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Duran Lantink",
+    "designer": "Duran Lantink",
+    "era": "2020s",
+    "politics": "The Body | Ecology & Resources",
+    "theories": "Camp and Kitsch Subversion | Gender Deconstruction",
+    "gender": "Womenswear | Menswear",
+    "materials": "Prints, Checks & Patchwork | Wool & Tweed | Recycled & Found Materials",
+    "geography": "Paris",
+    "anatomy": "Displaced Anatomy and Padding | Topographic Layering",
+    "format": "Site-Specific",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Duran Lantink comes from the Netherlands. He started his label in 2019, and it works between Amsterdam and Paris. From the beginning he cut up old clothes and left-over cloth and built new ones from them.\n\nFor this show in March 2025 he invited the guests to an office in Paris that was not finished yet. It was going to be his own. Men and women stood at the side like people at work, and then they began to sing without instruments. The models came down a steep staircase.\n\nThe title was Duranimal. Lantink wanted to play with bad taste, so he mixed zebra, snake, leopard and cow with camouflage and tartan. Part of the hides came from the stock that big luxury companies had not used. A waxed jacket had been bought at a market and was made new.\n\nThe forms were just as strange. Shoulders rose to the ears, and hips stood out like shelves. Some skirts and trousers did not touch the waist at all, because a hidden metal band held them in the air. Two dresses with thick rolls of wool were knitted by hand by women in the Netherlands.\n\nTwo pieces caused a quarrel. A woman opened the show in a rubber chest with the muscles of a man. At the end a man wore a rubber chest with large breasts. We describe them here and do not show them among the photographs.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Few shows have paid back so fast. The collection was shown at the beginning of March. On 2 April Lantink won the most important international prize for wool, with 300,000 Australian dollars and contacts to good shops. Two weeks after that he was named creative director of Jean Paul Gaultier, where guests had taken turns since the founder left in 2020.\n\nWas this luck? Only in part. The year before, he had already won an important jury prize for young designers. And this show looked like a letter to exactly these two addresses. The knitted rolls showed what wool can do. The rubber bodies, the humour and the bad manners showed that he could carry on the spirit of an old rebel.\n\nThe material is also a business idea. Old jackets and unused hides cost less than new cloth, and every piece has a story. But they are difficult to repeat. Nobody can order 200 copies of one jacket from a market. So the label has to find forms that can be made again, and the round hip in tweed and the jacket with the high shoulder are such forms. We recognise them at once, and a normal factory can sew them.\n\nWe did not find any sales figures for his own label. Our verdict is that this was one of the best investments of the season. A small office, a choir and a few strange hips bought him a very large stage. The open question is what happens to the label when its owner has a second and bigger job.",
+    "critique": "Lantink makes you laugh first and look second, and the second look is the better one.\n\nThe hips are his great discovery. In look 6 a simple violet wool piece without sleeves runs down the body, curves in and then flies out like the edge of a vase. There is no decoration at all. The same line in tartan in look 10 suddenly has something of a doll and of a soldier. The form does the work, and it does not flatter anybody.\n\nLook 13 is the masterpiece. Fat white rolls of wool are laid around the body, like swimming rings that have been knitted by a very patient aunt. It is absurd, it is warm, and it is excellent craft.\n\nThe mixture of animals in look 2, look 3 and look 5 is loud and fun. It also proves that he understands colour. All the patterns come from the same brown, black and cream family, so the noise stays in tune.\n\nWe are less happy with the jeans in look 11 that hang in front of the body. The trick is good once. In several looks it becomes a habit.\n\nAnd then there are the two rubber chests. Many people found them funny. Others felt that a woman's body was used once more as a mask for a joke. We belong more to the second group. A man with false breasts at the end of a show is an old joke from the carnival. The violet hip says something new about bodies, and it needs no rubber for it.",
+    "theory": "Bernard Rudofsky was an architect from Austria who worked in New York. In 1944 he made an exhibition for the Museum of Modern Art there. Its title was a question. Are Clothes Modern? His own answer was no.\n\nHe looked at clothes like a visitor from another star. Why do we have so many buttons that close nothing? Why is a shoe pointed in the middle when the foot is not? He showed plaster models to make the point. One was a foot in the form that a shoe seems to expect. Another was a woman whose real body filled her dress with the huge cushion at the back, so that she looked like a creature with four legs. The visitors laughed, and then they looked down at their own shoes.\n\nYou can repeat the experiment at home. Draw a body that would really fit into your jacket with shoulder pads. You will draw a wardrobe with a head.\n\nHe hoped to protect people against advertising with this shock. Clothes should follow the body, he thought, and he later designed simple flat sandals.\n\nLantink builds the same models, but he puts them on living people. In look 1 the hip stands out like a bell, because the jacket has decided what a hip should be. In look 13 there are rings where no body has rings. In look 14 the collar and shoulders rise so high that the head seems to have slipped down.\n\nHere the two men part ways. Rudofsky wanted to heal us from such follies. Lantink wants to enjoy them. For him the wrong body is not a mistake of fashion but a kind of freedom, because nobody has the right measurements any more, not even the model.\n\nRudofsky's weak point helps us to choose. He believed in a natural body that only needs good sandals. But people have always painted, padded and tied themselves. Perhaps the cushion is as human as the foot."
+  },
+  "vibes": [
+    "reshaped body",
+    "animals and nature",
+    "clashing mixes",
+    "remade and reused",
+    "tartan and checks"
+  ],
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/duran-lantink/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Duran Lantink Fall 2025 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2025-03-09",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/duran-lantink"
+    },
+    {
+      "title": "Duran Lantink Fall 2025 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2025-03-09",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/duran-lantink/slideshow/collection"
+    },
+    {
+      "title": "Duran Lantink FW25 Paris Fashion Week Runway Collection",
+      "publication": "Hypebeast",
+      "date": "2025-03",
+      "type": "article",
+      "url": "https://hypebeast.com/2025/3/duran-lantink-fw25-duranimals-paris-fashion-week-runway-collection"
+    },
+    {
+      "title": "2025 International Woolmark Prize Winners Announced",
+      "publication": "Woolmark",
+      "date": "2025-04-02",
+      "type": "article",
+      "url": "https://www.woolmark.com/industry/newsroom/2025-international-woolmark-prize-winners-announced"
+    },
+    {
+      "title": "Dutch designer takes over the helm at Jean Paul Gaultier",
+      "publication": "DutchNews",
+      "date": "2025-04-15",
+      "type": "article",
+      "url": "https://www.dutchnews.nl/2025/04/dutch-designer-takes-over-the-helm-at-jean-paul-gaultier/"
+    },
+    {
+      "title": "Duran Lantink’s Fall 2025 collection “Duranimal” is as brilliant as it is unhinged",
+      "publication": "Amsterdam Fashion Week",
+      "date": "2025-03-10",
+      "type": "article",
+      "url": "https://amsterdamfashionweek.nl/duran-lantinks-fall-2025-collection-duranimal-is-as-brilliant-as-it-is-unhinged/"
+    },
+    {
+      "title": "Unacceptable Experimentation: Duran Lantink for JPG SS26",
+      "publication": "The Manor",
+      "date": "2025-11-16",
+      "type": "article",
+      "url": "https://scadmanor.com/unacceptable-experimentation-duran-lantink-for-jpg-ss26"
+    },
+    {
+      "title": "Lessons from Bernard Rudofsky",
+      "publication": "Getty Research Institute",
+      "date": "2008",
+      "type": "catalogue",
+      "url": "https://www.getty.edu/art/exhibitions/rudofsky/index.html"
+    }
+  ]
+}

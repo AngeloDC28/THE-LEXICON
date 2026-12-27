@@ -1,0 +1,459 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "loewe-ss26",
+  "title": "Loewe SS 2026",
+  "subtitle": "Jack McCollough and Lazaro Hernandez’s first show",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Two Americans came to an old Spanish leather house and painted it yellow, red and blue. Jack McCollough and Lazaro Hernandez made jackets like bells and dresses like towels, and they asked how much of the hand we still see.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Jacket Like a Bell",
+          "description": "The black leather is hard and stands away from the body."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Yellow Line",
+          "description": "A yellow piece below shows in the open front like a stripe of light."
+        },
+        {
+          "x": 41,
+          "y": 52,
+          "label": "Red Edge",
+          "description": "A little red cloth looks out under the black hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Blue Leather Dress",
+          "description": "The leather is so smooth that it looks like painted metal."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Long Seam in Front",
+          "description": "One straight line divides the dress from the neck to the hem."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Clear Orange Shoes",
+          "description": "The shoes seem to have a thin shell of plastic over them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Pleated Leather Shirt",
+          "description": "The yellow is stronger in some folds and paler in others."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Jeans Made of Strips",
+          "description": "The brown surface looks like cloth but is fine leather."
+        },
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Open Below the Buttons",
+          "description": "The shirt parts at the waist and shows its light edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 9,
+          "label": "Yellow Rain Hat",
+          "description": "The big soft hat hides the eyes and protects the neck."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Wide Black Leather Coat",
+          "description": "The short coat is as large as a tent for one person."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Red and Blue Collars",
+          "description": "Two bright collars lie in the dark coat like flags."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Yellow Swinging Dress",
+          "description": "The leather falls from the shoulders in a simple open form."
+        },
+        {
+          "x": 70,
+          "y": 59,
+          "label": "Red Bag With Folds",
+          "description": "The bag is pulled together at the top like a paper bag."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "White Slim Shoes",
+          "description": "The shoes follow the foot closely and have no heel to speak of."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 27,
+          "label": "Scarves in Layers",
+          "description": "Several scarves are sewn into one black dress."
+        },
+        {
+          "x": 41,
+          "y": 38,
+          "label": "Green and Yellow Edges",
+          "description": "Thin coloured borders show how many layers there are."
+        },
+        {
+          "x": 47,
+          "y": 63,
+          "label": "Pointed Hem",
+          "description": "The corners of the cloth hang down at the front and at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Green Rain Hat",
+          "description": "The bright hat covers half of the face like a lamp."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Sand Coloured Parka",
+          "description": "A practical coat for bad weather leads to a very rich inside."
+        },
+        {
+          "x": 75,
+          "y": 66,
+          "label": "Dark Open Bag",
+          "description": "The bag has the form of a bucket and a small lock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Yellow Wrapped Dress",
+          "description": "The cloth crosses the body and is held at the neck."
+        },
+        {
+          "x": 34,
+          "y": 45,
+          "label": "Coloured Border",
+          "description": "White, red and blue edges run down like the side of a book."
+        },
+        {
+          "x": 51,
+          "y": 92,
+          "label": "Shiny Black Shoes",
+          "description": "The black shoes give the sunny dress a serious end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Stripes From Neck to Floor",
+          "description": "Lines in many colours follow the body like thin paint."
+        },
+        {
+          "x": 35,
+          "y": 82,
+          "label": "Loose Red Panel",
+          "description": "A clear red piece flies behind the narrow dress."
+        },
+        {
+          "x": 70,
+          "y": 53,
+          "label": "Bag Like a Fruit",
+          "description": "A small yellow bag lies in the hand and looks like a mango."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Shirt That Became a Dress",
+          "description": "The top has the collar and the buttons of a shirt for sports."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Stripes Like Layers of Earth",
+          "description": "Brown, blue and cream lines run across the thick cloth."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Wide Short Hem",
+          "description": "The hem stands away from the leg on both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Yellow Shaggy Coat",
+          "description": "The straight coat is covered with small soft loops."
+        },
+        {
+          "x": 71,
+          "y": 62,
+          "label": "Black Bag With Strings",
+          "description": "The bag looks like a bunch of dark leaves."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Clear Blue Trousers",
+          "description": "The thin blue cloth has a brown edge and shows the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Towel as a Dress",
+          "description": "The yellow cloth is wrapped around the body as after a bath."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Folds That Stay",
+          "description": "The soft folds were built and do not fall open."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Rounded Hem",
+          "description": "The end of the cloth crosses over at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pale Yellow Jacket",
+          "description": "The short round jacket has large flat pockets."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "White Fringe",
+          "description": "Thick white threads hang from the skirt like rope."
+        },
+        {
+          "x": 50,
+          "y": 91,
+          "label": "Brown Laced Shoes",
+          "description": "The simple shoes look like something for a long walk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Two Points at the Chest",
+          "description": "The stiff top edge stands up like two leaves."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Stripes in Many Directions",
+          "description": "Black and white lines bend where the cloth is folded."
+        },
+        {
+          "x": 55,
+          "y": 78,
+          "label": "Long Falling Cloth",
+          "description": "The striped cloth runs down to the floor on one side only."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Beach Towel With a Red Edge",
+          "description": "Large fields of colour are wrapped over the body like a towel."
+        },
+        {
+          "x": 66,
+          "y": 58,
+          "label": "Name on the Corner",
+          "description": "The name of the house stands small on the red border."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Black Tail",
+          "description": "A long black piece hangs down at one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loewe-ss26/loewe-ss26-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Calm Black Front",
+          "description": "The dress is smooth and simple when we see only the middle."
+        },
+        {
+          "x": 33,
+          "y": 75,
+          "label": "Yellow Wing",
+          "description": "A large yellow piece swings out beside the leg."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "One Yellow Leg",
+          "description": "The stocking and the shoe are one single line of colour."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Loewe",
+    "designer": "Jack McCollough | Lazaro Hernandez",
+    "era": "2020s",
+    "politics": "Labour & Industry | Technology & Surveillance",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | 3D Printing & Smart Textiles | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Geometric Abstraction | Trompe l'Oeil (Body Illusion)",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Jack McCollough and Lazaro Hernandez always work as a pair. In New York they had led their own label, Proenza Schouler, for more than twenty years. In March 2025 it became known that they would take over Loewe. They followed Jonathan Anderson, who had stayed for eleven years. They moved to Paris and had about six months for the first collection.\n\nLoewe is old. It was founded in Madrid in 1846 and has always worked with leather. The two designers asked what it means today to be Spanish, and what craft can be when machines are so good.\n\nThe show took place in October 2025 in a white building that had been put up for it in a park for students. At the entrance hung a painting by the American artist Ellsworth Kelly. It shows a yellow field and a red curve and nothing else. The clothes used the same clear colours.\n\nMany pieces play with the question of how they were made. Leather jackets were formed with heat, so that they stand like bells. Leather shirts were pleated by hand and then sprayed with colour. Some jeans were really cut from fine strips of leather. A dress that seems to be a wet towel came partly from a 3D printer. There were also dresses like several scarves on top of each other, a windbreaker for rain and a new version of an old bag, the Amazona, with only one handle.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "It is easier to save a house that is ill than to take over one that is healthy. Loewe was very healthy.\n\nIn 2014 it sold goods for about 230 million euros. In 2024 it was 885 million, nine percent more than the year before, although many other houses were losing money. But the profit fell by 24 percent to 157 million, because the costs had grown faster. In the part of Asia without Japan, sales went down by almost 14 percent. So the new designers had two tasks. They had to keep the fans of the old one, and they had to give the company a clearer and stronger product.\n\nThey solved the first task with humour. The towel dresses and the hard jackets have the wit that people love in this house. They solved the second with leather. Loewe began with leather, and here it is a tank dress, a shirt, a pair of jeans and a jacket. The new version of the Amazona fits into this. Clients who know the old bag feel at home, and young ones think that it is new.\n\nThe colours are also part of the business. Yellow, red and blue can be seen from the other side of the street, in a shop window and on a small screen. A strong picture without a logo is worth a lot of advertising.\n\nOur verdict is positive. It was a change of direction and not a revolution, and this was wise. The open point is the price of all this handwork. If the costs were already the problem, a shirt pleated by hand will not solve it.",
+    "critique": "The first impression is joy. These clothes are as clean and bright as a new box of pencils.\n\nLook 2 is a small blue dress in leather, and it could not be simpler. But the leather is so smooth and stands so exactly around the body that it looks as if it had been blown and not sewn. Look 1 does the same with a black jacket. Between the hard edge and the person inside there is a little space, and this space makes it modern.\n\nThe towel in look 12 is the best joke. We believe it for three seconds. Then we want to touch it. Look 6 and look 8 are just as good, because a few layers of scarves fall over one shoulder and show their coloured edges like the pages of a book.\n\nIt is a very intelligent show, but it is not a very warm one. All the models look as if they were going to the same beautiful swimming pool, and nobody has forgotten the sunglasses. The Spain that they talk about is mostly a colour. Where is the dust, the bad temper, the long night? In look 14 the strict stripes begin to move and become a little wild. We wanted more of that.\n\nAnd the ghost of the last designer is in the room. The surprise with the material is his old game, and he played it with more madness. McCollough and Hernandez play it better dressed. We like them, we trust them, and next time we want to see them sweat.",
+    "theory": "David Pye was a British maker of wooden bowls and a teacher of furniture design in London. In 1968 he published The Nature and Art of Workmanship. He did not like the sweet way in which people talk about work by hand.\n\nIs something made by hand if you use a drill? Where does the hand stop? Pye found the question useless and asked another one. How big is the risk while you are working? When I write with a pen, each letter can go wrong until the last second. When I print, the result is decided before I start. He called the first the workmanship of risk and the second the workmanship of certainty.\n\nYou can test it with a cake. If you put the cream on with a spoon, every cake is an adventure. If you use a form, it is finished before the cream touches it.\n\nPye did not say that risk is always better. A bad piece of handwork is simply bad. But he thought that our eyes would become poor in a world with only certain things. In a tree no leaf is quite like the next, and we never get tired of looking.\n\nThis show lives between the two words. In look 3 the yellow leather shirt was pleated by hand and sprayed, so every fold was a small risk. In look 2 and look 1 the leather was pressed with heat into a form, so the form knew the end before. Look 12 mixes both, because a printer builds what looks like the most ordinary soft towel.\n\nOne can answer Pye that certainty today is full of risk too. Somebody had to try many times before the printer could do it. That work is hidden, and nobody claps for it.\n\nAnother limit is money. In his book risk is a question of skill. In a luxury house it is also a reason for the price. A fold that trembles a little can cost more than a perfect one, and we should not be too touched by it."
+  },
+  "vibes": [
+    "first show at a house",
+    "bold colour",
+    "art and artists",
+    "handcraft",
+    "new technology"
+  ],
+  "photo_credit": "Umberto Fratini / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Loewe Spring 2026 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2025-10-03",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe"
+    },
+    {
+      "title": "Loewe Spring 2026 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2025-10-03",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe/slideshow/collection"
+    },
+    {
+      "title": "Jack McCollough and Lazaro Hernandez make a bold start at Loewe, inspired by Ellsworth Kelly’s ‘elemental colours’",
+      "author": "Orla Brennan",
+      "publication": "Wallpaper",
+      "date": "2025-10-03",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion-beauty/loewe-ss-2026-jack-mccollough-lazaro-hernandez-debut"
+    },
+    {
+      "title": "Loewe Grows 9.2% in 2024",
+      "author": "Eva Morletto",
+      "publication": "Luxury Tribune",
+      "date": "2025-10-01",
+      "type": "article",
+      "url": "https://www.luxurytribune.com/en/loewe-grows-9-2-in-2024"
+    },
+    {
+      "title": "Loewe revenue rises, but profit falls 24%",
+      "publication": "Jing Daily",
+      "date": "2025-10-07",
+      "type": "article",
+      "url": "https://jingdaily.com/intels/2025-10/07/loewe-revenue-rises-but-profit-falls-24"
+    },
+    {
+      "title": "David Pye: The Nature and Art of Workmanship",
+      "author": "Mary Tsai",
+      "publication": "Medium",
+      "date": "2018-09-18",
+      "type": "article",
+      "url": "https://medium.com/not-so-different-emerging-digital-craft-practices/david-pye-the-nature-and-art-of-workmanship-be0620f95aa9"
+    }
+  ]
+}

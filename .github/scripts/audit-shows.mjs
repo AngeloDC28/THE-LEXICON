@@ -130,16 +130,16 @@ const FORMAT_V2 = new Set(existsSync(join(ROOT, 'content', 'format-v2.json')) ? 
 // surnames are listed in full. Add a name here when a show genuinely needs
 // someone new; the list is a check on spelling and variety, not a canon.
 const THEORISTS = [
-  'Carol J. Adams', 'Adorno', 'Agamben', 'Sara Ahmed', 'Benedict Anderson', 'Anzaldúa', 'Appadurai', 'Appiah', 'Arendt', 'Assmann', 'Austin', 'Bachelard', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
+  'Abhinavagupta', 'Carol J. Adams', 'Adorno', 'Agamben', 'Sara Ahmed', 'Benedict Anderson', 'Anzaldúa', 'Appadurai', 'Appiah', 'Arendt', 'Assmann', 'Austin', 'Bachelard', 'Bakhtin', 'Barad', 'Barthes', 'Bataille',
   'Batchelor', 'Baudelaire', 'Baudrillard', 'Bauman', 'Beardsley', 'Ulrich Beck', 'Ernest Becker', 'Howard Becker', 'Walter Benjamin', 'Jane Bennett', 'John Berger', 'Bergson', 'Berlant', 'Bhabha', 'Bloch', 'Harold Bloom', 'Bogost', 'Boltanski',
-  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Edmund Burke', 'Butler', 'Caillois', 'Canetti', 'Chiapello', 'Cixous', 'Connell', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
+  'Bordo', 'Bourdieu', 'Bourriaud', 'Boym', 'Braidotti', 'Breward', 'Edmund Burke', 'Butler', 'Caillois', 'Canetti', 'Noël Carroll', 'Chiapello', 'Cixous', 'Connell', 'Carolyn Cooper', 'Craik', 'Crenshaw', 'de Beauvoir',
   'de Certeau', 'Danto', 'Debord', 'Deleuze', 'Deloria', 'Derrida', 'Mary Douglas', 'Du Bois', 'Durkheim', 'Eco', 'Edelman', 'Brent Hayes Edwards', 'Norbert Elias', 'Entwistle',
-  'Caroline Evans', 'Fanon', 'Flügel', 'Foucault', 'Fouché', 'Nancy Fraser', 'Freud', 'Gadamer', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Goodman', 'Gramsci',
-  'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Halbwachs', 'Stuart Hall', 'Haraway', 'Pogue Harrison', 'Saidiya Hartman', 'Hebdige', 'Heidegger', 'Hirschman', 'Hobsbawm', 'Hochschild', 'Hollander',
-  'hooks', 'Huizinga', 'Hutcheon', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Kantorowicz', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kleist', 'Krauss', 'Kristeva', 'Lacan', 'Latour',
+  'Caroline Evans', 'Fanon', 'Federici', 'Flügel', 'Foucault', 'Fouché', 'Nancy Fraser', 'Freud', 'Gadamer', 'Louis Gates', 'Geczy', 'Gilroy', 'Glissant', 'Goffman', 'Goodman', 'Gramsci',
+  'Granata', 'Grosz', 'Guattari', 'Halberstam', 'Halbwachs', 'Stuart Hall', 'Haraway', 'Pogue Harrison', 'Saidiya Hartman', 'Hebdige', 'Heidegger', 'Heywood', 'Hirschman', 'Hobsbawm', 'Hochschild', 'Hollander',
+  'hooks', 'Huizinga', 'Hutcheon', 'Ingold', 'Irigaray', 'Iwabuchi', 'Jameson', 'Sun Jung', 'Kantorowicz', 'Karaminas', 'Kawamura', 'Kondo', 'Kracauer', 'Kleist', 'Krauss', 'Kristeva', 'Lacan', 'Laozi', 'Latour',
   'Laver', 'Lefebvre', 'Lévi-Strauss', 'Lipovetsky', 'Loos', 'Audre Lorde', 'Lurie', 'Lyotard', 'Mahmood', 'Marx', 'Mauss', 'Mbembe', 'McLuhan',
-  'McRobbie', 'Kobena Mercer', 'Merleau-Ponty', 'Monica L. Miller', 'Mudimbe', 'Mulvey', 'Muñoz', 'Ndebele', 'Newton', 'Ngai', 'Nguyen', 'Nietzsche', 'Pierre Nora', 'Nussbaum', 'Oyěwùmí', 'Pallasmaa', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'Ramose', 'Rancière', 'Riviere', 'Hartmut Rosa', 'Gayle Rubin',
-  'Edward Said', 'Saito', 'Schumacher', 'Sedgwick', 'Sennett', 'Christina Sharpe', 'Simmel', 'Sontag', 'Spivak', 'Valerie Steele', 'Susan Stewart', 'Strohl', 'Stryker', 'Svendsen',
+  'McRobbie', 'Kobena Mercer', 'Merleau-Ponty', 'Monica L. Miller', 'Mudimbe', 'Mulvey', 'Muñoz', 'Ndebele', 'Newton', 'Ngai', 'Nguyen', 'Nietzsche', 'Pierre Nora', 'Nussbaum', 'Oyěwùmí', 'Pallasmaa', 'Rozsika Parker', 'Polhemus', 'Preciado', 'Puar', 'David Pye', 'Ramose', 'Rancière', 'Riviere', 'Hartmut Rosa', 'Gayle Rubin',
+  'Rudofsky', 'Edward Said', 'Saito', 'Schumacher', 'Sedgwick', 'Sennett', 'Christina Sharpe', 'Simmel', 'Sloterdijk', 'Sontag', 'Spivak', 'Steedman', 'Valerie Steele', 'Susan Stewart', 'Strohl', 'Stryker', 'Svendsen',
   'Tanizaki', 'Michael Thompson', 'Thornton', 'Tsing', 'Victor Turner', 'Uexküll', 'Veblen', 'Vinken', 'Virilio', 'Volonté', 'Warburg', 'Max Weber', 'Raymond Williams', 'Elizabeth Wilson', 'Wimsatt', 'Wittig', 'Wollen',
   'Iris Marion Young', 'Žižek',
 ];

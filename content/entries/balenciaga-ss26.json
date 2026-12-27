@@ -1,0 +1,465 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balenciaga-ss26",
+  "title": "Balenciaga SS 2026",
+  "subtitle": "Pierpaolo Piccioli’s first show",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "After ten loud years Balenciaga became quiet. Pierpaolo Piccioli began with a black dress, white gloves and big sunglasses, and he used the air between the cloth and the body, just as the founder of the house had done.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Black Dress With Air",
+          "description": "The dress hangs from the shoulders and is wide around the hip."
+        },
+        {
+          "x": 68,
+          "y": 35,
+          "label": "Long White Gloves",
+          "description": "The pale gloves give the black dress a great evening."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Giant Sunglasses",
+          "description": "The dark glasses are shaped like the wings of a butterfly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Stiff Dark Tunic",
+          "description": "The top without sleeves stands away from the body like a box."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Narrow Long Trousers",
+          "description": "The slim dark leg makes the box above look bigger."
+        },
+        {
+          "x": 66,
+          "y": 62,
+          "label": "Small Black Bag",
+          "description": "The soft bag swings from the hand on a short handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Pink Cloth From the Shoulder",
+          "description": "The dress falls straight down in a few quiet folds."
+        },
+        {
+          "x": 67,
+          "y": 64,
+          "label": "Pale Hard Bag",
+          "description": "The bag has clear edges and a long strap."
+        },
+        {
+          "x": 48,
+          "y": 90,
+          "label": "Red Shoes",
+          "description": "The pointed red shoes are the only loud part of the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Shirt as a Gown",
+          "description": "A normal shirt has grown very large and has round sleeves."
+        },
+        {
+          "x": 30,
+          "y": 80,
+          "label": "White Train",
+          "description": "The back of the shirt flows down and lies on the floor."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Wide Black Trousers",
+          "description": "The dark trousers make the shirt practical again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pale Blue Dress",
+          "description": "The top is smooth and has not one line of decoration."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "White Feathers",
+          "description": "Long feathers stand around the knees like foam on a wave."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Green Flat Sandals",
+          "description": "Simple sandals from the beach go with a dress for the opera."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Red Over One Shoulder",
+          "description": "One piece of cloth covers the left arm and hangs free."
+        },
+        {
+          "x": 66,
+          "y": 72,
+          "label": "Long Loose End",
+          "description": "The red cloth falls beside the leg almost to the floor."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Hidden Pocket",
+          "description": "The hand disappears into the side of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pink Top Like a T-Shirt",
+          "description": "The simple form is cut in smooth and heavy cloth."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Red Wild Skirt",
+          "description": "The long skirt has a thick coat of red threads."
+        },
+        {
+          "x": 33,
+          "y": 43,
+          "label": "Cream Glove",
+          "description": "A light glove looks out between the pink and the red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Collar Like a Boat",
+          "description": "The white edge goes from shoulder to shoulder and stands up."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "White Top With Volume",
+          "description": "The firm cloth keeps its own form over the slim trousers."
+        },
+        {
+          "x": 65,
+          "y": 65,
+          "label": "Black Soft Bag",
+          "description": "The dark bag looks heavy next to the white top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Yellow Green Cocoon",
+          "description": "The big coat is round at the back and at the sleeves."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Golden Buttons",
+          "description": "Two rows of buttons remind us of a coat for the navy."
+        },
+        {
+          "x": 70,
+          "y": 65,
+          "label": "Brown Little Bag",
+          "description": "A quiet brown bag hangs below the very loud sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Violet Triangle",
+          "description": "The dress starts at the neck and gets wider like a tent."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Balloon Hem",
+          "description": "The cloth is turned in and filled with air."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Black Beads",
+          "description": "A heavy chain of dark stones closes the narrow neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Dark Red Leather Jacket",
+          "description": "The leather is soft and closes at a small waist."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Round Brown Trousers",
+          "description": "The wide trousers curve out and close above the ankle."
+        },
+        {
+          "x": 51,
+          "y": 92,
+          "label": "Violet Shoes",
+          "description": "The pointed shoes bring a sharp colour to the brown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 9,
+          "label": "Violet Cap With a High Crown",
+          "description": "The cap reminds us of the helmet of a rider."
+        },
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Balloon Top",
+          "description": "The top leaves the shoulders free and swells above the hip."
+        },
+        {
+          "x": 67,
+          "y": 62,
+          "label": "Bag in the Same Violet",
+          "description": "The small bag with long strings has the colour of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Woven Red Flowers",
+          "description": "The flowers are flat at first, like a picture in wool."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Flowers That Grow",
+          "description": "The threads become longer and hang from the skirt like grass."
+        },
+        {
+          "x": 67,
+          "y": 68,
+          "label": "Brown Bag",
+          "description": "The smooth leather is a rest for the eyes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Dark Blue Sailor Jacket",
+          "description": "The short jacket is wide and has large golden buttons."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Sand Coloured Skirt",
+          "description": "The skirt is cut like a pair of trousers that were opened."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Dark Red Cap",
+          "description": "The high round cap is hard like a shell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Yellow Petals",
+          "description": "Hundreds of cloth flowers cover the dress from the top to the knee."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Straight Upper Edge",
+          "description": "The dress has no straps, and the petals make the border."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Narrow Hem",
+          "description": "The full form becomes slim again at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss26/balenciaga-ss26-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Leather T-Shirt",
+          "description": "A shining black top is short and stands out at the arms."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Great Black Skirt",
+          "description": "The skirt opens like a tent and hides the whole leg."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Slim Dark Waist",
+          "description": "Between the wide top and the wide skirt the body is small."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balenciaga",
+    "designer": "Pierpaolo Piccioli",
+    "era": "2020s",
+    "politics": "The Body | Class & Taste",
+    "theories": "Minimalism & Reduction",
+    "gender": "Womenswear | Menswear",
+    "materials": "Silk & Satin | Feathers & Organic Matter | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Monolithic Massing",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "On 4 October 2025 Pierpaolo Piccioli showed his first collection for Balenciaga. The place was an old hospital from the 17th century in Paris, which is now the home of the company.\n\nHe followed Demna, who had made the house famous for hoodies, huge shoes and jokes and who had left for Gucci in the summer. Piccioli came from Valentino. He had started there in 1999, led the design together with a partner from 2008 and stood alone at the top from 2016 to 2024.\n\nHis subject was the oldest one in the house. Cristóbal Balenciaga, the founder, had left a space for air between the body and the dress. In 1957 he showed a dress like a sack, which did not touch the waist at all. One year later he used gazar, a stiff and light silk that had been made for him. Piccioli's team worked on a new and softer version of it.\n\nThe first look was a long black dress with white gloves and very big sunglasses. After it came balloon skirts, coats like cocoons, feathers and flowers in strong colours. There were also shirts, leather jackets and wide cotton trousers. The sunglasses were a greeting to Demna, and the hats like those of riders remembered Nicolas Ghesquière, who had led the house before.\n\nPiccioli wrote that he did not want to pay homage but to set the balance again. Many people stood up at the end.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "A change of designer is always a bet on how long the customers will wait. At Balenciaga the owners could not wait much longer.\n\nThe house belongs to Kering. The group puts it into one box with some other brands. This box made a loss of 112 million euros in 2025, after a very small loss the year before, and its sales fell by ten percent to 2.9 billion. The company itself said that weak months at Balenciaga and McQueen were a reason. We do not know the number for Balenciaga alone.\n\nUnder Demna the house sold irony. Irony has a problem. When everybody has understood the joke, nobody pays for it again. Piccioli sells something slower. A coat with a perfect round back will not be funny next year, but it will still be a good coat.\n\nHe was careful with the old clients. The big sunglasses are there, the bags are there, and the leather jackets have the volume that young people know from this house. Only the hoodie is gone. Famous guests from the cinema and from a royal family sat in the front row, and that was a message too.\n\nThere is one early sign. At the end of 2025 the sales in Balenciaga's own shops grew again, above all with leather goods. The clothes of this show had probably not reached those shops, so it is too soon to thank him. Our verdict is that the direction is right, because the house has the best archive for calm in the whole of fashion. The danger is that calm is hard to see on a telephone.",
+    "critique": "It takes courage to begin with an empty black dress. Look 1 has no print, no logo and no trick. The cloth falls from the shoulders, swings out a little and becomes narrow at the feet. The body is inside, but it is not being sold.\n\nThis is what Piccioli does best. In look 3 a piece of pink cloth hangs from the shoulders like a curtain in a summer house, and that is all. In look 6 the red runs over one arm down to the floor. Nobody else uses colour like him. The violet of look 10 and the green of look 9 are almost rude, and they still have good manners.\n\nLook 13 is a pleasure of another kind. It begins as a flat pattern of flowers in wool, and toward the hem the flowers simply grow out of it. We laughed when we saw it.\n\nThere are weaker moments. The brown and dark red look 11 is good, but it could be a very expensive uniform for a museum guard. The peaked hats in look 12 and look 14 look borrowed. And in some of the evening pieces we see Valentino so clearly that we want to say hello.\n\nThe larger question is whether respect is enough. Balenciaga has lived from shocks, first in 1957 and then again and again. This show does not shock. It makes people breathe out. After ten years of shouting that was the bravest thing one could do. In the second year it will no longer be brave, and then he will have to frighten us a little.",
+    "theory": "Laozi is the name of an old Chinese teacher. Whether he really lived is not certain. The small book that carries his name, the Daodejing, has 81 short chapters, and the oldest pieces of it that we know were written on strips of bamboo around 300 BCE. They were found in a Chinese grave in 1993.\n\nOne of its chapters is about nothing. This is meant quite practically. A wheel turns because there is a hole in the middle for the axle. A bowl is useful because it is empty inside. A room has walls, but we live in the space between them. The solid part is good to have, but the empty part does the work.\n\nEvery person who has moved house knows this. You look at the flat before the furniture comes, and you do not buy the walls. You buy the place where the table will stand.\n\nThe book draws advice for life from this. Do not fill everything. Do not push too hard. Often the thing goes better when you leave it some room.\n\nPiccioli's clothes can be read like that chapter. In look 1 the dress is a vessel, because the cloth keeps a distance from the body and lets it move. In look 8 the white top stands off the shoulders like the edge of a bowl. In look 16 the great black skirt is mostly air with a skin around it, and it looks grand because of the part that is not there.\n\nWe have to be careful with such a comparison. The Daodejing is not a book about dresses, and we found no sign that Piccioli thought of it. The founder Balenciaga was a Catholic from the Basque coast and found his air with scissors. The book also praises simple people who own little. An expensive gown would hardly be its favourite example.\n\nBut the thought is useful because it changes our eyes. We are used to asking what a dress shows. Here we can ask what it leaves alone."
+  },
+  "vibes": [
+    "first show at a house",
+    "bold colour",
+    "fashion about fashion",
+    "flowers",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Balenciaga Spring 2026 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2025-10-04",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga"
+    },
+    {
+      "title": "Balenciaga Spring 2026 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2025-10-04",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga/slideshow/collection"
+    },
+    {
+      "title": "Pierpaolo Piccioli’s debut show for Balenciaga",
+      "publication": "Numéro",
+      "date": "2025-10-06",
+      "type": "review",
+      "url": "https://numero.com/en/fashion/fashion-week-en/balenciaga-pierpaolo-picciolis-breathtaking-debut-show-between-rupture-and-rebirth/"
+    },
+    {
+      "title": "Balenciaga’s Spring/Summer 2026 Show Was The Perfect Melding Of Old & New",
+      "author": "Angela Melero",
+      "publication": "The Zoe Report",
+      "date": "2025-10-05",
+      "type": "review",
+      "url": "https://www.thezoereport.com/fashion/balenciaga-spring/summer-2026-show"
+    },
+    {
+      "title": "Kering: 2025 results",
+      "publication": "Kering, published on Nasdaq",
+      "date": "2026-02-10",
+      "type": "press-release",
+      "url": "https://www.nasdaq.com/press-release/kering-2025-results-sequential-improvement-unlocking-next-phase-sustainable"
+    },
+    {
+      "title": "Laozi",
+      "author": "Alan Chan",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+      "title": "Lao Tzu: Tao te Ching",
+      "author": "Paul Brians",
+      "publication": "Washington State University",
+      "date": "2016-11-14",
+      "type": "article",
+      "url": "https://brians.wsu.edu/2016/11/14/lao-tzu-tao-te-ching/"
+    }
+  ]
+}

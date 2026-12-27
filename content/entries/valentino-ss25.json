@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "valentino-ss25",
+  "title": "Valentino SS 2025",
+  "subtitle": "Alessandro Michele’s first show",
+  "year": 2025,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "On a floor like a broken mirror Alessandro Michele opened his first Valentino show. He had searched the old wardrobes of the house and brought back ruffles, dots and turbans. It was a feast, and not everybody was hungry.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Three Black Bows",
+          "description": "The bows stand in a line on the cream front like buttons."
+        },
+        {
+          "x": 63,
+          "y": 54,
+          "label": "Black Lace Gloves",
+          "description": "The hands look as if they were drawn with fine ink."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Ruffle at the Hem",
+          "description": "The strict black skirt ends in one soft gathered band."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "White Round Collar",
+          "description": "The large ruffle lies around the neck like the petals of a flower."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Yellow Silk Belt",
+          "description": "The wide band is wrapped several times around the waist."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Small Black Bag",
+          "description": "The bag hangs from a golden chain and shows the old letter of the house."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Pink Turban",
+          "description": "The satin is folded around the head and holds the thin veil."
+        },
+        {
+          "x": 29,
+          "y": 48,
+          "label": "Clouds of Ruffles",
+          "description": "The gathered cloth on the arms is wider than the body."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Tiny White Dots",
+          "description": "The black cloth is covered with dots as fine as salt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-04.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Jacket With Dots",
+          "description": "White dots make the serious evening jacket much more friendly."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Bow Tie and White Shirt",
+          "description": "The collar follows the old rules for a gala."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Wide Dark Trousers",
+          "description": "The soft trousers fall straight and shine a little."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 14,
+          "label": "Huge Red Hat",
+          "description": "The straw brim is wider than the shoulders and throws a shadow."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Golden Tassels",
+          "description": "A cord with two tassels closes the green jacket."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Cream Ruffles",
+          "description": "Three soft steps of satin hang below the tight black skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 50,
+          "label": "Golden Bird",
+          "description": "A bird and a basket of fruit are embroidered on the long waistcoat."
+        },
+        {
+          "x": 31,
+          "y": 72,
+          "label": "Yellow Suede Bag",
+          "description": "The big soft bag has a border of large stones."
+        },
+        {
+          "x": 35,
+          "y": 37,
+          "label": "White Sleeve",
+          "description": "The wide shirt sleeve lets the dark waistcoat shine."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 8,
+          "label": "Long Striped Feathers",
+          "description": "Two thin feathers fly out behind the black hat."
+        },
+        {
+          "x": 28,
+          "y": 48,
+          "label": "Dark Fluffy Cape",
+          "description": "The cape has light spots and moves like the wing of a bird."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Dress With Violet Flowers",
+          "description": "The thin cloth falls in many folds down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Red Turban",
+          "description": "The shining red cloth covers the hair and wakes up the pale suit."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Black Ruffled Collar",
+          "description": "The thin black frill lies on the shoulders like a storm cloud."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Dots on Cream",
+          "description": "The dots go over the jacket and the skirt without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-09.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 7,
+          "label": "Wool Cap With Beads",
+          "description": "A simple dark cap has a curtain of beads before the face."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Green Cape With Stones",
+          "description": "The clear green cloth carries hundreds of small stones."
+        },
+        {
+          "x": 33,
+          "y": 80,
+          "label": "Brown Border",
+          "description": "A wide furry border gives the light cape a heavy end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 23,
+          "label": "Red Frill",
+          "description": "A bright ruffle is the only colour above the black clothes."
+        },
+        {
+          "x": 38,
+          "y": 49,
+          "label": "Soft Dark Cuffs",
+          "description": "The thin sleeves close with a ring of fluffy black."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "White Lace Tights",
+          "description": "The pattern climbs up the leg and meets a small black tie."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Pleated Red Collar",
+          "description": "Round folds of silk open on the shoulder like coral."
+        },
+        {
+          "x": 44,
+          "y": 49,
+          "label": "Black Bow at the Waist",
+          "description": "The dark ribbon stops the red for a moment."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Falling Red Ruffles",
+          "description": "One row follows the other until the floor is red too."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Tight Blue Top",
+          "description": "The silk is folded into thin lines across the body."
+        },
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Ruffles at the Hip",
+          "description": "A wild band of blue divides the narrow top from the skirt."
+        },
+        {
+          "x": 49,
+          "y": 84,
+          "label": "Hem Like Leaves",
+          "description": "Pointed pieces of silk hang around the feet like wet leaves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Lace Collar",
+          "description": "The large cream collar has the form of a small cape."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Lace Belt",
+          "description": "A second piece of lace marks the waist."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Yellow Trousers Like a Skirt",
+          "description": "The thin printed cloth is so wide that it swings like a gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Striped Bows",
+          "description": "Three bows climb up the white half of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Short Black Ruffles",
+          "description": "The skirt has three steps and stands away from the leg."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Red Lace Tights",
+          "description": "The red leg makes the black and white suit cheeky."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Coat Like a Tiled Wall",
+          "description": "Small blue and red stars repeat all over the long coat."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Bag With Fringe",
+          "description": "The soft yellow bag has stones and long strips of leather."
+        },
+        {
+          "x": 33,
+          "y": 54,
+          "label": "Dark Lace Glove",
+          "description": "The fine glove gives the straight coat a secret."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss25/valentino-ss25-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Large Golden Dots",
+          "description": "The dots shine on the black gown like coins."
+        },
+        {
+          "x": 30,
+          "y": 42,
+          "label": "Thin Ruffled Sleeve",
+          "description": "The clear sleeve floats around the arm in dark waves."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Hat With a Small Veil",
+          "description": "A net with black dots falls from the flat hat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Valentino",
+    "designer": "Alessandro Michele",
+    "era": "2020s",
+    "politics": "Class & Taste",
+    "theories": "Postmodern Pastiche | Narrative Curation",
+    "gender": "Womenswear | Menswear",
+    "materials": "Silk & Satin | Lace, Tulle & Sheers | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Historical Pastiche",
+    "format": "Immersive Set",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Alessandro Michele had not shown a collection on a runway for two years. Then, in September 2024, he presented his first show for Valentino in Paris. Some people had already seen what was coming, because in June he had put a first set of clothes online without any warning.\n\nThe place was a hall for judo at the edge of the city. The furniture was hidden under white cloth, as in a house whose owners have been away for a long time. The floor looked like one huge broken mirror. An old Italian song played. It compares life to a maze from which nobody finds the way out.\n\nOn his first day at work Michele had asked to see the archive. The house keeps many of its old gowns there, and some were given back by famous clients. He did not only look at them. Some pieces in the show are close copies, for example jackets from the couture of 1990 with sequins like those on an old Chinese screen, or a red ruffled collar from a picture of 1977.\n\nThere were 85 looks with bows, tassels, dots, feathers, turbans, straw hats and lace gloves. Some people carried two bags at once. Valentino Garavani, the founder, was 92 years old and not in the hall. His partner Giancarlo Giammetti sat in the front row and showed him the clothes on the telephone.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Valentino needed news, and it hired the man who is best at making it.\n\nThe numbers explain the hurry. In 2024 the house took in about 1.31 billion euros, three percent less than the year before. The profit before some costs fell by 22 percent to 246 million. Sales through other people's shops went down by a fifth. Its own shops and its website did better and grew by five percent, and they already bring 70 percent of the money. The French group Kering owns 30 percent of the company, and an investor from Qatar controls the rest.\n\nSo the clothes had to speak directly to people who walk into a Valentino shop. Look at the hands. Almost every look has a bag, gloves or both. There is a hat for each mood and a pair of tights for each hat. If the gown is too expensive, the lace glove is possible. Michele builds a whole person, and every part of this person can be bought alone.\n\nThe first pieces came into the shops only in the autumn of 2024. The bad year was therefore not his fault, and it could not be his success either.\n\nOur verdict is mixed. The plan for the small things is excellent. But this way of dressing is already known from his years at Gucci, and the company belongs partly to the same group. A client who has seen it there may ask why it now costs more. The archive is the answer, and the shops must learn to tell the story.",
+    "critique": "We enjoyed this show very much, and we were tired when it was over.\n\nMichele has an eye that few people have. In look 9 a green cape covered with stones ends in a border of brown fur, and a wool cap for the winter sits on top. On paper this is terrible. On the runway it looks like somebody who has travelled for 300 years and kept only the best things. Look 6 is as good. The long waistcoat with the golden bird could hang in a museum, and it is worn with plain black trousers as if it were nothing.\n\nThe quiet looks prove that he does not need the noise. Look 16 is only a black column with golden dots, and it is the most elegant dress of the evening. Look 1 has three bows on a white front and is almost strict.\n\nBut the house almost disappears behind the guest. Valentino was always about one line and one red. Look 11 has the red, and the ruffles are the right ones, but around it stand turbans, dolls, sailors and aunts from every decade. We saw very similar people at his last house. An old dress that is copied closely also stays an old dress. It is lovely, but it asks nothing of us.\n\nSo this is a beginning with too much love and too little distance. We prefer that to a cold one. A person who loves too much can learn to choose. The opposite is much harder.",
+    "theory": "Carolyn Steedman is a British historian. In 2001 she published a small and unusual book with the title Dust. It is about archives, and it is also about the real grey dust on old paper.\n\nHistorians dream of finding the past in a box, she says. They travel to a strange city, sleep in a cheap room and open the box on the next morning. But the people inside it did not write for them. A bill, a letter or a list was kept for a different reason, or by chance. So the visitor is always reading post that was sent to somebody else.\n\nAnd then there is the dust. We think of it as something that must go. Steedman turns this around. Dust is the sign that nothing goes away completely. Things fall apart, but the parts stay and move to another place.\n\nEvery family knows such a box. Someone opens a drawer after a funeral and finds one glove. Why was it kept? The person who knew the answer is gone, and still the glove is there.\n\nThe set of this show looks like a drawing for the book, with its chairs under white sheets. In look 11 the red ruffles come from an old picture of the house, because Michele wants to wake what was sleeping. In look 1 and look 14 the bows repeat like a line that somebody copies again and again to learn it. In look 13 the lace collar seems to belong to a grandmother, because the memory in it is not ours.\n\nBut Steedman also warns us. The person who opens the box decides which story will be told, and the dead cannot protest. A dress from 1977 had a wearer, a price and a bad evening perhaps. On this runway it only has charm.\n\nThere is one more limit. She writes about poor people who left almost nothing. A couture house keeps its gowns in clean bags. That is a very comfortable kind of dust."
+  },
+  "vibes": [
+    "first show at a house",
+    "decade revival",
+    "statement hats and headpieces",
+    "statement bags",
+    "fashion about fashion"
+  ],
+  "photo_credit": "Courtesy of Valentino",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/valentino/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Valentino Spring 2025 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2024-09-29",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/valentino"
+    },
+    {
+      "title": "Valentino Spring 2025 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-09-29",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/valentino/slideshow/collection"
+    },
+    {
+      "title": "Alessandro Michele Unveils His “Weirdly Chic” Vision for Valentino",
+      "author": "Alexander Fury",
+      "publication": "AnOther",
+      "date": "2024-10-02",
+      "type": "review",
+      "url": "https://www.anothermag.com/fashion-beauty/15914/alessandro-michele-valentino-debut-show-spring-summer-2025-ss25-show-review"
+    },
+    {
+      "title": "Valentino’s 2024 carries no sweetness: profits down 22%",
+      "publication": "La Conceria",
+      "date": "2025-04-23",
+      "type": "article",
+      "url": "https://www.laconceria.it/en/luxury/valentinos-2024-carries-no-sweetness-profits-down-22/"
+    },
+    {
+      "title": "Dust",
+      "author": "Carolyn Steedman",
+      "publication": "Manchester University Press",
+      "date": "2001",
+      "type": "book",
+      "url": "https://manchesteruniversitypress.co.uk/9780719060151/"
+    }
+  ]
+}

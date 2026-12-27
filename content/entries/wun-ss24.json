@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wun-ss24",
+  "title": "Robert Wun Couture SS 2024",
+  "subtitle": "Ten years of the label",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Rain made of crystals, a wedding dress with red stains and a gown with a second body on its back. For the tenth birthday of his label Robert Wun turned accidents and fears into very careful couture.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Hat With Raindrops",
+          "description": "Small crystals hang from the wide black brim like water after a shower."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Crystal Rain",
+          "description": "Thin lines of stones run down the black gown."
+        },
+        {
+          "x": 70,
+          "y": 62,
+          "label": "Umbrella Bag",
+          "description": "The bag has the form of a closed umbrella."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 31,
+          "label": "Broad Round Shoulders",
+          "description": "The shoulder of the long coat is wide and soft at the edge."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Shining Pieces",
+          "description": "Small mirrors and stones break the black surface into light."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Long Dark Coat",
+          "description": "The two rows of buttons end where a wide skirt begins."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Black Ink Spots",
+          "description": "Dark drops seem to have fallen on the clean white gown."
+        },
+        {
+          "x": 51,
+          "y": 9,
+          "label": "Hat Like an Umbrella",
+          "description": "The pointed white hat has caught some of the spots too."
+        },
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Spotted Gloves",
+          "description": "The stains go on over the hands and stop at nothing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Dark Blue Splash",
+          "description": "A cloud of ink opens on the light blue top."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Pointed Collar",
+          "description": "The sharp collar stands up around the throat like petals."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Black Trumpet Skirt",
+          "description": "The narrow skirt opens only near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Dress Full of Writing",
+          "description": "White lines of handwriting cover the black dress from top to bottom."
+        },
+        {
+          "x": 26,
+          "y": 45,
+          "label": "Letter as a Sleeve",
+          "description": "The thin white cloth carries more words that nobody can read."
+        },
+        {
+          "x": 72,
+          "y": 56,
+          "label": "Loose Page",
+          "description": "The light wrap flies beside the body like a page in the wind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Coat With One Shoulder",
+          "description": "A cream coat with buttons turns into an evening dress."
+        },
+        {
+          "x": 75,
+          "y": 60,
+          "label": "Long Falling Cloth",
+          "description": "The pale cloth hangs from the shoulder down to the floor."
+        },
+        {
+          "x": 51,
+          "y": 7,
+          "label": "Red Under the Brim",
+          "description": "Red stones shine on the wide hat like drops."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 34,
+          "label": "White Pointed Cuff",
+          "description": "The cuffs are as long and sharp as paper planes."
+        },
+        {
+          "x": 57,
+          "y": 24,
+          "label": "Red Flower",
+          "description": "A single red flower sits on the black lapel."
+        },
+        {
+          "x": 40,
+          "y": 72,
+          "label": "Red Pleated Hem",
+          "description": "Large red folds burst out from below the strict black suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 35,
+          "label": "Giant Blue Pleats",
+          "description": "The ruffle stands on the shoulder like a wave that has stopped."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Blue Draped Skirt",
+          "description": "The silk is pulled around the body in many soft lines."
+        },
+        {
+          "x": 69,
+          "y": 50,
+          "label": "Flower in the Hand",
+          "description": "A dark blue flower on a long thin stem is carried like a wand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 30,
+          "label": "Round White Shoulder",
+          "description": "The clear jacket swells at the shoulder like a glass bell."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "White Ruffled Skirt",
+          "description": "Many light layers make the skirt look like foam."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "White Boots",
+          "description": "Even the feet are white, so nothing breaks the calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Paint on a White Suit",
+          "description": "Red, blue and yellow run over the clean cloth."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Wide Spotted Hat",
+          "description": "The hat has been hit by the same shower of colour."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Colours That Run Down",
+          "description": "The drops get longer toward the hem as if still wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Red Beak",
+          "description": "The shiny red headpiece ends in a point over the nose."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Strapless Red Gown",
+          "description": "The cloth is wrapped tightly around the body and then let go."
+        },
+        {
+          "x": 72,
+          "y": 58,
+          "label": "Thin Red Wings",
+          "description": "A clear red veil opens behind the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Black Hood",
+          "description": "The smooth hood closes around the head like a helmet."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Pointed Leather Waist",
+          "description": "The dark leather ends in sharp points over the hip."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Draped Black Skirt",
+          "description": "Soft folds of black cloth fall below the hard waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Pink Draped Gown",
+          "description": "The pale silk goes over one shoulder and follows the body."
+        },
+        {
+          "x": 75,
+          "y": 62,
+          "label": "Long Silk Tail",
+          "description": "A free length of cloth floats beside the gown."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Two Hands at the Face",
+          "description": "Two made hands grow from one point and hold the cheeks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Insect Helmet",
+          "description": "The black shell covers the head and leaves no expression."
+        },
+        {
+          "x": 35,
+          "y": 22,
+          "label": "Sharp Shoulders",
+          "description": "The points stand up like the wings of a beetle."
+        },
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Pleated Sleeve",
+          "description": "The sleeve opens in narrow folds like a black fan."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Red on White",
+          "description": "Small red spots cover the wedding dress and do not look like flowers."
+        },
+        {
+          "x": 38,
+          "y": 24,
+          "label": "Stained Veil",
+          "description": "The veil carries the same red and hides very little."
+        },
+        {
+          "x": 49,
+          "y": 82,
+          "label": "Marked Boots",
+          "description": "The spots go down to the white shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wun-ss24/wun-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 14,
+          "label": "Second Head",
+          "description": "A red figure looks over the shoulder of the wearer."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Arms From Behind",
+          "description": "The red arms hold the body in a hug or in a grip."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Red Gown and Cape",
+          "description": "The heavy red cloth joins the two bodies into one."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Robert Wun",
+    "designer": "Robert Wun",
+    "era": "2020s",
+    "politics": "The Body",
+    "theories": "Surrealism and the Uncanny | The Grotesque and Abject",
+    "gender": "Womenswear",
+    "materials": "Sequins, Crystals & Shine | Silk & Satin",
+    "geography": "Paris",
+    "anatomy": "Prosthetic Extension | Pleat and Fold Architecture",
+    "format": "Runway",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Robert Wun was born in Hong Kong and works in London. He started his label in 2014. He also tried to sell clothes through shops and gave this up again.\n\nThen things went fast. In 2022 he won a special prize of 100,000 euros in Paris. In November of the same year he heard that he could show during the couture week in January 2023. That first show was called Fear. Every look had suffered some accident, for example a stain of wine, a burn from a cigarette or a sudden shower of rain.\n\nIn January 2024 he came back for the second time. His label was ten years old now, and he spoke of being thankful. He looked back at his own ideas and at the horror stories that he loves, and he made them bigger and finer.\n\nA black gown opened the show, covered with crystals like drops of rain. Later came a wedding dress with red spatters, a hat with a beak, an insect with pointed shoulders and a white suit that seemed to have been hit by many buckets of paint. The last model wore red. On the back of the gown was a figure in the shape of a human being, which held on to the wearer from behind.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Most young designers sell to shops first and dream of couture later. Robert Wun did it the other way round, and there is a simple reason. He had tried to sell through shops and was unhappy with it. A shop wants many copies, early delivery and a low price. He wanted to make one thing very well.\n\nCouture turns this weakness into a rule. Every piece is made to order for one client. Nobody has to guess how many hats with a beak the world needs, and nothing is left over at the end of the season. Wun has said that the whole business is obsessed with growing. His own question is what couture can do that ordinary clothes cannot.\n\nThe tenth birthday gave this plan a second use. He repeated his best signs, the wide burnt hats, the umbrella shapes and the pleats. Some houses are afraid of repeating themselves. Here the fans want it, above all in China, where the label has a very loyal public. A small house becomes a brand when people can draw its hat from memory.\n\nThere are risks. A label that depends on a few clients and on stars for the red carpet feels every quiet month. We did not find any sales figures, so we cannot say how safe it is. Our verdict is positive with a warning. The plan is right because it fits the person. But a second and cheaper product, perhaps the hats or the bags, would help him to sleep better.",
+    "critique": "Robert Wun is one of the few designers who can be funny and frightening in the same second.\n\nLook 1 shows how. The crystals on the black gown are rain, and the drops still hang from the brim of the hat. So the weather has been caught and made into jewellery. The idea is clear at once, even for a child, and then we need five more minutes to see how well it is done.\n\nThe white looks are the most exact. In look 15 the red on the wedding dress is painful, because white cloth forgives nothing. In look 5 somebody seems to have written a letter on the whole dress. We cannot read it, and that makes it sad. We find these two better than the famous finale, because they leave a part of the story to us.\n\nThe finale in look 16 is of course a strong picture. A red figure hugs the wearer from behind. Is it love, or is it a ghost? The dress works well from the side. From the front it is mostly red cloth with a small secret.\n\nA few pieces are only costume. The pink gown in look 13 is pretty, but it could come from many houses. And the show changes its subject very often. Rain, letters, insects, paint and brides come one after the other like doors in a long corridor. Each door is worth opening. We only wish that he would stay in one of the rooms a little longer.",
+    "theory": "Noël Carroll is an American philosopher who has written a lot about popular art. In 1990 he published The Philosophy of Horror. The book asks a question that sounds simple. Why do people pay money to be afraid?\n\nFirst he explains what a monster is. A monster cannot exist according to our science, and it is dangerous. But a tiger is dangerous too. A monster is also impure, because it mixes things that should stay apart. It is living and dead, or human and insect, or its inside is on the outside.\n\nThen he solves the riddle of the fun. We do not enjoy the fear itself, he says. We are curious. Something that does not fit into our order pulls our attention, and the fear is the price of the ticket. Everybody has done this at the side of a road. There was an accident, we do not want to look, and we look.\n\nHe also thinks that we do not have to believe in a thing to be moved by it. The thought is enough.\n\nWun's clothes follow this recipe closely. In look 14 a person has the head and the shoulders of an insect, so two kinds of being share one zip. In look 16 one body becomes two, because we cannot say where the gown ends and the red figure begins. In look 15 the red belongs inside the body, but it is on the outside of the whitest dress. And we look longer because it is wrong.\n\nThe idea has limits. Many things are strange and not frightening at all, and some people really do enjoy the shock. Carroll also writes about stories, where the danger grows from page to page. A gown has no next page.\n\nBut a gown has something else. Behind the monster there is a client who has ordered it in her own size. Carroll would perhaps be curious about her too."
+  },
+  "vibes": [
+    "statement hats and headpieces",
+    "covered or painted faces",
+    "bridal looks",
+    "dark and gothic",
+    "handcraft"
+  ],
+  "photo_credit": "Courtesy of Robert Wun",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Robert Wun Spring 2024 Couture Collection",
+      "author": "Tina Isaac-Goizé",
+      "publication": "Vogue Runway",
+      "date": "2024-01-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun"
+    },
+    {
+      "title": "Robert Wun Spring 2024 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-01-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-couture/robert-wun/slideshow/collection"
+    },
+    {
+      "title": "Robert Wun Conquers His Fears",
+      "publication": "Fédération de la Haute Couture et de la Mode",
+      "date": "2023-02-17",
+      "type": "interview",
+      "url": "https://www.fhcm.paris/en/news/robert-wun-conquers-his-fears"
+    },
+    {
+      "title": "Paris Couture Week: The rebirth of Robert Wun",
+      "author": "Bethanie Ryder",
+      "publication": "Jing Daily",
+      "date": "2024-07-01",
+      "type": "article",
+      "url": "https://jingdaily.com/posts/paris-couture-week-the-rebirth-of-robert-wun"
+    },
+    {
+      "title": "The Philosophy of Horror, or, Paradoxes of the Heart (1990)",
+      "author": "Caitlin Duffy",
+      "publication": "Humanities Commons",
+      "date": "2018-07-09",
+      "type": "article",
+      "url": "https://caitlinduffy.hcommons.org/2018/07/09/the-philosophy-of-horror-or-paradoxes-of-the-heart-1990/"
+    }
+  ]
+}

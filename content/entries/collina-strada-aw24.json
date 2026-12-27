@@ -1,0 +1,459 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "collina-strada-aw24",
+  "title": "Collina Strada AW 2024",
+  "subtitle": "Collina’s Gym",
+  "year": 2024,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Hillary Taymour turned a New York show into a gym where the weights were made with pumpkins. Women showed big muscles, a round belly or a new baby, and the clothes asked who decides what a strong body looks like.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 27,
+          "label": "Draped Dark T-Shirt",
+          "description": "A simple shirt is pulled to one side and falls in soft folds."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Two Waistbands",
+          "description": "The trousers look as if a second pair were worn below."
+        },
+        {
+          "x": 43,
+          "y": 62,
+          "label": "Velvet in Green and Orange",
+          "description": "The colours run over the velvet like moss on a stone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Tight Green Checks",
+          "description": "The small checks bend with the body and show its form."
+        },
+        {
+          "x": 46,
+          "y": 64,
+          "label": "Skirt With Flowers",
+          "description": "The printed skirt is narrow and ends in a border of lace."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "White Frill at the Waist",
+          "description": "A small white edge looks out like underwear from an old trunk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Yellow and Green Jacket",
+          "description": "The soft colours mix like paint in a glass of water."
+        },
+        {
+          "x": 43,
+          "y": 18,
+          "label": "Orange Collar",
+          "description": "The bright collar gives the padded jacket a hot edge."
+        },
+        {
+          "x": 46,
+          "y": 72,
+          "label": "Shiny Cream Skirt",
+          "description": "The satin skirt with lace is too fine for a gym."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Torn Green T-Shirt",
+          "description": "The shirt has holes and drapes and looks well used."
+        },
+        {
+          "x": 44,
+          "y": 74,
+          "label": "Yellow Checked Trousers",
+          "description": "The checks are wide and look as if they were painted by hand."
+        },
+        {
+          "x": 34,
+          "y": 32,
+          "label": "Coat Over the Arm",
+          "description": "The quilted coat is carried like a towel after training."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 31,
+          "label": "Big Ribbed Sleeves",
+          "description": "The sleeves swell in rings like the arms of a toy."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Quilted Checked Dress",
+          "description": "The short orange dress is as warm as a blanket."
+        },
+        {
+          "x": 52,
+          "y": 91,
+          "label": "Pale Pink Boots",
+          "description": "The soft boots stand on the ground like two marshmallows."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 49,
+          "label": "Weight With a Squash",
+          "description": "The ends of the dumbbell are vegetables and not iron."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Blue Printed Top",
+          "description": "The cloth is gathered in many small folds across the body."
+        },
+        {
+          "x": 57,
+          "y": 53,
+          "label": "Grey Pleated Skirt",
+          "description": "A short piece of a school skirt is worn over printed trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 28,
+          "label": "Muscles of Chiffon",
+          "description": "The light mint folds stand up like a strong upper arm."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Blue Velvet Trousers",
+          "description": "The print looks like water with plants in it."
+        },
+        {
+          "x": 47,
+          "y": 86,
+          "label": "Heavy Black Boots",
+          "description": "The dark boots keep the light top on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Top in Stripes",
+          "description": "The striped cloth is cut into bands and leaves the arms free."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Grey Sports Shorts",
+          "description": "The simple shorts could come from any real training bag."
+        },
+        {
+          "x": 47,
+          "y": 57,
+          "label": "Lace at the Hem",
+          "description": "A thin border of lace looks out below the shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 26,
+          "label": "Baby on the Hip",
+          "description": "The youngest guest of the show wears a mint green suit."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Dress Full of Flowers",
+          "description": "Pink and red flowers cover the long dress down to the boots."
+        },
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Stones at the Neck",
+          "description": "A band of large stones gives the soft dress a hard line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 28,
+          "label": "Pink Printed Shirt",
+          "description": "A dark shape like a small animal sits on the pale cloth."
+        },
+        {
+          "x": 41,
+          "y": 41,
+          "label": "Squash as a Weight",
+          "description": "The bottle shaped vegetable is held like a tool for training."
+        },
+        {
+          "x": 43,
+          "y": 65,
+          "label": "Short Patterned Trousers",
+          "description": "The print of the trousers runs in another direction than the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 27,
+          "label": "Strong Pink Sleeves",
+          "description": "Hundreds of small pleats make the arm look round and powerful."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Extra Waistband",
+          "description": "A second waistband sits on the hip and is only a trick."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Wild Velvet Print",
+          "description": "Leaves and stains of colour cover the long velvet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 40,
+          "label": "Star on the Hoodie",
+          "description": "A star has been cut into the thick green cotton."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Long Checked Coat",
+          "description": "The brown coat has round shoulders and is as wide as a dressing gown."
+        },
+        {
+          "x": 43,
+          "y": 65,
+          "label": "Green Sweatpants",
+          "description": "The same star comes back on the leg of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Red Velvet Corset",
+          "description": "The crushed velvet is pressed into the lines of a hard stomach."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Checked Skirt",
+          "description": "The brown and cream checks lie over a pair of trousers."
+        },
+        {
+          "x": 52,
+          "y": 84,
+          "label": "Trousers Below",
+          "description": "The same cloth goes on under the skirt down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Checked Shirt Jacket",
+          "description": "The green and brown jacket opens at the hip into a small skirt."
+        },
+        {
+          "x": 43,
+          "y": 63,
+          "label": "Trousers With Pockets",
+          "description": "Large pockets sit on the side of the wide leg."
+        },
+        {
+          "x": 41,
+          "y": 90,
+          "label": "Yellow Boots",
+          "description": "The round yellow boots shine like two lemons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Dress of Loose Bands",
+          "description": "Grey and black stripes hang free and move with the body."
+        },
+        {
+          "x": 35,
+          "y": 27,
+          "label": "Full Sleeves",
+          "description": "The sleeves are much wider than the narrow dress."
+        },
+        {
+          "x": 47,
+          "y": 84,
+          "label": "High Laced Boots",
+          "description": "Black laces run up the leg like those of a boxer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-aw24/collina-strada-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Gathered Pale Dress",
+          "description": "Soft rows of small folds run around the long body."
+        },
+        {
+          "x": 33,
+          "y": 27,
+          "label": "Sleeve Like a Muscle",
+          "description": "The light cloth forms a round, strong shoulder."
+        },
+        {
+          "x": 51,
+          "y": 91,
+          "label": "Pink Sports Shoes",
+          "description": "Comfortable shoes bring the evening dress back to the gym."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Collina Strada",
+    "designer": "Hillary Taymour",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze | Ecology & Resources",
+    "theories": "Bodily Autonomy and Transgression | Camp and Kitsch Subversion",
+    "gender": "Womenswear",
+    "materials": "Velvet | Prints, Checks & Patchwork | Recycled & Found Materials",
+    "geography": "New York",
+    "anatomy": "Trompe l'Oeil (Body Illusion) | Displaced Anatomy and Padding",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Hillary Taymour runs the label Collina Strada in New York. In February 2024 she turned her show into a gym. It even had a name, Collina's Gym, and the name was printed on a hoodie.\n\nThe people on the runway were not a normal line of models. Taymour asked friends, bodybuilders, a pregnant woman and a mother who carried her new baby. For this season she decided to work without cisgender men. The hair was wet, and some shirts had dark stains of sweat, which were only printed.\n\nAt the start everybody walked slowly and heavily and showed their arms like athletes. The music was hard. Some of them carried weights whose ends were real squashes, the family of the pumpkin. Later the walk became light, and people skipped.\n\nTaymour wanted to talk about the female body, which has so often been formed by the ideas of men. So some of the muscles were clothes. There were painted tops with big rubber arms, a velvet corset with a hard stomach and chiffon sleeves so full that they looked like strong upper arms.\n\nThe label often works with cloth that other companies have left over. This time there were also shoes with two large partners, Ugg and Puma, who tried out materials made with corn and with mushrooms.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Collina Strada is a small company that behaves like a loud one. This is not an accident. Taymour has said that she makes shows only as advertising. One show can bring attention that would cost about three million dollars if she had to buy it. For a label without a big owner behind it, a pumpkin on a dumbbell is therefore a serious investment.\n\nThe clothes are easier than they look on the runway. A pair of trousers comes with a second waistband already sewn on. The customer buys one thing and seems to wear two. A soft velvet leg with a wild print is comfortable, and a T-shirt with a drape is still a T-shirt. The show makes the noise, and these pieces make the money.\n\nTwo lessons came from hard times. During the pandemic the goods could not go to the shops, so the label sold them on its own website, and that business grew. And large partners such as Ugg and Puma carry the cost of new shoes that a small team could never pay alone.\n\nThe weak point is also known, because she speaks about it openly. There are no investors, there is no financial director, and she has nights in which she worries about the bills for production. We found no sales figures. Our verdict is that the plan is honest and quite clever. The audience loves the label for its freedom. But freedom without a cushion is tiring, and one weak season could hurt a lot.",
+    "critique": "This show is silly, and we mean that as praise. It is difficult to be silly about strength and to say something true at the same time.\n\nThe best invention is the soft muscle. In look 7 the mint chiffon bulges at the arms like the body of a wrestler, but it is as light as salad. In look 11 the same sleeve is pink. A material that has always meant tenderness is suddenly able to lift a car. No long text could say it better.\n\nLook 9 is the heart of the evening. A baby hangs on the hip in a dress full of flowers. Nobody in the room was carrying anything heavier, and nobody made less noise about it.\n\nThe clothes that you could really buy are good too. The slim velvet trousers in look 1 and the soft plaid coat in look 12 have a strange, warm colour that belongs only to this label. We would know it in the dark.\n\nStill, there is too much of everything. Look 6 mixes prints, pleats, trousers and a squash, and the eye does not know where to sit down. The torn stripes in look 8 and look 15 could belong to any young label with scissors.\n\nWe also have a doubt about the joke. When muscles are painted on rubber, people laugh. Do they laugh with the strong women or about them? We believe that Taymour is on the right side, because the real bodybuilders walk in the same show and nobody laughs then.",
+    "theory": "Leslie Heywood is an American writer and teacher who has also trained with heavy weights herself. In 1998 she published Bodymakers, a book about women who build muscles. It is part study and part personal story.\n\nHer starting point is a rule that nobody writes down. A woman should be small, soft and a little bit like a child. A woman with a wide back breaks the rule before she opens her mouth. So people get nervous. They say that she has gone too far, although nobody has told them how far one may go.\n\nYou can test this at any family party. If the nephew has grown strong arms, an uncle will squeeze them and be proud. If the niece has grown them, somebody will ask whether she wants to stop soon.\n\nHeywood sees a pattern in the history of the sport. First the women on the stage were slim, then they became huge, and later the judges wanted them smaller again. She reads this as a sign for how women are treated in general. Whenever they gain something, a push back follows. For some of the women the training was also an answer to violence that they had lived through.\n\nCollina's Gym brings this fight into fashion. In look 8 bent arms are the main decoration, because the torn top leaves them free. In look 7 the muscle is made of chiffon, because softness and strength should stop being enemies. In look 6 and look 10 the weight is a squash, so the work of the kitchen and the work of the gym become one thing.\n\nHeywood does not tell a simple story of victory. Training can make a woman free, she says, and it can also become a new cage with a timetable. The show has little time for this second half. It skips over it, quite literally.\n\nAnd one difference is important. A real muscle takes years. A sleeve takes one minute, and in the evening you can hang it up."
+  },
+  "vibes": [
+    "unexpected casting",
+    "trompe l'oeil",
+    "clashing mixes",
+    "remade and reused",
+    "reshaped body"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/collina-strada/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Collina Strada Fall 2024 Ready-to-Wear Collection",
+      "author": "Laia Garcia-Furtado",
+      "publication": "Vogue Runway",
+      "date": "2024-02-09",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/collina-strada"
+    },
+    {
+      "title": "Collina Strada Fall 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-02-09",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/collina-strada/slideshow/collection"
+    },
+    {
+      "title": "Collina Strada Fall-Winter 2024",
+      "author": "Nicky Campbell",
+      "publication": "CFDA",
+      "date": "2024-02-11",
+      "type": "article",
+      "url": "https://cfda.com/news/collina-strada-fall-winter-2024/"
+    },
+    {
+      "title": "Behind The Seams: Collina Strada’s Hillary Taymour On Strategies For Success",
+      "author": "Sam Falb",
+      "publication": "CFDA",
+      "date": "2024-07-31",
+      "type": "interview",
+      "url": "https://cfda.com/news/behind-the-seams-collina-stradas-hillary-taymour-on-strategies-for-success/"
+    },
+    {
+      "title": "NYFW Podcast: Collina Strada’s Hillary Taymour on runway value and independent brand survival",
+      "author": "Zofia Zwieglinska",
+      "publication": "Glossy",
+      "date": "2025-09-12",
+      "type": "interview",
+      "url": "https://www.glossy.co/podcasts/nyfw-podcast-collina-stradas-hillary-taymour-on-runway-value-and-independent-brand-survival/"
+    },
+    {
+      "title": "Bodymakers: A Cultural Anatomy of Women’s Body Building",
+      "author": "Leslie Heywood",
+      "publication": "Rutgers University Press",
+      "date": "1998",
+      "type": "book",
+      "url": "https://www.schweitzer-online.de/en/buch/Heywood/Bodymakers/9780813524795/A3903620/"
+    }
+  ]
+}
