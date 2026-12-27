@@ -1,0 +1,521 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gucci-ss20",
+  "title": "Gucci SS 2020",
+  "subtitle": "New Forms of Subjectification",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "The show began with people in white straitjackets on a moving belt. One model, Ayesha Tan-Jones, raised both hands in protest. Then the lights went out, and Alessandro Michele showed a cleaner and sharper Gucci in strong colours.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 68,
+          "label": "Sleeves Without Hands",
+          "description": "The long sleeves end in cords, and no hand can come out."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "High Closed Collar",
+          "description": "The pale canvas is closed up to the chin."
+        },
+        {
+          "x": 44,
+          "y": 94,
+          "label": "Bare Feet",
+          "description": "The person stands on the moving belt without shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 33,
+          "label": "Row of Buckles",
+          "description": "Straps close the jacket in front like in a hospital."
+        },
+        {
+          "x": 40,
+          "y": 42,
+          "label": "Wide Stiff Sleeve",
+          "description": "The thick cloth keeps the arm away from the body."
+        },
+        {
+          "x": 56,
+          "y": 70,
+          "label": "Plain White Trousers",
+          "description": "The simple trousers could belong to any worker."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Words on the Hand",
+          "description": "Tan-Jones wrote a sentence about mental health on both palms."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "White Work Shirt",
+          "description": "The clothes are the uniform that Gucci had given out."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Wide Canvas Trousers",
+          "description": "Nothing on the trousers says who the person is."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Four Canvas Belts",
+          "description": "Belts with metal clips hold the upper body."
+        },
+        {
+          "x": 39,
+          "y": 55,
+          "label": "Very Long Sleeves",
+          "description": "The sleeves fall over the hands to the thigh."
+        },
+        {
+          "x": 47,
+          "y": 90,
+          "label": "Tied Ankles",
+          "description": "Strips of cloth are wrapped above the sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Buckles on the Chest",
+          "description": "Straps with metal holes run down the short jacket."
+        },
+        {
+          "x": 34,
+          "y": 50,
+          "label": "Hidden Hands",
+          "description": "A strap hangs from the end of the closed sleeve."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Long White Skirt",
+          "description": "The heavy cloth falls straight and without a fold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Stripe of Gold",
+          "description": "A golden band runs from the neck to the floor."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Clear Turquoise Cloth",
+          "description": "The plain dress has one colour and a very clean line."
+        },
+        {
+          "x": 34,
+          "y": 80,
+          "label": "Whip of Black Hair",
+          "description": "A long black tail hangs from the hand like a brush."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Orange Safari Jacket",
+          "description": "Four pockets and a belt make a strict jacket."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Small Black Bag",
+          "description": "The bag hangs on a short metal chain."
+        },
+        {
+          "x": 53,
+          "y": 92,
+          "label": "Bright Blue Boots",
+          "description": "The boots break the single colour of the suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Dress Full of Logos",
+          "description": "The letters of the house cover the long brown dress."
+        },
+        {
+          "x": 55,
+          "y": 25,
+          "label": "Drops Cut in Cloth",
+          "description": "Three openings at the neck show a little skin."
+        },
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Shiny Black Gloves",
+          "description": "The gloves look like rubber and hide the hands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Fine Pleated Top",
+          "description": "Small folds open from the neck like a fan."
+        },
+        {
+          "x": 34,
+          "y": 53,
+          "label": "Long Red Gloves",
+          "description": "The red gloves shine beside the quiet brown cloth."
+        },
+        {
+          "x": 35,
+          "y": 70,
+          "label": "Bag With Dots",
+          "description": "Small red dots cover the dark blue bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Blue Logo Suit",
+          "description": "The pattern of the house covers jacket and trousers."
+        },
+        {
+          "x": 54,
+          "y": 21,
+          "label": "White Shirt, Black Tie",
+          "description": "A strict office detail closes the soft suit."
+        },
+        {
+          "x": 35,
+          "y": 73,
+          "label": "Black Box Bag",
+          "description": "The bag shines like the back of a crocodile."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Flowers of Sequins",
+          "description": "Large violet and yellow flowers cover the pale dress."
+        },
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Black Vinyl Collar",
+          "description": "A hard shiny band closes around the neck."
+        },
+        {
+          "x": 29,
+          "y": 48,
+          "label": "Wide Sleeve",
+          "description": "The sleeve opens at the hand like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Chain Around the Glasses",
+          "description": "Large pale links hang from the glasses to the chest."
+        },
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Short Red Jacket",
+          "description": "The small jacket is open over a red shirt."
+        },
+        {
+          "x": 41,
+          "y": 65,
+          "label": "Thin Riding Whip",
+          "description": "A black whip is carried like a walking stick."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Flower Cut Out",
+          "description": "Five openings make a flower on the front."
+        },
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Black Shiny Collar",
+          "description": "The hard collar stands against the soft violet."
+        },
+        {
+          "x": 37,
+          "y": 57,
+          "label": "Green Gloves",
+          "description": "Mint gloves meet the black border of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Lion on the Belt",
+          "description": "A golden head closes the wide black belt."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Checked Jacket",
+          "description": "Green and brown squares cover the short jacket."
+        },
+        {
+          "x": 38,
+          "y": 64,
+          "label": "Old Style Travel Bag",
+          "description": "Logo cloth and brown leather remind us of a suitcase."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Shells in Squares",
+          "description": "White shells sit on a chessboard of orange and cream."
+        },
+        {
+          "x": 47,
+          "y": 23,
+          "label": "Heavy Black Chain",
+          "description": "The chain of the glasses becomes a necklace."
+        },
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Red Gloves Again",
+          "description": "Red leather gives the light suit a sharp end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss20/gucci-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Brown Zigzag",
+          "description": "Dark arrows cross the light brown cloth of the dress."
+        },
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Full Pleated Sleeve",
+          "description": "Thin cloth is gathered into a narrow cuff."
+        },
+        {
+          "x": 53,
+          "y": 83,
+          "label": "Blue Suede Boots",
+          "description": "High boots bring a cold colour to the warm dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gucci",
+    "designer": "Alessandro Michele",
+    "era": "2020s",
+    "politics": "The Body | Activism & Crisis",
+    "theories": "Biopolitics and Surveillance (Foucault) | Institutional Critique | Identity and Subjectivity",
+    "gender": "Womenswear | Menswear",
+    "materials": "Cotton & Plant Fibres | Plastics, Vinyl & Rubber | Sequins, Crystals & Shine",
+    "geography": "Milan",
+    "anatomy": "Sartorial Restriction | Linear Elongation",
+    "format": "Theatrical Show",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Alessandro Michele showed this Gucci collection in Milan on 22 September 2019. The guests sat in a room with red light and saw metal gates. Then the gates opened, the light became white like in a hospital, and people came out on a moving belt. They did not walk. They were carried.\n\nThese first looks were all pale canvas. Some were plain uniforms, and some were straitjackets with buckles and very long sleeves. An essay for the guests explained the idea with Michel Foucault, a French thinker who wrote about the power over life and bodies.\n\nAyesha Tan-Jones was one of the models. During the show they raised both hands, and on the palms the audience could read that mental health is not fashion. Tan-Jones later said that straitjackets are not a stage prop, because they stand for the pain of real people, and gave the full fee to organisations for mental health. Other models also planned to donate.\n\nGucci answered that the white clothes were a statement and would never be sold. The house described the show as a way from conformity to freedom.\n\nAfter the white part the room became dark. When the light returned, 88 looks followed. They were simpler than earlier Gucci collections, with clear suits, slips with lace, black vinyl collars, long gloves and chains on the glasses. There were also memories of the Gucci of Tom Ford in the 1990s.",
+    "strategy": "Gucci was enormous in 2019, and this was the problem. With sales of 9,628.4 million euros, which means a growth of 16.2 per cent, it brought more than 60 per cent of the revenue of Kering. But the speed was going down. In the second quarter the growth was 12.7 per cent, and experts had expected 14.5.\n\nMichele's rich mixture of flowers, animals and glasses had made the house famous. After almost five years many customers already owned it. A new chapter had to begin, but not so new that the old customers would run away.\n\nThis show does the job quite well. The second part takes away most of the decoration and keeps the things that sell, like logo cloth, horsebit shoes, bags and large glasses. The colours are clear and the suits can be worn to work. A shop can explain this in one sentence.\n\nThe first part was a risk without a product. The house gave 21 looks to an idea and then said that nobody could buy them. This makes the statement more honest, but it also gave the newspapers a scandal, and for days nobody spoke about the new suits.\n\nIn 2020 the sales fell by 22.7 per cent to 7,440.6 million euros. The pandemic hit all of fashion, so we cannot use this number to judge the collection.\n\nOur verdict is that the change of direction was right and came at the right moment. The straitjackets made it harder to see.",
+    "critique": "There are two shows here. The second one is very good. The first one is a serious mistake.\n\nWe understand the thought. A uniform can take away a person's freedom, and fashion can give it back. But a straitjacket is not only a symbol. It was used on people who were ill and could not say no. When it appears in clean canvas with beautiful buckles, as in looks 2 and 4, the pain becomes design. Tan-Jones needed only two hands and a pen to show this. Look 3 is the strongest picture of the evening, and Gucci did not plan it.\n\nIt is a pity, because the second part is the best thing that Michele had made for some time. Look 6 is only a turquoise coat dress with a stripe of gold, and it does not need more. The violet dress of look 13 has a flower cut into the front, and the hole is the decoration. Look 12 is a red suit with a chain, and it is simply elegant. After years with too many ideas on one body we can breathe again.\n\nSome old habits stay. The glasses are too large, and the riding whip in look 12 wants to be dangerous but looks like a toy. The brown dress with the logo in look 8 is a reminder of who pays for all this.\n\nThe show wanted to go from prison to freedom. For us it goes from a bad idea to good clothes, and that is a shorter way.",
+    "theory": "Erving Goffman was a sociologist who studied how people behave in front of others. In his book Asylums from 1961 he wrote about hospitals, prisons and similar places. He called them total institutions, because they control the entire day of the people inside.\n\nGoffman describes what happens at the door. The new person is measured, washed and photographed, and gets a number. The clothes are taken away, and so are the comb and the make-up. Even the full name can disappear. We need these small things more than we think. Anyone who has waited in a thin hospital shirt knows the feeling. After ten minutes we are only a patient, and we speak more quietly. Michel Foucault explained a similar process in 1975. For him schools, factories and prisons train the body until it obeys without force.\n\nThe first part of this show copies such a door. In look 1 the feet are bare and the sleeves cover the hands completely, so the person can neither run nor hold something. The belt even takes away the walk. Then the second part gives the lost things back one by one. Look 7 has gloves, a bag, glasses and a hat, and look 10 has a tie and golden buttons. This is a clever use of Goffman's list, because we see how many small objects a self needs.\n\nBut the theory also turns against the show. Models also get a number, and they wear what they are told to wear. Tan-Jones used the only free thing that was left, the skin of the hands. Later studies have also questioned parts of Goffman's picture. Look 3 does the same without a study, because it shows that a person in a uniform can still answer back. We should also remember that the freedom at the end has a price tag, so it is not open to everybody."
+  },
+  "vibes": [
+    "protest",
+    "uniforms",
+    "bold colour",
+    "decade revival",
+    "logos"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gucci/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gucci Spring 2020 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2019-09-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gucci"
+    },
+    {
+      "title": "Gucci Spring 2020 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-09-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gucci/slideshow/collection"
+    },
+    {
+      "title": "Why a Model Protested Gucci's Spring/Summer 2020 Show on the Runway",
+      "author": "Steph Eckardt",
+      "publication": "W Magazine",
+      "date": "2019-09-23",
+      "type": "article",
+      "url": "https://www.wmagazine.com/story/model-protests-straightjackets-at-gucci-show"
+    },
+    {
+      "title": "Gucci Stirs Up Controversy With Straitjackets in Milan Runway Show",
+      "author": "Kristin Larson",
+      "publication": "Fortune",
+      "date": "2019-09-26",
+      "type": "article",
+      "url": "https://fortune.com/2019/09/26/gucci-straitjackets-milan-runway-show/"
+    },
+    {
+      "title": "Model protests Gucci's 'asylum chic' runway show",
+      "author": "Samuel Leighton-Dore",
+      "publication": "SBS Voices",
+      "date": "2019-09-26",
+      "type": "article",
+      "url": "https://www.sbs.com.au/voices/article/model-protests-guccis-asylum-chic-runway-show/tx0azc8pg"
+    },
+    {
+      "title": "The concept of Gucci's SS20 show explained",
+      "author": "nss staff",
+      "publication": "nss magazine",
+      "date": "2019-09-23",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/19554/the-concept-of-gucci-s-ss20-show-explained"
+    },
+    {
+      "title": "Gucci Presents Stripped-Back SS20 Show, Comments on Protest That Occurred on Runway",
+      "author": "Jack Stanley",
+      "publication": "Hypebeast",
+      "date": "2019-09-23",
+      "type": "article",
+      "url": "https://hypebeast.com/2019/9/gucci-spring-summer-2020-milan-fashion-week-first-look"
+    },
+    {
+      "title": "The Real Meaning Behind Gucci's Insane Spring 2020 Show Set",
+      "author": "Shannon Adducci",
+      "publication": "Footwear News, on Yahoo",
+      "date": "2019-09-22",
+      "type": "article",
+      "url": "https://www.yahoo.com/news/real-meaning-behind-gucci-insane-213836749.html"
+    },
+    {
+      "title": "Kering's luxury houses and core markets drive strong revenue growth in 2019",
+      "publication": "FashionUnited",
+      "date": "2020-02-12",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/business/kering-s-luxury-houses-and-core-markets-drive-strong-revenue-growth-in-2019/2020021247472"
+    },
+    {
+      "title": "Strong Gucci growth powers Kering performance in 2019",
+      "author": "Dermot Davitt",
+      "publication": "The Moodie Davitt Report",
+      "date": "2020-02-14",
+      "type": "article",
+      "url": "https://moodiedavittreport.com/strong-gucci-growth-powers-kering-performance-in-2019"
+    },
+    {
+      "title": "Kering: 2020 Annual Results",
+      "author": "Kering",
+      "publication": "Kering, on Yahoo Finance UK",
+      "date": "2021-02-17",
+      "type": "press-release",
+      "url": "https://uk.finance.yahoo.com/news/kering-2020-annual-results-060900742.html"
+    },
+    {
+      "title": "Resocialization and Total Institutions",
+      "author": "Marie Gould and Alexandra Howson",
+      "publication": "EBSCO Research Starters",
+      "date": "2019",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/resocialization-and-total-institutions"
+    },
+    {
+      "title": "On the Characteristics of Total Institutions, from Asylums (1961)",
+      "author": "Erving Goffman",
+      "publication": "Electronic Poetry Center, University of Pennsylvania",
+      "date": "1961",
+      "type": "book",
+      "url": "https://writing.upenn.edu/epc/authors/bernstein/asylums/Asylum.html"
+    },
+    {
+      "title": "Michel Foucault",
+      "author": "Mark Kelly",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/foucault/"
+    }
+  ]
+}

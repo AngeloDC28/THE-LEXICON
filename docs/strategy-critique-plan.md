@@ -203,3 +203,9 @@ outcome is reasoned from what can be seen, and move on.
   balenciaga-aw22, anrealage-aw23, simons-ss23, dior-aw23). Only Chanel and
   Kering published figures that we could use, and none of the eight has
   figures for the one collection. 172 shows on the new format.
+- 2026-12-27: round 27, eight new shows written in this format from the
+  start (dior-aw00, undercover-ss24, moschino-ss21, schiaparelli-ss23,
+  marc-jacobs-ss17, mishra-ss20, balenciaga-aw21, gucci-ss20). None of the
+  eight has figures for the one collection, so each case uses the figures of
+  the house or its owner where a source gives them. 180 shows on the new
+  format.

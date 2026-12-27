@@ -1,0 +1,487 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "moschino-ss21",
+  "title": "Moschino SS 2021",
+  "subtitle": "No Strings Attached",
+  "year": 2021,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "When the pandemic made a normal show impossible, Jeremy Scott let puppets walk for Moschino. Forty small marionettes wore forty tiny outfits, and other puppets watched from the front row. The clothes show their seams, bones and linings like open secrets.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-01.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Gold Brocade Jacket",
+          "description": "Dark flowers on gold make the small jacket look precious."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "Seams Turned Outside",
+          "description": "White tapes and raw edges run down the skirt."
+        },
+        {
+          "x": 51,
+          "y": 94,
+          "label": "Tiny Pointed Shoes",
+          "description": "Real shoes were made again for a very small foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-02.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 52,
+          "label": "Falling Brocade Back",
+          "description": "A wide piece of gold cloth hangs behind the light dress."
+        },
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Pale Yellow Corset",
+          "description": "The boned top looks like the first step of a dress."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Open Tulle Skirt",
+          "description": "Thin layers show how a big skirt gets its shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Plain Coat Cloth",
+          "description": "The beige coat looks like a test before the real coat."
+        },
+        {
+          "x": 28,
+          "y": 42,
+          "label": "Golden Cuff",
+          "description": "Rich brocade appears only where the sleeve turns back."
+        },
+        {
+          "x": 46,
+          "y": 57,
+          "label": "Band of Gold",
+          "description": "A bright border finishes the hem of the simple cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 19,
+          "label": "Giant Blue Flower",
+          "description": "The flower is bigger than the head of the puppet."
+        },
+        {
+          "x": 37,
+          "y": 46,
+          "label": "Half of a Coat",
+          "description": "The pale blue coat hangs on one side of the body only."
+        },
+        {
+          "x": 66,
+          "y": 45,
+          "label": "Small Turquoise Bag",
+          "description": "The bag is copied down to its handle and its lock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Skirt Full of Jewels",
+          "description": "Coloured stones and flowers cover the round skirt."
+        },
+        {
+          "x": 36,
+          "y": 48,
+          "label": "Unfinished Side",
+          "description": "A pale panel shows the skirt before its decoration."
+        },
+        {
+          "x": 50,
+          "y": 81,
+          "label": "Tulle at the Hem",
+          "description": "A soft edge looks out below the heavy embroidery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Corset With Bones",
+          "description": "Every bone can be counted in the beige bodice."
+        },
+        {
+          "x": 48,
+          "y": 41,
+          "label": "Blue Tulle Skirt",
+          "description": "A short cloud of tulle sits over long trousers."
+        },
+        {
+          "x": 43,
+          "y": 63,
+          "label": "Trousers Inside Out",
+          "description": "The seam edges lie outside like drawn lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 29,
+          "label": "Dress Turned Around",
+          "description": "The wrong side of the green dress has become its front."
+        },
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Pocket Bags Outside",
+          "description": "Loose pockets hang at the hip for everybody to see."
+        },
+        {
+          "x": 38,
+          "y": 76,
+          "label": "Long Flowered Train",
+          "description": "Printed silk falls behind the simple green dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 60,
+          "label": "Flowers on Silk",
+          "description": "A printed skirt shows roses in a quiet colour."
+        },
+        {
+          "x": 62,
+          "y": 60,
+          "label": "Olive Green Tulle",
+          "description": "Thin tulle covers one half of the printed skirt."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Jewelled Neckline",
+          "description": "Small stones are sewn along the edge of the bodice."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Pink Coat Dress",
+          "description": "Woven bands divide the smooth pink cloth into parts."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Shining Border",
+          "description": "A metal edge runs down the front like a necklace."
+        },
+        {
+          "x": 31,
+          "y": 53,
+          "label": "Bag to Match",
+          "description": "The small pink bag repeats the colour of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-10.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 56,
+          "label": "Cloud of Pink Tulle",
+          "description": "Many thin layers push out one side of the dress."
+        },
+        {
+          "x": 33,
+          "y": 51,
+          "label": "Brocade Panel",
+          "description": "A flat rich panel hangs down on the other side."
+        },
+        {
+          "x": 59,
+          "y": 34,
+          "label": "Branch of Green Stones",
+          "description": "Jewels grow over the bodice like a small plant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-11.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Short Pink Jacket",
+          "description": "The jacket is neat and has a tiny waist."
+        },
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Golden Cups",
+          "description": "Parts of a bodice are worn on top of the jacket."
+        },
+        {
+          "x": 40,
+          "y": 75,
+          "label": "Pale Long Skirt",
+          "description": "A soft train follows the short and strict jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-12.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 20,
+          "label": "Sharp Raised Shoulder",
+          "description": "The black shoulder points up like a small wing."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Narrow Black Waist",
+          "description": "Strong tailoring makes the body thin in the middle."
+        },
+        {
+          "x": 31,
+          "y": 66,
+          "label": "Transparent Black Train",
+          "description": "The skirt becomes lighter as it moves away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 24,
+          "label": "Beads on Black",
+          "description": "Shining beads draw flowers on the top of the dress."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Coral Red Bow",
+          "description": "A large bow closes the waist and falls to the floor."
+        },
+        {
+          "x": 29,
+          "y": 75,
+          "label": "Dots on Tulle",
+          "description": "Small black dots move over the wide thin skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-14.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 21,
+          "label": "Coral Biker Jacket",
+          "description": "A tough jacket is cut short and made in soft colour."
+        },
+        {
+          "x": 53,
+          "y": 46,
+          "label": "Fine Pink Pleats",
+          "description": "Close pleats follow the body down to the hip."
+        },
+        {
+          "x": 62,
+          "y": 73,
+          "label": "Puffed Skirt",
+          "description": "The cloth turns under and makes a full round hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Feathers at the Neck",
+          "description": "Light feathers stand around the top of the bodice."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Open Corset",
+          "description": "The bodice shows its bones and its lining tapes."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Turquoise Satin",
+          "description": "Smooth satin falls straight to a border of feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss21/moschino-ss21-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Pink Tulle Gown",
+          "description": "The large skirt needs many layers of thin tulle."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Bones Under Tulle",
+          "description": "The structure of the bodice can be seen from outside."
+        },
+        {
+          "x": 33,
+          "y": 29,
+          "label": "Gloves With Bows",
+          "description": "Tiny ribbons are tied around the long white gloves."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Moschino",
+    "designer": "Jeremy Scott",
+    "era": "2020s",
+    "politics": "Labour & Industry | Activism & Crisis",
+    "theories": "Craft and Technology | Deconstructionist Logic (Derrida) | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Lace, Tulle & Sheers",
+    "geography": "Milan",
+    "anatomy": "Deconstructed Assembly | Historical Pastiche",
+    "format": "Digital Release"
+  },
+  "notes": {
+    "provenance": "Milan Fashion Week in September 2020 took place in the middle of the pandemic. Jeremy Scott had decided in April that Moschino would not wait for better news. The collection was given to puppets and shown online under the name No Strings Attached.\n\nThe marionettes came from the Creature Shop of Jim Henson, the workshop behind the Muppets. Each one is 30 inches tall, about 76 centimetres. The stage was a small Paris salon in the style of the nineteenth century, with violin music. More than a dozen other puppets sat in the front row as famous editors, and there were even tiny irons behind the stage.\n\nEvery one of the 40 looks was first made for a human body. Then the pattern, the cloth and the decoration were made again in small. This cost more than a normal fashion show.\n\nThe idea has a real ancestor. In 1945 the designers of Paris had little cloth and few clients who could travel, so they dressed small figures. This Théâtre de la Mode collected money for people who had survived the war, and it later went on tour.\n\nScott also turned the clothes inside out. Seams, tapes, corset bones and pieces of lining lie on the outside, so that we can see how a dress is built.",
+    "strategy": "A puppet show sounds like a joke, but in 2020 it was a serious answer to a business problem. Buyers and editors could not travel. Many brands sent a simple video, and most of these were forgotten within a week. Moschino sent something that people wanted to share with friends who do not care about fashion.\n\nIt was not a cheap solution. The small show cost more than a real one, because every outfit was made twice. This is a brave decision in a bad year, and it fits the house. Moschino has always sold humour, so a good joke is part of the product.\n\nThe year was hard for the owner, the Italian group Aeffe. Its sales fell by 23.4 per cent, from 351.4 million euros in 2019 to 269.1 million in 2020. Its own shops lost about a third of their sales, while the business with other shops fell by a fifth. Moschino did well in China, and three more shops were planned there. The group did not give a separate figure for Moschino in the reports that we read, so we cannot say how much this show helped.\n\nOne thing worries us. The large open gowns were made to be looked at, and they do not lead easily to a bag or a T-shirt, the simple things that many customers buy.\n\nOur verdict is that it was good publicity and a weaker sales tool. In a year without guests, publicity was probably the right choice.",
+    "critique": "This is the best Moschino collection of the Scott years, because for once the joke has a heart.\n\nMany Scott shows put one loud idea on every dress. Here the idea is work. Look 6 shows a corset, a tulle skirt and trousers at the same time, as if the maker had stopped in the middle of the day. In look 7 a green dress has been turned around, so that pockets and seam edges become its decoration. We learn how clothes are made while we enjoy them.\n\nThe scale helps too. A puppet cannot be bored or proud, and its stiff walk makes us look at the dress and not at a famous face. The small bodies also make the great couture shapes look fresh again. The black jacket of look 12, with its pointed shoulders and long train, would be a little cold on a person. Here it is touching.\n\nNot everything is equally strong. The large blue flower in look 4 presses against the chin, and we have seen this kind of joke from Moschino before. The gold brocade is rich, but it returns too often in the first part.\n\nWe also miss one thing. The show celebrates sewing, yet the people who sewed the tiny seams are never seen. There are puppets for the famous guests and none for the seamstresses. This would have been the perfect moment to put them in the front row.",
+    "theory": "Susan Stewart is a poet and a professor of literature. Her book On Longing, first published in 1984, asks why people love very small and very large things.\n\nFor Stewart the miniature is a picture of the inner life. A doll's house is a house inside another house, and behind its tiny doors there is a still smaller room, so it feels like a secret. We can hold such a world in our hands, and nothing can go wrong in it. This is also why small things make us think of the past. Many adults keep a toy car or a tiny tea set from their childhood. They do not play with it, but they would never throw it away, because an entire time of life seems to be stored inside.\n\nThe Moschino puppets work in this way. In 2020 the real world was large, dangerous and out of control, and here is a salon in which everybody has a seat. The clothes repeat the idea of the hidden inside. In look 15 the corset shows its bones above the turquoise satin, and in look 1 white tapes run over the outside of the skirt, because the dress wants to show its own inner rooms. We feel close to these garments since we can see their secrets and because somebody has clearly spent so much care on a sleeve as long as a finger.\n\nNot everybody agrees with Stewart. One later scholar has argued that nostalgia is only a part of the story, because small copies can also be strange and make us think. This is true here as well. A row of famous editors with wooden faces is sweet for a second, and then it becomes a little uncomfortable. They look exactly like people who are moved by strings."
+  },
+  "vibes": [
+    "handcraft",
+    "undone and unfinished",
+    "historical dress",
+    "fashion about fashion",
+    "grand evening gowns"
+  ],
+  "photo_credit": "Courtesy of Moschino",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2021-ready-to-wear/moschino/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Moschino Spring 2021 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2020-09-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2021-ready-to-wear/moschino"
+    },
+    {
+      "title": "Moschino Spring 2021 Ready-to-Wear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2020-09-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2021-ready-to-wear/moschino/slideshow/collection"
+    },
+    {
+      "title": "Puppet on a string: Fashion shows in covid",
+      "author": "Kirsty Hassard",
+      "publication": "V&A Dundee",
+      "type": "article",
+      "url": "https://www.vam.ac.uk/dundee/articles/puppet-on-a-string-fashion-shows-in-covid"
+    },
+    {
+      "title": "Jeremy Scott's Moschino Presentation Was an Haute Couture Puppet Show",
+      "author": "Steph Eckardt",
+      "publication": "W Magazine",
+      "date": "2020-09-28",
+      "type": "article",
+      "url": "https://www.wmagazine.com/story/moschino-puppet-show-marionettes/"
+    },
+    {
+      "title": "Théâtre de la Mode",
+      "publication": "Maryhill Museum of Art",
+      "type": "article",
+      "url": "https://www.maryhillmuseum.org/inside/exhibitions/permanent-exhibitions/theatre-de-la-mode"
+    },
+    {
+      "title": "Moschino's Strength in China Helps Limit Aeffe's 2020 Sales Decline",
+      "author": "Luisa Zargani",
+      "publication": "WWD, on Yahoo",
+      "date": "2021-01-28",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/moschino-strength-china-helps-limit-160836952.html"
+    },
+    {
+      "title": "On Longing: Narratives of the Miniature, the Gigantic, the Souvenir, the Collection",
+      "author": "Susan Stewart",
+      "publication": "Duke University Press",
+      "date": "1984",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/on-longing"
+    },
+    {
+      "title": "Feel Big Live Small",
+      "author": "Rachel Nuwer",
+      "publication": "apexart",
+      "date": "2015",
+      "type": "article",
+      "url": "https://apexart.org/smithee.php"
+    },
+    {
+      "title": "The Stettheimer Dollhouse, Anne Imhof",
+      "author": "Johanna Fateman",
+      "publication": "Johanna Fateman, newsletter",
+      "date": "2025-04-23",
+      "type": "article",
+      "url": "https://buttondown.com/johannafateman/archive/the-stettheimer-dollhouse-anne-imhof"
+    },
+    {
+      "title": "Miniature and the English Imagination, review of the book by Melinda Alliker Rabb",
+      "author": "Tita Chico",
+      "publication": "Digital Defoe",
+      "date": "2019-12-23",
+      "type": "review",
+      "url": "https://digitaldefoe.org/?p=1795"
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "schiaparelli-ss23",
+  "title": "Schiaparelli SS 2023 Couture",
+  "subtitle": "Inferno Couture",
+  "year": 2023,
+  "season": "Couture-SS",
+  "published": "2026-12-27",
+  "summary_plain": "Daniel Roseberry sent a lion, a leopard and a wolf down a runway in Paris. The heads were made by hand from foam, wool and silk, but millions of people saw real animals. The quieter clothes behind them were even better.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "White Hourglass Jacket",
+          "description": "The waist is tiny and the hips stand away from the body."
+        },
+        {
+          "x": 51,
+          "y": 63,
+          "label": "Wide Black Trousers",
+          "description": "Plain trousers keep our eyes on the jacket."
+        },
+        {
+          "x": 44,
+          "y": 95,
+          "label": "Golden Toe",
+          "description": "A small piece of metal closes the tip of the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 21,
+          "label": "Standing Quilted Collar",
+          "description": "The thick collar surrounds the head like a pillow."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Quilted Waist",
+          "description": "Lines of stitching pull the soft coat close to the body."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Heavy Falling Hem",
+          "description": "The full coat keeps its round shape down to the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 26,
+          "label": "Jacket Full of Pearls",
+          "description": "White beads cover the short jacket like a crust."
+        },
+        {
+          "x": 67,
+          "y": 46,
+          "label": "Hanging Beads",
+          "description": "Long strings of beads swing below the sleeve."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Simple Black Trousers",
+          "description": "The flat dark cloth gives the jacket a quiet base."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Black Pointed Lapel",
+          "description": "A dark lapel cuts a sharp line into the ivory jacket."
+        },
+        {
+          "x": 44,
+          "y": 39,
+          "label": "Waist Like a Bottle",
+          "description": "The side curves in and then moves out over the hip."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Long Narrow Sleeve",
+          "description": "The sleeve covers the hand almost to the fingers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Snow Leopard Head",
+          "description": "The head is made by hand from foam, wool and silk."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Painted Spots",
+          "description": "Grey spots were painted on the false fur one by one."
+        },
+        {
+          "x": 49,
+          "y": 81,
+          "label": "Tuft at the Hem",
+          "description": "The fur becomes long and wild at the end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black Velvet Bodice",
+          "description": "The dark top is stiff and leaves the shoulders free."
+        },
+        {
+          "x": 57,
+          "y": 70,
+          "label": "Brown Satin Train",
+          "description": "Warm brown cloth falls behind the narrow dress."
+        },
+        {
+          "x": 31,
+          "y": 61,
+          "label": "Cloth Over the Arm",
+          "description": "The long end is carried like a coat in summer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Bodice Made of Wood",
+          "description": "Thin pieces of wood form a picture on the high front."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Skirt of Small Beads",
+          "description": "Many beads catch the light under the hard bodice."
+        },
+        {
+          "x": 36,
+          "y": 47,
+          "label": "Round Beaded Bag",
+          "description": "The small bag repeats the brown of the wood."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 29,
+          "label": "Lion on the Shoulder",
+          "description": "The false lion covers the chest and one shoulder."
+        },
+        {
+          "x": 59,
+          "y": 41,
+          "label": "Draped Velvet Top",
+          "description": "Soft folds disappear under the thick mane of the lion."
+        },
+        {
+          "x": 56,
+          "y": 61,
+          "label": "Narrow Velvet Skirt",
+          "description": "The plain skirt makes the lion look even larger."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Copper Body",
+          "description": "Beaten metal shows a second head and body over the real one."
+        },
+        {
+          "x": 49,
+          "y": 39,
+          "label": "Closed Black Jacket",
+          "description": "The jacket opens only to present the copper."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Straight Long Skirt",
+          "description": "A quiet black line holds the shining front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Round Green Velvet",
+          "description": "The top stands around the body like half a ball."
+        },
+        {
+          "x": 46,
+          "y": 22,
+          "label": "Gold in the Middle",
+          "description": "A golden ornament marks the centre of the chest."
+        },
+        {
+          "x": 54,
+          "y": 78,
+          "label": "Colour That Changes",
+          "description": "The painted velvet turns from dark to green."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Stripes on the Shoulder",
+          "description": "The stripes of a business suit begin in a straight line."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Bent Stripes",
+          "description": "At the waist the lines curve and change the body."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Straight Striped Leg",
+          "description": "Below the hip the lines become calm again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Black Bow Tie",
+          "description": "The small bow comes from an evening suit for men."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "White Shirt Front",
+          "description": "A bright wedge makes the waist look even smaller."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Round Hips",
+          "description": "The jacket curves out above the velvet trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Peacock in Stones",
+          "description": "Green and blue stones cover the stiff high front."
+        },
+        {
+          "x": 36,
+          "y": 14,
+          "label": "Stones on Wires",
+          "description": "Small jewels seem to float beside the head."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Plain Khaki Trousers",
+          "description": "Simple trousers bring the bird back to the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Heart Shaped Bodice",
+          "description": "The satin top rises in two rounded points."
+        },
+        {
+          "x": 72,
+          "y": 72,
+          "label": "Huge Velvet Cape",
+          "description": "The cape is wider than the person who wears it."
+        },
+        {
+          "x": 43,
+          "y": 66,
+          "label": "Slim Long Skirt",
+          "description": "One narrow line stands beside the heavy cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Long Black False Fur",
+          "description": "The coat is thick, dark and made without an animal."
+        },
+        {
+          "x": 65,
+          "y": 21,
+          "label": "Wolf on the Shoulder",
+          "description": "The head looks forward next to the face."
+        },
+        {
+          "x": 47,
+          "y": 94,
+          "label": "Golden Toes",
+          "description": "Metal toes on the shoes shine below the fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/schiaparelli-ss23/schiaparelli-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 17,
+          "y": 41,
+          "label": "Copper Satin Cape",
+          "description": "A large sleeve of satin opens to one side."
+        },
+        {
+          "x": 42,
+          "y": 37,
+          "label": "Row of Bows",
+          "description": "Small bows close the front of the narrow dress."
+        },
+        {
+          "x": 80,
+          "y": 80,
+          "label": "Folded Train",
+          "description": "The stiff cloth lies on the floor in sharp folds."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Schiaparelli",
+    "designer": "Daniel Roseberry",
+    "era": "2020s",
+    "politics": "The Body | Ecology & Resources",
+    "theories": "Surrealism and the Uncanny | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Velvet | Wood & Rigid Structures",
+    "geography": "Paris",
+    "anatomy": "Trompe l'Oeil (Body Illusion) | Sartorial Restriction | Tailored Rigidity",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "The couture week for spring 2023 opened on 23 January with Schiaparelli, at the Petit Palais in Paris. Daniel Roseberry had read the Inferno of Dante, a poem from the fourteenth century in which a man travels through hell. The poem has nine circles, and most of the collection follows this plan with three looks for each circle.\n\nAt the start of his journey the poet meets three wild animals. The leopard stands for lust, the lion for pride and the wolf for greed. Roseberry turned them into clothes. Shalom Harlow wore the head of a snow leopard on a painted bodice. Irina Shayk wore a lion on a velvet dress, and Naomi Campbell wore a wolf on a black coat.\n\nThe heads were formed by hand from foam and resin and covered with false fur made of wool and silk. The house said very clearly that no animal had been harmed. Still, the lion was already famous before the show began, because Kylie Jenner arrived in the same dress and sat down in the front row.\n\nThere were 32 looks. Most of them had no animal at all. Roseberry used the narrow waist of an old Schiaparelli perfume bottle, and built stiff fronts from mother of pearl, wood and copper. The velvet was painted with colours that change in the light.",
+    "strategy": "Schiaparelli is a small house with a very loud voice. Diego Della Valle, who is known for the shoes of Tod's, bought the sleeping name in 2007 through a private family company. Since Roseberry arrived, a few pictures each year have done the work of a large advertising budget.\n\nThe lion is the best example. One dress was worn twice on the same morning, once on the runway and once in the front row. For a day it was hard to open a phone without seeing it. Many people were angry, but they all learned to spell the name of the house.\n\nThe money tells a less comfortable story. The family company behind the brand had revenue of only about 2.8 million euros in 2023, and the French Schiaparelli company lost about 8 million in the same year. The owner paid 23.1 million into the business. Della Valle spoke of 30 to 40 shops as the goal for the coming years, and the first ready-to-wear show in Paris followed in September 2023.\n\nSo the couture is not the business. It is the reason why somebody might enter one of these shops later and buy a jacket with gold buttons or a pair of earrings.\n\nOur verdict is that the plan is logical but expensive. The house can make the world look for one day. It still has to prove that enough people want to buy on the next one.",
+    "critique": "The animals are the weakest part of a very strong collection. This is not because they are cruel. Nobody was hurt, and the wool fur in look 5 is painted with wonderful patience. They are weak because they end every conversation. We see a lion, we say lion, and we stop looking.\n\nThis is a pity, since the rest rewards a long look. The jacket of look 1 stands around the body like a vase, with a waist so small that the hips become a shelf. In look 7 a stiff front made of thin pieces of wood rises almost to the eyes. It is a corset, a shield and a piece of furniture. Look 11 is the cleverest of all. The stripes of an ordinary business suit bend at the waist, and the body changes its form without any padding that we can see.\n\nThese clothes also have an honest darkness. They are beautiful, but they do not look easy to wear. A person inside look 9 can hardly bend, because the copper body is stronger than the real one. For a collection about hell this makes sense.\n\nThe plan with nine circles is less convincing. Without the programme nobody could say which circle is walking by, so the poem stays a good story for the notes.\n\nIn the end we remember the wood, the copper and the stripes. The lion was louder, but it had less to say.",
+    "theory": "Carol J. Adams is an American writer and activist. The idea for her best known book came to her in 1974, on a street in Cambridge, Massachusetts. The Sexual Politics of Meat was published in 1990.\n\nAdams asks how people can love animals and eat them. Her answer is a thing that she calls the absent referent. Before there can be meat, an animal has to die, but our words help us to forget this. We say pork and not pig, and we say veal and not calf. A child who eats a hamburger and then strokes a cow sees no connection. The animal is still there in a way, because the meat comes from it, but it has gone from our thoughts. Adams finds the same pattern when women are shown as parts of bodies.\n\nA fur coat usually does this too. It is soft and expensive, and the head has been removed, because the face would disturb us. Look 15 gives the face back. The wolf looks over the shoulder of the black coat, and suddenly everybody thinks about hunting. The strange thing is that here nothing died. With real fur the animal exists and is hidden. In look 8 the lion is shown and never existed. People became angry about the honest picture, while a plain mink in the street may pass without a word.\n\nThe theory has limits. One objection is that Adams uses animals mainly as an image for women, and that this helps neither of them completely. The show has a similar problem, because three women are again presented together with trophies. A false head can also make real trophies look elegant. Both readings are possible, and the clothes do not choose between them."
+  },
+  "vibes": [
+    "animals and nature",
+    "trompe l'oeil",
+    "handcraft",
+    "reshaped body",
+    "sharp tailoring"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-couture/schiaparelli/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Schiaparelli Spring 2023 Couture Collection",
+      "publication": "Vogue Runway",
+      "date": "2023-01-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-couture/schiaparelli"
+    },
+    {
+      "title": "Schiaparelli Spring 2023 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-01-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-couture/schiaparelli/slideshow/collection"
+    },
+    {
+      "title": "Schiaparelli Takes a Walk on the Wild Side",
+      "author": "Tyler McCall",
+      "publication": "W Magazine",
+      "date": "2023-01-23",
+      "type": "review",
+      "url": "https://www.wmagazine.com/fashion/schiaparelli-couture-spring-2023-review-photos"
+    },
+    {
+      "title": "Did Schiaparelli's Animal Heads Go Too Far?",
+      "author": "Dylan Kelly",
+      "publication": "Hypebeast",
+      "date": "2023-01-23",
+      "type": "article",
+      "url": "https://hypebeast.com/2023/1/schiaparelli-daniel-roseberry-spring-2023-haute-couture-animal-heads-controversy-kylie-jenner"
+    },
+    {
+      "title": "PETA thinks the Schiaparelli outrage is stupid, and it has a point",
+      "author": "Daniel Rodgers",
+      "publication": "Dazed",
+      "date": "2023-01-24",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/58026/1/peta-schiaparelli-animal-rights-lion-dress-kylie-jenner-couture-daniel-roseberry"
+    },
+    {
+      "title": "To hell and back: Daniel Roseberry draws on Dante for Schiaparelli Spring 2023 Couture",
+      "author": "Jasmine Pirovic",
+      "publication": "RUSSH",
+      "date": "2023-01-24",
+      "type": "review",
+      "url": "https://www.russh.com/schiaparelli-spring-2023-couture/"
+    },
+    {
+      "title": "Schiaparelli's Ready-to-Wear Expansion: Where Does It Stand?",
+      "author": "Valentino Ruggieri",
+      "publication": "nss magazine",
+      "date": "2025-03-20",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/40408/schiaparelli-ready-to-wear-tods-diego-della-valle-expansion"
+    },
+    {
+      "title": "More than just meat",
+      "author": "Corydon Ireland",
+      "publication": "The Harvard Gazette",
+      "date": "2010-04-30",
+      "type": "article",
+      "url": "https://news.harvard.edu/gazette/story/2010/04/more-than-just-meat"
+    },
+    {
+      "title": "Book review: The Sexual Politics of Meat",
+      "author": "Matthew Goldschmidt",
+      "publication": "Righting Wrongs, Webster University",
+      "date": "2014-12-10",
+      "type": "review",
+      "url": "https://blogs.webster.edu/humanrights/?p=846"
+    }
+  ]
+}

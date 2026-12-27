@@ -1,0 +1,471 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-aw00",
+  "title": "Christian Dior AW 2000",
+  "subtitle": "Christian Dior Daily",
+  "year": 2000,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "A few weeks after a couture show that many people called an insult to the homeless, John Galliano answered with a newspaper. Its pages were printed on coats and dresses, and this print became one of the best known in modern fashion.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Wine Red Leather Dress",
+          "description": "The thin leather is cut like a shirt and shines at every seam."
+        },
+        {
+          "x": 72,
+          "y": 45,
+          "label": "Long Fur Coat",
+          "description": "Dark fur hangs open and almost reaches the floor."
+        },
+        {
+          "x": 53,
+          "y": 75,
+          "label": "Laced High Boots",
+          "description": "Small hooks and laces run up to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-02.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Velvet Trench Coat",
+          "description": "A coat for the rain is made in deep brown velvet."
+        },
+        {
+          "x": 49,
+          "y": 21,
+          "label": "Letters CD in Gold",
+          "description": "The initials of the house close the neck like a chain."
+        },
+        {
+          "x": 46,
+          "y": 44,
+          "label": "Soft Tied Belt",
+          "description": "The belt is knotted and not closed with its buckle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Fur Knitted Into Stripes",
+          "description": "Grey fur and yellow threads change from row to row."
+        },
+        {
+          "x": 46,
+          "y": 62,
+          "label": "Printed Animal Spots",
+          "description": "Small brown spots cover the narrow skirt below the knit."
+        },
+        {
+          "x": 54,
+          "y": 87,
+          "label": "Pale Green Boots",
+          "description": "Laces and metal rings climb up the front of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 13,
+          "label": "Hat With a Big Buckle",
+          "description": "The letters CD hold the band of the green hat."
+        },
+        {
+          "x": 46,
+          "y": 35,
+          "label": "Striped Fur Sweater",
+          "description": "White and brown rows look soft and a little wild."
+        },
+        {
+          "x": 40,
+          "y": 59,
+          "label": "Green Leather Skirt",
+          "description": "A long zip opens the straight skirt at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-05.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 42,
+          "label": "Spots on Blue Denim",
+          "description": "Animal print lies in ragged pieces on the long coat."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Shining CD Necklace",
+          "description": "Large letters full of stones sit below the neck."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Yellow Leather Skirt",
+          "description": "The smooth skirt brings one strong colour into the mix."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-06.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 45,
+          "label": "Yellow Leather Coat",
+          "description": "The coat swings wide and shows its shiny lining."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Spotted Panel",
+          "description": "The print follows the curve of the body like a map."
+        },
+        {
+          "x": 47,
+          "y": 74,
+          "label": "Initials at the Knee",
+          "description": "A small CD in metal closes the denim boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-07.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 30,
+          "label": "Bleached Denim Jacket",
+          "description": "Pale clouds in the blue make the cloth look worn."
+        },
+        {
+          "x": 55,
+          "y": 18,
+          "label": "White Woolly Collar",
+          "description": "Shearling warms the neck of the short jacket."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Bright Yellow Bag",
+          "description": "A flat leather bag hangs beside the wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Short Yellow Jacket",
+          "description": "The tiny leather jacket is cut like one for jeans."
+        },
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Denim in Pieces",
+          "description": "Bleached parts are sewn together with rough edges."
+        },
+        {
+          "x": 47,
+          "y": 22,
+          "label": "Dior as Jewellery",
+          "description": "Shining letters spell the name around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Logo From Top to Hem",
+          "description": "The name of the house repeats across the entire coat."
+        },
+        {
+          "x": 46,
+          "y": 6,
+          "label": "Hat in the Same Cloth",
+          "description": "The printed hat makes the logo even harder to miss."
+        },
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Dark Blue Belt",
+          "description": "Metal eyelets and a long end break the small pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Name of the Paper",
+          "description": "The title Christian Dior Daily runs across the waist."
+        },
+        {
+          "x": 44,
+          "y": 60,
+          "label": "Coat Made of News",
+          "description": "Columns and pictures cover the coat like a real page."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "Pink Under the Paper",
+          "description": "Soft chiffon falls out below the stiff printed coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-11.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 24,
+          "label": "Gold Chain Straps",
+          "description": "Small metal links hold the light dress at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Headline on the Hip",
+          "description": "Old style letters print the name of the house."
+        },
+        {
+          "x": 49,
+          "y": 80,
+          "label": "Pale Laced Boots",
+          "description": "The glittering boots are closed from foot to knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-12.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 28,
+          "label": "Wrapped Newspaper Top",
+          "description": "The printed top crosses over and is tied at the side."
+        },
+        {
+          "x": 73,
+          "y": 55,
+          "label": "Ribbon of Newsprint",
+          "description": "One long printed band hangs down to the knee."
+        },
+        {
+          "x": 54,
+          "y": 80,
+          "label": "Pink Lace Skirt",
+          "description": "Thin lace opens into soft folds near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-13.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 43,
+          "label": "Portrait on the Hip",
+          "description": "A dark picture from the invented paper sits on the body."
+        },
+        {
+          "x": 44,
+          "y": 56,
+          "label": "Title on the Bias",
+          "description": "The headline turns diagonally because the cloth is turned."
+        },
+        {
+          "x": 55,
+          "y": 76,
+          "label": "Glittering Boots",
+          "description": "Pale boots shine below the high opening of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-14.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 33,
+          "label": "Jacket of Headlines",
+          "description": "The fitted jacket has small frayed edges at every seam."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "News Under Tulle",
+          "description": "Printed pages can be seen through the thin pink skirt."
+        },
+        {
+          "x": 47,
+          "y": 79,
+          "label": "Rows of Pink Rings",
+          "description": "Round pieces of lace make a heavy border at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Plain Black Satin",
+          "description": "The dark surface shows only light and no letters."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Turning Hip Seams",
+          "description": "Curved seams lead the cloth around the body."
+        },
+        {
+          "x": 40,
+          "y": 75,
+          "label": "Long Falling Skirt",
+          "description": "The skirt drops straight and ends in a small train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-aw00/dior-aw00-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Brown Satin Dress",
+          "description": "The bias cut lets the thin cloth hang close."
+        },
+        {
+          "x": 35,
+          "y": 29,
+          "label": "Fallen Sleeve",
+          "description": "A small sleeve has slipped down from the shoulder."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Diagonal Panels",
+          "description": "Narrow pieces cross the skirt and pull the eye down."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "John Galliano",
+    "era": "2000s",
+    "politics": "Class & Taste",
+    "theories": "Class Distinctions and Signalling | Consumer Culture & Capitalism | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Leather & Skins | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "In January 2000 John Galliano showed a couture collection for Dior that borrowed the torn clothes of people who live on the street. The anger was great. This ready-to-wear show followed in Paris at the end of February, and everybody wanted to see how Galliano would react.\n\nThe runway was a dark mirror in front of a wall of lamps. The first part spoke the loud language of rap stars. There were long furs, tight leather, high laced boots and thick necklaces with the letters CD. Sable and chinchilla lay over thin dresses, and strips of fur were knitted into sweaters. Bleached denim met spotted prints and yellow leather.\n\nThen came the answer. Galliano had invented a newspaper, the Christian Dior Daily, with headlines, columns and pictures of the designer. Its pages were printed on leather coats and on chiffon dresses. Some of these dresses hung from gold chain links.\n\nThe torn look of January also came back, but softer. Rough Aran knits and small jackets with open edges were worn over pale pink skirts of chiffon and lace. The finale was made of black and pink evening dresses cut on the bias, which means that the cloth is turned diagonally so that it follows the body.",
+    "strategy": "Bernard Arnault chose Galliano for Dior in 1996 because the old house needed attention. By this measure the plan worked almost too well. The couture show of January 2000 was talked about far outside fashion, and much of the talk was angry.\n\nA nervous company would now have shown a quiet navy suit. Dior did the opposite and turned the noise into a product. The invented newspaper carries the name of the house in large letters. Whoever wears it repeats the scandal and advertises the brand at the same time. The rest of the collection also gives the shops easy things to sell, such as CD necklaces, small bags, printed cloth with the logo and high boots.\n\nThe figures for the year support this. The sales of Christian Dior Couture, the fashion company, grew by 34.5 per cent, from 220 million euros in 1999 to 296 million in 2000. The sales of its own shops rose by 42 per cent. During these years the company also bought back licences and shops from partners, so it kept more of the money and more control.\n\nWe should be careful. These numbers belong to the whole company, with men's clothes and accessories, and nobody has published a figure for this one collection.\n\nOur verdict is still clear. This is one of the smartest business replies in fashion, because it changed an attack into a pattern that could be sold.",
+    "critique": "This show is better than its reputation as a logo party. It is funny, it is quick, and it is made with real skill.\n\nThe newspaper print is a brilliant idea because it does two things. From far away it is a grey and white pattern, almost as calm as a tweed. From close up it shouts. Look 13 is the strongest example. The columns run around the body on the bias, a dark portrait lands on the hip, and the title of the paper bends over the thigh. In look 14 the same print is hidden under pink tulle, and the loud joke becomes soft and a little sad.\n\nThe cutting is excellent. The black dress in look 15 has seams that turn around the hips like water, and it needs no letter and no chain.\n\nBut one thing still troubles us. The first scandal was about poor people. The answer is only about Galliano. The headlines, the pictures and the letters all speak about the designer and the house, while the people from the street have disappeared again. The gold paint around the eyes looks beautiful, and this is exactly the problem.\n\nThe first part also has too much of everything. Fur, spots, denim, yellow leather and CD buckles fight in look 5, and nobody wins. We enjoy the fight, but after ten looks we are glad when the pink lace arrives.",
+    "theory": "Benedict Anderson was a scholar who spent much of his life with the politics of Southeast Asia. In 1983 he published Imagined Communities, a book about the question why people feel that they belong to a nation.\n\nHis answer begins with print. The members of a nation will never meet most of the others, so they have to imagine them. Newspapers and books made this possible. Anderson describes the reading of the morning paper as a kind of mass ceremony. We read it alone and in silence, but we know that thousands of strangers are reading the same page at the same time. The next day the paper is old, and the ceremony starts again. Many of us now do the same with a phone. We look at the news in bed and feel that we are part of something, although nobody else is in the room.\n\nThe Christian Dior Daily uses this feeling. In look 10 a whole coat is made of columns and headlines, so the wearer becomes the page that everybody reads. Fashion people are also strangers who follow the same news on the same day, because a season is over as quickly as a paper. The print therefore works as a sign of membership. Whoever recognises the joke in look 11 belongs to the group that heard about the scandal in January. The letters CD in look 2 do something similar, because strangers can read them across a street.\n\nThere is a limit. Anderson wanted to explain nations, for which people are ready to die, and nobody dies for Dior. Later readers have also said that his book is too quiet about violence and racism inside nations. A community of customers is smaller and it costs money to join. This is why the comparison is useful but not kind. In this newspaper everyone may read, but only a few can afford the page."
+  },
+  "vibes": [
+    "logos",
+    "pictures on clothes",
+    "clashing mixes",
+    "jewellery and metal details",
+    "statement shoes"
+  ],
+  "photo_credit": "JB Villareal / Shoot Digital",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Fall 2000 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2000-02-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/christian-dior"
+    },
+    {
+      "title": "Christian Dior Fall 2000 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2000-02-28",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "Galliano answers his critics with a newspaper printed on Dior's collection",
+      "author": "Francesca Fearon",
+      "publication": "The Irish Times",
+      "date": "2000-03-01",
+      "type": "review",
+      "url": "https://www.irishtimes.com/news/galliano-answers-his-critics-with-a-newspaper-printed-on-dior-s-collection-1.250593"
+    },
+    {
+      "title": "Christian Dior Couture erhöht Umsatz um 34,5 %",
+      "author": "Jörg Foshag",
+      "publication": "TextilWirtschaft",
+      "date": "2001-02-26",
+      "type": "article",
+      "url": "https://www.textilwirtschaft.de/fashion-management/christian-dior-couture-erhoeht-umsatz-um-345-33750"
+    },
+    {
+      "title": "History of Christian Dior S.A.",
+      "publication": "International Directory of Company Histories, on FundingUniverse",
+      "date": "2003",
+      "type": "article",
+      "url": "https://www.fundinguniverse.com/company-histories/christian-dior-s-a-history/"
+    },
+    {
+      "title": "Reflections on Imagined Communities, II: Newspaper Reading as Modern Prayer",
+      "author": "Samir Chopra",
+      "publication": "samirchopra.com",
+      "date": "2016-01-03",
+      "type": "article",
+      "url": "https://samirchopra.com/2016/01/03/reflections-on-imagined-communities-ii-newspaper-reading-as-modern-prayer/"
+    },
+    {
+      "title": "Anderson on the Nation as Imagined Community",
+      "publication": "New Learning Online",
+      "type": "article",
+      "url": "https://newlearningonline.com/new-learning/chapter-4/anderson-on-the-nation-as-imagined-community"
+    },
+    {
+      "title": "Reading \"Imagined Communities\" Amid a Resurgence of Nationalism",
+      "author": "Samuel Clowes Huneke",
+      "publication": "The New Republic",
+      "date": "2024-04-10",
+      "type": "article",
+      "url": "https://newrepublic.com/article/179786/reading-imagined-communities-amid-resurgence-nationalism"
+    }
+  ]
+}

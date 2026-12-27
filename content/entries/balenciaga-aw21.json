@@ -1,0 +1,497 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balenciaga-aw21",
+  "title": "Balenciaga AW 2021",
+  "subtitle": "Afterworld: The Age of Tomorrow",
+  "year": 2021,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "In December 2020 Balenciaga did not send out a video of a show. It sent out a game. Players walk through the year 2031 and meet people in blankets, worn suits, space jackets and boots of armour, and in the end they only breathe.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 38,
+          "label": "Very Large Dark Coat",
+          "description": "The dark blue coat could fit two people at once."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Leg of Armour",
+          "description": "A metal leg looks out below the soft wool."
+        },
+        {
+          "x": 72,
+          "y": 68,
+          "label": "Worn Leather Bag",
+          "description": "The big bag looks as if it had many journeys behind it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Wrinkled Blue Trench",
+          "description": "The shiny blue cloth has its folds before it is worn."
+        },
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Strap of a Backpack",
+          "description": "A black strap turns the coat into clothes for a trip."
+        },
+        {
+          "x": 41,
+          "y": 85,
+          "label": "Silver Boots",
+          "description": "Pointed metal feet stand below the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-03.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 42,
+          "label": "Coat of Brown Strips",
+          "description": "Small loose pieces of cloth look like the fur of a bear."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "High Closed Collar",
+          "description": "The rough collar protects the neck up to the chin."
+        },
+        {
+          "x": 41,
+          "y": 84,
+          "label": "Metal Boots",
+          "description": "The smooth boots shine under the wild surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-04.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 37,
+          "label": "Grey Leather Coat",
+          "description": "The leather is wrinkled like the skin of an elephant."
+        },
+        {
+          "x": 54,
+          "y": 45,
+          "label": "Belt With a Knot",
+          "description": "A long belt holds the stiff coat at the waist."
+        },
+        {
+          "x": 38,
+          "y": 63,
+          "label": "Silver Knee",
+          "description": "One leg of armour steps out of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Blanket Coat",
+          "description": "Brown and black squares look like a blanket from home."
+        },
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Loose Fringe",
+          "description": "Threads hang from the edges of the wide coat."
+        },
+        {
+          "x": 35,
+          "y": 84,
+          "label": "Pointed Silver Shoes",
+          "description": "Only the metal toes can be seen under the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 60,
+          "label": "Beige Trench Coat",
+          "description": "The coat has slipped off one shoulder on purpose."
+        },
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Knotted Belt",
+          "description": "The belt is tied like on a cold and quick morning."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "Long Armour Boot",
+          "description": "The boot climbs over the knee up to the thigh."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 50,
+          "label": "Red Wrinkled Dress",
+          "description": "The thin dress has hundreds of small pressed folds."
+        },
+        {
+          "x": 35,
+          "y": 43,
+          "label": "Large Black Backpack",
+          "description": "A travel bag with a flag hangs over the red dress."
+        },
+        {
+          "x": 37,
+          "y": 72,
+          "label": "Golden Armour",
+          "description": "The boots have the colour of old treasure."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "The Word Free",
+          "description": "Large letters stand on the front of a black sweater."
+        },
+        {
+          "x": 35,
+          "y": 44,
+          "label": "Bag Like a Shoe",
+          "description": "The bag has the lines and the laces of a sports shoe."
+        },
+        {
+          "x": 37,
+          "y": 81,
+          "label": "Pink Pointed Shoes",
+          "description": "Bright pink heels wake up the plain black clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Red Checked Blanket",
+          "description": "The large cloth covers both arms like a cape."
+        },
+        {
+          "x": 38,
+          "y": 72,
+          "label": "Long Fringe",
+          "description": "Threads hang down to the foot on one side."
+        },
+        {
+          "x": 60,
+          "y": 72,
+          "label": "Wide Blue Jeans",
+          "description": "The jeans are long and fall over simple sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Coat of Grey Strips",
+          "description": "Thin pieces of cloth look like the feathers of an owl."
+        },
+        {
+          "x": 43,
+          "y": 64,
+          "label": "Metal Knee",
+          "description": "A round plate protects the knee like in a fight."
+        },
+        {
+          "x": 58,
+          "y": 83,
+          "label": "Heels on Armour",
+          "description": "The iron boot has a high and thin heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-11.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 42,
+          "label": "Huge Red Jacket",
+          "description": "The filled jacket slides off the shoulders like a duvet."
+        },
+        {
+          "x": 47,
+          "y": 44,
+          "label": "Small Denim Skirt",
+          "description": "A simple skirt sits between metal and red cloth."
+        },
+        {
+          "x": 41,
+          "y": 66,
+          "label": "Armour to the Thigh",
+          "description": "The high boots replace a pair of trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 30,
+          "label": "Badge of NASA",
+          "description": "The sign of the space agency sits on the white jacket."
+        },
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Red Band on the Sleeve",
+          "description": "A red line marks the arm like on a space suit."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Many Large Pockets",
+          "description": "The jacket looks ready for a very long journey."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Space Letters",
+          "description": "White letters stand on the bright blue flight jacket."
+        },
+        {
+          "x": 59,
+          "y": 67,
+          "label": "Metal Under Denim",
+          "description": "Armour appears in the big holes of the jeans."
+        },
+        {
+          "x": 61,
+          "y": 41,
+          "label": "Red Ribbon",
+          "description": "A red strap hangs from the jacket like a warning."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Yellow Safety Jacket",
+          "description": "The colour of road workers can be seen from far away."
+        },
+        {
+          "x": 55,
+          "y": 43,
+          "label": "Silver Stripes",
+          "description": "Bands that reflect light cross the entire jacket."
+        },
+        {
+          "x": 35,
+          "y": 64,
+          "label": "Leg of a Knight",
+          "description": "A metal leg stands below the modern jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-15.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 38,
+          "label": "Bright Yellow Coat",
+          "description": "The false fur is as yellow as a toy for children."
+        },
+        {
+          "x": 30,
+          "y": 44,
+          "label": "Shaggy Sleeve",
+          "description": "Long soft hair hangs from the wide sleeve."
+        },
+        {
+          "x": 59,
+          "y": 67,
+          "label": "Shining Knee Plate",
+          "description": "The round metal breaks the light above the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-aw21/balenciaga-aw21-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Complete Armour",
+          "description": "The chest is one closed piece of polished metal."
+        },
+        {
+          "x": 46,
+          "y": 45,
+          "label": "Sword",
+          "description": "The sword from the end of the game is held in the hand."
+        },
+        {
+          "x": 36,
+          "y": 66,
+          "label": "Moving Metal Joints",
+          "description": "Small plates let the knee bend like a machine."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balenciaga",
+    "designer": "Demna Gvasalia",
+    "era": "2020s",
+    "politics": "Technology & Surveillance | Ecology & Resources",
+    "theories": "Hyperreality (Baudrillard) | Techno-Optimism and Accelerationism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Metal & Hardware | Recycled & Found Materials | Distressed & Coated Fabrics",
+    "geography": "Paris",
+    "anatomy": "Architectural Shielding and Armour | Monolithic Massing",
+    "format": "Digital Release"
+  },
+  "notes": {
+    "provenance": "In April 2020 Demna Gvasalia understood that there would be no normal show for the next collection. Balenciaga decided to make a video game. Afterworld: The Age of Tomorrow came out on 6 December 2020 and could be played on a phone or a computer.\n\nThe story is set in the year 2031. It begins in a shop, goes out to a busy street with a flying bus, and then leads into a dark forest. A white rabbit shows the way to a secret party. After that the player climbs a mountain, where somebody in armour stands with a sword at a stone. The sun comes up, and the game ends with a breathing exercise. All this takes about twenty minutes.\n\nAbout one hundred people worked on it. The people in the game are real models. They were scanned from every side in their clothes and then placed into the digital world.\n\nGvasalia imagined that in ten years people would still wear the things that they love, until these fall apart. Suits are already wrinkled, jeans are torn, and one coat is also a blanket. A shaggy coat is made of old unused cloth that was cut into strips. Some pieces can be worn in several ways, such as a parka that becomes a bag. The space jackets carry the badges of NASA. The high armour boots are real metal work from a man in the south of France who normally makes armour for knights. The house said that 93.3 per cent of the materials were sustainable.",
+    "strategy": "Every luxury house needed a replacement for the runway in 2020, and most of them chose a beautiful video. Balenciaga asked a better question. Where do young people already spend their evenings? The answer was games.\n\nGvasalia said that today's customer plays, and the house took this seriously. A game keeps a person for twenty minutes, which is longer than most real shows. It works in every country at every hour. It also needs no ticket, and this is new for a world that lives from closed doors. It was even reviewed as a game, by people who normally do not write about coats.\n\nThe year was bad for the industry, but not for Balenciaga. The owner, Kering, reported that the group with its smaller houses lost 10.1 per cent and fell from 2,537.5 to 2,281.3 million euros. Inside this group Balenciaga still grew. The report gives no separate figure for the house, and it does not say that the game was the reason.\n\nThe weak side is the shop. In the game a player can look at the clothes but not really try them, change them or buy them. The most famous objects, the metal boots, were expensive and made in small numbers.\n\nOur verdict is that Balenciaga paid for an idea and got a position. After this game nobody could call the house slow, and that is worth more than a perfect runway without guests. But as a sales tool it was only half finished.",
+    "critique": "As a game this is thin. As a collection it is one of the most convincing by Gvasalia.\n\nLet us start with the game. We walk, we look around, and we follow the path of the story. There is nothing to lose and little to decide. The forest is pretty and the end with the sword is a bit silly. A child who knows real games would put it away after five minutes. Because of this the idea of the game is stronger than the game itself.\n\nThe clothes are different. They have a clear thought, namely that the future will be full of old things. In look 5 a coat has the pattern and the fringe of a blanket from a sofa. Look 13 shows jeans that are so torn that metal appears below. The coats of looks 3 and 10 are made of thousands of loose strips, and they look like animals that no longer exist. This future is not shiny. It is warm, tired and a little proud.\n\nThe armour is the best idea, because it is funny and sad at the same time. In look 14 a yellow safety jacket meets the legs of a knight. Both are clothes for people who expect an accident.\n\nTwo things disturb us. The sweater with the word FREE in look 8 is a cheap joke when it hangs in an expensive shop. And the standing figures in the photographs are stiff, so we must believe in movement that we cannot see. A runway would have shown us how these heavy coats walk.",
+    "theory": "Ian Bogost is an American game designer and scholar. In 2007 he published Persuasive Games. The book asks how a video game can try to change our opinion.\n\nHis answer is that games argue with rules. A speech uses words and a poster uses a picture. A game lets us do something, and it forbids other things. In this way we learn how a system works, and we can agree with it or not. Bogost calls this procedural rhetoric. We know the principle from daily life. A supermarket puts the milk at the far end, so that we have to walk past everything else. No sign tells us to buy more, but the way through the shop has already made the argument.\n\nAfterworld has very few rules, and this is its message. We cannot fight and we cannot win anything. We can only go forward, and as a reward we are asked to breathe. The game says that the future is a walk and not a war. The clothes say the same. The complete knight in look 16 has a sword, but in the story nobody is attacked. In look 9 the blanket and the sandals belong to a person who has time. Yet there is a second argument that the house does not mention. The way begins in a shop, exactly like the way to the milk.\n\nMiguel Sicart does not agree with this kind of theory. For him the meaning of a game is not hidden in the rules by its maker. It is born when somebody plays, and players often do what they want. This is a fair warning for us. One player will feel calm on the mountain, and another will laugh and close the window. Afterworld leaves us so little freedom that it hardly trusts its players. It wants to be watched, and in this respect it is still a fashion show."
+  },
+  "vibes": [
+    "new technology",
+    "film and online",
+    "armour",
+    "oversized shapes",
+    "statement shoes"
+  ],
+  "photo_credit": "Courtesy of Balenciaga",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/balenciaga/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Balenciaga Fall 2021 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "date": "2020-12-06",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/balenciaga"
+    },
+    {
+      "title": "Balenciaga Fall 2021 Ready-to-Wear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2020-12-06",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/balenciaga/slideshow/collection"
+    },
+    {
+      "title": "Balenciaga Made a Cyberpunk Game Out of a Fashion Show",
+      "author": "Lewis Gordon",
+      "publication": "Vice",
+      "date": "2020-12-14",
+      "type": "review",
+      "url": "https://vice.com/en/article/balenciaga-made-a-cyberpunk-game-out-of-fashion-show"
+    },
+    {
+      "title": "Balenciaga Fall 2021",
+      "author": "Miles Socha",
+      "publication": "WWD, on Yahoo",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/balenciaga-fall-2021-192139362.html"
+    },
+    {
+      "title": "You can now play Balenciaga's futuristic video game",
+      "author": "Thom Waite",
+      "publication": "Dazed",
+      "date": "2020-12-06",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/51331/1/you-can-now-play-balenciaga-aw21-futuristic-video-game-demna-gvasalia"
+    },
+    {
+      "title": "Balenciaga Released Its Fall 2021 Collection Inside a Futuristic RPG-Style Video Game",
+      "author": "Angela Natividad",
+      "publication": "Muse by Clios",
+      "date": "2021-01-11",
+      "type": "article",
+      "url": "https://musebyclios.com/fashion-and-beauty/balenciaga-released-its-fall-2021-collection-inside-a-futuristic-rpg-style-video-game/"
+    },
+    {
+      "title": "Balenciaga's Newest Endeavor? A Video Game",
+      "author": "Luana Harumi",
+      "publication": "V Magazine",
+      "date": "2020-12-08",
+      "type": "article",
+      "url": "https://vmagazine.com/article/balenciagas-newest-endeavor-a-video-game"
+    },
+    {
+      "title": "Kering: 2020 Annual Results",
+      "author": "Kering",
+      "publication": "Kering, on Yahoo Finance UK",
+      "date": "2021-02-17",
+      "type": "press-release",
+      "url": "https://uk.finance.yahoo.com/news/kering-2020-annual-results-060900742.html"
+    },
+    {
+      "title": "Persuasive Games: The Expressive Power of Videogames",
+      "author": "Ian Bogost",
+      "publication": "bogost.com",
+      "date": "2007",
+      "type": "book",
+      "url": "https://bogost.com/books/persuasive-games/"
+    },
+    {
+      "title": "Persuasive Games: The Expressive Power of Videogames (talk)",
+      "author": "Ian Bogost",
+      "publication": "Microsoft Research",
+      "date": "2007-06-21",
+      "type": "video",
+      "url": "https://www.microsoft.com/en-us/research/?p=182937"
+    },
+    {
+      "title": "Against Procedurality",
+      "author": "Miguel Sicart",
+      "publication": "Game Studies",
+      "date": "2011-12",
+      "type": "article",
+      "url": "https://www.gamestudies.org/1103/articles/sicart_ap"
+    }
+  ]
+}

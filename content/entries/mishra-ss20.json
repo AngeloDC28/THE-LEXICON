@@ -1,0 +1,475 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mishra-ss20",
+  "title": "Rahul Mishra SS 2020 Couture",
+  "subtitle": "The first couture show",
+  "year": 2020,
+  "season": "Couture-SS",
+  "published": "2026-12-27",
+  "summary_plain": "Rahul Mishra was the first designer from India on the official couture calendar in Paris. The dresses look like jungles and coral reefs with birds, ferns and flowers. Some of them needed 5,000 hours of embroidery by hand.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 28,
+          "label": "White Petals",
+          "description": "Many pale flowers stand up around the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "White Garden on Black",
+          "description": "Small plants are embroidered in white on dark cloth."
+        },
+        {
+          "x": 68,
+          "y": 55,
+          "label": "Border Like a Reef",
+          "description": "The rough edge of the dress looks like coral."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Cape of Flowers",
+          "description": "A short cape is made of pale flowers and leaves."
+        },
+        {
+          "x": 42,
+          "y": 47,
+          "label": "White Fern Leaves",
+          "description": "Long leaves hang from the waist like a ribbon."
+        },
+        {
+          "x": 25,
+          "y": 72,
+          "label": "Black Ruffled Skirt",
+          "description": "The wide black skirt opens like a curtain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Falling White Cloth",
+          "description": "The dress drops from the neck without a waist."
+        },
+        {
+          "x": 56,
+          "y": 50,
+          "label": "Quiet Shine",
+          "description": "Very small sequins are sewn into the thin cloth."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Wide Lower Part",
+          "description": "A gathered piece makes the hem soft and round."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Leaves in Layers",
+          "description": "Pale leaves cover the short dress from top to hem."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Wild Outline",
+          "description": "The border is made of loose points and not of a seam."
+        },
+        {
+          "x": 58,
+          "y": 56,
+          "label": "Lilac Shadow",
+          "description": "A little violet makes the white leaves look deeper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 24,
+          "label": "Pink Fern Shoulders",
+          "description": "The leaves make the shoulders wide and soft."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "One Strong Pink",
+          "description": "A single colour keeps the many leaves together."
+        },
+        {
+          "x": 37,
+          "y": 57,
+          "label": "Uneven Hem",
+          "description": "Long leaves hang lower on one side of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Leaves From One Point",
+          "description": "All yellow leaves begin in the middle of the dress."
+        },
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Balloon of Ferns",
+          "description": "The leaves build a round and very light form."
+        },
+        {
+          "x": 58,
+          "y": 56,
+          "label": "Soft Pointed Hem",
+          "description": "The ends of the leaves move against the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 14,
+          "label": "Bird in the Air",
+          "description": "A small blue bird stands above the shoulder on a wire."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Forest in Miniature",
+          "description": "Leaves, flowers and animals leave no empty place."
+        },
+        {
+          "x": 64,
+          "y": 31,
+          "label": "Animals in the Green",
+          "description": "Small animals and birds hide between the embroidered plants."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Top of Blossoms",
+          "description": "Pink flowers and green leaves lie over the shoulders."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Smooth Yellow Skirt",
+          "description": "The plain skirt gives the flowers more room."
+        },
+        {
+          "x": 47,
+          "y": 79,
+          "label": "Bands of Tulle",
+          "description": "Clear and solid stripes change towards the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Green Sleeves",
+          "description": "Leaves and flowers cover the arms like a small bush."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Pale Thin Skirt",
+          "description": "The skirt looks like water over white sand."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Life on the Hem",
+          "description": "Corals and plants are sewn onto the long sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Pale Oval Window",
+          "description": "A light blue shape opens in the green forest."
+        },
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Shoulders With Birds",
+          "description": "Birds fly out of the leaves beside the neck."
+        },
+        {
+          "x": 47,
+          "y": 54,
+          "label": "Short Leaf Skirt",
+          "description": "Green points cover the hem of the small dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Plain Dark Blue",
+          "description": "The plain cloth falls in long lines from the neck."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "Small Gathered Seam",
+          "description": "A narrow frill divides the dress into two parts."
+        },
+        {
+          "x": 46,
+          "y": 77,
+          "label": "Clear and Solid Bands",
+          "description": "We can see the leg between the blue stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Sky of Sequins",
+          "description": "Blue and violet sequins make a sky in the evening."
+        },
+        {
+          "x": 49,
+          "y": 46,
+          "label": "Line of Trees",
+          "description": "Palms and round trees grow over the hip."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "River in Thread",
+          "description": "White lines on dark blue look like moving water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 25,
+          "label": "Landscape Jacket",
+          "description": "The evening sky begins on the shoulders of the jacket."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Dark Sequin Trousers",
+          "description": "The narrow trousers shine like a wet street."
+        },
+        {
+          "x": 31,
+          "y": 68,
+          "label": "Long Embroidered Tail",
+          "description": "Shells and flowers cover the long back of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Forest on the Shoulders",
+          "description": "Thick leaves make a cape with birds around it."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Pale Clear Skirt",
+          "description": "The skirt is wide, light and almost without colour."
+        },
+        {
+          "x": 48,
+          "y": 84,
+          "label": "Garden at the Hem",
+          "description": "Many small plants stand in rows near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Round Flower Garden",
+          "description": "A small oval field of flowers lies on the chest."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Clouds of Organza",
+          "description": "Thin white pieces lie over each other like feathers."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Torn Soft Hem",
+          "description": "The dress ends in light points above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mishra-ss20/mishra-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Ring of Flowers",
+          "description": "Embroidered flowers draw a circle on the front."
+        },
+        {
+          "x": 25,
+          "y": 46,
+          "label": "Balloon Shape",
+          "description": "Thin cloth stands far away from the body."
+        },
+        {
+          "x": 63,
+          "y": 69,
+          "label": "Small Flower Island",
+          "description": "One group of flowers sits alone near the hem."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Rahul Mishra",
+    "designer": "Rahul Mishra",
+    "era": "2020s",
+    "politics": "Labour & Industry | Ecology & Resources",
+    "theories": "Craft and Technology | Ecocriticism (The Anthropocene)",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Membrane and Transparency",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Rahul Mishra grew up in a village near Kanpur in the north of India, studied physics and then learned design. In 2014 Mishra won the Woolmark Prize, and after that the label showed ready-to-wear in Paris for years.\n\nIn November 2019 a new invitation came. Mishra could show as a guest during the couture week, as the first designer from India. The show took place in January 2020. In the same week Imane Ayissi from Cameroon also showed for the first time.\n\nThe collection began with a child. Mishra's daughter Aarna was four years old and lived in Delhi, where smoke often hides the blue sky. The designer started to think about the nature that children may lose. A holiday in the Maldives added the colours of a coral reef, and the jungle pictures of the painter Henri Rousseau gave the idea of a thick green forest.\n\nAll of this was sewn by hand. Embroiderers made leaves, flowers and birds as separate pieces and joined them in the studio in Delhi. Some designs took up to 5,000 hours. The base is mostly tulle and organza, so the dresses are much lighter than they look.\n\nThe first looks are white, black and pink with long soft fern leaves. Later the forest becomes green and full of animals. At the end there are landscapes made of tiny sequins and pale dresses like clouds.",
+    "strategy": "Couture is usually a place where a rich house spends money to look important. For Rahul Mishra it was closer to the real work, because the label already lived from slow embroidery. The invitation did not change the method. It gave the method a better address.\n\nThe business idea is simple and unusual. Mishra wants to create work in the villages, so that people do not have to leave them for the city. About 1,000 people are supported in this way. One embroiderer from West Bengal could go home again to the village. For this plan long hours are not a problem. They are the aim, because every hour is paid work for somebody.\n\nThe market answered well. In the spring of 2020 the business was reported to be up by 50 per cent, with two shops in Delhi and most pieces made to order. A dress that is made after it has been sold cannot lie in a warehouse.\n\nThere is a natural limit. Nobody can sew 5,000 hours faster, so couture alone will never make the company big. In 2022 Mishra therefore founded a new company for ready-to-wear with Reliance Brands, which holds 60 per cent. The couture remained outside this story as the proof of quality.\n\nNo exact sales figures are public. Still, our verdict is very good. The show brought attention from the entire world to a system that was already working.",
+    "critique": "Many embroidered dresses are rich and dead. These are rich and alive, and this is why the show was such a happy surprise.\n\nThe secret is that the embroidery is not only on the dress. It grows away from it. In look 7 small birds stand in the air next to the shoulders, and the dress has no clear border any more. Look 6 does the same with one single idea. Yellow fern leaves spread from the middle like the rays of a sun, and nothing else is needed. We like this look best, because it is brave enough to use only one plant.\n\nThe landscape in look 12 is a different kind of success. Tiny sequins make a sky in the evening, a line of trees and a river that ends in the slit of the skirt. We can read the dress from top to bottom like a page.\n\nThere are weaker moments. The plain dresses in looks 3 and 11 give the eye a rest, but next to the forest they look like the work of another designer. The last pale dresses with their little gardens are sweet, and look 16 is so round that the person inside almost gets lost.\n\nA harder question remains. A dress about the beauty of nature will be worn once or twice by somebody who probably came by plane. The collection does not answer this. But it shows us so many leaves, made with so much patience, that we look at a real tree differently on the way home. That is more than most couture does.",
+    "theory": "Ernst Friedrich Schumacher was an economist who worked for the British Coal Board for twenty years. In 1966 he wrote an essay with the title Buddhist Economics. It later became part of his famous book Small Is Beautiful from 1973.\n\nSchumacher asks what work is for. In normal economics it is a cost, and a good company needs as little of it as possible. He looks at it through Buddhist eyes and finds three purposes. Work lets people use and develop their abilities. It brings them together in a common task. And it produces the things that we need. He also separates a tool from a machine. A carpet loom is a tool, because it holds the threads while human fingers do the rest. A power loom takes over the human part. Anyone who cooks knows the difference. A good knife makes us better cooks, and a frozen meal makes us wait beside the microwave.\n\nMishra's embroidery follows the first way. The needle in look 10 is only a tool, and every flower on the pale oval shows what a hand can do. The birds in look 14 were made one by one and then joined, so the dress is really a common task that we can see. For this reason the 5,000 hours are not waste. In Schumacher's sense they are a part of the product.\n\nThe comparison also has a difficult side. Schumacher wanted the greatest well-being with the smallest consumption, and he praised simple things. A couture dress is not simple, and very few people can buy it. The work may be good for the village, while the dress remains a luxury for somebody far away. Schumacher himself has been blamed for treating economics almost like a religion. Beautiful work does not become fair only because it is slow. It also needs a fair wage, and none of the reports tells us what an hour of sewing was worth."
+  },
+  "vibes": [
+    "handcraft",
+    "flowers",
+    "animals and nature",
+    "grand evening gowns",
+    "family and memory"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/rahul-mishra/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Rahul Mishra Spring 2020 Couture Collection",
+      "publication": "Vogue Runway",
+      "date": "2020-01-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/rahul-mishra"
+    },
+    {
+      "title": "Rahul Mishra Spring 2020 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2020-01-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/rahul-mishra/slideshow/collection"
+    },
+    {
+      "title": "First Indian, black African enter fashion's elite club",
+      "author": "AFP",
+      "publication": "Dawn",
+      "date": "2020-01-24",
+      "type": "article",
+      "url": "https://www.dawn.com/news/1530163"
+    },
+    {
+      "title": "'Fashion is the enemy of sustainability': How Rahul Mishra preserves India's heritage crafts in his couture",
+      "author": "Francesca Fearon",
+      "publication": "The National",
+      "date": "2020-04-09",
+      "type": "article",
+      "url": "https://www.thenationalnews.com/lifestyle/luxury/fashion-is-the-enemy-of-sustainability-how-rahul-mishra-preserves-india-s-heritage-crafts-in-his-couture-1.1003498"
+    },
+    {
+      "title": "Rahul Mishra: the first Indian designer to participate in Paris Couture Week",
+      "author": "Gayatri Rangachari Shah",
+      "publication": "The Kurator, Gulf News",
+      "date": "2024-03-15",
+      "type": "article",
+      "url": "https://gulfnews.com/kurator/style/rahul-mishra-the-first-indian-designer-to-participate-in-paris-couture-week-1.1710514437076"
+    },
+    {
+      "title": "Reliance Brands, Rahul Mishra Form Joint Venture to Boost RTW",
+      "author": "Mayu Saini",
+      "publication": "WWD, on Yahoo",
+      "date": "2022-01-31",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/reliance-brands-rahul-mishra-form-150815334.html"
+    },
+    {
+      "title": "Buddhist Economics",
+      "author": "E. F. Schumacher",
+      "publication": "Schumacher Center for a New Economics",
+      "date": "1966",
+      "type": "article",
+      "url": "https://centerforneweconomics.org/publications/buddhist-economics/"
+    },
+    {
+      "title": "Small Is Beautiful by E. F. Schumacher",
+      "author": "Donald R. Stabile",
+      "publication": "EBSCO Research Starters",
+      "date": "2022",
+      "type": "article",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/small-beautiful-e-f-schumacher"
+    }
+  ]
+}
