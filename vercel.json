@@ -225,8 +225,8 @@
       "destination": "https://lexicon-photos.pages.dev/THE-LEXICON-ASSETS/:path*"
     },
     {
-      "source": "/entry/:path*",
-      "destination": "/index.html"
+      "source": "/entry/:slug/:look(\\d+)",
+      "destination": "/entry/:slug"
     }
   ]
 }
