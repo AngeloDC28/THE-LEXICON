@@ -1,6 +1,8 @@
 {
   "$schema": "../entry.schema.json",
   "id": "undercover-ss03",
+  "unlisted": true,
+  "replaced_by": "undercover-ss24",
   "title": "Undercover SS 2003",
   "subtitle": "Scab",
   "year": 2003,

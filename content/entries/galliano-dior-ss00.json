@@ -1,6 +1,8 @@
 {
   "$schema": "../entry.schema.json",
   "id": "galliano-dior-ss00",
+  "unlisted": true,
+  "replaced_by": "dior-aw00",
   "title": "John Galliano for Dior Couture SS 2000",
   "subtitle": "Clochard",
   "year": 2000,

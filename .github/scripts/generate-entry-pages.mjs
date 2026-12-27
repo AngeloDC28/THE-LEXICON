@@ -168,6 +168,7 @@ rmSync(join(ROOT, 'entry'), { recursive: true, force: true });
 const slugs = readdirSync(ENTRIES)
   .filter(f => f.endsWith('.json') && !f.startsWith('_'))
   .map(f => f.replace(/\.json$/, ''))
+  .filter(id => !JSON.parse(readFileSync(join(ENTRIES, `${id}.json`), 'utf8')).unlisted)
   .sort();
 
 let count = 0;

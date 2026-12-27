@@ -47,10 +47,12 @@ const missing = order.filter(id => !filesInDir.has(id));
 if (orphan.length)  throw new Error('entries on disk but not in order.json: ' + orphan.join(', '));
 if (missing.length) throw new Error('ids in order.json but no entry file: ' + missing.join(', '));
 
+// An "unlisted" show keeps its file but is left out of the site (set the flag
+// back to false, and remove its redirect in vercel.json, to restore it).
 const archive = order.map(id => {
   const { $schema, withheld_images, ...entry } = JSON.parse(readFileSync(join(ENTRIES, id + '.json'), 'utf8'));
   return entry;
-});
+}).filter(entry => !entry.unlisted);
 
 const NOTE_KEYS = ['provenance', 'critique', 'strategy', 'theory'];
 

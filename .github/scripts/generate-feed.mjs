@@ -33,6 +33,7 @@ const items = order.map(id => {
   let entry;
   try { entry = JSON.parse(readFileSync(join(ENTRIES, `${id}.json`), 'utf8')); }
   catch { return null; }
+  if (entry.unlisted) return null;
 
   const title   = entry.title || `${entry.brand || id} ${entry.season || ''} ${entry.year || ''}`.trim();
   const url     = `${BASE}/entry/${id}`;

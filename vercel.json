@@ -189,6 +189,16 @@
   ],
   "redirects": [
     {
+      "source": "/entry/undercover-ss03/:rest*",
+      "destination": "/entry/undercover-ss24",
+      "permanent": false
+    },
+    {
+      "source": "/entry/galliano-dior-ss00/:rest*",
+      "destination": "/entry/dior-aw00",
+      "permanent": false
+    },
+    {
       "source": "/favicon.ico",
       "destination": "/favicon.svg",
       "permanent": true

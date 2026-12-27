@@ -35,7 +35,8 @@ const anchor = (term) => term.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,
 
 const entries = readdirSync(join(ROOT, 'content', 'entries'))
   .filter(f => f.endsWith('.json') && !f.startsWith('_'))
-  .map(f => JSON.parse(readFileSync(join(ROOT, 'content', 'entries', f), 'utf8')));
+  .map(f => JSON.parse(readFileSync(join(ROOT, 'content', 'entries', f), 'utf8')))
+  .filter(e => !e.unlisted);
 const years = entries.map(e => e.year).filter(Boolean);
 const SPAN = `${Math.min(...years)}–${Math.max(...years)}`;
 

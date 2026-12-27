@@ -26,6 +26,7 @@ const BASE    = 'https://thelexicon.xyz';
 const ids = readdirSync(ENTRIES)
   .filter(f => f.endsWith('.json') && !f.startsWith('_'))
   .map(f => f.replace(/\.json$/, ''))
+  .filter(id => !JSON.parse(readFileSync(join(ENTRIES, `${id}.json`), 'utf8')).unlisted)
   .sort();
 
 // Bare-minimum sitemap: only <loc>, no optional <lastmod>/<changefreq>/<priority>.
