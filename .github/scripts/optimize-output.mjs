@@ -108,7 +108,7 @@ let heroNote = 'no hero';
         full = cu.webpSrc(cu.resolveImgSrc(cover));
         small = cu.resolveImgSrc({ src: cu.thumbSrc(cover) });
       } finally { delete globalThis.window; }
-      for (const p of [full, small]) if (!existsSync(join(OUT, p.split('?')[0]))) throw new Error('missing ' + p);
+      for (const p of [full, small]) if (![OUT, ROOT].some((d) => existsSync(join(d, p.split('?')[0])))) throw new Error('missing ' + p);
       const cat = cats.getTagCategory(e.tags?.politics || '');
       const fill = (html, id, inner) => {
         const re = new RegExp(`(<([a-z]+)[^>]*\\bid="${id}"[^>]*>)[\\s\\S]*?(</\\2>)`);

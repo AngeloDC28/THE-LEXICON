@@ -211,6 +211,10 @@
   ],
   "rewrites": [
     {
+      "source": "/public/THE-LEXICON-ASSETS/:path*",
+      "destination": "https://lexicon-photos.pages.dev/THE-LEXICON-ASSETS/:path*"
+    },
+    {
       "source": "/entry/:path*",
       "destination": "/index.html"
     }

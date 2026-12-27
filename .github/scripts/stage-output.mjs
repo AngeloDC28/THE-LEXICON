@@ -25,6 +25,56 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const OUT  = join(ROOT, 'out');
 
+// On Vercel the photos are not uploaded: a second, free site (Cloudflare Pages
+// project "lexicon-photos", built from this repository) serves them, and
+// vercel.json passes /public/THE-LEXICON-ASSETS/ through to it. Uploading
+// ~770MB of photos with every deploy filled Vercel's storage allowance.
+// Local builds still copy them, so tests run without the network.
+const PHOTOS = 'public/THE-LEXICON-ASSETS';
+const PHOTO_HOST = 'https://lexicon-photos.pages.dev/THE-LEXICON-ASSETS';
+const REMOTE_PHOTOS = !!process.env.VERCEL;
+
+/** Every photo this build expects the photo site to have, with its size. */
+function listPhotos(dir, held, prefix = '') {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((d) => {
+    const p = join(dir, d.name);
+    if (held.includes(p)) return [];
+    return d.isDirectory() ? listPhotos(p, held, prefix + d.name + '/') : [{ url: prefix + d.name, size: statSync(p).size }];
+  });
+}
+
+/**
+ * Cloudflare builds the same commit at the same time as Vercel. Wait until it
+ * has every photo, so the site never goes live pointing at pictures that are
+ * not there yet; if they never arrive, fail and keep the last deploy live.
+ */
+async function waitForPhotos(photos) {
+  const deadline = Date.now() + 12 * 60 * 1000;
+  let left = photos;
+  for (;;) {
+    const still = [];
+    let i = 0;
+    await Promise.all(Array.from({ length: 40 }, async () => {
+      while (i < left.length) {
+        const p = left[i++];
+        try {
+          const r = await fetch(`${PHOTO_HOST}/${encodeURI(p.url)}`, { method: 'HEAD', headers: { 'accept-encoding': 'identity' }, signal: AbortSignal.timeout(20000) });
+          const size = Number(r.headers.get('content-length') || p.size);
+          if (!r.ok || size !== p.size) still.push(p);
+        } catch { still.push(p); }
+      }
+    }));
+    left = still;
+    if (!left.length) return console.log(`LEXICON_PHOTO_HOST ok (${photos.length} photos on the photo site)`);
+    if (Date.now() > deadline) {
+      console.error(`LEXICON_PHOTO_HOST failed: ${left.length} photo(s) missing or out of date on ${PHOTO_HOST}, e.g. ${left.slice(0, 5).map((p) => p.url).join(', ')}. Check the lexicon-photos build in Cloudflare, then redeploy.`);
+      process.exit(1);
+    }
+    console.log(`LEXICON_PHOTO_HOST waiting: ${left.length} photo(s) not there yet`);
+    await new Promise((r) => setTimeout(r, 30000));
+  }
+}
+
 const FILES = [
   'index.html', '404.html', '404.css', 'pages.css', 'index.css', 'database.js',
   'favicon.svg', 'site.webmanifest', 'sw.js',
@@ -66,6 +116,7 @@ for (const name of [...FILES, ...DIRS]) {
         return e.images[0]?.src.includes('/withheld/') ? [aside, join(src, e.id)] : [aside];
       })
     : [];
+  if (name === PHOTOS && REMOTE_PHOTOS) { await waitForPhotos(listPhotos(src, held)); continue; }
   cpSync(src, join(OUT, name), { recursive: true, filter: (from) => !held.includes(from) });
   files += count(src) - held.filter(existsSync).reduce((n, dir) => n + count(dir), 0);
 }
