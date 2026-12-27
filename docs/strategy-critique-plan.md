@@ -213,3 +213,8 @@ outcome is reasoned from what can be seen, and move on.
   start (valentino-ss16, celine-ss19, burberry-aw19, koizumi-aw19,
   garcons-homme-aw20, rogers-ss20, anderson-ss21, lagos-aw25). Where no
   figures exist for a label the text says so. 188 shows on the new format.
+- 2026-12-27: round 29, ten new shows written in this format from the
+  start (saint-laurent-ss13, owens-aw15, oscar-aw17, kostadinov-ss19,
+  loverboy-aw19, kors-aw21, bottega-aw22, mdingi-ss23, etro-ss23,
+  luar-aw23). Where no figures exist for a label the text says so. 198
+  shows on the new format.

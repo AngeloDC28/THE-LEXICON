@@ -1,0 +1,474 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mdingi-ss23",
+  "title": "Lukhanyo Mdingi SS 2023",
+  "subtitle": "Burkina",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Lukhanyo Mdingi named this collection after Burkina Faso, where weavers had made cloth with him for three years. In Paris he showed the clothes, the long scarves and a documentary about the people behind them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 41,
+          "label": "Copper Coloured Suit",
+          "description": "The double-breasted jacket has the warm colour of baked clay."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Printed Shirt",
+          "description": "Yellow flowers on black look out below the open jacket."
+        },
+        {
+          "x": 44,
+          "y": 72,
+          "label": "Wide Soft Trousers",
+          "description": "The trousers fall loosely and fold a little on the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Knit With Large Shapes",
+          "description": "Black, cream and brown forms cross the sweater like a painting."
+        },
+        {
+          "x": 61,
+          "y": 36,
+          "label": "Small Woven Badge",
+          "description": "A green and red badge sits on the red jacket like the sign of a team."
+        },
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Fluffy Knitted Hat",
+          "description": "The pink and orange hat is as soft as a small animal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Pale Violet Jacket",
+          "description": "Three covered buttons close the clear, simple jacket."
+        },
+        {
+          "x": 18,
+          "y": 72,
+          "label": "Striped Woven Scarf",
+          "description": "The long brown and gold cloth lies on the block and shows the work of the weavers."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Trousers in the Same Violet",
+          "description": "The wide trousers cover the heel and make one calm line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Blue Woven Stripes",
+          "description": "Grey, blue and violet threads make a cloth that changes with the light."
+        },
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Mustard Polo Shirt",
+          "description": "A yellow knit with a cream collar warms the cool suit."
+        },
+        {
+          "x": 56,
+          "y": 68,
+          "label": "Cropped Trousers",
+          "description": "The striped trousers stop above the ankle like in summer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Shiny Brown Jacket",
+          "description": "The short jacket closes with round buttons and shines like silk."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Violet Sports Shorts",
+          "description": "The shorts have a pale border like the kit of a football club."
+        },
+        {
+          "x": 61,
+          "y": 75,
+          "label": "Long Printed Scarf",
+          "description": "Orange, green and black shapes run down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 36,
+          "label": "Scarf Worn as a Cape",
+          "description": "A large yellow and violet cloth lies around the shoulders."
+        },
+        {
+          "x": 54,
+          "y": 65,
+          "label": "Pleated Violet Skirt",
+          "description": "Hundreds of small folds make the long skirt move like water."
+        },
+        {
+          "x": 59,
+          "y": 30,
+          "label": "Badge on the Vest",
+          "description": "The small sign of the collection is sewn on the white top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Short Violet Jacket",
+          "description": "The jacket is cut like a denim jacket but has a sweet colour."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Brown Shorts",
+          "description": "The loose shorts end in a cream border above the knee."
+        },
+        {
+          "x": 57,
+          "y": 92,
+          "label": "Dark Red Leather Shoes",
+          "description": "The woven leather shoes give the sporty look some manners."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Gathered Woven Top",
+          "description": "The cloth is pulled into small folds and little bows."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Striped Swinging Skirt",
+          "description": "The stripes meet at an angle and turn around the body."
+        },
+        {
+          "x": 83,
+          "y": 65,
+          "label": "Scarf on the Block",
+          "description": "The long scarf falls to the floor like a small river."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Rows of Fringe",
+          "description": "Yellow, violet and pink threads hang in lines across the orange top."
+        },
+        {
+          "x": 41,
+          "y": 45,
+          "label": "Thick Mohair Scarf",
+          "description": "The soft heavy scarf mixes blue, orange and dark violet."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Bright Yellow Trousers",
+          "description": "The strong clear trousers carry the loud top without fear."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 42,
+          "label": "Tie-Dyed Shirt",
+          "description": "Dark blue lines run over the yellow like the skin of a tiger."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Pale Yellow Sleeves",
+          "description": "The light sleeves have no pattern and calm the shirt."
+        },
+        {
+          "x": 51,
+          "y": 66,
+          "label": "Pleated Brown Skirt",
+          "description": "Fine sharp folds hang below the long shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 48,
+          "label": "Woven Scarf on the Arm",
+          "description": "Gold and green stripes end in a bunch of coloured threads."
+        },
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Dark Blue Vest",
+          "description": "The plain dark top gives the colours a quiet place."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Skirt With Yellow Marks",
+          "description": "Small yellow spots are spread over the dark pleated cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Yellow and Blue Bodice",
+          "description": "The narrow top is covered with uneven dyed lines."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Belt of the Same Cloth",
+          "description": "A small belt marks the waist without breaking the pattern."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Folded Skirt",
+          "description": "Large folds fall over each other like the leaves of a plant."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 52,
+          "label": "Orange Dyed Patch",
+          "description": "A cloud of burnt orange lies across the violet jacket."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Patterned Neck Cloth",
+          "description": "A blue and white cloth fills the neck of the jacket."
+        },
+        {
+          "x": 44,
+          "y": 78,
+          "label": "Dye on the Leg",
+          "description": "The orange returns on the trousers at another height."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 40,
+          "label": "Orange Jacket",
+          "description": "The jacket has large pockets like the jacket of a worker."
+        },
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Fringed Scarf in the Hand",
+          "description": "Green, violet and blue wool hangs from the arm."
+        },
+        {
+          "x": 56,
+          "y": 58,
+          "label": "Coral Shorts",
+          "description": "The shorts have a pale edge and a small badge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Light Blue Jacket",
+          "description": "The short jacket is simple and could be worn every day."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Pink Polo Shirt",
+          "description": "A soft pink knit with a yellow collar sits under the blue."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Golden Trousers",
+          "description": "The strong yellow trousers shine a little on the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mdingi-ss23/mdingi-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Yellow and Green Stripes",
+          "description": "The woven stripes meet exactly in the middle of the jacket."
+        },
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Pocket in the Pattern",
+          "description": "The flap of the pocket follows the stripe and almost disappears."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Trousers With Wide Lines",
+          "description": "Broad green lines run down the leg to the ankle."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Lukhanyo Mdingi",
+    "designer": "Lukhanyo Mdingi",
+    "era": "2020s",
+    "politics": "Labour & Industry | Globalisation & Mixed Cultures",
+    "theories": "Craft and Technology",
+    "gender": "Menswear | Womenswear",
+    "materials": "Cotton & Plant Fibres | Prints, Checks & Patchwork | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Pleat and Fold Architecture",
+    "format": "Salon Presentation | Lookbook"
+  },
+  "notes": {
+    "provenance": "Lukhanyo Mdingi started his label in Cape Town in 2015. He is a South African designer who likes to work slowly and with other people. In 2021 he won the Karl Lagerfeld Prize, a part of the LVMH Prize, and in January 2022 he showed in Paris for the first time.\n\nThis collection followed in June 2022. It was called Burkina, after the country Burkina Faso in West Africa. There Mdingi had worked for three years with CABES, a community of weavers and dyers. Most of them are women. He met them through the Ethical Fashion Initiative, a project that brings craft workers and designers together.\n\nThe clothes were shown in a bright garage in Paris. Guests did not sit in rows. They could walk between the models, the scooters and the long scarves, and there was a documentary about the weavers.\n\nMuch of the cloth was organic cotton. In some pieces a thin thread of metal was woven into it. Mdingi used it for suits with stripes, and he added tie-dyed cotton in yellow and dark blue, tracksuits, shorts and pleated skirts. There were knitted polo shirts and thick scarves of mohair with fringes. The sporty pieces came from the way people dress in the streets of Ouagadougou, the capital. The jewellery was made with Pichulik, a label from South Africa.\n\nThese photographs show 16 looks from the lookbook.",
+    "strategy": "Good craft has a simple problem. It takes a long time, and the shop wants everything at once. Mdingi's label is built around this problem.\n\nHe does not own a factory for his cloth. He works with communities who already know how to weave, dye and knit, and he brings them orders. For the weavers in Burkina Faso this means paid work with their own knowledge. For Mdingi it means a cloth that no competitor can simply buy. Three years with the same people also make the quality more reliable, and this is what a shop asks for first.\n\nThe collection is planned with care. The woven suits in look 4 and look 16 show the skill. Shorts, polo shirts and a denim coloured jacket are easier to wear and can bring in customers who are not ready for a yellow and green suit. The label was sold by strong international shops at that time.\n\nThe weak point is money. An order must be paid for long before the first jacket is sold. Prizes have helped. In 2023 Mdingi won the Amiri Prize, which came with 100,000 dollars and advice, and he wanted to sell more directly to customers. This would leave a larger part of the price with the label.\n\nWe found no sales figures. Our verdict is that the idea is strong, because the craft is the reason to buy and not a decoration for the story. But it is a fragile business. If one prize fails to come, or one large shop pays late, people in two countries will feel it.",
+    "critique": "This is a happy collection, and we say this with great respect, because happiness is hard to cut.\n\nLook at the colours. In look 3 a suit in pale violet stands beside a scarf in brown and gold. In look 14 an orange jacket sits over an orange shirt and coral shorts, and nothing hurts the eyes. Mdingi has a feeling for colour that cannot be learned from a chart. Every shade seems to have met the others before.\n\nLook 16 is the best piece of work. The jacket is made from woven yellow and green stripes, and the stripes meet at the pocket and in the middle as if they had been drawn on afterwards. It is a serious suit that has decided to be cheerful. Look 13 is wilder. The violet suit has patches of burnt orange that look like clouds, or like a stain on purpose, and it needs a brave person.\n\nThe lookbook has one problem. The striped scarf appears on a white block in so many pictures that it starts to look like furniture. The scooters are nice at first, but a cloth with so much life does not need a prop. And in some looks, such as 7 and 15, the clothes are friendly and a little ordinary. A short violet jacket with brown shorts is not a reason to travel to Paris.\n\nWhat stays is something else. Usually a luxury label tells us about craft in a small text that nobody reads. Here we are shown who made the cloth, and the clothes are good enough that we want to know it.",
+    "theory": "In southern Africa there is a sentence that many children hear from their grandparents. A person is a person through other persons. The idea behind it is called ubuntu. The South African philosopher Mogobe Ramose wrote a book about it in 1999, African Philosophy through Ubuntu.\n\nThe sentence sounds friendly, but it is a serious claim. Much European philosophy begins with one person who sits alone and thinks. Only later does this person meet the others. Ubuntu begins at the other end. First there are the others, and through them I become somebody. We can see it with a small child. It learns its name because someone calls it. Nobody can do that alone. For Ramose being human is also not finished on the day we are born. It is something we have to do, again and again, by treating others as human.\n\nMdingi has been connected with this idea before, when he worked with a group of mothers in Cape Town. It also fits the way this collection was made. A normal lookbook has one name at the top. Here the title is the name of a country. The jacket in look 16 begins with a person at a loom who sets the green and yellow threads. A second person cuts it, and a third one wears it. Take one away, and there is no jacket. The long scarves in looks 2, 3 and 8 lie beside the models like guests who belong to the family.\n\nBut a beautiful word can also hide something. The philosopher Michael Onyebuchi Eze has warned that people like to dream of an old Africa where everybody agreed. There were quarrels there too. And today one person signs the collection, wins the prize and gives the interviews, while most weavers stay without a name. This is common in fashion, and it is still a fair question.\n\nUbuntu does not answer it for us. It asks us to keep it open. If I am somebody through others, then I should know who they are, and what they were paid."
+  },
+  "vibes": [
+    "handcraft",
+    "bold colour",
+    "collaborations",
+    "relaxed tailoring",
+    "sportswear"
+  ],
+  "photo_credit": "Courtesy of Lukhanyo Mdingi",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-menswear/lukhanyo-mdingi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Lukhanyo Mdingi Spring 2023 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2022-06-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-menswear/lukhanyo-mdingi"
+    },
+    {
+      "title": "Lukhanyo Mdingi Spring 2023 Menswear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2022-06-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-menswear/lukhanyo-mdingi/slideshow/collection"
+    },
+    {
+      "title": "Lukhanyo Mdingi Spring 2023",
+      "author": "Joelle Diderich",
+      "publication": "WWD, on Yahoo",
+      "date": "2022-06-22",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/lukhanyo-mdingi-men-spring-2023-123423472.html"
+    },
+    {
+      "title": "Lukhanyo Mdingi SS23 Reveres Texture and Multidimensional Color",
+      "author": "Brycen Saunders",
+      "publication": "Hypebeast",
+      "date": "2022-06-22",
+      "type": "article",
+      "url": "https://hypebeast.com/2022/6/lukhanyo-mdingi-spring-summer-2023-collection-paris-fashion-week-info"
+    },
+    {
+      "title": "South African Designer Lukhanyo Mdingi Wins the 2023 AMIRI Prize",
+      "author": "Dylan Kelly",
+      "publication": "Hypebeast",
+      "date": "2023-10-30",
+      "type": "interview",
+      "url": "https://hypebeast.com/2023/10/lukhanyo-mdingi-amiri-prize-winner-interview"
+    },
+    {
+      "title": "Designer Lukhanyo Mdingi weaves the spirit of ubuntu in his collaboration with the mothers of Philani",
+      "author": "Téa Bell",
+      "publication": "Daily Maverick",
+      "date": "2021-10-14",
+      "type": "article",
+      "url": "https://www.dailymaverick.co.za/article/2021-10-14-designer-lukhanyo-mdingi-weaves-the-spirit-of-ubuntu-in-his-collaboration-with-the-mothers-of-philani/"
+    },
+    {
+      "title": "Lukhanyo Mdingi on Making his Paris Fashion Week Debut",
+      "author": "Elvis Kachi",
+      "publication": "OkayAfrica",
+      "date": "2022-01-27",
+      "type": "interview",
+      "url": "https://www.okayafrica.com/lukhanyo-mdingi-on-making-his-paris-fashion-week-debut/272957"
+    },
+    {
+      "title": "Hunhu/Ubuntu in the Traditional Thought of Southern Africa",
+      "author": "Fainos Mangena",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/hunhu-ubuntu-southern-african-thought/"
+    }
+  ]
+}

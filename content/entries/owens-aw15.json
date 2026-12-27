@@ -1,0 +1,468 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "owens-aw15",
+  "title": "Rick Owens Menswear AW 2015",
+  "subtitle": "Sphinx",
+  "year": 2015,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "A few tunics in this menswear show had openings that left the models' genitals visible, and people far outside fashion heard about it. Behind the noise stood a serious collection of peacoats, blankets and very long sailor knits.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Worn Black Leather",
+          "description": "The leather is creased and shines a little, as if it had been to sea for years."
+        },
+        {
+          "x": 60,
+          "y": 20,
+          "label": "Pale Collar",
+          "description": "A light strip on the collar is the only bright point on the dark coat."
+        },
+        {
+          "x": 56,
+          "y": 88,
+          "label": "Soft Sock Boot",
+          "description": "The boot is thin like a sock and has the white sole of a sports shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 21,
+          "label": "Large Cream Collar",
+          "description": "The collar is wide and stiff and looks like a piece of raw hide."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Double Row of Buttons",
+          "description": "The front closes to the side, as on the jacket of a sailor."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Long Loose Shorts",
+          "description": "Wide black shorts hang below the coat almost like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 19,
+          "label": "White Collar, Black Bar",
+          "description": "A black stripe crosses the light collar like a mark on a map."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Dark Brown Wool",
+          "description": "The thick wool holds the shape of a box around the body."
+        },
+        {
+          "x": 66,
+          "y": 44,
+          "label": "Flat Pocket",
+          "description": "The pocket has a simple flap, large enough for a cold hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 21,
+          "label": "Cream Collar",
+          "description": "The pale collar opens like two leaves over the dark coat."
+        },
+        {
+          "x": 76,
+          "y": 60,
+          "label": "Piece Like a Cape",
+          "description": "A loose part of the back flies away to the side with every step."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Heavy Wool Front",
+          "description": "Two rows of dark buttons close the coat high on the chest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 40,
+          "label": "Stain Like Rust",
+          "description": "Red brown marks spread over the sand coloured cloth like on old iron."
+        },
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Upright Pocket",
+          "description": "A narrow pocket stands on the chest and follows the line of the arm."
+        },
+        {
+          "x": 53,
+          "y": 19,
+          "label": "Thin Grey Rollneck",
+          "description": "Fine knit covers the neck and makes the coarse cloth look even rougher."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Thick Cables",
+          "description": "Large ropes of wool run down the front like on a fishing sweater."
+        },
+        {
+          "x": 38,
+          "y": 72,
+          "label": "Knitted to the Shin",
+          "description": "The sweater goes on where others stop and turns into a kind of overall."
+        },
+        {
+          "x": 65,
+          "y": 25,
+          "label": "Cut-off Shoulder",
+          "description": "The sleeves are missing, so the heavy knit still leaves the arms free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Dark Flecked Wool",
+          "description": "Grey and black threads are mixed and make the surface look like stone."
+        },
+        {
+          "x": 48,
+          "y": 17,
+          "label": "Rolled Collar",
+          "description": "A thick roll of knit sits around the neck like a scarf."
+        },
+        {
+          "x": 63,
+          "y": 72,
+          "label": "Loose Knitted Leg",
+          "description": "The wool hangs in soft folds above the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 37,
+          "label": "Single Grey Button",
+          "description": "One pale button stands out on the plain black front."
+        },
+        {
+          "x": 58,
+          "y": 58,
+          "label": "Straight Black Wool",
+          "description": "The coat falls like a board and shows nothing of the body."
+        },
+        {
+          "x": 74,
+          "y": 66,
+          "label": "Flying Corner",
+          "description": "A pointed part at the back lifts when the wearer walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 38,
+          "label": "Shining Black Surface",
+          "description": "The cloth is so glossy that it seems to be wet."
+        },
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Matt Lapel",
+          "description": "The wide lapel has no shine and frames the gleaming coat."
+        },
+        {
+          "x": 43,
+          "y": 71,
+          "label": "Wide Black Shorts",
+          "description": "The shorts end at the knee above the narrow boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Pale Broken Lines",
+          "description": "Light stripes bend across the chest like the plan of a machine."
+        },
+        {
+          "x": 41,
+          "y": 30,
+          "label": "No Sleeves",
+          "description": "The tunic hangs from the shoulders and leaves the arms bare."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Hidden Folds",
+          "description": "The shorts below are folded so deeply that they look like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Cream Square",
+          "description": "A light panel sits on the chest like a window."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Fine Grey Mesh",
+          "description": "Thin net lies over the cloth and gives it a soft shadow."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Black Arch",
+          "description": "A dark curved piece at the front looks like a door."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Pale Panel at the Neck",
+          "description": "The cream piece is divided by a long metal zip."
+        },
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Brown Wool Panels",
+          "description": "The wool parts are cut in angles like the parts of a shell."
+        },
+        {
+          "x": 63,
+          "y": 27,
+          "label": "Ribbed Side Panel",
+          "description": "Fine dark ribs lie between the wool and the sleeve like a cushion."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 36,
+          "label": "Long White Cord",
+          "description": "A thin cord hangs from the neck like the string of a hood."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Zip to the Hip",
+          "description": "The metal zip runs over wool and nylon and holds the parts together."
+        },
+        {
+          "x": 37,
+          "y": 58,
+          "label": "Long Side Panel",
+          "description": "Brown wool falls down at both sides like the front of a tailcoat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Line of Studs",
+          "description": "Small metal points draw a corner on the black leather."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Studs Around the Body",
+          "description": "A second row crosses the front like the seam of a ship."
+        },
+        {
+          "x": 43,
+          "y": 50,
+          "label": "Thick Leather",
+          "description": "The coat is so firm that it hardly bends with the step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Short Zip",
+          "description": "The zip starts under a small bridge of cloth at the neck."
+        },
+        {
+          "x": 56,
+          "y": 44,
+          "label": "Net Over Padding",
+          "description": "Dark mesh covers the light filling, so the coat seems to change colour."
+        },
+        {
+          "x": 32,
+          "y": 60,
+          "label": "Pointed Side",
+          "description": "The hem is longer at the back and looks out behind the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/owens-aw15/owens-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 17,
+          "label": "Large Soft Hood",
+          "description": "The hood stands open around the neck like a bowl."
+        },
+        {
+          "x": 54,
+          "y": 40,
+          "label": "Long Black Zip",
+          "description": "The zip draws a dark line down the middle of the coat."
+        },
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Padded Channels",
+          "description": "Long soft tubes run down to the hem and keep the warmth inside."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Rick Owens",
+    "designer": "Rick Owens",
+    "era": "2010s",
+    "politics": "The Body | Gender & Fluidity",
+    "theories": "Bodily Autonomy and Transgression | Feminist Theory & the Gaze",
+    "gender": "Menswear",
+    "materials": "Leather & Skins | Wool & Tweed | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Monolithic Massing",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Rick Owens called his menswear collection for autumn and winter 2015 Sphinx. He showed it in Paris in January 2015. The starting point was an old story about men who live close together in a submarine. Owens was interested in the pressure, the small space and the uniforms.\n\nFrom this came the peacoat, the heavy jacket of sailors. Owens cut it in dark leather, in thick wool and in cloth from Berber blankets. One of these was stained like rust, and another had a piece like a cape at the back. A sailor's sweater with cables was pulled so long that it covered the whole body. There were also tunics with studs, hooded coats with quilted channels under a layer of mesh, and soft boots that sat on the leg like socks.\n\nIn a few looks the front of a tunic had an opening, or the cloth was cut so high that it showed the models' genitals. The pictures spread quickly. Owens described the idea as a childish joke, but also as something more. He spoke of old marble statues, where nobody is surprised by a naked man, and he said that he liked the thought of a world without shame. Other people accused him of bad taste, or of using the models as objects.\n\nThese photographs show 16 looks from the runway. The looks with nudity are described here in words and are not among the pictures.",
+    "strategy": "Rick Owens runs an independent house, and this show is a good example of what that freedom is worth. A designer in a large group would have needed permission for those tunics. Owens only had to ask himself and his models.\n\nThe effect was enormous. People who had never heard of Rick Owens were suddenly talking about him. That is worth a lot of advertising. But attention of this kind is cheap, and it is easy to waste it, because a person who laughs at a picture does not buy a coat.\n\nThe clothes were ready for the moment. Look 1 is a leather peacoat, look 8 is a black wool one, and look 16 is a warm coat with a hood. A man can wear any of them to work. The sock boots appear in almost every look, and shoes like these are a simple way into an expensive label. The joke opened the door, and a complete winter wardrobe stood behind it.\n\nThe business was healthy. The house was reported to have sold for more than 120 million euros in 2015, with its clothes made in Italy, and a new shop in New York was planned for the next spring. We found no figures for this collection alone, so nobody can say how much the scandal added.\n\nOur verdict is that the show did its job, because it was a true picture of the house. The regular customers already expected a designer without fear. Only the strangers were shocked, and they were never going to buy the coat.",
+    "critique": "Everybody talked about a few tunics. We would rather talk about the coats, because they are among the best that Owens has made.\n\nLook 5 is the one to remember. It is cut like a normal peacoat, but the cloth is the colour of sand and carries a large stain like rust. It looks as if it had lain at the bottom of the sea and somebody had put it on without cleaning it. Look 4 is quieter. The coat is almost brown and black, and at the side a loose piece flies away behind the body, so the heavy thing suddenly moves.\n\nThe knits in look 6 and look 7 are strange in the best way. A fisherman's sweater keeps growing until it reaches the shins. It is warm, a bit ridiculous and very tender, and this is rare in a show about men and machines.\n\nNot everything is that good. The tunics with panels in look 11 and look 12 are clever, but the pattern of wool, cream and mesh is so busy that it hides the body the show wanted to free. And by look 15 the same black shorts and the same boots have come out too many times.\n\nWhat about the nudity? The idea is right, because men's bodies are almost never treated like this on a runway, while women's bodies are shown all the time. The way it was done is weaker. It comes as a quick peep, half hidden by a seam. A statue does not peep. If Owens wanted a world without shame, he should have been calmer about it and made it less of a surprise.",
+    "theory": "Martha Nussbaum is an American philosopher. In 1995 she wrote an essay with the simple title Objectification. The word means that a person is treated like a thing. Everybody uses it, she thought, but few people say exactly what they mean.\n\nSo she made a list of seven ways to do it. We can use a person as a tool. We can act as if they had no will of their own, or as if they could not do anything. We can treat them as easy to exchange, as something we may break, or as something we own. And we can forget that they have feelings. Think of the man who carries your sofa up the stairs. You use him as a tool for an hour. If you greet him, pay him and ask if he needs water, nothing bad has happened. If you talk about him as if he were not in the room, something has.\n\nThis is Nussbaum's important point. Being an object for a moment is not always wrong. It depends on respect, equality and consent.\n\nThe list helps with this show, because both sides can be tested. The people who complained had a case. In looks 1 to 5 the coats, the boots and the serious walk are so similar that the men seem easy to exchange, and in the tunics their bodies became a joke that other people laughed at. But Owens had a case too. He wanted the calm of a marble statue, which means a body that is looked at without being made small.\n\nThe answer lies in something we cannot see from our chair. Did each man know what he would wear, and could he say no? We found no reliable account of that, so we leave it open.\n\nThe idea has limits. Other philosophers say that seven points are too many and that almost anything fits. And Nussbaum was mostly thinking of women, who have been looked at like this for centuries. When it happens to a few men on one afternoon, the world calls it news. That may be the most useful thing the show has taught us."
+  },
+  "vibes": [
+    "bare skin and cut-outs",
+    "dark and gothic",
+    "uniforms",
+    "oversized shapes",
+    "unexpected materials"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/rick-owens/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Rick Owens Fall 2015 Menswear Collection",
+      "author": "Tim Blanks",
+      "publication": "Vogue Runway",
+      "date": "2015-01-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/rick-owens"
+    },
+    {
+      "title": "Rick Owens Fall 2015 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2015-01-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-menswear/rick-owens/slideshow/collection"
+    },
+    {
+      "title": "Rick Owens gives his take on AW15 penis-flashing controversy",
+      "author": "Zing Tsjeng",
+      "publication": "Dazed",
+      "date": "2015-01-26",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/23384/1/rick-owens-gives-his-take-on-aw15-penis-flashing-controversy"
+    },
+    {
+      "title": "Rick Owens questions why penises are ugly",
+      "author": "Ted Stansfield",
+      "publication": "Dazed",
+      "date": "2015-08-26",
+      "type": "interview",
+      "url": "https://www.dazeddigital.com/fashion/article/26092/1/rick-owens-on-those-penis-baring-models"
+    },
+    {
+      "title": "Rick Owens A/W 2015",
+      "author": "Dan Thawley",
+      "publication": "Wallpaper*",
+      "date": "2015-01-23",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-aw-2015/paris/rick-owens-aw-2015"
+    },
+    {
+      "title": "Rick Owens, the American in Paris",
+      "author": "Veerle Windels",
+      "publication": "CFDA",
+      "date": "2016-02-17",
+      "type": "interview",
+      "url": "https://cfda.com/news/rick-owens-the-american-in-paris/"
+    },
+    {
+      "title": "Feminist Perspectives on Objectification",
+      "author": "Evangelia (Lina) Papadaki",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2024-01-13",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/feminism-objectification/"
+    }
+  ]
+}

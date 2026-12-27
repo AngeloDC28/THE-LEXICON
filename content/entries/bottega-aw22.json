@@ -1,0 +1,481 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "bottega-aw22",
+  "title": "Bottega Veneta AW 2022",
+  "subtitle": "Matthieu Blazy’s first show",
+  "year": 2022,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "The first look was a white tank top and blue jeans, and the jeans were made of leather. With this quiet trick Matthieu Blazy began at Bottega Veneta and made craft the most talked about thing in Milan.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Jeans Made of Leather",
+          "description": "The blue trousers look like denim, but the soft heavy folds belong to leather."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "White Tank Top",
+          "description": "The simplest top in the world opens the show without any decoration."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Woven Dark Red Bag",
+          "description": "The bag hangs from a thick plaited strap and ends in small tassels."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Plaited Strap",
+          "description": "The brown strap is woven like a rope and crosses the light shirt."
+        },
+        {
+          "x": 59,
+          "y": 32,
+          "label": "Fine Striped Shirt",
+          "description": "The thin stripes on the pale shirt can hardly be seen."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Printed Leather Trousers",
+          "description": "The faded blue is printed, so the wear of real jeans is only an idea."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-03.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 58,
+          "label": "Cream Leather Coat",
+          "description": "The long pale coat is smooth and falls in one wide line."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Broad Belt Loop",
+          "description": "A wide band at the waist holds the coat together."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "High Woven Boots",
+          "description": "The boots are woven up to the knee and have no visible seam."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-04.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 43,
+          "label": "Large Woven Bag",
+          "description": "The dark bag is as big as a pillow and shows the famous weave."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Leather Belt Piece",
+          "description": "A flat brown piece closes the blue suit at the waist."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Long Blue Trousers",
+          "description": "The hem lies on the shoe and is a little longer at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-05.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 42,
+          "label": "Heavy Grey Coat",
+          "description": "The wool is thick, and the shoulder is straight and wide."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Flat Woven Pouch",
+          "description": "A narrow black bag is held under the arm like a newspaper."
+        },
+        {
+          "x": 60,
+          "y": 87,
+          "label": "Pale Rough Shoes",
+          "description": "The white shoes have an uneven surface like snow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Round Back",
+          "description": "The jacket curves out behind the body as if wind were inside."
+        },
+        {
+          "x": 38,
+          "y": 68,
+          "label": "Trousers That Run Ahead",
+          "description": "The wide leg swings forward and seems faster than the person."
+        },
+        {
+          "x": 76,
+          "y": 87,
+          "label": "High Red Shoe",
+          "description": "A dark red shoe with a stone buckle makes a hard, bright step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Curved Cream Jacket",
+          "description": "The thick jacket forms a soft arch from the neck to the hip."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Brown Woven Bag",
+          "description": "The square bag swings between the legs and shows its regular pattern."
+        },
+        {
+          "x": 70,
+          "y": 89,
+          "label": "Violet Platform Shoe",
+          "description": "The strong violet jumps out from the cream suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-08.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Red Leather Peacoat",
+          "description": "The jacket of a sailor is made in shining red leather."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Red Leather Trousers",
+          "description": "The same leather makes wide trousers that end above the boot."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "High Dark Boots",
+          "description": "The heavy brown boots stand under the red like tree trunks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Sweater in Many Threads",
+          "description": "Red, white and blue wool is mixed like paint on a palette."
+        },
+        {
+          "x": 40,
+          "y": 43,
+          "label": "Black Woven Basket Bag",
+          "description": "The soft bag has the shape of a basket for the market."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Violet Leather Trousers",
+          "description": "The shining trousers have a crease like a pair for the office."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Swinging Leather Skirt",
+          "description": "The violet leather is cut in a circle and flies up with the step."
+        },
+        {
+          "x": 44,
+          "y": 78,
+          "label": "Wild Fringe",
+          "description": "Hundreds of thin strips look out below the smooth skirt."
+        },
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Plain Brown Sweater",
+          "description": "The simple wool keeps the great skirt calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Yellow Leather Skirt",
+          "description": "The bright skirt stands away from the body like a bell."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Grass Below the Hem",
+          "description": "Green and yellow fringe grows out under the opening."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Grey Sweater",
+          "description": "A sweater for a normal day meets a skirt for a great one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Yellow and Black Knit",
+          "description": "The pattern looks as if two sweaters had been mixed together."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Yellow Woven Bag",
+          "description": "The bright bag hangs from a long strap at the hip."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Black Leather Trousers",
+          "description": "The smooth dark trousers let the knit do the talking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 52,
+          "label": "Red and Blue Print",
+          "description": "The surface looks like torn paper or a map of islands."
+        },
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Red Bag With a Handle",
+          "description": "The firm small bag has the form of an old doctor's bag."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Light Blue Woven Boots",
+          "description": "The high boots continue the blue of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Fluffy Cream Jacket",
+          "description": "The wool is long and soft like the coat of a sheep."
+        },
+        {
+          "x": 56,
+          "y": 34,
+          "label": "Knitted Square",
+          "description": "A flat brown piece sits on the jacket like a pocket."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Shining Brown Trousers",
+          "description": "The leather shines so much that it seems to be wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Striped Knit With a Collar",
+          "description": "Black and yellow rows make a thick warm sweater."
+        },
+        {
+          "x": 49,
+          "y": 54,
+          "label": "Pleated Dark Green Skirt",
+          "description": "Narrow folds open a little at the side with every step."
+        },
+        {
+          "x": 49,
+          "y": 76,
+          "label": "Boots Over the Knee",
+          "description": "The woven boots go up so high that no leg is seen."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/bottega-aw22/bottega-aw22-16.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 45,
+          "label": "Rough Black and White Coat",
+          "description": "Loose threads stand out of the wool like a thick winter fur."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Pattern Under Pattern",
+          "description": "The suit below has a finer zigzag in the same colours."
+        },
+        {
+          "x": 32,
+          "y": 49,
+          "label": "White Woven Bag",
+          "description": "The puffy white bag is the only quiet surface in the look."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Bottega Veneta",
+    "designer": "Matthieu Blazy",
+    "era": "2020s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Craft and Technology | Class Distinctions and Signalling",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Knit & Jersey | Wool & Tweed",
+    "geography": "Milan",
+    "anatomy": "Kinetic Movement",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "In November 2021 Bottega Veneta and Daniel Lee parted, which surprised many people. Soon after, Matthieu Blazy had the job. The Belgian designer was already in the building, because he had been in charge of the design of its ready-to-wear since 2020. Before that he had worked with Raf Simons, at Maison Margiela, at Celine and at Calvin Klein.\n\nHis first show took place in Milan in February 2022. It was held at the Palazzo San Fedele, a large building that was being repaired and would become the new home of the company.\n\nThe first look was a white tank top with blue jeans. The second was a striped shirt with blue jeans. Only from close up could you see that the jeans were soft leather, printed so that they looked like denim. After that came a long line of coats, suits, sweaters and skirts for women and men.\n\nBlazy spoke of luxury in motion. He thought of a famous sculpture of a striding figure, made by the Italian artist Umberto Boccioni in 1913. So trousers were cut longer at the front, and coats curved out at the back, as if there were always some wind. One bag was woven in a single piece without any seam, and so were the high boots. Some of the sweaters went back to knits from his childhood.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Bottega Veneta sells bags. Blazy said it himself in a charming way. It is a company for bags, and a person with a bag is going somewhere. From this one sentence he made a whole plan.\n\nThe plan has two parts. The first is to calm everybody down. Under Daniel Lee the house had become hot, green and loud, and then the designer was gone from one day to the next. Shops and customers needed to see that the house was bigger than one man. Blazy did not change the logo, because there is none on the outside, and he did not change the weave. He only showed how much more it can do.\n\nThe second part is price. The leather in the woven pieces is expensive, because the technique uses about twice as much skin as a flat bag. The leather jeans explain this better than any advertisement. If a house can make a jean from leather that nobody recognises, then it can surely make a bag. A customer who wants to be seen can buy something else.\n\nIn 2022 the brand took in about 1.7 billion euros. That was 16 percent more than the year before, or 11 percent without changes in the exchange rates, and its own shops grew by 15 percent. A year has many reasons, and one show is only one of them. Our verdict is still clear. This was an excellent start, because the clothes were a perfect argument for the bags and good enough to live without them.",
+    "critique": "This is one of the best first shows of the last ten years, and the reason is self-control.\n\nA new designer usually wants to shout his name. Blazy sends out a tank top. Look 1 could be your neighbour on the way to the supermarket, until you notice how heavy the blue trousers fall and how softly they fold at the knee. It is a joke, but nobody laughs at us. We are allowed to find it ourselves.\n\nThe coats show how carefully he looks at the body. In look 6 the navy jacket swings out behind the back, and the wide trousers run ahead of the leg. The model is only walking, but the clothes seem to be in a hurry. The same idea is in look 7, softer and in cream. We know few designers who have made movement so visible in such simple things.\n\nThe skirts in look 10 and look 11 are the great moment. Smooth leather swings like a bell, and below it a wild fringe looks out like a secret. The top is only a grey or brown sweater. He knows exactly when to stop.\n\nNot everything is that sure. The printed dress in look 13 is busy and a little stiff, and it seems to come from another collection. Some of the men's coats are correct but not more than that. Look 5 is a good grey coat, and Milan is already full of good grey coats.\n\nAnd there is a small moral question. Jeans are the clothes of workers. To make them in soft leather for people with a lot of money is funny, but it is also a little bit rude.",
+    "theory": "Arthur C. Danto was an American philosopher who also wrote about art for a weekly paper. In 1964 he saw something in New York that did not leave him alone. Andy Warhol was showing boxes that looked exactly like the cartons for Brillo, a cleaning pad from the supermarket.\n\nOne box is in the gallery and is art. The other is in the storeroom of a shop and is rubbish by the evening. If our eyes cannot find the difference, where is it? Danto's answer was that art is always about something. The box in the shop holds cleaning pads. Warhol's box says something about boxes, shops and us. We need to know a little about its world to see this. A ring from a market stall and the wedding ring of your grandfather may look the same too. You would never mix them up, because you know what one of them means.\n\nBlazy built the same riddle in look 1. On the left hand we have a pair of jeans from any shop. On the right hand we have a pair of trousers in printed leather, made with a lot of time. From three metres they are twins. But the leather pair is about jeans. It speaks of work, of weekends and of the wish to be simple when one is rich.\n\nThis also explains the strange behaviour of this kind of luxury. A logo speaks to everybody. Look 1 speaks only to a person who touches the cloth, or who has been told. The knowledge has become the sign of rank.\n\nDanto himself saw that his idea had problems. Many things are about something, and not all of them are art. Others have pointed out that Warhol's boxes were not real twins at all, since they were made of wood and painted. The comparison fits even better because of this. The trousers in look 1 are not jeans either.\n\nAnd one difference stays. Warhol's box cannot be used. These trousers can be worn on the way to the supermarket, and there the riddle begins again from the start."
+  },
+  "vibes": [
+    "first show at a house",
+    "handcraft",
+    "trompe l'oeil",
+    "statement bags",
+    "everyday basics"
+  ],
+  "photo_credit": "Alessandro Lucioni / Imaxtree / Courtesy of Bottega Veneta",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Bottega Veneta Fall 2022 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2022-02-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta"
+    },
+    {
+      "title": "Bottega Veneta Fall 2022 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2022-02-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta/slideshow/collection"
+    },
+    {
+      "title": "What went down at Matthieu Blazy's big Bottega debut",
+      "publication": "Dazed",
+      "date": "2022-02-27",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/55560/1/what-went-down-at-matthieu-blazy-big-bottega-veneta-debut-aw22-fw22-milan"
+    },
+    {
+      "title": "Inside Matthieu Blazy's Renovation of Bottega Veneta",
+      "author": "Alexander Fury",
+      "publication": "AnOther",
+      "date": "2022-03-01",
+      "type": "review",
+      "url": "https://www.anothermag.com/fashion-beauty/13921/matthieu-blazys-bottega-veneta-first-debut-show-autumn-winter-2022-aw22-fw22"
+    },
+    {
+      "title": "Matthieu Blazy's Bottega Veneta Debut Was All About Chic Restraint",
+      "author": "Kristen Bateman",
+      "publication": "W Magazine",
+      "date": "2022-02-27",
+      "type": "review",
+      "url": "https://www.wmagazine.com/fashion/bottega-veneta-milan-fashion-week-fall-2022-review"
+    },
+    {
+      "title": "Review Of Bottega Veneta Fall/Winter 2022 Collection",
+      "author": "Jeffrey Yan",
+      "publication": "Harper's Bazaar Singapore",
+      "date": "2022-02-28",
+      "type": "review",
+      "url": "https://www.harpersbazaar.com.sg/fashion/review-of-bottega-veneta-fall/winter-2022-collection"
+    },
+    {
+      "title": "Kering Reports $21.8 Billion in 2022 Revenue",
+      "publication": "The Fashion Law",
+      "date": "2023-02-15",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/kering-reports-21-8-billion-in-2022-revenue-despite-difficulties-for-gucci-balenciaga/"
+    },
+    {
+      "title": "Definition of Art",
+      "author": "Constant Bonard and Steve Humbert-Droz",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/definition-of-art/"
+    },
+    {
+      "title": "The Philosophy of Arthur C. Danto",
+      "author": "Brian Soucek",
+      "publication": "Notre Dame Philosophical Reviews",
+      "date": "2014-08-03",
+      "type": "review",
+      "url": "https://ndpr.nd.edu/reviews/he-philosophy-of-arthur-c-danto/"
+    }
+  ]
+}

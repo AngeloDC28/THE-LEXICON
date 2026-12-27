@@ -140,6 +140,15 @@
     "anatomy: Historical Pastiche": "The first coat copies a curtain fabric from the 1920s",
     "moment: Debut": "This was her first runway show"
   },
+  "bottega-aw22": {
+    "materials: Leather & Skins": "the jeans were soft leather, printed so that they looked like denim",
+    "materials: Knit & Jersey": "Some of the sweaters went back to knits from his childhood",
+    "materials: Wool & Tweed": "The wool is thick, and the shoulder is straight and wide",
+    "theories: Craft and Technology": "One bag was woven in a single piece without any seam",
+    "theories: Class Distinctions and Signalling": "The knowledge has become the sign of rank",
+    "anatomy: Kinetic Movement": "made movement so visible in such simple things",
+    "moment: New Creative Director": "Soon after, Matthieu Blazy had the job"
+  },
   "bottega-veneta-aw19": {
     "materials: Leather & Skins": "the house's woven leather",
     "materials: Knit & Jersey": "Knits are cut in two colours",
@@ -477,6 +486,14 @@
     "anatomy: Compressed Proportions": "Short jackets sit over trousers",
     "anatomy: Linear Elongation": "trousers that pool on the floor"
   },
+  "etro-ss23": {
+    "materials: Prints, Checks & Patchwork": "Birds and fruit were woven into the jacquard",
+    "materials: Knit & Jersey": "Some knits changed their colour from top to bottom",
+    "theories: Minimalism & Reduction": "The shapes are reduced to almost nothing",
+    "anatomy: Compressed Proportions": "A small dark skirt is wrapped around the shirt like a belt",
+    "anatomy: Linear Elongation": "a short top and a long narrow skirt in dark blue jacquard",
+    "moment: New Creative Director": "the new owners named Marco De Vincenzo as creative director"
+  },
   "fagerstrom-ss27": {
     "materials: Leather & Skins": "floral black leather",
     "theories: Post-Humanism": "a creature that is both animal and machine",
@@ -794,6 +811,23 @@
     "anatomy: Architectural Shielding and Armour": "compared the ruffles with armour",
     "moment: Debut": "The First Show"
   },
+  "kors-aw21": {
+    "materials: Sequins, Crystals & Shine": "The long dress is one sheet of gold sequins",
+    "materials: Wool & Tweed": "The checked wool falls to the floor in one clean line",
+    "materials: Leather & Skins": "Smooth brown leather replaces the usual cotton of a trench coat",
+    "theories: Narrative Curation": "A phone could read it and tell the story of the piece",
+    "theories: Consumer Culture & Capitalism": "the coat on the street helps to sell the bag in the shopping centre",
+    "anatomy: Linear Elongation": "the gown stays very slim",
+    "anatomy: Tailored Rigidity": "Wide pointed lapels open over the narrow waist",
+    "moment: Anniversary": "his label was 40 years old"
+  },
+  "kostadinov-ss19": {
+    "materials: Technical & Stretch Fabrics": "The thin peach jacket is so light that the shirt shines through",
+    "materials: Prints, Checks & Patchwork": "A brown and green check gives the look a serious start",
+    "theories: Identity and Subjectivity": "The self becomes part of the job",
+    "anatomy: Topographic Layering": "under it are a thin sports top, a violet shirt and green trousers",
+    "anatomy: Deconstructed Assembly": "Dark lines run over the white shirt in look 7, cross the hip and go on down the leg"
+  },
   "labrum-ss24": {
     "materials: Feathers & Organic Matter": "Raffia, a palm fibre",
     "materials: Prints, Checks & Patchwork": "patched onto long coats",
@@ -875,6 +909,23 @@
     "theories: Surrealism and the Uncanny": "why some things feel eerie",
     "anatomy: Monolithic Massing": "panniers jutting at the hips",
     "anatomy: Trompe l'Oeil (Body Illusion)": "look pixelated"
+  },
+  "loverboy-aw19": {
+    "materials: Wool & Tweed": "a strict wool coat and a beret",
+    "materials: Prints, Checks & Patchwork": "The same tartan goes down to the ankle without a break",
+    "materials: Knit & Jersey": "knits after fishing sweaters",
+    "theories: Camp and Kitsch Subversion": "She also wrote about camp",
+    "theories: Gender Deconstruction": "Nobody says that this is a man's or a woman's outfit",
+    "anatomy: Tailored Rigidity": "the tartan suit sits as close as the uniform of a hotel boy",
+    "anatomy: Historical Pastiche": "tied like on a dandy from an old photograph"
+  },
+  "luar-aw23": {
+    "materials: Wool & Tweed": "The light wool follows over the floor like the train of a bride",
+    "materials: Fur & Shearling": "A large brown fur forms a hood and a cape at the same time",
+    "theories: Class Distinctions and Signalling": "The suit is the uniform of banks and offices",
+    "theories: Identity and Subjectivity": "style became a way of deciding who one is",
+    "anatomy: Displaced Anatomy and Padding": "the shoulder does not end where the body ends",
+    "anatomy: Suspended Drape": "The cloth lies over the head and falls in soft folds"
   },
   "magugu-aw20": {
     "materials: Prints, Checks & Patchwork": "Red flowers sit inside the squares of a light blue check",
@@ -1018,6 +1069,14 @@
     "anatomy: Prosthetic Extension": "prosthetic legs commissioned",
     "anatomy: Sartorial Restriction": "buckled like medical corsetry"
   },
+  "mdingi-ss23": {
+    "materials: Cotton & Plant Fibres": "Much of the cloth was organic cotton",
+    "materials: Prints, Checks & Patchwork": "he added tie-dyed cotton in yellow and dark blue",
+    "materials: Knit & Jersey": "There were knitted polo shirts and thick scarves of mohair",
+    "theories: Craft and Technology": "the craft is the reason to buy and not a decoration for the story",
+    "anatomy: Tailored Rigidity": "It is a serious suit that has decided to be cheerful",
+    "anatomy: Pleat and Fold Architecture": "Hundreds of small folds make the long skirt move like water"
+  },
   "mishra-ss20": {
     "materials: Lace, Tulle & Sheers": "The base is mostly tulle and organza",
     "materials: Sequins, Crystals & Shine": "landscapes made of tiny sequins",
@@ -1137,6 +1196,15 @@
     "anatomy: Tailored Rigidity": "a jacket with a tight, formal waist",
     "anatomy: Historical Pastiche": "follows the formal suits of the 1980s"
   },
+  "oscar-aw17": {
+    "materials: Sequins, Crystals & Shine": "Thousands of small blue discs turn the dress into water at night",
+    "materials: Silk & Satin": "A long band of orange satin is tied at the waist",
+    "materials: Velvet": "The whole suit is made of black velvet",
+    "theories: Class Distinctions and Signalling": "A dress from Oscar de la Renta is a sign of rank",
+    "anatomy: Tailored Rigidity": "The jacket is cut like a man's but closes tightly at the waist",
+    "anatomy: Suspended Drape": "The satin hangs in round folds over the hip like a curtain",
+    "moment: New Creative Director": "brought Kim and Garcia back, this time as creative directors"
+  },
   "ouyang-ss27": {
     "materials: Knit & Jersey": "Knitwear remains the base",
     "materials: Silk & Satin": "silk and linen blends",
@@ -1144,6 +1212,16 @@
     "theories: Subcultural Resistance Theory": "Subculture: The Meaning of Style",
     "theories: Trickle-Down and Bubble-Up Dynamics": "the high-street brand",
     "anatomy: Deconstructed Assembly": "changed what they found"
+  },
+  "owens-aw15": {
+    "materials: Leather & Skins": "Owens cut it in dark leather, in thick wool",
+    "materials: Wool & Tweed": "The thick wool holds the shape of a box around the body",
+    "materials: Knit & Jersey": "A sailor's sweater with cables was pulled so long",
+    "theories: Bodily Autonomy and Transgression": "he liked the thought of a world without shame",
+    "theories: Feminist Theory & the Gaze": "The word means that a person is treated like a thing",
+    "anatomy: Linear Elongation": "A fisherman's sweater keeps growing until it reaches the shins",
+    "anatomy: Monolithic Massing": "The coat falls like a board and shows nothing of the body",
+    "moment: Controversy": "Other people accused him of bad taste"
   },
   "owens-ss14": {
     "materials: Leather & Skins": "Black leather tunics",
@@ -1359,6 +1437,15 @@
     "anatomy: Topographic Layering": "layering unlike things",
     "anatomy: Compressed Proportions": "The hems are short",
     "moment: Controversy": "It split opinion"
+  },
+  "saint-laurent-ss13": {
+    "materials: Leather & Skins": "Tight black leather belongs to a rock singer",
+    "materials: Sequins, Crystals & Shine": "some jackets glittered with sequins",
+    "theories: Postmodern Pastiche": "The trouble is that he quotes too politely",
+    "theories: Consumer Culture & Capitalism": "the company that owned the name had the last word",
+    "anatomy: Linear Elongation": "so the leg seems to go on for ever",
+    "anatomy: Suspended Drape": "The cape is cut like a large square and falls over the arms",
+    "moment: New Creative Director": "asked him to come back and run the house"
   },
   "sander-ss11": {
     "materials: Technical & Stretch Fabrics": "nylon and polyester blends",

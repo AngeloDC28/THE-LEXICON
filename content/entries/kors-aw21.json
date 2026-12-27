@@ -1,0 +1,474 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "kors-aw21",
+  "title": "Michael Kors Collection AW 2021",
+  "subtitle": "40th anniversary, on Broadway",
+  "year": 2021,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Broadway had been dark for a year when Michael Kors turned a street of closed theatres into a runway. The show was streamed online, celebrated 40 years of his label and brought back clothes from its past.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-01.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Zebra Coat",
+          "description": "Black and white stripes cover a thick coat that reaches the knee."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Black Sweater",
+          "description": "A plain dark top gives the eye a rest between the stripes."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Stripes at the Hip",
+          "description": "The short skirt repeats the zebra pattern in a smaller size."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-02.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Red Short Coat",
+          "description": "The simple coat is cut straight and shines at the edges."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "High Red Collar",
+          "description": "The dress below has the same red and closes at the neck."
+        },
+        {
+          "x": 49,
+          "y": 88,
+          "label": "Red Shoes",
+          "description": "Even the shoes are red, so the look is one single colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-03.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Fluffy Red Coat",
+          "description": "Long soft hair makes the coat glow in the light of the lamps."
+        },
+        {
+          "x": 53,
+          "y": 44,
+          "label": "Thin Red Belt",
+          "description": "A narrow belt sits between the red shirt and the red trousers."
+        },
+        {
+          "x": 36,
+          "y": 59,
+          "label": "Folded Bag",
+          "description": "A flat red bag is held in the hand like a letter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Wide Grey Shoulder",
+          "description": "The jacket is large at the shoulder and hangs open."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Waistcoat With Buttons",
+          "description": "A long buttoned waistcoat is worn directly on the skin."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Straight Trousers",
+          "description": "The checked wool falls to the floor in one clean line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-05.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 33,
+          "label": "Leather Trench Coat",
+          "description": "Smooth brown leather replaces the usual cotton of a trench coat."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Belt at the Waist",
+          "description": "The belt is pulled tight and gives the big coat a shape."
+        },
+        {
+          "x": 41,
+          "y": 50,
+          "label": "Hand in the Pocket",
+          "description": "The deep pocket turns the pose into something relaxed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Fur Edge",
+          "description": "A wide brown border of long hair runs down both sides."
+        },
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Knitted Dress",
+          "description": "The beige knit is ribbed and falls like a long sweater."
+        },
+        {
+          "x": 36,
+          "y": 50,
+          "label": "Coat Like a Parka",
+          "description": "The outside is simple beige cloth, and the warm part is inside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 42,
+          "label": "Large Checked Coat",
+          "description": "Small brown squares cover the wide coat down to the shin."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Thick Rollneck",
+          "description": "A heavy brown knit closes the neck against the cold."
+        },
+        {
+          "x": 51,
+          "y": 49,
+          "label": "Tiny Bag on a Cord",
+          "description": "A small bag hangs at the front like a camera."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Coat Worn as a Dress",
+          "description": "The dark pinstripe jacket is so long that it could be a dress."
+        },
+        {
+          "x": 56,
+          "y": 49,
+          "label": "Few Buttons",
+          "description": "Only a few round buttons close the narrow front."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Trousers Below",
+          "description": "The same stripe goes on in the trousers under the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-09.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 35,
+          "label": "Sharp Lapels",
+          "description": "Wide pointed lapels open over the narrow waist."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Small Belt",
+          "description": "A thin belt divides the suit into two equal parts."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Glittering Stripes",
+          "description": "Tiny bright points follow the stripes of the grey wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Black With Small Lights",
+          "description": "Little stones are spread over the knit like stars."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Opening at the Waist",
+          "description": "A narrow gap shows some skin above the skirt."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Tight Skirt",
+          "description": "The black skirt follows the body down to the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 37,
+          "label": "Golden Trench Coat",
+          "description": "The coat has every classic detail but the colour of a trophy."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Golden Belt",
+          "description": "The belt of the same shining cloth holds the waist."
+        },
+        {
+          "x": 37,
+          "y": 46,
+          "label": "Creased Sleeve",
+          "description": "Each fold in the sleeve throws the light in another direction."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-12.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 38,
+          "label": "White Jacket",
+          "description": "A large white jacket lies over the shoulders without being closed."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Short Silver Dress",
+          "description": "The dress glitters like the inside of a disco."
+        },
+        {
+          "x": 49,
+          "y": 85,
+          "label": "Silver Sandals",
+          "description": "Thin crossed straps shine up to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Gold Pieces Like Scales",
+          "description": "Small shining plates cover the dress like the skin of a fish."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Long Narrow Skirt",
+          "description": "The dress stays close to the leg down to the shoe."
+        },
+        {
+          "x": 41,
+          "y": 34,
+          "label": "No Sleeves",
+          "description": "The shoulders are free, so the long dress feels light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Long Silver Sleeve",
+          "description": "The shining plates go down the arm to the hand."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Closed Neck",
+          "description": "The dress is high at the neck and looks almost strict."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Broken Light",
+          "description": "Every step makes the silver flash in another place."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Beige Coat on the Shoulders",
+          "description": "A quiet wool coat hides half of the bright dress."
+        },
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Gold From Neck to Floor",
+          "description": "The long dress is one sheet of gold sequins."
+        },
+        {
+          "x": 65,
+          "y": 80,
+          "label": "Coat to the Ground",
+          "description": "The coat is as long as the dress and moves like a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kors-aw21/kors-aw21-16.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Black Sequins",
+          "description": "Dark sequins catch single points of light on the chest."
+        },
+        {
+          "x": 28,
+          "y": 70,
+          "label": "Black Cape Coat",
+          "description": "The coat opens wide to the ground like a tent."
+        },
+        {
+          "x": 45,
+          "y": 82,
+          "label": "Narrow Gown",
+          "description": "Between the two sides of the coat the gown stays very slim."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Michael Kors",
+    "designer": "Michael Kors",
+    "era": "2020s",
+    "politics": "Class & Taste | Activism & Crisis",
+    "theories": "Narrative Curation | Consumer Culture & Capitalism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Sequins, Crystals & Shine | Wool & Tweed | Leather & Skins",
+    "geography": "New York",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Digital Release | Street Show",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "In April 2021 the theatres of New York had been closed for more than a year because of the pandemic. Around 100,000 people worked in and around Broadway, and many of them had lost their income. Michael Kors loves the theatre, and his label was 40 years old. He put the two things together.\n\nThe show was recorded at night in the theatre district, between parked cars and bright signs, and it was streamed on 20 April 2021. It opened on the stage of the Shubert Theatre, where Rufus Wainwright sang. Then the models walked down the street as if it were a runway. Among them were women who had worked with Kors for decades, such as Helena Christensen, Carolyn Murphy and Shalom Harlow. Naomi Campbell came last, in a black sequinned gown under a long tailored coat. A few guests saw the looks in a gallery in Chelsea after a quick test. Kors also gave money to the Actors Fund, which helps people who work in the theatre.\n\nSixteen pieces came from the past of the label. The house had not kept many old clothes, so they had to be made again. A red coat in shiny leather and a short dress with crystals both went back to 1991. Each of the 16 carried a code. A phone could read it and tell the story of the piece.\n\nThese photographs show 16 looks from the show.",
+    "strategy": "An anniversary is easy to waste. The house invites friends, shows old photographs and feels proud. Kors had a better idea, because he used the birthday to sell the things he is good at.\n\nHe has always made the same promise. A woman can look rich, relaxed and ready for the day without thinking about it for long. So the show repeats the best answers. There is a camel coat over gold sequins, a grey suit, a trench coat and a very simple evening dress. The 16 returned pieces say that such clothes do not get old. This is a strong argument for a high price.\n\nIt was needed. In the business year that ended in March 2021 the sales of the Michael Kors brand fell from about 4.2 billion dollars to 2.9 billion. Profit from the business fell from 850 to 595 million dollars, and the number of its shops went from 839 to 820. Most of that money comes from bags and from cheaper lines. The runway collection is small. Its owner describes it as the part that gives the brand its authority in fashion. In other words, the coat on the street helps to sell the bag in the shopping centre.\n\nAn online show also reaches those customers better than 300 chairs in a hall. Our verdict is that this was one of the best uses of a digital show in that hard year. It had a place, a reason and a good cause. What it brought in money, the company did not say.",
+    "critique": "We did not expect to be moved by a parade of camel coats, but this show can do it.\n\nThe street is the reason. Many online shows of that year took place in empty white rooms, and they made the loneliness worse. Here steam rises between the cars, the signs are lit, and women in high heels walk down the middle of the road as if New York belonged to them again. In look 11 a gold trench coat catches the light of the lamps, and suddenly a sensible coat becomes a small celebration.\n\nThe clothes are not new, and they do not pretend to be. Look 4 is a grey checked suit with a waistcoat, and nothing about it is wrong. Look 7 puts a brown check over a brown check and is warm and clever. The best evening look is look 15. A plain beige coat lies over a long dress of gold sequins, and the woman seems to have thrown it on because she was cold. That is the talent of Kors. He knows that luxury is most convincing when it is a little careless.\n\nSometimes he makes it too easy for himself. The zebra coat in look 1 and the red outfit in look 2 are loud where they could be sharp. And bare legs in a city winter are an old joke of this house. It is elegant only for people who have a car waiting.\n\nThere is also something missing. A party for 40 years could show a mistake, a doubt or a strange year. Everything here went well, all the time. It is a very polished memory.",
+    "theory": "Maurice Halbwachs was a French sociologist who lived from 1877 to 1945. In 1925 he published a book about the social side of memory. His idea sounds simple, and it changes a lot.\n\nWe think that our memories lie in our head like photographs in a box. Halbwachs says no. We build them again each time, and other people give us the frame. Think of a childhood holiday. Your mother talks about the rain, your brother about the ice cream, and after some years you are sure that you remember both. Without the family at the table the holiday would slowly disappear. Halbwachs calls this collective memory. Every group, he says, makes a past that fits its present.\n\nThis show is a nice example, because here the memory really had to be built. The house did not have enough old clothes, so 16 pieces were sewn again. The red coat in look 2 stands for 1991, but its cloth is young. The code inside tells us what we should remember. Nobody is cheating. It is exactly how a family tells its stories.\n\nThe street works in the same way. A theatre is a place where a city remembers itself. In the spring of 2021 people were afraid that this New York would not return. When look 16 walks under the lit signs in a long black coat, the past is not only shown. The group is told that it still exists.\n\nHalbwachs has been questioned, and the question is fair. Strictly speaking a group has no brain. Only single people remember, and they remember different things. Somebody who worked in a Kors shop that closed that year has another picture of this anniversary. That person belongs to another group, and that group has another frame.\n\nSo we can enjoy the evening and still ask who is holding the frame. Here it is a company with something to sell. That does not make the memory false. It only explains why the weather in it is so good."
+  },
+  "vibes": [
+    "film and online",
+    "gyms, halls and streets",
+    "gold and silver",
+    "trench coats",
+    "live music and sound"
+  ],
+  "photo_credit": "Courtesy of Michael Kors Collection",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/michael-kors-collection/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Michael Kors Collection Fall 2021 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2021-04-20",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/michael-kors-collection"
+    },
+    {
+      "title": "Michael Kors Collection Fall 2021 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2021-04-20",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-ready-to-wear/michael-kors-collection/slideshow/collection"
+    },
+    {
+      "title": "Michael Kors Fall 2021 Is a Broadway Smash",
+      "author": "Booth Moore",
+      "publication": "WWD, on Yahoo",
+      "date": "2021-04-20",
+      "type": "article",
+      "url": "https://ca.finance.yahoo.com/news/michael-kors-fall-2021-broadway-165537551.html"
+    },
+    {
+      "title": "Naomi Campbell Closed the Michael Kors Fall 2021 Show in a 40th Anniversary Ode to Broadway",
+      "author": "Shannon Adducci",
+      "publication": "Footwear News, on Yahoo",
+      "date": "2021-04-20",
+      "type": "article",
+      "url": "https://www.yahoo.com/news/naomi-campbell-closed-michael-kors-192213075.html"
+    },
+    {
+      "title": "Michael Kors celebrates 40th anniversary with streaming salute to Broadway",
+      "publication": "China Daily",
+      "date": "2021-04-21",
+      "type": "article",
+      "url": "https://www.chinadaily.com.cn/a/202104/21/WS607fd7b5a31024ad0bab95fb.html"
+    },
+    {
+      "title": "Capri Holdings Limited, annual report for the year ended 27 March 2021",
+      "author": "Capri Holdings",
+      "publication": "United States Securities and Exchange Commission",
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1530721/000153072121000057/cpri-20210327.htm"
+    },
+    {
+      "title": "Memory",
+      "author": "John Sutton",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2010-02-03",
+      "type": "article",
+      "url": "https://plato.stanford.edu/archives/win2015/entries/memory/"
+    },
+    {
+      "title": "On Collective Memory",
+      "author": "Maurice Halbwachs, edited by Lewis A. Coser",
+      "publication": "University of Chicago Press, on BiblioVault",
+      "date": "1992",
+      "type": "article",
+      "url": "https://www.bibliovault.org/BV.landing.epl?ISBN=9780226774497"
+    }
+  ]
+}

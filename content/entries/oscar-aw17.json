@@ -1,0 +1,476 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "oscar-aw17",
+  "title": "Oscar de la Renta AW 2017",
+  "subtitle": "Laura Kim and Fernando Garcia’s first show",
+  "year": 2017,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Two former assistants came home to run Oscar de la Renta, and showed it on the same evening as their own label. The curtain got stuck, half the room saw very little, and the first applause was careful.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Gold Flower Buckle",
+          "description": "One large golden flower holds the waist and is the only decoration."
+        },
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Round Black Sleeve",
+          "description": "The sleeve is cut full and stands away from the arm."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Straight Black Trousers",
+          "description": "The plain trousers let the jacket and its flower speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Waves in Black",
+          "description": "The surface curls like the fleece of a young lamb."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "White Under the Coat",
+          "description": "A thin line of white opens in the middle of the dark coat."
+        },
+        {
+          "x": 49,
+          "y": 78,
+          "label": "Golden Lining",
+          "description": "When the coat opens at the hem, bright gold appears for a second."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Embroidered Flowers",
+          "description": "Large flowers in red, green and yellow grow across the white top."
+        },
+        {
+          "x": 43,
+          "y": 55,
+          "label": "Orange Sash",
+          "description": "A long band of orange satin is tied at the waist and falls to the ankle."
+        },
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Black Trousers",
+          "description": "The dark trousers try to calm the loud colours above them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Red and Silver Pattern",
+          "description": "Small red shapes on a silver ground glitter like wrapping paper."
+        },
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Silver Blouse",
+          "description": "The blouse looks like liquid metal under the short coat."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "Slim Black Leg",
+          "description": "Narrow dark trousers balance the wide glittering coat above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Gathered Red Front",
+          "description": "The bright cloth is pulled together at one point and spreads from there."
+        },
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Falling Folds",
+          "description": "Soft folds open at the front and show the leg with every step."
+        },
+        {
+          "x": 39,
+          "y": 55,
+          "label": "Shining Red",
+          "description": "The cloth has a wet shine that makes the colour even stronger."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Band of Silver Sequins",
+          "description": "A wide shining belt holds the soft pink suit like armour."
+        },
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Pale Pink Jacket",
+          "description": "The jacket has a sharp lapel but a very gentle colour."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Wide Pink Trousers",
+          "description": "The loose trousers fall from the waist in one clean line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Blue Sequins",
+          "description": "Thousands of small blue discs turn the dress into water at night."
+        },
+        {
+          "x": 38,
+          "y": 43,
+          "label": "Full Hip",
+          "description": "The dress stands out at the hip and then becomes narrow."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Narrow to the Ankle",
+          "description": "The skirt is so slim at the bottom that every step is small."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Diagonal Stripes",
+          "description": "Red, white, green and blue run across the body like a flag."
+        },
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Large Black Coat",
+          "description": "The round coat covers most of the stripes and makes them louder."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Striped Leg",
+          "description": "The pattern goes on down to the shoe without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Blue Line",
+          "description": "A bright blue strip runs down the dark top like a tie."
+        },
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Strong Green Jacket",
+          "description": "The jacket is cut like a man's but closes tightly at the waist."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Same Green Trousers",
+          "description": "The suit is one single colour from the shoulder to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Beads on the Bodice",
+          "description": "Pink, yellow and violet beads lie so close that no cloth is seen."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Falling Colour",
+          "description": "The beads run down the skirt like flowers over a garden wall."
+        },
+        {
+          "x": 75,
+          "y": 80,
+          "label": "Wide Black Skirt",
+          "description": "The heavy skirt gives the colours a night sky to shine on."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Black Rollneck",
+          "description": "A simple black top stands in the middle of all the white."
+        },
+        {
+          "x": 36,
+          "y": 55,
+          "label": "Long White Coat",
+          "description": "The soft white coat carries small dark marks like fur."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Creased White Trousers",
+          "description": "Wide trousers fall straight and look almost like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Tight White Bodice",
+          "description": "The black leaves climb over the narrow top."
+        },
+        {
+          "x": 38,
+          "y": 55,
+          "label": "Black Leaves",
+          "description": "Large plants grow over the white cloth as if cut out of paper."
+        },
+        {
+          "x": 68,
+          "y": 75,
+          "label": "Very Wide Skirt",
+          "description": "The skirt takes up the space of three people."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Black Flower at the Waist",
+          "description": "A dark shining flower sits where the sweater meets the skirt."
+        },
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Fur Skirt",
+          "description": "Long white hair with black spots makes a skirt like a cloud."
+        },
+        {
+          "x": 54,
+          "y": 19,
+          "label": "Slanted Neckline",
+          "description": "The black top runs across the shoulder and leaves one side bare."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Black Velvet",
+          "description": "The deep velvet swallows the light and shows only the shape."
+        },
+        {
+          "x": 58,
+          "y": 20,
+          "label": "Single Strap",
+          "description": "One narrow strap holds the dress at one side."
+        },
+        {
+          "x": 49,
+          "y": 85,
+          "label": "Boots Full of Flowers",
+          "description": "White flowers cover the tall boots and surprise the serious dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 17,
+          "label": "Glittering Collar",
+          "description": "Bright stones lie close around the neck like frost."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Draped White Satin",
+          "description": "The satin hangs in round folds over the hip like a curtain."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Slim Dark Trousers",
+          "description": "Black trousers replace the long skirt that we expect."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oscar-aw17/oscar-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 22,
+          "label": "Satin Lapel",
+          "description": "The lapel shines softly against the dull velvet."
+        },
+        {
+          "x": 46,
+          "y": 48,
+          "label": "Velvet Suit",
+          "description": "The whole suit is made of black velvet and drinks the light."
+        },
+        {
+          "x": 35,
+          "y": 61,
+          "label": "Small Black Bag",
+          "description": "The little bag hangs from a chain with stones."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Oscar de la Renta",
+    "designer": "Laura Kim | Fernando Garcia",
+    "era": "2010s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Sequins, Crystals & Shine | Silk & Satin | Velvet",
+    "geography": "New York",
+    "anatomy": "Tailored Rigidity | Suspended Drape",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Laura Kim came to Oscar de la Renta as an intern in 2003. Fernando Garcia followed in 2009. They worked with the founder for years, until he died in 2014. When the house chose Peter Copping as his successor, they left. In 2015 they began their own label, Monse.\n\nCopping stayed for less than two years and went in July 2016. In September of that year the house brought Kim and Garcia back, this time as creative directors. They kept Monse. So from now on two people had two labels to design.\n\nTheir first show for the house took place in New York on 13 February 2017. They did something that nobody in the business could remember. They showed Monse and Oscar de la Renta one after the other, in the same room, on the same evening.\n\nIt began badly. A curtain that was meant to open stayed closed, and about half of the guests could not see much of the first show. Then came the Oscar collection on a floor of black and white squares. Kim and Garcia wanted the house to look younger. They brought trouser suits, bright colours, embroidery, a striped set, velvet and only a few large ball gowns. People who knew the house missed the fine evening dresses it was famous for. Some also found the colours loud and the sandals difficult to walk in.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "The house had a problem that many old houses know. Its customers loved it, and they were growing older together with it. Kim and Garcia were asked to find their daughters.\n\nTo hire them was a safe choice and a daring one at the same time. It was safe because they knew the workrooms, the clients and the taste of the founder. It was daring because they also had a label of their own to feed. The double show tried to turn this into an advantage. One evening, one invitation, two brands. It saves money, and it tells a story that writers like.\n\nThe clothes follow the plan. There are more trousers, more jackets and more short coats than people expected from this name. A woman of 30 can wear the green suit in look 9 to an office. She will not wear a ball gown there. Shoes and bags were supposed to grow as well. Later that year the costume jewellery already made up about 10 percent of sales, and there was a waiting list for a pair of boots at 4,990 dollars.\n\nWe found no figures that show what this first collection sold, and the start was not smooth. Our verdict is that the strategy was sensible and the first step was too hasty. A new customer needs a clear reason to come in. This show gave her many small ones, and it gave the old customer a reason to worry.",
+    "critique": "This is a show with a good heart and nervous hands.\n\nThe best looks are the simple ones. In look 1 a black jacket and black trousers carry one big gold flower at the waist, and nothing more is needed. Look 9 is a green suit with a blue line down the front, and it has the clean energy of a tennis court. Look 11 puts white trousers under a long white coat, and suddenly the house looks modern without trying to be young.\n\nThe trouble begins where the show wants to prove something. In look 3 there are embroidered flowers, an orange sash and black trousers, and each of them wants to win. The stripes in look 8 are cheerful, but they belong to a beach and not to this house. Look 14 has a beautiful black velvet dress and then tall boots full of white flowers, as if somebody had been afraid that velvet alone was boring.\n\nThere is also a question of manners. A dress from Oscar de la Renta is a sign of rank. It tells the room that the woman in it has money and does not have to hurry. Colour is part of this, and the founder used plenty of it. But his colours were sure of themselves, and here the red, pink and blue shout a little.\n\nTwo gowns show what was possible. Look 10 lets beads fall over a black skirt like flowers down a wall. Look 12 needs only two colours and a wide skirt. If the whole show had been as calm as these, nobody would have spoken about the curtain.",
+    "theory": "J. L. Austin was a philosopher in Oxford and lived from 1911 to 1960. His most famous book is called How to Do Things with Words. It came out in 1962, after his death.\n\nAustin noticed that some sentences do not describe anything. They do something. If I say that it is raining, I give a report, and it can be true or false. But if I say I promise, then the promise exists because I have said it. The same is true when two people bet on a football match, or when somebody gives a ship its name.\n\nSuch sentences cannot be false, but they can go wrong. Austin called one kind of failure a misfire. Imagine that a guest at a wedding stands up and says to the couple that they are now married. He may mean it with all his heart. Nothing has happened, because he has no right to do it. The words need the right person, the right place and the right moment.\n\nA first show at an old house works like this. With the clothes the new designers say, we are now Oscar de la Renta. A contract alone cannot make it true. The room has to accept it. Kim and Garcia seemed to have everything, because they had worked beside the founder for years. Look 10, with its beads on a wide black skirt, says the sentence perfectly, because it speaks the language of the house. Look 8 stumbles, because the stripes and the big black coat could belong to the other label that was shown that evening.\n\nAnd then the curtain did not open. That is almost too good an example. The words were ready, and the stage was not.\n\nThe idea has limits. Austin himself found that the border between doing and describing is not clean. A fashion show is also not one sentence but fifty, and people may accept it slowly. A misfire can be repaired. Kim and Garcia had a next season, and with it another chance to say the sentence and to be believed."
+  },
+  "vibes": [
+    "first show at a house",
+    "bold colour",
+    "grand evening gowns",
+    "sharp tailoring",
+    "flowers"
+  ],
+  "photo_credit": "Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/oscar-de-la-renta/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Oscar de la Renta Fall 2017 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2017-02-13",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/oscar-de-la-renta"
+    },
+    {
+      "title": "Oscar de la Renta Fall 2017 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2017-02-13",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/oscar-de-la-renta/slideshow/collection"
+    },
+    {
+      "title": "Oscar de la Renta Has a New Creative Team, a New Look, and a Growing New Base, Including Zoe Kravitz, Huma Abedin, and Nicky Hilton",
+      "author": "Karin Nelson",
+      "publication": "W Magazine",
+      "date": "2017-08-18",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/story/oscar-de-la-renta-fernando-garcia-laura-kim"
+    },
+    {
+      "title": "Fit to Be Tied",
+      "author": "Karin Nelson",
+      "publication": "W Magazine",
+      "date": "2016-01-03",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/story/monse-laura-kim-fernando-garcia"
+    },
+    {
+      "title": "Monse's Laura Kim and Fernando Garcia Return to Oscar de la Renta",
+      "author": "Lauren Sherman",
+      "publication": "The Business of Fashion",
+      "date": "2016-09-02",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/news-analysis/oscar-de-le-renta-hires-laura-kim-and-fernando-garcia-of-monse"
+    },
+    {
+      "title": "A Daring Balancing Act at Oscar de la Renta and Monse",
+      "author": "Lauren Sherman",
+      "publication": "The Business of Fashion",
+      "date": "2017-02-14",
+      "type": "review",
+      "url": "https://www.businessoffashion.com/reviews/fashion-week/a-daring-balancing-act-at-oscar-de-la-renta-and-monse/"
+    },
+    {
+      "title": "John Langshaw Austin",
+      "author": "Guy Longworth",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-06-09",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/austin-jl/"
+    },
+    {
+      "title": "Speech Acts",
+      "author": "Mitchell Green",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2020-09-24",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/speech-acts/"
+    }
+  ]
+}

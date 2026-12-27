@@ -1,0 +1,487 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "luar-aw23",
+  "title": "Luar AW 2023",
+  "subtitle": "Calle Pero Elegante",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Raul Lopez closed New York Fashion Week in Brooklyn with a show about street elegance. Huge shoulders, long gowns made from suit cloth and a small bag with a round handle honoured the women he grew up with.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 23,
+          "label": "Lapel Like a Wing",
+          "description": "The collar of the jacket grows out over the shoulder into a stiff wing."
+        },
+        {
+          "x": 49,
+          "y": 44,
+          "label": "Suit Turned Into a Gown",
+          "description": "Buttons and pocket flaps of a jacket run down a long narrow dress."
+        },
+        {
+          "x": 35,
+          "y": 86,
+          "label": "Grey Train",
+          "description": "The light wool follows over the floor like the train of a bride."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 22,
+          "label": "Folded Shoulder",
+          "description": "The brown cloth stands up at the shoulder like folded paper."
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Long Gloves",
+          "description": "Gloves in the same brown go up over the elbow."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Two Rows of Buttons",
+          "description": "The buttons of a man's jacket follow the line of the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 37,
+          "label": "Round Giant Sleeve",
+          "description": "The sleeve is so full that it looks filled with air."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Deep Double Front",
+          "description": "The coat closes to the side with a few dark buttons."
+        },
+        {
+          "x": 33,
+          "y": 66,
+          "label": "Dark Handbag",
+          "description": "A black bag hangs at the hand and disappears next to the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Rows of Holes",
+          "description": "Long oval openings show the black layer under the brown knit."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Belt With a Letter",
+          "description": "A silver letter closes the dark belt like a signature."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Holes on the Trousers",
+          "description": "The pattern goes on down to the shoe without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 33,
+          "label": "Shoulder Like a Stone",
+          "description": "The black shoulder is round and stands far away from the body."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Silver Neck Ring",
+          "description": "A narrow ring shines in the deep opening of the coat."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Long Dark Coat",
+          "description": "The coat falls straight to the shin like a heavy curtain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 27,
+          "label": "Dry Feathers",
+          "description": "Long thin feathers stick out over the shoulder like branches."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Jacket in Two Browns",
+          "description": "Light and dark parts are put together like on an old ski jacket."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Creased Leather Trousers",
+          "description": "The brown leather is full of folds and shines a little."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 32,
+          "label": "Black and White Shoulder",
+          "description": "Angular pieces make the snow jacket look like a helmet."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Cord at the Waist",
+          "description": "The jacket is pulled together and stands out below."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Wide Grey Trousers",
+          "description": "The soft trousers could belong to a tracksuit or to a suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Fur Over the Head",
+          "description": "A large brown fur forms a hood and a cape at the same time."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Orange Lining",
+          "description": "The bright inside burns between the brown sides."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Boots With a Silver Letter",
+          "description": "The soft black boots carry the sign of the label."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Belt With the Large Letter",
+          "description": "The curled silver letter holds the grey jacket together."
+        },
+        {
+          "x": 34,
+          "y": 70,
+          "label": "Glittering Bag",
+          "description": "The bag shines as if it were covered with frost."
+        },
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Long Pale Jacket",
+          "description": "The jacket is as wide as a coat and hides the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Cloth Turned Around the Hip",
+          "description": "A thick fold runs across the body like a wave."
+        },
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Brown Leather Gloves",
+          "description": "The long gloves look like the skin of another animal."
+        },
+        {
+          "x": 68,
+          "y": 25,
+          "label": "Short Winged Sleeve",
+          "description": "The sleeve ends in a point beyond the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 61,
+          "label": "Small Black Bag",
+          "description": "The stiff bag has the round handle that made the label famous."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Skirt Like a Tied Jacket",
+          "description": "The grey cloth is wrapped as if somebody had knotted a coat."
+        },
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Clean White Shirt",
+          "description": "The shirt is wide at the shoulder and hides its buttons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Belt Across the Chest",
+          "description": "A black belt sits high and presses the big jacket together."
+        },
+        {
+          "x": 36,
+          "y": 62,
+          "label": "Small White Bag",
+          "description": "The white bag is bright against the checked trousers."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Checks From Top to Bottom",
+          "description": "The black and white check covers the whole suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Knit With Openings",
+          "description": "White cloth looks through the long holes in the yellow vest."
+        },
+        {
+          "x": 51,
+          "y": 44,
+          "label": "Silver Belt Letter",
+          "description": "The big letter lies in the middle like a medal."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Full White Sleeve",
+          "description": "The shirt sleeve is loose and gathered at the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 24,
+          "label": "Wide Blue Collar",
+          "description": "The dark collar lies on the shoulders and leaves the neck free."
+        },
+        {
+          "x": 34,
+          "y": 68,
+          "label": "Large Dark Bag",
+          "description": "The tall bag has the same round handle in a bigger size."
+        },
+        {
+          "x": 56,
+          "y": 93,
+          "label": "Yellow Shoes",
+          "description": "The square shoes light up below the dark blue suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Checked Hood",
+          "description": "The cloth lies over the head and falls in soft folds."
+        },
+        {
+          "x": 62,
+          "y": 47,
+          "label": "Long Cream Glove",
+          "description": "The pale glove reaches almost to the shoulder."
+        },
+        {
+          "x": 31,
+          "y": 62,
+          "label": "White Bag",
+          "description": "The little bag keeps its strict shape in all the soft cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/luar-aw23/luar-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 42,
+          "label": "Balloon Sleeve",
+          "description": "The sleeve swells out and swallows the hand."
+        },
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Deep Crossed Front",
+          "description": "The dark jacket closes low with a sharp fold."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Straight Long Skirt",
+          "description": "The pinstripe falls like a column down to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Luar",
+    "designer": "Raul Lopez",
+    "era": "2020s",
+    "politics": "Class & Taste | Colonialism & Diaspora",
+    "theories": "Class Distinctions and Signalling | Identity and Subjectivity",
+    "gender": "Womenswear | Menswear",
+    "materials": "Wool & Tweed | Fur & Shearling",
+    "geography": "New York",
+    "anatomy": "Displaced Anatomy and Padding | Suspended Drape",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Raul Lopez grew up in Williamsburg in Brooklyn, in a family from the Dominican Republic. He was one of the founders of Hood By Air and later made his own label, Luar, which is his first name spelled backwards. He once stopped for 18 months, came back in 2021 with a small bag called Ana, and won the prize for the best American accessory designer in November 2022.\n\nThree months later he closed New York Fashion Week. The show took place on 15 February 2023 at Faurschou, an art space in Greenpoint in Brooklyn. Outside a large crowd tried to get in. Inside the models walked between tall mirrors.\n\nThe title was Calle Pero Elegante, which means street but elegant. Lopez thought of the powerful men who ran his neighbourhood when he was a child, and above all of the women at their side. They dressed with great care, and they knew how to control a room.\n\nSo he took the suit and made it larger than life. The shoulders were like round stones. A double-breasted jacket became a grey gown with a train. There were coats with giant sleeves, jackets for the snow in several colours, sweaters with holes, checked cloth over the head and belts that sat across the chest. A long fur was made with the company Saga Furs. The small bags with the round handle came back in new versions.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Luar is built on a bag. This is not an insult. It is the reason why the label is still alive.\n\nBefore 2021 Lopez had a lot of fame and not much money. Then he made the Ana, a small stiff bag with a round handle. It costs less than most luxury bags, and that was on purpose. He wanted people like the ones he grew up with to be able to buy it. The first bags were gone in about two and a half hours. Famous women carried it, and by the end of 2022 it was one of the most talked about new bags of the year.\n\nA bag like this pays for a show, and the show makes the bag important. Here the plan is easy to see. The long gowns in look 1 and look 2 will be sold only a few times. But in look 11, 12 and 15 the bag hangs right at the hand, and the camera cannot miss it. The belts with the large letter do the same work for a smaller price.\n\nThis time there was also more for the winter. The snow jackets in look 6 and look 7 and the big coats can be sold in real shops to people who have never heard of the title. Lopez himself said that he had learned how to earn money. Few designers say this aloud.\n\nWe found no exact sales figures. Our verdict is that the plan is strong because it is honest. The danger lies in the success. If everybody has the bag, the women from Williamsburg will be the first ones to want another.",
+    "critique": "Some shows make you sit up straight, and this is one of them.\n\nIt begins with a wonderful idea. Look 1 is a grey suit that has become a gown. The lapels grow into wings, the buttons run down to the knee, and a train follows over the concrete. It could be a joke about power dressing. But the cut is so good that we believe it at once. Look 2 repeats the idea in brown and is even calmer.\n\nThe big coats are the heart. In look 3 and look 5 the shoulder does not end where the body ends. It goes on, round and heavy, and the sleeve hangs from it like a bell. Such a coat keeps other people at a distance, and at the same time everybody looks. This is exactly how the women in his story must have entered a room. Look 16 says it once more with sunglasses and hands hidden in the sleeves, and it is the best picture of the evening.\n\nIn the middle the show talks too fast. The snow jackets in look 6 and look 7 are good clothes, but they come from another mountain. The feathers in look 6 stick out like an accident. The sweaters with holes in look 4 and look 13 are clever, and one of them would have been enough.\n\nThere is also the question of space. These clothes need a wide street, a warm car and nobody next to you in the train. Lopez speaks of the street, and he has designed for the moment when one steps out of the taxi. Perhaps this is the point. For those women the walk from the car to the door was the whole show.",
+    "theory": "Monica L. Miller is a professor of English in New York. In 2009 she published Slaves to Fashion, a history of the Black dandy. A dandy is a man who takes his clothes more seriously than other people take their work.\n\nHer story begins in a dark place. In England in the eighteenth century rich families dressed their enslaved Black servants in silk and silver. The fine clothes were meant to show how rich the owner was. But the people inside them began to use the clothes for themselves. They changed a detail, wore the coat in their own way and turned a costume into a statement. Miller says that style became a way of deciding who one is. Many of us have done this in a small way. The school orders a tie, and by the second week every pupil has tied it a little wrong on purpose.\n\nLopez works with the same trick. The suit is the uniform of banks and offices, the clothes of people who decide about others. In look 1 he takes this suit and lets it grow into a gown with a train. In look 12 a belt sits high across the chest where no office would allow it. In look 16 the shoulders of the boss have become so large that they are almost a house. The language of power is still there, but now it is spoken with another accent.\n\nThis explains why elegance is not a small word in the title. When a neighbourhood is poor, people from outside expect it to look poor. A perfect coat is then an answer. Miller's dandies knew this, and so did the women in Williamsburg.\n\nThe idea does not fit completely. Miller writes about Black men on both sides of the Atlantic. Lopez comes from a Dominican family, and he thinks mostly of women. Their history touches this one, but it is not the same. And we should not make style stronger than it is. A great coat can change how a room looks at you. It does not change who owns the building."
+  },
+  "vibes": [
+    "oversized shapes",
+    "sharp tailoring",
+    "family and memory",
+    "statement bags",
+    "hometown and heritage"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/luar/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Luar Fall 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-02-15",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/luar/slideshow/collection"
+    },
+    {
+      "title": "LUAR Fall-Winter 2023",
+      "publication": "CFDA",
+      "date": "2023-02-16",
+      "type": "review",
+      "url": "https://cfda.com/news/luar-fall-winter-2023/"
+    },
+    {
+      "title": "Luar Ushers In a New Era for New York Fashion Week",
+      "author": "Kristen Bateman",
+      "publication": "W Magazine",
+      "date": "2023-02-16",
+      "type": "review",
+      "url": "https://www.wmagazine.com/fashion/luar-fashion-show-nyfw-fall-2023-review"
+    },
+    {
+      "title": "City Elegance Reigns at LUAR Autumn/Winter 2023",
+      "author": "Erica Marrison",
+      "publication": "V Magazine",
+      "date": "2023-02-18",
+      "type": "review",
+      "url": "https://vmagazine.com/article/street-elegance-reigns-at-luar-autumn-winter-2023/"
+    },
+    {
+      "title": "LUAR FW23 Reflects a Brooklyn Boy's Big Dreams",
+      "author": "Dylan Kelly",
+      "publication": "Hypebeast",
+      "date": "2023-02-16",
+      "type": "review",
+      "url": "https://hypebeast.com/2023/2/luar-fw23-fall-winter-2023-collection-new-york-fashion-week-runway"
+    },
+    {
+      "title": "How Luar became the breakout fashion brand of 2022",
+      "author": "Dahvi Shira",
+      "publication": "Glossy",
+      "date": "2022-12-29",
+      "type": "article",
+      "url": "https://www.glossy.co/fashion/how-luar-became-the-breakout-fashion-brand-of-2022/"
+    },
+    {
+      "title": "Luar's Raul Lopez Created a Luxury Bag for People Who Can't Afford Luxury Bags",
+      "author": "Carolyn Twersky Winkler",
+      "publication": "W Magazine",
+      "date": "2021-10-21",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/fashion/luar-raul-lopez-hood-by-air-ana-bag-interview"
+    },
+    {
+      "title": "Luar RTW Fall 2023",
+      "publication": "WWD, on Yahoo",
+      "date": "2023-02-16",
+      "type": "review",
+      "url": "https://ca.style.yahoo.com/luar-rtw-fall-2023-181823873.html"
+    },
+    {
+      "title": "Slaves to Fashion: Black Dandyism and the Styling of Black Diasporic Identity",
+      "author": "Monica L. Miller",
+      "publication": "Duke University Press, publisher page",
+      "date": "2009-10-08",
+      "type": "article",
+      "url": "https://www.dukeupress.edu/slaves-to-fashion"
+    },
+    {
+      "title": "Slaves to Fashion",
+      "publication": "Publishers Weekly",
+      "type": "review",
+      "url": "https://www.publishersweekly.com/9780822346036"
+    }
+  ]
+}

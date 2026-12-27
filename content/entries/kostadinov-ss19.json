@@ -1,0 +1,480 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "kostadinov-ss19",
+  "title": "Kiko Kostadinov Menswear SS 2019",
+  "subtitle": "Interviews by the River",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Kiko Kostadinov dressed the men of an invented river town who are all waiting for a job interview. Work jackets, checks, caps with neck flaps and odd trainers became one of the clearest pictures of his menswear.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Blue Patterned Shirt",
+          "description": "Pale lines like plants run over the loose dark blue shirt."
+        },
+        {
+          "x": 45,
+          "y": 22,
+          "label": "White Cloth on the Shoulders",
+          "description": "A white piece hangs around the neck like a towel after work."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Small Checks",
+          "description": "Green and cream squares cover the wide trousers down to the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Geometric Patch",
+          "description": "A black shape like a fan sits on the striped shirt."
+        },
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Dark Scarf",
+          "description": "The scarf is thrown to one side and covers half the chest."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Papery Blue Trousers",
+          "description": "The patterned cloth looks thin and dry like folded paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Light Rain Jacket",
+          "description": "The thin peach jacket is so light that the shirt shines through."
+        },
+        {
+          "x": 54,
+          "y": 39,
+          "label": "Cord at the Waist",
+          "description": "A cord pulls the jacket together and makes a small skirt below."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Checked Work Trousers",
+          "description": "Dark squares cover trousers that are twisted at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 30,
+          "label": "White Sleeve Panel",
+          "description": "A white part on the black sleeve looks like a sign for traffic."
+        },
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Hidden Pocket",
+          "description": "The slanted zip is almost lost in the dark cloth."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Grey Wrapped Trousers",
+          "description": "The cloth is laid over at the front and ends above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Two Colours Meet",
+          "description": "The yellow upper part changes to dark brown at the chest."
+        },
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Wide Strap",
+          "description": "A dark strap crosses the body like the belt of a messenger."
+        },
+        {
+          "x": 60,
+          "y": 88,
+          "label": "Silver Trainer",
+          "description": "One pale shiny shoe looks out behind the checked trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Cap With a Neck Flap",
+          "description": "The cap has cloth at the back that protects the neck from the sun."
+        },
+        {
+          "x": 54,
+          "y": 31,
+          "label": "Patch Pocket",
+          "description": "A long pocket with a dark opening sits on the black shirt."
+        },
+        {
+          "x": 65,
+          "y": 55,
+          "label": "Long Loose Coat",
+          "description": "The coat hangs open and moves like a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Heavy Cord Necklace",
+          "description": "A thick cord with dark drops lies around the neck."
+        },
+        {
+          "x": 56,
+          "y": 40,
+          "label": "Lines Like Roads",
+          "description": "Dark seams run in curves across the white shirt."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Line Over the Knee",
+          "description": "The same lines go on over the trousers and meet at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 30,
+          "label": "Pocket With a Dark Edge",
+          "description": "The breast pocket has a flap and a thin dark opening."
+        },
+        {
+          "x": 43,
+          "y": 20,
+          "label": "Dark Collar",
+          "description": "The brown collar separates the face from the yellow suit."
+        },
+        {
+          "x": 56,
+          "y": 59,
+          "label": "Second Pocket on the Leg",
+          "description": "A pocket on the thigh repeats the one on the chest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Tunic Without Sleeves",
+          "description": "The long blue tunic falls straight and has a small pattern like water plants."
+        },
+        {
+          "x": 43,
+          "y": 70,
+          "label": "Bright Orange Trousers",
+          "description": "The orange cloth is thin, shiny and loud like a warning vest."
+        },
+        {
+          "x": 53,
+          "y": 93,
+          "label": "Heavy Black Shoe",
+          "description": "The thick shoe holds the light bright trousers down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 24,
+          "label": "Slanted Chest Pocket",
+          "description": "A short black line marks the opening on the white jacket."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Grey Band",
+          "description": "A dark band closes the short jacket at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wide White Trousers",
+          "description": "The thick white cloth breaks into large folds at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 24,
+          "label": "Stitched Line",
+          "description": "A thin wave of white thread crosses the grey chest."
+        },
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Curved Stitches",
+          "description": "Small arcs of thread stand beside the pocket like claw marks."
+        },
+        {
+          "x": 53,
+          "y": 75,
+          "label": "Black Trousers",
+          "description": "The trousers are wide and strong enough for real work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 28,
+          "label": "Yellow Shoulder",
+          "description": "A yellow piece lights up the grey sleeve."
+        },
+        {
+          "x": 60,
+          "y": 28,
+          "label": "Black Bar",
+          "description": "A black strip sits where another shirt would have a name badge."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Grey on Grey",
+          "description": "The trousers have the same colour, so the suit becomes a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Checked Jacket",
+          "description": "A brown and green check gives the look a serious start."
+        },
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Pale Sports Top",
+          "description": "A thin blue zip top is worn where the shirt should be."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Mint Green Trousers",
+          "description": "Dark curved lines run over the light green leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 34,
+          "label": "Red Patterned Scarf",
+          "description": "The large scarf has the angular shapes of an old carpet."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Blue Woven Jacket",
+          "description": "Fine rows of pattern cover the short blue jacket."
+        },
+        {
+          "x": 53,
+          "y": 94,
+          "label": "Violet Trainer",
+          "description": "The shoe is violet and white and looks fast."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Carpet Stripe on the Coat",
+          "description": "A blue patterned strip runs down one side of the black coat."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Peach Jacket Underneath",
+          "description": "The light jacket appears again, now as a layer under the coat."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Dark Checked Trousers",
+          "description": "The checked cloth stops early and shows white cloth below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/kostadinov-ss19/kostadinov-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Long Blue Coat",
+          "description": "The coat is cut like a normal town coat but made of papery cloth."
+        },
+        {
+          "x": 57,
+          "y": 33,
+          "label": "Small Oval Opening",
+          "description": "An oval hole in the coat shows a piece of the shirt."
+        },
+        {
+          "x": 44,
+          "y": 75,
+          "label": "Same Cloth Below",
+          "description": "The short wide trousers repeat the pattern of the coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Kiko Kostadinov",
+    "designer": "Kiko Kostadinov",
+    "era": "2010s",
+    "politics": "Labour & Industry",
+    "theories": "Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Technical & Stretch Fabrics | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Topographic Layering | Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Kiko Kostadinov began his label in London in the second half of the 2010s, and good shops noticed it early. He became known for work clothes with strange, curved seams.\n\nThe collection for spring and summer 2019 was shown in June 2018 in Chinatown in London. It had the title Interviews by the River. The idea came from an art work. The German artist Martin Kippenberger once filled a hall with many different tables and chairs. He took the scene from Amerika, a novel by Franz Kafka, in which a strange theatre offers a job to everybody who comes.\n\nKostadinov moved this picture to a town that does not exist, on the river Ganges. There men of every age wait for their interview. Some are at the beginning, others have worked all their lives. The clothes mix their worlds. There were light rain jackets and overalls, but also checked jackets, shirts with geometric patches, patterned tunics and scarves in the style of Bulgarian carpets. Trousers were wrapped and twisted and often ended high above the shoe. The caps with cloth at the neck and the jewellery for the head were made with Katsuya Kamo.\n\nOn the feet were heavy shoes and two new trainers, in mint green and lavender, from the long work with the Japanese sports company Asics.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Kostadinov has built a business that wants to be small, and this makes it unusual.\n\nThe most important part is the work with Asics. A young label cannot develop its own running shoe. The sole alone takes about three years, and it needs a factory with a lot of knowledge. Asics has all this, but it did not have the attention of people who care about fashion. So each side gave what the other was missing. The trainers in this show were already the third season of this work, and the partnership was still going six years after it began.\n\nThe shoe also solves the problem of price. Not many people can buy the jacket from look 13. Far more can buy a pair of trainers, wear them every day and tell their friends where they come from.\n\nWith the clothes the label goes the other way. Kostadinov has said openly that it is a very small niche. He sells through few shops, has no wish to grow quickly, and later opened stores of his own in Tokyo and Los Angeles. A customer who has understood the seams stays loyal, because nobody else cuts trousers like these.\n\nWe found no sales figures. Our verdict is that this is one of the smarter plans of its generation, because the large company carries the risk and the small one keeps its character. The danger is easy to see too. For many people Kiko Kostadinov is a shoe, and they have never noticed the jackets.",
+    "critique": "This show has an idea you can explain in one sentence, and clothes you need an hour to understand. We like both.\n\nMen waiting for a job are a good subject, because everybody has sat on that chair. Kostadinov does not dress them as poor or funny. In look 8 a yellow work suit has a dark collar and exact pockets, and it is as proud as a uniform. In look 1 a blue patterned shirt meets checked trousers, and a white cloth lies over the shoulders like a towel after a long shift. This man has made an effort. He has only used everything he owns at the same time.\n\nThe cutting is the real reason to look. Dark lines run over the white shirt in look 7, cross the hip and go on down the leg. They look like roads on a map, and they are more beautiful than any print. In look 13 they appear again on mint green trousers under a checked jacket, and here the show is at its best, a little ugly and completely sure of itself.\n\nOther things are less convincing. The town on the Ganges stays a daydream. A river in India is used as a colour, together with Bulgarian carpets and a German art work, and nobody who lives there gets a voice. Since the clothes are so exact, the story could have been more exact as well.\n\nThe caps with neck flaps in looks 6, 10, 11 and 12 also come too often. The first one makes us curious. After the fourth we start to think of a gardener.",
+    "theory": "Arlie Hochschild is an American sociologist from Berkeley. In 1983 she published The Managed Heart. It is about a kind of work that nobody had really counted before.\n\nShe talked to flight attendants and to people who collect debts. The flight attendant has to be nicer than she feels. The collector has to be nastier. Both carry things, write things and walk around, but they also sell a feeling, and the company tells them which one. Hochschild calls this emotional labour. Everyone who has stood behind a counter knows it. The customer is rude, your feet hurt, and you smile and say have a nice day. Some people only act the smile. Others try to feel it, and after a while they do not know any more which feelings are their own. The self becomes part of the job.\n\nAn interview is this work in its purest form. We are not paid yet, and already we have to be friendly, calm and full of energy. Our clothes help us to act.\n\nThat is why the men in this show are so touching. Look 13 wears a proper checked jacket, because one should wear a jacket. But under it are a thin sports top, a violet shirt and green trousers. The serious outside and the private inside can be seen at the same moment. Look 8 has chosen the other way and comes as the perfect worker, so complete that there is no person left to discover. And look 1 has put on every good piece he has, which is how nervousness looks when it becomes a style.\n\nThe theory does not fit everywhere. Hochschild studied only two groups of workers, and they already had their jobs. The clothes in this show are also expensive, and most men who buy them will not wear them to ask for work.\n\nBut she helps us to see something simple. Work clothes are more than strong cloth and big pockets. They are also a face we put on in the morning."
+  },
+  "vibes": [
+    "workwear and utility",
+    "collaborations",
+    "statement hats and headpieces",
+    "statement shoes",
+    "clashing mixes"
+  ],
+  "photo_credit": "Kim Weston Arnold / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/kiko-kostadinov/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Kiko Kostadinov Spring 2019 Menswear Collection",
+      "author": "Nick Remsen",
+      "publication": "Vogue Runway",
+      "date": "2018-06-10",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/kiko-kostadinov"
+    },
+    {
+      "title": "Kiko Kostadinov Spring 2019 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2018-06-10",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/kiko-kostadinov/slideshow/collection"
+    },
+    {
+      "title": "Kiko Kostadinov S/S 2019 London Fashion Week Men's",
+      "author": "Laura Hawkins",
+      "publication": "Wallpaper*",
+      "date": "2018-06-11",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2019/london/kiko-kostadinov-ss-2019-london-fashion-week-mens"
+    },
+    {
+      "title": "Kiko Kostadinov: Menswear Spring/Summer 2019",
+      "author": "Dino Bonacic",
+      "publication": "10 Magazine",
+      "date": "2018-06-11",
+      "type": "review",
+      "url": "https://10magazine.com/kiko-kostadinov-menswear-spring-summer-2019/"
+    },
+    {
+      "title": "Going Backstage at Kiko Kostadinov's Sublime Spring/Summer 2019 Show",
+      "author": "Jason Dike",
+      "publication": "Hypebeast",
+      "date": "2018-06-13",
+      "type": "article",
+      "url": "https://hypebeast.com/2018/6/kiko-kostadinov-spring-summer-2019-backstage"
+    },
+    {
+      "title": "Kiko Kostadinov Doesn't Get the Dad Shoe Trend",
+      "author": "Jack Stanley",
+      "publication": "Hypebeast",
+      "date": "2018-02-27",
+      "type": "interview",
+      "url": "https://hypebeast.com/2018/2/kiko-kostadinov-interview-asics-dad-shoe"
+    },
+    {
+      "title": "Fashion Is Only Just Now Catching up to Kiko Kostadinov",
+      "publication": "Highsnobiety",
+      "date": "2024-01-20",
+      "type": "article",
+      "url": "https://www.highsnobiety.com/p/kiko-kostadinov-brand-rise/"
+    },
+    {
+      "title": "Kiko Kostadinov Is Always Looking Forward",
+      "publication": "Hypebeast",
+      "date": "2024-10-30",
+      "type": "interview",
+      "url": "https://hypebeast.com/2024/10/kiko-kostadinov-asics-shanghai-interview"
+    },
+    {
+      "title": "The Managed Heart: Commercialization of Human Feeling",
+      "author": "Arlie Russell Hochschild",
+      "publication": "University of California Press, publisher page",
+      "type": "article",
+      "url": "https://www.ucpress.edu/books/the-managed-heart/paper"
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "etro-ss23",
+  "title": "Etro SS 2023",
+  "subtitle": "Marco De Vincenzo’s first show",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "For more than 50 years only the family had designed Etro. Then Marco De Vincenzo came from outside, had four weeks for his first collection, and swapped the flowing hippie dress for short skirts, stripes, birds and fruit.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Short Blue Top",
+          "description": "The square neck is simple and lets the woven flowers speak."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Long Narrow Skirt",
+          "description": "Pale flowers climb over the dark blue cloth down to the shin."
+        },
+        {
+          "x": 62,
+          "y": 27,
+          "label": "Small Yellow Sign",
+          "description": "A small yellow emblem is sewn on the sleeve, half hidden by the braid."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Hat in the Same Cloth",
+          "description": "The bucket hat repeats the pattern of the coat."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Coat With a Pattern",
+          "description": "The slim coat closes with a belt of its own woven cloth."
+        },
+        {
+          "x": 69,
+          "y": 60,
+          "label": "Matching Bag",
+          "description": "Even the handbag is covered with the same blue flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Large Woven Plant",
+          "description": "A gold and grey flower fills the front of the short dress."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Yellow Striped Shirt",
+          "description": "The big shirt under the dress looks borrowed."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "High Patterned Boots",
+          "description": "The boots go over the knee and carry the pattern on."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Striped Yellow Shirt",
+          "description": "The wide shirt is as light as a summer morning."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Shorts Like Pyjamas",
+          "description": "The same stripes make loose shorts with a soft waist."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Socks With Stripes",
+          "description": "White and yellow socks make the heavy shoes friendly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Large Green Shirt",
+          "description": "The shirt falls out behind and is longer than the skirt."
+        },
+        {
+          "x": 47,
+          "y": 44,
+          "label": "Tiny Woven Skirt",
+          "description": "A small dark skirt is wrapped around the shirt like a belt."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Patterned Boot",
+          "description": "The short boot has the same blue flowers as the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Stripes That Meet",
+          "description": "The pink stripes run together in the middle like arrows."
+        },
+        {
+          "x": 37,
+          "y": 33,
+          "label": "Wide Short Sleeves",
+          "description": "The sleeves of the shirt stand away from the arm."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Brown Cap",
+          "description": "A simple cap takes some of the sugar out of the pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Colour Like a Sunset",
+          "description": "The knit goes from dark blue to orange and pale yellow."
+        },
+        {
+          "x": 43,
+          "y": 25,
+          "label": "T-Shirt With Fruit",
+          "description": "A drawing of fruit looks out above the thin straps."
+        },
+        {
+          "x": 65,
+          "y": 67,
+          "label": "Bag With Flowers",
+          "description": "Yellow flowers on blue cloth cover the soft bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Pink Ribbed Polo",
+          "description": "The upper part is a simple polo shirt in fine knit."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Green Band",
+          "description": "A strong green cuts the long dress in the middle."
+        },
+        {
+          "x": 66,
+          "y": 64,
+          "label": "Bag With a Yellow Ball",
+          "description": "A small round charm hangs from the pink woven bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Short Knit in Three Colours",
+          "description": "Pink, brown and green follow each other on the narrow sweater."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Fruit on the Skirt",
+          "description": "Large round fruit is worked into the cream cloth."
+        },
+        {
+          "x": 67,
+          "y": 63,
+          "label": "Blue and Gold Bag",
+          "description": "The bag looks like an old piece of furniture cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Bird on the Shoulder",
+          "description": "A bright bird sits among the leaves on the short dress."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "Open Yellow Pattern",
+          "description": "The cream ground has small holes like lace."
+        },
+        {
+          "x": 65,
+          "y": 70,
+          "label": "Yellow Leather Bag",
+          "description": "The plain bag gives the eye a place to rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Black to Gold",
+          "description": "The thin dress grows lighter from the shoulder down."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Border of Curved Drops",
+          "description": "The old paisley of the house returns above the hem."
+        },
+        {
+          "x": 35,
+          "y": 51,
+          "label": "Frill at the Hand",
+          "description": "Light cream frills close the wide sleeves at the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Dark Loose Dress",
+          "description": "The black upper part falls without any waist."
+        },
+        {
+          "x": 56,
+          "y": 74,
+          "label": "Large Paisley Border",
+          "description": "Curved shapes in green and pink stand on the lower hem."
+        },
+        {
+          "x": 49,
+          "y": 83,
+          "label": "Pale Frill",
+          "description": "A thin border flutters just above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Blue to White",
+          "description": "The colour fades like the sky near the sea."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Golden Pattern",
+          "description": "Yellow leaves and drops run around the short skirt."
+        },
+        {
+          "x": 37,
+          "y": 35,
+          "label": "Cloth Over the Arm",
+          "description": "The loose sleeve begins below the bare shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 41,
+          "label": "Meadow on the Shirt",
+          "description": "Fine green plants grow up from the hem of the brown shirt."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Short Brown Skirt",
+          "description": "The small skirt has a shine like leather."
+        },
+        {
+          "x": 66,
+          "y": 68,
+          "label": "Small Red Bag",
+          "description": "The bright red bag is the loudest thing in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Blue Dragonfly",
+          "description": "A large blue insect sits among yellow flowers on the dress."
+        },
+        {
+          "x": 51,
+          "y": 52,
+          "label": "Grass Made of Threads",
+          "description": "Loose green threads hang at the hem like real grass."
+        },
+        {
+          "x": 49,
+          "y": 29,
+          "label": "Brown Band",
+          "description": "A smooth brown band holds the top of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/etro-ss23/etro-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Logo With Fruit",
+          "description": "The name of the house is hidden between fruit and leaves."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Birds on Black",
+          "description": "Orange and white birds fly over the narrow dark skirt."
+        },
+        {
+          "x": 64,
+          "y": 70,
+          "label": "Round Black Bag",
+          "description": "The dark bag has the soft shape of a drop."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Etro",
+    "designer": "Marco De Vincenzo",
+    "era": "2020s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Minimalism & Reduction",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Knit & Jersey",
+    "geography": "Milan",
+    "anatomy": "Compressed Proportions | Linear Elongation",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Gerolamo Etro founded the house in 1968. It began with fine cloth and became famous for paisley, the curved drop with a bent tip. For decades his children designed the collections. Then in July 2021 the investment company L Catterton bought the majority of the business.\n\nIn May 2022 the new owners named Marco De Vincenzo as creative director. He was the first designer from outside the family. De Vincenzo comes from Messina in Sicily. He had worked on leather goods at Fendi since he was very young and kept this job.\n\nHe started on the first day of June, and after four weeks the collection was closed. The show took place in Milan in September 2022, in an industrial hall with a floor painted in large orange and red shapes.\n\nPeople expected paisley and long dresses that blow in the wind. De Vincenzo wanted something else. He began with the shape and with the woven cloths of the house. There were small skirts, shorts, striped shirts, long narrow skirts, wide trousers and denim. Birds and fruit were woven into the jacquard, a cloth in which the pattern is made on the loom and not printed later. Some knits changed their colour from top to bottom.\n\nFor the bags he used pieces of old cloth from the archive. About 200 of them went on sale right after the show and were gone very quickly.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "An investment company does not buy a fashion house out of love. It wants the house to grow, and Etro had to grow in a new direction.\n\nThe old Etro had a loyal customer, but she was mostly a woman who already had several Etro dresses. The bags were not strong, and bags are what most big houses live from. A designer with many years at Fendi was therefore a logical choice. The first show says this very clearly. In looks 2, 3, 7, 8, 9 and 10 a bag swings beside the leg, and the clothes are simple enough that we notice it.\n\nThe 200 bags made from old cloth were the cleverest step. They cost the house no new fabric, they told the story of the archive, and they could be bought the same day. Small numbers make people quick.\n\nThe house also had a real gap to close. In 2022 it sold for 277 million euros, which was 17 percent more than the year before. But it still lost 23.6 million. The manager later spoke of a goal of 500 million in five years, and said that the prices were 30 to 35 percent below those of the competitors.\n\nThe end of the story belongs here too. De Vincenzo left in March 2026, after almost four years. Shortly before, the family had sold its last share to new investors. Our verdict is that the first step was right and that the plan was too much for one collection a season. A new skirt is quickly made. A new customer takes longer.",
+    "critique": "Four weeks are not enough for a collection. They are enough for a good mood, and this show has one.\n\nThe start is strong. Look 1 is a short top and a long narrow skirt in dark blue jacquard, and look 2 is a coat, a hat and a bag in the same cloth. The woven pattern looks rich, and the cut is almost strict. That is a new idea for Etro. The house has always had wonderful cloth, but it often let the cloth do all the work.\n\nThe knits are even better. In look 7 and look 8 the colour moves from pink or blue down to yellow, as if the evening were falling over the dress. They are easy, a bit funny and very pretty, and nobody needs to know the history of the house to like them.\n\nThen the show loses its nerve. Looks 11 to 13 are floating dresses with frills and a border of curved drops, and this is the old Etro through the back door. They are lovely, but they say the opposite of look 1. Did he want to change the house or not? By the end there are embroidered meadows, a T-shirt with the logo and birds on black, and each of them is the beginning of another collection.\n\nThe shorts in look 4 and the tiny skirt in look 5 are a question too. They look fresh on a runway. Etro's customer has loved long clothes for 30 years, and there is hardly anything here that says to her, please stay. A new designer may surprise the old friends of a house. He should not forget to say hello.",
+    "theory": "Adolf Loos was an architect in Vienna. Around 1908 he wrote a short and angry text called Ornament and Crime. It is still quoted whenever somebody wants to throw away a flower pattern.\n\nLoos says that decoration is a waste. A worker needs many hours to carve a rose into a cupboard, and he is not paid well for it. The cupboard is not better afterwards. It only gets old faster, because next year another rose is in fashion. A plain desk can stay with us for a lifetime. We all know what he means. The simple white plates from our parents are still in use, and the ones with the pattern of 1987 are in the cellar.\n\nAgainst this voice Etro looks like the accused. The house lives from ornament. So it is interesting that De Vincenzo gave Loos a little bit of what he wanted. Look 4 is only a striped shirt with shorts. Look 5 is a green shirt and a small skirt. The shapes are reduced to almost nothing, and the pattern has to stand alone.\n\nBut then look 9 comes with its fruit, and look 16 with its birds, and we feel what Loos did not want to feel. A pattern can be the reason why we keep a thing. In jacquard it is also not carved on afterwards. It is the cloth itself. Without the threads that make the bird, there is no skirt.\n\nWe must say something else about this text. Loos ranks people in it. He describes the ornament of other cultures, for example of Papuans, as a lower step, and he calls modern Europeans the higher one. This is racist, and it is not a small mistake at the side. It holds up his whole argument. For a house whose most famous pattern came to Europe from Asia, this is important to know.\n\nSo we can keep one useful question from Loos and leave the rest. Who made this ornament, how long did it take, and were they paid for the time?"
+  },
+  "vibes": [
+    "first show at a house",
+    "bold colour",
+    "flowers",
+    "short and tight",
+    "statement bags"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/etro/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Etro Spring 2023 Ready-to-Wear Collection",
+      "author": "Tiziana Cardini",
+      "publication": "Vogue Runway",
+      "date": "2022-09-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/etro"
+    },
+    {
+      "title": "Etro Spring 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2022-09-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/etro/slideshow/collection"
+    },
+    {
+      "title": "Etro names Marco De Vincenzo as creative director",
+      "author": "Danielle Wightman-Stone",
+      "publication": "FashionUnited",
+      "date": "2022-05-25",
+      "type": "article",
+      "url": "https://fashionunited.com/news/people/etro-names-marco-de-vincenzo-as-creative-director/2022052547779"
+    },
+    {
+      "title": "Etro appoints new Creative Director",
+      "author": "Camilla Rydzek",
+      "publication": "TheIndustry.fashion",
+      "date": "2022-05-25",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/etro-appoints-new-creative-director/"
+    },
+    {
+      "title": "Etro's New Era: Inside Marco de Vincenzo's Vision For The Italian Fashion House",
+      "publication": "Harper's Bazaar Arabia",
+      "date": "2023-04-20",
+      "type": "interview",
+      "url": "https://www.harpersbazaararabia.com/fashion/etros-new-era-inside-marco-de-vincenzos-vision-for-the-italian-fashion-house"
+    },
+    {
+      "title": "Fashioning Success: Etro CEO Fabrizio Cardinali On Revitalizing The Iconic Italian Brand",
+      "author": "Aby Sam Thomas",
+      "publication": "Entrepreneur Middle East",
+      "date": "2024-04-25",
+      "type": "interview",
+      "url": "https://mena.entrepreneur.com/leadership/fashioning-success-etro-ceo-fabrizio-cardinali-on/473147"
+    },
+    {
+      "title": "Etro, Marco De Vincenzo leaves the creative leadership",
+      "publication": "Il Sole 24 Ore",
+      "date": "2026-03-12",
+      "type": "article",
+      "url": "https://en.ilsole24ore.com/art/etro-marco-de-vincenzo-leaves-creative-leadership-l-company-looks-to-future-confidence-AIs8sPvB"
+    },
+    {
+      "title": "Ornament and Crime",
+      "author": "Adolf Loos",
+      "publication": "University of Washington, Vienna documents",
+      "date": "1908",
+      "type": "archive",
+      "url": "https://depts.washington.edu/vienna/documents/Loos/Loos_Ornament.htm"
+    }
+  ]
+}

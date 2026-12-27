@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (27 December 2026):** 188 on the site · 0 in progress · 90
-candidates · 278 in all. 42 candidates have a Vogue Runway gallery (8 of
+**Status (27 December 2026):** 198 on the site · 0 in progress · 84
+candidates · 282 in all. 36 candidates have a Vogue Runway gallery (8 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -58,9 +58,9 @@ Strategy and Critique rewrites. Every other rule on this page stands.
    add it to the plan (done in round 23: Acne Studios, Alexander Wang,
    Altuzarra, Anna Sui, Balmain. Done in round 24: Carolina Herrera,
    Courrèges, Ermenegildo Zegna, Max Mara, Missoni, Salvatore Ferragamo,
-   Stella McCartney, Trussardi). Still to do: Brunello Cucinelli, Etro, Ganni,
-   Khaite, Kiko Kostadinov, Loro Piana, Michael Kors, Oscar de la Renta,
-   Roberto Cavalli, Tod's.
+   Stella McCartney, Trussardi. Done in round 29: Etro, Kiko Kostadinov,
+   Michael Kors, Oscar de la Renta). Still to do: Brunello Cucinelli, Ganni,
+   Khaite, Loro Piana, Roberto Cavalli, Tod's.
 4. Remaining menswear and unisex candidates, oldest first.
 5. Everything else, oldest first.
 
@@ -111,7 +111,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (188)
+## On the site (198)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -168,6 +168,7 @@ Held, and why:
 | 2012 | AW | Thom Browne | | browne-aw12 |
 | 2013 | AW | Proenza Schouler | | proenza-aw13 |
 | 2013 | AW | Saint Laurent | | saint-laurent-aw13 |
+| 2013 | SS | Saint Laurent | Hedi Slimane's first womenswear show | saint-laurent-ss13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
@@ -187,6 +188,7 @@ Held, and why:
 | 2015 | AW | Vetements | The Breakout Era | vetements-aw15 |
 | 2015 | AW | Yeezy | Season 1 | yeezy-aw15 |
 | 2015 | AW | Acne Studios | Menswear with feminist football scarves | acne-aw15 |
+| 2015 | AW | Rick Owens | "Sphinx", menswear | owens-aw15 |
 | 2016 | SS | Lanvin | | lanvin-ss16 |
 | 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2016 | SS | Valentino | The "wild, tribal Africa" collection | valentino-ss16 |
@@ -202,6 +204,7 @@ Held, and why:
 | 2017 | AW | Erdem | | erdem-aw17 |
 | 2017 | AW | Missoni | Pink hats with cat ears on every seat | missoni-aw17 |
 | 2017 | AW | Max Mara | Halima Aden in the camel coat | max-mara-aw17 |
+| 2017 | AW | Oscar de la Renta | Laura Kim and Fernando Garcia's first show | oscar-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2018 | AW | Ralph Lauren | The 50th anniversary in Central Park, shown in September 2018 | ralph-lauren-aw18 |
@@ -219,9 +222,11 @@ Held, and why:
 | 2019 | SS | Martine Rose | The street party on St Leonard's Square, north London, menswear | rose-ss19 |
 | 2019 | SS | Sacai | Menswear, the first doubled Nike shoes | sacai-ss19 |
 | 2019 | SS | Celine | Hedi Slimane's first collection | celine-ss19 |
+| 2019 | SS | Kiko Kostadinov | "Interviews by the River", menswear | kostadinov-ss19 |
 | 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
 | 2019 | AW | Burberry | Tempest, and the noose hoodie | burberry-aw19 |
 | 2019 | AW | Tomo Koizumi | The New York debut | koizumi-aw19 |
+| 2019 | AW | Charles Jeffrey Loverboy | Peter Pan and 1920s Berlin, menswear | loverboy-aw19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
@@ -240,6 +245,7 @@ Held, and why:
 | 2021 | SS | Moschino | No Strings Attached, on marionettes | moschino-ss21 |
 | 2021 | SS | JW Anderson | The show in a box | anderson-ss21 |
 | 2021 | AW | Balenciaga | Afterworld, a collection as a video game | balenciaga-aw21 |
+| 2021 | AW | Michael Kors | The 40th anniversary, on Broadway | kors-aw21 |
 | 2022 | AW | Balenciaga | The snow show | balenciaga-aw22 |
 | 2023 | SS | Raf Simons | The last show of the label, in London | simons-ss23 |
 | 2023 | Couture SS | Schiaparelli | Inferno, with the false animal heads | schiaparelli-ss23 |
@@ -253,15 +259,19 @@ Held, and why:
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
 | 2022 | AW | Trussardi | The first show by Serhat Işık and Benjamin A. Huseby | trussardi-aw22 |
+| 2022 | AW | Bottega Veneta | Matthieu Blazy's first show, the leather jeans | bottega-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
 | 2023 | SS | Courrèges | Falling sand and the morning after, by Nicolas Di Felice | courreges-ss23 |
 | 2023 | SS | Salvatore Ferragamo | Maximilian Davis's first collection | ferragamo-ss23 |
+| 2023 | SS | Lukhanyo Mdingi | "Burkina" | mdingi-ss23 |
+| 2023 | SS | Etro | Marco De Vincenzo's first show | etro-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
 | 2023 | AW | Fear of God | The eighth collection, the first runway show, at the Hollywood Bowl | fear-of-god-aw23 |
+| 2023 | AW | Luar | "Calle Pero Elegante" | luar-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2024 | SS | Undercover | The glowing dresses with live butterflies | undercover-ss24 |
 | 2024 | Couture SS | Maison Margiela | Artisanal, under the Pont Alexandre III, by John Galliano | margiela-ss24 |
@@ -311,7 +321,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (42)
+## Candidates with a Vogue Runway gallery (36)
 
 ### 1990s (0)
 
@@ -327,7 +337,7 @@ All the 1990s candidates are on the site.
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
 | 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (7)
+### 2010s (6)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
@@ -337,15 +347,11 @@ All the 1990s candidates are on the site.
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
 | 33 | Jil Sander (2nd) | Jil Sander's own return, menswear SS13 | 39 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [FashionNetwork](https://in.fashionnetwork.com/news/Germany-s-jil-sander-s-milan-comeback-warmly-welcomed,641886.html) |
-| 59 | Charles Jeffrey Loverboy | Menswear AW19 | 31 · Filippo Fior / Gorunway.com | [SHOWstudio](https://www.showstudio.com/collections/autumn-winter-2019/charles_jeffrey_london_a_w_19/live-review-charles-jeffrey-w-19) |
 
-### 2020s (13)
+### 2020s (10)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
-| 70 | Bottega Veneta by Matthieu Blazy (2nd) | First runway show, the leather "denim", AW22 | 70 · Alessandro Lucioni / Imaxtree | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/bottega-veneta) |
-| 72 | Lukhanyo Mdingi | Paris debut, menswear SS23 | 32 · Courtesy of Lukhanyo Mdingi | [OkayAfrica](https://www.okayafrica.com/lukhanyo-mdingi-on-making-his-paris-fashion-week-debut/272957) |
-| 76 | Luar | "Calle Pero Elegante", AW23 | 58 · Isidore Montag / Gorunway.com | [CFDA](https://cfda.com/news/luar-fall-winter-2023/) |
 | 77 | Dilara Findikoglu | "Not a Man's Territory", AW23 | 35 · Filippo Fior / Gorunway.com | [The Impression](https://theimpression.com/dilara-findikoglu-fall-2023-fashion-show-review/) |
 | 80 | Robert Wun | "For Love", couture SS24 | 25 · Courtesy of Robert Wun | [Whitewall](https://whitewall.art/?p=111235) |
 | 81 | Gaurav Gupta | Couture SS24 | 32 · Oryx Production / Courtesy of brand | [WWD via Yahoo](https://ca.style.yahoo.com/gaurav-gupta-couture-spring-2024-172321188.html) |
@@ -357,14 +363,12 @@ All the 1990s candidates are on the site.
 | 91 | Balenciaga by Pierpaolo Piccioli (2nd) | First collection, SS26 | 54 · Isidore Montag / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/balenciaga) |
 | 92 | Loewe by Jack McCollough and Lazaro Hernandez (2nd) | First collection, SS26 | 55 · Umberto Fratini / Gorunway.com | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/loewe) |
 
-### Controversial and badly received (5)
+### Controversial and badly received (3)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 95 | Christian Dior (2nd) | The collection shown days after John Galliano's dismissal, AW11 | 63 · Yannis Vlamos / GoRunway.com | [CBS News](https://www.cbsnews.com/news/dior-presents-last-collection-by-disgraced-designer-john-galliano) |
 | 96 | Kanye West | DW, his womenswear debut, panned by the critics, SS12 | 24 · Gianni Pucci / GoRunway.com | [The Week](https://theweek.com/articles/481318/kanye-wests-painful-fashion-debut) |
-| 97 | Saint Laurent by Hedi Slimane (2nd) | First collection, which split the critics, SS13 | 67 · Monica Feudi / Feudiguaineri.com | [BoF](https://www.businessoffashion.com/news/fashion-week/slimane-divides-with-anti-style-saint-laurent-show/) |
-| 99 | Rick Owens (2nd) | "Sphinx", menswear AW15, with the models' genitals on show | 41 · Yannis Vlamos / Indigitalimages.com | [Wallpaper](https://www.wallpaper.com/fashion/fashionweeks/menswear-aw-2015/paris/rick-owens-aw-2015) |
 | 102 | Yeezy | Season 4, Roosevelt Island, SS17: hours in the heat, models fainting | 38 · Jackie Nickerson | [Dazed](https://www.dazeddigital.com/fashion/article/32723/1/kanye-west-yeezy-season-4-show-fainting-controversy) |
 
 ### Landmark shows (0)
@@ -466,8 +470,14 @@ Round 28 (27 December 2026) added Valentino SS16, Celine SS19, Burberry AW19,
 Tomo Koizumi AW19, Comme des Garçons Homme Plus AW20, Christopher John Rogers
 SS20, JW Anderson SS21 and Lagos Space Programme AW25. The noose hoodie of
 Burberry AW19 is told in the text and is not among the photos.
-Two of the 188 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 186 shows.
+
+Round 29 (27 December 2026), the first round of ten, added Saint Laurent SS13,
+Rick Owens AW15, Oscar de la Renta AW17, Kiko Kostadinov SS19, Charles Jeffrey
+Loverboy AW19, Michael Kors AW21, Bottega Veneta AW22, Lukhanyo Mdingi SS23,
+Etro SS23 and Luar AW23. The nudity in Rick Owens AW15 is told in the text and
+is not among the photos. The owner asked for rounds of ten from here on.
+Two of the 198 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
+since 27 December 2026, so the site lists 196 shows.
 
 **Showed in September 2026, not on the February 2027 line-up**
 
@@ -888,7 +898,7 @@ one, as a judgement retag.
   Rape", Yves Saint Laurent's farewell show and Imane Ayissi, which Vogue
   Runway doesn't cover.
 - **Dropped:** BodyMap (no readable source found), Kiko Kostadinov (no one
-  show stands out in the coverage), Veronique Branquinho and Martine
+  show stood out then, but SS19 was sourced and added in round 29), Veronique Branquinho and Martine
   Sitbon (no reviewed show found), Bernhard Willhelm (his best-reviewed
   shows have no Vogue gallery). Any of them can come back with better
   sources.

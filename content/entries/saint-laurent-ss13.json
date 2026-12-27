@@ -1,0 +1,468 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "saint-laurent-ss13",
+  "title": "Saint Laurent SS 2013",
+  "subtitle": "First women’s show under the new name",
+  "year": 2013,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Hedi Slimane took the word Yves off the label, then sent out the founder's own ideas: tuxedos, bows, safari jackets and capes. Many people hated it. Shoppers did not, and sales doubled within a few years.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Loose Black Bow",
+          "description": "A large soft bow hides the neck and softens the hard black suit."
+        },
+        {
+          "x": 65,
+          "y": 45,
+          "label": "White Cuff",
+          "description": "The white shirt looks out below the sleeve like on a waiter or a groom."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Narrow Trousers",
+          "description": "The slim black leg stops above the ankle and makes the body look taller."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Scarf Tied as a Bow",
+          "description": "Thin black cloth is tied so loosely that the ends hang down the shirt."
+        },
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Short Straight Jacket",
+          "description": "The jacket ends at the waist and leaves the whole leg free."
+        },
+        {
+          "x": 56,
+          "y": 72,
+          "label": "Clean Black Leg",
+          "description": "The trouser runs down without any pocket or seam that catches the eye."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Gold Buttons",
+          "description": "Two small buttons are the only shine on the dark jacket."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Ruffled Cuff",
+          "description": "A frill of white cloth falls over the hand and breaks the strict line."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Shoes With a T-Strap",
+          "description": "A thin strap runs up the foot on a very high heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 36,
+          "label": "Pinstripe Jacket",
+          "description": "Fine pale lines on the wool come from the suit of a banker."
+        },
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Soft White Blouse",
+          "description": "The thin blouse looks tender next to the hard stripes."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Matching Trousers",
+          "description": "The same stripe runs from the shoulder down to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Rows of Gold Buttons",
+          "description": "The buttons stand in two lines like on an old army jacket."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Dotted Bow",
+          "description": "A grey scarf with tiny dots replaces the black bow of the other looks."
+        },
+        {
+          "x": 39,
+          "y": 8,
+          "label": "Very Wide Brim",
+          "description": "The hat is so large that it puts half the face in the dark."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Long Suede Skirt",
+          "description": "Soft brown leather closes at the front with a row of small buttons."
+        },
+        {
+          "x": 55,
+          "y": 86,
+          "label": "Deep Fringe",
+          "description": "Long strips of suede swing around the feet like grass in the wind."
+        },
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Black Waistcoat",
+          "description": "A short waistcoat over a white blouse gives the look a cowboy side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Suede Safari Jacket",
+          "description": "The jacket follows a famous idea of the founder, with flat pockets on the chest."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Tied Belt",
+          "description": "The belt is knotted and not closed with a buckle, so the waist stays soft."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Thin Black Trousers",
+          "description": "The dark narrow leg makes the brown suede glow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-08.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 62,
+          "label": "Cape to the Floor",
+          "description": "A heavy black cape falls from the shoulder and turns the walk into an entrance."
+        },
+        {
+          "x": 57,
+          "y": 62,
+          "label": "Gold Border",
+          "description": "A narrow gold band follows the whole edge of the cape."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Leather Trousers",
+          "description": "Tight black leather belongs to a rock singer and not to an opera guest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Striped Cape Jacket",
+          "description": "Bands of beige and dark glittering cloth lie around the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Sand Coloured Bow",
+          "description": "The bow has the colour of skin and falls down to the hip."
+        },
+        {
+          "x": 31,
+          "y": 47,
+          "label": "Long Leather Glove",
+          "description": "One black glove is worn and gives the soft look a sharp end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Silver Jacket",
+          "description": "The narrow jacket catches the light in thin lines."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Lace on the Blouse",
+          "description": "A strip of white lace runs down the front of the blouse."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Plain Black Trousers",
+          "description": "The simple trousers keep the shining jacket on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-11.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 34,
+          "label": "Black and White Coat",
+          "description": "Long hair in zigzag stripes makes the coat look like an animal from a dream."
+        },
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Red Blouse",
+          "description": "A bright red blouse burns in the middle of the black and white."
+        },
+        {
+          "x": 75,
+          "y": 85,
+          "label": "Wide Hem",
+          "description": "The coat grows wider to the floor and covers a large part of the runway."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Pendant and Tassel",
+          "description": "A heavy pendant and a black tassel hang on long cords."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Strong Blue Dress",
+          "description": "The dress is one clear colour from the neck to the floor."
+        },
+        {
+          "x": 74,
+          "y": 62,
+          "label": "Thin Grey Cape",
+          "description": "The light cape lifts with every step like smoke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-13.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 33,
+          "label": "Red Cape",
+          "description": "The cape is cut like a large square and falls over the arms."
+        },
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Long Tassels",
+          "description": "Dark red tassels hang from gold tubes and swing at the hip."
+        },
+        {
+          "x": 68,
+          "y": 75,
+          "label": "Second Red",
+          "description": "The dress below has a cooler red, so the two colours rub against each other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 38,
+          "label": "Black Tassel",
+          "description": "A thick tassel is the only dark point on the pale dress."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Knot at the Hip",
+          "description": "A band of the same cloth is tied at the side and falls open."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Sand Coloured Gown",
+          "description": "The plain long skirt looks like a column that has started to move."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Metal Pendant",
+          "description": "A small bronze bar sits on the chest like an old charm."
+        },
+        {
+          "x": 63,
+          "y": 47,
+          "label": "Row of Small Buttons",
+          "description": "Many tiny buttons close the cuff of the soft sleeve."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Pale Violet Dress",
+          "description": "The faded colour gives the long dress a sad, dusty beauty."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-ss13/saint-laurent-ss13-16.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 32,
+          "label": "Bright Blue Cape",
+          "description": "The blue cape opens like two wings over the green dress."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Blue Tassel",
+          "description": "One tassel hangs very low and moves against the skirt."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Wide Sea Green Skirt",
+          "description": "The skirt is held out with both hands and fills the runway."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Saint Laurent",
+    "designer": "Hedi Slimane",
+    "era": "2010s",
+    "politics": "Class & Taste",
+    "theories": "Postmodern Pastiche | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Suspended Drape",
+    "format": "Runway",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Hedi Slimane had been away from fashion for five years and was living in Los Angeles when Yves Saint Laurent asked him to come back and run the house. In June 2012 he renamed the clothing line Saint Laurent. The short name points to Saint Laurent Rive Gauche, the ready-to-wear line the founder began in 1966.\n\nThis was his first women's show under the new name. It took place that autumn at the Grand Palais in Paris. Guests rode up escalators and walked past office corridors into a dark box. When the music by Daft Punk started, the ceiling itself moved, driven by hydraulics.\n\nThe clothes went through the founder's best known ideas. There was the women's tuxedo he called Le Smoking, the blouse with a soft bow at the neck, the belted safari jacket and leopard spots. Long tassels recalled Morocco and the perfume Opium. The mood, though, came from Los Angeles. The trousers were very thin, some jackets glittered with sequins, and the whole cast looked close to the rock musicians who filled the clubs of the Sunset Strip in the 1960s and 1970s. The show ended with floor-length dresses and capes under wide hats that put the faces in shadow.\n\nIt also became famous for a quarrel. A well-known newspaper writer from New York was not invited, because of an old article. Slimane then published an angry text about the writer.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "The plan behind this show was simple. Take a name everybody knows, make it shorter, and sell the clothes it is known for to people who had stopped looking.\n\nChanging a famous name is a big risk, because the name is the most valuable thing a house owns. But the change also gave the shops, the bags and the adverts one clear message on one day. Something new had begun.\n\nThe clothes themselves are easier to sell than the drama suggests. Take away the hat in look 1 and there is a black jacket, a white shirt and a pair of narrow trousers. The suede jacket in look 7 can be worn with jeans. In later seasons the house kept a permanent collection of such pieces, among them a biker jacket and a striped sailor top, so that a customer could find them every year. Most had no large logo. Quiet details did that job.\n\nThe numbers are strong. The house's revenue roughly doubled in the three years after Slimane arrived. In 2014 alone it grew by 27 percent, to 707.3 million euros. These figures cover shoes and bags as well as clothes, and they belong to every season, not to this one.\n\nOur verdict is that the strategy worked very well. The price was paid in good will. A house that shuts a writer out looks afraid of an opinion, and with these sales it had nothing to fear.",
+    "critique": "This show is better than the anger around it, and less brave than its designer believed.\n\nThe best thing here is the line. In looks 2 and 3 the jacket is short, the trouser is narrow and the shoe is high, so the leg seems to go on for ever. The big black bow stops all this from looking cold. Slimane knows exactly how long a jacket has to be, and very few designers do.\n\nThe gowns at the end are the surprise. Look 12 is a plain blue dress under a grey cape, and look 13 is red over a darker red. There is almost no decoration, only colour and air. In look 16 the wide skirt fills the whole runway. These are generous clothes from a man who is known for thin ones.\n\nThe trouble is that he quotes too politely. Look 7 is the founder's safari jacket, look 1 is his tuxedo, and look 8 is his cape. When Yves Saint Laurent put a woman in a tuxedo, it was a scandal, because women were not supposed to wear one. In 2012 nobody was shocked by a black trouser suit. The shape came back but the danger did not.\n\nThe hat makes this worse. Every look has one, and after ten looks it feels like a costume party with a strict host. Without it we would see 16 different women.\n\nStill, the show has aged well. The thin black suit with a white shirt turned out to be what a great many people wanted, and they wore it for years.",
+    "theory": "Nelson Goodman was an American philosopher who taught at Harvard and lived from 1906 to 1998. In his book Languages of Art, from 1968, he asked an odd question. Why can a painting be forged, when a symphony cannot?\n\nHis answer is that there are two kinds of art. With a painting it matters whose hand made it. A perfect copy of a Rembrandt is still a fake, because Rembrandt did not touch it. Goodman called this kind autographic. Music is different. It is written down in notes, and every orchestra that plays the right notes gives us the real symphony. He called this kind allographic. A home kitchen has both. Your grandmother's drawing on the fridge exists once. Her soup exists every time somebody follows the recipe.\n\nSo which one is a fashion house after its founder has died? This show answers clearly. It treats Yves Saint Laurent as a recipe. Look 1 is a real Saint Laurent tuxedo because it follows the notes: black cloth, sharp shoulder, white shirt, soft bow. Look 7 plays the safari jacket in the same way, with its belt and four pockets. The founder's hand is gone, and the piece can still be performed.\n\nThe people who were angry felt the opposite. For them the house was a painting. Taking away the name Yves was like scratching off the signature, because it cut the clothes from the person who had made them matter.\n\nGoodman's idea has limits here. His rule for music is very strict, and one wrong note already makes it another piece. Fashion has no such score. Nobody can say how wide the brim in look 5 must be before the hat stops being Saint Laurent. That is why the fight could never be won. There was no page of notes to look at, only memories, and the company that owned the name had the last word."
+  },
+  "vibes": [
+    "first show at a house",
+    "statement hats and headpieces",
+    "sharp tailoring",
+    "fashion about fashion",
+    "dark and gothic"
+  ],
+  "photo_credit": "Monica Feudi / Feudiguaineri.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/saint-laurent/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Saint Laurent Spring 2013 Ready-to-Wear Collection",
+      "author": "Tim Blanks",
+      "publication": "Vogue Runway",
+      "date": "2012-09-30",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/saint-laurent"
+    },
+    {
+      "title": "Saint Laurent Spring 2013 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2012-09-30",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/saint-laurent/slideshow/collection"
+    },
+    {
+      "title": "FADER Explains: Hedi Slimane's Beef with The New York Times",
+      "author": "Alex Frank",
+      "publication": "The FADER",
+      "date": "2012-10-04",
+      "type": "article",
+      "url": "https://www.thefader.com/2012/10/04/fader-explains-hedi-slimanes-beef-with-the-new-york-times"
+    },
+    {
+      "title": "Ten moments that defined Hedi Slimane's Saint Laurent",
+      "author": "Tom Rasmussen",
+      "publication": "Dazed",
+      "date": "2016-04-01",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/30608/1/the-moments-that-defined-hedi-slimanes-saint-laurent"
+    },
+    {
+      "title": "Business is booming for Hedi Slimane at Saint Laurent",
+      "author": "Zing Tsjeng",
+      "publication": "Dazed",
+      "date": "2015-02-19",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/23696/1/business-is-booming-for-hedi-slimane-at-saint-laurent"
+    },
+    {
+      "title": "What every luxury brand can learn from the transformation of Yves Saint Laurent",
+      "author": "Ben Voyer",
+      "publication": "The Conversation",
+      "date": "2016-02-09",
+      "type": "article",
+      "url": "https://theconversation.com/what-every-luxury-brand-can-learn-from-the-transformation-of-yves-saint-laurent-54357"
+    },
+    {
+      "title": "Goodman's Aesthetics",
+      "author": "Alessandro Giovannelli",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2017-08-09",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/goodman-aesthetics/"
+    }
+  ]
+}

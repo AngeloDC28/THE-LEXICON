@@ -1,0 +1,481 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "loverboy-aw19",
+  "title": "Charles Jeffrey Loverboy AW 2019",
+  "subtitle": "Peter Pan meets old Berlin",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Charles Jeffrey filled an empty London power station with chandeliers, balloons and performers, and mixed Peter Pan with the nightclubs of 1920s Berlin. Under the painted faces were tartan suits and coats that shops could really sell.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 40,
+          "label": "White Broken Pattern",
+          "description": "White shapes like splinters of glass lie on the black dress."
+        },
+        {
+          "x": 41,
+          "y": 55,
+          "label": "Gathered Black Cloth",
+          "description": "The black dress is pulled together at the waist and falls in soft folds."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "Narrow Black Boots",
+          "description": "The tight boots give the loose dress a firm end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Tartan Jacket",
+          "description": "Blue, red and yellow lines meet exactly at the seams of the tight jacket."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Black Neck Scarf",
+          "description": "A shining black scarf is tied like on a dandy from an old photograph."
+        },
+        {
+          "x": 49,
+          "y": 66,
+          "label": "Slim Checked Trousers",
+          "description": "The same tartan goes down to the ankle without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Blocks of Colour",
+          "description": "Blue, yellow and black squares are knitted together like a church window."
+        },
+        {
+          "x": 52,
+          "y": 64,
+          "label": "Tartan Around the Hips",
+          "description": "A checked skirt is knotted at the front as if it were a shirt."
+        },
+        {
+          "x": 36,
+          "y": 76,
+          "label": "Bag With Chains",
+          "description": "A black and white bag hangs very low on long chains."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Hood With Ears",
+          "description": "The grey fleece hood has two round ears like a teddy bear."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "White Stitches",
+          "description": "Pale thread draws every pocket and seam on the green coat."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "White Belt Cord",
+          "description": "A simple cord ties the coat like a dressing gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Painted Jacket",
+          "description": "Faces, wheels and bright stripes cover the whole jacket."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Black Printed Belt",
+          "description": "A dark band with drawings holds the wild colours together."
+        },
+        {
+          "x": 43,
+          "y": 68,
+          "label": "Drawing on the Leg",
+          "description": "Large lines run over the trousers like chalk on a wall."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Tall Pink Feather",
+          "description": "A curved feather stands over the head like a question mark."
+        },
+        {
+          "x": 33,
+          "y": 62,
+          "label": "Spotted Fur Cloth",
+          "description": "A red and white piece hangs over the arm like a blanket."
+        },
+        {
+          "x": 56,
+          "y": 78,
+          "label": "Turquoise Knee Socks",
+          "description": "The knitted socks carry a pattern and a red edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Huge Belt Buckle",
+          "description": "The square buckle is as large as a hand."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Shawl Collar",
+          "description": "The wide soft collar turns the tartan coat into a robe."
+        },
+        {
+          "x": 53,
+          "y": 92,
+          "label": "Brown Leather Boots",
+          "description": "The plain boots look calm under all the lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 25,
+          "label": "Torn Red Edges",
+          "description": "Loose threads stand up around the shoulder like small flames."
+        },
+        {
+          "x": 45,
+          "y": 52,
+          "label": "Knots in the Cloth",
+          "description": "The red cloth is tied and gathered, and some black shows between."
+        },
+        {
+          "x": 65,
+          "y": 70,
+          "label": "Dark Red Layer",
+          "description": "A second, darker skirt looks out below the bright one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Black Crossed Lines",
+          "description": "Thick black wool makes a harness on the white sweater."
+        },
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Red and Blue Sleeves",
+          "description": "The sleeves are knitted in strong colours with black bars."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Sock With the Name",
+          "description": "The name of the label runs around the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Chain Down the Front",
+          "description": "A silver chain lies along the whole opening of the coat."
+        },
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Hairy Mohair Check",
+          "description": "The long wool hair makes the blue and orange squares soft."
+        },
+        {
+          "x": 55,
+          "y": 71,
+          "label": "Torn Tights",
+          "description": "One leg has loose white threads above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 10,
+          "label": "Red Feathers",
+          "description": "A cloud of red feathers sits on a hat like a small ship."
+        },
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Black and White Crescent",
+          "description": "A shape like a moon lies on the hip of the red dress."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Fringed Layers",
+          "description": "Raw strips of red cloth fall one over the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Spotted Fluffy Hat",
+          "description": "The high soft hat has red spots and covers the eyebrows."
+        },
+        {
+          "x": 56,
+          "y": 27,
+          "label": "Label on the Pocket",
+          "description": "A strip with red letters is sewn across the chest."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Cargo Pocket",
+          "description": "A large pocket on the leg brings the brown suit down to earth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Spotted Sleeveless Coat",
+          "description": "Red and black rings cover the thick white fleece."
+        },
+        {
+          "x": 56,
+          "y": 52,
+          "label": "Grey Tied Belt",
+          "description": "A long belt closes the coat like a bathrobe."
+        },
+        {
+          "x": 34,
+          "y": 75,
+          "label": "Large Sports Bag",
+          "description": "The black bag has the round shape of a bag for the gym."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 7,
+          "label": "Hat With Corners",
+          "description": "The black hat has points on every side like a folded paper star."
+        },
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Dark Tailored Jacket",
+          "description": "White stitches follow the lapel of the serious jacket."
+        },
+        {
+          "x": 58,
+          "y": 60,
+          "label": "Printed Skirt Panel",
+          "description": "Blue and white pieces hang from the jacket down to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Tartan Beret",
+          "description": "The big hairy beret has the same check as the scarf."
+        },
+        {
+          "x": 42,
+          "y": 38,
+          "label": "Thick Mohair Scarf",
+          "description": "The scarf is so long that it reaches from the face to the foot."
+        },
+        {
+          "x": 62,
+          "y": 38,
+          "label": "Chains on the Jacket",
+          "description": "Thin chains hang across the grey suit like rain on a window."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/loverboy-aw19/loverboy-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 28,
+          "label": "Turned Tartan",
+          "description": "The check runs straight at the chest and then falls into diagonals."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Silver Seam",
+          "description": "A line of small chains bends around the hip."
+        },
+        {
+          "x": 51,
+          "y": 93,
+          "label": "Red and Blue Shoes",
+          "description": "The bright shoes look as if they came from a toy box."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Charles Jeffrey Loverboy",
+    "designer": "Charles Jeffrey",
+    "era": "2010s",
+    "politics": "Queer & Subculture | Activism & Crisis",
+    "theories": "Camp and Kitsch Subversion | Gender Deconstruction",
+    "gender": "Menswear | Unisex & Non-Binary",
+    "materials": "Wool & Tweed | Prints, Checks & Patchwork | Knit & Jersey",
+    "geography": "London",
+    "anatomy": "Tailored Rigidity | Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Charles Jeffrey Loverboy grew out of a club night in London and a circle of friends. Many of them still make the shows with Jeffrey.\n\nFor autumn and winter 2019 the label showed in January 2019 in the old hydraulic power station in Wapping, a brick building that had been empty for about six years. Outside a piano was played beside open fires. Inside the set designer Simon Costin had built a strange home with fallen chandeliers, mattresses, a dressing table and a bathtub full of pages from books. The director Theo Adams and the choreographer Jordan Robson led the performers. Leo Carlton made the hats.\n\nJeffrey put two worlds together. One was Peter Pan with his Lost Boys, who never want to grow up. The other was the nightlife of Berlin in the 1920s, and the rich young party people of London in the same years. This freedom ended when the Nazis came to power, and the show wanted us to remember that. Guests could read a request to look after everything that is smaller than you, at a time when the rights of trans people in the United States and of disabled people in Britain were under pressure.\n\nThe clothes went from tight tartan suits and mohair coats with chains in the seams to a red dress with raw edges. There were knits after fishing sweaters and soft hoods with the ears of a teddy bear.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "A label that began in a nightclub has to answer one question sooner or later. Who pays for the party? This show has a good answer, and it hangs on the clothes under the feathers.\n\nTake away the hat and the make-up in look 2, and there is a suit in blue, red and yellow tartan with three buttons. It is loud, but any good shop can sell it. The green coat in look 4 and the brown suit in look 12 are even easier. The hoods with ears, the striped socks with the name of the label and the knits are the small things that a student can save for. People noticed at the time that this collection had more of such pieces than the ones before.\n\nThe next steps show that the plan was working. In March 2021 the company Tomorrow bought a minority share. By then around 50 shops sold the label, and later the number was given as 80. The team grew from 4 people to 10. Prices went from 115 to 580 pounds, and the aim was to sell for five million pounds by the end of 2023. Most of this business went through other shops. Whether the aim was reached, we do not know.\n\nOur verdict is that the theatre was worth the money, because it is the reason why a tartan suit from this label is more than a tartan suit. But the balance is delicate. If the party gets smaller, the suit becomes only a suit, and there are cheaper ones in the next street.",
+    "critique": "This show is too much, and that is the correct amount.\n\nThere are gold balloons, carpets, chandeliers and painted faces, and still the clothes are not lost. The reason is the cutting. In look 2 the tartan suit sits as close as the uniform of a hotel boy, and the lines of the check meet where they should. In look 7 the same cloth becomes a long coat with a huge buckle, and it could walk out of the power station and into a winter in Edinburgh. The person who made this has learned the job, and is not hiding behind glitter.\n\nThe strongest picture is look 11. A red dress is torn at the edges, a white face looks out under red feathers, and the whole body seems to come from a stage that burned down last night. Look 8, in almost the same red, is even better because it is quiet. No paint, no hat, only a wild dress and very short hair.\n\nSome looks do not reach this level. The jacket in look 14 ends in a long printed skirt with holes, and we do not know where to look first. The print in look 5 is fun for a moment, but it is so full that the shape of the clothes disappears.\n\nAnd the message? Berlin before the Nazis is a heavy subject for an evening with balloons. It could easily have become a costume. We think it holds, because the show never pretends to teach history. It says something simpler. A party can end very suddenly, so we should look at who is standing next to us and take care of them.",
+    "theory": "Esther Newton is an American anthropologist. In the 1960s most people in her field travelled far away and studied villages. She stayed in her own country and went to clubs, where she spent two years among men who performed in women's clothes. Her book about them, Mother Camp, came out in 1972.\n\nIt was an important book because Newton took seriously what others only laughed about. She saw drag as work. A performer puts on a role with a wig, a dress and a voice, and takes it off again after the show. She also wrote about camp. For her this was a special kind of humour, almost a system, that a group of people had built up and understood together. We know something similar from families. There is always a joke at the table that no guest understands, and it has helped everybody through a difficult year.\n\nThe Loverboy show is full of this kind of joke. In look 7 a strict wool coat and a beret meet a face with bright eyes and a red mouth. In look 11 a red dress belongs half to a queen and half to a clown. Look 4 wears the ears of a teddy bear over a serious green coat. Nobody says that this is a man's or a woman's outfit, and nobody apologises. If a role can be put on, then the grey suit in look 15 is also a role.\n\nNewton also helps us to understand why the friends matter. Camp does not work alone. Someone has to get the joke, and the power station was full of people who did.\n\nThere are limits. The performers in her book lived in a much harder time. At a fashion week the risk is smaller, and the audience has an invitation. The way she explained her material is also from another time. A later look back at the book notes that no journal in her own field had ever reviewed it. For a book about people who were not taken seriously, that is almost a camp joke too."
+  },
+  "vibes": [
+    "performance on the runway",
+    "tartan and checks",
+    "covered or painted faces",
+    "statement hats and headpieces",
+    "historic and grand venues"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/charles-jeffrey-loverboy/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Charles Jeffrey Loverboy Fall 2019 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2019-01-05",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/charles-jeffrey-loverboy"
+    },
+    {
+      "title": "Charles Jeffrey Loverboy Fall 2019 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-01-05",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-menswear/charles-jeffrey-loverboy/slideshow/collection"
+    },
+    {
+      "title": "Charles Jeffrey LOVERBOY A/W 2019 London Fashion Week Mens",
+      "author": "Dal Chodha",
+      "publication": "Wallpaper*",
+      "date": "2019-01-07",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-aw-2019/london/charles-jeffery-loverboy-aw-2019-london-fashion-week-mens"
+    },
+    {
+      "title": "Charles Jeffrey Loverboy Men's Fall 2019",
+      "author": "Samantha Conti and Fiona Ma",
+      "publication": "WWD, on Yahoo",
+      "date": "2019-01-06",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/charles-jeffrey-loverboy-men-fall-120043934.html"
+    },
+    {
+      "title": "Charles Jeffrey Loverboy: Menswear AW19",
+      "author": "Richard Gray",
+      "publication": "10 Magazine",
+      "date": "2019-01-06",
+      "type": "review",
+      "url": "https://10magazine.com/?p=260494"
+    },
+    {
+      "title": "With Tomorrow investment, Charles Jeffrey Loverboy grows up",
+      "publication": "Vogue Business, on Tomorrow",
+      "date": "2023-01-13",
+      "type": "article",
+      "url": "https://tomorrowltd.com/with-tomorrow-investment-charles-jeffrey-loverboy-grows-up-vogue-business"
+    },
+    {
+      "title": "Charles Jeffrey Loverboy Acquires Major Investment from Tomorrow LTD",
+      "author": "Claudia Croft",
+      "publication": "10 Magazine",
+      "date": "2021-03-30",
+      "type": "article",
+      "url": "https://10magazine.com/charles-jeffrey-loverboy-investment-tomorrow-ltd/"
+    },
+    {
+      "title": "Reviewing Mother Camp (Fifty Years Late)",
+      "author": "David Valentine",
+      "publication": "American Anthropologist",
+      "date": "2018-11-19",
+      "type": "article",
+      "url": "https://www.americananthropologist.org/online-content/reviewing-mother-camp-fifty-years-late"
+    },
+    {
+      "title": "Mother Camp: Female Impersonators in America",
+      "author": "Esther Newton",
+      "publication": "University of Chicago Press, publisher page",
+      "type": "article",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3634939.html"
+    }
+  ]
+}
