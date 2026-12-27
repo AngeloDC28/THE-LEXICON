@@ -1,0 +1,490 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "burberry-aw19",
+  "title": "Burberry AW 2019",
+  "subtitle": "Tempest",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Riccardo Tisci divided his second Burberry show into two rooms and two Britains, one young and loud, one rich and beige. Then one hoodie with cords tied like a noose took over the conversation, and the house had to apologise.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Knotted Rugby Shirt",
+          "description": "The jersey is pulled into a knot and becomes a dress."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "One Orange Sleeve",
+          "description": "Large blocks of colour come from a sports team."
+        },
+        {
+          "x": 51,
+          "y": 92,
+          "label": "White Trainers",
+          "description": "Shoes for running finish a dress for the evening."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 24,
+          "label": "Thick Shearling Collar",
+          "description": "The warm collar covers the shoulders like a blanket."
+        },
+        {
+          "x": 68,
+          "y": 38,
+          "label": "Shiny Panels",
+          "description": "Smooth pieces with letters break up the soft coat."
+        },
+        {
+          "x": 30,
+          "y": 62,
+          "label": "Little Check Bag",
+          "description": "The famous beige check returns on a small bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Trench in Two Colours",
+          "description": "The classic coat is divided into white and black."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Pink Hood",
+          "description": "A soft hood looks out from the strict collar."
+        },
+        {
+          "x": 66,
+          "y": 70,
+          "label": "Stripe on the Leg",
+          "description": "The trousers have the side line of a tracksuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Hidden Union Jack",
+          "description": "The flag falls out from under the black padding."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Black Padded Coat",
+          "description": "The jacket is thick and wide like a bed cover."
+        },
+        {
+          "x": 52,
+          "y": 73,
+          "label": "Sporty Side Line",
+          "description": "A pale stripe runs down the loose trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 55,
+          "label": "Very Large Check Coat",
+          "description": "The pattern of the house grows to a huge size."
+        },
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Red Letters",
+          "description": "Printed letters lie on the coat like graffiti."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Red Check Below",
+          "description": "A second check fights with the first one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Quilted Check Jacket",
+          "description": "Padding makes the familiar pattern round and soft."
+        },
+        {
+          "x": 63,
+          "y": 38,
+          "label": "Yellow Belt Bag",
+          "description": "A small bag is worn on the body like in a club."
+        },
+        {
+          "x": 44,
+          "y": 70,
+          "label": "Track Trousers",
+          "description": "The stripe on the leg belongs to the sports ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Red and Black Padding",
+          "description": "The padded top is tied around the body like a dress."
+        },
+        {
+          "x": 30,
+          "y": 58,
+          "label": "Silver Lining",
+          "description": "The inside of the coat is turned to the outside."
+        },
+        {
+          "x": 75,
+          "y": 80,
+          "label": "Long Padded Train",
+          "description": "A winter jacket slides over the floor like a gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Corset With Crystals",
+          "description": "Stones and boning turn the corset into armour."
+        },
+        {
+          "x": 41,
+          "y": 25,
+          "label": "White T-Shirt",
+          "description": "The simplest shirt lies under the most formal piece."
+        },
+        {
+          "x": 60,
+          "y": 58,
+          "label": "Skirt of Bottle Tops",
+          "description": "Small metal discs shine like cheap and happy sequins."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Beige Trench Coat",
+          "description": "The coat that made the house famous is hardly changed."
+        },
+        {
+          "x": 73,
+          "y": 40,
+          "label": "Brown Cape Behind",
+          "description": "A second layer hangs from the back like a short cape."
+        },
+        {
+          "x": 35,
+          "y": 71,
+          "label": "Leather Hand Bag",
+          "description": "The brown bag matches the gloves of the older customer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Scarf as a Blouse",
+          "description": "A large scarf with the new monogram covers the body."
+        },
+        {
+          "x": 68,
+          "y": 50,
+          "label": "Heavy Fringe",
+          "description": "Long strings move at the edge of the scarf."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Monogram Skirt",
+          "description": "The letters TB repeat on the skirt in small rows."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Toggles of a Duffle Coat",
+          "description": "The closings come from the coat of British schoolchildren."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Burgundy Tie",
+          "description": "A tie makes the green coat look like a uniform."
+        },
+        {
+          "x": 33,
+          "y": 54,
+          "label": "Striped Cuff",
+          "description": "Pale stripes run around the end of the coat sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Slipping Brown Knit",
+          "description": "The sweater is pulled down from the shoulders on purpose."
+        },
+        {
+          "x": 54,
+          "y": 20,
+          "label": "White Collar and Tie",
+          "description": "A correct shirt appears where the knit has moved away."
+        },
+        {
+          "x": 36,
+          "y": 56,
+          "label": "Gold Clutch",
+          "description": "The small bag shines beside the calm brown trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Gathers on Gold",
+          "description": "The cloth is pulled together at one side of the body."
+        },
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Long Smooth Sleeve",
+          "description": "The narrow sleeve makes the bright dress strict."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Shining Skirt",
+          "description": "The skirt changes its colour with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 35,
+          "label": "Green Suit Jacket",
+          "description": "The jacket has a sharp waist and a dry colour."
+        },
+        {
+          "x": 63,
+          "y": 21,
+          "label": "Pin on the Lapel",
+          "description": "A large pin sits where a flower could be."
+        },
+        {
+          "x": 36,
+          "y": 55,
+          "label": "Orange Glove",
+          "description": "One bright glove wakes up the quiet suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Dress of Feathers",
+          "description": "Soft feathers cover the short dress from chest to hem."
+        },
+        {
+          "x": 55,
+          "y": 25,
+          "label": "Net at the Shoulder",
+          "description": "A thin panel holds the heavy dress in its place."
+        },
+        {
+          "x": 54,
+          "y": 78,
+          "label": "Green Tights",
+          "description": "Strong green legs take the sweetness out of the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/burberry-aw19/burberry-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Padded Leather Waistcoat",
+          "description": "Brown leather is quilted like a jacket for the country."
+        },
+        {
+          "x": 38,
+          "y": 62,
+          "label": "Beige Raincoat",
+          "description": "The light coat below keeps the tradition of the house."
+        },
+        {
+          "x": 57,
+          "y": 5,
+          "label": "Knitted Cap",
+          "description": "A simple cap brings the rich clothes to the street."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Burberry",
+    "designer": "Riccardo Tisci",
+    "era": "2010s",
+    "politics": "Class & Taste | Activism & Crisis",
+    "theories": "Class Distinctions and Signalling | Subcultural Resistance Theory | Signs and Myths (Barthes)",
+    "gender": "Womenswear | Menswear",
+    "materials": "Padding & Quilting | Fur & Shearling | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Topographic Layering | Deconstructed Assembly",
+    "format": "Runway | Site-Specific",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Riccardo Tisci is Italian, but he studied fashion in London in the 1990s. For his second show at Burberry, in February 2019, he looked back at the city of his youth and also at the country around it. The title was Tempest, which means a heavy storm. It spoke of British weather and of British contrasts.\n\nThe show took place in the Tanks, the round concrete rooms under Tate Modern. One room was full of scaffolding, and dozens of young people climbed on it during the show. The other had wooden walls and soft seats in the colour of cream. The models walked through both. The music was made with the singer M.I.A.\n\nThe young clothes came first. There were rugby shirts turned into dresses, corsets over polo shirts and tracksuits, padded jackets worn upside down over tweed, skirts decorated with bottle tops, and a Union Jack that grew out of a black padded coat. After this came the older customers of the house, with trench coats, silk scarves, suits and long dresses in beige and brown.\n\nOne of the looks was a hoodie with cords that were tied like a noose. A model who walked in the show, Liz Kennedy, wrote in public that it reminded people of suicide, and that her family knew this pain. She said that she had tried to speak about it before the show and was told that it was only fashion. Burberry and Tisci apologised. The hoodie was taken out of the collection, and the pictures of it were removed. It is not among the photographs here.",
+    "strategy": "In 2019 Burberry was in the middle of an expensive change. The chief executive, Marco Gobbetti, wanted to move the British house to the top of luxury, next to the large French and Italian names. He had hired Riccardo Tisci for this work, with a new logo, a new monogram and small new products every month.\n\nThe show follows the plan exactly. One part speaks to young customers, who should buy trainers, padded jackets and the monogram. The other part speaks to the people who have always bought the trench coat. The house did not want to choose, so it built two rooms.\n\nThe figures for the year to the end of March 2019 show a company that was waiting. Revenue was flat at 2.72 billion pounds. The operating profit rose by 7 per cent to 437 million. About 80 shops had been renewed and 38 smaller ones were going to close. The house said that the first reactions to Tisci's collections were very encouraging.\n\nThe hoodie was a small product with a large cost. Gobbetti telephoned the model himself to apologise. A week later Burberry announced more training for all employees, councils of staff and a board of outside experts. We found no figure for the damage.\n\nOur verdict is that the two rooms were a sensible answer to a hard problem, but they show the problem too. A house that wants everybody has to explain very clearly who it is. In this show we still needed the check to recognise it.",
+    "critique": "The show has one good half, and it is the noisy one.\n\nIn the first room Tisci lets things go wrong in an interesting way. In look 4 the flag falls out of a black padded jacket like something that had been locked away. In look 7 a padded coat has slipped down and become a train, and below it there is a clean white shirt. The skirt in look 8 glitters with bottle tops, which is a good joke about luxury. These clothes understand young people in cities, who make a style from what they find.\n\nThe second room is polite. The beige trench in look 9 and the scarf in look 10 are of high quality, but they could come from many good houses. The two groups never really meet. They only use the same runway, one after the other, and this may be an honest picture of Britain, but it was probably not the one that was planned.\n\nThen there is the hoodie. It is hard to believe that so many people saw it, fitted it and photographed it, and that nobody with power stopped it. A designer can use dark signs, but there must be a reason that is stronger than the pain. The explanation was that the ropes came from the sea. This is weak, because nobody who sees a noose thinks of a ship first.\n\nThe worst detail is that one person did speak before the show and was not heard. A collection about including everybody failed at the simplest form of it, which is listening to somebody in the same room.",
+    "theory": "William Wimsatt was a scholar of literature and Monroe Beardsley was a philosopher. In 1946 the two Americans published an essay with the title The Intentional Fallacy. A fallacy is a mistake in thinking, and their subject was poems.\n\nThey say that we should not judge a poem by what the poet wanted. The plan of the author is often unknown, and even when it is known, it does not help. They compare a poem with a pudding. We ask if it works, and we do not ask what the cook hoped. We know this from daily life. When a message to a friend sounds cold, the friend is hurt, and it does not help much that we only wanted to be quick. The words are on the screen, and now they belong to the reader.\n\nBurberry lived through this problem in one night. Tisci said that he had thought of the sea and its ropes. But the cords on the hoodie had the shape of a noose, and a noose has a public meaning that no designer can change. The flag in look 4 shows the same thing with less pain. Because the house stayed vague about politics in the year of Brexit, some people can see pride in it and others can see a warning, and both of them read the same coat. The red letters on the check in look 5 are open in the same way.\n\nThe two authors do not have the last word. Other philosophers answered that intention does matter, because without it we could not recognise irony, and we could not separate a joke from an insult. We also use intention when we forgive. It is a difference if somebody hurts us by accident or on purpose.\n\nPerhaps both ideas are needed here. The meaning of the hoodie did not depend on the sea. But the honesty of the apology did depend on what the house knew, and one person had already told it."
+  },
+  "vibes": [
+    "youth and school days",
+    "tartan and checks",
+    "trench coats",
+    "hometown and heritage",
+    "sportswear"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/burberry-prorsum/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Burberry Fall 2019 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2019-02-17",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/burberry-prorsum"
+    },
+    {
+      "title": "Burberry Fall 2019 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-02-17",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/burberry-prorsum/slideshow/collection"
+    },
+    {
+      "title": "Burberry apologizes for noose hoodie after model complains at London Fashion Week",
+      "author": "Caitlin O'Kane",
+      "publication": "CBS News",
+      "date": "2019-02-20",
+      "type": "article",
+      "url": "https://www.cbsnews.com/news/burberry-apologizes-for-noose-hoodie-after-model-complains-at-london-fashion-week"
+    },
+    {
+      "title": "Model slams Burberry's noose-knotted hoodie: 'Suicide is not fashion'",
+      "author": "Catherine Thorbecke",
+      "publication": "Good Morning America",
+      "date": "2019-02-22",
+      "type": "article",
+      "url": "https://www.goodmorningamerica.com/style/story/model-slams-burberrys-noose-knotted-hoodie-suicide-fashion-61225639"
+    },
+    {
+      "title": "Burberry's full year revenue and profit growth remains flat",
+      "publication": "FashionUnited",
+      "date": "2019-05-16",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/business/burberry-s-full-year-revenue-and-profit-growth-remains-flat/2019051643200"
+    },
+    {
+      "title": "Burberry posts flat full-year revenue but reports 'very encouraging' response to Tisci's vision",
+      "author": "Lauretta Roberts",
+      "publication": "TheIndustry.fashion",
+      "date": "2019-05-16",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/burberry-posts-flat-full-year-revenue-but-reports-very-encouraging-response-to-tiscis-vision/"
+    },
+    {
+      "title": "Burberry announces diversity and inclusion measures following \"noose\" incident",
+      "author": "Marjorie van Elven",
+      "publication": "FashionUnited",
+      "date": "2019-02-27",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/fashion/burberry-announces-diversity-and-inclusion-measures-following-noose-incident/2019022741827"
+    },
+    {
+      "title": "Burberry launches staff support plans after \"noose hoodie\" incident at LFW",
+      "author": "Lauretta Roberts",
+      "publication": "TheIndustry.fashion",
+      "date": "2019-02-27",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/burberry-launches-staff-support-plans-after-noose-hoodie-incident-at-lfw/"
+    },
+    {
+      "title": "The Intentional Fallacy",
+      "author": "W. K. Wimsatt and Monroe C. Beardsley",
+      "publication": "Michigan Technological University, course text",
+      "date": "1946",
+      "type": "article",
+      "url": "https://pages.mtu.edu/~rlstrick/rsvtxt/wimsatt.htm"
+    },
+    {
+      "title": "Art and Interpretation",
+      "author": "Szu-Yen Lin",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/artinter/"
+    }
+  ]
+}

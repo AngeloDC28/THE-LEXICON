@@ -1,0 +1,490 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "garcons-homme-aw20",
+  "title": "Comme des Garçons Homme Plus AW 2020",
+  "subtitle": "Color Resistance",
+  "year": 2020,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Rei Kawakubo wanted to fight back with colour and sent out dancing boys in tartan, leopard and patchwork. But some white models wore wigs with braids that belong to Black culture, and the house apologised after the show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Yellow Tartan Collar",
+          "description": "The collar has another pattern than the rest of the jacket."
+        },
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Leopard on Red",
+          "description": "One panel of red leopard sits between plain black sleeves."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Long Tartan Shirt",
+          "description": "The shirt falls below the jacket like a short dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 25,
+          "label": "Blue and Pink Leopard",
+          "description": "Two false animals live on the two sides of one jacket."
+        },
+        {
+          "x": 60,
+          "y": 52,
+          "label": "Name on the Edge",
+          "description": "A small red piece shows some letters of the house."
+        },
+        {
+          "x": 52,
+          "y": 78,
+          "label": "Striped Leggings",
+          "description": "Thin stripes in many colours cover the legs like socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Green Checked Jacket",
+          "description": "The top looks like a normal jacket for the country."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Leopard as a Pocket",
+          "description": "A large red patch hangs down below the hem."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Two Tartans Together",
+          "description": "Each part of the trousers comes from another cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Harlequin Diamonds",
+          "description": "Coloured diamonds come from the costume of a clown."
+        },
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Bright Blue Collar",
+          "description": "A plain blue frame holds the loud patterns together."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Pink Leopard Shorts",
+          "description": "The shorts look out below a red checked shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Correct Grey Front",
+          "description": "The middle of the jacket could go to an office."
+        },
+        {
+          "x": 39,
+          "y": 30,
+          "label": "Kite of Colour",
+          "description": "Small bright pieces are hidden at the side."
+        },
+        {
+          "x": 64,
+          "y": 38,
+          "label": "Red Tartan Panel",
+          "description": "A checked part breaks the calm grey cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 30,
+          "label": "Diamond Sleeves",
+          "description": "The sleeves are loud while the jacket stays black."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Red and White Stripes",
+          "description": "The long shirt hangs open like a flag."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Long Black Layer",
+          "description": "A dark cloth covers the trousers down to the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Turquoise Leopard",
+          "description": "The jacket has the skin of an animal that does not exist."
+        },
+        {
+          "x": 31,
+          "y": 40,
+          "label": "Yellow Woolly Sleeve",
+          "description": "A soft sleeve of another jacket is added at the side."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Violet Leopard Shorts",
+          "description": "A second leopard in another colour meets the first."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Hair on the Chest",
+          "description": "A long lilac wig hangs from the neck like a beard."
+        },
+        {
+          "x": 37,
+          "y": 27,
+          "label": "Blocks of Colour",
+          "description": "The knitted sweater is built from many bright squares."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Red Tartan Trousers",
+          "description": "Narrow trousers continue the noise down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 28,
+          "label": "Short Green Jacket",
+          "description": "The jacket has been cut off below the chest."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Long Black Coat",
+          "description": "A second coat appears where the green one ends."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Yellow Checked Trousers",
+          "description": "Small checks finish the calm dark coat with a joke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 27,
+          "label": "Brown Cape Over a Suit",
+          "description": "Loose cloth hangs from the shoulders of the black jacket."
+        },
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Tartan Shirt and Shorts",
+          "description": "The same red pattern runs from the neck to the knee."
+        },
+        {
+          "x": 57,
+          "y": 87,
+          "label": "Bright Blue Socks",
+          "description": "One clear colour separates the leg from the black shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Pink Suit Jacket",
+          "description": "The simple jacket is large and has a sweet colour."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Yellow Waistcoat",
+          "description": "The layers below open one after the other."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Tight Tartan Leggings",
+          "description": "The leggings bring the pattern back in a small amount."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-12.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 32,
+          "label": "Checked Waistcoat",
+          "description": "A tweed waistcoat lies on top of the striped jacket."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Red Inner Edge",
+          "description": "A thin red border draws the opening of the jacket."
+        },
+        {
+          "x": 46,
+          "y": 78,
+          "label": "Black Squares on Black",
+          "description": "Shiny and dull squares are sewn together on the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "White Hair as a Tie",
+          "description": "Long white hair falls over the chest and moves freely."
+        },
+        {
+          "x": 57,
+          "y": 28,
+          "label": "Red and Green Tartan",
+          "description": "The large jacket looks like a blanket for the winter."
+        },
+        {
+          "x": 34,
+          "y": 80,
+          "label": "Narrow Checked Legs",
+          "description": "Another tartan covers the legs as tightly as a sock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Small Black Cape",
+          "description": "A short rain cape covers only the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Red Shirt",
+          "description": "The strong red looks like a signal under the cape."
+        },
+        {
+          "x": 46,
+          "y": 77,
+          "label": "Rainbow Stripes",
+          "description": "Bright striped leggings end in a pair of heavy black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Cape and Green Shirt",
+          "description": "Two simple pieces make a clear block of colour."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Name of the House",
+          "description": "White letters run over the red cloth like tape."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "One Blue Leg",
+          "description": "A plain blue legging calms the noisy cloth above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-homme-aw20/garcons-homme-aw20-16.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Blond Hair Over Red",
+          "description": "The long wig covers the front of the coat."
+        },
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Printed Red Coat",
+          "description": "The letters of the house are cut up and turned."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "Green and Red Trousers",
+          "description": "Two tartans meet in the middle of the leg."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Comme des Garçons",
+    "designer": "Rei Kawakubo",
+    "era": "2020s",
+    "politics": "Race & Representation | Against the Fashion System",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche | Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Deconstructed Assembly",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "In January 2020 most of the men's shows in Paris were about calm suits. Rei Kawakubo sent out the opposite. The house gave the collection a short motto by email. It spoke of colour resistance and of fighting back with colour.\n\nThe models did not walk in a line. They crossed the room in all directions with a light, bouncing step, so the show looked like a dance or a playground. Their jackets were made of pieces that do not belong together. Tartan met leopard, diamonds from the costume of a harlequin met stripes, and a grey suit jacket could change into something wild at the side. Under the jackets there were long shirts, shorts and very tight leggings. Some large pieces of red cloth carried the name of the house.\n\nThe hair was the work of Julien d'Ys. Many models wore wigs with thin braids in black or blond, low on the forehead. A few also had long smooth hair hanging from a necklace over the chest, like a beard that had slipped down.\n\nThe braids looked like cornrows, a style of Black people, and some of the models under these wigs were white. A number of Black models wore their own hair. When the pictures appeared, many people were angry. D'Ys first called the reaction stupid. Then he apologised and wrote that he had thought of ancient Egypt and Tutankhamun. The house also apologised. It said that the idea was the look of an Egyptian prince and that it had never wanted to hurt anybody.",
+    "strategy": "Comme des Garçons is an unusual company. It belongs to no large group, so nobody can tell Rei Kawakubo to be careful. This independence is worth a lot, because it allows clothes like these.\n\nIt also works as a business. In 2013 the house reported sales of about 220 million dollars a year, and in 2017 about 260 million. There were 18 sister lines at that time, and the shops of Dover Street Market sell the house together with other designers. A strange show in Paris is the light that shines on all of this.\n\nThe clothes on the runway are therefore not as crazy as they look. If we take one outfit apart, we find a tartan jacket, a pair of checked trousers, a shirt with a print and comfortable shoes. Each of them can be sold alone, and a customer who knows the house will understand it at once.\n\nThe weak point is communication. The house explains very little, and usually this makes it interesting. In this case the silence was filled by others within a few hours. The apology was short, and it spoke only about the hurt that people felt. It did not say what the house would do differently.\n\nWe found no figures for the time after the show, and no sign that the shops lost customers. Our verdict is that the show was good for the clothes and bad for the trust. A small independent house can live with many enemies, but it should not make them by accident.",
+    "critique": "The clothes are full of life. The hair spoiled the party, and it was the fault of the house.\n\nWe begin with the good part. In look 2 there are at least five patterns, and still the outfit is not chaotic, because the red and the green come back in the shorts. Look 5 is even better. The left side of the jacket is loud, the front is grey and correct, and we see in one person how an office and a carnival can share the same body. In look 9 a short green jacket sits on a long black coat like a child on the shoulders of its father. After decades of work Kawakubo can still make cloth surprising.\n\nThe chest wigs are odd, but they are funny. In look 8 the lilac hair hangs down like the beard of a wizard. This joke hurts nobody.\n\nThe braids are different. If the idea was Egypt, nothing else in the show helps us to see it. There is tartan, there are clowns, and there is no Nile. We can only see a white boy with cornrows, and this picture has a history. For many Black people this hair is part of the family and part of a long story, and they cannot take it off after ten minutes. A wig can be taken off, and then the history disappears with it.\n\nIt is also strange that a motto about resistance was combined with this mistake. Colour resistance sounds like a fight for the weak. It would have been a stronger idea if somebody backstage had resisted too.",
+    "theory": "C. Thi Nguyen and Matthew Strohl are philosophers. In 2019 they published an essay called Cultural Appropriation and the Intimacy of Groups. They ask why it can be wrong to use the style of another group, even when nothing is stolen and nobody loses money.\n\nTheir answer is intimacy. Two people who love each other often have small secret names. If a colleague hears such a name and uses it in the office, he has not broken a law and he has not taken anything away. But he has entered a space that was not his. Groups can have such spaces too. A hairstyle, a kind of music or a way of dressing can hold people together, because it is something that they do with each other.\n\nThis helps us with the wigs. The braids in look 5 and look 10 are blond and hang around the faces of white models. For the house they were a shape, a hard frame above a bright jacket. For many Black people cornrows are made by a mother, a sister or a friend, and it takes hours. This is closeness in a very simple sense. The patterns below are a useful comparison. The tartan in look 13 also comes from somewhere, but we do not know of a group that asks strangers not to wear it. The request makes the difference.\n\nHere the difficulties begin. The two authors admit that a group often has no single voice, and that it may not be clear what it has decided. Another philosopher, Julian Dodd, agreed with them about intimacy, but answered that a group can be wrong about its own case. So the theory cannot be used like a law.\n\nBut it gives us a polite rule. When many people say that something is private, a guest does not first ask for proof. The first answer of the hairdresser was that the anger was stupid. The better answer came later, and it began with listening."
+  },
+  "vibes": [
+    "bold colour",
+    "clashing mixes",
+    "tartan and checks",
+    "hair as a statement",
+    "remade and reused"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/comme-des-garcons-homme-plus/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Comme des Garçons Homme Plus Fall 2020 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2020-01-17",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/comme-des-garcons-homme-plus"
+    },
+    {
+      "title": "Comme des Garçons Homme Plus Fall 2020 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2020-01-17",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/comme-des-garcons-homme-plus/slideshow/collection"
+    },
+    {
+      "title": "Comme des Garçons 'deeply and sincerely' sorry for runway braids",
+      "author": "Emma Elizabeth Davidson",
+      "publication": "Dazed",
+      "date": "2020-01-19",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/47544/1/comme-des-garcons-apologise-wigs-cultural-appropriation-paris-fashion-week"
+    },
+    {
+      "title": "Comme Des Garçons apologizes after dressing white models in cornrow wigs",
+      "author": "Shaad D'Souza",
+      "publication": "The FADER",
+      "date": "2020-01-19",
+      "type": "article",
+      "url": "https://www.thefader.com/2020/01/19/comme-des-garons-apologizes-after-dressing-white-models-in-cornrow-wigs"
+    },
+    {
+      "title": "COMME des GARÇONS Apologizes for White Models in Cornrow Wigs",
+      "author": "Isabelle Hore-Thorburn",
+      "publication": "Highsnobiety",
+      "type": "article",
+      "url": "https://www.highsnobiety.com/p/comme-des-garcons-apology-cornrows-cultural-appropriation/"
+    },
+    {
+      "title": "Adrian Joffe, Tending the Garden of Comme des Garçons",
+      "author": "Vikram Alexei Kansara",
+      "publication": "The Business of Fashion",
+      "date": "2013-09-28",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/news-analysis/adrian-joffe-rei-kawakubo-tending-the-garden-of-comme-des-garcons/"
+    },
+    {
+      "title": "Adrian Joffe: How Comme Des Garcons turned retail into an art form",
+      "author": "Felix Bischof",
+      "publication": "The Week UK",
+      "date": "2017-03-07",
+      "type": "article",
+      "url": "https://theweek.com/82267/adrian-joffe-how-comme-des-garcons-turned-retail-into-an-art-form"
+    },
+    {
+      "title": "Cultural Appropriation and the Intimacy of Groups, by C. Thi Nguyen and Matthew Strohl",
+      "publication": "Diversity Reading List",
+      "date": "2019",
+      "type": "article",
+      "url": "https://diversityreadinglist.org/?p=8939"
+    },
+    {
+      "title": "Style Appropriation, Intimacy, and Expressiveness",
+      "author": "Julian Dodd",
+      "publication": "British Journal of Aesthetics, on White Rose Research Online",
+      "date": "2021",
+      "type": "article",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/173104/"
+    },
+    {
+      "title": "The Ethics of Cultural Heritage",
+      "author": "Erich Hatala Matthes",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2018-07-12",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/ethics-cultural-heritage/"
+    }
+  ]
+}

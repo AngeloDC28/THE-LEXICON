@@ -1,0 +1,490 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rogers-ss20",
+  "title": "Christopher John Rogers SS 2020",
+  "subtitle": "Clowns on Vacation",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Christopher John Rogers made huge, bright gowns in a small flat in Brooklyn with a few friends. His first runway show got a standing ovation, and two months later he won the most important prize for young American designers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Collar Like a Bow",
+          "description": "The collar stands around the neck like wrapping paper on a gift."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Gathers at the Front",
+          "description": "The green cloth is pulled together at one point."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Skirt Full of Air",
+          "description": "The dress swells to the sides and closes at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 22,
+          "label": "Large Black Flower",
+          "description": "A dark cloth flower sits on the green lapel."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Sharp Waist",
+          "description": "The jacket follows the body like a suit of the 1980s."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Narrow Shiny Skirt",
+          "description": "The satin shines in long green lines down to the shin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Green Rubber Glove",
+          "description": "A bright glove continues the colour of the stripes."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Sash With a Bow",
+          "description": "The wide band is tied at the hip and falls to the floor."
+        },
+        {
+          "x": 54,
+          "y": 65,
+          "label": "Tiger in Green",
+          "description": "The wild stripes follow the gathered cloth of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Flowers of Crystals",
+          "description": "Small stones draw two flowers on the plain silk shirt."
+        },
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Simple Pointed Collar",
+          "description": "The normal collar makes the shirt easy to understand."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Silk to the Ankle",
+          "description": "The skirt has the same green and moves like water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Wide Strong Shoulder",
+          "description": "The shoulder of the jacket comes from the 1980s."
+        },
+        {
+          "x": 42,
+          "y": 50,
+          "label": "Violet Bow",
+          "description": "A large bow breaks the pattern at the waist."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Roses From a Curtain",
+          "description": "The flowers look like the cover of an old sofa."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 35,
+          "label": "Large Striped Blazer",
+          "description": "The jacket is cut wide like one borrowed from a man."
+        },
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Straight Shoulder",
+          "description": "The shoulder ends far outside the line of the body."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Pleats That Change Colour",
+          "description": "Silver folds show pink, blue and green in the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Black Knot",
+          "description": "A dark sash holds the wide striped top together."
+        },
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Sleeve Like a Wing",
+          "description": "The short sleeve opens to the side like a fan."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Stripes Without End",
+          "description": "The same lines run down the long loose trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 20,
+          "label": "Balloon Sleeve in Squares",
+          "description": "The sleeve is so large that it touches the face."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Short Stiff Skirt",
+          "description": "A small skirt stands out over the trousers."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Two Different Legs",
+          "description": "One leg has squares and the other has zebra stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Bow on the Chest",
+          "description": "The small top is tied like a parcel."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Puffed Hips",
+          "description": "Bags of cloth make the hips round and funny."
+        },
+        {
+          "x": 45,
+          "y": 78,
+          "label": "Pink and Yellow Frill",
+          "description": "The last tier is the brightest and moves the most."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Ruffled Pink Top",
+          "description": "The short top is gathered around the neck like a flower."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Wide Waistband",
+          "description": "A flat band separates the two full shapes."
+        },
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Skirt Like a Tulip",
+          "description": "The cloth is wide at the hip and narrow at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 78,
+          "y": 28,
+          "label": "Metallic Flowers",
+          "description": "The printed sleeve shines like the paper of a sweet."
+        },
+        {
+          "x": 42,
+          "y": 48,
+          "label": "Double Sash",
+          "description": "A pink and an orange band are knotted at the hip."
+        },
+        {
+          "x": 35,
+          "y": 75,
+          "label": "Ends on the Floor",
+          "description": "The long bands follow the wearer like a train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Top Made of Feathers",
+          "description": "Red feathers hide the shape of the upper body."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Feathered Edge",
+          "description": "The border stands out over the hip like a small skirt."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Plain Red Trousers",
+          "description": "Narrow trousers give the eye a rest after the feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Bow at the Top",
+          "description": "A gathered bow holds the whole gown above the chest."
+        },
+        {
+          "x": 60,
+          "y": 45,
+          "label": "Quilted Orange Satin",
+          "description": "Thin lines of stitching keep the heavy cloth in shape."
+        },
+        {
+          "x": 48,
+          "y": 84,
+          "label": "Round Hem",
+          "description": "The skirt is turned under and floats above the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Orange Plaid Side",
+          "description": "One half of the dress has soft orange lines."
+        },
+        {
+          "x": 60,
+          "y": 38,
+          "label": "Yellow Gingham Side",
+          "description": "The other half has the check of a picnic blanket."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Bright Necklace",
+          "description": "Yellow and red pieces close the open collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Shine Like Oil on Water",
+          "description": "The silver cloth shows a rainbow when it moves."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "High Gathered Waist",
+          "description": "Many small folds begin in a line below the chest."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Three Loose Tiers",
+          "description": "Each row is wider than the one above it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rogers-ss20/rogers-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Collar of a Clown",
+          "description": "The large white collar remembers the sad Pierrot."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Net of Crystals",
+          "description": "Tiny stones lie in a grid over the white cape."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Row of Soft Buttons",
+          "description": "Round white pieces run down the front like snowballs."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christopher John Rogers",
+    "designer": "Christopher John Rogers",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze | The Body",
+    "theories": "Radical Romanticism | Affect Theory | Camp and Kitsch Subversion",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Sequins, Crystals & Shine | Prints, Checks & Patchwork",
+    "geography": "New York",
+    "anatomy": "Monolithic Massing | Pleat and Fold Architecture",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Christopher John Rogers grew up in Baton Rouge in Louisiana. On Sundays he went to church with his grandmother, and there he saw people who dressed in one strong colour from the hat to the shoes. He studied fashion in Savannah, moved to Brooklyn and worked for Diane von Furstenberg until March 2019.\n\nHis own label was made at home. The studio was in his flat in Bushwick, with two wooden tables, and three friends from his student days were the whole team. They made more than half of this collection there with their own hands. Some of the dresses had already been worn by famous women, among them Michelle Obama, Lizzo and Tracee Ellis Ross.\n\nThis was the third collection and the first real runway show. It took place at Spring Studios in New York in September 2019 and had 35 looks. Rogers called the theme clowns on vacation. He mixed the sad clown Pierrot with the paintings that Paul Gauguin made in Tahiti, and the year 1919 with the 1980s.\n\nThere were gowns like balloons, suits in emerald green, tiger stripes with wide sashes, checks, flowers and silver cloth that changed its colour. More than 150,000 crystals were used. There were also simpler things, such as silk shirts, blazers and canvas skirts. The last look was a white gown with a clown's collar and a net of crystals. At the end the audience stood up.",
+    "strategy": "Before this show the business was very fragile. Rogers had no shop that ordered his clothes regularly. He sold directly to customers, and most of them wanted one dress for one evening. This brings beautiful pictures but not a steady income.\n\nThe show was meant to change it. Rogers said that he wanted to answer the people who found his clothes not commercial enough. So between the big gowns there are silk shirts with small crystals, a white blazer, wide trousers and skirts made of strong canvas. A shop can order these. The gowns do the advertising, and the shirts can pay the rent.\n\nIt was also a show that somebody else helped to pay for. Swarovski gave the crystals, and the organiser of the fashion week supported the event. For a team of four people this was the only possible way.\n\nThe result came quickly. In November 2019 Rogers won the prize of the Fashion Fund with 400,000 dollars. By February 2020 he had left the flat for a larger studio, had employed three friends and had found three stores for the collection. In 2021 he designed dresses for the chain Target, with prices from 40 dollars and sizes from very small to very large.\n\nWe found no sales figures. Our verdict is that this was a model first show for a poor and talented label. It kept the dream large and placed the useful clothes in the middle of it.",
+    "critique": "This show is a feast, and like every feast it is a little too long.\n\nRogers has a rare gift for volume. The green dress in look 1 is as large as an armchair, but it stands lightly on the body, and the wearer looks powerful and not lost. The orange gown in look 13 is even simpler. It is one quilted bell with a bow, and it needs nothing else. Look 16, in white with a wide collar, is the most poetic. The clown is there, but nobody laughs.\n\nThe mixing is brave too. In look 8 squares and zebra stripes fight on one outfit, and both win. In look 9 pink and yellow checks are gathered into bags and frills, which should be terrible and is charming.\n\nBut there are moments when every idea is used at the same time. Look 11 has metallic flowers, balloon sleeves and a double sash, and the eye does not know where to begin. The quiet pieces, such as the shirt in look 4, show that he can also stop, and we would like to see more of this.\n\nOne source should be questioned. Gauguin's Tahiti is a dream of a European man who used the island and its young women for his pictures. The show takes his colours and does not say anything about this.\n\nWhat we admire most is the feeling. These clothes do not apologise for being loud. In a time when expensive often means beige, a young designer from Louisiana says that a person may be as large as a room. We believe him.",
+    "theory": "Audre Lorde was an American poet and essayist who died in 1992. In 1978 she gave a talk to historians that is now famous under the title Uses of the Erotic. The word can mislead us, because she is not mainly speaking about sex.\n\nFor Lorde the erotic is a deep source of joy and energy. It is the feeling of doing something with the whole person. She says that it can be there when we write a poem, and also when we stand in the sun next to somebody we love. We know it from small things. Somebody who bakes a cake for a birthday and tastes the dough and laughs is not only making food. Lorde thinks that women were taught to distrust this feeling, because a person who knows it will not accept a life that is grey. And joy that is shared, she writes, builds a bridge between people who are different.\n\nThis makes the show of Rogers more serious than it seems. The balloon dress in look 1 is not useful, and it does not try to make the body small or pretty for others. It gives pleasure to the person inside. The orange gown in look 13 is worn by an older model with blue hair, so the joy is not reserved for the young. In look 15 the shining cloth moves like water with every step, so the walk itself becomes a pleasure. The sashes and the crystals ask for time, and somebody gave this time gladly.\n\nThere are limits. Lorde spoke to women about their own power, and here a man designs for them. She also warned against feelings that are only used and sold, and a gown is a product with a price. A standing ovation is not a revolution.\n\nStill, the show proves a part of her idea. A few friends in a small flat followed what gave them joy, and strangers stood up."
+  },
+  "vibes": [
+    "bold colour",
+    "grand evening gowns",
+    "oversized shapes",
+    "decade revival",
+    "clashing mixes"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/christopher-john-rogers/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christopher John Rogers Spring 2020 Ready-to-Wear Collection",
+      "author": "Rachel Hahn",
+      "publication": "Vogue Runway",
+      "date": "2019-09-07",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/christopher-john-rogers"
+    },
+    {
+      "title": "Christopher John Rogers Spring 2020 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-09-07",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/christopher-john-rogers/slideshow/collection"
+    },
+    {
+      "title": "Christopher John Rogers RTW Spring 2020",
+      "author": "Alessandra Turra",
+      "publication": "WWD, on Yahoo",
+      "date": "2019-09-07",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/christopher-john-rogers-rtw-spring-223040488.html"
+    },
+    {
+      "title": "Christopher John Rogers Proves He Is A Designer's Designer",
+      "author": "Channing Hargrove",
+      "publication": "Refinery29",
+      "date": "2019-09-08",
+      "type": "review",
+      "url": "https://www.refinery29.com/en-us/2019/09/8367071/christopher-john-rogers-spring-2020-collection"
+    },
+    {
+      "title": "Bridget Foley's Diary: Mr. Rogers' Neighborhood",
+      "author": "Bridget Foley",
+      "publication": "WWD, on Yahoo",
+      "date": "2019-09-06",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/bridget-foley-diary-mr-rogers-040135188.html"
+    },
+    {
+      "title": "Christopher John Rogers Is Inspired by Horror Films and Trash Bags",
+      "author": "Maxine Wally",
+      "publication": "W Magazine",
+      "date": "2020-02-07",
+      "type": "article",
+      "url": "https://www.wmagazine.com/story/christopher-john-rogers-life-after-cfda-fashion-fund-award-bmw-nyfw"
+    },
+    {
+      "title": "These Head-To-Toe Fashions Were Inspired By Grandma's Sunday Best",
+      "author": "Patricia Yacob",
+      "publication": "New Hampshire Public Radio",
+      "date": "2020-02-08",
+      "type": "article",
+      "url": "https://www.nhpr.org/2020-02-08/these-head-to-toe-fashions-were-inspired-by-grandmas-sunday-best"
+    },
+    {
+      "title": "Target taps Christopher John Rogers for stylish size-inclusive dress collection",
+      "author": "Jacqueline Laurean Yates",
+      "publication": "Good Morning America",
+      "date": "2021-04-20",
+      "type": "article",
+      "url": "https://www.goodmorningamerica.com/style/story/target-taps-christopher-john-rogers-stylish-size-inclusive-77186523"
+    },
+    {
+      "title": "Uses of the Erotic: Audre Lorde on the Relationship Between Eros, Creativity, and Power",
+      "author": "Maria Popova",
+      "publication": "The Marginalian",
+      "date": "2023-08-18",
+      "type": "article",
+      "url": "https://www.themarginalian.org/2023/08/18/uses-of-the-erotic-audre-lorde/"
+    },
+    {
+      "title": "(1978) Uses of the Erotic, Audre Lorde",
+      "publication": "University of Waterloo",
+      "type": "article",
+      "url": "https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/catalogs/educational-catalogue-resources/1978-uses-erotic-audre-lorde"
+    }
+  ]
+}

@@ -209,3 +209,7 @@ outcome is reasoned from what can be seen, and move on.
   eight has figures for the one collection, so each case uses the figures of
   the house or its owner where a source gives them. 180 shows on the new
   format.
+- 2026-12-27: round 28, eight new shows written in this format from the
+  start (valentino-ss16, celine-ss19, burberry-aw19, koizumi-aw19,
+  garcons-homme-aw20, rogers-ss20, anderson-ss21, lagos-aw25). Where no
+  figures exist for a label the text says so. 188 shows on the new format.
