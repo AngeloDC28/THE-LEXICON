@@ -1,0 +1,442 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lagos-aw25",
+  "title": "Lagos Space Programme AW 2025",
+  "subtitle": "Rock & Roll Consciousness",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "Adeju Thompson felt like an outsider in Lagos and found a home in rock music. For this Paris presentation a band played, and Nigerian indigo cloth, Yoruba trousers and lace met the black suits and red leather of rock.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 53,
+          "label": "Round Hole at the Hip",
+          "description": "A curved opening shows the pale lining under the red leather."
+        },
+        {
+          "x": 60,
+          "y": 31,
+          "label": "Small Drawing on Black",
+          "description": "Thin white lines make a sun on the plain top."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Wide Red Leather",
+          "description": "The trousers are stiff and open like a bell at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Opening in White",
+          "description": "A small gap in the vest shows the blue layer below."
+        },
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Blue Dotted Sleeves",
+          "description": "The thin sleeves carry small marks like stars."
+        },
+        {
+          "x": 51,
+          "y": 55,
+          "label": "Band of Strong Blue",
+          "description": "Gathered cloth looks out above the wide black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Signs Drawn by Hand",
+          "description": "Every square of the indigo coat has another pattern."
+        },
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Scarf in the Same Blue",
+          "description": "The cloth is tied around the neck like on a singer."
+        },
+        {
+          "x": 60,
+          "y": 92,
+          "label": "Shoes With Long Fur",
+          "description": "Black and white hair covers the shoes like an animal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Photo on a White Shirt",
+          "description": "A small dark picture is crossed by one blue line."
+        },
+        {
+          "x": 39,
+          "y": 47,
+          "label": "Striped Shirt Below",
+          "description": "Long striped cuffs come out of the short white sleeves."
+        },
+        {
+          "x": 36,
+          "y": 92,
+          "label": "Red Clogs",
+          "description": "The heavy red shoes give the calm look a joke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Painted Hoodie",
+          "description": "A sports top carries fine patterns in pale blue."
+        },
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Dots on the Sleeve",
+          "description": "The coat over the hoodie has another drawing."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Loose Blue Trousers",
+          "description": "Plain trousers in the same colour hold everything together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 35,
+          "label": "Soft Black Shirt",
+          "description": "The shirt falls loosely and is cut a little too large."
+        },
+        {
+          "x": 61,
+          "y": 68,
+          "label": "Red Side Stripe",
+          "description": "A red line runs down the leg like on a uniform."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Wide White Trousers",
+          "description": "The deep cut gives the legs a lot of freedom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Large Round Pendant",
+          "description": "The heavy disc hangs from a long thin string."
+        },
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Red Under Black",
+          "description": "The bright top is the only colour in the dark suit."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Very Wide Legs",
+          "description": "The trousers cover the shoes and sweep the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Red Wool Jacket",
+          "description": "The short jacket has the shape of a bomber."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Long Zip",
+          "description": "A metal line divides the bright red front."
+        },
+        {
+          "x": 39,
+          "y": 78,
+          "label": "Orange Stripe",
+          "description": "A thin line at the side repeats the colour of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Soft Black Shoulder",
+          "description": "The jacket is large, but the shoulder stays round."
+        },
+        {
+          "x": 46,
+          "y": 25,
+          "label": "Denim Shirt",
+          "description": "A blue working shirt replaces the white one."
+        },
+        {
+          "x": 43,
+          "y": 75,
+          "label": "Long Dark Trousers",
+          "description": "The cloth falls in one line down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Metal on the Jacket",
+          "description": "A curved piece of metal hangs across the zip."
+        },
+        {
+          "x": 43,
+          "y": 35,
+          "label": "Short Black Jacket",
+          "description": "The simple jacket ends above a white shirt."
+        },
+        {
+          "x": 42,
+          "y": 91,
+          "label": "Lace at the Hem",
+          "description": "A thin border of lace finishes the wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 40,
+          "label": "Scarf of White Threads",
+          "description": "Hundreds of loose threads fall down like a waterfall."
+        },
+        {
+          "x": 60,
+          "y": 38,
+          "label": "Black Vest",
+          "description": "The vest has no sleeves and a soft dark surface."
+        },
+        {
+          "x": 43,
+          "y": 72,
+          "label": "Straight Black Trousers",
+          "description": "The quiet trousers let the white scarf move alone."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Long Black Shirt",
+          "description": "The shirt is as long as a dress and hides the body."
+        },
+        {
+          "x": 39,
+          "y": 91,
+          "label": "Black Lace Border",
+          "description": "Small points of lace lie over the heavy boots."
+        },
+        {
+          "x": 60,
+          "y": 82,
+          "label": "Pale Wide Trousers",
+          "description": "Light cloth appears below the hem of the dark shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 38,
+          "label": "Points of Light",
+          "description": "Small bright spots cover the dark jacket like stars."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Tied High Collar",
+          "description": "A band of the same cloth is wrapped around the neck."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Trousers of Dark Lace",
+          "description": "Blue lace covers the legs down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lagos-aw25/lagos-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Long Black Coat",
+          "description": "The coat opens to the hem like a small tent."
+        },
+        {
+          "x": 54,
+          "y": 16,
+          "label": "Knotted Wool Hat",
+          "description": "Thick loops of wool are piled up on the head."
+        },
+        {
+          "x": 44,
+          "y": 92,
+          "label": "Red Furry Slippers",
+          "description": "The loud slippers look warm and a little proud."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Lagos Space Programme",
+    "designer": "Adeju Thompson",
+    "era": "2020s",
+    "politics": "Gender & Fluidity | Colonialism & Diaspora",
+    "theories": "Globalisation and Diaspora | Gender Deconstruction | Subcultural Resistance Theory",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Leather & Skins | Wool & Tweed | Lace, Tulle & Sheers",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Topographic Layering",
+    "format": "Salon Presentation | Live Performance"
+  },
+  "notes": {
+    "provenance": "Adeju Thompson founded Lagos Space Programme in 2018. Thompson, who uses the pronouns they and them, calls it a studio and not a brand. It makes clothes for every gender and works with Nigerian crafts such as adire, a cloth that is painted or tied and then dyed with indigo. In 2023 the label won the International Woolmark Prize.\n\nAfter this success Thompson did not simply stay in Paris. They left out one season there and showed in Lagos and Cape Town. In January 2025 they came back to Paris with a presentation at the Palais de Tokyo. The title was Rock & Roll Consciousness.\n\nThe collection is a kind of portrait of the designer as a young person. Thompson had felt like an outsider in Lagos and had found a home in the music of bands such as the Velvet Underground and Joy Division. During the presentation the group Spanish Horses played live between the guests.\n\nThe clothes bring two worlds together without a loud conflict. There were wide trousers after a Yoruba model, cut in fine wool, and a long coat in indigo cloth. Hoodies were painted by hand. There were soft suits, a blouse and trousers of lace, and red leather trousers with round holes at the sides. On the feet were ballet shoes, slippers with long fur and clogs. Thompson said that the collection was about slowing down.\n\nThese photographs show 14 looks from the lookbook of the collection.",
+    "strategy": "Lagos Space Programme has a problem that a label from Paris or Milan does not know. The power goes out. In the studio in Lagos a generator has to work, and Thompson planned to buy solar panels. Everything that is made there costs more nerves than elsewhere.\n\nThe Woolmark Prize brought 200,000 Australian dollars, advice, and contact with important shops. Thompson wanted to use the money for machines and people in Nigeria. This is a serious decision, because it would be easier to move the whole production to Europe. Most of the clothes are still made in Nigeria, while some wool comes from mills in other countries.\n\nThe collection follows a second plan, which is to become easier. Beside the difficult pieces there are printed T-shirts, hoodies, knits and shirts. A young customer can begin with a hoodie and arrive later at the hand dyed coat. The wide Yoruba trousers are already a small success, above all in Japan.\n\nThe place is part of the strategy too. Thompson has said openly that Paris is a very expensive city for a designer from Nigeria. To leave out a season was therefore not a sign of weakness. A small studio must decide each time if a trip is worth the money.\n\nWe found no sales figures. Our verdict is that this is a wise plan, because it grows slowly and keeps the work where the knowledge is. The danger is that prizes and guests from abroad will always pay for more than the customers do.",
+    "critique": "This is a quiet collection about loud music, and this is its charm.\n\nIt would have been easy to print guitars on T-shirts. Thompson has understood that rock is mostly a way of standing. In look 7 the black suit is narrow at the shoulder and wide at the foot, and a heavy round pendant hangs on a red top. This could be a singer from Manchester or a guest at a wedding in Lagos, and we do not have to choose.\n\nThe best piece is the coat in look 3. The indigo cloth is full of hand drawn signs, and every sign is a little different. It moves like a dressing gown and has the dignity of a robe. Look 5 takes the same blue into the street. A hoodie, a patterned coat and simple trousers lie on top of each other, and nothing shouts tradition.\n\nSome ideas need more courage. The holes in the red leather trousers in look 1 are a good beginning, but on the photograph we see mostly a white lining. Look 9 is a fine black suit with a denim shirt, and it could come from many labels. After looks like 3 and 5 this feels like a pause.\n\nThe lookbook itself is a little too calm. The white wall, the grey floor and the serious faces belong to every young label in Paris. The band, the noise and the bodies in the room are missing, and they were the heart of the idea.\n\nBut the mood stays with us. The person with the grey beard, the wool hat and the red slippers in look 14 seems to have been at every good concert, and needs no explanation.",
+    "theory": "Oyèrónkẹ́ Oyěwùmí is a sociologist from Nigeria. In 1997 she published The Invention of Women. The title is meant seriously. She says that in old Yoruba society the group called women did not exist in the way that Europe thinks of it.\n\nOf course there were bodies, and some of them had children. But according to Oyěwùmí the body did not decide what a person could do. Age and family were more important. We know a small part of this from our own families. At the table of a grandmother it matters who is the oldest, and she speaks first, no matter if the others are men or women. Oyěwùmí says that the British brought another order with their laws, their schools and their offices. From then on people had to be a man or a woman before they were anything else.\n\nThis gives the clothes of Thompson a deeper ground. A label for all genders is often sold as something new from the West. Here it can also be a memory. The wide trousers in look 2 and look 10 follow a Yoruba model, and they do not draw the body, so they do not announce a gender. In look 12 a long black shirt lies over white trousers with a border of lace. In a European shop, lace would belong to one side of the building. In look 13 the suit of dark lace is simply elegant.\n\nWe should be careful with this beautiful past. The book has been examined closely by other scholars, and not all of them agree. A society without our idea of gender can still have power, rank and injustice. And today life in Nigeria is hard for many people who do not fit the rules.\n\nSo the theory does not prove that everything was better before. It proves something smaller and more useful. If an order was invented once, it can be changed again, perhaps with a guitar."
+  },
+  "vibes": [
+    "live music and sound",
+    "hometown and heritage",
+    "handcraft",
+    "relaxed tailoring",
+    "unexpected casting"
+  ],
+  "photo_credit": "Courtesy of Lagos Space Programme",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-menswear/lagos-space-programme/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Lagos Space Programme Fall 2025 Menswear Collection",
+      "author": "José Criales-Unzueta",
+      "publication": "Vogue Runway",
+      "date": "2025-01-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-menswear/lagos-space-programme"
+    },
+    {
+      "title": "Lagos Space Programme Fall 2025 Menswear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2025-01-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-menswear/lagos-space-programme/slideshow/collection"
+    },
+    {
+      "title": "Lagos Space Programme Hits Reset With Fall 2025 Collection",
+      "author": "Joelle Diderich",
+      "publication": "WWD, on Yahoo",
+      "date": "2025-01-26",
+      "type": "review",
+      "url": "https://uk.style.yahoo.com/lagos-space-programme-hits-reset-152556230.html"
+    },
+    {
+      "title": "Lagos Space Programme Wins International Woolmark Prize",
+      "author": "Joelle Diderich",
+      "publication": "WWD, on Yahoo",
+      "date": "2023-05-15",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/lagos-space-programme-wins-international-173252294.html"
+    },
+    {
+      "title": "Lagos Space Programme Wins 2023 International Woolmark Prize",
+      "author": "Bernard Dayo",
+      "publication": "OkayAfrica",
+      "date": "2023-05-16",
+      "type": "article",
+      "url": "https://www.okayafrica.com/lagos-space-programme-wins-2023-international-woolmark-prize/212411"
+    },
+    {
+      "title": "Nigeria's Lagos Space Programme Is Creating New African Narratives Using Historical Crafts and Artifacts",
+      "author": "Sandiso Ngubane",
+      "publication": "Industrie Africa",
+      "date": "2023-01-27",
+      "type": "interview",
+      "url": "https://industrieafrica.com/blogs/imprint/imprint-in-the-spotlight-lagos-space-programme-historical-crafts-artefacts-luxury-fashion"
+    },
+    {
+      "title": "Lagos Space Programme, the Brand Uncovering Nigeria's Queer Legacies",
+      "author": "Madeleine Rothery",
+      "publication": "AnOther",
+      "date": "2024-02-07",
+      "type": "interview",
+      "url": "https://www.anothermag.com/fashion-beauty/15409/lagos-space-programme-adeju-thompson-interview"
+    },
+    {
+      "title": "The Invention of Women",
+      "publication": "University of Minnesota Press, publisher page",
+      "date": "1997-10-01",
+      "type": "article",
+      "url": "https://www.upress.umn.edu/9780816624416/the-invention-of-women/"
+    },
+    {
+      "title": "(1997) The Invention of Women: Making an African Sense of Western Gender Discourses",
+      "publication": "University of Waterloo",
+      "type": "article",
+      "url": "https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/catalogs/educational-catalogue-resources/1997-invention-women-making-african-sense-western-gender"
+    },
+    {
+      "title": "V.Y. Mudimbe and the Re-invention of Africa: A Reading List",
+      "author": "Michael Oshindoro",
+      "publication": "Brittle Paper",
+      "date": "2025-05-15",
+      "type": "article",
+      "url": "https://brittlepaper.com/2025/05/v-y-mudimbe-and-the-re-invention-of-africa-a-reading-list/"
+    }
+  ]
+}

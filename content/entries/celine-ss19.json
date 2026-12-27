@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "celine-ss19",
+  "title": "Celine SS 2019",
+  "subtitle": "Paris La Nuit",
+  "year": 2019,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Hedi Slimane took over a house that many women loved for its calm clothes. His first show was a dark party with tiny dresses, thin black suits and leather jackets, and old customers felt that they had lost their home.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 38,
+          "label": "One Giant Sleeve",
+          "description": "The sleeve swells like a balloon and hides half of the dress."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Cloth Like a Bow",
+          "description": "The polka dot fabric is folded into a huge ribbon."
+        },
+        {
+          "x": 50,
+          "y": 88,
+          "label": "Flat Buckled Boots",
+          "description": "Heavy boots pull the party dress back to the street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Very Thin Tie",
+          "description": "A narrow black line runs down the striped shirt."
+        },
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Striped Shirt",
+          "description": "Fine stripes are the only pattern in the dark suit."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Pleated Trousers",
+          "description": "Two folds give the high waist a little space."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Tied Belt",
+          "description": "The belt is knotted, so the coat follows the body."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Shirt and Tie Below",
+          "description": "A dark tie makes the raincoat look like office wear."
+        },
+        {
+          "x": 54,
+          "y": 46,
+          "label": "Two Rows of Buttons",
+          "description": "The classic front of a trench coat is hardly changed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 24,
+          "label": "White Shoulder",
+          "description": "A pale panel cuts across the black leather jacket."
+        },
+        {
+          "x": 57,
+          "y": 27,
+          "label": "Slanted Zip",
+          "description": "The zip runs diagonally as on a jacket for a motorbike."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "White Belt",
+          "description": "One bright line separates the jacket from the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Striped Jacket",
+          "description": "Black and white lines make a sharp picture of the body."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Belt at the Waist",
+          "description": "The belt sits high and makes the legs look longer."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Narrow Black Trousers",
+          "description": "The legs are drawn as two thin dark lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Leopard Coat",
+          "description": "Large spots cover a straight coat that ends above the knee."
+        },
+        {
+          "x": 57,
+          "y": 25,
+          "label": "Tie Under Leopard",
+          "description": "A thin schoolboy tie calms the loud coat."
+        },
+        {
+          "x": 58,
+          "y": 92,
+          "label": "Silver Shoes",
+          "description": "The shining shoes catch the light of the runway."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Studs on Leather",
+          "description": "Rows of metal points cover the short jacket."
+        },
+        {
+          "x": 32,
+          "y": 33,
+          "label": "Balloon Sleeve",
+          "description": "The full sleeve comes from the fashion of the 1980s."
+        },
+        {
+          "x": 37,
+          "y": 47,
+          "label": "Standing Pockets",
+          "description": "The pockets stick out and widen the narrow hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Black Tie",
+          "description": "The tie disappears nearly completely into the dark suit."
+        },
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Sharp Jacket",
+          "description": "The shoulder is small and the line falls straight."
+        },
+        {
+          "x": 54,
+          "y": 93,
+          "label": "Pointed Shoes",
+          "description": "The long points finish the thin dark figure."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Graphic Bomber",
+          "description": "White shapes on black look like cut paper."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Leather Belt",
+          "description": "The belt holds wide trousers on a small waist."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Trousers With Folds",
+          "description": "The cloth is loose at the hip and narrow at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Striped Fur",
+          "description": "Light and dark rows run around the short fur jacket."
+        },
+        {
+          "x": 49,
+          "y": 19,
+          "label": "Stones at the Collar",
+          "description": "Large jewels close the neck like a necklace."
+        },
+        {
+          "x": 49,
+          "y": 88,
+          "label": "Low Black Boots",
+          "description": "The boots are simple and stand firmly on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 48,
+          "label": "Gold Bubble Skirt",
+          "description": "The shining cloth is gathered and turned under at the hem."
+        },
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Small Leather Jacket",
+          "description": "Plain black leather covers the top of the party dress."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Hat With a Veil",
+          "description": "A little hat sits on the head like a joke from old Paris."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 27,
+          "label": "Pale Fur Jacket",
+          "description": "The short jacket is soft and as light as cream."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Bleached Jeans",
+          "description": "White clouds on blue denim remember the 1980s."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Little Veiled Hat",
+          "description": "The hat turns a pair of jeans into an evening look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 35,
+          "label": "Painted White Shapes",
+          "description": "Loose white marks swim on the dark sequins."
+        },
+        {
+          "x": 62,
+          "y": 42,
+          "label": "Jacket of Sequins",
+          "description": "Thousands of small discs are sewn on by hand."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Boots for Walking",
+          "description": "Flat boots keep the glittering jacket on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Picture in Sequins",
+          "description": "Bright shapes cover the bomber jacket like a modern painting."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Striped Knit Edge",
+          "description": "The ribbed hem comes from a normal sports jacket."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Plain Black Trousers",
+          "description": "Nothing below the waist disturbs the bright picture."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Metal Shine",
+          "description": "The sequin top reflects the light like liquid silver."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Narrow Belt",
+          "description": "A thin belt closes the gap between two shining materials."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Leather Trousers",
+          "description": "The black leather is tight and has a soft light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/celine-ss19/celine-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 41,
+          "label": "Gold Balloon Sleeve",
+          "description": "The sleeve is stiff and stands away from the arm."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Wide Waistband",
+          "description": "A broad band holds the dress firmly in the middle."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Boots With Gold",
+          "description": "Dark flat boots stop the dress from becoming too sweet."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Celine",
+    "designer": "Hedi Slimane",
+    "era": "2010s",
+    "politics": "Feminism & The Gaze | Against the Fashion System",
+    "theories": "Consumer Culture & Capitalism | Feminist Theory & the Gaze",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Sequins, Crystals & Shine | Fur & Shearling",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Linear Elongation | Compressed Proportions",
+    "format": "Runway",
+    "moment": "New Creative Director | Controversy"
+  },
+  "notes": {
+    "provenance": "Phoebe Philo designed Celine for ten years and made it a favourite of women who wanted calm, adult clothes. After she left, the owner LVMH gave the house to Hedi Slimane. He had changed menswear at Dior Homme, and later he had built up Saint Laurent for a rival group.\n\nBefore anybody saw a dress, there were signs. The accent disappeared from the name of the house, and the pictures of the old collections disappeared from its public account.\n\nThe show took place in Paris at the end of September 2018, in a black hall that was built near the Invalides. It began with two drummers of the Republican Guard. Then a construction of mirrors opened like a music box, and the band La Femme played. The title was Paris La Nuit, which means Paris at night.\n\nThere were 96 looks for women and men, and it was the first menswear in the history of the house. The girls wore very short dresses with sequins, bows and huge sleeves, small hats with veils and flat boots. The boys wore thin black suits, thin ties and dark glasses. The house said that the men's clothes were unisex and would be sold to women too. Works by the artist Christian Marclay appeared on bags and jackets, and many pieces were embroidered by hand.\n\nThe reactions were hard. Many people compared the show with Slimane's Saint Laurent, and others said that nearly all of the models were white.",
+    "strategy": "LVMH did not hire Hedi Slimane to protect the past. It hired him because he had done the same work for a rival. Under him Saint Laurent had grown to a business of about one billion dollars, with a look that changed little from season to season.\n\nThe plan for Celine was larger than a new wardrobe. Menswear was added, so the house could sell to twice as many people. A new spelling of the name, without the accent, told everybody that a new time had begun. The narrow black suits, the leather jackets and the boots in this show are not seasonal ideas. They are products that can stay for years, and this is where the money is.\n\nThe price of the plan was the old customer. Women who had bought Celine for years wrote angry comments in public. For the group this was probably acceptable, because loyal customers are good, but new ones are needed to grow.\n\nThe later numbers support the group. One Celine company reported sales of 494 million euros in 2018, 611 million in 2019, 409 million in the first year of the pandemic and 728 million in 2021. This may not include the whole house. At the end of 2022 other estimates were already above two billion euros.\n\nThese figures come from a private part of a large group, so they are not complete. Our verdict is that the show was a cold decision and a very successful one. Celine lost a community and won a market.",
+    "critique": "This show is not bad. It is familiar, and for a first show that is a serious problem.\n\nThe clothes themselves are well made. The coat in look 3 is a perfect beige trench, and the black suits in look 2 and look 8 have a line that very few tailors can draw. The dress in look 1 is funny, because its sleeve is almost larger than the girl. Look 14, with sequins in the shapes of an abstract painting, shows real handwork on a simple bomber jacket.\n\nBut we had seen this girl and this boy before, in the same thin legs and the same bad mood. Slimane does not ask what Celine is. He brings his own world in a suitcase and changes the sign on the door.\n\nThe loss is large because of what was there before. The old Celine made clothes for a woman who goes to work, thinks and pays her own bills. In look 11 and look 16 the woman is young, very thin and ready for a party, and the dress ends high on the leg. Both women may exist. The question is why the second one always has to replace the first.\n\nSlimane answered that people had said the same when he came to Saint Laurent, and that some may simply dislike a man who draws for women. The second half is too easy. The complaint was about the clothes, and also about a cast that was almost completely white.\n\nWe respect his discipline. He does one thing, and he does it better than all who copy him. But discipline is not the same as curiosity.",
+    "theory": "Albert O. Hirschman was an economist who was born in Berlin in 1915, fled from the Nazis and later worked in the United States. In 1970 he published a short book called Exit, Voice, and Loyalty. It asks what people do when something they like becomes worse.\n\nThere are two answers. The first is exit, which means that we leave. The second is voice, which means that we complain and hope that things will change. Think of the bakery on the corner. When the bread is no longer good, we can walk to another bakery, or we can tell the baker. Loyalty decides which way we choose. The person who has bought bread there for twenty years will speak before leaving.\n\nThe first show of Slimane is a clear case, because the change was visible in one evening. For ten years Celine had customers with a strong feeling for the house. When the short dress with the giant sleeve in look 1 came out, many of them used their voice. They wrote angry comments and shared pictures of the old collections. They did this because they were loyal. A person without any feeling for Celine would have said nothing.\n\nBut a voice needs somebody who listens, and here nobody had to. The house expected exit, because it already had other customers in mind. The thin suit in look 8 invites men who had never bought anything at Celine. The sequin jacket in look 13 speaks to a girl who was still in school when the old Celine began.\n\nThe model has gaps. Scholars have added a third answer, which is neglect. People stay, but they stop caring. Hirschman also does not tell us exactly how a person chooses. And clothes differ from bread, because the old ones do not disappear. Many women kept wearing what they had bought before, and this is a quiet kind of loyalty that no shop can count."
+  },
+  "vibes": [
+    "first show at a house",
+    "short and tight",
+    "sharp tailoring",
+    "punk, grunge and club culture",
+    "decade revival"
+  ],
+  "photo_credit": "Kim Weston-Arnold",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-ready-to-wear/celine/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Celine Spring 2019 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2018-09-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-ready-to-wear/celine"
+    },
+    {
+      "title": "Celine Spring 2019 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2018-09-28",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-ready-to-wear/celine/slideshow/collection"
+    },
+    {
+      "title": "Hedi's Celine was a dressed up riposte to streetwear's stranglehold",
+      "author": "Dean Mayo Davies",
+      "publication": "Dazed",
+      "date": "2018-09-29",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/41614/1/hedi-slimane-first-celine-show-paris-fashion-week-review-spring-summer-2019"
+    },
+    {
+      "title": "Hedi Slimane responds to criticism of his debut Celine show",
+      "publication": "Dazed",
+      "date": "2018-10-05",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/41712/1/hedi-slimane-celine-ss19-show-criticism-paris-pfw"
+    },
+    {
+      "title": "What Did People Really Think of Hedi Slimane's First CELINE Collection?",
+      "author": "Jack Stanley",
+      "publication": "Hypebeast",
+      "date": "2018-10-01",
+      "type": "article",
+      "url": "https://hypebeast.com/2018/10/hedi-slimane-celine-phoebe-philo-reactions-what-people-thought"
+    },
+    {
+      "title": "Philophiles versus Slimaniacs in fashion's new civil war",
+      "publication": "FashionUnited",
+      "date": "2018-10-02",
+      "type": "article",
+      "url": "https://fashionunited.com/news/fashion/philophiles-versus-slimaniacs-in-fashion-s-new-civil-war/2018100223806"
+    },
+    {
+      "title": "Celine's sales are about to exceed 2 billion euros",
+      "author": "Lorenzo Salamone",
+      "publication": "nss magazine",
+      "date": "2022-12-12",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/31655/celine-revenue"
+    },
+    {
+      "title": "Celine's apotheosis by Hedi Slimane",
+      "author": "Laura Pérez",
+      "publication": "Highxtar",
+      "date": "2022-12-14",
+      "type": "article",
+      "url": "https://highxtar.com/en/celines-apotheosis-by-hedi-slimane/"
+    },
+    {
+      "title": "Exit, Voice, and Loyalty",
+      "author": "David Lowery",
+      "publication": "International Encyclopedia of the Social Sciences, on Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/exit-voice-and-loyalty"
+    },
+    {
+      "title": "Magnificent Trespasser",
+      "author": "Robert Kuttner",
+      "publication": "The American Prospect",
+      "date": "2012-12-12",
+      "type": "article",
+      "url": "https://prospect.org/2012/12/12/magnificent-trespasser/"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "koizumi-aw19",
+  "title": "Tomo Koizumi AW 2019",
+  "subtitle": "The First Show",
+  "year": 2019,
+  "season": "AW",
+  "published": "2026-12-27",
+  "summary_plain": "A designer from Tokyo came to New York with three boxes of ruffled dresses and no shop, no employees and no investor. A few days later his giant clouds of colour were the happiest and most photographed clothes of the week.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 18,
+          "y": 28,
+          "label": "Sleeves Like a Cloud",
+          "description": "The violet sleeves are wider than the rest of the dress."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Band of Orange",
+          "description": "A warm stripe glows between pink and pale blue."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Soft Blue Hem",
+          "description": "The last rows of ruffles stand away from the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "A Large Red Heart",
+          "description": "The heart is made only with the colour of the ruffles."
+        },
+        {
+          "x": 27,
+          "y": 40,
+          "label": "Many Colours on One Sleeve",
+          "description": "Blue, violet and pink change within a few centimetres."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Bands at the Hem",
+          "description": "Dark pink closes the short dress like a frame."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 19,
+          "label": "Ruffled Straps",
+          "description": "Two thick bunches of ruffles stand on the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Smooth Red Waist",
+          "description": "A plain band lets the eye rest between two storms."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Coral Skirt",
+          "description": "One strong colour shows how deep the folds are."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 23,
+          "label": "Violet Short Sleeve",
+          "description": "The round sleeve sits on the shoulder like a flower."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Yellow in the Middle",
+          "description": "A pale yellow block brings light into the violet top."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "White Bell Skirt",
+          "description": "The skirt opens like a bell made of paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Statue of Liberty",
+          "description": "The printed T-shirt is a small greeting to New York."
+        },
+        {
+          "x": 32,
+          "y": 27,
+          "label": "Ruffles on a T-Shirt",
+          "description": "Orange clouds replace the normal sleeve of the shirt."
+        },
+        {
+          "x": 46,
+          "y": 44,
+          "label": "Red Runs Into White",
+          "description": "The dark red ends in a point on the pale skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Black Stripe in White",
+          "description": "A dark line divides the pale dress into two halves."
+        },
+        {
+          "x": 46,
+          "y": 20,
+          "label": "See-Through Collar",
+          "description": "Thin cloth shows how light the material is."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Loose Tulle Below",
+          "description": "Straight pieces of tulle hang out under the ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 29,
+          "label": "Face on the Shirt",
+          "description": "The famous statue looks out between two pale sleeves."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Peach Coloured Edge",
+          "description": "A warm border lights up the grey and brown skirt."
+        },
+        {
+          "x": 80,
+          "y": 73,
+          "label": "Train of Ruffles",
+          "description": "The back of the skirt runs over the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Deep Blue Cape",
+          "description": "The cape hides the arms and makes one large shape."
+        },
+        {
+          "x": 22,
+          "y": 34,
+          "label": "Yellow Border",
+          "description": "A bright line draws the edge like a thick pencil."
+        },
+        {
+          "x": 51,
+          "y": 53,
+          "label": "Green Centre",
+          "description": "The small green skirt looks out from the blue cave."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 27,
+          "label": "Two Colour Sleeves",
+          "description": "The sleeves change from hot pink to dark violet."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Statue With a Mouth",
+          "description": "A strange open mouth is placed on the printed face."
+        },
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Skirt as a Balloon",
+          "description": "The orange skirt is far wider than the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Violet Shoulders",
+          "description": "Small ruffles sit on the shoulders like fresh flowers."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Beige Band",
+          "description": "A quiet colour separates the violet from the pink."
+        },
+        {
+          "x": 26,
+          "y": 80,
+          "label": "Red Bundles",
+          "description": "Thick red ruffles grow at the side of the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 25,
+          "label": "Green Inside Pink",
+          "description": "A stripe of green runs through the pink sleeve."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Printed Statue",
+          "description": "The flat picture sits between very deep ruffles."
+        },
+        {
+          "x": 30,
+          "y": 88,
+          "label": "Orange at the Floor",
+          "description": "The long skirt becomes warmer near the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 20,
+          "label": "Pale Shoulders",
+          "description": "The neckline begins almost white and turns quickly to green."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Narrow in the Middle",
+          "description": "The rows are shorter here, so the waist can be seen."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Green Skirt",
+          "description": "One bright green covers the floor like grass."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 35,
+          "label": "Perfectly Round Sleeve",
+          "description": "Arm and body disappear together in one circle."
+        },
+        {
+          "x": 24,
+          "y": 51,
+          "label": "Yellow Cuffs",
+          "description": "Bright yellow marks the place where the hands begin."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Lilac Centre",
+          "description": "A soft shadow of lilac gives the ball some depth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Orange at the Neck",
+          "description": "The first rows are as warm as a morning sky."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Blue in the Middle",
+          "description": "Cool rows cross the round dress like a horizon."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Red at the Edge",
+          "description": "The last row closes the egg shape with strong red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Neon Yellow Top",
+          "description": "The small top shines more than any other part."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Orange Waist",
+          "description": "A band of orange holds two different clouds together."
+        },
+        {
+          "x": 45,
+          "y": 92,
+          "label": "Red at the End",
+          "description": "The long skirt finishes in a small red pool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/koizumi-aw19/koizumi-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 25,
+          "label": "Circle Around the Arm",
+          "description": "Green, white and yellow rings turn the arm into a disc."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Blue Bundles",
+          "description": "Pale blue ruffles are packed closely around the body."
+        },
+        {
+          "x": 78,
+          "y": 75,
+          "label": "Endless Red Train",
+          "description": "A thick red band follows the wearer like a river."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Tomo Koizumi",
+    "designer": "Tomo Koizumi",
+    "era": "2010s",
+    "politics": "Against the Fashion System | Globalisation & Mixed Cultures",
+    "theories": "Camp and Kitsch Subversion | Craft and Technology | Globalisation and Diaspora",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers",
+    "geography": "New York",
+    "anatomy": "Monolithic Massing | Geometric Abstraction | Architectural Shielding and Armour",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Before February 2019 Tomo Koizumi was known in Japan, where he made costumes for pop stars. In the rest of the world hardly anybody knew the name. Then the designer Giles Deacon saw the dresses on Instagram and showed them to the stylist Katie Grand, and she decided that they needed a runway.\n\nEverything happened within a few weeks. Marc Jacobs lent the basement of his shop on Madison Avenue. Guido Palau did the hair and Pat McGrath did the make-up. Koizumi arrived in New York five days before the show with three boxes, and some of the dresses in them were older pieces.\n\nThe floor was covered with black and white squares, and the guests stood close to the clothes. The show had 28 looks. Nearly all were made of ruffled polyester organza, a thin and stiff cloth, in colours that melt into each other. There were short round dresses, long gowns, and T-shirts with a picture of the Statue of Liberty and ruffles on the sleeves.\n\nKoizumi named very different sources. He spoke of the couturier Roberto Capucci, of the performer Leigh Bowery, of the comic heroine Sailor Moon and of the large flower wreaths that are placed at Japanese funerals.\n\nModels such as Bella Hadid, Joan Smalls and Karen Elson took part. The actor Gwendoline Christie closed the show in a huge gown of yellow, green, blue, pink and red, and moved in it like a performer on a stage.",
+    "strategy": "Most young labels first make something that they can sell and then look for attention. Tomo Koizumi did it the other way around.\n\nThe business behind the show was tiny. The studio was a room of less than ten square metres in the flat of his sister in Tokyo. He had no employees, no shop and no investor. One gown took about a week. So it was impossible to answer a large order, and the show did not pretend anything else.\n\nWhat the show produced was fame, and fame was then used carefully. The dresses were made only when somebody ordered one, and most of the private customers lived in the United States. Museums bought pieces. He made a dress for the Met Gala, he was among the winners when the LVMH Prize was shared in 2020, and the house of Pucci later invited him to design a collection. He also made eight wedding looks with a Japanese company. In Japan they can be rented, and in other countries they cost about 6,000 dollars and more.\n\nThe material helps too. Polyester organza is cheap and comes in very many colours, so the value of the dress lies almost completely in the idea and in the hours of work.\n\nWe found no sales figures, and the company does not publish any. Our verdict is that this is a good business only because it stays small. One pair of hands cannot dress the world, but one pair of hands can become impossible to replace.",
+    "critique": "This show makes people happy, and we do not think that this is a small thing.\n\nKoizumi has only one idea, which is the ruffle. But he uses it as a painter uses a brush. In look 14 the rows of colour turn a dress into a round sunset. In look 2 a red heart appears out of pink and violet clouds. In look 8 a blue cape with a yellow border looks like a creature that has just decided to become clothing. The shapes are simple circles and rectangles, and because of this they are strong from far away.\n\nThere is also a clever side. The T-shirts with the Statue of Liberty in look 5 and look 9 tell us that this visitor from Tokyo has understood where he is. They bring the dream down to a level where we could imagine wearing it with jeans.\n\nThe weak point is the material. Polyester is plastic, and a dress like this uses very many metres of it. It is beautiful, but we should not call it innocent.\n\nA second question is what comes next. A ruffle can surprise us once. In the long pink dress in look 10 we already see how it can become only decoration, because the shape below it is ordinary.\n\nWe also liked how the show was made. Famous people gave their time to a person without power, and the clothes did not lose their strange character in this company. In a week full of careful trousers, the bravest person was the one with three boxes and no plan for a shop.",
+    "theory": "Gaston Bachelard was a French philosopher who first worked with chemistry and physics. In 1958 he published The Poetics of Space, a book about the places in which we dream. He writes about houses, but also about drawers, nests, shells and corners.\n\nHis question is not how large a room is. He asks how it feels from inside. A child under a blanket with a small lamp is in a tiny space, and at the same time it is in a cave, a ship or another planet. Bachelard says that this large feeling does not come from the room. Immensity, he writes, is something within ourselves. He also has a chapter about round things, because what is round seems to be complete and closed, like an egg or a nest.\n\nThe dresses of Koizumi can be read as such places. The dress in look 14 is round like an egg, and only the head, the hands and the legs look out. The white and lilac dress in look 13 also has no waist and no edges, so the body seems to live in it and not only to wear it. Koizumi himself has compared the ruffles with armour, and this fits, because a shell is soft for the animal inside and hard for everybody else. In the gown of look 16 the circle around the arms is wider than a door. The person in it takes a whole room along.\n\nThe limits are clear. Bachelard wrote about images in poems and not about real objects, and his houses are quiet, while this show was loud and full of cameras. A dress is also not a home. You cannot sit down easily in it, and you cannot be alone in it.\n\nBut the comparison explains the joy. These clothes do not make the wearer thinner, richer or more correct. They give the wearer more space, and in a crowded city this may be the greatest luxury."
+  },
+  "vibes": [
+    "oversized shapes",
+    "bold colour",
+    "handcraft",
+    "first ever show",
+    "grand evening gowns"
+  ],
+  "photo_credit": "Armando Grillo / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Tomo Koizumi Fall 2019 Ready-to-Wear Collection",
+      "author": "Steff Yotka",
+      "publication": "Vogue Runway",
+      "date": "2019-02-08",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi"
+    },
+    {
+      "title": "Tomo Koizumi Fall 2019 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-02-08",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/tomo-koizumi/slideshow/collection"
+    },
+    {
+      "title": "NYFW AW19: Tomo Koizumi",
+      "author": "Robyn Ngan",
+      "publication": "The Glass Magazine",
+      "date": "2019-02-12",
+      "type": "review",
+      "url": "https://theglassmagazine.com/nyfw-aw19-tomo-koizumi/"
+    },
+    {
+      "title": "Tokyo Studio Visit With Tomo Koizumi",
+      "author": "Misty White Sidell",
+      "publication": "WWD, on Yahoo",
+      "date": "2019-05-01",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/tokyo-studio-visit-tomo-koizumi-040144459.html"
+    },
+    {
+      "title": "Fashion Wunderkind Tomo Koizumi Just Launched a Bridal Collection at New York Fashion Week",
+      "author": "Carrie Goldberg",
+      "publication": "Harper's Bazaar, on Yahoo",
+      "date": "2020-09-17",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/fashion-wunderkind-tomo-koizumi-just-121400552.html"
+    },
+    {
+      "title": "Tomo Koizumi's Fashion Fairy Tale Has Led Him to a New Pucci Collaboration",
+      "author": "Barry Samaha",
+      "publication": "Harper's Bazaar, on Yahoo",
+      "date": "2020-09-28",
+      "type": "article",
+      "url": "https://www.yahoo.com/news/tomo-koizumis-fashion-fairy-tale-215200713.html"
+    },
+    {
+      "title": "The Origin of Tomo Koizumi's Beauty as Seen in the Frilly Dresses That Fascinate the World",
+      "author": "Monzen Naoko",
+      "publication": "Tokyo Updates, Tokyo Metropolitan Government",
+      "date": "2022-08-01",
+      "type": "interview",
+      "url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-716/"
+    },
+    {
+      "title": "Gaston Bachelard's The Poetics of Space",
+      "publication": "Collectionation",
+      "type": "article",
+      "url": "https://sites.google.com/view/collectionation/gaston-bachelards-the-poetics-of-space"
+    },
+    {
+      "title": "The Poetics of Space",
+      "publication": "Penguin Random House, publisher page",
+      "type": "article",
+      "url": "https://www.penguinrandomhouse.com/books/316841/the-poetics-of-space-by-gaston-bachelard/9780143107521/"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "valentino-ss16",
+  "title": "Valentino SS 2016",
+  "subtitle": "Wild, Tribal Africa",
+  "year": 2016,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "Maria Grazia Chiuri and Pierpaolo Piccioli wanted to speak about refugees and tolerance. They did it with beads, bones and fringe from an imagined Africa, worn mostly by white models with cornrows, and the message was lost in the anger.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Necklace Like Teeth",
+          "description": "White pieces of ceramic lie around the neck like teeth or shells."
+        },
+        {
+          "x": 33,
+          "y": 51,
+          "label": "Small Chain Bag",
+          "description": "A dark green bag hangs low from a thin chain."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Three Soft Tiers",
+          "description": "The yellow silk is gathered in rows from the neck to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 20,
+          "label": "White Pieces at the Neck",
+          "description": "The pale necklace stands out against the dark dress."
+        },
+        {
+          "x": 38,
+          "y": 37,
+          "label": "Embroidered Sleeve",
+          "description": "Small patterns cover the sleeve like a woven carpet."
+        },
+        {
+          "x": 34,
+          "y": 51,
+          "label": "Feathers at the Wrist",
+          "description": "Thin feathers close the sleeve and move with the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Studs in Triangles",
+          "description": "Small gold studs draw a strict pattern on black leather."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Long Leather Fringe",
+          "description": "Thin strips fall from the cape and swing with every step."
+        },
+        {
+          "x": 50,
+          "y": 81,
+          "label": "Fringe at the Hem",
+          "description": "The skirt ends in the same black strips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-04.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 21,
+          "label": "Collar of Beads",
+          "description": "The beads lie flat around the neck like a wide ring."
+        },
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Plain Black Blouse",
+          "description": "The quiet cloth lets the collar speak alone."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Lines of Studs",
+          "description": "Tiny metal points run down the long skirt in rows."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "White Squares on Top",
+          "description": "The lightest pieces are placed close to the face."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Dress Made of Squares",
+          "description": "Every small square has its own pattern and its own texture."
+        },
+        {
+          "x": 60,
+          "y": 85,
+          "label": "Red at the Hem",
+          "description": "Strong red pieces give weight to the end of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Two Leather Belts",
+          "description": "The straps hold the long loose dress at the waist."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "One Orange Square",
+          "description": "A bright patch shines between olive green and plum."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Panels of Lace",
+          "description": "Lace and closed cloth change places down the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Tie-Dye Anorak",
+          "description": "The clouds of green and brown look like camouflage."
+        },
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Studs on the Shoulder",
+          "description": "Small metal points turn a rain jacket into something precious."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Skirt of Fringe",
+          "description": "Long leather strips hang below the short sporty jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-08.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 32,
+          "label": "Simple White Shirt",
+          "description": "A cotton shirt makes the rich skirt easy to wear."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Belt With Beads",
+          "description": "Small beads in many colours close the waist."
+        },
+        {
+          "x": 33,
+          "y": 76,
+          "label": "Black Backpack",
+          "description": "The bag belongs to a traveller and not to a ball."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Animals Between Leaves",
+          "description": "Red and brown plants cover the blouse like wallpaper."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Embroidered Bands",
+          "description": "Strips of handwork run around the long skirt."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Fringe at the Side",
+          "description": "Thin leather strings hang down beside the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Tooled Leather Top",
+          "description": "Pictures are pressed into the brown leather by hand."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Animal Print Skirt",
+          "description": "The green and gold pattern grows larger near the floor."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Brown Leather Bag",
+          "description": "The bag repeats the pressed pattern of the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Embroidered Jacket",
+          "description": "The short jacket is covered with thread and small beads."
+        },
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Fringe at the Waist",
+          "description": "The edge of the jacket ends in moving strings."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Giraffe in Orange",
+          "description": "Large orange shapes repeat the skin of a giraffe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Ring of Metal",
+          "description": "A stiff ring lies around the neck instead of a chain."
+        },
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Leaves on Olive Cloth",
+          "description": "Large pale leaves are printed on the long dress."
+        },
+        {
+          "x": 68,
+          "y": 38,
+          "label": "Very Wide Sleeve",
+          "description": "The sleeve opens like a wing when the arm moves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-13.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 21,
+          "label": "Black Feathers",
+          "description": "Feathers cover the shoulder and soften the dark leather."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Leather in Pleats",
+          "description": "The leather is so thin that it can be folded like silk."
+        },
+        {
+          "x": 35,
+          "y": 52,
+          "label": "Small Brown Bag",
+          "description": "A little bag with a flap hangs at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 38,
+          "label": "Camouflage Coat",
+          "description": "A coat from the army is worn open over a soft dress."
+        },
+        {
+          "x": 49,
+          "y": 19,
+          "label": "White Necklace Again",
+          "description": "The pale teeth return above the green coat."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Printed Long Dress",
+          "description": "Small patterns in calm colours fall to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Fine Pleats at the Neck",
+          "description": "The plum cloth is folded as thin as paper."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "High Waist",
+          "description": "The pleats meet under the chest and then run free."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Loose Side Panel",
+          "description": "One long piece follows the walk like a small train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-ss16/valentino-ss16-16.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 21,
+          "label": "White Feather Collar",
+          "description": "Soft feathers frame the neck above the dark beads."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Beaded Top",
+          "description": "Beads in small shapes cover the body closely."
+        },
+        {
+          "x": 47,
+          "y": 90,
+          "label": "Laced Sandals",
+          "description": "Leather straps climb up the leg as on a Roman soldier."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Valentino",
+    "designer": "Maria Grazia Chiuri | Pierpaolo Piccioli",
+    "era": "2010s",
+    "politics": "Colonialism & Diaspora | Race & Representation",
+    "theories": "Post-Colonial Critique | Globalisation and Diaspora | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Feathers & Organic Matter | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape | Pleat and Fold Architecture",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "In the summer of 2015 many thousands of people crossed the Mediterranean in small boats and arrived in the south of Italy. Maria Grazia Chiuri and Pierpaolo Piccioli, the two designers of Valentino, said that this collection came from there. They wanted to say that each person who arrives is an individual, and that cultures become richer when they meet.\n\nThe show took place in Paris in October 2015, with bongo drums in the music. The notes for the guests called the theme wild, tribal Africa. On its public account the house used the words primitive, tribal, spiritual and regal.\n\nThe clothes were made with great patience. There were strips of studded leather, dresses with long fringe, tiny beads in patterns that came from the Masai, feathers, raffia and tie-dye in the colours of camouflage. The necklaces looked like teeth, bones or shells and were made of white ceramic. The sandals had heels of carved ebony. The designers also thought of Picasso and Braque, who had borrowed from African art a century earlier.\n\nMany of the models wore their hair in cornrows or in thin dreadlocks. Of almost 90 looks, eight were worn by Black models. The anger began on the same day. Some weeks later, at a conference in New York, Piccioli answered that the collection was not about Africa but about tolerance, and Chiuri accepted that the intention of a designer can be lost.",
+    "strategy": "Valentino was one of the fastest growing houses of its time. In 2012, when the investors of Mayhoola bought it, the sales were about 370 million euros. In 2015 they were 987 million, 48 per cent more than in the year before. The operating profit before depreciation rose from 98.5 million to 180.2 million euros.\n\nThese numbers explain the clothes. The house did not sell its growth with a logo. It sold the idea of handwork, of dresses that need weeks. Every bead and every leather strip in this collection repeats this promise, and it helps to defend a very high price. Half of the sales came from accessories, and here the show was very practical. Small chain bags, leather bags with tooled pictures and studded sandals walked beside the evening dresses, so the customer who cannot buy the gown finds something else.\n\nThe risk was the subject. A house with 160 shops around the world talks to customers from many cultures, and a careless word reaches all of them on the same day. Here the word was primitive.\n\nWe found no sign that the anger hurt the sales, and nobody has published a figure for this collection. In the spring of 2016 the house said that it wanted to reach one billion euros within five years.\n\nOur verdict is that the product plan was excellent and the communication was poor. The clothes were ready for the world, and the text that explained them was not.",
+    "critique": "This is a beautiful collection with a bad idea in its middle.\n\nThe beauty is easy to prove. Look 5 is made of dozens of small squares, and every square has another texture, but the dress still falls like one piece. In look 15 the plum cloth is folded so finely that it seems to be liquid. Look 13 puts pleated leather under black feathers and stays light. This kind of work is rare in ready-to-wear.\n\nThe bad idea is that Africa appears here as a mood. A continent with more than fifty countries becomes beads, fringe and a necklace of false teeth, as in look 1. The word primitive makes it worse, because it was used for a long time to say that some people are behind others.\n\nThe casting is the clearest mistake. The designers wanted to welcome people from Africa, and then they gave almost all of the clothes, and the braided hair too, to white models. We believe that the good intention was real. But an invitation is strange when the guests are missing.\n\nIt is also a pity for the clothes, because many of them did not need the story. The white shirt in look 8 and the camouflage coat in look 14 speak about travel in a simple and modern way. With another text and another cast, this could have been one of the great collections of the decade. Now it is mostly an example of what to avoid.",
+    "theory": "V. Y. Mudimbe was a philosopher and novelist who was born in the Belgian Congo in 1941 and later taught in the United States. In 1988 he published The Invention of Africa. The title sounds strange, because a continent cannot be invented. But Mudimbe means the picture of it.\n\nFor centuries, he says, travellers, missionaries and scholars from Europe wrote about Africa, and each of them had read the others. Together these texts form what he calls the colonial library. It decides what people expect to find before they arrive. A small example is a holiday. We look at a hundred pictures of a beach, then we travel there and take the same picture again, and the village behind the beach is not in it.\n\nThe collection of Valentino takes its books from this library. The white necklace in look 1 looks like teeth or bones, because in old adventure stories Africa is a place of hunters. The animals and leaves on the blouse in look 9 and the giraffe pattern in look 11 come from the same shelf, because there Africa is first of all nature and only later people. Even the path through Picasso and Braque fits. They also met African objects in Europe, far from those who made them.\n\nThe designers wanted to say something kind. Mudimbe helps us to see why kindness was not enough. The words tribal and primitive were already in the library, and the house borrowed them without asking who wrote them.\n\nThere are limits. Mudimbe wrote about knowledge and not about dresses, and he also knew that nobody can simply leave the library, because African thinkers had to use its language too. So the answer cannot be that Europeans must never look at Africa. A better answer would be to read other books, and to let the people from the place speak and walk."
+  },
+  "vibes": [
+    "handcraft",
+    "jewellery and metal details",
+    "grand evening gowns",
+    "animals and nature",
+    "clashing mixes"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/valentino/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Valentino Spring 2016 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2015-10-06",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/valentino"
+    },
+    {
+      "title": "Valentino Spring 2016 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2015-10-06",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/valentino/slideshow/collection"
+    },
+    {
+      "title": "Valentino show inspired by 'wild Africa' sparks controversy",
+      "author": "Ted Stansfield",
+      "publication": "Dazed",
+      "date": "2015-10-06",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/26895/1/valentino-show-inspired-by-wild-africa-sparks-controversy"
+    },
+    {
+      "title": "Why it's time fashion ditched its 'tribal' inspirations",
+      "author": "Emma Hope Allwood",
+      "publication": "Dazed",
+      "date": "2015-10-08",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/26900/1/why-it-s-time-fashion-ditched-its-tribal-inspirations"
+    },
+    {
+      "title": "Valentino Says That 'Primitive' Africa-Inspired Collection Was Really About Tolerance",
+      "publication": "Yahoo Style",
+      "date": "2015-10-29",
+      "type": "article",
+      "url": "https://www.yahoo.com/style/valentinos-creative-directors-explain-their-132115333.html"
+    },
+    {
+      "title": "Valentino touches the billion dollar mark in annual sales",
+      "publication": "FashionUnited",
+      "date": "2016-03-02",
+      "type": "article",
+      "url": "https://fashionunited.in/news/business/valentino-touches-the-billion-dollar-mark-in-annual-sales2/2016030213210"
+    },
+    {
+      "title": "V.Y. Mudimbe and the Re-invention of Africa: A Reading List",
+      "author": "Michael Oshindoro",
+      "publication": "Brittle Paper",
+      "date": "2025-05-15",
+      "type": "article",
+      "url": "https://brittlepaper.com/2025/05/v-y-mudimbe-and-the-re-invention-of-africa-a-reading-list/"
+    },
+    {
+      "title": "Literature Professor Valentin-Yves Mudimbe Passes Away",
+      "publication": "Duke University, Program in Literature",
+      "date": "2025-04-25",
+      "type": "article",
+      "url": "https://literature.duke.edu/news/literature-professor-valentin-yves-mudimbe-passes-away"
+    }
+  ]
+}

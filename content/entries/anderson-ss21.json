@@ -1,0 +1,488 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "anderson-ss21",
+  "title": "JW Anderson SS 2021",
+  "subtitle": "Show in a Box",
+  "year": 2021,
+  "season": "SS",
+  "published": "2026-12-27",
+  "summary_plain": "In the summer of 2020 nobody could travel to a fashion show. Jonathan Anderson put his show into a box with cards, pressed flowers, pieces of cloth and paper masks and sent it to the guests by post.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Collar of a Raincoat",
+          "description": "The top of an old coat closes high under the chin."
+        },
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Different Browns",
+          "description": "Pieces of several raincoats are sewn next to each other."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "Cape With Sleeves",
+          "description": "The sleeves hang open and turn the coat into a cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-02.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Round Cream Cape",
+          "description": "The cape falls over the arms like a large shell."
+        },
+        {
+          "x": 46,
+          "y": 43,
+          "label": "Black Buttons",
+          "description": "Dark buttons make the pale coat look strict."
+        },
+        {
+          "x": 42,
+          "y": 70,
+          "label": "Points of Black Cloth",
+          "description": "Loose ends hang from the front like torn curtains."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Coat of Lace",
+          "description": "Holes and flowers make the long coat light."
+        },
+        {
+          "x": 36,
+          "y": 62,
+          "label": "Pocket Like a Bag",
+          "description": "The brown pocket is larger than a whole newspaper."
+        },
+        {
+          "x": 38,
+          "y": 83,
+          "label": "Balloon Trousers",
+          "description": "The trousers are gathered at the end like a sack."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 54,
+          "label": "Blue Pom-Poms",
+          "description": "Soft balls hang along the edge like fruit."
+        },
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Quiet Beige Knit",
+          "description": "The plain front makes the blue balls stronger."
+        },
+        {
+          "x": 43,
+          "y": 70,
+          "label": "Wide Pale Trousers",
+          "description": "The simple trousers could be worn on every day."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-05.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Flowers From a Wall",
+          "description": "The fabric looks like old wallpaper from a grandmother."
+        },
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Black Panel",
+          "description": "A dark piece covers one side of the collar."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Triangular Pockets",
+          "description": "Two black pockets stand out like small tents."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 64,
+          "label": "Circles on the Stomach",
+          "description": "The stripes begin to turn like waves in water."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Red and Yellow Stripes",
+          "description": "The strong lines run around the body like a school scarf."
+        },
+        {
+          "x": 22,
+          "y": 95,
+          "label": "Sleeves on the Floor",
+          "description": "The sleeves are longer than the person who wears them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Drawn Face on Cotton",
+          "description": "A large blue portrait covers the front of the shirt."
+        },
+        {
+          "x": 33,
+          "y": 62,
+          "label": "Black Half Skirt",
+          "description": "A stiff dark piece grows out of one side."
+        },
+        {
+          "x": 64,
+          "y": 62,
+          "label": "Yellow Triangle",
+          "description": "A bright piece of another shirt is added at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Open Black Knit",
+          "description": "The holes are large enough for a finger."
+        },
+        {
+          "x": 28,
+          "y": 64,
+          "label": "Cuffs Like Pillows",
+          "description": "Thick rolls of wool hide the hands completely."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Knit to the Floor",
+          "description": "The sweater goes on until it becomes a dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Black Satin Collar",
+          "description": "The shining collar comes from an evening suit."
+        },
+        {
+          "x": 46,
+          "y": 46,
+          "label": "Two Small Buttons",
+          "description": "The classic front of the coat stays simple and correct."
+        },
+        {
+          "x": 38,
+          "y": 62,
+          "label": "Opening at the Side",
+          "description": "A long cut shows the black trousers below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-10.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 30,
+          "label": "Extra Collar",
+          "description": "A second piece of knit falls from the neck like a scarf."
+        },
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Knitted Square",
+          "description": "Small pillows are sewn on the sweater like pockets."
+        },
+        {
+          "x": 45,
+          "y": 78,
+          "label": "Wide Black Trousers",
+          "description": "The dark trousers let the red sweater speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Eye on the Hip",
+          "description": "The drawn face is as tall as the whole cardigan."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Hair in Red Lines",
+          "description": "The hair of the portrait covers the chest."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Fringe at the End",
+          "description": "Orange threads hang down from the hem to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Small High Collar",
+          "description": "The strict collar comes from a shirt for a ceremony."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Cut Out Leaves",
+          "description": "Holes in the cloth draw a plant along the body."
+        },
+        {
+          "x": 34,
+          "y": 92,
+          "label": "Two Long Tails",
+          "description": "The shirt lies on the floor like a wedding dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Ring on the Zip",
+          "description": "The large zip pull is a sign of the brand."
+        },
+        {
+          "x": 42,
+          "y": 47,
+          "label": "Orange Pocket",
+          "description": "The jacket has a new colour for every part."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Patched Trousers",
+          "description": "Several sorts of beige cotton meet on the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 41,
+          "label": "Green Spiral",
+          "description": "The shape turns inside like the shell of a snail."
+        },
+        {
+          "x": 34,
+          "y": 45,
+          "label": "Very Wide Sleeve",
+          "description": "The cream knit hangs loosely over the hands."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Plain Black Shorts",
+          "description": "Simple shorts keep the look young and calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Boat on the Sweater",
+          "description": "A red sail and green trees are knitted like a painting."
+        },
+        {
+          "x": 51,
+          "y": 22,
+          "label": "Red Collar",
+          "description": "A thin red line closes the loud picture."
+        },
+        {
+          "x": 43,
+          "y": 65,
+          "label": "Trousers With Pockets",
+          "description": "The dark trousers come from clothes for work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-ss21/anderson-ss21-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Light and Dark Denim",
+          "description": "Old and new blues meet at the collar."
+        },
+        {
+          "x": 58,
+          "y": 35,
+          "label": "Dark Patch Pocket",
+          "description": "The pocket shows how the cloth looked before it was washed."
+        },
+        {
+          "x": 35,
+          "y": 70,
+          "label": "Sand Coloured Trousers",
+          "description": "Narrow ends with small straps look out below the coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "JW Anderson",
+    "designer": "Jonathan Anderson",
+    "era": "2020s",
+    "politics": "Against the Fashion System | Activism & Crisis",
+    "theories": "Craft and Technology | Affect Theory | Institutional Critique",
+    "gender": "Menswear",
+    "materials": "Prints, Checks & Patchwork | Knit & Jersey | Lace, Tulle & Sheers",
+    "geography": "London",
+    "anatomy": "Deconstructed Assembly | Suspended Drape",
+    "format": "Lookbook"
+  },
+  "notes": {
+    "provenance": "In spring 2020 the pandemic closed the shops, the borders and the fashion weeks. Many houses made films for the internet. Jonathan Anderson chose the post office.\n\nIn July his guests received a flat cardboard box, wrapped in striped cloth with a handwritten note. Inside there were pictures of the men's collection for spring 2021 and of a women's collection. Some could be hung on the wall and some could be sent on as postcards. There were also squares of fabric, pressed flowers, paper masks and cards with short messages of hope. Anderson opened one of the boxes in front of a camera, so that everybody could see it.\n\nNo models could be photographed, so the clothes were put on wooden mannequins, as in the days when he was a student. For the men's looks the illustrator Pol Anglada drew faces, and these became the masks. For the women's looks the artist Bertjan Pot made coverings of thick cord.\n\nThe clothes were born at home with a small team and with the materials that were there. We see capes made of cut raincoats and parkas, coats with giant pockets, patchwork, lace, brocade, pom-poms and knitted pieces that touch the floor. Around this time many young people copied a patchwork cardigan of the brand that the singer Harry Styles had worn, and Anderson gave them the pattern for free.\n\nHe named the boxes of the artists Joseph Cornell and Joseph Beuys as models, and also the art that was sent by post in the 1960s and 1970s.",
+    "strategy": "A show costs a great deal of money and is over after ten minutes. In 2020 the money was missing, and so were the guests. The box answered both problems. It was probably much cheaper than a show, although nobody has published the price, and it stayed on the desks of buyers and editors for months.\n\nIt was also practical. A buyer who cannot travel must decide with pictures on a screen. Here the buyer could touch squares of the real fabrics. This is useful information for an order, and wholesale is the main business of the label.\n\nJW Anderson is small. In 2013 LVMH bought a part of the company, while the designer kept the majority. He was also working for Loewe, which belongs to the same group. The attention that he received for one house helped the other.\n\nThe free pattern of the cardigan followed the same thought. The company gave away something that it could have sold, and it received thousands of pictures of happy people with knitting needles.\n\nThe later figures show that ideas alone do not make a rich company. In 2024 the sales were 28.4 million pounds, 5 per cent less than in the year before, and the operating loss was 5.5 million. We found no figures for 2020.\n\nOur verdict is that the box was excellent marketing and a kind gesture at the same time. It kept a small label in the conversation in the hardest months, and it did this without a runway.",
+    "critique": "The box is a wonderful idea, and some of the clothes are only good because of it.\n\nA mannequin on wheels with a paper face could be a sad picture. Here it is funny and a little touching. The face in look 1 sticks out its tongue, the one in look 6 is angry, and suddenly we have a small company of friends. The masks also say something honest about that summer. Nobody was really there.\n\nThe best clothes look as if they had been made during long evenings at home. In look 3 a coat of lace has two pockets that are as large as shopping bags. The pom-poms in look 4 seem to come from the hands of a child. The denim coat in look 16 is put together from many blues, and every piece has its own age. We also love look 6, where the stripes run in circles on the stomach and the sleeves lie on the floor like tired snakes.\n\nBut we should imagine these pieces on a person who needs to catch a bus. The knitted cuffs in look 8 are heavier than the hands, and the tails of look 12 will be black after one street. On a mannequin nothing has to move, so nobody had to solve this. A show with bodies would have told us the truth faster.\n\nThere is also a small contradiction. The box speaks against the screen, but most people only saw it on a screen, because very few received one. The rest of us watched a man unpack it. It was a warm idea for a small circle.\n\nEven so, it is one of the few answers to that year that we still remember with pleasure.",
+    "theory": "Juhani Pallasmaa is an architect and teacher from Finland. In 1996 he published The Eyes of the Skin, a short book that he wrote because he was worried. He thought that architecture was made more and more for the eye, and that the other senses were forgotten.\n\nFor Pallasmaa the skin is our oldest organ, and touch is the sense behind all the others. We do not only see a building. We take hold of the door, we hear our steps and we smell the wood. We know the difference from messages. A photo of a letter gives us the words. The real letter also has the weight of the paper, the pressure of the pen and perhaps the smell of a kitchen, and this is why we keep it.\n\nThe box of Anderson is almost a lesson in this book. The guests received cloth, dry flowers and paper, because he believed that nothing can replace touch. The clothes speak the same language. The pom-poms in look 4 have no use except that a hand wants to press them. The black knit in look 8 has holes that a finger can enter, and its cuffs are thick like pillows. The coat in look 16 has a new surface every few centimetres. Even a person who sees only the picture feels something in the fingertips.\n\nWe should not go too far. Readers of the book have said that it asks for less theory and then uses a great deal of it. Pallasmaa is also not fair to the eye, which can touch from far away, as these photographs prove. And buildings can be visited by everybody, while the box went to a few chosen people.\n\nBut in a summer when people were afraid to shake hands, a parcel with a piece of cloth was a clever way to say hello."
+  },
+  "vibes": [
+    "handcraft",
+    "covered or painted faces",
+    "collaborations",
+    "remade and reused",
+    "oversized shapes"
+  ],
+  "photo_credit": "Courtesy of JW Anderson",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2021-menswear/j-w-anderson/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "JW Anderson Spring 2021 Menswear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2020-07-02",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2021-menswear/j-w-anderson"
+    },
+    {
+      "title": "JW Anderson Spring 2021 Menswear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "date": "2020-07-02",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2021-menswear/j-w-anderson/slideshow/collection"
+    },
+    {
+      "title": "JW Anderson Presents a Fashion Show for the Coronavirus Age",
+      "author": "Jack Moss",
+      "publication": "AnOther",
+      "date": "2020-07-02",
+      "type": "article",
+      "url": "https://www.anothermag.com/fashion-beauty/12641/jw-anderson-show-in-a-box-menswear-ss21-womenswear-resort2021"
+    },
+    {
+      "title": "A Show In A Box: JW Anderson Reveal SS21 Men's and Resort Collections",
+      "author": "Paul Toner",
+      "publication": "10 Magazine",
+      "date": "2020-07-02",
+      "type": "article",
+      "url": "https://10magazine.com/?p=289435"
+    },
+    {
+      "title": "JW Anderson Resort 2021",
+      "author": "Samantha Conti",
+      "publication": "WWD, on Yahoo",
+      "date": "2020-07-02",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/jw-anderson-resort-2021-170628234.html"
+    },
+    {
+      "title": "Jonathan Anderson Is Learning to Be 'A Bit Calmer'",
+      "author": "Eric Brain",
+      "publication": "Hypebeast",
+      "date": "2020-07-03",
+      "type": "interview",
+      "url": "https://hypebeast.com/2020/7/jw-anderson-spring-summer-2021-menswear-collection-lookbook-exclusive-interview"
+    },
+    {
+      "title": "LVMH takes minority stake in J.W. Anderson",
+      "publication": "FashionUnited",
+      "date": "2013-09-26",
+      "type": "article",
+      "url": "https://fashionunited.uk/v1/fashion/lvmh-takes-minority-stake-in-jw-anderson/2013092612731"
+    },
+    {
+      "title": "JW Anderson swings back to £21.4m profit despite dip in turnover",
+      "author": "Chloe Burney",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-02-02",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/jw-anderson-swings-back-to-21-4m-profit-despite-dip-in-turnover/"
+    },
+    {
+      "title": "The Eyes of the Skin: Architecture and the Senses",
+      "publication": "Architectural Record",
+      "date": "2012-10-16",
+      "type": "review",
+      "url": "https://architecturalrecord.com/articles/6271-the-eyes-of-the-skin-architecture-and-the-senses"
+    },
+    {
+      "title": "The Eyes of The Skin Review",
+      "publication": "declad",
+      "date": "2019-09-16",
+      "type": "review",
+      "url": "https://www.declad.com/the-eyes-of-the-skin-review"
+    }
+  ]
+}
