@@ -1,0 +1,498 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "chanel-aw91",
+  "title": "Chanel AW 1991",
+  "subtitle": "Chains that came from the street",
+  "year": 1991,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Karl Lagerfeld put gold name chains, cut-off denim and quilted biker jackets next to the tweed of Chanel. The chains came from hip-hop and from the Black neighbourhoods of New York. The house got the applause, and the question of thanks is still open.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-01.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 36,
+          "label": "Chains Like Ropes",
+          "description": "Two thick gold chains with round pendants hang to the waist."
+        },
+        {
+          "x": 44,
+          "y": 29,
+          "label": "Pink Under Blue",
+          "description": "A strong pink collar looks out of the blue coat."
+        },
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Large Flap Pocket",
+          "description": "The pocket sits low and stands away a little."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 46,
+          "label": "Name on a Plate",
+          "description": "A dark plate with the name of the house hangs between chains."
+        },
+        {
+          "x": 56,
+          "y": 54,
+          "label": "Belt of Links",
+          "description": "Heavy gold links lie on a red waistband."
+        },
+        {
+          "x": 54,
+          "y": 68,
+          "label": "Denim With Open Edge",
+          "description": "The blue denim skirt is simply cut off below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Jacket in Wool",
+          "description": "The jacket is cut like denim but made of blue wool."
+        },
+        {
+          "x": 57,
+          "y": 43,
+          "label": "Gold Brooch",
+          "description": "A square brooch sits exactly on the breast pocket."
+        },
+        {
+          "x": 52,
+          "y": 64,
+          "label": "Leather and Chain",
+          "description": "The belt is a chain with leather pulled through it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Chains Instead of a Belt",
+          "description": "Three thin chains hang in curves over the black coat."
+        },
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Curly Collar",
+          "description": "The collar looks like the coat of a poodle."
+        },
+        {
+          "x": 53,
+          "y": 75,
+          "label": "Wide Coat",
+          "description": "The coat is narrow above and opens towards the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Pink Tweed",
+          "description": "Glittering threads run through the pink checked tweed."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Jewels on Cotton",
+          "description": "A cross of coloured stones shines on a white T-shirt."
+        },
+        {
+          "x": 52,
+          "y": 82,
+          "label": "Torn Denim",
+          "description": "The skirt has a red stripe and a loose edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-06.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 41,
+          "label": "Tweed Like a Blanket",
+          "description": "Brown and white checks make the large jacket soft."
+        },
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Logo on the T-shirt",
+          "description": "The two letters of the house stand in black on white."
+        },
+        {
+          "x": 38,
+          "y": 57,
+          "label": "Chains on the Hip",
+          "description": "Thin gold chains hang over the dark blue skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "White Ribbon",
+          "description": "A long white ribbon is tied at the neck of the blouse."
+        },
+        {
+          "x": 66,
+          "y": 32,
+          "label": "Brooch on Denim",
+          "description": "A gold flower is pinned to the blue jacket."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Jacket Around the Hips",
+          "description": "A purple jacket is knotted at the waist by its sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Lime Green Boa",
+          "description": "A bright green boa lies around the neck and shoulder."
+        },
+        {
+          "x": 53,
+          "y": 59,
+          "label": "Orange Glove",
+          "description": "The orange gloves have a cuff with animal spots."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Chains Like Fringe",
+          "description": "Short gold chains hang from the hem of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-09.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 47,
+          "label": "Simple Cardigan",
+          "description": "The turquoise cardigan has gold buttons and a round neck."
+        },
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Brooch in the Middle",
+          "description": "A round green brooch closes the grey shirt."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Frayed Blue Denim",
+          "description": "The short skirt loses its threads at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-10.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 38,
+          "label": "Brown Leather",
+          "description": "The leather jacket shines and has buttons in gold."
+        },
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Purple Scarf",
+          "description": "The long scarf ends in a fringe at the hip."
+        },
+        {
+          "x": 43,
+          "y": 60,
+          "label": "Chain at the Belt",
+          "description": "A chain with leather hangs down on the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-11.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 6,
+          "label": "Hat Like Wild Hair",
+          "description": "Black feathers stand out in all directions from the hat."
+        },
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Quilted Blue",
+          "description": "The blue jacket has small squares like the famous bag."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Round Gold Buckle",
+          "description": "The buckle is the only quiet point in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-12.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Three Chains at the Neck",
+          "description": "Chain, leather and pearls are worn on top of each other."
+        },
+        {
+          "x": 43,
+          "y": 53,
+          "label": "Belt of Gold Plates",
+          "description": "Flat gold pieces mark the waist of the short dress."
+        },
+        {
+          "x": 38,
+          "y": 72,
+          "label": "Skirt in Folds",
+          "description": "The skirt is gathered and opens at both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 46,
+          "label": "Pearls and Gold",
+          "description": "Pearls and chain hang together from the shirt pocket."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Two Belts at Once",
+          "description": "A chain belt and a leather belt cover the hips."
+        },
+        {
+          "x": 14,
+          "y": 52,
+          "label": "Denim Bag",
+          "description": "The quilted bag is made from blue denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 43,
+          "label": "Bars of Pearls",
+          "description": "Pearls stand in straight rows on the black front."
+        },
+        {
+          "x": 34,
+          "y": 64,
+          "label": "Pearl Belt",
+          "description": "The pearls continue in curves around the waist."
+        },
+        {
+          "x": 80,
+          "y": 72,
+          "label": "Round Black Coat",
+          "description": "The wide coat stands away from the body like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-15.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 49,
+          "label": "The Name in Metal",
+          "description": "Large letters hang on the chain and spell the house."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Gold and Pearls",
+          "description": "Pearls and gold threads fill the space at the neck."
+        },
+        {
+          "x": 40,
+          "y": 66,
+          "label": "Chain on Black",
+          "description": "The chain belt lies in curves over the black dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Yellow Houndstooth",
+          "description": "The pattern shines in dark yellow with black edges."
+        },
+        {
+          "x": 24,
+          "y": 46,
+          "label": "Gold Flower Cuff",
+          "description": "A flower of gold sits on the wrist."
+        },
+        {
+          "x": 48,
+          "y": 74,
+          "label": "Tulle Below",
+          "description": "A short black skirt of tulle looks out below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-17.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Glitter in the Tweed",
+          "description": "Small sparks shine in the dark brown tweed."
+        },
+        {
+          "x": 56,
+          "y": 57,
+          "label": "Thin Chain",
+          "description": "A narrow chain marks the waist of the long jacket."
+        },
+        {
+          "x": 52,
+          "y": 83,
+          "label": "Tulle in Steps",
+          "description": "Many layers of tulle fall under the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/chanel-aw91/chanel-aw91-18.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Quilted Black Jacket",
+          "description": "The jacket of a biker has become a Chanel jacket."
+        },
+        {
+          "x": 41,
+          "y": 43,
+          "label": "Broad Gold Belt",
+          "description": "A flat gold belt closes the quilted jacket."
+        },
+        {
+          "x": 42,
+          "y": 64,
+          "label": "Ballet Skirt",
+          "description": "The light black tulle stands out above the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Chanel",
+    "designer": "Karl Lagerfeld",
+    "era": "1990s",
+    "politics": "Race & Representation | Class & Taste",
+    "theories": "Trickle-Down and Bubble-Up Dynamics | Class Distinctions and Signalling | Subcultural Resistance Theory",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Denim | Metal & Hardware",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Tailored Rigidity",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Karl Lagerfeld came to Chanel in 1983. The house was famous and a little dusty, and his work was to wake it up. He did it with the signs that everyone knew, the camellia, the chain, the quilting and the tweed.\n\nIn the collection for autumn 1991 he mixed them with clothes from the street. There were denim skirts with a torn edge, white T-shirts, heavy boots, fishnet stockings, quilted biker jackets over skirts of tulle and long coats of black vinyl. Several necklaces and belts were worn at the same time. Music by Madonna was played.\n\nSome of the chains carried a plate with the name CHANEL. In New York rappers and young women had worn such necklaces with their own names. Run-DMC and Salt-N-Pepa had made the thick gold chain known. Dapper Dan, a tailor in Harlem, had already put the signs of the luxury houses on his own creations years before.\n\nThe collection is often called the hip-hop collection of Chanel. Some people liked it and others said that the house had helped itself without asking.\n\nThere are 112 photographs in the archive, and 18 of them are shown here.",
+    "strategy": "Eight years after he had started, Lagerfeld had a problem that others would like to have. The suit was a success again. But a suit that everybody knows is in danger of belonging to one's mother.\n\nSo he sold the same signs in a new order. Tweed, chain and quilting stayed, only the company they kept was different. A client could buy the pink jacket and leave the denim skirt to her daughter. This is good business because the expensive pieces hardly change, while the photographs look completely new.\n\nThe jewellery was the best part of the idea. A necklace costs less than a suit, it fits every woman and it needs no alteration. When the models wear five at once, one seems very modest.\n\nThe timing was not easy. A recession hit the whole luxury trade at the beginning of the 1990s, and it became better only in the middle of the decade. Chanel belongs to the Wertheimer family and did not have to show its numbers to anybody. We found no sales figure for 1991, and so we cannot prove that the chains paid the rent.\n\nThere was a price that did not appear in any book. The house took a style that others had built up. Lagerfeld said backstage that rappers tell the truth, but as far as we could read nobody was paid for it. In 1991 this did no harm. Today it would be the first question.\n\nOur verdict is that it was excellent for Chanel and not fair. Both things can be true about the same necklace.",
+    "critique": "We have to admit that this collection gives us a good mood. It is loud and bright, and it is so sure of itself.\n\nLook 5 is the one that everybody understands at once. It has a pink tweed jacket, a white T-shirt with a jewelled cross and a denim skirt with a torn edge. Each piece alone would be ordinary, but together they are fresh. The jacket is suddenly thirty years younger, although it has the same pockets as before.\n\nThe mixture works because Lagerfeld is exact with colours. In look 2 blue lies on blue and on more blue, and only a red belt cuts through it. In look 8 there are a lime green boa, orange gloves and a blue suit, and we cannot explain why this does not hurt.\n\nHe is less good at stopping. In look 13 there are chains at the neck, on the chest, twice around the hips, on both wrists and on the bag. One feels the weight and one no longer sees the clothes. It is fun for one photograph.\n\nNow to the real weakness. The people who invented this way of wearing gold hardly appear in the picture. In look 15 a plate with the word CHANEL hangs where in New York there was the name of a girl. That is a small change and it changes everything. Her necklace said who she was. This one says where she shops.\n\nThe evening looks with tulle are the best answer. In look 18 the quilted jacket on the ballet skirt is really new, and it is borrowed from nobody.",
+    "theory": "Tricia Rose is an American scholar. Her book Black Noise from 1994 was one of the first serious studies of rap music. She describes how young people in the poorest parts of New York made something great out of very little.\n\nShe finds three things again and again, in the music, in the dancing and in the pictures on the trains. There is a flow, there are layers that are put on top of each other, and there is a break that stops everything for a moment. For her this is more than decoration. When your street is being torn down, style is a way to deal with the loss. Perhaps it is even a way to answer back.\n\nThink of a family that has lost its flat and is not taken seriously anywhere. The daughter wears a heavy gold chain with her name. It says that she is here and that she has worth.\n\nWith this in mind we look at look 11. The jacket is quilted, there is fur around it, there is a gold buckle and there is a hat like a wild head of hair. Lagerfeld has understood the layers very well. In look 15 one chain lies over the other, and then comes the plate as a break.\n\nBut something is missing, because the reason for it has been left in New York. The Chanel client does not have to prove to anyone that she counts. For her the chain is a good joke with gold on it. The form has travelled and the need has stayed at home.\n\nRose writes about music and not about Paris, so this step is ours. One can also object that styles always travel, and hip-hop itself took what it liked, including the signs of rich houses. That is right. The difference lies in who has the lawyers. Dapper Dan could not have done with Chanel what Chanel did with Harlem."
+  },
+  "vibes": [
+    "jewellery and metal details",
+    "logos",
+    "live music and sound",
+    "bold colour",
+    "punk, grunge and club culture"
+  ],
+  "photo_credit": "Condé Nast Archive. Looks 13, 15 and 17: Victor Virgile / Getty Images",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/chanel/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Chanel Fall 1991 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/chanel"
+    },
+    {
+      "title": "Chanel Fall 1991 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1991-ready-to-wear/chanel/slideshow/collection"
+    },
+    {
+      "title": "A timeline of Karl Lagerfeld and hip-hop",
+      "author": "Lei Takanashi, Alessandra Maldonado",
+      "publication": "Complex",
+      "date": "2023-05-01",
+      "type": "article",
+      "url": "https://www.complex.com/style/a/lei-takanashi/karl-lagerfeld-hip-hop-timeline"
+    },
+    {
+      "title": "High Fashion Does Hip Hop",
+      "publication": "Google Arts & Culture",
+      "type": "archive",
+      "url": "https://artsandculture.google.com/story/7wVRbG7iqCw_XQ"
+    },
+    {
+      "title": "Chanel SA history",
+      "publication": "FundingUniverse",
+      "type": "archive",
+      "url": "https://www.fundinguniverse.com/company-histories/chanel-sa-history"
+    },
+    {
+      "title": "Essay on Tricia Rose and Black Noise, aspeers 19",
+      "author": "Martin Lüthe",
+      "publication": "aspeers",
+      "date": "2026",
+      "type": "article",
+      "url": "https://www.aspeers.com/2026/l%C3%BCthe"
+    }
+  ]
+}

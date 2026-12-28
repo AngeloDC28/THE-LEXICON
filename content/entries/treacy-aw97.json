@@ -1,0 +1,520 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "treacy-aw97",
+  "title": "Philip Treacy AW 1997",
+  "subtitle": "A whole show for the head",
+  "year": 1997,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Philip Treacy from Ireland gave the hat an evening of its own. In a London nightclub the models wore dark clothes so that one looked only at the head. There were feathers, horns, shells and a disc as large as a table.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-01.jpg",
+      "hotspots": [
+        {
+          "x": 83,
+          "y": 40,
+          "label": "Disc in Purple",
+          "description": "A huge purple disc stands around the whole head."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Small Tight Cap",
+          "description": "The cap in the centre holds the large disc."
+        },
+        {
+          "x": 54,
+          "y": 18,
+          "label": "Two Horns",
+          "description": "Two narrow points grow out of the forehead."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 14,
+          "label": "Burst of Feathers",
+          "description": "Grey feathers stand out like smoke from a chimney."
+        },
+        {
+          "x": 58,
+          "y": 36,
+          "label": "Yellow Cap",
+          "description": "The bright yellow cap ends in a point on the forehead."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Yellow Net",
+          "description": "A fine yellow net falls from the cap to the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 17,
+          "label": "Long Yellow Brim",
+          "description": "The brim rolls up at the side like a wave."
+        },
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Line Around the Chin",
+          "description": "A thin yellow curve runs under the mouth."
+        },
+        {
+          "x": 40,
+          "y": 56,
+          "label": "Purple Velvet",
+          "description": "The dark velvet coat leaves all the light to the hat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-04.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "White Sail",
+          "description": "The stiff white cloth ends in two sharp points."
+        },
+        {
+          "x": 68,
+          "y": 45,
+          "label": "Second Wing",
+          "description": "The other side is narrower and stands straight up."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Pale Coat",
+          "description": "The coat is as white and calm as the hat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Folded Pink Hat",
+          "description": "The pink form is open and twisted like a shell."
+        },
+        {
+          "x": 37,
+          "y": 18,
+          "label": "Sharp Point",
+          "description": "One corner stands out like a small horn."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Black Suit",
+          "description": "The plain black suit stays quietly in the background."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 22,
+          "label": "Blue Crystals",
+          "description": "The blue shapes stand up like crystals in a cave."
+        },
+        {
+          "x": 34,
+          "y": 58,
+          "label": "Collar of Fur",
+          "description": "Two very large purple fur balls lie on the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 82,
+          "label": "Velvet Coat",
+          "description": "The coat has the same strong purple as the fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 22,
+          "label": "Two Black Shells",
+          "description": "The black forms open like the wings of a beetle."
+        },
+        {
+          "x": 38,
+          "y": 58,
+          "label": "Loose Knitted Cape",
+          "description": "The black knit is full of holes and folds."
+        },
+        {
+          "x": 27,
+          "y": 92,
+          "label": "Red Gloves",
+          "description": "The red gloves are the only colour in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 23,
+          "label": "Heart on the Forehead",
+          "description": "A red heart sits on the front of the head."
+        },
+        {
+          "x": 49,
+          "y": 14,
+          "label": "Black Pompom",
+          "description": "A round ball of black feathers stands on top."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "Row of Buttons",
+          "description": "The velvet coat is closed with many small buttons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-09.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 36,
+          "label": "Plate of Blue Feathers",
+          "description": "Many blue feathers lie on each other in a circle."
+        },
+        {
+          "x": 54,
+          "y": 24,
+          "label": "One Red Feather",
+          "description": "A long red feather goes through the middle."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Collar Like Metal",
+          "description": "The black coat shines and has a very high collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-10.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 10,
+          "label": "Black Points",
+          "description": "The hat rises at both sides like the ears of a bat."
+        },
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Dotted Veil",
+          "description": "A fine veil with dots hangs over the face."
+        },
+        {
+          "x": 62,
+          "y": 45,
+          "label": "Ruffles in Black",
+          "description": "Black ruffles run from the neck down to the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 53,
+          "label": "Curved Ribbon",
+          "description": "The glittering ribbon goes around the whole head."
+        },
+        {
+          "x": 66,
+          "y": 25,
+          "label": "End in the Air",
+          "description": "The ribbon turns upwards and ends in a thin point."
+        },
+        {
+          "x": 58,
+          "y": 85,
+          "label": "Dark Ruffles",
+          "description": "The black ruffles close the neck up to the chin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Comb Like a Fan",
+          "description": "A black carved comb stands high in the hair."
+        },
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Second Comb",
+          "description": "Another comb leans to the side like a wing."
+        },
+        {
+          "x": 44,
+          "y": 51,
+          "label": "Comb Over the Eye",
+          "description": "The third comb covers a part of the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 28,
+          "label": "Slanting Pink Felt",
+          "description": "The hat is cut simply and sits very low on one side."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Edge of the Brim",
+          "description": "The brim is bent down like a leaf."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Purple Coat",
+          "description": "The narrow coat has two rows of dark buttons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-14.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 20,
+          "label": "Ball in Yellow",
+          "description": "A round yellow ball covers the top of the head."
+        },
+        {
+          "x": 27,
+          "y": 12,
+          "label": "Yellow Tail",
+          "description": "The tail curves out to the side and becomes thin."
+        },
+        {
+          "x": 38,
+          "y": 70,
+          "label": "Shining Black Coat",
+          "description": "The coat glitters and has a collar like a wing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Fan of Black Feathers",
+          "description": "The long feathers turn around the head like water."
+        },
+        {
+          "x": 80,
+          "y": 25,
+          "label": "White Stripes",
+          "description": "The white tips make a pattern like an animal."
+        },
+        {
+          "x": 17,
+          "y": 43,
+          "label": "Edge Around the Face",
+          "description": "The feathers leave only a small round window."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Cap of Beads",
+          "description": "A golden net of beads covers the hair closely."
+        },
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Purple Fur",
+          "description": "The fur collar is larger than the head."
+        },
+        {
+          "x": 17,
+          "y": 82,
+          "label": "Fur Cuff",
+          "description": "The same purple fur sits around the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-17.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Silver Drop",
+          "description": "A silver drop stands on the head with its point up."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Silver Net",
+          "description": "Silver threads hang over the face and the chest."
+        },
+        {
+          "x": 80,
+          "y": 62,
+          "label": "Loose Threads",
+          "description": "The ends of the threads are open like wet hair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-18.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 15,
+          "label": "Hair Like Grass",
+          "description": "Long grey feathers stand up like dry grass."
+        },
+        {
+          "x": 63,
+          "y": 52,
+          "label": "Ring of Feathers",
+          "description": "The feathers fall in a circle around the neck."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Red Velvet",
+          "description": "The red coat is wrapped and tied at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/treacy-aw97/treacy-aw97-19.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Green Scales",
+          "description": "Small green pieces cover the hat like a skin."
+        },
+        {
+          "x": 23,
+          "y": 40,
+          "label": "Thin Tail",
+          "description": "A small green tail stands out at the front."
+        },
+        {
+          "x": 58,
+          "y": 70,
+          "label": "Black Jacket",
+          "description": "The simple black jacket is closed to the neck."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Philip Treacy",
+    "designer": "Philip Treacy",
+    "era": "1990s",
+    "politics": "Labour & Industry | Class & Taste",
+    "theories": "Craft and Technology | Affect Theory | Surrealism and the Uncanny",
+    "gender": "Womenswear",
+    "materials": "Feathers & Organic Matter | Velvet | Fur & Shearling",
+    "geography": "London",
+    "anatomy": "Prosthetic Extension | Radical Asymmetry | Kinetic Movement",
+    "format": "Runway | Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Philip Treacy was born near Galway in Ireland in 1967. He studied in Dublin and then at the Royal College of Art in London, where he finished in 1990. He had also learned with the hatmaker Stephen Jones.\n\nIsabella Blow discovered him when he was still a student. She was a fashion editor, and she gave him the basement of her house as a workroom. From 1991 he made hats for Chanel. In January 1997 he had just created the hats for the first couture collection of Alexander McQueen at Givenchy.\n\nOne month later, on 26 February 1997, he showed his own collection in the Hippodrome, a nightclub in London. It was a fashion show in which the clothes did not matter. Behind the runway stood a large white unicorn.\n\nThe hats had very different forms. One was a felt hat that seems to have been folded by a Cubist. Others looked like shells, horns or drops. There were many feathers. Treacy works a feather with heat until it is as thin as a cobweb.\n\nThe archive has 54 photographs, and 19 of them can be seen here.",
+    "strategy": "A hat is a difficult product. In the 1990s hardly anyone needed one, and those who bought one usually had an invitation to a wedding or a horse race.\n\nTreacy did not wait for these occasions. He made the hat into an event, and then he let others pay for the evening. Between 1993 and 1998 his shows were supported by Harvey Nichols, Debenhams, Rolls-Royce, Swarovski and Max Factor. For such firms it was a cheap way to stand next to something beautiful. For a small workroom it was the only way to have a big stage.\n\nAt the same time he worked at the other end of the market. For Debenhams, a normal British department store, he had been designing simple hats since 1992. This is clever. The aunt who buys one of them knows the name from the newspaper, and the newspaper wrote about the disc in look 1. In 1997 came a line of accessories as well.\n\nThe third leg was the work for others. Chanel, Ralph Lauren and McQueen needed hats for their shows, and they brought steady orders and a lot of respect.\n\nWe found no figures about sales or profit. The weak point is easy to see even so. Everything passes through the hands of one man, and hands cannot be multiplied. The great pieces take a long time and there are few people who can wear them.\n\nOur verdict is that it was a small and very solid house. He never tried to sell the hat as a daily need. He sold the wish to be looked at, and that wish does not go out of fashion.",
+    "critique": "We went in with a small prejudice, because fantastic hats are often only big. After three looks we had forgotten it.\n\nWhat makes them good is the balance. Look 11 is a glittering ribbon that turns over the face, goes far up and ends in the air. It should fall down. It does not, and you hold your breath because of it. In look 4 a white shape like two sails grows out of the forehead, and it is as sharp as paper.\n\nHe also knows when to be simple. In look 13 there is only a pink felt hat with a slanting brim. It is folded once, a little bit wrong, and suddenly it is modern. This is perhaps the most difficult one of all, because there is nothing behind which one could hide.\n\nThe face is always part of it. In look 3 a thin yellow line runs around the chin like a second smile. In look 15 the feathers wrap the head completely, and one eye looks out like an animal in the grass. We are amused and also a bit uneasy, and this mixture is rare.\n\nNot everything is on this level. Look 14 is a yellow tail with a ball, and it reminds us of a toy for the swimming pool. The fur collars in looks 6 and 16 are so large and so purple that they steal the show from the hats.\n\nAnd one could ask who should wear all this. Hardly anyone, and probably that is all right. Nobody asks a firework whether it is practical. But we would like to see one of these heads on the underground.",
+    "theory": "Alfred Gell was a British anthropologist. In 1992 he published an essay with a beautiful title, The Technology of Enchantment and the Enchantment of Technology. He asks why works of art have power over us.\n\nMost people would say that it is because they are beautiful or because they mean something. Gell looks somewhere else. He wrote about the Trobriand islanders in the Pacific, who carve the front of their canoes with endless spirals. When such a boat arrives, the partners on the beach become dizzy and give away more than they wanted. They see that a man has made it, and they cannot imagine how. So they think of magic.\n\nFor Gell this is the point. The enchantment comes from a skill that goes beyond our understanding. It is like a neighbour who bakes bread. You have flour and water at home as well, and still you cannot explain what happens in his kitchen.\n\nA hat by Treacy works in this way. In look 11 we look for the wire, for the glue, for the trick, and we do not find it. In look 9 there is a plate of blue feathers, laid one on the other like the tiles of a roof. We know that human hands did this. Just because we know it, we are astonished.\n\nAnd the hat is also the front of a boat. Whoever wears look 1 comes into a room, and the others move aside. That is power and not only decoration.\n\nSome colleagues did not agree with Gell. They said that he had no proof for the dizzy trading partners, and that the idea of overwhelming skill is much older than he is. We see another gap. His theory loves what is difficult. The pink hat in look 13 is not very difficult to understand, and it enchants us all the same."
+  },
+  "vibes": [
+    "statement hats and headpieces",
+    "handcraft",
+    "animals and nature",
+    "bold colour",
+    "performance on the runway"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/philip-treacy/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Philip Treacy Fall 1997 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/philip-treacy"
+    },
+    {
+      "title": "Philip Treacy Fall 1997 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "1997-02-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/philip-treacy/slideshow/collection"
+    },
+    {
+      "title": "Treacy, Philip",
+      "publication": "Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/treacy-philip"
+    },
+    {
+      "title": "Hat by Philip Treacy, O1223956",
+      "publication": "Victoria and Albert Museum",
+      "type": "catalogue",
+      "url": "https://collections.vam.ac.uk/item/O1223956/hat-philip-treacy"
+    },
+    {
+      "title": "Truly intellectual traps",
+      "publication": "Times Higher Education",
+      "date": "2000-05-12",
+      "type": "review",
+      "url": "https://www.timeshighereducation.com/books/truly-intellectual-traps/156251.article"
+    },
+    {
+      "title": "L’art d’Alfred Gell",
+      "publication": "L’Homme",
+      "date": "2010",
+      "type": "article",
+      "url": "https://journals.openedition.org/lhomme/24354"
+    }
+  ]
+}

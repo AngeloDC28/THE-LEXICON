@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "moschino-ss91",
+  "title": "Moschino SS 1991",
+  "subtitle": "The waist of money",
+  "year": 1991,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Franco Moschino sold expensive clothes that laughed at people who buy expensive clothes. This collection has a suit with a pun about wasted money, a safari jacket packed with lipstick and combs, and a very colourful idea of Italy.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-01.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 37,
+          "label": "Short Biker Jacket",
+          "description": "The black leather jacket is cropped and closed with a zip."
+        },
+        {
+          "x": 53,
+          "y": 51,
+          "label": "White Question Mark",
+          "description": "A question mark as big as a hand sits on the skirt."
+        },
+        {
+          "x": 53,
+          "y": 61,
+          "label": "Border of Lace",
+          "description": "Black lace looks out from under the plain skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Yellow Like a Life Vest",
+          "description": "The front of the jacket copies the vest from an aeroplane."
+        },
+        {
+          "x": 31,
+          "y": 58,
+          "label": "Turned Cuff",
+          "description": "The yellow cuff is folded back and has a round eyelet."
+        },
+        {
+          "x": 62,
+          "y": 76,
+          "label": "Red Net Skirt",
+          "description": "Torn looking red net hangs over the orange trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Letters at the Waist",
+          "description": "Gold letters are embroidered around the narrowest part of the suit."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Heap of Chains",
+          "description": "Many gold necklaces fill the deep neck of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Wide Red Legs",
+          "description": "The trousers fall straight down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 51,
+          "label": "Pocket Like a Tile",
+          "description": "The breast pocket has the same pattern in a larger size."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Belt of Pattern",
+          "description": "Belt, shirt and trousers share tiny white dots."
+        },
+        {
+          "x": 17,
+          "y": 89,
+          "label": "Double Cuff",
+          "description": "The cuff has a third pattern on dark cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-05.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 42,
+          "label": "Leather in Pieces",
+          "description": "Yellow, red and blue leather are covered with coins and studs."
+        },
+        {
+          "x": 57,
+          "y": 50,
+          "label": "Yellow Top With Black",
+          "description": "Black shapes lie on the bright yellow cups."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Circus Stripes",
+          "description": "Broad stripes in five colours run down the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-06.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Dots Down the Front",
+          "description": "A dark panel with white dots divides the jacket in two."
+        },
+        {
+          "x": 40,
+          "y": 45,
+          "label": "Red and White Stripes",
+          "description": "The stripes of the jacket remember an American flag."
+        },
+        {
+          "x": 53,
+          "y": 78,
+          "label": "Patchwork Trousers",
+          "description": "Stars, dots and stripes are sewn together on the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 45,
+          "label": "Letters Under Stripes",
+          "description": "Large black letters stand on the light top."
+        },
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Crochet at the Neck",
+          "description": "A thick white crochet piece hangs like a necklace."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Skirt in Stripes",
+          "description": "The short skirt repeats the stripes of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-08.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 33,
+          "label": "White Curls",
+          "description": "White embroidery grows along the edge of the short jacket."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Belt With Stones",
+          "description": "The broad black belt is full of gold discs."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Bullfighter Trousers",
+          "description": "The tight trousers end in embroidery under the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Collar of Flowers",
+          "description": "White lilies grow around the open neck of the shirt."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Belt of Shirt Cloth",
+          "description": "The belt is made of the same blue as the trousers."
+        },
+        {
+          "x": 74,
+          "y": 57,
+          "label": "Full White Sleeve",
+          "description": "The wide sleeve is gathered into a small cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-10.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 29,
+          "label": "Brown Patch",
+          "description": "A brown patch lies on the shoulder of the white shirt."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Leather Belt",
+          "description": "The simple brown belt holds shirt and trousers together."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Checked Trousers",
+          "description": "The loose trousers could come from a grandfather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pocket for Make-up",
+          "description": "The brown pocket holds the small things from a handbag."
+        },
+        {
+          "x": 64,
+          "y": 27,
+          "label": "Tools on the Chest",
+          "description": "Small tools are tucked in their own narrow loops."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Khaki Trousers",
+          "description": "The trousers are cut like those of a soldier."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Jacket With Chains",
+          "description": "Dark braid and gold frame the pale green jacket."
+        },
+        {
+          "x": 22,
+          "y": 45,
+          "label": "White Gloves",
+          "description": "The short white gloves are too polite for the country."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Skirt From the Alps",
+          "description": "The gathered skirt has stripes in soft colours."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Straps Across",
+          "description": "Broad bands in dusty pink cross over the chest."
+        },
+        {
+          "x": 57,
+          "y": 57,
+          "label": "White Edge",
+          "description": "A white line marks the point where the skirt begins."
+        },
+        {
+          "x": 60,
+          "y": 80,
+          "label": "Skirt in Brown",
+          "description": "The flowered skirt swings out below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Stripes With Buttons",
+          "description": "The striped blouse opens with large round buttons."
+        },
+        {
+          "x": 74,
+          "y": 43,
+          "label": "Puffed Sleeve",
+          "description": "The short sleeve stands up like a small balloon."
+        },
+        {
+          "x": 20,
+          "y": 70,
+          "label": "Long Gloves",
+          "description": "The pale gloves are pushed together like old socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-15.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Zigzag Knit",
+          "description": "The knit copies a famous Italian pattern in yellow and purple."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Necklace of Flowers",
+          "description": "Colourful stones hang over the neck of the cardigan."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Short Knit Skirt",
+          "description": "The skirt changes its colours from row to row."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-16.jpg",
+      "hotspots": [
+        {
+          "x": 74,
+          "y": 43,
+          "label": "Buttons Everywhere",
+          "description": "The black jacket is covered with buttons of every kind."
+        },
+        {
+          "x": 58,
+          "y": 55,
+          "label": "White Crochet",
+          "description": "The long crochet top hangs out under the leather."
+        },
+        {
+          "x": 60,
+          "y": 80,
+          "label": "Flowered Trousers",
+          "description": "Small pink flowers cover the dark wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-17.jpg",
+      "hotspots": [
+        {
+          "x": 73,
+          "y": 40,
+          "label": "Red Meets Green",
+          "description": "The jacket has a red body and green sleeves."
+        },
+        {
+          "x": 58,
+          "y": 69,
+          "label": "Heavy Belt",
+          "description": "Two rows of coloured stones close the leather skirt."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Checks and Flowers",
+          "description": "The skirt mixes a chessboard with a printed bouquet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/moschino-ss91/moschino-ss91-18.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Sleeve of Ruffles",
+          "description": "The sleeve is made of many small coloured frills."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Yellow Waistcoat",
+          "description": "The yellow waistcoat ends below in two sharp points."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Pink Satin",
+          "description": "The narrow satin trousers shine in strong pink."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Moschino",
+    "designer": "Franco Moschino",
+    "era": "1990s",
+    "politics": "Against the Fashion System | Class & Taste",
+    "theories": "Consumer Culture & Capitalism | Camp and Kitsch Subversion | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Cotton & Plant Fibres | Prints, Checks & Patchwork",
+    "geography": "Milan",
+    "anatomy": "Tailored Rigidity | Utilitarian Hardware",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Franco Moschino was born near Milan and studied art there. He paid for it by drawing, and for some years he made sketches for Gianni Versace. In 1983 he showed the first women's collection under his own name.\n\nThis collection was presented in Milan on 10 October 1990. The spectators sat all around, so everyone saw a different side of the clothes. That mattered, because many jokes were on the back.\n\nThe most famous piece is the Survival Jacket of khaki cotton twill. Its pockets were made for a mirror, lipstick, mascara, blusher, a comb, a toothbrush, a nail file and a wallet with cards. The name is stencilled on the back. Another suit had the words Waist of Money embroidered around the middle. In English this sounds like a waste of money.\n\nThere was also a jacket that looked like a life vest, a cardigan suit in zigzag knit, a dress with the boot of Italy, and outfits for a bullfighter, a flamenco dancer and a girl from the Alps.\n\nMoschino died in 1994. A museum in Los Angeles keeps a Survival Jacket.\n\nThese photographs show 18 of the 31 looks in the archive.",
+    "strategy": "Making fun of your customer sounds like the fastest way to lose her. Moschino had understood that the opposite is true.\n\nA joke that you wear yourself is not an insult. It says that you know the price is silly and that you can afford it anyway. For this feeling people paid a lot, and the logo on the button was part of the joke.\n\nThe house was built quite normally behind the clown's face. The company Moonshadow was founded in 1983. In 1987 came a perfume, in 1988 the second line Cheap and Chic, which was not really cheap. After that there were jeans, underwear, swimwear and clothes for children. That is the same ladder that every other Italian house climbed in those years.\n\nThe advertising followed the same idea. One campaign asked people to stop the fashion system, and it was printed to sell them fashion. We found no sales figures for 1991, so we cannot say how much of it came back as money.\n\nThere are two risks. A joke gets old faster than a black dress, so the house needs new ones twice a year. And the humour belonged to one man. After his death the name was carried on by others, and later it was bought by the Aeffe group.\n\nOur verdict is that this was one of the smartest small businesses in Milan. He took the doubts of his customers and sold them back with gold buttons.",
+    "critique": "Funny clothes are usually bad clothes. These are not, and this is the reason why the collection still works.\n\nLook 3 is the proof. It is a red trouser suit with long clean lines, and it would be good without a single word on it. Then you read what runs around the middle in gold letters. The joke sits exactly where the tailor has worked hardest, and so it hits the tailor as well.\n\nThe Survival Jacket in look 11 is even better. It takes the uniform of a man who goes into the jungle and fills it with make-up. You can laugh at the woman who cannot leave the house without mascara. Or you can think that a day in the city really is an expedition, and that she is well prepared. Both are true, and the jacket does not decide for you.\n\nWe are less happy with the folklore. The bullfighter in look 8 is beautifully embroidered, but Spain is only a costume here. The other countries get a cliché and Italy gets a love letter. For somebody who questions everything, he did not question that.\n\nIt is also very loud. In looks 5 and 17 there are so many colours, coins and checks that the eye finds no place to sit down. Perhaps that is the point, but it tires us.\n\nThen comes look 10, a white shirt with a brown patch and simple checked trousers. Nothing shouts. It shows that he could have been a quiet designer, and that he chose not to be one.",
+    "theory": "Slavoj Žižek is a philosopher from Slovenia. In his book The Sublime Object of Ideology from 1989 he asks why people go along with things in which they do not believe.\n\nThe old answer was that they do not know better. Somebody has fooled them, and when you tell them the truth they will stop. Žižek does not think so. He says that today people know it very well, and they do it all the same. You know that the sale is a trick, you even make a joke about it in the queue, and then you pay.\n\nThe surprising part comes after that. The joke does not disturb the system, it helps it. A little distance makes us feel free, and because we feel free we can go on. What counts is what our hands do and not what our head thinks about it.\n\nWe could hardly find a better picture for this than look 3. The woman who wears the suit announces that it is a waste of money. She has understood everything. But the suit has been bought, because without the purchase there would be no joke.\n\nLook 1 is similar. A big white question mark sits on the skirt. It asks what this is all about, and it is still a skirt with a price.\n\nDoes this mean that Moschino was a fraud? We think that would be too easy. He did not hide the contradiction, he embroidered it where everyone could read it. And Žižek's idea has a weak side too. If every joke only helps the system, then nobody could ever say anything against it, not even a philosopher whose books are sold in shops. Somewhere a joke must be allowed to hurt a little. The jacket in look 11 made at least one museum think about what a woman is expected to carry with her."
+  },
+  "vibes": [
+    "fashion about fashion",
+    "clashing mixes",
+    "bold colour",
+    "pictures on clothes",
+    "workwear and utility"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/moschino/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Moschino Spring 1991 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/moschino"
+    },
+    {
+      "title": "Moschino Spring 1991 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "1990-10-10",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/moschino/slideshow/collection"
+    },
+    {
+      "title": "Franco Moschino, Survival Jacket",
+      "publication": "ASU FIDM Museum",
+      "type": "archive",
+      "url": "https://asufidmmuseum.asu.edu/learn/articles/franco-moschino-survival-jacket"
+    },
+    {
+      "title": "Moschino, Franco",
+      "publication": "Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/moschino-franco"
+    },
+    {
+      "title": "Slavoj Žižek",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/zizek/"
+    }
+  ]
+}

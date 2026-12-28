@@ -53,6 +53,16 @@
     "moment: Debut": "He held his first show in the Paris street where the house began",
     "moment: New Creative Director": "Pieter Mulier was the first designer at Alaïa after the death of its founder"
   },
+  "alaia-ss91": {
+    "materials: Prints, Checks & Patchwork": "He made the check bigger and used it for jackets, trousers, dresses",
+    "materials: Leather & Skins": "The show also had snakeskin, denim, black leather",
+    "materials: Knit & Jersey": "The red check stretches and lies close on the leg",
+    "theories: Class Distinctions and Signalling": "The check came from a shop for everybody, and this shape is not for everybody",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "high fashion borrowed from a poor place and did not make fun of it",
+    "theories: Consumer Culture & Capitalism": "This was a department store that promised the lowest prices in the city",
+    "anatomy: Anatomical Interaction": "the red check follows every curve",
+    "anatomy: Tailored Rigidity": "The jacket that holds you like a hand"
+  },
   "altuzarra-ss14": {
     "materials: Silk & Satin": "printed or woven on silk skirts",
     "materials: Prints, Checks & Patchwork": "A jacket was made of squares in many shades of indigo",
@@ -317,6 +327,16 @@
     "anatomy: Linear Elongation": "The trousers have the same colour and make one long line",
     "anatomy: Topographic Layering": "Short sleeves of the vest lie over the longer sleeves",
     "moment: Farewell": "Chanel showed his last collection"
+  },
+  "chanel-aw91": {
+    "materials: Wool & Tweed": "Glittering threads run through the pink checked tweed",
+    "materials: Denim": "There were denim skirts with a torn edge",
+    "materials: Metal & Hardware": "Heavy gold links lie on a red waistband",
+    "theories: Trickle-Down and Bubble-Up Dynamics": "The house took a style that others had built up",
+    "theories: Class Distinctions and Signalling": "Her necklace said who she was. This one says where she shops",
+    "theories: Subcultural Resistance Theory": "Perhaps it is even a way to answer back",
+    "anatomy: Topographic Layering": "Several necklaces and belts were worn at the same time",
+    "anatomy: Tailored Rigidity": "The jacket is cut like denim but made of blue wool"
   },
   "chanel-ss15": {
     "materials: Wool & Tweed": "Tweed is woven in blurred colour",
@@ -1149,6 +1169,17 @@
     "anatomy: Displaced Anatomy and Padding": "Padding under the skirt makes the body round like a vase",
     "anatomy: Trompe l'Oeil (Body Illusion)": "Some heavy coats were in truth light layers of organza and felt"
   },
+  "margiela-ss97": {
+    "materials: Cotton & Plant Fibres": "He cut a waistcoat from linen that looks exactly like it",
+    "materials: Knit & Jersey": "The grey knit is only laid on the front",
+    "materials: Silk & Satin": "The grey silk lies over the linen and is not closed",
+    "theories: Deconstructionist Logic (Derrida)": "There was a front without a back",
+    "theories: Institutional Critique": "The label was a white piece of cloth without a name",
+    "theories: Craft and Technology": "This is the tailor's dummy on which clothes are made in every workroom",
+    "anatomy: Deconstructed Assembly": "pieces of dresses as they look in the middle of the work",
+    "anatomy: Suspended Drape": "A black band goes once around it and falls down to the floor",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "The size is printed on the collar like on a dummy"
+  },
   "matieres-fecales-aw25": {
     "materials: Leather & Skins": "tailoring, leather and knitwear",
     "materials: Wool & Tweed": "Black wool jackets",
@@ -1237,6 +1268,17 @@
     "anatomy: Sartorial Restriction": "silver body harness",
     "moment: Farewell": "last runway show for the house"
   },
+  "mcqueen-ss97": {
+    "materials: Silk & Satin": "The satin dress shines and lies close to the body",
+    "materials: Wool & Tweed": "The plain wool trousers get wet in the water",
+    "materials: Metal & Hardware": "Shaun Leane made metal pieces that held the body",
+    "theories: Surrealism and the Uncanny": "It is the feeling when something familiar suddenly looks foreign",
+    "theories: The Grotesque and Abject": "dolls whose parts could be put together in the wrong order",
+    "theories: Bodily Autonomy and Transgression": "The doll had an owner. The walk belonged to her",
+    "anatomy: Tailored Rigidity": "it is cut as if with a razor",
+    "anatomy: Displaced Anatomy and Padding": "the hips are in the wrong place, and still everything is sewn perfectly",
+    "anatomy: Bodily Obfuscation": "they also cover the face"
+  },
   "mcqueen-ss99": {
     "materials: Wood & Rigid Structures": "balsa wood cut into strips",
     "materials: Leather & Skins": "moulded leather bodices",
@@ -1317,6 +1359,16 @@
     "anatomy: Deconstructed Assembly": "Seams, tapes, corset bones and pieces of lining lie on the outside",
     "anatomy: Historical Pastiche": "make the great couture shapes look fresh again"
   },
+  "moschino-ss91": {
+    "materials: Leather & Skins": "The black leather jacket is cropped and closed with a zip",
+    "materials: Cotton & Plant Fibres": "The most famous piece is the Survival Jacket of khaki cotton twill",
+    "materials: Prints, Checks & Patchwork": "Stars, dots and stripes are sewn together on the legs",
+    "theories: Consumer Culture & Capitalism": "announces that it is a waste of money",
+    "theories: Camp and Kitsch Subversion": "He took the doubts of his customers and sold them back with gold buttons",
+    "theories: Postmodern Pastiche": "outfits for a bullfighter, a flamenco dancer and a girl from the Alps",
+    "anatomy: Tailored Rigidity": "It is a red trouser suit with long clean lines",
+    "anatomy: Utilitarian Hardware": "Its pockets were made for a mirror, lipstick, mascara"
+  },
   "mowalola-ss27": {
     "materials: Leather & Skins": "snakeskin suits",
     "materials: Distressed & Coated Fabrics": "waxed and coated cloth",
@@ -1335,6 +1387,17 @@
     "anatomy: Prosthetic Extension": "The robot suit",
     "anatomy: Architectural Shielding and Armour": "corsetry and padding",
     "moment: Anniversary": "20th anniversary"
+  },
+  "mugler-ss92": {
+    "materials: Leather & Skins": "At the back it is closed with leather belts",
+    "materials: Metal & Hardware": "The most famous piece is a bustier made of plastic, metal and Plexiglas",
+    "materials: Prints, Checks & Patchwork": "shirt dresses in large checks",
+    "theories: Camp and Kitsch Subversion": "Because everything is too much, we notice that it was a costume from the beginning",
+    "theories: Signs and Myths (Barthes)": "For Slotkin a myth is not simply a lie",
+    "theories: Feminist Theory & the Gaze": "They are powerful, but their power always has the same tiny waist",
+    "anatomy: Tailored Rigidity": "The seams form a chest as strong as a shield",
+    "anatomy: Prosthetic Extension": "The mirrors stand out from the shoulders on metal arms",
+    "anatomy: Historical Pastiche": "The American West was the theme"
   },
   "mugler-ss97": {
     "materials: Plastics, Vinyl & Rubber": "dark blue Plexiglas",
@@ -1722,6 +1785,15 @@
     "anatomy: Compressed Proportions": "The shirt has a normal collar and a very short hem",
     "moment: Farewell": "this had been its last collection"
   },
+  "simons-ss98": {
+    "materials: Denim": "jeans that had simply been cut off",
+    "materials: Knit & Jersey": "The brown sweater is much too long and very soft",
+    "theories: Subcultural Resistance Theory": "there is a jacket for an office, and under it the sign of anarchy",
+    "theories: Identity and Subjectivity": "A young person has to find out who he or she is",
+    "theories: Affect Theory": "It is a bit sad and a bit proud, like a school photograph",
+    "anatomy: Linear Elongation": "A brown sweater hangs down to the thigh",
+    "anatomy: Tailored Rigidity": "the grey jacket has a clean line and a strong shoulder"
+  },
   "sui-ss94": {
     "materials: Denim": "Denim came with white stitching and stars",
     "materials: Leather & Skins": "Jackets and skirts of silver cowhide",
@@ -1777,6 +1849,17 @@
     "anatomy: Linear Elongation": "hides everything from the chin to the floor",
     "anatomy: Tailored Rigidity": "Very square shoulders are cut in a shining yellow",
     "moment: New Creative Director": "the house named Haider Ackermann"
+  },
+  "treacy-aw97": {
+    "materials: Feathers & Organic Matter": "Many blue feathers lie on each other in a circle",
+    "materials: Velvet": "The velvet coat is closed with many small buttons",
+    "materials: Fur & Shearling": "Two very large purple fur balls lie on the shoulders",
+    "theories: Craft and Technology": "The enchantment comes from a skill that goes beyond our understanding",
+    "theories: Affect Theory": "It does not, and you hold your breath because of it",
+    "theories: Surrealism and the Uncanny": "one eye looks out like an animal in the grass",
+    "anatomy: Prosthetic Extension": "a white shape like two sails grows out of the forehead",
+    "anatomy: Radical Asymmetry": "The hat is cut simply and sits very low on one side",
+    "anatomy: Kinetic Movement": "a glittering ribbon that turns over the face, goes far up and ends in the air"
   },
   "trussardi-aw22": {
     "materials: Leather & Skins": "The leather of the glove maker returned as long dark coats",
@@ -1887,6 +1970,16 @@
     "anatomy: Linear Elongation": "thigh-high boots",
     "anatomy: Compressed Proportions": "Jackets were cropped at the waist"
   },
+  "versace-aw92": {
+    "materials: Leather & Skins": "The black leather harness lies over the white gown",
+    "materials: Metal & Hardware": "many small belts with golden buckles",
+    "materials: Padding & Quilting": "The show began with short quilted coats",
+    "theories: Bodily Autonomy and Transgression": "Others saw a woman who had chosen her armour",
+    "theories: Feminist Theory & the Gaze": "For women sexuality is a place where they are limited, threatened and hurt",
+    "theories: Subcultural Resistance Theory": "the leather scene of gay men, which had its own dress code",
+    "anatomy: Sartorial Restriction": "up to eight hands were needed until the wearer was closed in",
+    "anatomy: Architectural Shielding and Armour": "Gold studs form a line across the black waistcoat"
+  },
   "vetements-aw15": {
     "materials: Denim": "acid-wash jeans",
     "materials: Leather & Skins": "motocross leathers",
@@ -1914,6 +2007,18 @@
     "anatomy: Suspended Drape": "long and unstructured",
     "anatomy: Topographic Layering": "Red Waist Bag",
     "moment: Debut": "also launched a collaboration"
+  },
+  "vuitton-aw98": {
+    "materials: Cotton & Plant Fibres": "The stiff cotton keeps its folds like wrapping paper",
+    "materials: Silk & Satin": "The skirt has a soft shine like silk",
+    "materials: Technical & Stretch Fabrics": "some of them were made of rubberised cotton and keep out the rain",
+    "theories: Minimalism & Reduction": "there is not one line too many on it",
+    "theories: Class Distinctions and Signalling": "The sign has become small, and one has to know it in order to read it",
+    "theories: Consumer Culture & Capitalism": "It asks what rich people buy when everybody can already buy a handbag",
+    "anatomy: Linear Elongation": "The narrow skirt is a dark line down to the floor",
+    "anatomy: Geometric Abstraction": "You understand that somebody has thought about boxes here",
+    "moment: Debut": "The first show took place in Paris in March 1998",
+    "moment: New Creative Director": "asked the American designer Marc Jacobs to begin with clothes"
   },
   "vuitton-ss08": {
     "materials: Silk & Satin": "crumpled taffeta",

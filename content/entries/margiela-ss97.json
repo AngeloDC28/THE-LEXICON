@@ -1,0 +1,452 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "margiela-ss97",
+  "title": "Maison Martin Margiela SS 1997",
+  "subtitle": "The dummy goes for a walk",
+  "year": 1997,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "In every tailor's workroom stands a linen dummy with a number on its neck. Martin Margiela made it into a waistcoat that a living person can wear. On top of it he pinned half a dress, and he left the pins in.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Linen Under the Cardigan",
+          "description": "The brown linen neck looks out between the soft wool."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "White Half Skirt",
+          "description": "The white skirt is worn like an apron over trousers."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Turned Up Jeans",
+          "description": "The dark jeans are folded once above the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-02.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 21,
+          "label": "High Linen Collar",
+          "description": "The stiff collar stands straight up at the neck."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Skirt Without a Back",
+          "description": "From the side the skirt is only a flat front."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Pocket in Knit",
+          "description": "The long cardigan has a pocket for the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Number on the Neck",
+          "description": "The size is printed on the collar like on a dummy."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "White Elastic",
+          "description": "A white elastic band holds the cloth at the waist."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Stamp of the Maker",
+          "description": "The words semi couture and Paris stand on the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Elastic From Behind",
+          "description": "The white band also runs across the back."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Second Stamp",
+          "description": "Paris and the serial number are printed here again."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Seam in the Middle",
+          "description": "One straight seam divides the linen like on a dummy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Front of a Dress",
+          "description": "The grey silk lies over the linen and is not closed."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Folds at the Waist",
+          "description": "The cloth is gathered loosely around the middle."
+        },
+        {
+          "x": 50,
+          "y": 83,
+          "label": "Long Fall",
+          "description": "The skirt runs down to the floor in one piece."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Nothing Behind",
+          "description": "The back shows only the linen of the dummy."
+        },
+        {
+          "x": 56,
+          "y": 49,
+          "label": "Pins in the Silk",
+          "description": "Small pins fix the grey cloth to the linen."
+        },
+        {
+          "x": 42,
+          "y": 80,
+          "label": "Slanting Hem",
+          "description": "The silk ends in a long point at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Dark Thin Shirt",
+          "description": "The shirt closes high and lets a seam show."
+        },
+        {
+          "x": 35,
+          "y": 43,
+          "label": "Large Jacket",
+          "description": "The jacket is wide and has strong shoulders."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Straight Trousers",
+          "description": "Dark jeans fall simply over the short boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Dress Under a Jacket",
+          "description": "The grey silk front hangs under the dark jacket."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Man's Jacket",
+          "description": "The jacket is cut like an old suit jacket."
+        },
+        {
+          "x": 58,
+          "y": 80,
+          "label": "One Long Corner",
+          "description": "The hem falls much deeper on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 24,
+          "label": "Shoulder Without a Sleeve",
+          "description": "The sleeve is missing and the wide shoulder stays."
+        },
+        {
+          "x": 46,
+          "y": 48,
+          "label": "Buttons Left Open",
+          "description": "The jacket hangs loosely over the black dress."
+        },
+        {
+          "x": 58,
+          "y": 82,
+          "label": "Corner on the Floor",
+          "description": "The black cloth reaches the ground in a point."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Simple Neck",
+          "description": "The black dress is cut high and leaves the arms free."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Soft Line",
+          "description": "The jersey falls without any seam that disturbs."
+        },
+        {
+          "x": 56,
+          "y": 82,
+          "label": "Hem in a Diagonal",
+          "description": "The hem runs from the knee to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Half a Pullover",
+          "description": "The grey knit is only laid on the front."
+        },
+        {
+          "x": 49,
+          "y": 52,
+          "label": "Stamp Below the Wool",
+          "description": "The printed linen comes out under the knit."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Pinstripes",
+          "description": "The large jacket has very fine pale lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-12.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 55,
+          "label": "Letters Up Close",
+          "description": "The print looks like the stamp on an old sack."
+        },
+        {
+          "x": 54,
+          "y": 28,
+          "label": "Grey Wool",
+          "description": "The rough knit mixes light and dark threads."
+        },
+        {
+          "x": 23,
+          "y": 55,
+          "label": "Folded Lapel",
+          "description": "The lapel of the striped jacket falls open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Opening in the Front",
+          "description": "Two narrow gaps show the linen under the black."
+        },
+        {
+          "x": 38,
+          "y": 43,
+          "label": "Side of Linen",
+          "description": "The brown linen is visible where the dress ends."
+        },
+        {
+          "x": 60,
+          "y": 75,
+          "label": "Black Panel",
+          "description": "One long piece of cloth falls beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 57,
+          "label": "Slits Like Leaves",
+          "description": "The openings have the shape of long thin leaves."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Linen Hip",
+          "description": "The hip of the dummy is stiff and round."
+        },
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Collar of the Dummy",
+          "description": "The linen collar holds the black cloth in place."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Open Back",
+          "description": "The black cloth opens and shows the linen between."
+        },
+        {
+          "x": 40,
+          "y": 46,
+          "label": "Three Pins",
+          "description": "A few pins hold the dress together at the waist."
+        },
+        {
+          "x": 58,
+          "y": 50,
+          "label": "Linen From Behind",
+          "description": "The waistcoat follows the back like a second skin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss97/margiela-ss97-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Knitted Piece",
+          "description": "The grey piece is cut like the front of a pullover."
+        },
+        {
+          "x": 41,
+          "y": 55,
+          "label": "Print on the Hip",
+          "description": "The black letters stand on the edge of the linen."
+        },
+        {
+          "x": 65,
+          "y": 22,
+          "label": "Edge of the Shoulder",
+          "description": "The linen ends in a hard line at the arm."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Maison Margiela",
+    "designer": "Martin Margiela",
+    "era": "1990s",
+    "politics": "Against the Fashion System | The Body",
+    "theories": "Deconstructionist Logic (Derrida) | Institutional Critique | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Knit & Jersey | Silk & Satin",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly | Suspended Drape | Trompe l'Oeil (Body Illusion)",
+    "format": "Lookbook"
+  },
+  "notes": {
+    "provenance": "Martin Margiela finished his studies in Antwerp in 1980 and worked for Jean Paul Gaultier in Paris. In 1988 he opened his own house together with Jenny Meirens. The label was a white piece of cloth without a name, held by four stitches. He gave no interviews and he did not let himself be photographed.\n\nFor spring 1997 he started with the Stockman. This is the tailor's dummy on which clothes are made in every workroom. He cut a waistcoat from linen that looks exactly like it. On the neck there is the size 42. On the hip one can read SEMI COUTURE and PARIS, together with a serial number.\n\nThis waistcoat was the base for everything else. On it lay pieces of dresses as they look in the middle of the work. There was a front without a back, half of a pullover, and a black band of cloth held by an elastic. Trousers and jackets were very normal. The following winter continued with the same idea.\n\nA museum in Utrecht bought one of the waistcoats in 1998.\n\nThe photographs show one single model in front of a stone wall. There are 21 of them, and this page shows 16.",
+    "strategy": "Selling a dummy is a strange way to earn a living. But the thing was really a waistcoat, with a front that opens, and it was produced in Italy like any other.\n\nThat is easy to miss. Margiela is remembered as an artist, and he also had a very sensible wardrobe to offer. In look 7 there are a dark jacket and dark jeans, and no customer has to be brave for them. The linen waistcoat gave these simple things a story, and the simple things paid for the linen waistcoat.\n\nThe house was small and independent. Jenny Meirens took care of the business. She said later that there was never much money, but also never any debt. Not many designers of the 1990s could say this about themselves.\n\nThey saved where others spent. They used cheap cloth for suits and for linings. The name was not on the clothes, and the designer was not on television. This was a decision of taste, and it was also very economical. The silence made people curious, and curiosity is free.\n\nIn 1997 came a contract with Hermès, where he designed the clothes for women until 2003. The money from there went back into his own house. We have found no sales figures for this season. In 2002 the majority was sold to Renzo Rosso, the owner of Diesel, because a small house could not grow any further alone.\n\nOur verdict is that this was poor and healthy at the same time. The idea looked impossible, and it was made as a normal garment.",
+    "critique": "Usually fashion hides how it was made, like a cook who closes the kitchen door. Here the door is open, and we find that the kitchen is more beautiful than the dining room.\n\nLook 3 is the best photograph. The linen body is there with its number and its stamp. A black band goes once around it and falls down to the floor, and a white elastic holds it. You see a dress that is about to begin. In ten minutes it could be finished, and it would be less interesting.\n\nThen compare looks 5 and 6. From the front there is a long grey evening dress, very elegant and nearly traditional. From behind there is nothing, only the dummy and a few pins. It is a joke, but it is a kind one. It says that elegance is mostly a matter of where one stands.\n\nWe admire how quiet everything is. There are no shouting colours, and the model has normal hair and hardly any make-up. It could be somebody from the workroom who has tried it on for a moment. This makes the whole idea human, because a dummy has no head and here it has one.\n\nIt has its limits as well. If you do not know what a Stockman is, you only see a beige waistcoat with letters. The clothes need an explanation, and that is a bit of a club. Look 10 without the linen is just a good black dress.\n\nAnd the pins would worry us on the bus. But we would take the risk.",
+    "theory": "Georges Canguilhem was a French philosopher who had also studied medicine. During the war, in 1943, he wrote a work about a simple question. What do doctors mean when they call something normal? It is known under the title The Normal and the Pathological.\n\nBefore him people had begun to measure everyone. They took the height and the chest of thousands of soldiers and calculated the average. That was useful. But slowly the average became an ideal, and whoever was different had something wrong with him.\n\nCanguilhem did not agree. A number cannot tell you what is healthy. Living beings make their own norms, and they change them when life changes. A mountain farmer has other blood than a fisherman, and both of them are well. To be healthy means that you can find a new way when the old one is closed.\n\nNow look at the neck of the waistcoat in look 3. There is a 42. This is the average made into linen. For a hundred years clothes have been built on this body that never eats and never sits down. Then real women stand in the changing room and believe that they are the mistake.\n\nMargiela turns it around. He takes the norm and gives it to a person to wear. In look 4 real arms come out of the linen, and suddenly the dummy is the one that does not fit. It is stiff at the hip and the person is not.\n\nWe have to be fair and add two things. Canguilhem wrote about illness and not about trousers, so we have taken his thought for a long walk. And the model who carries the 42 here is slim and nearly fits. The idea would have been stronger with a second and a third body beside this one."
+  },
+  "vibes": [
+    "undone and unfinished",
+    "fashion about fashion",
+    "quiet and plain",
+    "handcraft",
+    "soft neutral colours"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/maison-martin-margiela/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Maison Martin Margiela Spring 1997 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/maison-martin-margiela"
+    },
+    {
+      "title": "Maison Martin Margiela Spring 1997 Ready-to-Wear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/maison-martin-margiela/slideshow/collection"
+    },
+    {
+      "title": "Waistcoat Stockman, Martin Margiela, object 28346",
+      "publication": "Centraal Museum Utrecht",
+      "type": "catalogue",
+      "url": "https://www.centraalmuseum.nl/en/collection/28346-damesgilet-stockman-martin-margiela"
+    },
+    {
+      "title": "Martin Margiela, collection story",
+      "publication": "MoMu Antwerp",
+      "type": "archive",
+      "url": "https://www.momu.be/en/collection-stories/martin-margiela"
+    },
+    {
+      "title": "Interview about Jenny Meirens and Maison Martin Margiela",
+      "author": "Susannah Frankel",
+      "publication": "Irish Examiner",
+      "date": "2017-04-01",
+      "type": "article",
+      "url": "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-20446646.html"
+    },
+    {
+      "title": "Is it time to abandon the medical construct of being normal?",
+      "author": "Jonathan Sholl",
+      "publication": "Aeon",
+      "date": "2017-01-31",
+      "type": "article",
+      "url": "https://aeon.co/essays/is-it-time-to-abandon-the-medical-construct-of-being-normal"
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "simons-ss98",
+  "title": "Raf Simons SS 1998",
+  "subtitle": "Black Palms in a garage",
+  "year": 1998,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "In a parking garage in Paris young people from the street walked past a wall of crumpled painted cloth. Raf Simons called the collection Black Palms. Narrow suits met cut-off jeans, long sweaters and T-shirts with palm trees, and nobody was asked to smile.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-01.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "Print on White",
+          "description": "A line of black print crosses the pale T-shirt."
+        },
+        {
+          "x": 33,
+          "y": 37,
+          "label": "Open Black Jacket",
+          "description": "The jacket is narrow and has only a small lapel."
+        },
+        {
+          "x": 44,
+          "y": 72,
+          "label": "Long Black Trousers",
+          "description": "The trousers fall over the shoes and make folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Sign on the T-shirt",
+          "description": "A white letter in a circle is painted on black."
+        },
+        {
+          "x": 29,
+          "y": 42,
+          "label": "Sleeve That Shines",
+          "description": "The sleeve is made of a cloth that catches the light."
+        },
+        {
+          "x": 43,
+          "y": 72,
+          "label": "Grey Trousers",
+          "description": "The grey trousers are slightly wide at the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Sweater to the Thigh",
+          "description": "The brown sweater is much too long and very soft."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Name on the Leg",
+          "description": "The words Black Palms run down the white trousers."
+        },
+        {
+          "x": 58,
+          "y": 46,
+          "label": "Long Sleeve",
+          "description": "The sleeve is pushed up a little at the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 55,
+          "label": "White Cable Knit",
+          "description": "The pattern of the knit belongs to a fisherman."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Dark Jacket",
+          "description": "The black jacket almost disappears in the dark."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Hem in Waves",
+          "description": "The hem of the sweater is wide and wavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-05.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 57,
+          "label": "Shirt Like Paper",
+          "description": "The dark cotton has folds as if it had been slept in."
+        },
+        {
+          "x": 74,
+          "y": 36,
+          "label": "Holes at the Shoulder",
+          "description": "The seams are open and show the skin at both shoulders."
+        },
+        {
+          "x": 24,
+          "y": 75,
+          "label": "Loose Sleeve",
+          "description": "The sleeve is very wide down to the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 40,
+          "label": "White Sweater",
+          "description": "The thin white sweater is bright against the dark suit."
+        },
+        {
+          "x": 47,
+          "y": 53,
+          "label": "Fringe at the Hem",
+          "description": "The sweater ends below in many short loose threads."
+        },
+        {
+          "x": 62,
+          "y": 38,
+          "label": "Narrow Lapel",
+          "description": "The black jacket is plain and simply hangs open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Simple Knit",
+          "description": "The white sweater has no pattern and no letters."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Ribbed Edge",
+          "description": "The edge of the knit lies closely on the hip."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Black Trousers",
+          "description": "The black trousers melt into the dark garage."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Grey Lapel",
+          "description": "The pointed lapel is cut like in an old suit."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "Black Ribs",
+          "description": "The black sweater has thick lines from top to bottom."
+        },
+        {
+          "x": 63,
+          "y": 75,
+          "label": "Wide Grey Leg",
+          "description": "The trousers become wider from the knee down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black on Black",
+          "description": "A thin black sweater is worn under a black jacket."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Pale Blue Jeans",
+          "description": "The jeans are narrow and washed very light."
+        },
+        {
+          "x": 48,
+          "y": 89,
+          "label": "Dark Sneakers",
+          "description": "The worn shoes finish the look without any shine."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-10.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Letters in Purple",
+          "description": "The name of the collection is printed on grey."
+        },
+        {
+          "x": 30,
+          "y": 45,
+          "label": "Open Black Shirt",
+          "description": "The shirt hangs open like a light jacket."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Broad Grey Hem",
+          "description": "A darker band closes the shirt at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "White Shirt",
+          "description": "The white shirt is only half closed and hangs out."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Cut-off Jeans",
+          "description": "The jeans end above the knee in white threads."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Black Jacket",
+          "description": "A serious jacket covers the most careless trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-12.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 35,
+          "label": "Row of Palms",
+          "description": "Small purple palm trees stand in a line on black."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Open Shirt",
+          "description": "A dark shirt with short sleeves is worn on top."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Trousers in Grey",
+          "description": "The grey trousers have a sharp crease and large pockets."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-13.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Clouds in Grey",
+          "description": "The shirt looks as if ink had run over it."
+        },
+        {
+          "x": 32,
+          "y": 40,
+          "label": "Dark Jacket",
+          "description": "The jacket is a bit wide and has one button."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Light Trousers",
+          "description": "The pale trousers are cut wide and touch the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 50,
+          "label": "White Under Black",
+          "description": "A white shirt shows between two dark edges."
+        },
+        {
+          "x": 63,
+          "y": 41,
+          "label": "Pocket on the Chest",
+          "description": "The jacket has the pockets of a work jacket."
+        },
+        {
+          "x": 41,
+          "y": 57,
+          "label": "Belt in Rows",
+          "description": "The black belt goes around the waist twice."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Fine Stripes",
+          "description": "The white top has thin lines from top to bottom."
+        },
+        {
+          "x": 60,
+          "y": 47,
+          "label": "Short Jacket",
+          "description": "The dark jacket is short and worn open like a shirt."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Red Jeans",
+          "description": "The narrow red jeans glow in front of the wall."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-16.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 36,
+          "label": "Faces on Black",
+          "description": "A group of purple faces is printed on the T-shirt."
+        },
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Red Shirt Without Sleeves",
+          "description": "The shining red shirt has lost both of its sleeves."
+        },
+        {
+          "x": 55,
+          "y": 78,
+          "label": "Striped Jeans",
+          "description": "Very thin stripes cover the pale blue jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-17.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Long Narrow Coat",
+          "description": "The dark coat closes far over to one side."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Print in Red",
+          "description": "A small red print is hidden under the coat."
+        },
+        {
+          "x": 47,
+          "y": 78,
+          "label": "Red Trousers",
+          "description": "The red trousers come out brightly under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-18.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Lapel of the Coat",
+          "description": "The coat is open and has a broad lapel."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Snake in Colours",
+          "description": "A colourful pattern shines between the two sides."
+        },
+        {
+          "x": 32,
+          "y": 33,
+          "label": "White Lines",
+          "description": "White lines are drawn on the dark shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/simons-ss98/simons-ss98-19.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Tie Outside",
+          "description": "The striped tie hangs loosely on an open shirt."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Trousers Like Static",
+          "description": "Light and dark spots cover the narrow trousers."
+        },
+        {
+          "x": 30,
+          "y": 50,
+          "label": "Black Coat",
+          "description": "The black coat is long and simply stays open."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Raf Simons",
+    "designer": "Raf Simons",
+    "era": "1990s",
+    "politics": "Queer & Subculture | Against the Fashion System",
+    "theories": "Subcultural Resistance Theory | Identity and Subjectivity | Affect Theory",
+    "gender": "Menswear",
+    "materials": "Denim | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Runway | Site-Specific"
+  },
+  "notes": {
+    "provenance": "Raf Simons studied industrial design in Genk in Belgium and not fashion. He did an internship with Walter Van Beirendonck in Antwerp. Linda Loppa, who led the fashion school there, encouraged him to make clothes. His label began in 1995.\n\nAt first he presented his work only in a showroom. Black Palms was the sixth collection and only the second real show. It took place in a parking garage near the Bastille in Paris.\n\nThe models were not professionals. They were found on the street, many of them in Antwerp. Behind them hung a large wall of crumpled cloth in orange, red and blue.\n\nFranky Claeys made the graphics for the T-shirts. Jos Brands painted palm trees on the skin of some models. There were long loose sweaters, dark jackets, tank tops with slashes, trousers that can be closed around the ankle, and jeans that had simply been cut off.\n\nIn many of the looks the chest was bare. We show only looks with a shirt here, and because of this the painted palms are missing.\n\nThe photographs come from the house of the designer. There are 62 of them, and this page shows 19.",
+    "strategy": "Two years after the start there was not much to lose, and that is a good moment for a garage.\n\nThe place cost less than a hotel ballroom, and it told the right story. With models from the street one saves money too, but we do not believe that this was the reason. A professional would have worn the clothes well. These young people looked as if they had come in them.\n\nThe business was already more serious than the garage suggested. Loppa had brought him together with an agent in Milan. Japanese shops bought the clothes from the beginning, and so did Barneys in New York. They were not looking for a costume. They wanted the narrow black suit, and it was well made.\n\nThis was the clever part of the plan. The show sold a mood, and in the showroom there hung a jacket that a banker could wear. The T-shirt with the palms was there for those who had less money and wanted to belong to it.\n\nIt was also exhausting. In 2000 Simons stopped and took a break, and he came back for autumn 2001. We have not found any sales figures from those years.\n\nHe closed the label in 2022, after 27 years. That is a long life for something that began so modestly.\n\nOur verdict is that it was a small business with a very long shadow. We find the narrow silhouette again later at houses with far more money. And his name was good enough that larger houses hired him.",
+    "critique": "Black Palms is a wonderful name for a collection. It sounds like a holiday that went wrong, and this is just how it looks.\n\nWe love look 3. A brown sweater hangs down to the thigh, and on the white trousers the name of the collection runs down the leg like something that was written on a wall. Nothing is properly finished and still everything is right. Look 11 is a good dark jacket over jeans that end in threads above the knee. It could be a boy after his first interview or after his first night without sleep.\n\nThe strength lies in the mixture. Simons takes the suit seriously. In look 8 the grey jacket has a clean line and a strong shoulder. And he takes the T-shirt just as seriously. In most shows one of the two is only a joke.\n\nThe faces belong to the clothes too. Nobody poses and nobody flirts. It is a bit sad and a bit proud, like a school photograph.\n\nWhat bothers us is the narrow picture. Nearly all of them are slim, tall and pale, and the street in Antwerp surely had more to offer. If you say that you show real youth, then we would like to see more of it. Later the whole industry looked for such thin boys, and that did not do many of them any good.\n\nSome of the pieces are also just clothes. The white sweater in look 7 is a white sweater. But perhaps this is allowed at that age. Not every day is an adventure.",
+    "theory": "Erik Erikson was a psychoanalyst who thought a lot about growing up. In 1968 he published Identity: Youth and Crisis. Since then everybody talks about the identity crisis, often without knowing where the word comes from.\n\nFor Erikson a crisis is not a disaster. It is a turning point. A young person has to find out who he or she is, what to believe in and where to belong. This takes time. A good society gives this time and does not demand a final answer immediately. Erikson calls it a moratorium, a word from banking. The debt is there, but you do not have to pay it yet.\n\nYou know it from a summer after school. Somebody colours their hair, joins a band and leaves it again, becomes a vegetarian for three weeks. The parents sigh, and nothing bad has happened.\n\nThis show is such a summer in a garage. In look 19 there is a proper shirt with a striped tie, and it hangs outside over trousers that look like static on a screen. In look 2 there is a jacket for an office, and under it the sign of anarchy. They have not decided. They try on the grown-up and the rebel at the same time, and both are a little too big.\n\nSimons does not laugh about it and he does not solve it. That is why it feels true.\n\nErikson has been blamed for something that fits here as well. His typical youth was a young man in the West in the middle of the last century, and others had less time to look for themselves. Somebody who must earn money at sixteen gets no moratorium. The garage shows only those who were allowed to wait. And there is a small irony in it. The jacket had a price, so the time without obligations was for sale."
+  },
+  "vibes": [
+    "youth and school days",
+    "punk, grunge and club culture",
+    "gyms, halls and streets",
+    "unexpected casting",
+    "sharp tailoring"
+  ],
+  "photo_credit": "Courtesy of Raf Simons",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/raf-simons/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Raf Simons Spring 1998 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/raf-simons"
+    },
+    {
+      "title": "Raf Simons Spring 1998 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-ready-to-wear/raf-simons/slideshow/collection"
+    },
+    {
+      "title": "Raf Simons, collection story",
+      "publication": "MoMu Antwerp",
+      "type": "archive",
+      "url": "https://www.momu.be/en/collection-stories/raf-simons-2"
+    },
+    {
+      "title": "A guide to Raf Simons",
+      "author": "Gregory Babcock",
+      "publication": "Complex",
+      "type": "article",
+      "url": "https://www.complex.com/style/a/gregory-babcock/raf-simons-guide"
+    },
+    {
+      "title": "Every Raf Simons runway show ever",
+      "publication": "Hypebeast",
+      "date": "2017-07",
+      "type": "article",
+      "url": "https://hypebeast.com/2017/7/raf-simons-runway-show-retrospective"
+    },
+    {
+      "title": "What is an identity crisis?",
+      "publication": "Yalom",
+      "date": "2026-12-16",
+      "type": "article",
+      "url": "https://www.yalom.com/identity-crisis-explained/"
+    },
+    {
+      "title": "Psychosocial Development in Adolescence, chapter 21",
+      "publication": "University of Arkansas Pressbooks",
+      "type": "book",
+      "url": "https://uark.pressbooks.pub/hbse1/chapter/psychosocial-development-in-adolescence_ch_21/"
+    }
+  ]
+}

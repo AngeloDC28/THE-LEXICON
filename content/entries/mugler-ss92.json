@@ -1,0 +1,484 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mugler-ss92",
+  "title": "Thierry Mugler SS 1992",
+  "subtitle": "Cowgirls with handlebars",
+  "year": 1992,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Thierry Mugler brought saloon girls, cow spots and red chaps to a runway in Paris. One woman wore the front of a motorcycle, with mirrors, handlebars and flames. Behind the fun stands the old American story of the frontier, told by a Frenchman.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-01.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 55,
+          "label": "Red Varnished Leg",
+          "description": "The tight red trousers shine like the paint of a car."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Red Neckerchief",
+          "description": "The scarf of a cowboy is tied at the neck."
+        },
+        {
+          "x": 35,
+          "y": 65,
+          "label": "Skirt Like a Coat",
+          "description": "The long black skirt opens completely in the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-02.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 35,
+          "label": "Dark Shirt",
+          "description": "The black shirt is narrow and has strong shoulders."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Spots Like a Calf",
+          "description": "Black and white patches run from the hip to the leg."
+        },
+        {
+          "x": 43,
+          "y": 87,
+          "label": "Spotted Boots",
+          "description": "The boots continue the pattern of the animal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-03.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 33,
+          "label": "Points of Metal",
+          "description": "The collar has metal tips like a Western shirt."
+        },
+        {
+          "x": 34,
+          "y": 50,
+          "label": "Waist Like a Bell",
+          "description": "The blue jacket becomes tight and then swings out."
+        },
+        {
+          "x": 83,
+          "y": 33,
+          "label": "Laces at the Back",
+          "description": "The back of the dark top is laced like a corset."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 43,
+          "label": "White and Hard",
+          "description": "The seams form a chest as strong as a shield."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Cut Out Like a Saddle",
+          "description": "The hem of the jacket has a deep round opening."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "Yellow Shine",
+          "description": "The pale yellow trousers look as if they were wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Collar as a Knot",
+          "description": "The orange collar ends in a knot at the side."
+        },
+        {
+          "x": 43,
+          "y": 48,
+          "label": "Round Window",
+          "description": "A round opening shows a piece of black below."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Spotted Skirt",
+          "description": "The short skirt has the black patches of a cow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Straps Like Braces",
+          "description": "Two broad straps carry the narrow black top."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "One Long Line",
+          "description": "The black dress follows the body down to the calf."
+        },
+        {
+          "x": 47,
+          "y": 88,
+          "label": "Laces at the Ankle",
+          "description": "Black laces are wound around the lower leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Black Scarf",
+          "description": "A black neckerchief is tied under the white collar."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "White Jacket",
+          "description": "The waist is so narrow that the hips look like armour."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Skirt of Fringe",
+          "description": "Black strips hang down and move with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 20,
+          "label": "White Collar Tips",
+          "description": "The white points of the collar stand out on black."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Narrow Black Jacket",
+          "description": "The jacket ends in a small wave at the hip."
+        },
+        {
+          "x": 38,
+          "y": 63,
+          "label": "Riding Whip",
+          "description": "A thin whip is held like the sword of an officer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Checked Shirt Top",
+          "description": "The shirt of a farmer has become a dress."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Black Belt",
+          "description": "A black belt with a silver buckle marks the waist."
+        },
+        {
+          "x": 28,
+          "y": 70,
+          "label": "Skirt in Motion",
+          "description": "The wide skirt is lifted and shows its volume."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 25,
+          "label": "Small Checked Bodice",
+          "description": "The top is tight and has short sleeves."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Belt From the Side",
+          "description": "The black belt divides top and skirt clearly."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Huge Round Skirt",
+          "description": "The yellow and brown check turns like a carousel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-11.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 13,
+          "label": "Hat as Large as a Table",
+          "description": "Feathers in lilac lie on a very wide hat."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Holster in Lilac",
+          "description": "A satin belt carries a holster for a pistol."
+        },
+        {
+          "x": 45,
+          "y": 79,
+          "label": "Stars on Lace",
+          "description": "Dark stars are scattered over the pale lace."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Stars on Red",
+          "description": "Black stars sit on both shoulders of the red shirt."
+        },
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Belt Buckle",
+          "description": "The buckle is large and shaped like a sign."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Black Train",
+          "description": "The black skirt opens into layers that follow behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-13.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 21,
+          "label": "High Pointed Collar",
+          "description": "The collar stands up with two points at the neck."
+        },
+        {
+          "x": 43,
+          "y": 37,
+          "label": "Lines of Studs",
+          "description": "Small gold studs follow the edges of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Pencil Skirt",
+          "description": "The studs continue down the side of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Ram and Headlight",
+          "description": "A skull and a round lamp sit on the chest."
+        },
+        {
+          "x": 28,
+          "y": 19,
+          "label": "Handlebars and Mirrors",
+          "description": "The mirrors stand out from the shoulders on metal arms."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Red Fringe",
+          "description": "The red fringe hangs from black leather shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Necklace on the Neck",
+          "description": "A broad necklace sits close under the chin."
+        },
+        {
+          "x": 66,
+          "y": 50,
+          "label": "Hips Like Wings",
+          "description": "The black jacket spreads out over the hips."
+        },
+        {
+          "x": 84,
+          "y": 72,
+          "label": "Small Paper Bag",
+          "description": "A light bag is carried by the black glove."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Silver Line",
+          "description": "A line of silver runs down the grey jacket."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Silver Skirt",
+          "description": "The very short skirt shines like silver kitchen foil."
+        },
+        {
+          "x": 32,
+          "y": 56,
+          "label": "Long Silver Gloves",
+          "description": "The gloves are made of the same shining material."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mugler-ss92/mugler-ss92-17.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 9,
+          "label": "Cactus in the Hair",
+          "description": "A green cactus stands on the head like a crown."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Drops of Turquoise",
+          "description": "Many small stones hang around the wide neck."
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "label": "Blue Leather Fringe",
+          "description": "The leather dress is cut into strips at the hem."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Thierry Mugler",
+    "designer": "Thierry Mugler",
+    "era": "1990s",
+    "politics": "The Body | Feminism & The Gaze",
+    "theories": "Camp and Kitsch Subversion | Signs and Myths (Barthes) | Feminist Theory & the Gaze",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Metal & Hardware | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Prosthetic Extension | Historical Pastiche",
+    "format": "Runway | Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Thierry Mugler was born in Strasbourg in 1948. As a teenager he danced with the ballet of the opera there. He started his label in Paris in 1973, and his shows were long evenings with light, music and roles. Some lasted almost an hour.\n\nThe collection for spring 1992 was called Les Cowboys. The American West was the theme. There were saloon girls, shirt dresses in large checks, chaps, fringe, and trousers printed like the skin of a calf.\n\nThe most famous piece is a bustier made of plastic, metal and Plexiglas. It looks like the front of a motorcycle. It has mirrors, handlebars with tassels, the skull of a ram, a bulb like a headlight and painted flames. At the back it is closed with leather belts. Niki Taylor wore it with short red fringe. Mugler rode motorcycles himself. The Metropolitan Museum in New York bought the piece in 2001.\n\nIvana Trump also walked in the show. Soon after it Mugler directed the video for Too Funky, a song by George Michael.\n\nThere are 84 photographs in the archive. This page shows 17.",
+    "strategy": "Nobody goes to the office with handlebars on her chest. Still, this bustier was worth more to the house than a hundred good suits, because without it the hundred suits would have been sold in silence.\n\nMost of the large showpieces could be ordered. In practice they were usually given away. They were an advertisement, and an expensive one. The money had to come from somewhere else.\n\nA part of it came from the jackets. Mugler had his own modern factory in Angers, and this was rare among designers. There the narrow waist and the hard shoulder were made in good quality and in numbers. Looks 3, 4 and 5 are such jackets, and a rich woman could wear them to lunch.\n\nThe larger part came in a bottle. In 1990 a perfume company was founded together with Clarins. In 1992 Angel appeared, only months after this show, and it became a sensation. From then on the runway was there for the perfume, and not the other way round.\n\nThis was the salvation and also the trap. Clarins took over the house completely in 1997. In 2003 the clothes were closed because they had lost too much money. The scent went on without them.\n\nOur verdict is that the show did its work better than anyone expected. It made a name so strong that the name no longer needed a fashion designer. For a business that is a triumph. For a designer it is a sad ending.",
+    "critique": "This is a very silly collection made by a very serious craftsman, and we would not want to miss it.\n\nLet us start with the bustier in look 14. It should be only a gag. But look how the mirrors grow out of the shoulders, and how the flames follow the ribs. Somebody has thought about every centimetre. A motorcycle and a body do not belong together, and here they seem to have been born together.\n\nThe jackets are even better, because they do not need a joke. In look 4 the white one is cut out at the front like a saddle. In look 5 the collar runs over into a knot and leaves a round window. They are hard, sharp and full of humour, and they show what a tailor he was.\n\nMugler never knows when a party is over. In look 11 the lady in lilac has lace, stars, a gun belt, gloves, a parasol and a hat as large as a table. We laugh, and then we would like to go home.\n\nThere is also a question about the women. They are powerful, but their power always has the same tiny waist and the same high heel. Some people called this sexist, and we understand them. We see something else as well. Nobody here is a victim. The woman in look 14 holds the handlebars herself.\n\nWhat is missing completely is the other half of the West. There are cowgirls and barmaids here, and nobody asks whose land it was. The fringe on look 17 knows it, but it does not say anything.",
+    "theory": "Richard Slotkin is an American historian. In 1992, the year of this collection, he published Gunfighter Nation. It is the third of three thick books about one single story, the story of the frontier.\n\nFor Slotkin a myth is not simply a lie. It is a story which a people tells itself so often that it begins to explain the world. It comes from real history, but it leaves out what does not fit. It is repeated in schoolbooks, in travelling shows, in cheap novels and in advertising. In the end everyone knows how a cowboy walks, even people who have never seen a cow.\n\nCompare it with the stories that are told at family parties. Grandfather was brave, the winter was hard, and everybody laughs at the same place. One uncle keeps quiet, because he knows how it really was. In the story of the frontier there is a side of the settlers and a side of the Native people, and usually only one of them gets to speak.\n\nMugler is a guest at this party. He comes from Strasbourg, and he knows the West from the stage. Therefore he can exaggerate as he likes. In look 11 the saloon lady becomes a dream in lilac with a gun belt. In look 1 the red chaps shine like varnish. Because everything is too much, we notice that it was a costume from the beginning.\n\nAnd in his version the hero is missing. No man rides in and saves the town. In look 14 the woman has swallowed horse and rider and has become the machine herself.\n\nWe should not praise him too much for that. Slotkin says that myths stay alive because they can serve many sides. A joke about the cowboy keeps the cowboy alive too. The uncle at the table is still silent."
+  },
+  "vibes": [
+    "performance on the runway",
+    "corsets and cages",
+    "myth and folklore",
+    "unexpected materials",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1992-ready-to-wear/mugler/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Thierry Mugler Spring 1992 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1992-ready-to-wear/mugler"
+    },
+    {
+      "title": "Thierry Mugler Spring 1992 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1992-ready-to-wear/mugler/slideshow/collection"
+    },
+    {
+      "title": "1992, Thierry Mugler, Bustier",
+      "author": "Lane Markulics",
+      "publication": "Fashion History Timeline, FIT",
+      "date": "2020",
+      "type": "article",
+      "url": "https://fashionhistory.fitnyc.edu/1992-thierry-mugler-bustier/"
+    },
+    {
+      "title": "Thierry Mugler: une image et des licences",
+      "author": "Catherine Ormen",
+      "publication": "Encyclopædia Universalis",
+      "type": "book",
+      "url": "https://www.universalis.fr/encyclopedie/thierry-mugler/3-une-image-et-des-licences/"
+    },
+    {
+      "title": "A brief history of Thierry Mugler’s high-voltage fashion",
+      "author": "Miss Rosen",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/38054/1/a-brief-history-of-thierry-muglers-high-voltage-fashion"
+    },
+    {
+      "title": "A Theory of America: Mythmaking with Richard Slotkin",
+      "author": "Kathleen Belew",
+      "publication": "Public Books",
+      "date": "2024-04-19",
+      "type": "interview",
+      "url": "https://www.publicbooks.org/a-theory-of-america-mythmaking-with-richard-slotkin/"
+    },
+    {
+      "title": "Gunfighter Nation: The Myth of the Frontier in Twentieth-Century America",
+      "publication": "Kirkus Reviews",
+      "date": "1992-11-15",
+      "type": "review",
+      "url": "https://www.kirkusreviews.com/book-reviews/a/richard-slotkin-3/gunfighter-nation-the-myth-of-the-frontier-in-t"
+    }
+  ]
+}

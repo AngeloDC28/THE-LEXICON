@@ -233,3 +233,8 @@ outcome is reasoned from what can be seen, and move on.
   balenciaga-ss22, popova-ss24, byre-aw23, piana-aw24, cucinelli-ss26,
   vuitton-ss24). Where no figures exist for a label the text says so.
   228 shows on the new format.
+- 2026-12-28: round 33, ten new shows written in this format from the
+  start (moschino-ss91, alaia-ss91, chanel-aw91, mugler-ss92,
+  versace-aw92, margiela-ss97, mcqueen-ss97, treacy-aw97, vuitton-aw98,
+  simons-ss98). Where no figures exist for a label the text says so.
+  238 shows on the new format.

@@ -1,0 +1,489 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "versace-aw92",
+  "title": "Versace AW 1992",
+  "subtitle": "Buckles for the evening",
+  "year": 1992,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Gianni Versace took straps, buckles and black leather from gay leather bars and put them on evening gowns. He called the collection Miss S&M. Half of the public was angry, the other half wanted to try it on, and the house grew quickly.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-01.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 32,
+          "label": "Quilted Sleeve",
+          "description": "The sleeves have small squares and the body has long lines."
+        },
+        {
+          "x": 60,
+          "y": 54,
+          "label": "Skirt Like a Lamp",
+          "description": "The padded skirt stands away from the leg in rings."
+        },
+        {
+          "x": 60,
+          "y": 92,
+          "label": "Boots With Buckles",
+          "description": "The high boots are closed with several gold buckles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Gold on the Belt",
+          "description": "A shining gold plate closes the wide black belt."
+        },
+        {
+          "x": 80,
+          "y": 45,
+          "label": "Studs on the Sleeve",
+          "description": "Small points of metal cover the whole sleeve."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Rolls of Down",
+          "description": "Thick rolls run from the waist to the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-03.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 57,
+          "label": "Two Buckles",
+          "description": "The green belt has two large golden buckles."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Shining Green",
+          "description": "The light green satin is quilted in narrow lines."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Round Padded Skirt",
+          "description": "The skirt is filled like a blanket and stays open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Gold Medal",
+          "description": "A big round pendant hangs on a long chain."
+        },
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Pocket Buttons",
+          "description": "Gold buttons sit on the pockets of the white jacket."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Skirt Like a Plate",
+          "description": "The short white skirt swings out like stiff paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-05.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 37,
+          "label": "Short Pale Jacket",
+          "description": "The jacket ends above the waist and has large buttons."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "Soft Folded Skirt",
+          "description": "The light skirt falls in deep and easy folds."
+        },
+        {
+          "x": 37,
+          "y": 75,
+          "label": "Bright Green Bag",
+          "description": "The bag is the only strong colour in this look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Medusa at the Belt",
+          "description": "The gold plate on the belt closes the leather coat."
+        },
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Pale Seams",
+          "description": "Light stitches draw every edge on the black leather."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Long Coat",
+          "description": "The leather is wide and heavy like a rider coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Row of Buckles",
+          "description": "Small gold buckles climb up the front one by one."
+        },
+        {
+          "x": 80,
+          "y": 64,
+          "label": "Buckles on the Cuff",
+          "description": "The same small buckles return again at the wrist."
+        },
+        {
+          "x": 57,
+          "y": 72,
+          "label": "Black Leather Trousers",
+          "description": "A gold line runs down the side of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Buckles Like Ribs",
+          "description": "Two gold clasps close the yellow jacket on the chest."
+        },
+        {
+          "x": 55,
+          "y": 57,
+          "label": "Narrow Skirt",
+          "description": "The simple skirt ends just above the knee."
+        },
+        {
+          "x": 75,
+          "y": 79,
+          "label": "Golden Box",
+          "description": "A small hard bag hangs on a long chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-09.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Woven Straps",
+          "description": "Broad orange bands are woven over the chest."
+        },
+        {
+          "x": 52,
+          "y": 24,
+          "label": "High Collar",
+          "description": "All the bands begin at a collar around the neck."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Plain Orange Skirt",
+          "description": "Below the waist the dress is quiet and narrow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Bars in Pink",
+          "description": "Narrow bands run down from the collar like bars."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Open Work",
+          "description": "Small gaps between the bands show the skin."
+        },
+        {
+          "x": 55,
+          "y": 55,
+          "label": "Dress Like a Column",
+          "description": "The pink skirt follows the hip and stays closed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Green Suede Shirt",
+          "description": "The shirt has the pockets of a cowboy."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Chain With Medusa",
+          "description": "A round gold pendant hangs from the chain belt."
+        },
+        {
+          "x": 70,
+          "y": 74,
+          "label": "Fringe at the Side",
+          "description": "Thin strips of suede hang along the trouser leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-12.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 50,
+          "label": "Belt With a Head",
+          "description": "A round gold plate closes the black belt."
+        },
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Leather Shirt",
+          "description": "The black leather shirt has white seams and pockets."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Leather Skirt",
+          "description": "The short skirt is wide and shows its seams."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Studs on Leather",
+          "description": "Gold studs form a line across the black waistcoat."
+        },
+        {
+          "x": 53,
+          "y": 54,
+          "label": "Two Belts",
+          "description": "Two black belts with gold lie above each other."
+        },
+        {
+          "x": 55,
+          "y": 78,
+          "label": "Striped Trousers",
+          "description": "Broad black stripes make the legs even longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Medusa Buckle",
+          "description": "The buckle is as large as a hand."
+        },
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Collar With Studs",
+          "description": "A black leather collar sits on the red satin."
+        },
+        {
+          "x": 38,
+          "y": 53,
+          "label": "Red Jacket",
+          "description": "The jacket is cut like the coat of a rider."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Framed Squares",
+          "description": "White lines and gold studs form small frames."
+        },
+        {
+          "x": 34,
+          "y": 80,
+          "label": "Golden Lining",
+          "description": "The lining of the coat has a baroque print in gold."
+        },
+        {
+          "x": 54,
+          "y": 65,
+          "label": "Leather Below",
+          "description": "The tight leather trousers disappear in black high boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 27,
+          "label": "Straps From the Collar",
+          "description": "Five thin belts run from the neck to the chest."
+        },
+        {
+          "x": 69,
+          "y": 43,
+          "label": "Buckles at the Side",
+          "description": "Small gold buckles hold the straps under the arm."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Calm Dark Skirt",
+          "description": "The skirt is plain and ends at the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-17.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Harness on White",
+          "description": "The black leather harness lies over the white gown."
+        },
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Wide White Collar",
+          "description": "The broad satin collar lies around the open neck."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Heavy Satin",
+          "description": "The long skirt falls in broad and shining folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-aw92/versace-aw92-18.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Leather Shirt",
+          "description": "The black leather shirt has rolled up sleeves."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Tight Black Waist",
+          "description": "A broad belt with a buckle holds the waist."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Ball Gown Skirt",
+          "description": "The white satin skirt is as wide as a door."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Versace",
+    "designer": "Gianni Versace",
+    "era": "1990s",
+    "politics": "Feminism & The Gaze | Queer & Subculture",
+    "theories": "Bodily Autonomy and Transgression | Feminist Theory & the Gaze | Subcultural Resistance Theory",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Metal & Hardware | Padding & Quilting",
+    "geography": "Milan",
+    "anatomy": "Sartorial Restriction | Architectural Shielding and Armour",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Gianni Versace founded his house in Milan in 1977. By 1992 he was famous for gold, for strong prints and for the most expensive models in the world.\n\nFor autumn 1992 he gave his collection the name Miss S&M. The letters stand for a kind of sexual play with power, with leather and with being tied. He had seen the black straps and the metal rings in the leather scene of gay men, which had its own dress code since the 1970s.\n\nThe show began with short quilted coats, with suits in soft yellow and green, and with fringed suede like in the West. In the evening came the straps. The dresses were held at the neck and over the chest by many small belts with golden buckles. For some of them up to eight hands were needed until the wearer was closed in.\n\nThe clothes were discussed far beyond the fashion pages. Some women found them insulting. Others saw a woman who enjoys her strength. The photographer Helmut Newton was on the side of the designer. The dresses were also seen in New York at a gala that collected money for people with AIDS.\n\nThere are 86 photographs in the archive, and this page shows 18.",
+    "strategy": "A scandal is only good for business if there is something in the shop on the next morning. Versace had made sure of that.\n\nHe had several doors to his house. Since 1989 there were Atelier Versace for the very rich and Versus for the young, and in 1991 Versatile followed. The woman who would never wear a harness could buy the suit in soft yellow. The one who had no money for the suit could buy something smaller with the same head on the button.\n\nThe numbers fit this picture. The sales of the company were 221 billion lire in 1990. In 1994 they were 510 billion. In the same years the profit grew from about 14 to nearly 40 billion. Of course this was not the work of one collection. But it shows that the loud image did not frighten the customers away.\n\nHe also bought control over ten of the factories that made his clothes under licence. This is boring, and it is very important. Whoever owns the factory decides about the quality and keeps the profit.\n\nThe danger was the noise itself. A house that lives from excitement must be more exciting every season, and at some point there is nothing left to tie up. In 1994 half of the business was still in Europe and less than a fifth in North America, so there was a lot of room to grow.\n\nOur verdict is that the provocation was real and well calculated at the same time. The straps got the attention and the wool suits earned the money.",
+    "critique": "Everybody talks about the straps, so we will begin with something else. The best thing here is the cut.\n\nLook 16 is the dress that made the trouble. Thin belts run from a collar down to the chest, and small gold buckles hold them. If you cover this part with your hand, a very exact dark dress remains, narrow and calm down to the calf. Without this calm the upper part would be a costume. With it, it is elegant, and that makes it more disturbing.\n\nLook 17 goes even further. A black harness sits over a white evening gown with a wide collar. It is like a bride who has taken over the motorcycle of her husband. We think that this is the strongest idea of the whole evening, because innocence and danger do not mix but stand side by side.\n\nIs it a gift for women? We are not sure. Eight hands to get dressed also means that one cannot leave alone. The dress talks about power, and it is not very practical when you want to use it. On the other hand nobody looks weak here. The model in look 18 stands with both hands on the hips like the owner of the building.\n\nThe daytime clothes disappoint us a little. The quilted coats in looks 1 to 3 have a funny shape like a lampshade, and they are well done, but they belong to a different show. The cowboy fringe in look 11 has nothing to say either.\n\nIn the end this collection is honest about something that most evening gowns hide. All of them tie somebody up. This one shows the buckles.",
+    "theory": "Carole Vance is an American anthropologist. In 1982 she organised a large conference about women and sexuality in New York. There was a scandal before it had started, and in 1984 the talks came out as a book with the title Pleasure and Danger.\n\nThe title contains the whole idea. For women sexuality is a place where they are limited, threatened and hurt. It is also a place where they discover something, enjoy themselves and act. Vance says that we may not speak about only one of the two. If we see only the danger, women become children who must be protected. If we see only the pleasure, we lie about the world.\n\nIt is like the way home at night. A mother tells her daughter to be careful, and she is right. The daughter wants to dance, and she is right too. A clever conversation has to have room for both.\n\nTen years later the quarrel came back, and this time it was about a dress. Some looked at look 16 and saw a woman in chains. Others saw a woman who had chosen her armour. With Vance we can say that both have seen something true, because the straps hold her and she holds the room.\n\nThe buckles are important for this. They are on the outside and they can be opened. In look 17 the harness lies on top of the gown like something that was put on for tonight.\n\nThere is a limit. Vance wanted women to speak for themselves. Here a man made the clothes, a man took the famous photographs and the models were paid. We hardly know what they thought about it. And the leather came from gay bars where it had been a sign for each other, often in danger. When it reached the gala, it was a sign for everybody. That made it safer, and also a bit empty."
+  },
+  "vibes": [
+    "corsets and cages",
+    "jewellery and metal details",
+    "grand evening gowns",
+    "short and tight",
+    "workwear and utility"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1992-ready-to-wear/versace/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Versace Fall 1992 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1992-ready-to-wear/versace"
+    },
+    {
+      "title": "Versace Fall 1992 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1992-ready-to-wear/versace/slideshow/collection"
+    },
+    {
+      "title": "Gianni Versace SpA history",
+      "publication": "FundingUniverse",
+      "type": "archive",
+      "url": "https://www.fundinguniverse.com/company-histories/gianni-versace-spa-history/"
+    },
+    {
+      "title": "A Queer History of Fashion: Versace and leather",
+      "publication": "The Museum at FIT",
+      "date": "2013-10-08",
+      "type": "archive",
+      "url": "https://exhibitions.fitnyc.edu/blog/2013/10/08/post-10/"
+    },
+    {
+      "title": "In Visible Archives, chapter 1",
+      "publication": "University of Minnesota Press",
+      "type": "book",
+      "url": "https://manifold.umn.edu/read/in-visible-archives/section/73b87071-764a-48b6-95eb-f690a58dc5db"
+    }
+  ]
+}

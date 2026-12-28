@@ -1,0 +1,497 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "alaia-ss91",
+  "title": "Azzedine Alaïa SS 1991",
+  "subtitle": "The check of the cheapest shop",
+  "year": 1991,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Tati was the shop where Paris bought its cheapest things and carried them home in checked bags. Azzedine Alaïa took this pattern, made it larger and built his sharpest suits and dresses from it. He also designed a small line for the shop.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-01.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 28,
+          "label": "Red Blouse With Dots",
+          "description": "The silk blouse is wide on top and tight in the belt."
+        },
+        {
+          "x": 73,
+          "y": 56,
+          "label": "Long Grey Skirt",
+          "description": "The skirt is narrow and opens a little at the hem."
+        },
+        {
+          "x": 17,
+          "y": 34,
+          "label": "The Same Red Again",
+          "description": "A second shirt in the same strong red walks beside it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Dark Knitted Dress",
+          "description": "The dress follows the body like a second skin."
+        },
+        {
+          "x": 28,
+          "y": 55,
+          "label": "Open Long Coat",
+          "description": "The soft coat swings far behind with every step."
+        },
+        {
+          "x": 45,
+          "y": 87,
+          "label": "Laces up the Leg",
+          "description": "Red laces are tied around the leg above the sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 35,
+          "label": "Short Pink Jacket",
+          "description": "The jacket ends high above the waist of the skirt."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Denim Pencil Skirt",
+          "description": "Pale seams draw the shape on the dark denim."
+        },
+        {
+          "x": 43,
+          "y": 89,
+          "label": "High Wooden Sole",
+          "description": "The straps stand on a thick sole of wood."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-04.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Fitted Black Jacket",
+          "description": "The jacket opens like a flower below the belt."
+        },
+        {
+          "x": 47,
+          "y": 39,
+          "label": "Belt With Buttons",
+          "description": "A narrow belt of the same cloth holds the waist."
+        },
+        {
+          "x": 46,
+          "y": 62,
+          "label": "Tight Denim",
+          "description": "The trousers end in the middle of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-05.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 34,
+          "label": "Large Leather Jacket",
+          "description": "The leather is wide and falls from the shoulder."
+        },
+        {
+          "x": 55,
+          "y": 51,
+          "label": "Shining Hem",
+          "description": "The front pockets sit deep above the hem."
+        },
+        {
+          "x": 38,
+          "y": 70,
+          "label": "Leather Trousers",
+          "description": "The narrow black trousers stop a little above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-06.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 38,
+          "label": "Loose Jacket",
+          "description": "The brown linen jacket hangs open like a shirt."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Red Top With Flowers",
+          "description": "Pale flowers are scattered over the dark red top."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "High Trousers",
+          "description": "The waist of the trousers sits very high."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Small Check",
+          "description": "The jacket has the pattern in its small size."
+        },
+        {
+          "x": 45,
+          "y": 59,
+          "label": "Giant Check",
+          "description": "On the trousers the same check becomes enormous."
+        },
+        {
+          "x": 47,
+          "y": 89,
+          "label": "Checked Sandals",
+          "description": "Even the straps of the shoes have small squares."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Large Red Check",
+          "description": "The short jacket carries the check in its biggest size."
+        },
+        {
+          "x": 27,
+          "y": 50,
+          "label": "Bag in the Pattern",
+          "description": "The bag at the arm has the same red squares."
+        },
+        {
+          "x": 43,
+          "y": 59,
+          "label": "Short Checked Skirt",
+          "description": "The skirt continues the pattern of the jacket without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 5,
+          "label": "Cap of the Same Cloth",
+          "description": "The red checked cap sits low on the forehead."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Jacket Like a Shirt",
+          "description": "The small check runs without a break over the buttons."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Matching Squares",
+          "description": "The larger squares meet exactly at the seams."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 26,
+          "label": "Short Knit Top",
+          "description": "The top ends in a pale border above the waist."
+        },
+        {
+          "x": 40,
+          "y": 48,
+          "label": "Trousers of Knit",
+          "description": "The red check stretches and lies close on the leg."
+        },
+        {
+          "x": 44,
+          "y": 87,
+          "label": "Pale Sandals",
+          "description": "Light straps and a wooden sole make the leg longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 43,
+          "label": "Coat Like a Tent",
+          "description": "The small blue check covers a very wide coat."
+        },
+        {
+          "x": 44,
+          "y": 30,
+          "label": "Large Collar",
+          "description": "The collar is cut wide and lies on the shoulders."
+        },
+        {
+          "x": 43,
+          "y": 87,
+          "label": "Blue Laces",
+          "description": "White laces hold a shoe in the blue of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-12.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 46,
+          "label": "White Belt",
+          "description": "A white belt pulls the loose jacket together."
+        },
+        {
+          "x": 36,
+          "y": 33,
+          "label": "Check With Teeth",
+          "description": "The edges of the squares are drawn like teeth."
+        },
+        {
+          "x": 39,
+          "y": 54,
+          "label": "Short Skirt",
+          "description": "The skirt under the jacket has the small check."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-13.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 22,
+          "label": "Cap and Glance",
+          "description": "The checked cap turns the look into a uniform."
+        },
+        {
+          "x": 18,
+          "y": 50,
+          "label": "Long Checked Glove",
+          "description": "The gloves reach over the elbow in the small check."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Large Check Below",
+          "description": "The trousers show the pattern in the bigger size."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-14.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 55,
+          "label": "Pale Blue Skirt",
+          "description": "Fine folds run across the narrow blue skirt."
+        },
+        {
+          "x": 68,
+          "y": 35,
+          "label": "Yellow Coat",
+          "description": "The light coat glows and has almost no weight."
+        },
+        {
+          "x": 45,
+          "y": 29,
+          "label": "High Neck",
+          "description": "The knitted top closes high around the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-15.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "White Suit",
+          "description": "The jacket is long and has a deep front."
+        },
+        {
+          "x": 40,
+          "y": 46,
+          "label": "Pocket Low Down",
+          "description": "The pockets sit low and make the waist smaller."
+        },
+        {
+          "x": 41,
+          "y": 70,
+          "label": "Straight Trousers",
+          "description": "The legs are wide on top and narrow below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-16.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 37,
+          "label": "Broad Lapel",
+          "description": "The wide lapel points up towards the padded shoulder."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Four Dark Buttons",
+          "description": "The buttons stand close together at the waist."
+        },
+        {
+          "x": 40,
+          "y": 27,
+          "label": "Shirt in Satin",
+          "description": "The collar of the shining shirt stands outside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-17.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Scarf Like a Tie",
+          "description": "A pale scarf is knotted loosely in the shirt."
+        },
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Beige Jacket",
+          "description": "The jacket is cut like the one of a man."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Soft Trousers",
+          "description": "The trousers fold a little above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss91/alaia-ss91-18.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Blue Snakeskin",
+          "description": "The scales shine in blue, green and purple."
+        },
+        {
+          "x": 42,
+          "y": 27,
+          "label": "Shaped Top",
+          "description": "Two seams form the top like a small corset."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Hem Like a Fin",
+          "description": "The hem opens under the knee into two points."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Azzedine Alaïa",
+    "designer": "Azzedine Alaïa",
+    "era": "1990s",
+    "politics": "Class & Taste | Globalisation & Mixed Cultures",
+    "theories": "Class Distinctions and Signalling | Trickle-Down and Bubble-Up Dynamics | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Leather & Skins | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Anatomical Interaction | Tailored Rigidity",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Azzedine Alaïa came from Tunis, where he had studied sculpture. In Paris he worked for private clients for many years. Greta Garbo was one of them. His label exists since 1981, and in 1984 he received two Oscars of French fashion.\n\nFor spring 1991 he worked with the check of Tati. This was a department store that promised the lowest prices in the city. Its bags in pink and white check were known to everyone. Travellers from Tunisia carried them home full of presents, so he knew them from both sides of the sea.\n\nIt began with a friend. The painter Julian Schnabel wanted the cloth of Tati for his pictures. Alaïa got to know the shop in this way and liked the idea of putting his name next to it. He made the check bigger and used it for jackets, trousers, dresses, caps, gloves and shoes. The owners of the shop got something in return, a small collection for their customers.\n\nThe show also had snakeskin, denim, black leather and draped dresses that remember Madame Grès and Madeleine Vionnet. The cloth with the check hung over the runway.\n\nThere are 98 photographs in the archive. We show 18 of them.",
+    "strategy": "Today every chain store has a famous designer for a few weeks. In 1991 this was a strange thing to do, and for a man with his clients it was nearly dangerous.\n\nAlaïa worked for women who paid for a perfect fit. If the same name hangs beside plastic bowls, they could ask what they are paying for. He found an answer to that. The line for the shop and the line for the runway shared a pattern, but not a cut. One could buy the check for little money. The jacket that holds you like a hand remained in his own house.\n\nHe also gave the shop something that it could never have bought. A store for poor people was suddenly on a runway in Paris. In exchange his name reached people who had never heard of it. We found no figures about how much was sold.\n\nHe was less gifted with money than with scissors. He showed when he was ready and not when the calendar wanted it. That is wonderful for the clothes and terrible for the shops, which need goods in time. In 2000 Prada took a stake in the house and left him his freedom. In 2007 he bought his shares back, and the Richemont group came in.\n\nOur verdict is that the idea with the check was better business than he perhaps knew. It cost him almost nothing and it did not damage the name. Later the whole industry copied this model, usually with a much worse cut.",
+    "critique": "We believe that this is one of the few times when high fashion borrowed from a poor place and did not make fun of it.\n\nYou can see it in the work. Look 9 has a jacket and trousers in two sizes of the same red check. At the seams the squares meet as if they had been told to. Nobody takes this trouble for a joke. The pattern of the cheapest bag in Paris gets the same respect as silk.\n\nThe size of the check is very clever. In look 7 the jacket is small in pattern and the trousers are huge, so the legs seem to come towards you. In look 10 the red check follows every curve, and you understand the body better than if the trousers were plain. A sculptor is at work here and he uses the lines like a ruler.\n\nWe also like that it is cheerful. With caps, gloves and wooden soles all in one pattern, looks 11 and 13 could be waitresses in a wonderful café.\n\nWhat we like less is the narrow door. Except for a coat or two, everything asks for one kind of body. The check came from a shop for everybody, and this shape is not for everybody. That is a real contradiction and the clothes do not solve it.\n\nThe rest of the collection is weaker by comparison. The snake dress in look 18 is perfect and a bit cold, and the pale suits in looks 15 and 16 are simply very good suits. We remember the squares.",
+    "theory": "Denise Scott Brown is an architect who was born in Africa and works in America. With Robert Venturi and Steven Izenour she wrote Learning from Las Vegas. It came out in 1972 and it made many architects angry.\n\nThey had taken their students to the long street of casinos, petrol stations and giant signs. Good taste said that all of this was ugly. The students were told not to judge. First they had to look, measure and draw, exactly as one would do it with a church in Rome. Only when you know how something works may you say if it is good.\n\nThink of the food stand at the corner. A great cook can laugh about it. Or she can go there and ask why there is always a queue. In the second case she will learn something.\n\nThis is what Alaïa did with Tati. He did not look for a noble old fabric. He looked at a bag that thousands of people carried through the city, because it was cheap and because it was easy to see. He saw that the check was strong. It can be recognised from the other side of the street, exactly like a neon sign.\n\nThen he treated it with full seriousness. In look 9 the squares are matched like stone in a floor. In look 5 there is expensive leather, and it does not look more important.\n\nNow the doubts. The cook can go home after her visit, and the man at the stand cannot. The architects were blamed for this as well, because they enjoyed a place where others had to work. A woman who bought at Tati had no choice, and the one in the front row did. The idea does not remove this distance. But there is a small difference here. Alaïa gave something back and drew clothes for the shop itself, so the learning went in both directions for once."
+  },
+  "vibes": [
+    "tartan and checks",
+    "collaborations",
+    "short and tight",
+    "sharp tailoring",
+    "statement shoes"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/azzedine-alaia/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Azzedine Alaïa Spring 1991 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/azzedine-alaia"
+    },
+    {
+      "title": "Azzedine Alaïa Spring 1991 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1991-ready-to-wear/azzedine-alaia/slideshow/collection"
+    },
+    {
+      "title": "Azzedine Alaïa, another way to look at fashion: the Tati collection",
+      "publication": "Fondation Azzedine Alaïa",
+      "date": "2019",
+      "type": "archive",
+      "url": "https://fondationazzedinealaia.org/en/expositions/azzedine-alaia-une-autre-pensee-sur-la-mode/"
+    },
+    {
+      "title": "Alaïa",
+      "publication": "La Bible des Marques",
+      "type": "article",
+      "url": "https://www.bible-marques.fr/alaia.html"
+    },
+    {
+      "title": "Italy: Prada to buy stake in Alaïa",
+      "publication": "just-style",
+      "date": "2000-09-22",
+      "type": "article",
+      "url": "https://www.just-style.com/news/italy-prada-to-buy-stake-in-alaia/"
+    },
+    {
+      "title": "The tyranny of the template: the graphic design of the first edition of Learning from Las Vegas",
+      "author": "Denise Scott Brown",
+      "publication": "The MIT Press Reader",
+      "type": "article",
+      "url": "https://thereader.mitpress.mit.edu/the-tyranny-of-the-template-the-graphic-design-of-the-first-edition-of-learning-from-las-vegas/"
+    }
+  ]
+}

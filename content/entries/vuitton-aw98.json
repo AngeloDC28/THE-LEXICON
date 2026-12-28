@@ -1,0 +1,499 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-aw98",
+  "title": "Louis Vuitton AW 1998",
+  "subtitle": "One bag and no logo",
+  "year": 1998,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Louis Vuitton had made trunks and bags for over a century and had never shown a clothing collection. Marc Jacobs began with almost nothing. There were grey coats, white shirts, flat shoes and one bag on which the famous letters could hardly be seen.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-01.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 62,
+          "label": "The Only Bag",
+          "description": "The white bag hangs across the body and has no visible name."
+        },
+        {
+          "x": 49,
+          "y": 46,
+          "label": "Strap in the Same White",
+          "description": "The strap disappears almost completely on the dress."
+        },
+        {
+          "x": 57,
+          "y": 32,
+          "label": "Dress Like Paper",
+          "description": "The stiff cotton keeps its folds like wrapping paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Hidden Buttons",
+          "description": "The navy coat closes without showing a single button."
+        },
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Small Collar",
+          "description": "The collar shines a little more than the coat."
+        },
+        {
+          "x": 42,
+          "y": 83,
+          "label": "Short Trousers",
+          "description": "Narrow trousers end above the flat black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-03.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 37,
+          "label": "Square White Top",
+          "description": "The top is cut straight and held by thin straps."
+        },
+        {
+          "x": 58,
+          "y": 65,
+          "label": "Long Black Skirt",
+          "description": "The narrow skirt is a dark line down to the floor."
+        },
+        {
+          "x": 58,
+          "y": 86,
+          "label": "Flat Shoes",
+          "description": "The flat shoes keep the long look calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Grey Rain Coat",
+          "description": "The coat widens a little and stands away from the body."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Round Collar",
+          "description": "The collar is small and lies flat on the coat."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Black Edge",
+          "description": "A dark hem looks out just under the grey coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-05.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Blue Sweater",
+          "description": "The wool sweater is plain and has short wide sleeves."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Dark Skirt",
+          "description": "The dark skirt becomes narrow on the way to the calf."
+        },
+        {
+          "x": 63,
+          "y": 74,
+          "label": "Shine on the Hem",
+          "description": "A shining pattern appears on the dark cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Grey Shirt",
+          "description": "The shirt has a few buttons and very clean seams."
+        },
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Long Cuff",
+          "description": "The cuff is stiff and reaches over the wrist."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Straight Black Skirt",
+          "description": "The black skirt hangs down without a fold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-07.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 45,
+          "label": "Coat That Keeps Dry",
+          "description": "The grey cloth shines a little like wet stone."
+        },
+        {
+          "x": 56,
+          "y": 28,
+          "label": "Open Collar",
+          "description": "The collar is open and shows some light grey."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Loose Hem",
+          "description": "The coat ends under the knee with a soft hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Cream Sweater",
+          "description": "The knitted sweater is soft and falls over the hip."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Cream Trousers",
+          "description": "The trousers have nearly the same colour as the wool."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Straight Leg",
+          "description": "The leg ends just above a flat black shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-09.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 43,
+          "label": "White Padded Coat",
+          "description": "The coat is light and filled like a thin blanket."
+        },
+        {
+          "x": 58,
+          "y": 25,
+          "label": "Broad Lapel",
+          "description": "The large lapel folds over to one side."
+        },
+        {
+          "x": 55,
+          "y": 71,
+          "label": "Hem Like a Balloon",
+          "description": "The hem turns inwards and holds some air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-10.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 42,
+          "label": "Short White Coat",
+          "description": "The coat has the form of a tent."
+        },
+        {
+          "x": 56,
+          "y": 30,
+          "label": "Wide Collar",
+          "description": "The collar lies far out on the shoulders."
+        },
+        {
+          "x": 54,
+          "y": 73,
+          "label": "Skirt With a Seam",
+          "description": "A straight seam crosses the shining white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "White Shirt",
+          "description": "The simple white shirt has a small extra hem."
+        },
+        {
+          "x": 33,
+          "y": 54,
+          "label": "Broad Cuff",
+          "description": "The cuffs are wide and stand off the wrist."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Open Skirt Edge",
+          "description": "The white skirt has a loose edge at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-12.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Olive Jacket",
+          "description": "The short jacket has a high collar and closes sideways."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Flat Pockets",
+          "description": "The pocket flaps lie flat on the cloth."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Black Skirt",
+          "description": "The skirt is wrapped and falls lower on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Navy Shirt",
+          "description": "Small white buttons shine on the dark blue shirt."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Olive Skirt",
+          "description": "The skirt has a soft shine like silk."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "Very Long Sleeve",
+          "description": "The sleeve is longer than the arm and stays open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pale Grey Shirt",
+          "description": "The shirt hangs straight and loose over the skirt."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Dark Red Skirt",
+          "description": "The red is warm after so many cool colours."
+        },
+        {
+          "x": 37,
+          "y": 53,
+          "label": "Long Cuff",
+          "description": "The cuff is plain and falls loosely over the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 37,
+          "label": "Dark Red Jacket",
+          "description": "The jacket is short and has a standing collar."
+        },
+        {
+          "x": 73,
+          "y": 48,
+          "label": "Pocket Flap",
+          "description": "A straight flap marks the pocket at the hip."
+        },
+        {
+          "x": 57,
+          "y": 70,
+          "label": "Long Grey Skirt",
+          "description": "The skirt is twisted and falls close to the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-16.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 38,
+          "label": "Grey Sleeveless Top",
+          "description": "The top is loose and has a very simple neck."
+        },
+        {
+          "x": 57,
+          "y": 53,
+          "label": "Gathered Band",
+          "description": "The hem of the top is drawn together like a cushion."
+        },
+        {
+          "x": 56,
+          "y": 75,
+          "label": "Skirt With Folds",
+          "description": "The long skirt pushes itself together in the lower part."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-17.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 35,
+          "label": "Two Thin Layers",
+          "description": "A pale top lies under a second one that is lighter."
+        },
+        {
+          "x": 56,
+          "y": 48,
+          "label": "Edge of the Layer",
+          "description": "You see where the under layer comes to an end."
+        },
+        {
+          "x": 56,
+          "y": 64,
+          "label": "Grey Skirt",
+          "description": "The skirt is simple and stops under the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-aw98/vuitton-aw98-18.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 48,
+          "label": "White Coat in Front",
+          "description": "The padded white coat leads the last walk."
+        },
+        {
+          "x": 54,
+          "y": 29,
+          "label": "Double Collar",
+          "description": "The collar opens like two pages of a book."
+        },
+        {
+          "x": 82,
+          "y": 38,
+          "label": "The Line Behind",
+          "description": "The other looks follow in a long narrow row."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "designer": "Marc Jacobs",
+    "era": "1990s",
+    "politics": "Class & Taste | Against the Fashion System",
+    "theories": "Minimalism & Reduction | Class Distinctions and Signalling | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Silk & Satin | Technical & Stretch Fabrics",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Geometric Abstraction",
+    "format": "Runway",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Louis Vuitton is a house for luggage. Until 1997 it sold trunks, bags and small leather goods, but no fashion. Then Bernard Arnault, the head of the LVMH group, asked the American designer Marc Jacobs to begin with clothes.\n\nThe first show took place in Paris in March 1998. There were about fifty outfits, and everything was very simple. Coats, shirts, sweaters and skirts came in white, grey, navy, olive and dark red. The shoes were flat.\n\nEverybody had waited for the bags. There was only one. It was a white messenger bag, and the letters of the house were pressed into it, white on white, so that one could hardly read them. Jacobs thought of the first trunks of Louis Vuitton. They had been grey, flat and without a pattern.\n\nThe coats look like cotton, but some of them were made of rubberised cotton and keep out the rain. The Metropolitan Museum in New York owns an outfit from this collection. It was a gift of the house in 1999.\n\nIn the same month Martin Margiela showed his first collection for Hermès, and it was just as quiet.\n\nThese photographs show 18 of the 51 in the archive.",
+    "strategy": "Imagine that you own the best known pattern in the world and you hide it at your first show. It sounds mad, and it was quite sensible.\n\nThe house earned its money with bags. It did not need the clothes in order to live, so the clothes did not have to scream. They had a different job. They were meant to turn a shop for suitcases into a fashion house. For this one needs respect first, and respect does not come from printing the letters on a coat.\n\nThere was also an unpleasant reason to do something new. The group had spent more than three billion dollars on other companies in 1996 and 1997. Then the crisis in Asia came, and in 1998 the sales of Louis Vuitton suffered. In 1999 it went up again. In the last three months of that year the brand grew by 45 percent. We cannot say how much of this came from the coats. Probably it was not very much.\n\nJacobs had been told that he must not touch the logo. In this collection he obeyed so well that it nearly disappeared. In 2001 he let Stephen Sprouse write all over it. We think that he was allowed to do so because he had shown some manners at the start. Later it was said that the business had become four times as large in his years.\n\nOur verdict is that this was a very good investment that hardly sold anything on the first day. It bought time and trust, and that was what the house needed most.",
+    "critique": "Many people must have been disappointed in 1998, and we understand it. You go to the circus and somebody hands you a glass of water.\n\nBut it is very good water. Look 4 is a grey coat with a small collar and hidden buttons, and there is not one line too many on it. It stands away from the body a little, like a paper bag that has kept its shape. In look 9 the white coat has the same quiet volume. You understand that somebody has thought about boxes here.\n\nThe colours are chosen with a lot of feeling. In look 14 a dark red skirt appears under a pale grey shirt. After so much grey it is as if somebody had opened a door. In look 13 navy and olive lie next to each other, and it looks like an expensive school uniform.\n\nThe bag in look 1 is the best joke of the evening. It hangs flat and crooked on the body and does not want to be noticed. For the customers of this house it must have been like a birthday without a cake.\n\nNow the other side. Helmut Lang and Jil Sander had been making such coats for years, and they had made them sharper. Whoever took the name away here could hardly say which house it was. The long grey skirts in looks 15 and 16 are also a little sleepy.\n\nIt is a beginning and not a masterpiece. We like it because it is polite, and we are glad that he did not stay polite for long.",
+    "theory": "Elizabeth Currid-Halkett is an American scholar who studies how people spend their money. Her book The Sum of Small Things appeared in 2017. It asks what rich people buy when everybody can already buy a handbag.\n\nA hundred years earlier it was easy. Whoever was rich showed it with silver and with a carriage. Then factories and credit cards came. Nice things became cheap or at least possible, and therefore they no longer said very much. So the upper class changed its language. Today it spends money on things that one hardly sees, on education, on good food, on the right doctor. The sign has become small, and one has to know it in order to read it.\n\nIt is a bit like a secret knock on the door. Whoever knows it does not have to shout.\n\nNearly twenty years before the book this collection already used that language. In look 1 the letters are on the bag, and they are white on white. From across the street it is nothing. Only somebody who stands close and who knows the pattern will find it. In look 7 the grey coat keeps out the rain, but nobody will tell you so.\n\nIs it more modest than a big logo? Not really. A big logo says that I have money. The hidden one says that I have money and that you probably did not notice. This is quieter, and it is not kinder.\n\nWe should be careful with the dates. The author writes about America in our century, and in 1998 most customers of the house still wanted to see the letters. They got them again soon. The secret knock was for the first evening, and after that the door stood wide open because the shop had to be full."
+  },
+  "vibes": [
+    "quiet and plain",
+    "first show at a house",
+    "soft neutral colours",
+    "logos",
+    "everyday basics"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/louis-vuitton/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Louis Vuitton Fall 1998 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/louis-vuitton"
+    },
+    {
+      "title": "Louis Vuitton Fall 1998 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "1998-03",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/louis-vuitton/slideshow/collection"
+    },
+    {
+      "title": "Ensemble, Louis Vuitton by Marc Jacobs, fall/winter 1998–99",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "catalogue",
+      "url": "https://www.metmuseum.org/art/collection/search/81387"
+    },
+    {
+      "title": "LVMH Moët Hennessy Louis Vuitton SA",
+      "publication": "Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/lvmh-moet-hennessy-louis-vuitton-sa"
+    },
+    {
+      "title": "Marc Jacobs and Louis Vuitton, a history",
+      "author": "Ana Andjelic",
+      "publication": "Highsnobiety",
+      "type": "article",
+      "url": "https://www.highsnobiety.com/p/marc-jacobs-louis-vuitton-history"
+    },
+    {
+      "title": "The Sum of Small Things: A Theory of the Aspirational Class",
+      "author": "Elizabeth Currid-Halkett",
+      "publication": "Princeton University Press",
+      "date": "2017",
+      "type": "book",
+      "url": "https://press.princeton.edu/books/ebook/9781400884698/the-sum-of-small-things"
+    }
+  ]
+}

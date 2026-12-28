@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (28 December 2026):** 228 on the site · 0 in progress · 63
-candidates · 291 in all. 15 candidates have a Vogue Runway gallery (1 of
+**Status (28 December 2026):** 238 on the site · 0 in progress · 63
+candidates · 301 in all. 15 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,14 +129,19 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (228)
+## On the site (238)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
 | 1965 | Couture AW | Yves Saint Laurent | The Mondrian dresses, with museum photos of the garments | ysl-aw65 |
 | 1981 | AW | Vivienne Westwood | Pirate | westwood-aw81 |
 | 1990 | SS | Romeo Gigli | | gigli-ss90 |
+| 1991 | SS | Moschino | Jokes about money and clothes that say so | moschino-ss91 |
+| 1991 | SS | Alaïa | The check of the Tati store | alaia-ss91 |
 | 1991 | AW | Versace | | versace-aw91 |
+| 1991 | AW | Chanel | Gold chains and denim, borrowed from hip-hop | chanel-aw91 |
+| 1992 | SS | Thierry Mugler | "Les Cowboys" and the motorcycle bustier | mugler-ss92 |
+| 1992 | AW | Versace | "Miss S&M" | versace-aw92 |
 | 1993 | SS | Perry Ellis | Grunge, by Marc Jacobs | perry-ellis-ss93 |
 | 1993 | AW | Vivienne Westwood | Anglomania | westwood-aw93 |
 | 1994 | SS | Jean Paul Gaultier | Les Tatouages | gaultier-ss94 |
@@ -152,11 +157,16 @@ Held, and why:
 | 1997 | SS | Ann Demeulemeester | | demeulemeester-ss97 |
 | 1997 | Couture SS | Thierry Mugler | Les Insectes | mugler-ss97 |
 | 1997 | Couture SS | Givenchy | The Search for the Golden Fleece, by Alexander McQueen | givenchy-ss97 |
+| 1997 | SS | Maison Margiela | The tailor's dummy worn as a waistcoat | margiela-ss97 |
+| 1997 | SS | Alexander McQueen | "La Poupée", a runway of water | mcqueen-ss97 |
+| 1997 | AW | Philip Treacy | A show of hats only | treacy-aw97 |
 | 1998 | SS | Hussein Chalayan | Between | chalayan-ss98 |
+| 1998 | SS | Raf Simons | "Black Palms", in a parking garage | simons-ss98 |
 | 1998 | AW | Helmut Lang | Séance de Travail | lang-aw98 |
 | 1998 | AW | Yohji Yamamoto | | yamamoto-aw98 |
 | 1998 | AW | Hermès | By Martin Margiela | hermes-aw98 |
 | 1998 | AW | Olivier Theyskens | | theyskens-aw98 |
+| 1998 | AW | Louis Vuitton | Marc Jacobs' first show, one bag and no logo | vuitton-aw98 |
 | 1999 | SS | Alexander McQueen | No. 13 | mcqueen-ss99 |
 | 1999 | AW | Viktor & Rolf | Russian Doll | viktor-rolf-aw99 |
 | 2000 | SS | Christian Dior | Clochard | galliano-dior-ss00 |
@@ -531,8 +541,21 @@ menswear SS13, and it meets the inclusion line because giving the largest
 menswear job in luxury to a musician changed the argument about what a
 designer is. Alaïa SS22 and Balenciaga SS22 are turning points of their
 houses. Lourenço has 12 photos, because Dazed holds no more that fit.
-Two of the 228 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 226 shows.
+
+Round 33 (28 December 2026) went back to history: Moschino SS91, Alaïa SS91,
+Chanel AW91, Thierry Mugler SS92, Versace AW92, Maison Margiela SS97,
+Alexander McQueen SS97, Philip Treacy AW97, Raf Simons SS98 and Louis Vuitton
+AW98. None of them was in the plan. They were chosen because the 1990s were
+thin on the site, Vogue has large credited photos of all ten, and each meets
+the inclusion line: a first show (Louis Vuitton), a show that others kept
+answering (Chanel, Versace, Margiela, Alaïa, Raf Simons) or a turning point
+for its designer (Moschino, Mugler, McQueen, Treacy). Margiela SS97 is shown
+through the house's lookbook photos, not through a runway.
+Vogue has more large 1990s galleries for later rounds, among them Helmut Lang,
+Gucci, Yohji Yamamoto, Comme des Garçons, Todd Oldham, Isaac Mizrahi and
+Martine Sitbon.
+Two of the 238 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
+since 27 December 2026, so the site lists 236 shows.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

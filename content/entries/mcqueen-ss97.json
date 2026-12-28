@@ -1,0 +1,445 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-ss97",
+  "title": "Alexander McQueen SS 1997",
+  "subtitle": "The doll walks on water",
+  "year": 1997,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Alexander McQueen named this show after a broken doll. The models came down a staircase and walked through black water, some with thorny crowns, one inside a metal frame. The suits were cut with great care, and the images are still hard to forget.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 42,
+          "label": "White Satin",
+          "description": "The satin dress shines and lies close to the body."
+        },
+        {
+          "x": 51,
+          "y": 59,
+          "label": "Folds at the Hem",
+          "description": "The hem is pulled up on one side into folds."
+        },
+        {
+          "x": 46,
+          "y": 83,
+          "label": "Shallow Water",
+          "description": "The water splashes around the feet with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-02.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 35,
+          "label": "Ivory Jacket",
+          "description": "The short jacket has sharp shoulders and a narrow waist."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Coat in One Half",
+          "description": "Only one side of the jacket becomes a long coat."
+        },
+        {
+          "x": 45,
+          "y": 84,
+          "label": "Cropped Trousers",
+          "description": "The trousers end at different heights above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-03.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 42,
+          "label": "White Zip",
+          "description": "A white zip runs straight down the shining front."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Colour Like Petrol",
+          "description": "The blue changes to silver and purple in the light."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Hem Over the Knee",
+          "description": "The narrow skirt closes tightly just over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Olive Silk Blouse",
+          "description": "The silk blouse is cut like a school shirt."
+        },
+        {
+          "x": 55,
+          "y": 59,
+          "label": "Rounded Hem",
+          "description": "The hem of the blouse hangs over the skirt."
+        },
+        {
+          "x": 60,
+          "y": 73,
+          "label": "Stiff Green Skirt",
+          "description": "The skirt shines like the wing of a beetle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-05.jpg",
+      "hotspots": [
+        {
+          "x": 80,
+          "y": 40,
+          "label": "Quilted in Lines",
+          "description": "Slanting seams cover the whole olive green jacket."
+        },
+        {
+          "x": 63,
+          "y": 60,
+          "label": "One Button",
+          "description": "The jacket is closed low with only one button."
+        },
+        {
+          "x": 68,
+          "y": 90,
+          "label": "Trousers to Match",
+          "description": "The wide trousers have the same small quilted lines."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Small Sharp Collar",
+          "description": "The collar has the points of a bird."
+        },
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Slit in the Front",
+          "description": "The black jacket opens in a long narrow line."
+        },
+        {
+          "x": 36,
+          "y": 54,
+          "label": "Side Panels",
+          "description": "Loose pieces of the jacket hang down behind the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-07.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 9,
+          "label": "Crown of Quills",
+          "description": "Long dark spines grow around the head and the eyes."
+        },
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Pink Lapel",
+          "description": "The pale pink lapel reaches down almost to the hip."
+        },
+        {
+          "x": 63,
+          "y": 72,
+          "label": "Wide Pink Leg",
+          "description": "The trousers become very wide above the water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 14,
+          "label": "Black Thorns",
+          "description": "The spines stand up from the head like bare branches."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Holes in the Knit",
+          "description": "The black dress has small torn looking openings."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Narrow Black Skirt",
+          "description": "The skirt is plain and ends above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-09.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 29,
+          "label": "Cut at the Chest",
+          "description": "A straight opening runs across the black top."
+        },
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Tight at the Waist",
+          "description": "The top is gathered to the side and sits close."
+        },
+        {
+          "x": 53,
+          "y": 67,
+          "label": "Long Black Skirt",
+          "description": "The dark skirt drops straight into the water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 19,
+          "label": "Hood Like a Funnel",
+          "description": "The brocade stands around the head in a wide ring."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Rose Brocade",
+          "description": "The rose cloth has patches like old wallpaper."
+        },
+        {
+          "x": 46,
+          "y": 65,
+          "label": "Grey Lines",
+          "description": "Pale lines cross on the shining grey trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 46,
+          "label": "Flying Birds",
+          "description": "Pale birds are cut into the black jersey."
+        },
+        {
+          "x": 36,
+          "y": 20,
+          "label": "High Black Collar",
+          "description": "The collar goes up to the chin and hides the neck."
+        },
+        {
+          "x": 40,
+          "y": 72,
+          "label": "Pleats From Grey to Pink",
+          "description": "The colour of the skirt changes softly from side to side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-12.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 49,
+          "label": "Corner on the Hip",
+          "description": "The coat stands out like a folded paper box."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Pink Under Black",
+          "description": "A small piece of pink shows in the opening."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Grey Trousers",
+          "description": "The plain wool trousers get wet in the water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 19,
+          "label": "Funnel of Satin",
+          "description": "The satin rises around the neck like a chimney."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Folds Across",
+          "description": "The cloth is pulled into folds over the hip."
+        },
+        {
+          "x": 53,
+          "y": 64,
+          "label": "Uneven Hem",
+          "description": "The hem ends in a point on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 9,
+          "label": "Pink Spines",
+          "description": "The pink spines spread out like the legs of a spider."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Red Lines on Net",
+          "description": "Red and yellow lines run over the white mesh."
+        },
+        {
+          "x": 26,
+          "y": 50,
+          "label": "Sleeve to the Elbow",
+          "description": "The sleeve is cut from the same open mesh."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-15.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 33,
+          "label": "White Top",
+          "description": "The white top has a simple neck and no sleeves."
+        },
+        {
+          "x": 43,
+          "y": 62,
+          "label": "Trousers With Pleats",
+          "description": "The white trousers are wide and fall in deep pleats."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Wide Legs",
+          "description": "The legs end broad and loose over the water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss97/mcqueen-ss97-16.jpg",
+      "hotspots": [
+        {
+          "x": 73,
+          "y": 45,
+          "label": "Raised Shoulder",
+          "description": "The sleeve stands up in a point on the shoulder."
+        },
+        {
+          "x": 43,
+          "y": 63,
+          "label": "Peplum",
+          "description": "The jacket becomes wide again under the narrow waist."
+        },
+        {
+          "x": 67,
+          "y": 82,
+          "label": "Red Honeycomb",
+          "description": "The print looks like red lines behind a net."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "1990s",
+    "politics": "The Body | Race & Representation",
+    "theories": "Surrealism and the Uncanny | The Grotesque and Abject | Bodily Autonomy and Transgression",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Wool & Tweed | Metal & Hardware",
+    "geography": "London",
+    "anatomy": "Tailored Rigidity | Displaced Anatomy and Padding | Bodily Obfuscation",
+    "format": "Theatrical Show | Immersive Set"
+  },
+  "notes": {
+    "provenance": "Lee Alexander McQueen came from the East End of London. He learned to make suits on Savile Row and finished his master's degree in 1992. In the autumn of 1996, when this collection was shown, a lot was changing for him. He had a new backer in the Japanese company Onward Kashiyama. In October he was named designer of Givenchy in Paris.\n\nThe show had the French title La Poupée, which means the doll. In the 1930s the German artist Hans Bellmer had built dolls whose parts could be put together in the wrong order. McQueen took his idea from there.\n\nSimon Costin built the set. The models came down a wide staircase and stepped into shallow black water. Their shoes were transparent, and it looked as if they walked on the surface.\n\nShaun Leane made metal pieces that held the body. The most discussed one was a square frame at the arms and legs of Debra Shaw. She had arrived only minutes before the show. Later she said that the audience cheered.\n\nThat look is not among our photographs, because the net dress under the frame covers very little.\n\nThere are 80 photographs in the archive, and this page shows 16.",
+    "strategy": "In 1996 this house had almost everything except money. The helpers in the first years were not paid, and the budgets were tiny.\n\nSo McQueen had to live from attention. Each show had one picture that would be in every newspaper on the next day, and this did not cost more than a few pages of advertising. The shock was part of the plan, and it was useful. In the same year he was British Designer of the Year.\n\nThe water and the metal were never for sale. They pulled the eyes to the things one could order. Look 2 is a white suit with a long coat, and look 5 is a green quilted trouser suit. These are clothes for a shop. The Italian factory Gibo now produced them, and Onward Kashiyama stood behind it, so for the first time the orders could be delivered in proper quality.\n\nThen there was the job in Paris. The money from Givenchy flowed back to London and allowed him to keep his own label without compromise. In return Givenchy got a great deal of noise and a man who had to make many collections a year in two cities. We think that this was too much for anybody.\n\nWe found no sales figures for this season. In December 2000 the majority of the label was sold to Gucci.\n\nOur verdict is that the plan was risky and that it worked. He used fear and beauty as others use a poster. The question of who protects the person behind the poster was not asked by anyone at the time.",
+    "critique": "We have seen many shows with water, and nearly always it is just wet. Here it changes the way of walking. The foot looks for the ground, the hem becomes heavy, and the model has to be careful and proud at the same time.\n\nWhat surprises us is how strict the clothes are. Look 6 is a black coat suit with short sleeves, and it is cut as if with a razor. In look 12 the coat stands out at the hips in two hard corners. It is a normal black coat that has got the hips of somebody else. This is the doll, and one understands it without any metal.\n\nLook 11 is the most beautiful one. Pale birds fly over the black top, and the pleated skirt becomes pink like an evening sky. For a moment nothing is threatening.\n\nThe crowns in looks 7, 8 and 14 are made of long thin spines. They keep everyone at a distance and they also cover the face. McQueen wanted a woman whom nobody would dare to touch, and with these thorns he comes close to it.\n\nBut we have a serious problem with the metal frame. A Black woman walked through water with her arms and legs in iron, and we cannot look at it without thinking of slavery. He spoke of a doll. Debra Shaw remembers the cheers, and we take her word seriously. Still, a designer cannot decide alone what a picture means. He should have seen this one coming.\n\nAnd between the big moments there are some weak skirts. The brocade in look 10 is stiff and hangs without joy.",
+    "theory": "Hal Foster teaches the history of art in America. His book Compulsive Beauty from 1993 is about the Surrealists. They were the artists between the two wars who loved dreams, accidents and strange dolls.\n\nPeople usually say that they were looking for love and freedom. Foster finds something darker. In his view they return again and again to what frightens them, like a tongue that always goes back to the broken tooth. He uses a word of Freud for it, the uncanny. It is the feeling when something familiar suddenly looks foreign, for example when a doll in the corner seems to have moved.\n\nThe dolls of Bellmer are his best example. They are alive and dead, child and woman, whole and broken, and all of it at once. They were made in Germany in the 1930s, when the state praised the healthy and perfect body. Against this picture a doll with too many joints was an answer.\n\nMcQueen knows this game. In look 12 the hips are in the wrong place, and still everything is sewn perfectly. In look 13 a high funnel of satin swallows the neck, so that the head sits on the dress like something that was put there later. The painted eyes are the same in almost every look, as if all of them came out of one box.\n\nThe compulsion is there as well. One after the other they come down the same stairs and step into the same water.\n\nBut there is an important difference, and here Foster does not help us enough. Bellmer's doll cannot speak. These are people who get paid, who are cold and who can go home. Debra Shaw has told her own story of that evening, and in it she is not a broken thing. The doll had an owner. The walk belonged to her."
+  },
+  "vibes": [
+    "performance on the runway",
+    "covered or painted faces",
+    "statement hats and headpieces",
+    "art and artists",
+    "sharp tailoring"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Spring 1997 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/alexander-mcqueen"
+    },
+    {
+      "title": "Alexander McQueen Spring 1997 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "McQueen, Alexander",
+      "author": "Caroline Evans",
+      "publication": "Encyclopedia of Clothing and Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/mcqueen-alexander"
+    },
+    {
+      "title": "A chat with Debra Shaw about her McQueen entrance",
+      "author": "Diane Pernet",
+      "publication": "A Shaded View on Fashion",
+      "date": "2025-08-16",
+      "type": "interview",
+      "url": "https://ashadedviewonfashion.com/2025/08/16/a-chat-with-debra-shaw-about-her-electrifying-mcqueen-entrance-from-last-minute-casting-to-runway-legend/"
+    },
+    {
+      "title": "Bellmer, Hans",
+      "publication": "Critical Posthumanism Network",
+      "type": "article",
+      "url": "https://criticalposthumanism.net/bellmer-hans/"
+    }
+  ]
+}
