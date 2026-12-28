@@ -1,8 +1,16 @@
 {
   "$schema": "../entry.schema.json",
   "id": "galliano-dior-ss00",
-  "unlisted": true,
-  "replaced_by": "dior-aw00",
+  "view_elsewhere": [
+    {
+      "label": "The Met: one evening gown from the show",
+      "url": "https://www.metmuseum.org/art/collection/search/82657"
+    },
+    {
+      "label": "ASU FIDM Museum: the newsprint design",
+      "url": "https://asufidmmuseum.asu.edu/learn/articles/newsprint-fashion"
+    }
+  ],
   "title": "John Galliano for Dior Couture SS 2000",
   "subtitle": "Clochard",
   "year": 2000,

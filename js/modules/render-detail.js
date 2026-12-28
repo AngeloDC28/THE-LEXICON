@@ -523,7 +523,11 @@ function renderImage(entry, callbacks) {
       ? ` · via <a href="${escapeHtml(src.url)}" class="underline hover:text-acid focus:text-acid transition-colors" target="_blank" rel="noopener noreferrer">${escapeHtml(src.name)}</a>`
       : '';
     const mistakeHref = `mailto:info@thelexicon.xyz?subject=${encodeURIComponent(`Problem with ${entry.title || slug}`)}`;
-    creditEl.innerHTML = `<span>${credit}</span>${via} · <a href="${mistakeHref}" class="underline hover:text-acid focus:text-acid transition-colors">Spotted a mistake?</a>`;
+    // A show whose photos are withheld says where its looks can be seen.
+    const elsewhere = (entry.view_elsewhere || []).map(l =>
+      `<a href="${escapeHtml(l.url)}" class="underline hover:text-acid focus:text-acid transition-colors" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)}</a>`);
+    const seeAlso = elsewhere.length ? `<span class="block">See the looks elsewhere: ${elsewhere.join(' · ')}</span>` : '';
+    creditEl.innerHTML = `${seeAlso}<span>${credit}</span>${via} · <a href="${mistakeHref}" class="underline hover:text-acid focus:text-acid transition-colors">Spotted a mistake?</a>`;
   }
 
   // Image counter dots
