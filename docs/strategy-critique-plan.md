@@ -243,3 +243,5 @@ outcome is reasoned from what can be seen, and move on.
   marni-ss99, garcons-aw95, givenchy-aw95, dolce-gabbana-ss13,
   yeezy-ss17). Where no figures exist for a label the text says so.
   248 shows on the new format.
+- 2026-12-28: round 35, one new show written in this format from the
+  start (dior-couture-aw00). 249 shows on the new format.

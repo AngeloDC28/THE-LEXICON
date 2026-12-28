@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-couture-aw00",
+  "title": "Christian Dior Couture AW 2000",
+  "subtitle": "The Wedding That Went Wrong",
+  "year": 2000,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "John Galliano began his couture show for Dior with an elegant wedding. Then the guests turned into a strange crowd of officers, masks and historical figures. It was about sex and fetishes, and one famous guest walked out.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 18,
+          "label": "High Mitre",
+          "description": "The tall pointed hat looks like the mitre of a bishop."
+        },
+        {
+          "x": 45,
+          "y": 35,
+          "label": "Short Cape",
+          "description": "A stiff golden cape lies over the shoulders like armour."
+        },
+        {
+          "x": 38,
+          "y": 57,
+          "label": "Incense Burner",
+          "description": "A little metal burner hangs down and gives off smoke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-02.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 48,
+          "label": "White Lilies",
+          "description": "The large bunch of lilies has very long green stems."
+        },
+        {
+          "x": 38,
+          "y": 71,
+          "label": "Satin Dress",
+          "description": "The white satin falls straight and shines like water."
+        },
+        {
+          "x": 65,
+          "y": 60,
+          "label": "Striped Trousers",
+          "description": "The grey striped trousers belong to a formal morning suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-03.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 23,
+          "label": "Hat Like a Cloud",
+          "description": "The huge hat is made of thin cloth over a frame."
+        },
+        {
+          "x": 33,
+          "y": 54,
+          "label": "Folded Satin",
+          "description": "The satin is folded over the hip like a big envelope."
+        },
+        {
+          "x": 63,
+          "y": 55,
+          "label": "White Coat",
+          "description": "The long white coat goes with the white top hat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 15,
+          "label": "Net Brim",
+          "description": "You can see through the wide pink net of the hat."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Soft Folds",
+          "description": "The pink cloth is gathered loosely across the chest."
+        },
+        {
+          "x": 34,
+          "y": 80,
+          "label": "Pleated Hem",
+          "description": "Hundreds of fine pleats open out over the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-05.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 12,
+          "label": "Slanting Brim",
+          "description": "The wide grey brim sits on the head at an angle."
+        },
+        {
+          "x": 41,
+          "y": 37,
+          "label": "Gathered Jacket",
+          "description": "The silver satin is gathered tightly above the waist."
+        },
+        {
+          "x": 54,
+          "y": 50,
+          "label": "Small Satin Bag",
+          "description": "The little bag is made of the same shining cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-06.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 10,
+          "label": "Feathers on the Hat",
+          "description": "Green feathers stand up from the small round hat."
+        },
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Fine Folds",
+          "description": "Many fine folds pull the green jacket in at the waist."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Narrow Skirt",
+          "description": "The long skirt is narrow and shines like metal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 36,
+          "label": "Red Hunting Coat",
+          "description": "The red coat is cut on a slant and wraps over."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Black Pocket",
+          "description": "A small black pocket sits crooked on the red cloth."
+        },
+        {
+          "x": 65,
+          "y": 42,
+          "label": "Hunting Horn",
+          "description": "A round hunting horn hangs from the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-08.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 16,
+          "label": "Officer Cap",
+          "description": "The stiff cap has a flat top and a golden badge."
+        },
+        {
+          "x": 46,
+          "y": 46,
+          "label": "Pistol on the Belt",
+          "description": "A black pistol case hangs from the wide belt."
+        },
+        {
+          "x": 33,
+          "y": 72,
+          "label": "Coat With a Train",
+          "description": "The beige uniform coat drags behind on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-09.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 11,
+          "label": "Hat With Ears",
+          "description": "Two leather ears stand up from the grey bowler hat."
+        },
+        {
+          "x": 19,
+          "y": 59,
+          "label": "Horse Tail",
+          "description": "A long tail of grey green hair hangs behind the hip."
+        },
+        {
+          "x": 29,
+          "y": 76,
+          "label": "Checked Train",
+          "description": "A long train with fine checks lies on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 9,
+          "label": "Grey Leather Cap",
+          "description": "The high grey cap could belong to an officer."
+        },
+        {
+          "x": 33,
+          "y": 29,
+          "label": "Grey Flowers",
+          "description": "A bunch of grey flowers sits at the open collar."
+        },
+        {
+          "x": 36,
+          "y": 52,
+          "label": "Gathered Leather",
+          "description": "The grey leather is gathered at the hip like soft cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-11.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 24,
+          "label": "Heavy Cross",
+          "description": "A large black wooden cross lies across the shoulders."
+        },
+        {
+          "x": 60,
+          "y": 48,
+          "label": "Embroidered Edge",
+          "description": "Red and gold embroidery runs along the blue kimono."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Yellow Silk",
+          "description": "The yellow silk under the kimono falls in loose folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Tower of Hair",
+          "description": "Blue green feathers rise out of a very high wig."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Laced Bodice",
+          "description": "The bodice is laced like a court dress of the past."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Flowers on White",
+          "description": "Embroidered flowers cover the wide gathered skirt from top to bottom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-13.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 14,
+          "label": "Signs for Money",
+          "description": "Signs for pounds and marks are written on the umbrella."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Big Clock",
+          "description": "A large round clock hangs in front of the body."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "White Stripes",
+          "description": "White stripes run down the enormous black coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 10,
+          "label": "Navy Cap",
+          "description": "The dark blue cap has gold trimming and a badge."
+        },
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Belt of Bullets",
+          "description": "A belt that looks like bullets lies on the hips."
+        },
+        {
+          "x": 45,
+          "y": 82,
+          "label": "Laced Boots",
+          "description": "The high black boots are laced all the way up."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-15.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 9,
+          "label": "White Horns",
+          "description": "Two long white horns grow out of the white cap."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Green Silk",
+          "description": "The green silk is fitted closely around the upper body."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Green Boots",
+          "description": "The green boots are laced in front up to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-aw00/dior-couture-aw00-16.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 12,
+          "label": "Black Hood",
+          "description": "A shining black hood covers the hair and the ears."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Black and White",
+          "description": "Black satin crosses the white bodice in a sharp line."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Pink Strap",
+          "description": "A bright pink strap hangs between the two hands."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "John Galliano",
+    "era": "2000s",
+    "politics": "The Body | Class & Taste",
+    "theories": "Camp and Kitsch Subversion | Narrative Curation | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Lace, Tulle & Sheers",
+    "geography": "Paris",
+    "anatomy": "Historical Pastiche | Linear Elongation | Tailored Rigidity",
+    "format": "Theatrical Show",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "John Galliano showed this couture collection for Dior in July 2000. Six months earlier he had caused a big argument with a couture show that borrowed from the clothes of homeless people.\n\nThis time it began politely. A bride and a groom walked in arm in arm, and flower girls played by young models followed them. After the wedding party came other figures. There was a French maid, a priest, a nurse, a clown, a Marie Antoinette with blood on her and a showgirl with the mask of a gorilla. Some models were tied up or gagged, and one carried a whip.\n\nGalliano used the show to look at sex and fetishes. The clothes were still made by the couture workrooms of Dior.\n\nThe music came from Jeremy Healy, who worked with Galliano for many years. He mixed the voice of Alanis Morissette with moans and the crack of whips. Healy said in 2019 that Steven Spielberg had come because he wanted Galliano to make costumes for him. According to Healy he was so disgusted by the music that he left.\n\nThere are 39 photographs in the archive, and this page shows 16. The children are not among them.",
+    "strategy": "Nobody needs a gagged bride to sell a handbag. Still, the scandal and the business went very well together.\n\nThe fashion company Christian Dior Couture sold goods for 296 million euros in 2000. In the year before it had been 220 million, so the growth was 34.5 percent. Women's fashion, men's fashion and accessories all grew. The shops that the company controlled itself grew even faster, by 42 percent.\n\nThese numbers do not prove that this show was the reason. One evening of couture is a small part of such a sum, and the growth may have begun earlier. We found no figures for the couture orders alone.\n\nWhat the show did was keep Dior in the conversation. Two arguments in six months are a lot for an old house. A name that everybody is talking about does not look old any more, and this helps with younger customers who will never order couture.\n\nIt was also risky. The women who buy couture need something for a real wedding. Galliano thought of them, because the first part was full of clothes that they could order. Look 5 and look 6 are suits for a guest with money.\n\nOur verdict is that this was clever. The front of the show was for the customers, and the back was for the newspapers.",
+    "critique": "This is a wonderful show with one ugly side, and we would not leave out either of them.\n\nThe best idea is the order. First you see what good society shows in public, and then you see what it might be dreaming about. Look 2 is a bride from a fairy tale. Look 16 is a bride too, but the face is under a black hood and the hands hold a pink strap. The dress is just as beautiful, and that is why it works. Nothing has been made cheaper for the second half.\n\nThe cutting is excellent. The green jacket in look 6 lies in fine folds around the waist, and look 14 makes a military coat as narrow as a pencil. Look 10 is our favourite, because a moustache and a grey leather coat are enough to make a completely new person.\n\nNow the ugly side. In look 11 a white painted face, long nails and a kimono are put together with a heavy cross. This is not a dream about Asia, it is a cliché, and the cross only makes it louder. Other people's cultures are used here like a costume from a hire shop.\n\nWe also do not understand why children had to walk in this wedding. They belong in a wedding, but not in an evening with whips and moans.\n\nGalliano wanted to shock, and he did. He could have done it without these two things, and the show would have been stronger.",
+    "theory": "Terry Castle is a scholar of literature. Her book Masquerade and Civilization came out in 1986. It is about the public masked balls in England in the eighteenth century. We know the main ideas from the description by the publisher and have not read the whole book.\n\nThese balls were held regularly in London. Hundreds of people came, and sometimes thousands. They belonged to all classes, and they moved in masks and fantastic costumes through a crowd of strangers. Castle shows that people connected the masked ball with sexual freedom and with the crossing of borders between the classes and the sexes. The authorities were afraid of it and tried again and again to stop it.\n\nEverybody who has been to a carnival party knows the feeling. A shy colleague comes as a pirate and is suddenly loud. The costume gives permission.\n\nGalliano's show works like such a ball because it changes who the guests are allowed to be. The wedding in look 2 and look 3 has strict rules, and everyone is dressed according to their place. Then the masks come. In look 10 a moustache crosses the border between the sexes. In look 13 the coat and the umbrella are covered with signs for money, so the thing that rich people do not talk about is suddenly written on their clothes. The officer in look 8 has a pistol and a very long train.\n\nThere is one big difference. At the masked ball everybody took part, and a servant could stand next to a lord. In couture the guests sit on their chairs and watch, and only very rich people can buy the costume. The disorder is over when the lights go on.\n\nThis is why the show frightened people less than a real masquerade would have done. One guest could simply get up and leave."
+  },
+  "vibes": [
+    "covered or painted faces",
+    "bridal looks",
+    "performance on the runway",
+    "statement hats and headpieces",
+    "uniforms"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2000-couture/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Fall 2000 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-couture/christian-dior"
+    },
+    {
+      "title": "Christian Dior Fall 2000 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-couture/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "John Galliano's Sex and Sacrilege Dior Haute Couture Show in 2000",
+      "publication": "L'Officiel USA",
+      "date": "2025-04-18",
+      "type": "article",
+      "url": "https://www.lofficielusa.com/fashion/john-galliano-dior-sex-sacrilege-controversial-haute-couture-2000"
+    },
+    {
+      "title": "The Story Behind the Soundtracks of John Galliano's 00s Dior Couture Shows",
+      "publication": "AnOther",
+      "date": "2019-06-17",
+      "type": "interview",
+      "url": "https://www.anothermag.com/fashion-beauty/11769/jeremy-healy-soundtracks-john-galliano-dior-haute-couture-1990w-2000s"
+    },
+    {
+      "title": "Christian Dior Couture erhöht Umsatz um 34,5 %",
+      "publication": "TextilWirtschaft",
+      "date": "2001-02-26",
+      "type": "article",
+      "url": "https://www.textilwirtschaft.de/fashion-management/christian-dior-couture-erhoeht-umsatz-um-345-33750"
+    },
+    {
+      "title": "Masquerade and Civilization, description of the book",
+      "author": "Terry Castle",
+      "publication": "Stanford University Press",
+      "type": "book",
+      "url": "https://www.sup.org/books/literary-studies-and-literature/masquerade-and-civilization"
+    }
+  ]
+}

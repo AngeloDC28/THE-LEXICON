@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (28 December 2026):** 248 on the site · 0 in progress · 62
-candidates · 310 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (28 December 2026):** 249 on the site · 0 in progress · 62
+candidates · 311 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (248)
+## On the site (249)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -182,6 +182,7 @@ Held, and why:
 | 2000 | AW | Hussein Chalayan | Afterwords | chalayan-aw00 |
 | 2000 | AW | Maison Margiela | Oversized | margiela-aw00 |
 | 2000 | AW | Miguel Adrover | Midtown | adrover-aw00 |
+| 2000 | AW | Christian Dior | Couture, the wedding that turned into a masked ball | dior-couture-aw00 |
 | 2001 | SS | Alexander McQueen | VOSS | mcqueen-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
 | 2003 | SS | Undercover | Scab | undercover-ss03 |
@@ -575,8 +576,14 @@ complaint from the time as a source.
 Looked for and not possible with Vogue photos: McQueen AW95 "Highland Rape"
 and Gaultier AW93 (no gallery), the Chanel dresses with verses (couture SS94,
 no gallery), Gucci AW96 (no photo credits) and Dior AW11 (photos too small).
-One of the 248 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 247 shows. galliano-dior-ss00 is listed again since 28
+
+Round 35 (28 December 2026), one show: Christian Dior couture AW00 by John
+Galliano. It was not in the plan. It went in because the owner wants more
+Controversy and Galliano shows, and a guest walked out over the music. The
+photos of the child flower girls, a look with a noose and the most revealing
+looks were left out on purpose.
+One of the 249 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 248 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**
