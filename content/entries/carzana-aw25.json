@@ -1,0 +1,404 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "carzana-aw25",
+  "title": "Paolo Carzana AW 2025",
+  "subtitle": "Dragons in an old London pub",
+  "year": 2025,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Paolo Carzana invited sixty people to an old pub in London and showed fifteen looks. The clothes were made from scraps, dyed with plants and tied by hand. They told of dragons, very strong animals that people have hurt all the same.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Knotted Yellow Waistcoat",
+          "description": "The thin yellow cloth is closed with one knot."
+        },
+        {
+          "x": 41,
+          "y": 67,
+          "label": "Purple Stains",
+          "description": "The dye runs down the pale trousers in cloudy lines."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Hat of Scraps",
+          "description": "The hat is folded from pieces of brown cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 35,
+          "label": "Slits in the Pink",
+          "description": "Small openings in the top show the cloth below."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Rough Pink Edge",
+          "description": "The skirt is torn and gathered in heavy folds."
+        },
+        {
+          "x": 49,
+          "y": 20,
+          "label": "Flowers at the Throat",
+          "description": "Small orange and green flowers sit on a dark band."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 67,
+          "y": 67,
+          "label": "Long Yellow Coat",
+          "description": "The light coat hangs open and ends in a point."
+        },
+        {
+          "x": 42,
+          "y": 52,
+          "label": "Bundles at the Hip",
+          "description": "Pieces of cloth hang from the waist like small bags."
+        },
+        {
+          "x": 53,
+          "y": 66,
+          "label": "Short Trousers",
+          "description": "The pale trousers are rolled up under the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Dark Red Jacket",
+          "description": "The jacket is built from many small torn pieces."
+        },
+        {
+          "x": 51,
+          "y": 44,
+          "label": "Bow at the Waist",
+          "description": "The jacket is tied with a loose knot."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Sand Coloured Trousers",
+          "description": "The simple wide trousers have soft creases and stains."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Coat Tied in Front",
+          "description": "The cream coat is crossed over the chest and tied."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Grey Green Cloth",
+          "description": "A thin dyed piece hangs down like seaweed."
+        },
+        {
+          "x": 43,
+          "y": 88,
+          "label": "Heavy Hem",
+          "description": "The trousers fall in thick folds over the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Red Brown Sash",
+          "description": "A broad band is wound around the waist."
+        },
+        {
+          "x": 63,
+          "y": 65,
+          "label": "Long Pale Coat",
+          "description": "The coat reaches almost to the ankle and has raw edges."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "Rust on the Leg",
+          "description": "The orange trousers become darker at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Knots of Brown Cloth",
+          "description": "The upper part is gathered into many small knots."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Torn Cream Skirt",
+          "description": "The hem is uneven and frayed like old paper."
+        },
+        {
+          "x": 48,
+          "y": 9,
+          "label": "Hat Like Dry Leaves",
+          "description": "Brown pieces stand up around the head like leaves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 32,
+          "label": "Rose of Dark Red",
+          "description": "Crushed purple cloth lies on one shoulder like a flower."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Hanging Strips",
+          "description": "Long strips in cream and pink fall from the hip."
+        },
+        {
+          "x": 56,
+          "y": 66,
+          "label": "Pale Dots",
+          "description": "Round light spots were left free by the dye."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Ochre Top",
+          "description": "The wrapped top has a loose neck and a torn point."
+        },
+        {
+          "x": 38,
+          "y": 53,
+          "label": "One Very Long Sleeve",
+          "description": "The sleeve hangs down far below the hand."
+        },
+        {
+          "x": 48,
+          "y": 9,
+          "label": "Green Cap",
+          "description": "The large soft cap has a little tail at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Red Strokes",
+          "description": "The red looks as if it had been drawn with a brush."
+        },
+        {
+          "x": 49,
+          "y": 67,
+          "label": "Yellow Trousers",
+          "description": "The trousers have dark and light clouds of colour."
+        },
+        {
+          "x": 61,
+          "y": 39,
+          "label": "Cloth in the Arm",
+          "description": "A bundle of yellow cloth is held against the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Folds at the Chest",
+          "description": "The cloth is turned into soft shapes like petals."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Long Quiet Skirt",
+          "description": "The pale skirt falls straight and has tiny pleats."
+        },
+        {
+          "x": 77,
+          "y": 76,
+          "label": "Trailing Tail",
+          "description": "A long torn piece swings out behind the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Small Grey Jacket",
+          "description": "The fitted jacket has short lapels and open seams."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Yellow Leg Covers",
+          "description": "Bright yellow cloth covers the legs like high boots."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Gathered Pockets",
+          "description": "The cloth below the waist is pulled into small bags."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 30,
+          "label": "Ochre Shawl",
+          "description": "A dyed piece crosses the shoulders and the chest."
+        },
+        {
+          "x": 56,
+          "y": 59,
+          "label": "Hanging Rolls",
+          "description": "Soft stuffed cords hang from the arm to the hip."
+        },
+        {
+          "x": 51,
+          "y": 81,
+          "label": "Knotted Skirt",
+          "description": "The skirt is tied at the knee and opens below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/carzana-aw25/carzana-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Stuffed Rolls",
+          "description": "Thick yellow rolls of cloth lie on both shoulders."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Pink Bow",
+          "description": "The pink wrap is knotted in the middle."
+        },
+        {
+          "x": 49,
+          "y": 67,
+          "label": "Dark Clouds",
+          "description": "The grey skirt has pale spots like a night sky."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Paolo Carzana",
+    "designer": "Paolo Carzana",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Labour & Industry",
+    "theories": "Craft and Technology | Ecocriticism (The Anthropocene) | Radical Romanticism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Recycled & Found Materials | Cotton & Plant Fibres | Distressed & Coated Fabrics",
+    "geography": "London",
+    "anatomy": "Deconstructed Assembly | Suspended Drape | Surface Erosion and Degradation",
+    "format": "Salon Presentation"
+  },
+  "notes": {
+    "provenance": "Paolo Carzana grew up in Cardiff in Wales. He has a small studio in Smithfield, the old meat market of London, where the Paul Smith Foundation gives rooms to young designers. In 2024 he was a finalist for the LVMH Prize. He is a vegan, and he works with organic cloth, with old cloth and with colours from plants.\n\nFor this show in February 2025 he chose the Holy Tavern, a pub from the eighteenth century. There was space for sixty guests. The season before, he had shown in his own garden behind the house.\n\nIt was the last part of a story in three parts about hope. The first was a kind of heaven, the second an underworld, and this one lay between the two. The animals of the story were dragons. For Carzana they are the strongest creatures that one can imagine, and even they were destroyed by people.\n\nHe cut the cloth only a month before the show. The pieces are made from scraps of lace and linen and follow clothes of the nineteenth century. Most of them are tied and wrapped, and there is hardly any sewing by machine. For the first time he painted the dye on with brushes and a spray. The colours come from logwood, turmeric and madder, and also from cochineal, which is made from insects.\n\nThese photographs show 14 of the 15 looks.",
+    "strategy": "We should not pretend that this is a business in the normal sense. It is one person who makes very few things very slowly.\n\nThere are no sales figures. Carzana has said that he works at other jobs through the year to earn money, and that he needs more support. His clothes are sold at a market for independent makers that Nasir Mazhar runs in London. The studio is a gift of a foundation. The prize that he nearly won in 2024 would have changed a lot.\n\nSo what is the strategy? It is to stay small and to become known for one thing that no factory can do. Each piece exists once. The dye behaves differently every time, and a knot cannot be copied by a machine. When everybody can make pictures with a computer, a hand that ties a knot becomes special, and Carzana says so openly.\n\nThe pub was a clever choice also for the wallet. Sixty people in a small dark room remember more than six hundred in a hall, and the rent is surely lower. He has also left social media, which is brave, because it is free advertising.\n\nOur verdict is mixed. As art this plan is excellent. As a business it hangs on the patience of a few friends and on the health of one man. We believe that museums and collectors should buy these pieces now. If nobody does, London will have clapped for him and then let him go, and that has happened to others before.",
+    "critique": "Some clothes want to be looked at. These want to be looked after.\n\nLook 1 has a yellow waistcoat that is only knotted at the front, and trousers with purple stains down the whole leg. It should look poor. Instead it looks as if somebody had taken great care with very little. In look 14 thick stuffed rolls lie over the shoulders like a tired animal, and a pale green cap covers the hair. That is the dragon, we think. It is not frightening, it needs a bed.\n\nThe colours are the great thing here. No factory makes this pink or this yellow. In look 2 the pink is almost loud at the top and becomes sore and dark at the knee. In look 10 red strokes run over the shirt like scratches. We feel them on our own skin.\n\nBut there is a danger, and it is the beauty of being poor. Torn hems, caps like in an old novel, a dark pub with one blue window. People who really had to wear such things did not find them poetic. Carzana is not cynical, because he has little money himself and he loves every thread. But the guest with the phone in the picture may only see a pretty ghost story.\n\nWe also wish for one simple piece. Everything here is wrapped, knotted and hung with more cloth. A plain shirt in one of these colours could show how good they are.\n\nStill, we have forgotten many shows of this season, and we have not forgotten this one. It is small and it means what it says.",
+    "theory": "Simone Weil was a French philosopher who also worked in factories, because she wanted to know what such work does to a person. In 1940, after France had lost against Germany, she wrote an essay about the oldest war book of Europe. It is called The Iliad, or the Poem of Force.\n\nThe real hero of that book, she says, is not Achilles. It is force. Force is what turns a person into a thing. Someone who is killed becomes a thing at once. But somebody who kneels and begs for his life is already half a thing. And the one who holds the sword is not free either. He believes that force belongs to him, and tomorrow it belongs to another.\n\nIt happens in small ways too. A person at a counter does not look up and calls the next number. For a moment you are only a number.\n\nThe dragon of this show belongs in that essay. It is the strongest animal of all, and people kill it and are proud of it. In look 14 the heavy rolls hang from the shoulders like something that has been brought down, and in look 11 a long torn piece trails behind like a wing which no longer opens.\n\nWeil also had an answer, and it was not a stronger force. She called it attention. We make ourselves quiet and small, and we wait until the other thing shows itself. That sounds easy and is very hard. Carzana ties each knot by hand and lets the plant decide about the colour, so his way of working is a kind of attention. In look 8 every little strip was seen by somebody.\n\nBut we must not make it too easy. Weil wrote about real war and real hunger, and she died in exile in 1943. A tired linen skirt is not a victim. The show can only remind us of the question. It is also true that cochineal comes from insects that were killed for their red. Even the gentlest hand uses some force, and Weil would have been the first to say it."
+  },
+  "vibes": [
+    "handcraft",
+    "remade and reused",
+    "myth and folklore",
+    "undone and unfinished",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/paolo-carzana/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Paolo Carzana Fall 2025 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2025-02-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/paolo-carzana"
+    },
+    {
+      "title": "Paolo Carzana Fall 2025 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2025-02-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/paolo-carzana/slideshow/collection"
+    },
+    {
+      "title": "Paolo Carzana AW25 show review and interview",
+      "author": "George Pistachio",
+      "publication": "AnOther",
+      "date": "2025-02-27",
+      "type": "interview",
+      "url": "https://www.anothermag.com/fashion-beauty/16209/paolo-carzana-aw25-show-review-interview"
+    },
+    {
+      "title": "Paolo Carzana, finalist 2024",
+      "publication": "LVMH Prize for Young Fashion Designers",
+      "date": "2024",
+      "type": "catalogue",
+      "url": "https://www.lvmhprize.com/en/paolo-carzana"
+    },
+    {
+      "title": "Simone Weil",
+      "author": "A. Rebecca Rozelle-Stone",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-09-18",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/simone-weil/"
+    }
+  ]
+}

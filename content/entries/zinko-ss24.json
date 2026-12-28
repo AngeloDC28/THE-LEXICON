@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "zinko-ss24",
+  "title": "Natasha Zinko SS 2024",
+  "subtitle": "The Camp: tents in the middle of London",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Natasha Zinko put up tents in a small park in Soho and called her show The Camp. The models carried rucksacks, sleeping bags and bottles. One tent had become a ball gown. It was about people who must leave home and take everything along.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 19,
+          "label": "Large Black Rucksack",
+          "description": "The rucksack for a long walk rises above the shoulder."
+        },
+        {
+          "x": 66,
+          "y": 37,
+          "label": "Rolled Bag in the Arm",
+          "description": "A black roll like a sleeping bag is held close."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Long Narrow Skirt",
+          "description": "The plain skirt begins low and leaves the hip open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 45,
+          "label": "Rain Cape",
+          "description": "The shiny black cape falls in points around the legs."
+        },
+        {
+          "x": 56,
+          "y": 38,
+          "label": "Pocket on the Chest",
+          "description": "A flat pocket sits on the front as on a uniform."
+        },
+        {
+          "x": 47,
+          "y": 86,
+          "label": "Boots With Soft Legs",
+          "description": "The high boots fold like the trousers of a fisherman."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Stiff Wide Collar",
+          "description": "The black cloth stands away from the neck and shoulders."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Straps Around the Chest",
+          "description": "The dress is closed with straps like a rucksack."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Smooth Dark Skirt",
+          "description": "The skirt shines and falls down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Top Made of Straps",
+          "description": "Two carrying straps hold the short black top."
+        },
+        {
+          "x": 29,
+          "y": 61,
+          "label": "Second Pair of Shoes",
+          "description": "A flip-flop hangs from the belt at the side."
+        },
+        {
+          "x": 54,
+          "y": 63,
+          "label": "Trousers Full of Pockets",
+          "description": "Several old trousers were put together in one pair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 41,
+          "label": "Print of Bark",
+          "description": "The jacket has the colours of wood and wet earth."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Tight Shorts",
+          "description": "The shorts repeat the pattern in a paler grey."
+        },
+        {
+          "x": 47,
+          "y": 79,
+          "label": "Black Knee Socks",
+          "description": "Long socks and flat shoes finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 38,
+          "label": "White Bag",
+          "description": "The large smooth bag is the only light thing here."
+        },
+        {
+          "x": 51,
+          "y": 55,
+          "label": "Long Bark Dress",
+          "description": "The dress has a hood and closes with a long zip."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Black Boots",
+          "description": "The high boots look ready for deep mud."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Top From a Work Bag",
+          "description": "Brown canvas and pockets cover the chest like armour."
+        },
+        {
+          "x": 46,
+          "y": 63,
+          "label": "Patched Trousers",
+          "description": "Many worn brown pieces were sewn into wide trousers."
+        },
+        {
+          "x": 68,
+          "y": 56,
+          "label": "Hanging Flip-Flop",
+          "description": "The shoe is tied to the top by a cord."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Rabbit on a Shirt",
+          "description": "A cartoon rabbit in grey looks out from the front."
+        },
+        {
+          "x": 31,
+          "y": 68,
+          "label": "Black Canister",
+          "description": "A canister for water or fuel is carried like a small suitcase."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Green Loose Trousers",
+          "description": "The soft trousers hang from a cord at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Green Tent Jacket",
+          "description": "The jacket is made of the thin cloth of a tent."
+        },
+        {
+          "x": 82,
+          "y": 66,
+          "label": "Skirt Like a Balloon",
+          "description": "The wide gathered skirt stands around the body."
+        },
+        {
+          "x": 38,
+          "y": 60,
+          "label": "Ribs Inside",
+          "description": "Black bands inside the skirt keep it open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Hood and Shawl",
+          "description": "One soft white piece covers head, neck and shoulders."
+        },
+        {
+          "x": 51,
+          "y": 43,
+          "label": "Band of Underwear",
+          "description": "The white band shows above the trousers on purpose."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Trousers With Small Marks",
+          "description": "The white trousers carry little lines of dark print."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Band Under the Chest",
+          "description": "The band of underwear has become the seam of a dress."
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "label": "Open Pieces",
+          "description": "Small windows show the skin at the waist."
+        },
+        {
+          "x": 40,
+          "y": 88,
+          "label": "Torn Hem",
+          "description": "The white cloth ends in long uneven points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Angry Rabbit",
+          "description": "The cartoon fills the whole front of the dress."
+        },
+        {
+          "x": 65,
+          "y": 27,
+          "label": "Grey Sleeve",
+          "description": "The sleeve belongs to a simple polo shirt."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "White Pointed Shoes",
+          "description": "Shoe and stocking are one piece of white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Vest With Muscles",
+          "description": "The grey seams draw the muscles of a chest."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Metal Bottle",
+          "description": "A bottle for water hangs at the hip."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Denim With a Chain",
+          "description": "A thin chain swings beside the washed trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Straps of the Rucksack",
+          "description": "Wide black straps lie over a short grey top."
+        },
+        {
+          "x": 37,
+          "y": 54,
+          "label": "Bottle on the Belt",
+          "description": "The metal bottle hangs where a bag would hang."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Large Side Pockets",
+          "description": "The grey denim has pockets that stand out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Rucksack as a Sleeve",
+          "description": "The arm goes into a bag with straps and pockets."
+        },
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Black Leather Top",
+          "description": "The fitted top closes in the middle like a jacket."
+        },
+        {
+          "x": 52,
+          "y": 94,
+          "label": "Shoes With Straps",
+          "description": "Black socks sit in open metal coloured shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/zinko-ss24/zinko-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 40,
+          "label": "Very Long Belt",
+          "description": "A wide belt with metal rings hangs over the dress."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Leather Dress",
+          "description": "The black leather is held by straps at the shoulder."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Many Pieces of Leather",
+          "description": "Seams show how the skirt was put together."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Natasha Zinko",
+    "designer": "Natasha Zinko",
+    "era": "2020s",
+    "politics": "Activism & Crisis | Colonialism & Diaspora",
+    "theories": "Globalisation and Diaspora | Camp and Kitsch Subversion",
+    "gender": "Womenswear | Menswear",
+    "materials": "Technical & Stretch Fabrics | Denim | Recycled & Found Materials",
+    "geography": "London",
+    "anatomy": "Utilitarian Hardware | Modular Componentry | Architectural Shielding and Armour",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Natasha Zinko comes from Ukraine. She studied law, moved to London in 2006 and then learned her trade at Chelsea and at Central Saint Martins. Since June 2015 she has shown on the official calendar in London. She often uses old clothes and cloth that others have left over.\n\nThe show took place in September 2023, on the first day of the London shows, in Soho Square. Between the benches of the little park stood tents. The title was The Camp.\n\nZinko said that people have always been on the move. Long ago they ran from animals. Now they run from war, from politics and from a damaged climate, and they take the train, the car or the plane. In her own country millions of people had lost their homes since 2014.\n\nTwo pictures helped her. One showed a man with a huge load on his back. The other was a print from 1778 of a woman under a giant folding hood.\n\nIn the collection there are trousers from old cargo trousers, prints of bark and mud, rucksacks, sleeping bags and flip-flops that hang from a strap. Some holes for the arms became holes for the head. Shorts and bags had the form of underwear, because everybody wears it. One tent was made into a wide gown, and its skirt can be used as a hood.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Zinko sells trousers with many pockets for a lot of money, and she shows them between tents. This can go wrong in ten different ways. Why does it work?\n\nFirst, because the label had been doing this for years. It makes new things from old stock and from leftover cloth. The material is cheap, the idea is not, and every piece is a little different. Shops like Selfridges in London, Maxfield in Los Angeles and The Webster buy it. Today there is also a shop of its own with a café in Soho, not far from the square of the show.\n\nSecond, because the show has a clear ladder of prices. A tent gown is for the pictures. But the shirt with the cartoon rabbit, the underwear with the name on the band and the bag in the form of a log are for people who have never bought from this label. They cost less and they carry the name.\n\nThird, a park is probably cheaper than a hall. Tents and dry grass do half of the work.\n\nWe did not find sales figures, so we cannot say how large the business is.\n\nOur verdict is good, with a warning. The label has its own voice, and it speaks to young buyers who like humour with an edge. But jokes grow old faster than coats. If every season needs a new disaster as its subject, the customers will get tired. The old denim with the pockets is the real treasure, and we would build the house on that.",
+    "critique": "It is not easy to make a fashion show about people who had to run away. Most of the time this show manages it, because it knows the subject from inside.\n\nLook 9 is the picture that stays. A green jacket sits on a skirt like a balloon, and inside you see the ribs and the black straps. It is a ball gown and a tent. It is also a shelter for one person who can take it along. We have seen many big skirts, and few of them had a reason to be big. This one has.\n\nLook 15 is as good. Two rucksacks have become two arms. They hang down heavily and end in round black bags. There is no other hand free. Anybody who has moved house without a car will understand this at once.\n\nOther looks are only cool. Look 13 with its dark vest and sunglasses belongs in a club, not in a camp. In look 12 a bad tempered rabbit with thorns fills the whole dress. It is funny, but the joke comes at the wrong moment, like a telephone at a funeral.\n\nAnd the question stays in the room. May one sell hunger and cold as a style? A real camp has no guest list. We think that Zinko may do it, because it is the story of her own country and because she did not make it pretty. But the one who buys the bag and does not know the story will only carry a bag.\n\nSo the show is best where it is heavy. When the clothes begin to pose, it loses its way.",
+    "theory": "Who is a migrant? Most people think of someone else. Thomas Nail, a philosopher from America, wrote in 2015 in The Figure of the Migrant that this is the first mistake.\n\nFor him the migrant is not a kind of person. It is a position, and people come into it and leave it again. The tourist, the student abroad, the worker who follows the harvest and the family that runs from bombs are all on one long line. They do not suffer in the same way at all. But each of them loses something when they move, such as a right, a name, a language or a home.\n\nIt is like the passenger on a ship. Nobody is born as a passenger. You are one between two harbours, and if no harbour lets you in, you stay one for a long time.\n\nThen Nail turns the usual story around. We believe that states stand still and that people sometimes disturb them. He says that movement comes first. Societies grew because they pushed people out of their land, their rights or their work.\n\nIn this show nobody stands still, and nobody has arrived. In look 1 the whole house is on the back, and a rolled bag is in the arm. In look 8 someone carries a canister, because water and fuel are the first things you need when there is no house. In look 4 the second pair of shoes hangs from the belt. And in look 9 the shelter itself begins to walk.\n\nZinko makes the line of Nail visible with one trick. Flip-flops and rucksacks belong to a holiday as well as to an escape. The things are the same. The reason is not.\n\nThis is also the weak point of the thought and of the show. If everybody is a little bit of a migrant, we may forget how different the ends of the line are. The guests could go home after the show. Nail knows this and speaks of degrees. The clothes cannot speak, so we have to say it for them."
+  },
+  "vibes": [
+    "workwear and utility",
+    "remade and reused",
+    "underwear as outerwear",
+    "statement bags",
+    "everyday places recreated"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/natasha-zinko/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Natasha Zinko Spring 2024 Ready-to-Wear Collection",
+      "author": "Alex Kessler",
+      "publication": "Vogue Runway",
+      "date": "2023-09-15",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/natasha-zinko"
+    },
+    {
+      "title": "Natasha Zinko Spring 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-09-15",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/natasha-zinko/slideshow/collection"
+    },
+    {
+      "title": "London Fashion Week SS24 highlights: Natasha Zinko takes functional fashion to a new level",
+      "author": "Chloe Burney",
+      "publication": "TheIndustry.fashion",
+      "date": "2023-09-16",
+      "type": "review",
+      "url": "https://www.theindustry.fashion/london-fashion-week-ss24-highlights-natasha-zinko-takes-functional-fashion-to-a-new-level/"
+    },
+    {
+      "title": "Natasha Zinko Shows Spring/Summer 2024 During LFW",
+      "publication": "Hypebae",
+      "date": "2023-09-15",
+      "type": "review",
+      "url": "https://hypebae.com/2023/9/natasha-zinko-spring-summer-2024-london-fashion-week-runway-images-details"
+    },
+    {
+      "title": "Natasha Zinko, designer profile",
+      "publication": "London Fashion Week",
+      "type": "press-release",
+      "url": "https://londonfashionweek.co.uk/designers/natasha-zinko"
+    },
+    {
+      "title": "The Figure of the Migrant, conclusion",
+      "author": "Thomas Nail",
+      "publication": "Stanford University Press",
+      "date": "2015",
+      "type": "book",
+      "url": "https://www.sup.org/books/politics/figure-migrant/excerpt/conclusion"
+    }
+  ]
+}

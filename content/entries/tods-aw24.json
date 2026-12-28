@@ -1,0 +1,459 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "tods-aw24",
+  "title": "Tod's AW 2024",
+  "subtitle": "Matteo Tamburini’s first show, in a tram depot",
+  "year": 2024,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Matteo Tamburini had only about two months for his first Tod’s collection. He showed it in a depot between the old yellow trams of Milan. The clothes were for people who travel to work, with soft leather, folded bags and card holders.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 43,
+          "label": "Belt With an Oval",
+          "description": "The metal oval has the look of the front of an old car."
+        },
+        {
+          "x": 49,
+          "y": 20,
+          "label": "Two Collars",
+          "description": "A second collar lies inside the light blue shirt."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Long Brown Trousers",
+          "description": "The wool falls straight and touches the yellow shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 40,
+          "label": "Brown Leather Coat",
+          "description": "The long coat is cut like a man’s coat but is made of leather."
+        },
+        {
+          "x": 44,
+          "y": 34,
+          "label": "Bag Folded in the Hand",
+          "description": "The soft bag is held like a newspaper."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Grey Wool Trousers",
+          "description": "The trousers have the same length and calm as the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Leather That Folds",
+          "description": "The top has no sleeves and a neck that falls like cloth."
+        },
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Bag With Fur",
+          "description": "Leather and brown fur are pressed together under the arm."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Two Belts",
+          "description": "The belts sit low and are longer than they need to be."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Dark Knitted Vest",
+          "description": "The thick grey vest lies over a cream shirt."
+        },
+        {
+          "x": 67,
+          "y": 48,
+          "label": "Cuff Without a Button",
+          "description": "The long white sleeve hangs open below the hand."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Small Black Bag",
+          "description": "The bag is so soft that it takes the form of the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Cream Trench Coat",
+          "description": "The large coat has round shoulders and a simple belt."
+        },
+        {
+          "x": 47,
+          "y": 93,
+          "label": "Red Fringe Shoes",
+          "description": "Long red leather threads cover the whole foot."
+        },
+        {
+          "x": 30,
+          "y": 75,
+          "label": "Dark Tall Bag",
+          "description": "The flat bag hangs almost down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 38,
+          "label": "Red Leather Shirt",
+          "description": "The leather is thin enough to be worn like cotton."
+        },
+        {
+          "x": 55,
+          "y": 59,
+          "label": "Shorts in the Same Red",
+          "description": "The wide shorts end at the knee and complete the suit."
+        },
+        {
+          "x": 53,
+          "y": 81,
+          "label": "Boot With a Loose Strap",
+          "description": "A small strap stands away from the top of the black boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Blue Raincoat",
+          "description": "The dark blue coat is wide and tied with a knot."
+        },
+        {
+          "x": 31,
+          "y": 73,
+          "label": "Pale Yellow Bag",
+          "description": "The light bag has dark seams and a soft body."
+        },
+        {
+          "x": 48,
+          "y": 94,
+          "label": "Cream Fringe Shoes",
+          "description": "The shoes look like two small brushes for the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 46,
+          "label": "Cape and Cardigan",
+          "description": "The brown knit is thrown around the shoulders and buttoned."
+        },
+        {
+          "x": 47,
+          "y": 59,
+          "label": "Leather Skirt",
+          "description": "The skirt shines a little and falls in soft folds."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Silver Buckle",
+          "description": "The oval buckle is the only bright point in the brown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Coat of Goat Skin",
+          "description": "The coat is made of large pieces with short brown hair."
+        },
+        {
+          "x": 53,
+          "y": 61,
+          "label": "Dark Line in the Middle",
+          "description": "The natural stripe of the skin runs down the front."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Black Trousers",
+          "description": "The narrow black leg gives the coat a quiet end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Holder for a Travel Card",
+          "description": "A flat leather case hangs around the neck on a cord."
+        },
+        {
+          "x": 61,
+          "y": 46,
+          "label": "Heavy Cardigan",
+          "description": "The dark ribbed knit is as long as a jacket."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Bright Blue Jeans",
+          "description": "The strong blue is the loudest colour in this look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 22,
+          "label": "Collar Turned Over",
+          "description": "The open collar shows that the inside is blue."
+        },
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Long Knitted Gloves",
+          "description": "The grey gloves go up over the elbow."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Belt With a Knot",
+          "description": "The belt makes a waist in the straight grey dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Grey Cape",
+          "description": "The thick wool falls from the shoulder in one large piece."
+        },
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Edge of Black Leather",
+          "description": "A thin leather line frames the collar and the sleeves."
+        },
+        {
+          "x": 27,
+          "y": 68,
+          "label": "Round Black Bag",
+          "description": "The bag is closed at the top and carried low."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Neckline to One Side",
+          "description": "The dark jersey slides over one shoulder in soft folds."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Low Belt",
+          "description": "The belt lies on the hip and its end hangs free."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Gloves as Sleeves",
+          "description": "Sleeve and glove have the same brown and look like one piece."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 46,
+          "label": "Sand Coloured Trench",
+          "description": "The coat is worn open and is wider than the body."
+        },
+        {
+          "x": 36,
+          "y": 30,
+          "label": "Grey Bag Over the Arm",
+          "description": "The soft leather is gathered like a cloth."
+        },
+        {
+          "x": 47,
+          "y": 69,
+          "label": "Fringe of the Scarf",
+          "description": "The cream scarf hangs down to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "High Folded Neck",
+          "description": "The red leather stands around the neck like a scarf."
+        },
+        {
+          "x": 38,
+          "y": 67,
+          "label": "Fringe at the Side",
+          "description": "Thin leather threads hang from the end of the belt."
+        },
+        {
+          "x": 49,
+          "y": 94,
+          "label": "Flat Black Shoes",
+          "description": "The simple shoes are made for a day of walking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/tods-aw24/tods-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Black Leather Dress",
+          "description": "The leather is smooth and has almost no seams in front."
+        },
+        {
+          "x": 39,
+          "y": 44,
+          "label": "Black Gloves",
+          "description": "The long gloves take the place of the missing sleeves."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "High Riding Boots",
+          "description": "The boots are stiff and have a strap below the knee."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Tod's",
+    "designer": "Matteo Tamburini",
+    "era": "2020s",
+    "politics": "Labour & Industry | Class & Taste",
+    "theories": "Minimalism & Reduction | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Wool & Tweed | Fur & Shearling",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering | Tailored Rigidity",
+    "format": "Site-Specific",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Matteo Tamburini came to Tod’s in December 2023. Before that he had worked at Bottega Veneta. He is responsible for the clothes for women and for men. For the first collection he had about two months.\n\nThe show took place on a morning in February 2024 in the Darsena tram depot in Milan. The old yellow trams of the city stood at the sides, and the runway lay between the rails.\n\nTod’s is known for one shoe above all. It is the Gommino, a soft shoe for driving with small rubber points under the sole. Tamburini made the points larger, and some of the shoes got a long fringe.\n\nThe clothes were about going from one place to another. Shirts had two collars, one inside the other. Trousers were long and fell onto the shoe. There were several thin layers of knitwear, coats with parts of leather and a coat put together from pieces of goat skin. The bags were soft and could be folded under the arm. Some looks had a holder for a travel card on a strap around the neck. The oval metal on the belts reminds one of the front of an old Alfa Romeo.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Two weeks before this show, the news was not about clothes. On the tenth of February it became known that the investor L Catterton wanted to buy 36 percent of the group for 43 euros a share and take it off the stock market. The founding family had tried to leave the stock market in 2022 and had failed.\n\nThe numbers were not bad at all. In 2023 the brand Tod’s sold goods for 575 million euros. Without the effect of exchange rates this was almost 13 percent more than the year before. The group also owns Hogan, Roger Vivier and Fay, and sales in China grew by 28 percent.\n\nSo why a new designer? Because a shoe is not a wardrobe. Tod’s earns its money with leather that people touch and buy again. The clothes should show how to live with these shoes and bags. Tamburini understood this. In almost every look the eye goes to something made of leather, and that is what the shops sell best.\n\nLeaving the stock market fits this plan too. Quiet clothes need years before people know them, and nobody wants to explain this every three months to strangers with shares.\n\nWe think this was a very good first step. The danger is that many houses now sell beige coats and soft bags for a lot of money. Tod’s has a real reason to do it, because it has always made such things. But it must say so louder, or customers will think that it follows the others.",
+    "critique": "We believed these clothes at once, and that does not happen often with a first show.\n\nLook 1 is only a blue shirt and brown trousers. But there is a second collar under the first, the belt is too long and falls down at one side, and the red bag swings at the hand like something from the market. It is a normal outfit with three little mistakes, and the mistakes make it alive.\n\nLook 3 is the best one. The leather top has a neck that folds like cloth. Under the arm is a bag with fur, crushed together like a cat that does not want to come along. In look 12 a grey cape falls with one straight cut and shows a thin edge of black leather.\n\nThe colour is right as well. After brown and grey comes the red suit in look 6, and it wakes us up like the bell of a tram.\n\nWhat is missing is a bit of danger. Everybody here has a good job, a good coat and enough sleep. A real tram in Milan at eight in the morning is full of wet umbrellas, school bags and people with bad moods. The depot is only a beautiful picture of it. Look 5 with its blue trousers and the wild red shoes shows that Tamburini can be funny. He should do it more.\n\nStill, we would like to own at least six of these coats, and we think that this is a serious compliment.",
+    "theory": "Marc Augé was a French anthropologist who looked at modern life in the way that others look at a distant village. In 1992 he wrote a small book with the title Non-Places.\n\nA place, he said, has a memory. People know each other there, something happened there, and it says something about who we are. A village square is a place. An airport is a non-place. We pass through it, we follow the signs, and nobody asks for our story. But at the entrance we have to prove who we are, with a ticket, a passport or a card.\n\nEverybody knows the feeling. In a hotel room at night you can forget in which city you are. The bed is good, the light is good, and nothing in the room knows you.\n\nThe tram is an interesting case. For a tourist it is only transport. For somebody who takes the same line for twenty years it is almost a living room. This show was in a depot full of old trams which every person in Milan knows, so a space for transport became a place with memory.\n\nThe clothes do the same on a small scale. In look 10 a card holder hangs on the chest. It is the ticket of which Augé speaks, but it is made of good leather, so the dullest object of the day becomes something of your own. In look 3 and look 4 the bag is folded and pressed against the body, because the wearer holds on to something private in the middle of the crowd.\n\nAugé knew that the two never exist in a pure form. For the woman who sells coffee at the airport, it is a place with friends and enemies. He used the pair as a kind of measure.\n\nHere is our doubt. Luxury shops are among the best non-places that we know. They look the same in Milan, Dubai and Seoul. A coat that dreams of an old yellow tram will probably be sold in a room without any memory."
+  },
+  "vibes": [
+    "first show at a house",
+    "quiet and plain",
+    "everyday basics",
+    "statement bags",
+    "trench coats"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/tod-s/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Tod's Fall 2024 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2024-02-23",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/tod-s"
+    },
+    {
+      "title": "Tod's Fall 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-02-23",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/tod-s/slideshow/collection"
+    },
+    {
+      "title": "Matteo Tamburini debuts his creative direction for Tod's at Milan Fashion Week",
+      "author": "Chloe Burney",
+      "publication": "TheIndustry.fashion",
+      "date": "2024-02-23",
+      "type": "review",
+      "url": "https://www.theindustry.fashion/matteo-tamburini-debuts-his-creative-direction-for-tods-at-milan-fashion-week/"
+    },
+    {
+      "title": "Tod's posts strong 2023 results",
+      "publication": "World Footwear",
+      "date": "2024-02-02",
+      "type": "article",
+      "url": "https://www.worldfootwear.com/news/tods-posts-strong-2023-results/9525.html"
+    },
+    {
+      "title": "Tod's Group, L Catterton deal to take company private",
+      "author": "Laurel Deppen",
+      "publication": "Fashion Dive",
+      "date": "2024-02-12",
+      "type": "article",
+      "url": "https://www.fashiondive.com/news/tods-group-l-catterton-deal-private-delist/707260/"
+    },
+    {
+      "title": "How Does Marc Augé Define Supermodernity?",
+      "author": "Scott McLaughlan",
+      "publication": "TheCollector",
+      "date": "2025-03-17",
+      "type": "article",
+      "url": "https://www.thecollector.com/how-does-marc-auge-define-supermodernity/"
+    }
+  ]
+}

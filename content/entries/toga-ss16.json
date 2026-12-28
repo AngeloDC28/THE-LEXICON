@@ -1,0 +1,464 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "toga-ss16",
+  "title": "Toga SS 2016",
+  "subtitle": "Petals, minerals, squiggles: a first London runway",
+  "year": 2016,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Yasuko Furuta of the Tokyo label Toga sent her clothes down a London runway for the first time. Between lit trees came skirts made of three different skirts, frills like leaves and bags that opened like flowers. Nothing copied nature, but everything grew.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-01.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Red Pleated Skirt",
+          "description": "The bright skirt has fine folds and hangs in two lengths."
+        },
+        {
+          "x": 29,
+          "y": 58,
+          "label": "Bag With a Red Frill",
+          "description": "A round frill opens around the bag like a flower."
+        },
+        {
+          "x": 58,
+          "y": 37,
+          "label": "Wide Leather Belt",
+          "description": "The brown belt sits high and is tied at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Yellow Band",
+          "description": "A strip of thin yellow cloth holds the arms and the chest."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Green Square",
+          "description": "A rough green piece lies over the front like a small apron."
+        },
+        {
+          "x": 43,
+          "y": 61,
+          "label": "Red Lace Below",
+          "description": "A strip of red lace hangs down and ends in threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Gold Scales",
+          "description": "The top is covered with large sequins like a fish."
+        },
+        {
+          "x": 51,
+          "y": 59,
+          "label": "Red Satin Skirt",
+          "description": "The smooth skirt curves out from the waist to the knee."
+        },
+        {
+          "x": 37,
+          "y": 54,
+          "label": "Frill at the Side",
+          "description": "A frilled edge follows the seam of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 70,
+          "label": "Half Full of Poppies",
+          "description": "Red flowers on black are pleated on one side only."
+        },
+        {
+          "x": 58,
+          "y": 72,
+          "label": "Half White",
+          "description": "The other side is plain, white and very light."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Brown Scarf",
+          "description": "A long satin scarf falls diagonally over the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Small Check",
+          "description": "The fitted dress is made in the cloth of a riding jacket."
+        },
+        {
+          "x": 54,
+          "y": 61,
+          "label": "Black Inside of the Frill",
+          "description": "The frill turns and shows a shiny dark side."
+        },
+        {
+          "x": 29,
+          "y": 63,
+          "label": "Brown Bag With Strings",
+          "description": "The soft bag is pulled together with thin cords."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-06.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Cream Satin Shirt",
+          "description": "The shirt is simple and shines like the inside of a shell."
+        },
+        {
+          "x": 54,
+          "y": 64,
+          "label": "Brown Satin Trousers",
+          "description": "The trousers fall straight and have the glow of metal."
+        },
+        {
+          "x": 33,
+          "y": 57,
+          "label": "Dark Green Frill",
+          "description": "The leather edge of the bag moves like a wet leaf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Black Frill Across",
+          "description": "The dark frill runs from the shoulder over the chest."
+        },
+        {
+          "x": 36,
+          "y": 67,
+          "label": "Pleats With Dark Marks",
+          "description": "Black spots lie on the cream folds like dry moss."
+        },
+        {
+          "x": 61,
+          "y": 63,
+          "label": "Blue Satin Side",
+          "description": "The other half of the skirt is smooth and heavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Knit With Dark Spots",
+          "description": "The yellow jumper has a pattern like the skin of a frog."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Long Red Skirt",
+          "description": "The plain red cloth wraps around the legs."
+        },
+        {
+          "x": 44,
+          "y": 83,
+          "label": "Fan at the Hem",
+          "description": "A small pleated piece looks out below the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-09.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Blue Patterned Jumper",
+          "description": "Dark shapes swim on the blue ground of the knit."
+        },
+        {
+          "x": 66,
+          "y": 30,
+          "label": "Red Frill on the Arm",
+          "description": "A red edge stands up along the sleeve."
+        },
+        {
+          "x": 29,
+          "y": 60,
+          "label": "White Bag",
+          "description": "The bag is stiff below and gathered at the handle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-10.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 61,
+          "label": "Thin Black Pleats",
+          "description": "The dark part of the skirt is almost transparent."
+        },
+        {
+          "x": 58,
+          "y": 56,
+          "label": "Skin Coloured Half",
+          "description": "The other part has the colour of sand."
+        },
+        {
+          "x": 61,
+          "y": 81,
+          "label": "Violet Edge",
+          "description": "A shining violet strip ends the skirt on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Gold Brown Shirt",
+          "description": "The satin shirt has the colour of old brass."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Skirt With Zips",
+          "description": "Long openings in the dark skirt let the frills out."
+        },
+        {
+          "x": 64,
+          "y": 72,
+          "label": "Frill at the Hem",
+          "description": "The frill twists down to the knee like a root."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Dark Blue Coat Dress",
+          "description": "The stiff cloth makes a clear and narrow body."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Falling Frill",
+          "description": "A long frill runs down the front and shows a gold inside."
+        },
+        {
+          "x": 36,
+          "y": 47,
+          "label": "Open Cuffs",
+          "description": "The sleeves end in wide points like leaves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Brown Band Around the Arms",
+          "description": "A tight thin band covers the red dress at the chest."
+        },
+        {
+          "x": 57,
+          "y": 58,
+          "label": "Red Drape",
+          "description": "The red cloth is pulled to one side at the hip."
+        },
+        {
+          "x": 41,
+          "y": 72,
+          "label": "Painted Panel",
+          "description": "A thin panel with red and black marks hangs beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 47,
+          "label": "Long Black Dress",
+          "description": "The severe black dress has the cut of a uniform."
+        },
+        {
+          "x": 62,
+          "y": 28,
+          "label": "Flat Pocket",
+          "description": "One small pocket lies flat on the chest."
+        },
+        {
+          "x": 36,
+          "y": 48,
+          "label": "Bag With Many Edges",
+          "description": "Brown, white and black pieces open like a shell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-15.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 50,
+          "label": "White Coat With Black Marks",
+          "description": "The marks look as if they were made with a dry brush."
+        },
+        {
+          "x": 65,
+          "y": 54,
+          "label": "Shiny Green Bag",
+          "description": "The dark green leather folds around itself like a leaf."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Dark Rough Skirt",
+          "description": "Green and yellow threads cover the black skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/toga-ss16/toga-ss16-16.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 38,
+          "label": "Red Bow",
+          "description": "The red band is tied at the neck and falls to the waist."
+        },
+        {
+          "x": 44,
+          "y": 32,
+          "label": "Frill Over the Chest",
+          "description": "A printed frill crosses the dress in a curve."
+        },
+        {
+          "x": 56,
+          "y": 59,
+          "label": "Dark Marks on White",
+          "description": "The thin white cloth carries black shapes like jellyfish."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Toga",
+    "designer": "Yasuko Furuta",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures | The Body",
+    "theories": "Deconstructionist Logic (Derrida) | Affect Theory",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Lace, Tulle & Sheers | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Deconstructed Assembly | Pleat and Fold Architecture | Radical Asymmetry",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Yasuko Furuta founded Toga in Tokyo in 1997. The label showed in Tokyo from 1999 and in Paris from 2005, and in 2007 it won the French prize ANDAM. In 2014 it moved its shows to London.\n\nIn September 2015 it had its first real runway there, in a hall of the Royal College of Surgeons. The light on the wall was the colour of clay, and trees with small lamps stood beside the floor.\n\nThe collection was called Petals, Minerals, Squiggles. Furuta said that nobody can copy nature, so she did not try. She took ideas from it. A plant that catches insects became a shiny frill in two colours, on a sleeve, on a pocket or around a bag. Red came from poppies and chili peppers. Small sequins lay on each other like the scales of a fish. Black marks on thin white cloth looked like jellyfish.\n\nMost pieces are put together from several pieces. There are pleated skirts with a corner of tulle, suits in a riding check and shirts in gold satin. Often a band of thin cloth is wrapped around the arms and the chest.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "A fashion show costs a lot of money and lasts ten minutes. For Toga it is still the cheap way.\n\nThe label lives from selling to shops, and buyers have to see the clothes on a body that moves. One show in London brings together the buyers of the world, and its pictures travel for free. Toga itself has called this effective for its cost.\n\nThe company has something that most young labels in London do not have. It has a strong home. The Japanese market is large enough to pay for the rest, and so the label could stay independent. It also has several lines beside the main one. Pulla is simpler, Virilis is for men, and another line works with old clothes. Somebody who finds the runway too wild can begin with a shoe or a shirt.\n\nWe looked for sales figures and did not find any. But the years after this show say something. In 2017 the label celebrated twenty years with a show in Tokyo. In 2021 it made a collection with H&M, and this was sold out within hours. For that you need a name that people already want.\n\nOur verdict is that London was the right choice. In Paris a small Japanese label stands in the shadow of very big Japanese names. In London it looks like nobody else. The weak side is the clothes themselves, because a skirt made of four materials is difficult to produce and to explain. The bag with the red frill does not have this problem. We would have made more of them.",
+    "critique": "It is a mess, and it is a wonderful one.\n\nLook 7 has half a skirt with black spots, half a skirt in blue satin, a white top and a black frill that seems to belong to a third person. If you describe it, it sounds like an accident in a laundry. If you look at it, it is balanced, because the heavy blue on one side holds the light pleats on the other.\n\nLook 5 is the cleverest. From far away it is a decent suit in a small check. Then you see the frills. They run down the side and show a shiny black inside, like something that is about to open its mouth. Look 6 does it with much less. There is a cream satin shirt, brown satin trousers and a dark green bag with a wild edge, and that is enough for a whole evening.\n\nNot every plant grows. In look 2 a yellow band holds the arms, a green piece covers the hip, and red lace hangs below it. There are so many ideas that no one of them can breathe. We can admire it, but we would not know how to put it on in the morning.\n\nAnd what about the trees? They were pretty, but the clothes did not need them. A dress that can bloom without help should stand in an empty room.\n\nWhat stays is the joy of cutting. Furuta takes good clothes apart, not because she is angry with them, but because she is curious. This is rare. Most people who cut things apart want to show us how deep they are. She wants to see what will come up next spring.",
+    "theory": "Johann Wolfgang von Goethe is known for his poems and for Faust. But he also spent years looking at plants. In 1790 he published a small work, The Metamorphosis of Plants.\n\nHis idea was simple and bold. He thought that all the parts of a plant are changed forms of one first form, which he called the leaf. The seed leaf, the green leaf, the petal and the fruit are not separate things. They are the same thing at different moments. The plant grows step by step and becomes finer with every step.\n\nWe can do this at home with an onion. Take off one skin after the other, and each one is a leaf that has learned another job.\n\nGoethe also saw two forces in every living thing. One wants to grow in all directions. The other gives rules and says stop. Without the first there is no life, and without the second there is no form. Both together make a rose.\n\nIn this show the leaf is a frill. In look 6 it goes around the opening of a bag. In look 12 it runs from the sleeve down to the knee, and in look 3 it becomes the edge of a skirt. It is always the same strip of cloth, but each time it has another task. The check in look 5 is the rule, and the frill that breaks out of it is the wish to grow.\n\nIn a letter of 1787 Goethe wrote to his friend Herder that with this key one could invent plants which do not exist but could exist. This is almost what Furuta did when she decided not to copy nature.\n\nThe comparison has a limit. A plant has no choice, and it does not care if we like it. A frill is sewn on by a person who had other plans for the afternoon. And modern biology does not follow Goethe in everything. But as advice for looking he is still good. Do not ask what a thing is. Ask what it was a moment ago."
+  },
+  "vibes": [
+    "animals and nature",
+    "clashing mixes",
+    "flowers",
+    "bold colour",
+    "statement bags"
+  ],
+  "photo_credit": "Alessandro Garofalo / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/toga/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Toga Spring 2016 Ready-to-Wear Collection",
+      "author": "Aimee Farrell",
+      "publication": "Vogue Runway",
+      "date": "2015-09-22",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/toga"
+    },
+    {
+      "title": "Toga Spring 2016 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2015-09-22",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/toga/slideshow/collection"
+    },
+    {
+      "title": "Toga Spring 2016",
+      "author": "Silvia Bombardini",
+      "publication": "A Shaded View on Fashion",
+      "date": "2015-09-23",
+      "type": "review",
+      "url": "https://ashadedviewonfashion.com/2015/09/23/toga-spring-2016-text-silvia-bombardini/"
+    },
+    {
+      "title": "Toga catwalk show report, LFW SS 2016",
+      "author": "Grace Cain",
+      "publication": "The Upcoming",
+      "date": "2015-09-22",
+      "type": "review",
+      "url": "https://www.theupcoming.co.uk/2015/09/22/toga-catwalk-show-report-lfw-ss-2016/"
+    },
+    {
+      "title": "Japan: how Toga and the designer Yasuko Furuta changed over 12 years",
+      "author": "Micayla Pereira",
+      "publication": "Modem",
+      "date": "2017-10-30",
+      "type": "interview",
+      "url": "https://www.modemonline.com/modem-mag/article/4189-japan--how-toga-and-the-designer-yasuko-furuta-changed-over-12-years"
+    },
+    {
+      "title": "Toga, designer profile",
+      "publication": "London Fashion Week",
+      "type": "press-release",
+      "url": "https://londonfashionweek.co.uk/designers/toga"
+    },
+    {
+      "title": "Goethe, Johann Wolfgang von",
+      "author": "Anthony K. Jensen",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/goethe/"
+    }
+  ]
+}

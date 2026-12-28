@@ -1,0 +1,450 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "cavalli-ss25",
+  "title": "Roberto Cavalli SS 2025",
+  "subtitle": "Fausto Puglisi’s first show after the founder’s death",
+  "year": 2025,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Roberto Cavalli died in April 2024. Five months later Fausto Puglisi showed white linen, rope belts and photographs of the sea. Then seven famous models came out in old Cavalli gowns, and the whole room remembered him together.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Short White Jacket",
+          "description": "Six gold buttons sit on a jacket that ends above the waist."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Thin Rope Belt",
+          "description": "A light cord holds the trousers low on the hip."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Crumpled Wide Trousers",
+          "description": "The white cloth keeps its creases as if it had dried in the sun."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Lines in the Knit",
+          "description": "Raised lines draw the form of a corset on a soft top."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Gold Buttons Below",
+          "description": "The short skirt closes with two pairs of round buttons."
+        },
+        {
+          "x": 36,
+          "y": 54,
+          "label": "Rope for a Handle",
+          "description": "A thick gold cord hangs from the small white bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-03.jpg",
+      "hotspots": [
+        {
+          "x": 82,
+          "y": 73,
+          "label": "Coat Like a Sail",
+          "description": "The long light coat opens and flies out on both sides."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Rope at the Waist",
+          "description": "A twisted cord goes through the loops of the trousers."
+        },
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Simple Ribbed Top",
+          "description": "Fine lines on the plain top follow the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Small Work Jacket",
+          "description": "The jacket has round collars, flat pockets and gold buttons."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Low Rope Belt",
+          "description": "The cord hangs loosely and leaves a strip of skin free."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Creased White Linen",
+          "description": "The wide leg is full of small folds down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Pattern of Scales",
+          "description": "The cream squares look like the skin of a crocodile."
+        },
+        {
+          "x": 62,
+          "y": 27,
+          "label": "Smooth Shoulder Flap",
+          "description": "A plain piece lies over the pattern as on a raincoat."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "Bag on a Ship Rope",
+          "description": "A brown bag hangs from a cord with a large knot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Scratched Gold Leather",
+          "description": "The jacket for a motorcycle shines unevenly like old metal."
+        },
+        {
+          "x": 45,
+          "y": 59,
+          "label": "Narrow Gold Skirt",
+          "description": "The stiff skirt opens at one side for the step."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Tiny Shiny Bag",
+          "description": "The small bag has the same dark gold as the clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Python on a Jacket",
+          "description": "Brown and yellow diamonds cover the fitted jacket."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "The Same Skin Again",
+          "description": "The print goes on over the skirt without a pause."
+        },
+        {
+          "x": 34,
+          "y": 63,
+          "label": "Matching Small Bag",
+          "description": "Even the bag in the hand has the pattern of the snake."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Sand at the Shoulders",
+          "description": "A dry beige piece lies over the dress like a small beach."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Orange in the Middle",
+          "description": "The colour grows warm around the waist like evening light."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Silver Below",
+          "description": "The pleated cloth turns to silver like water at the end of the day."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sun on a Top",
+          "description": "A bright spot of light is printed on the crumpled gold cloth."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Rope Again",
+          "description": "The light cord marks the place where sky and trousers meet."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Light on the Leg",
+          "description": "A long yellow stripe runs down like the sun on the sea."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-10.jpg",
+      "hotspots": [
+        {
+          "x": 76,
+          "y": 61,
+          "label": "Flying Printed Cape",
+          "description": "The thin cape carries the colours of the dress behind the body."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Sunset at the Hip",
+          "description": "A yellow sun stands between dark and orange clouds."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Short Top",
+          "description": "The top ends early and shows a line of skin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Blue Evening Sky",
+          "description": "A dark cloud moves over the yellow chest of the dress."
+        },
+        {
+          "x": 60,
+          "y": 44,
+          "label": "Sun on the Horizon",
+          "description": "A small white sun lies in a red band at the hip."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Grey Water",
+          "description": "The creased cloth makes the printed sea look rough."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Deep Blue Top",
+          "description": "The surface is full of tiny folds like moving water."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Foam at the Waist",
+          "description": "White lines on light blue remind us of broken waves."
+        },
+        {
+          "x": 42,
+          "y": 77,
+          "label": "Uneven Hem",
+          "description": "One side falls much lower than the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Two Straps at the Neck",
+          "description": "The silver dress hangs from a narrow point under the chin."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Silver Leaves",
+          "description": "Sequins form large pale leaves on a darker ground."
+        },
+        {
+          "x": 55,
+          "y": 91,
+          "label": "End of a Tail",
+          "description": "The hem spreads on the floor like the tail of a fish."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Dark Shining Feathers",
+          "description": "The feathers are black and show blue and green in the light."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Feathers at the Hip",
+          "description": "Longer feathers stand out and move with the walk."
+        },
+        {
+          "x": 41,
+          "y": 83,
+          "label": "Long Back",
+          "description": "A heavy tail of feathers follows the short front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Red Feathers at the Chest",
+          "description": "The feathers open like a flower in many tones of red."
+        },
+        {
+          "x": 46,
+          "y": 86,
+          "label": "Red Lining",
+          "description": "The inside of the skirt shows when the leg steps out."
+        },
+        {
+          "x": 30,
+          "y": 81,
+          "label": "Heavy Feather Hem",
+          "description": "Long dark feathers brush over the floor behind the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cavalli-ss25/cavalli-ss25-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Gold Tiger",
+          "description": "Black stripes run over a surface of gold sequins."
+        },
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Opening at the Shoulder",
+          "description": "One diagonal strap leaves a narrow window on the chest."
+        },
+        {
+          "x": 50,
+          "y": 79,
+          "label": "From Tiger to Bird",
+          "description": "The sequins end and brown and black feathers begin."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Roberto Cavalli",
+    "designer": "Fausto Puglisi",
+    "era": "2020s",
+    "politics": "Class & Taste | The Body",
+    "theories": "Narrative Curation | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Feathers & Organic Matter | Prints, Checks & Patchwork | Sequins, Crystals & Shine",
+    "geography": "Milan",
+    "anatomy": "Kinetic Movement | Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "The house of Roberto Cavalli began in 1970. It became famous for animal prints, printed jeans and dresses that did not want to be overlooked. The founder led the design until 2015. Peter Dundas and Paul Surridge came after him, and Fausto Puglisi took over in 2020.\n\nRoberto Cavalli died in April 2024. This show in Milan in September was the first one after that.\n\nPuglisi did not start with leopards. He started with Messina, the town in Sicily where he comes from. The first looks were white and sand coloured, with crumpled linen, rope belts and bags on thick cords. Fishing nets became skirts. Then photographs of sunsets and waves were printed on dresses and on pyjamas. There was also the story of a mermaid that he had made up.\n\nAt the end the lights belonged to the founder. His recorded voice was heard in the room. Seven models who had been famous in the nineties and the two thousands walked in gowns in the manner of the archive, with feathers, sequins and tiger stripes.\n\nThese photographs show 16 looks from the runway. Looks 14, 15 and 16 come from the finale.",
+    "strategy": "What do you do with a house whose name is much louder than its business?\n\nThe history of the owners is long. In 2015 the investor Clessidra bought 90 percent for about 390 million euros, and the founder kept the rest. In 2019 the company went to Damac, a property group from Dubai. The name also went onto buildings, and there is a Cavalli tower in Dubai. After this show, in 2026, the majority was sold again, this time to the American company Marquee Brands. We found no sales figures for 2024, so we cannot say if the clothes earned money.\n\nBut we can read the plan. A brand like this lives from recognition. Everybody can imagine a Cavalli dress, even people who never owned one. The finale was therefore the cheapest and best advertising possible. Seven known faces and seven known gowns say in two minutes what the name is worth.\n\nThe first half had the harder job. White linen, wide trousers and a short jacket with gold buttons can be worn on a normal warm day. That is important, because nobody needs a tiger gown every week. The rope belts and the small bags give the shop something at a lower price.\n\nOur verdict is that the show was good for the name and a little unclear for the shop. The white clothes are lovely, but without the label many people would not guess the house. And a name that changes its owner so often needs clothes that everyone can recognise.",
+    "critique": "This is the most relaxed Cavalli that we have seen, and we did not miss the noise.\n\nLook 3 is a long white coat over a simple top and wide trousers. It moves like a sail. In look 11 a whole evening is printed on a narrow dress, with the sun exactly at the hip and its light on the grey water below. The cloth is crumpled, so the sea seems to have small waves. It is a simple idea, and it is done with great care.\n\nThe middle of the show is weaker. Look 7 puts python on the jacket, on the skirt, on the shoes and on the bag. It is what we expect, and for this reason we look at it for only a moment. Look 6 is better because the gold leather is stiff and a bit scratched. It looks like a treasure that somebody wears to work.\n\nThen the finale comes and changes the temperature. The red feathers in look 15 shake with every step, and the person in them is having a wonderful time. The gown in look 16 is half tiger and half bird. It is too much, and too much is right here.\n\nBut the finale also hurts what was before it. After these gowns the white linen looks like a polite introduction. Puglisi showed us his own quiet voice and then played the old song at full volume. It is the old song that stays in our heads.",
+    "theory": "Diana Taylor is a scholar of theatre and performance. She writes mostly about North and South America. Her book The Archive and the Repertoire came out in 2003, and it asks a simple question. How does a group of people remember?\n\nHer answer has two parts. The archive is everything that stays when we leave the room, such as letters, photographs, bones and dresses in a box. The repertoire is everything that lives only while somebody does it. A song, a dance, a way of walking and a prayer belong to it. You cannot put them on a shelf. Somebody has to show them to somebody else.\n\nThink of a recipe from your grandmother. The paper says two eggs and some flour. But how long she stirred, and how the dough felt when it was ready, was never written down. You learned it because you stood next to her.\n\nThe finale of this show needs both. The gown in look 16 could hang in a museum with a number. But a Cavalli gown was made for a certain walk, with the hand on the hip and the chin up. In look 14 and look 15 this walk comes back, because the models were already famous when such dresses were new. The body remembers what the paper forgets. The recorded voice of the founder stands between the two, since it is a thing in a box and still sounds alive.\n\nTaylor also says that the two sides work together, and that neither is more honest than the other. That is a useful warning. A walk can lie as well as a document. The finale showed the joy of those years and nothing of the trouble in the company.\n\nThere is a limit to our comparison. Taylor thinks above all of people whose memory was not written down by those in power. A fashion house has lawyers and archives. It does not need a dance to survive. Still, a brand would be poor if it owned all the dresses and nobody knew how to move in them."
+  },
+  "vibes": [
+    "family and memory",
+    "famous finale",
+    "pictures on clothes",
+    "hometown and heritage",
+    "gold and silver"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/roberto-cavalli/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Roberto Cavalli Spring 2025 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2024-09-18",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/roberto-cavalli"
+    },
+    {
+      "title": "Roberto Cavalli Spring 2025 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-09-18",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/roberto-cavalli/slideshow/collection"
+    },
+    {
+      "title": "Roberto Cavalli Spring/Summer 2025",
+      "author": "Team Grazia",
+      "publication": "Grazia USA",
+      "date": "2024-09-19",
+      "type": "review",
+      "url": "https://graziamagazine.com/us/articles/roberto-cavalli-spring-summer-2025/"
+    },
+    {
+      "title": "Roberto Cavalli passes to Marquee Brands: the latest instalment in a 20-year saga",
+      "publication": "Il Sole 24 Ore",
+      "date": "2026-05-21",
+      "type": "article",
+      "url": "https://en.ilsole24ore.com/art/roberto-cavalli-passes-marquee-brands-the-latest-instalment-in-a-20-year-saga-AIm1FfCD"
+    },
+    {
+      "title": "The Archive and the Repertoire: Performing Cultural Memory in the Americas",
+      "author": "Diana Taylor",
+      "publication": "Duke University Press",
+      "date": "2003-09-12",
+      "type": "book",
+      "url": "https://dukeupress.edu/the-archive-and-the-repertoire"
+    }
+  ]
+}

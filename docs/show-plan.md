@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (27 December 2026):** 208 on the site · 0 in progress · 74
-candidates · 282 in all. 26 candidates have a Vogue Runway gallery (8 of
+**Status (28 December 2026):** 218 on the site · 0 in progress · 68
+candidates · 286 in all. 20 candidates have a Vogue Runway gallery (3 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -59,8 +59,8 @@ Strategy and Critique rewrites. Every other rule on this page stands.
    Altuzarra, Anna Sui, Balmain. Done in round 24: Carolina Herrera,
    Courrèges, Ermenegildo Zegna, Max Mara, Missoni, Salvatore Ferragamo,
    Stella McCartney, Trussardi. Done in round 29: Etro, Kiko Kostadinov,
-   Michael Kors, Oscar de la Renta). Still to do: Brunello Cucinelli, Ganni,
-   Khaite, Loro Piana, Roberto Cavalli, Tod's.
+   Michael Kors, Oscar de la Renta. Done in round 31: Ganni, Khaite, Roberto
+   Cavalli, Tod's). Still to do: Brunello Cucinelli, Loro Piana.
 4. Remaining menswear and unisex candidates, oldest first.
 5. Everything else, oldest first.
 
@@ -111,7 +111,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (208)
+## On the site (218)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -192,6 +192,7 @@ Held, and why:
 | 2016 | SS | Lanvin | | lanvin-ss16 |
 | 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2016 | SS | Valentino | The "wild, tribal Africa" collection | valentino-ss16 |
+| 2016 | SS | Toga | The first London season as a catwalk show | toga-ss16 |
 | 2016 | AW | Balenciaga | | balenciaga-aw16 |
 | 2016 | AW | Fendi | Legends and Fairy Tales, haute fourrure over the Trevi Fountain | fendi-aw16 |
 | 2016 | AW | Walter Van Beirendonck | Woest | van-beirendonck-aw16 |
@@ -237,10 +238,12 @@ Held, and why:
 | 2020 | Couture SS | Jean Paul Gaultier | The farewell show | gaultier-ss20 |
 | 2020 | SS | Gucci | The straitjackets and the protest on the runway | gucci-ss20 |
 | 2020 | SS | Christopher John Rogers | The runway debut | rogers-ss20 |
+| 2020 | SS | Roksanda | At the Serpentine Pavilion | roksanda-ss20 |
 | 2020 | Couture SS | Rahul Mishra | The first couture show in Paris | mishra-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
 | 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
 | 2020 | AW | Comme des Garçons Homme Plus | The cornrow wigs | garcons-homme-aw20 |
+| 2020 | AW | Yuhan Wang | The first show on her own | yuhan-wang-aw20 |
 | 2021 | Couture AW | Pyer Moss | Wat U Iz, at Villa Lewaro | pyer-moss-aw21 |
 | 2021 | SS | Moschino | No Strings Attached, on marionettes | moschino-ss21 |
 | 2021 | SS | JW Anderson | The show in a box | anderson-ss21 |
@@ -267,6 +270,7 @@ Held, and why:
 | 2023 | SS | Salvatore Ferragamo | Maximilian Davis's first collection | ferragamo-ss23 |
 | 2023 | SS | Lukhanyo Mdingi | "Burkina" | mdingi-ss23 |
 | 2023 | SS | Etro | Marco De Vincenzo's first show | etro-ss23 |
+| 2023 | SS | Barragán | "After the chaos", in New York | barragan-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
@@ -274,21 +278,27 @@ Held, and why:
 | 2023 | AW | Luar | "Calle Pero Elegante" | luar-aw23 |
 | 2023 | AW | Dilara Findikoglu | "Not a Man's Territory" | findikoglu-aw23 |
 | 2023 | AW | Wooyoungmi | Menswear with smoke and fire prints | wooyoungmi-aw23 |
+| 2023 | AW | Khaite | | khaite-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2024 | SS | Undercover | The glowing dresses with live butterflies | undercover-ss24 |
 | 2024 | SS | Robert Wun | "For Love", couture | wun-ss24 |
 | 2024 | SS | Gaurav Gupta | Couture | gupta-ss24 |
+| 2024 | SS | Natasha Zinko | The Camp, in Soho Square | zinko-ss24 |
 | 2024 | Couture SS | Maison Margiela | Artisanal, under the Pont Alexandre III, by John Galliano | margiela-ss24 |
 | 2024 | AW | Chloé | Chemena Kamali's first collection | chloe-aw24 |
 | 2024 | AW | Collina Strada | The fitness show | collina-strada-aw24 |
 | 2024 | AW | Susan Fang | Air and bubbles | fang-aw24 |
+| 2024 | AW | Tod's | Matteo Tamburini's first show | tods-aw24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2025 | AW | Tom Ford | Haider Ackermann's first collection | tom-ford-aw25 |
 | 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
 | 2025 | AW | 5000 | Bootsy, the first runway show, in New York | 5000-aw25 |
 | 2025 | AW | Lagos Space Programme | Rock & Roll Consciousness | lagos-aw25 |
 | 2025 | AW | Duran Lantink | "Duranimal" | lantink-aw25 |
+| 2025 | AW | Paolo Carzana | Dragons, in an old London pub | carzana-aw25 |
 | 2025 | SS | Valentino | Alessandro Michele's first show | valentino-ss25 |
+| 2025 | SS | Roberto Cavalli | Fausto Puglisi, the season after the founder died | cavalli-ss25 |
+| 2025 | SS | Ganni | The first show in Paris | ganni-ss25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
 | 2026 | SS | Patrick McDowell | The Lancashire Rose, the first ready-to-wear, in a former power station | mcdowell-ss26 |
 | 2026 | SS | Chanel | Matthieu Blazy's first collection | chanel-ss26 |
@@ -331,7 +341,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (26)
+## Candidates with a Vogue Runway gallery (20)
 
 ### 1990s (0)
 
@@ -377,13 +387,12 @@ All the 1990s candidates are on the site.
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 
-### Filling the gaps (3)
+### Filling the gaps (2)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 113 | Cecilie Bahnsen | "Hana-Bi", the tenth-anniversary show, Copenhagen, SS26 | 33 · Daniele Schiavello / Gorunway.com | [Hypebeast](https://hypebeast.com/2025/8/cecilie-bahnsen-10-year-anniversary-collection-runway-copenhagen-fashion-week-info) |
 | 114 | Ashi Studio | "Ink Sculpture", couture SS24 (Saudi Arabia) | 21 · no credit on the first photo | [The National](https://www.thenationalnews.com/lifestyle/luxury/2024/01/25/saudi-fashion-label-ashi-studio-presents-ink-sculpture-haute-couture-show-in-paris) |
-| 115 | Barragán | SS23 (Mexico) | 27 · Daniele Oberrauch / Gorunway.com | [Remezcla](https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/) |
 
 ### Brands not yet on the site (0)
 
@@ -393,7 +402,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 
-### London Fashion Week (8)
+### London Fashion Week (3)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -482,20 +491,21 @@ Robert Wun SS24 and Gaurav Gupta SS24 (both couture), Collina Strada AW24,
 Susan Fang AW24, Valentino SS25, Duran Lantink AW25, Balenciaga SS26 and Loewe
 SS26. The rubber chests in Duran Lantink AW25 are told in the text and are not
 among the photos.
-Two of the 208 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 206 shows.
+
+Round 31 (28 December 2026) added Roberto Cavalli SS25, Tod's AW24, Ganni
+SS25, Khaite AW23, Toga SS16, Roksanda SS20, Paolo Carzana AW25, Natasha
+Zinko SS24, Yuhan Wang AW20 and Barragán SS23. Ashi Studio SS24 (#114) was
+passed over: its gallery prints no photo credit. Paolo Carzana AW25 has 14 of
+the 15 looks, because the gallery holds only 14.
+Two of the 218 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
+since 27 December 2026, so the site lists 216 shows.
 
 **Showed in September 2026, not on the February 2027 line-up**
 
 | # | Brand | Show | Photos | Source | Why this season |
 |---|---|---|---|---|---|
-| 149 | Toga | SS16 | 40 · Alessandro Garofalo / Indigitalimages.com | [A Shaded View on Fashion](https://ashadedviewonfashion.com/?p=197377) | The first London season as a catwalk show, after presentations from 2014, and a highlight of the week for its reviewer. |
-| 150 | Roksanda | SS20, at the Serpentine Pavilion | 36 · Filippo Fior / Gorunway.com | [Wallpaper](https://www.wallpaper.com/fashion/fashionweeks/womenswear-ss-2020/london/roksanda-ss-2020-london-fashion-week-womens) | The clearest case of what the label is known for: colour and volume worked out next to architecture and art, in a building that shares the idea. |
-| 151 | Paolo Carzana | AW25, in a 300-year-old pub | 14 · Daniele Oberrauch / Gorunway.com | [AnOther](https://www.anothermag.com/fashion-beauty/16209/paolo-carzana-aw25-show-review-interview) | The end of a trilogy and the strongest reception so far. SS25, in his back garden (18 photos), is the reserve choice. |
 | 152 | Masha Popova | SS24 "Monster" | 35 · Daniele Oberrauch / Gorunway.com | [Vogue Ukraine](https://vogue.ua/article/vogueuainenglish/masha-popova-s-spring-summer-2024-collection-rages-through-london-fashion-week-53638.html) | It keeps the denim made in Ukraine at the centre and adds new cloth, so it shows both the signature and the growth. |
 | 153 | Susan Fang (AW24 is #84) | SS26, at the Barbican Conservatory | 34 · Daniele Oberrauch / Gorunway.com | [Metal](https://metalmagazine.eu/en/post/susan-fang-ss-2026) | The best reviewed of her shows we found, built on the air-flower technique she is known for. #84 now waits, as one Fang show is enough for now. |
-| 154 | Natasha Zinko | SS24 "The Camp", Soho Square | 43 · Daniele Oberrauch / Gorunway.com | [Hypebeast](https://hypebeast.com/2023/9/natasha-zinko-spring-summer-2024-menswear-womenswear-london-fashion-week-runway) | Tents and sleeping bags made from eleven years of workshop stock, about migration and the war in her home country. SS27 got more attention, but mostly for its guests. |
-| 155 | Yuhan Wang | AW20 | 25 · Carlo Scarpato / Gorunway.com | [i-D](https://i-d.co/?p=63829) | Her first show on her own after three seasons with Fashion East, in the year she reached the LVMH Prize semi-final, with tailoring added. |
 | 156 | Talia Byre | AW23, in a wine bar | 22 · Isidore Montag / Gorunway.com | [AnOther](https://www.anothermag.com/fashion-beauty/14687/the-very-best-collections-from-london-fashion-week) | Her second runway show and the one that got her noticed: two round-ups picked it out. Sources differ on whether it was her first on the official schedule. |
 
 **On the February 2027 line-up, no Spring/Summer 2027 gallery on Vogue

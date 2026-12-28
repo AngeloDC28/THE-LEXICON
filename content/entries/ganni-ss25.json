@@ -1,0 +1,472 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ganni-ss25",
+  "title": "Ganni SS 2025",
+  "subtitle": "The Danish label shows in Paris for the first time",
+  "year": 2025,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Ganni from Copenhagen came to Paris for the first time. Around a silver cauldron the label told a story about witches and new materials. There were large scarves, sports shirts that became gowns, and cloth made from olive waste.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Two Belts at Once",
+          "description": "Two belts with large buckles hold the coat together."
+        },
+        {
+          "x": 32,
+          "y": 34,
+          "label": "Round Sleeves",
+          "description": "The sleeves are blown up and become narrow at the wrist."
+        },
+        {
+          "x": 47,
+          "y": 86,
+          "label": "White Laced Boots",
+          "description": "The high boots have many metal rings and straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Tight Brown Bodice",
+          "description": "The top fits closely and shines like polished wood."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Skirt Like a Bell",
+          "description": "The skirt starts low and stands away from the legs."
+        },
+        {
+          "x": 60,
+          "y": 22,
+          "label": "Ruffled Straps",
+          "description": "Small ruffles make the hard brown material look friendlier."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Bright Green Knit",
+          "description": "A loose knitted top glows under the calm suit."
+        },
+        {
+          "x": 66,
+          "y": 40,
+          "label": "Very Large Black Bag",
+          "description": "The bag is as long as the arm and has braided handles."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Wide Sand Trousers",
+          "description": "The trousers have pockets at the side like work clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Baseball Shirt as a Dress",
+          "description": "The number thirteen stands on a green sports shirt."
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "label": "Thick Knitted Sleeves",
+          "description": "The sleeves of a rough jumper come out below the shirt."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Trousers With Studs",
+          "description": "Small metal points are spread over the shiny brown leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Leopard at the Waist",
+          "description": "The print follows the body closely in the upper part."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Hem Like a Cloud",
+          "description": "The short skirt is gathered below and puffs out."
+        },
+        {
+          "x": 49,
+          "y": 84,
+          "label": "Leopard Boots",
+          "description": "The boots have the same print, with black straps over it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Pale Green Denim",
+          "description": "The jacket is washed until it looks old and full of spots."
+        },
+        {
+          "x": 37,
+          "y": 60,
+          "label": "Thin Green Cloth",
+          "description": "A light layer flies in front of the trousers."
+        },
+        {
+          "x": 70,
+          "y": 65,
+          "label": "Small Brown Bag",
+          "description": "The little bag has a handle that is braided."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Cape Like a Short Trench",
+          "description": "The upper part of a raincoat was cut off and closed with one button."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Three Buckles",
+          "description": "The belts of jacket and skirt meet in one place."
+        },
+        {
+          "x": 27,
+          "y": 55,
+          "label": "Loose Dark Cuffs",
+          "description": "Thin black cloth opens around the hand like a flower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Leopard Jacket",
+          "description": "The short jacket closes with a long pale zip."
+        },
+        {
+          "x": 46,
+          "y": 57,
+          "label": "Skirt With a Zip",
+          "description": "The line of the zip runs on through the straight skirt."
+        },
+        {
+          "x": 70,
+          "y": 64,
+          "label": "Hard Black Bag",
+          "description": "The small bag has the form of a triangle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Band at the Waist",
+          "description": "A cream piece with tiny flowers is wrapped around the body."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Skirt Pulled Up",
+          "description": "The dark cloth is gathered into soft round folds."
+        },
+        {
+          "x": 48,
+          "y": 87,
+          "label": "Cream Boots",
+          "description": "The heavy laced boots calm the sweet dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-10.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 21,
+          "label": "Light Blue Scarf",
+          "description": "The stiff thin scarf stands up at one side of the neck."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Long Dark Coat",
+          "description": "The coat has one button and a very straight shoulder."
+        },
+        {
+          "x": 31,
+          "y": 55,
+          "label": "Blue at the Wrist",
+          "description": "The same thin cloth looks out from the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Sky Blue Jacket",
+          "description": "The bright jacket is spotted like painted paper."
+        },
+        {
+          "x": 47,
+          "y": 59,
+          "label": "Shorts to the Knee",
+          "description": "The shorts have a loose belt and the same colour."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Black Laced Boots",
+          "description": "The dark boots hold the bright suit on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Striped Denim Jacket",
+          "description": "Very fine lines run through the dark blue cloth."
+        },
+        {
+          "x": 68,
+          "y": 61,
+          "label": "Tiny Black Bag",
+          "description": "The bag is hardly larger than the hand."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Sports Shoe",
+          "description": "The dark shoe has a thick sole and a ribbon."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 57,
+          "label": "Dark Blue Long Coat",
+          "description": "The lower part falls straight and almost to the boots."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Double Buckle",
+          "description": "Two rows of metal rings go around the waist."
+        },
+        {
+          "x": 30,
+          "y": 34,
+          "label": "Balloon Sleeve",
+          "description": "The wide sleeve makes a round shadow beside the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Grey Washed Jacket",
+          "description": "The denim jacket is short and opens over the skirt."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Wide Denim Skirt",
+          "description": "The long skirt swings like a bell when it moves."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Black Scarf",
+          "description": "The thin scarf is tied at the side of the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Name on a Sports Shirt",
+          "description": "White letters and numbers cover the black shirt."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Red Under Black",
+          "description": "A thin red skirt shines below the wide shirt."
+        },
+        {
+          "x": 45,
+          "y": 21,
+          "label": "Scarf at the Throat",
+          "description": "The black scarf is wound around the neck twice."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ganni-ss25/ganni-ss25-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Small Red Ruffles",
+          "description": "Lines of ruffles run over the straps and the chest."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Large Red Balloon",
+          "description": "Thin shining cloth is folded into a round skirt."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Red Boots With Buckles",
+          "description": "The boots repeat the strong colour down to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Ganni",
+    "designer": "Ditte Reffstrup",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Globalisation & Mixed Cultures",
+    "theories": "Ecocriticism (The Anthropocene) | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Recycled & Found Materials | Denim | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Displaced Anatomy and Padding",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Ganni began in Copenhagen in 2000 as a small label for cashmere. In 2009 Ditte and Nicolaj Reffstrup took it over. She leads the design, and together they made it known in many countries.\n\nThe label did not show for two seasons. Then it came back in September 2024, and not at home. It showed in Paris for the first time, in a gallery of the Palais de Tokyo.\n\nIn the middle stood a large silver cauldron made of recycled aluminium. The idea was witches, women who know something and help each other. With this picture Ditte Reffstrup wanted to talk about new materials. One of them, Oleatex, is made from what is left over from olives. Another, Cycora, is made from old textiles. Two guests, Nicklas Skovgaard and Claire Sullivan, also made pieces with such materials.\n\nThe clothes mixed cute and hard things. There were coats with round sleeves and two belts, skirts like balloons, baseball shirts that were cut into dresses, leopard print, little flowers and high laced boots. Almost everybody wore a thin scarf at the neck and loose cuffs at the wrists. The round collar that had made the label popular came back as well.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Why does a successful Danish label need Paris? Because in Copenhagen it is already the queen, and a queen cannot grow at home.\n\nA few months earlier Ganni had found a new head of the company. Laura du Rusquec came from Balenciaga and works from the office in Paris. Under the head before her, Andrea Baldo, sales had grown by more than ten percent every year. The investor L Catterton has been part of the company since 2017 and is now its owner. Such owners want to see the next step, and the next step is to be taken seriously in the city of the big houses. We did not find sales figures for 2024.\n\nThe price is the interesting point. Ganni is not a luxury label and does not say that it is one. It stands between the high street and the expensive houses, where many women really buy. On this stage it can look like fashion of the first class and still be possible to pay.\n\nThen there is the promise about nature. The label wants to cut its emissions in half by 2027. It even stopped selling its popular red cowboy boots, because the red could not be made without poison on the new materials that replace leather. This cost half a million dollars. That is rare, because most companies only give up what nobody buys.\n\nOur verdict is that the move was right. Ganni gets the attention of Paris without the prices of Paris. The risk is the middle. If the label climbs too high, the old customers will leave before the new ones come.",
+    "critique": "This show has good shoes, good coats and a bad fairy tale.\n\nLet us begin with the coats. In look 1 the sleeves are as round as pumpkins, and two belts hold the waist as if one were not enough. Look 13 does the same in dark blue and looks like a very elegant night guard. These are normal coats that somebody has woken up.\n\nIn look 4 a green baseball shirt is worn over a jumper and shiny trousers with studs. The number thirteen on the front is a good joke for a witch. And in look 9 a skirt with small flowers is pulled up like a curtain. It is sweet, but the heavy white boots stop it from becoming a birthday cake.\n\nThe scarf is the best idea, because everybody can copy it tomorrow. A bit of thin cloth at the neck and two loose cuffs, and an old suit has a new character.\n\nBut why the cauldron? Witches were women who were hurt and killed because they were different. Here they are a nice mood for selling boots. The story is told with a big silver pot, and then the clothes forget about it. The new materials deserved better too. We would have liked to know which dress came from olives and which did not, because in the pictures nobody can see it.\n\nSo we like the clothes more than the show. Look 14, a simple grey dress of denim with a wide skirt, needs no magic at all. It will be worn until it falls apart, and that is the most honest thing one can do for nature.",
+    "theory": "Ursula K. Le Guin wrote novels about other worlds. In 1986 she also wrote a short essay, The Carrier Bag Theory of Fiction. It begins with a question about the first people. What was their first tool?\n\nMost of us see a man with a spear. Le Guin took another answer from Elizabeth Fisher, who had written about early humans in the seventies. The first tool was probably something to carry things in, like a leaf, a net, a basket or a sling for the baby. That is logical. Most of the food was seeds, roots and berries. With a spear you cannot bring home oats.\n\nTry it on an ordinary day. You can live for weeks without a knife in your pocket. But try to go shopping without a bag.\n\nThen Le Guin says something about stories. We love the story of the hunter, because it has a hero and blood and an end. The story of the gatherer seems boring. Yet life is more like a bag, in which many things lie next to each other and change each other.\n\nGanni put a pot in the middle of the room, and a pot is a bag that stands still. Nobody in this show is the hero. In look 4 sport, knitting and leather trousers lie together as in a full basket. In look 3 the bag is almost as large as the body that carries it, and it looks more important than the suit. The materials fit as well, because they come from what others leave behind. To use olive waste is to gather and not to hunt.\n\nLe Guin warned that the story of the killer may finish us all. A label that takes less from the earth would be on her side.\n\nBut there is a hole in this bag. She was thinking of people who take home what they need. Fashion asks us to take home more, twice a year. A better material does not change this. It only makes the bag a little lighter while we fill it again."
+  },
+  "vibes": [
+    "everyday basics",
+    "new technology",
+    "myth and folklore",
+    "trench coats",
+    "remade and reused"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/ganni/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Ganni Spring 2025 Ready-to-Wear Collection",
+      "author": "Laird Borrelli-Persson",
+      "publication": "Vogue Runway",
+      "date": "2024-09-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/ganni"
+    },
+    {
+      "title": "Ganni Spring 2025 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2024-09-24",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/ganni/slideshow/collection"
+    },
+    {
+      "title": "Creative director Ditte Reffstrup reflects on Ganni’s Parisian SS25 runway debut",
+      "publication": "Vogue Scandinavia",
+      "date": "2024-10-08",
+      "type": "interview",
+      "url": "https://www.voguescandinavia.com/articles/ditte-reffstrup-on-gannis-paris-debut"
+    },
+    {
+      "title": "GANNI Makes Its Debut at Paris Fashion Week",
+      "publication": "Hypebae",
+      "date": "2024-09-25",
+      "type": "review",
+      "url": "https://hypebae.com/2024/9/ganni-ss25-paris-fashion-week-debut-review"
+    },
+    {
+      "title": "The rise of Ganni, the Danish fashion label that appeals to everyone (and their mum)",
+      "publication": "Yahoo Life UK",
+      "date": "2024-08-31",
+      "type": "article",
+      "url": "https://uk.style.yahoo.com/rise-ganni-danish-fashion-label-150134721.html"
+    },
+    {
+      "title": "Ganni appoints former Balenciaga exec as new CEO",
+      "author": "Lauretta Roberts",
+      "publication": "TheIndustry.fashion",
+      "date": "2024-04-23",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/ganni-appoints-former-balenciaga-exec-as-new-ceo/"
+    },
+    {
+      "title": "Old Praise for Ursula LeGuin",
+      "author": "Peter d’Errico",
+      "publication": "University of Massachusetts Amherst",
+      "date": "2022-07-20",
+      "type": "article",
+      "url": "https://websites.umass.edu/derrico/2022/07/20/old-praise-for-ursula-leguin/"
+    },
+    {
+      "title": "A Carrier Bag Theory of Revolution",
+      "author": "Anna Hundert",
+      "publication": "Ploughshares",
+      "date": "2022-12-06",
+      "type": "article",
+      "url": "https://pshares.org/blog/a-carrier-bag-theory-of-revolution/"
+    }
+  ]
+}

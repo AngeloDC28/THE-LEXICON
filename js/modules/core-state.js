@@ -97,7 +97,7 @@ export function updateHash(id, replace = false) {
 export const taxonomyData = {
   brand: [
     '5000','Aaron Esh','Acne Studios','Alessandra Rich','Alexander McQueen','Alexander Wang','Altuzarra','Ann Demeulemeester',
-    'Anna Sui','Anrealage','Azzedine Alaïa','Balenciaga','Balmain','Bode','Bora Aksu','Bottega Veneta',
+    'Anna Sui','Anrealage','Azzedine Alaïa','Balenciaga','Balmain','Barragán','Bode','Bora Aksu','Bottega Veneta',
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel','Charles Jeffrey Loverboy','Charlie Constantinou',
     'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher John Rogers','Christopher Kane','Collina Strada','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dilara Findikoglu','Dolce & Gabbana','Donna Karan',
@@ -107,22 +107,22 @@ export const taxonomyData = {
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenneth Ize','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lagos Space Programme','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Luar','Lukhanyo Mdingi','Maison Margiela','Marc Jacobs','Marine Serre','Mark Fast','Martine Rose','Matières Fécales','Max Mara',
-    'Michael Kors','Miguel Adrover','Missoni','Mithridate','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
-    'Oscar de la Renta','Oscar Ouyang','Paco Rabanne','Patrick McDowell','Pauline Dujancourt','Perry Ellis','Petra Fagerström','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Rahul Mishra','Ralph Lauren',
+    'Michael Kors','Miguel Adrover','Missoni','Mithridate','Miu Miu','Molly Goddard','Moschino','Mowalola','Mulberry','Natasha Zinko','Noir Kei Ninomiya','Off-White','Olivier Theyskens',
+    'Oscar de la Renta','Oscar Ouyang','Paco Rabanne','Paolo Carzana','Patrick McDowell','Pauline Dujancourt','Perry Ellis','Petra Fagerström','Prada','Proenza Schouler','Pyer Moss','Raf Simons','Rahul Mishra','Ralph Lauren',
     'Richard Quinn','Rick Owens','Robert Wun','Roberto Cavalli','Roksanda','Romeo Gigli','Sacai','Saint Laurent',
     'Salvatore Ferragamo','Schiaparelli','Simone Rocha', 'Stefan Cooke','Stella McCartney','Susan Fang','Telfar',
-    'The Row','Thebe Magugu','Thierry Mugler','Thom Browne',"Tod's",'Tolu Coker','Tom Ford','Tomo Koizumi','Trussardi',
+    'The Row','Thebe Magugu','Thierry Mugler','Thom Browne',"Tod's",'Toga','Tolu Coker','Tom Ford','Tomo Koizumi','Trussardi',
     'Undercover','Valentino','Versace','Vetements','Viktor & Rolf','Vivienne Westwood',
-    'Wales Bonner','Walter Van Beirendonck','Willy Chavarria','Wooyoungmi','Xuly Bët','Y/Project','Yaku','Yeezy','Yohji Yamamoto'
+    'Wales Bonner','Walter Van Beirendonck','Willy Chavarria','Wooyoungmi','Xuly Bët','Y/Project','Yaku','Yeezy','Yohji Yamamoto','Yuhan Wang'
   ],
   designer: [
     'Aaron Esh','Adeju Thompson','Alber Elbaz','Alessandra Rich','Alessandro Michele','Alessandro Sartori',
     'Alexander McQueen','Alexander Wang','Angela Missoni','Ann Demeulemeester','Anna Sui','Arnaud Vaillant','Becca McCharen-Tran','Benjamin A. Huseby',
-    'Bora Aksu','Calvin Klein','Carolina Herrera','Charles Jeffrey','Charlie Constantinou','Chemena Kamali','Chitose Abe','Christian Lacroix',
+    'Bora Aksu','Calvin Klein','Carolina Herrera','Catherine Holstein','Charles Jeffrey','Charlie Constantinou','Chemena Kamali','Chitose Abe','Christian Lacroix',
     'Christopher John Rogers','Christopher Kane','Craig Green','Dan Caten','Daniel Fletcher','Daniel Lee',
-    'Daniel Roseberry','Dean Caten','Demna Gvasalia','Dilara Findikoglu','Dimitra Petsa','Domenico Dolce','Donna Karan',
+    'Daniel Roseberry','Dean Caten','Demna Gvasalia','Dilara Findikoglu','Dimitra Petsa','Ditte Reffstrup','Domenico Dolce','Donna Karan',
     'Dries Van Noten','Duran Lantink','Edeline Lee','Elie Saab','Emilia Wickstead',
-    'Emily Adams Bode','Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Fernando Garcia','Foday Dumbuya',
+    'Emily Adams Bode','Emma Chopova','Erdem Moralıoğlu','Eudon Choi','Fausto Puglisi','Fernando Garcia','Foday Dumbuya',
     'Francesca Lake','Gareth Pugh','Gaurav Gupta','Gianni Versace','Giorgio Armani','Glenn Martens','Gosha Rubchinskiy','Grace Wales Bonner','Guo Pei',
     'Haider Ackermann','Hannah Rose Dalton','Harris Reed','Hedi Slimane',
     'Helmut Lang','Hillary Taymour','Hussein Chalayan','Ian Griffiths','Iris van Herpen','Issey Miyake',
@@ -130,17 +130,17 @@ export const taxonomyData = {
     'John Galliano','Jonathan Anderson','Jonny Johansson','Joseph Altuzarra','Julien Dossena','Jun Takahashi','Junya Watanabe',
     'Kanye West','Karl Lagerfeld','Kei Ninomiya','Kenneth Ize','Kerby Jean-Raymond','Kiko Kostadinov','Kim Jones','Kunihiko Morinaga',
     'Lamine Badian Kouyaté','Laura Kim','Laura Lowena','Lazaro Hernandez','Lukhanyo Mdingi','Marc Jacobs',
-    'Marco De Vincenzo','Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose','Matthieu Blazy','Maximilian Davis',
+    'Marco De Vincenzo','Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose','Matteo Tamburini','Matthieu Blazy','Maximilian Davis',
     'Michael Kors','Miguel Adrover','Miuccia Prada','Molly Goddard','Mowalola Ogunlesi',
-    'Nicolas Di Felice','Nicolas Ghesquière','Nigo','Olivier Rousteing','Olivier Theyskens','Oscar Ouyang','Patrick McDowell',
+    'Natasha Zinko','Nicolas Di Felice','Nicolas Ghesquière','Nigo','Olivier Rousteing','Olivier Theyskens','Oscar Ouyang','Paolo Carzana','Patrick McDowell',
     'Pauline Dujancourt','Petra Fagerström','Phoebe Philo','Pierpaolo Piccioli',
     'Raf Simons','Rahul Mishra','Ralph Lauren','Raul Lopez','Rei Kawakubo','Riccardo Tisci','Richard Quinn',
-    'Rick Owens','Robert Wun','Robyn Lynch','Rolf Snoeren','Romeo Gigli',
+    'Rick Owens','Robert Wun','Robyn Lynch','Roksanda Ilincic','Rolf Snoeren','Romeo Gigli',
     'Seán McGirr','Sébastien Meyer','Serhat Işık','Shayne Oliver','Simon Porte Jacquemus',
     'Simone Rocha','Stefan Cooke','Stefano Gabbana','Stella McCartney','Steven Raj Bhaskaran',
     'Susan Fang','Taylor Thompson','Telfar Clemens','Thebe Magugu','Thierry Mugler','Thom Browne','Tolu Coker',
-    'Tom Ford','Tomo Koizumi','Valentino Garavani','Viktor Horsting','Virgil Abloh','Vivienne Westwood',
-    'Walter Van Beirendonck','Willy Chavarria','Woo Youngmi','Yaku Stapleton','Yohji Yamamoto','Yves Saint Laurent'
+    'Tom Ford','Tomo Koizumi','Valentino Garavani','Victor Barragán','Viktor Horsting','Virgil Abloh','Vivienne Westwood',
+    'Walter Van Beirendonck','Willy Chavarria','Woo Youngmi','Yaku Stapleton','Yasuko Furuta','Yohji Yamamoto','Yuhan Wang','Yves Saint Laurent'
   ],
   moment: [
     'Debut', 'New Creative Director', 'Farewell', 'Anniversary', 'Controversy'

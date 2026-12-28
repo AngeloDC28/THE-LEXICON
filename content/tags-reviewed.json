@@ -140,6 +140,16 @@
     "anatomy: Architectural Shielding and Armour": "a huge padded jacket framed by gold chains",
     "moment: Anniversary": "celebrated his tenth anniversary"
   },
+  "barragan-ss23": {
+    "materials: Denim": "the denim with the frayed knees",
+    "materials: Leather & Skins": "The black leather coat hangs from the arms",
+    "materials: Prints, Checks & Patchwork": "Look 4 is a tight dress printed with dollar notes",
+    "theories: Institutional Critique": "suddenly everybody sees it",
+    "theories: Camp and Kitsch Subversion": "It is a cheap joke",
+    "theories: Post-Colonial Critique": "This time white America was the subject",
+    "anatomy: Deconstructed Assembly": "many of them are cut and put together in the wrong way",
+    "anatomy: Topographic Layering": "a brown shirt has a second shirt inside"
+  },
   "bode-ss20": {
     "materials: Cotton & Plant Fibres": "drawings on corduroy",
     "materials: Prints, Checks & Patchwork": "cutting jackets out of old quilts",
@@ -193,6 +203,26 @@
     "theories: Postmodern Pastiche": "The house check was redrawn",
     "anatomy: Topographic Layering": "raised flowers covered dresses",
     "anatomy: Surface Erosion and Degradation": "Denim was washed and roughened"
+  },
+  "carzana-aw25": {
+    "materials: Recycled & Found Materials": "The pieces are made from scraps of lace and linen",
+    "materials: Cotton & Plant Fibres": "he works with organic cloth, with old cloth and with colours from plants",
+    "materials: Distressed & Coated Fabrics": "The hem is uneven and frayed like old paper",
+    "theories: Craft and Technology": "When everybody can make pictures with a computer, a hand that ties a knot becomes special",
+    "theories: Ecocriticism (The Anthropocene)": "even they were destroyed by people",
+    "theories: Radical Romanticism": "the beauty of being poor",
+    "anatomy: Deconstructed Assembly": "Most of them are tied and wrapped",
+    "anatomy: Suspended Drape": "Soft stuffed cords hang from the arm to the hip",
+    "anatomy: Surface Erosion and Degradation": "The skirt is torn and gathered in heavy folds"
+  },
+  "cavalli-ss25": {
+    "materials: Feathers & Organic Matter": "The red feathers in look 15 shake with every step",
+    "materials: Prints, Checks & Patchwork": "photographs of sunsets and waves were printed on dresses and on pyjamas",
+    "materials: Sequins, Crystals & Shine": "Sequins form large pale leaves on a darker ground",
+    "theories: Narrative Curation": "There was also the story of a mermaid that he had made up",
+    "theories: Craft and Technology": "In look 11 a whole evening is printed on a narrow dress",
+    "anatomy: Kinetic Movement": "It moves like a sail",
+    "anatomy: Linear Elongation": "The hem spreads on the floor like the tail of a fish"
   },
   "celine-ss10": {
     "materials: Cotton & Plant Fibres": "a linen canvas tunic",
@@ -612,6 +642,15 @@
     "anatomy: Suspended Drape": "the draped pieces over striped shorts",
     "moment: Controversy": "attacked as tasteless"
   },
+  "ganni-ss25": {
+    "materials: Recycled & Found Materials": "Oleatex, is made from what is left over from olives",
+    "materials: Denim": "a simple grey dress of denim with a wide skirt",
+    "materials: Prints, Checks & Patchwork": "leopard print, little flowers and high laced boots",
+    "theories: Ecocriticism (The Anthropocene)": "To use olive waste is to gather and not to hunt",
+    "theories: Consumer Culture & Capitalism": "Fashion asks us to take home more, twice a year",
+    "anatomy: Topographic Layering": "a green baseball shirt is worn over a jumper and shiny trousers with studs",
+    "anatomy: Displaced Anatomy and Padding": "The short skirt is gathered below and puffs out"
+  },
   "garcons-homme-aw20": {
     "materials: Prints, Checks & Patchwork": "Tartan met leopard",
     "theories: Post-Colonial Critique": "wigs with braids that belong to Black culture",
@@ -826,6 +865,15 @@
     "theories: Postmodern Pastiche": "perfect copies of clothes that already exist",
     "anatomy: Topographic Layering": "the crossed jacket sits over a shirt, a tie and pinstriped trousers",
     "moment: New Creative Director": "became artistic director in September 2021"
+  },
+  "khaite-aw23": {
+    "materials: Fur & Shearling": "The first look was a coat of cream shearling down to the floor",
+    "materials: Leather & Skins": "There were also narrow coats of leather",
+    "materials: Knit & Jersey": "Look 3 is a grey jersey dress with a high neck",
+    "theories: Minimalism & Reduction": "There is no button and no trick",
+    "theories: Class Distinctions and Signalling": "Look 6 has a strong shoulder and a narrow pinstripe, and that is the old uniform of people who make decisions",
+    "anatomy: Monolithic Massing": "Look 1 is a wall of cream fur with a person somewhere inside",
+    "anatomy: Linear Elongation": "The words that came with the collection spoke of strength, clear long lines and control"
   },
   "klein-aw17": {
     "materials: Denim": "indigo denim",
@@ -1455,6 +1503,16 @@
     "anatomy: Pleat and Fold Architecture": "Silver folds show pink, blue and green in the light",
     "moment: Debut": "His first runway show"
   },
+  "roksanda-ss20": {
+    "materials: Silk & Satin": "The silver cloth is gathered into a small knot",
+    "materials: Cotton & Plant Fibres": "The shirt is large and hangs straight over the hip",
+    "materials: Metal & Hardware": "made of taffeta with metal threads",
+    "theories: Affect Theory": "the whole figure burns quietly like a fire that is under control",
+    "theories: Minimalism & Reduction": "She does not decorate with it, she builds with it",
+    "anatomy: Suspended Drape": "The cape flows out behind and catches the wind",
+    "anatomy: Monolithic Massing": "it looks like a rock that has decided to go for a walk",
+    "anatomy: Pleat and Fold Architecture": "The wide collar lies around the shoulders like a fan"
+  },
   "rose-ss19": {
     "materials: Leather & Skins": "long leather coat",
     "materials: Denim": "Denim jackets have sleeves",
@@ -1593,6 +1651,26 @@
     "anatomy: Sartorial Restriction": "black leather corsets",
     "anatomy: Suspended Drape": "long trailing gowns",
     "moment: Debut": "his first collection in Paris"
+  },
+  "tods-aw24": {
+    "materials: Leather & Skins": "In almost every look the eye goes to something made of leather",
+    "materials: Wool & Tweed": "The thick wool falls from the shoulder in one large piece",
+    "materials: Fur & Shearling": "a coat put together from pieces of goat skin",
+    "theories: Minimalism & Reduction": "Look 1 is only a blue shirt and brown trousers",
+    "theories: Class Distinctions and Signalling": "Everybody here has a good job, a good coat and enough sleep",
+    "anatomy: Topographic Layering": "There were several thin layers of knitwear",
+    "anatomy: Tailored Rigidity": "The boots are stiff and have a strap below the knee",
+    "moment: New Creative Director": "Matteo Tamburini came to Tod’s in December 2023"
+  },
+  "toga-ss16": {
+    "materials: Silk & Satin": "There is a cream satin shirt, brown satin trousers",
+    "materials: Lace, Tulle & Sheers": "A strip of red lace hangs down and ends in threads",
+    "materials: Prints, Checks & Patchwork": "suits in a riding check",
+    "theories: Deconstructionist Logic (Derrida)": "Furuta takes good clothes apart, not because she is angry with them, but because she is curious",
+    "theories: Affect Theory": "What stays is the joy of cutting",
+    "anatomy: Deconstructed Assembly": "Most pieces are put together from several pieces",
+    "anatomy: Pleat and Fold Architecture": "The bright skirt has fine folds and hangs in two lengths",
+    "anatomy: Radical Asymmetry": "Look 7 has half a skirt with black spots, half a skirt in blue satin"
   },
   "tom-ford-aw25": {
     "materials: Leather & Skins": "The collection opened with leather in black",
@@ -1882,6 +1960,16 @@
     "theories: Trickle-Down and Bubble-Up Dynamics": "Manufacturers brought out cheap versions almost at once",
     "anatomy: Geometric Abstraction": "A dress made of straight blocks is easy to imitate"
   },
+  "yuhan-wang-aw20": {
+    "materials: Lace, Tulle & Sheers": "The lace is always more than decoration here",
+    "materials: Silk & Satin": "A gown in green satin closed the show",
+    "materials: Prints, Checks & Patchwork": "The rosebuds of the print were drawn by hand",
+    "theories: Radical Romanticism": "people who know about death take better care of life",
+    "theories: Postmodern Pastiche": "she is using a beautiful memory, and she does not say that it is history",
+    "anatomy: Historical Pastiche": "Wang took the mourning clothes of the Victorians",
+    "anatomy: Membrane and Transparency": "A dark net falls over the face",
+    "moment: Debut": "In February 2020 she had her first show alone"
+  },
   "zegna-ss20": {
     "materials: Recycled & Found Materials": "About 20 percent of the clothes used recovered wool or nylon",
     "materials: Wool & Tweed": "One suit was made entirely from remnants of wool from Zegna's own farm",
@@ -1890,5 +1978,15 @@
     "theories: Craft and Technology": "such remains were collected, turned into fibre and woven again",
     "anatomy: Tailored Rigidity": "A sharp lapel keeps the old form of the suit",
     "anatomy: Geometric Abstraction": "Dark red blocks of different size are put together on a large jacket"
+  },
+  "zinko-ss24": {
+    "materials: Technical & Stretch Fabrics": "The jacket is made of the thin cloth of a tent",
+    "materials: Denim": "The grey denim has pockets that stand out",
+    "materials: Recycled & Found Materials": "It makes new things from old stock and from leftover cloth",
+    "theories: Globalisation and Diaspora": "Zinko said that people have always been on the move",
+    "theories: Camp and Kitsch Subversion": "In look 12 a bad tempered rabbit with thorns fills the whole dress",
+    "anatomy: Utilitarian Hardware": "A wide belt with metal rings hangs over the dress",
+    "anatomy: Modular Componentry": "Two rucksacks have become two arms",
+    "anatomy: Architectural Shielding and Armour": "It is also a shelter for one person who can take it along"
   }
 }

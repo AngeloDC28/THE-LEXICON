@@ -1,0 +1,450 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "khaite-aw23",
+  "title": "Khaite AW 2023",
+  "subtitle": "A show in the first shop, before it opened",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Catherine Holstein showed this collection inside the first Khaite shop, shortly before it opened. In a dark room of steel and concrete came long shearling coats, capes and very simple dresses. It was about power that does not shout.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 53,
+          "label": "Long Cream Shearling",
+          "description": "The heavy shaggy coat goes from the shoulder to the floor."
+        },
+        {
+          "x": 42,
+          "y": 36,
+          "label": "Black Pocket Edge",
+          "description": "A small dark line of leather marks the pocket in the fur."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "Open Front",
+          "description": "The coat parts and shows something dark inside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 55,
+          "label": "White Skirt Like Paper",
+          "description": "The thick skirt stands away from the leg in wide folds."
+        },
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Grey Tight Top",
+          "description": "The jersey has a high neck and leaves the shoulder free."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Dark Boots",
+          "description": "The boots are narrow and slightly wrinkled at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "High Neck",
+          "description": "The collar closes the dress right under the chin."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "One Smooth Line",
+          "description": "The grey jersey follows the body without any decoration."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Hem Full of Movement",
+          "description": "Below the knee the dress opens like a large bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 56,
+          "label": "Long Pale Coat",
+          "description": "The coat is straight and closes on one side."
+        },
+        {
+          "x": 44,
+          "y": 31,
+          "label": "Sharp Lapels",
+          "description": "The collar is flat and exact like folded paper."
+        },
+        {
+          "x": 33,
+          "y": 89,
+          "label": "Fur on the Foot",
+          "description": "The open shoes are covered with short curls."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Short Round Fur",
+          "description": "The jacket is as wide as it is long."
+        },
+        {
+          "x": 44,
+          "y": 36,
+          "label": "Dark Zip",
+          "description": "A line of black leather and metal divides the pale fur."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Plain Long Skirt",
+          "description": "The grey skirt falls down quietly under the loud jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 44,
+          "label": "Pinstripe Coat Dress",
+          "description": "Thin pale lines run down the dark blue wool."
+        },
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Strong Shoulder",
+          "description": "The shoulder is wide and has a clear corner."
+        },
+        {
+          "x": 28,
+          "y": 82,
+          "label": "White High Boots",
+          "description": "The pale boots shine under the dark hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 70,
+          "label": "Black Hooded Cape",
+          "description": "The thick cape hides the whole body down to the calf."
+        },
+        {
+          "x": 31,
+          "y": 44,
+          "label": "Small Metal Buttons",
+          "description": "A straight row of snaps closes the front."
+        },
+        {
+          "x": 43,
+          "y": 46,
+          "label": "Slit for the Arm",
+          "description": "One bare arm comes out at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 47,
+          "label": "Cape Against the Rain",
+          "description": "The sand coloured cloth is smooth and looks waterproof."
+        },
+        {
+          "x": 39,
+          "y": 24,
+          "label": "Hood at the Back",
+          "description": "The hood stands up behind the neck like a collar."
+        },
+        {
+          "x": 20,
+          "y": 91,
+          "label": "Yellow Brown Boots",
+          "description": "The soft boots fold over the foot like thick socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 57,
+          "label": "Long Olive Coat",
+          "description": "The wool coat is cut straight and reaches almost to the floor."
+        },
+        {
+          "x": 16,
+          "y": 71,
+          "label": "Large Pale Bag",
+          "description": "The soft bag is carried low and close to the leg."
+        },
+        {
+          "x": 31,
+          "y": 26,
+          "label": "White Roll Neck",
+          "description": "The light collar brings a clear point under the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Short Pilot Jacket",
+          "description": "The cream jacket ends high and has big pockets."
+        },
+        {
+          "x": 38,
+          "y": 65,
+          "label": "Narrow Long Skirt",
+          "description": "The white skirt is slim and shines a little."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Full Sleeves",
+          "description": "The padded sleeves are round and gather at the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 75,
+          "label": "Trousers of Fur",
+          "description": "The cream shearling makes the legs wide and heavy."
+        },
+        {
+          "x": 24,
+          "y": 46,
+          "label": "Black Belt Left Open",
+          "description": "The belt with its metal buckle sits low on the hip."
+        },
+        {
+          "x": 29,
+          "y": 27,
+          "label": "Folded Neckline",
+          "description": "The plain white top has one soft fold at the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 61,
+          "label": "Green Shearling Coat",
+          "description": "The strong green is the only bright colour in the room."
+        },
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Leather at the Chest",
+          "description": "Dark leather edges make the fur look like a suit."
+        },
+        {
+          "x": 18,
+          "y": 72,
+          "label": "Long Flat Bag",
+          "description": "A bag in dull green hangs down beside the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 52,
+          "label": "Ribbed Knitted Dress",
+          "description": "The cream dress is thick and runs over the feet."
+        },
+        {
+          "x": 59,
+          "y": 30,
+          "label": "Rolled Collar",
+          "description": "The high collar grows out of a round yoke."
+        },
+        {
+          "x": 46,
+          "y": 54,
+          "label": "Sleeves Over the Hands",
+          "description": "The sleeves are so long that the hand disappears."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 69,
+          "label": "Green Fur Trousers",
+          "description": "The shaggy green legs move like the coat of an animal."
+        },
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Simple Black Top",
+          "description": "The thin top is tight and has no details."
+        },
+        {
+          "x": 34,
+          "y": 45,
+          "label": "Buckle in the Centre",
+          "description": "A black belt separates the calm part from the wild part."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 25,
+          "y": 34,
+          "label": "Green Fur Jacket",
+          "description": "The short jacket has wide round sleeves and no collar."
+        },
+        {
+          "x": 31,
+          "y": 42,
+          "label": "Long Zip",
+          "description": "A dark line with a zip runs through the bright fur."
+        },
+        {
+          "x": 53,
+          "y": 83,
+          "label": "Sandals With Fur",
+          "description": "A bit of dark fur sits at the back of the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/khaite-aw23/khaite-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 44,
+          "label": "Short Coat of Fur",
+          "description": "The brown shearling is thick and ends above the knee."
+        },
+        {
+          "x": 61,
+          "y": 33,
+          "label": "Leather Pocket",
+          "description": "A dark leather strip marks the pocket on the chest."
+        },
+        {
+          "x": 52,
+          "y": 71,
+          "label": "Slim Dark Trousers",
+          "description": "The narrow leather trousers look thin below the big coat."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Khaite",
+    "designer": "Catherine Holstein",
+    "era": "2020s",
+    "politics": "Class & Taste | Gender & Fluidity",
+    "theories": "Minimalism & Reduction | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Leather & Skins | Knit & Jersey",
+    "geography": "New York",
+    "anatomy": "Monolithic Massing | Linear Elongation",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Catherine Holstein started Khaite in New York in 2016. At first people knew the label for jeans and cashmere. Later came leather, evening dresses and bags.\n\nIn February 2023 it opened its first shop, at 165 Mercer Street in SoHo. The show took place there shortly before the opening. The room is dark, with walls of steel and a floor of concrete. The architect Griffin Frazen, who is married to Holstein, designs the shops and the sets of the shows.\n\nThe words that came with the collection spoke of strength, clear long lines and control. There was less decoration than before. The first look was a coat of cream shearling down to the floor. The same shaggy material was made into trousers and even into sandals. There were also narrow coats of leather, capes with a hood in a rubber cloth, long dresses of jersey with a high neck and skirts with a wide hem. Some belts looked like those of cowboys and were left open. The most playful piece was a jumper with two red racing cars. It is not in our selection.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "A label can sell for years in the shops of other people. But then it is always a guest.\n\nKhaite had been a very good guest for seven years. In 2023 it became a host. Holstein planned ten more shops within five years. In the same year the investor Stripes put money into the company. We found no figure for it. Later came shops in Dallas, on Madison Avenue and in California, and in August 2024 the label was said to have passed 100 million dollars of sales in a year. We use this number with care, because the reports about Khaite do not all agree.\n\nTo hold the show in the shop was therefore very clever. The guests did not only see a coat. They learned where the coat would hang very soon, and they saw that the room was as strict as the clothes. It also saved the rent for another hall.\n\nThe collection fits the plan. Shearling and leather are expensive to make, but customers understand why they are expensive. A black coat does not grow old in one season. And next to the great coats there is always something smaller, a belt, a boot or a bag, for the person who only wants to belong a little.\n\nOur verdict is clear. This is one of the best business shows of its year, because the message and the place were the same thing. The weak point is that quiet luxury has become very full. Many labels now sell a beige coat and silence. Khaite must stay a bit dangerous, or it will be only expensive.",
+    "critique": "Nobody smiles here, nobody is in a hurry, and we would not dare to ask one of these women for the time.\n\nLook 1 is a wall of cream fur with a person somewhere inside. The coat opens at the front in a long dark line, and it moves slowly like an animal after a good meal. It is grand and slightly funny. Look 11 and look 14 put the same shaggy skin on the legs, with a plain top above. That should be terrible. It is not, because the top is so serious.\n\nThe best look is a quiet one. Look 3 is a grey jersey dress with a high neck, narrow to the hip and then wide at the floor. There is no button and no trick. We only see how well somebody can cut.\n\nThe two capes in look 7 and look 8 are also strong. One arm comes out through a slit, as if somebody were looking out of a tent. In the rain in New York they would be better than any umbrella.\n\nBut the darkness helps a lot. These photographs are blue and black with one ray of light, and in such a room even a kitchen towel would look like a secret. The bright green fur in look 12 is the only thing that breaks the spell, and we were thankful for it.\n\nOur other problem is the word power. All power here is tall, thin, rich and cold. A strong woman may also have a loud laugh and a child on her arm. Holstein shows one kind of strength, and she shows it perfectly. We only wish the door were open a little wider.",
+    "theory": "Everybody wants power, but it is hard to say what it is. Steven Lukes, a British thinker on politics, tried it in 1974 in a very short book, Power: A Radical View.\n\nHe described three steps. The first is easy to see. Two people want different things, and one of them wins. The second is quieter. Somebody decides what may be talked about, so the quarrel never begins. The third is the quietest. You form the wishes of others, and they want what is good for you and think it was their own idea.\n\nA family knows all three. The father may say no to a dog. He may say that we do not discuss this at dinner. Or he has told the children for so long that dogs smell that nobody asks.\n\nThis show dreams of the second and the third step. In look 7 nothing is loud, and still we would step aside, because the closed black cape gives no information at all. Look 6 has a strong shoulder and a narrow pinstripe, and that is the old uniform of people who make decisions. In look 1 the coat takes the space of two, so its wearer does not need to ask for room.\n\nIn a new edition of 2005 Lukes corrected himself. Power is an ability, he now said, and it can exist even if nobody uses it. That is a good description of a coat. It says what could happen.\n\nMany feminist writers add one more thought. Power is not only power over somebody. It can also be the power to do something, alone or with others. Clothes that let you walk fast, carry things and stay warm give such a power, and the boots and capes of this show do it well.\n\nBut let us use the third step on the label itself. Who taught us that a severe coat for thousands of dollars means strength? If we want it without knowing why, then the power is not ours. It belongs to the person who sells the coat."
+  },
+  "vibes": [
+    "quiet and plain",
+    "dark and gothic",
+    "soft neutral colours",
+    "unexpected materials",
+    "sharp tailoring"
+  ],
+  "photo_credit": "Hanna Tveite / Courtesy of Khaite",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/khaite/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Khaite Fall 2023 Ready-to-Wear Collection",
+      "author": "Nicole Phelps",
+      "publication": "Vogue Runway",
+      "date": "2023-02-13",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/khaite"
+    },
+    {
+      "title": "Khaite Fall 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-02-13",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/khaite/slideshow/collection"
+    },
+    {
+      "title": "Khaite Fall/Winter 2023 review",
+      "author": "Alison Syrett",
+      "publication": "The Zoe Report",
+      "date": "2023-02-13",
+      "type": "review",
+      "url": "https://thezoereport.com/fashion/khaite-fall-winter-2023-review"
+    },
+    {
+      "title": "It’s Khaite’s New York Moment: How the Brand Is Defining American Luxury",
+      "publication": "Yahoo Life UK",
+      "date": "2024-08-29",
+      "type": "article",
+      "url": "https://uk.style.yahoo.com/khaite-york-moment-brand-defining-155500619.html"
+    },
+    {
+      "title": "Feminist Perspectives on Power",
+      "author": "Amy Allen",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2021-10-28",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/feminist-power/"
+    }
+  ]
+}

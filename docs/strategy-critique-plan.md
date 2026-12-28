@@ -223,3 +223,8 @@ outcome is reasoned from what can be seen, and move on.
   fang-aw24, valentino-ss25, lantink-aw25, balenciaga-ss26, loewe-ss26,
   wooyoungmi-aw23). Where no figures exist for a label the text says so.
   208 shows on the new format.
+- 2026-12-28: round 31, ten new shows written in this format from the
+  start (cavalli-ss25, tods-aw24, ganni-ss25, khaite-aw23, toga-ss16,
+  roksanda-ss20, carzana-aw25, zinko-ss24, yuhan-wang-aw20,
+  barragan-ss23). Where no figures exist for a label the text says so.
+  218 shows on the new format.

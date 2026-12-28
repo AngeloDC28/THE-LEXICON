@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "roksanda-ss20",
+  "title": "Roksanda SS 2020",
+  "subtitle": "Colour on an orange path beside a roof of slate",
+  "year": 2020,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Roksanda Ilincic put a bright orange path beside the dark slate roof of the Serpentine Pavilion in London. On it walked grey overalls, red shirts and huge crushed dresses. The show was a lesson in how one colour changes the next.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Grey Overalls",
+          "description": "The wide overalls close with a hidden row of buttons."
+        },
+        {
+          "x": 65,
+          "y": 34,
+          "label": "Rolled Sleeve",
+          "description": "The short sleeve is held by a small strap."
+        },
+        {
+          "x": 48,
+          "y": 78,
+          "label": "Folds at the Foot",
+          "description": "The long leg falls in soft folds on the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Folds at the Throat",
+          "description": "The silver cloth is gathered into a small knot."
+        },
+        {
+          "x": 33,
+          "y": 60,
+          "label": "Cape Behind the Arm",
+          "description": "The cape flows out behind and catches the wind."
+        },
+        {
+          "x": 56,
+          "y": 77,
+          "label": "Wide Silver Leg",
+          "description": "The trousers are as wide as a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 71,
+          "y": 37,
+          "label": "Long Camel Coat",
+          "description": "The simple coat is a calm frame for the pink."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Pink Jersey Dress",
+          "description": "The dress is gathered below the chest and swings."
+        },
+        {
+          "x": 51,
+          "y": 16,
+          "label": "Yellow at the Neck",
+          "description": "A small yellow collar wakes up the whole look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Lilac Shirt",
+          "description": "The big shirt has two flat pockets and a stiff shine."
+        },
+        {
+          "x": 32,
+          "y": 68,
+          "label": "Square Lilac Bag",
+          "description": "The bag is a small box with a thin handle."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Brown Trousers",
+          "description": "The straight trousers bring the lilac down to earth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Red Work Shirt",
+          "description": "The shirt is large and hangs straight over the hip."
+        },
+        {
+          "x": 43,
+          "y": 76,
+          "label": "Silver Pleats",
+          "description": "The skirt has fine metal folds and moves like water."
+        },
+        {
+          "x": 61,
+          "y": 24,
+          "label": "Flat Pocket",
+          "description": "A pocket with a cover reminds us of work clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Red Cape",
+          "description": "One piece of red cloth covers the shoulders and arms."
+        },
+        {
+          "x": 49,
+          "y": 64,
+          "label": "Orange Skirt",
+          "description": "The skirt is almost the colour of the floor."
+        },
+        {
+          "x": 72,
+          "y": 55,
+          "label": "Long Point Behind",
+          "description": "The cape falls into a long corner at the back."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 38,
+          "label": "Striped Jacket",
+          "description": "White, lilac and mustard run around the loose jacket."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Lilac Tunic",
+          "description": "The thin shirt below repeats a colour of the stripes."
+        },
+        {
+          "x": 31,
+          "y": 66,
+          "label": "Yellow Box Bag",
+          "description": "The small bag glows like a lamp in the grey light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Gathered Shoulders",
+          "description": "Fine folds meet at the neck in a point."
+        },
+        {
+          "x": 56,
+          "y": 41,
+          "label": "Pink Line",
+          "description": "A pale pink strip runs down through the mustard."
+        },
+        {
+          "x": 48,
+          "y": 81,
+          "label": "Heavy Falling Hem",
+          "description": "The long jersey spreads out over the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 37,
+          "label": "Sand Coloured Parka",
+          "description": "The large jacket has cords and big pockets."
+        },
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Mustard Dress",
+          "description": "The narrow dress shows between the two sides of the jacket."
+        },
+        {
+          "x": 60,
+          "y": 86,
+          "label": "Hem Like a Fan",
+          "description": "The dress opens below the knee in many folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 29,
+          "label": "Large Shoulder Frill",
+          "description": "The stiff cloth stands up around the arm."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Paint on Crushed Cloth",
+          "description": "Pink and orange run over the wrinkles like old paint."
+        },
+        {
+          "x": 29,
+          "y": 86,
+          "label": "Wide Last Frill",
+          "description": "A gathered strip makes the hem heavy and round."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Black Blouse",
+          "description": "The sleeves are blown up and end in tight cuffs."
+        },
+        {
+          "x": 50,
+          "y": 16,
+          "label": "Bright Green Neck",
+          "description": "The green collar is the smallest and loudest part."
+        },
+        {
+          "x": 48,
+          "y": 75,
+          "label": "Skirt Like a Night Sky",
+          "description": "Blue, green and black clouds cover the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 52,
+          "label": "Cape of Crushed Cloth",
+          "description": "The pale cape is as large as a blanket."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Cord at the Waist",
+          "description": "A thin cord gathers the stiff cloth into a waist."
+        },
+        {
+          "x": 51,
+          "y": 80,
+          "label": "Wrinkled Hem",
+          "description": "Thousands of small creases catch the light from all sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 19,
+          "label": "Collar Like a Pipe",
+          "description": "The rolled collar stands around the neck by itself."
+        },
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Plain Lilac Front",
+          "description": "The upper part is narrow and has fine gathers."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Round Crushed Skirt",
+          "description": "The metal in the cloth keeps the skirt open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 25,
+          "label": "Pleated Shoulder Collar",
+          "description": "The wide collar lies around the shoulders like a fan."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Pink Line",
+          "description": "A loose pink drawing runs over the print."
+        },
+        {
+          "x": 46,
+          "y": 76,
+          "label": "Brown Print",
+          "description": "Pale shapes lie on the brown ground like old plaster."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 41,
+          "label": "Red and Pink Stripes",
+          "description": "Thick stripes turn the loose jacket into a flag."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Brown Skirt in Steps",
+          "description": "Two wide frills lie on top of each other."
+        },
+        {
+          "x": 48,
+          "y": 88,
+          "label": "Long Hem",
+          "description": "The last frill drags over the orange path."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/roksanda-ss20/roksanda-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 17,
+          "label": "Collar With Wings",
+          "description": "The pink collar stands up on both sides of the neck."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "High Gathered Waist",
+          "description": "The dress begins to swing right under the chest."
+        },
+        {
+          "x": 45,
+          "y": 78,
+          "label": "From Pink to Red",
+          "description": "The lower frills are darker than the upper ones."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Roksanda",
+    "designer": "Roksanda Ilincic",
+    "era": "2020s",
+    "politics": "Class & Taste | Feminism & The Gaze",
+    "theories": "Affect Theory | Minimalism & Reduction",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Cotton & Plant Fibres | Metal & Hardware",
+    "geography": "London",
+    "anatomy": "Suspended Drape | Monolithic Massing | Pleat and Fold Architecture",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Roksanda Ilincic studied architecture before she turned to fashion. She started her label in London in 2005.\n\nThis show took place on a Monday morning in September 2019 in the park at the Serpentine Gallery. Every summer the gallery lets an architect build a pavilion there. In that year it was Junya Ishigami from Japan. He had made a low roof of dark slate that seems to grow out of the grass. It was the third time that Ilincic showed at this place.\n\nShe laid an orange path beside the grey roof. The path was a greeting to the artists Christo and Jeanne-Claude. In 2016 they had put a long orange walkway on Lake Iseo in Italy, and people could walk over the water.\n\nThe collection began in the grey of the slate, with overalls and suits. Then came red, pink, orange and mustard. Some dresses followed the painter Mary Weatherford, who puts neon tubes on her sponged pictures. The large dresses at the end were made of taffeta with metal threads. This cloth can be crushed, and it keeps the form.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "This is a happy show with a sad story behind it, and we know the story only because we look back.\n\nThe label had what a buyer wants. One can recognise it from far away without a logo. It was sold by Selfridges and by the large shops on the internet, such as Net-a-Porter and Mytheresa. In this collection there is also a clear plan for the wardrobe. The big dresses make the pictures. The shirts, the wide trousers and the small square bags make the sales, because they can be worn on a Tuesday.\n\nThen came the pandemic, and after it people bought luxury more slowly. The debts stayed. In May 2024 the company went to administrators, and in the same month the business was bought by The Brand Group. The jobs were saved, and Ilincic stayed as creative director. One of the big shops on the internet, Matches, had broken down only shortly before.\n\nSo we have to ask if the clothes were the problem. We think that they were not. The problem was the way of selling. A small label pays first for the cloth and the sewing, and the shops pay much later. If one large shop falls, the small label falls with it. A strong style does not help against an unpaid bill.\n\nOur verdict on this show is positive all the same. It made the name bigger for the price of some orange cloth. But we wish that more of these good shirts had been sold by the label itself.",
+    "critique": "Few designers use colour as well as this. She does not decorate with it, she builds with it.\n\nLook 6 is a red cape over a very orange skirt, on an orange floor. On paper this is too much sun. But the red is a little cooler and the skirt a little wilder, and in the end the whole figure burns quietly like a fire that is under control. In look 3 a yellow neck sits on a pink dress under a camel coat. Take the yellow away and it is just a pretty dress.\n\nThe crushed dresses are what everybody will remember. Look 12 is a large pale gown with a cape, and it looks like a rock that has decided to go for a walk. Look 10 has the colours of a wall in an old garage, with pink and orange paint on it. The cloth is stiff and wrinkled, so it never becomes sweet.\n\nLook 14 convinces us less. A pink line is drawn over a brown print as if with a spray can. We see the painter, but we do not see the dress any more. It would be better on a wall.\n\nAnd we have a small question about movement. These clothes need a park. In a bus, on a narrow stair or at a normal table look 13 would be a problem for everybody. The designer knows this, and that is why she also shows overalls and shirts.\n\nIn the end it is the overalls in look 1 that we would take home. They are grey, wide and comfortable, and they have the same quiet pride as the big gowns.",
+    "theory": "Josef Albers was a German artist who taught in America. For many years his subject was colour, and in 1963 he put his course into a book, Interaction of Color.\n\nHe starts with bad news. We almost never see a colour as it really is. A grey on black looks light, and the same grey on white looks dark. The colour has not changed. Its neighbours have. For this reason Albers called colour the most relative thing in art. It cheats us all the time.\n\nEverybody who has painted a room knows this. In the shop the green on the little card was soft and warm. On the wall, next to the blue sofa, it is suddenly the green of a hospital.\n\nAlbers did not begin with rules. He gave his students coloured paper and small tasks. Can you make one colour look like two? Can you make two look like one? They had to try, look, and try again. Theory came at the end.\n\nThe orange path is such a sheet of paper. In look 1 the grey overalls look blue on it, because the orange pushes them to the other side. In look 6 the orange skirt nearly disappears into the floor, and only the red cape stays. In look 11 a green neck stands between the black blouse and the face, and it is much louder there than it would be on a field of grass. And look 9 is mustard on orange, so it seems calmer than it is.\n\nAlbers worked with flat paper of one colour. Here his lesson becomes harder. Clothes have folds, and each fold makes its own shadow. The person moves, and the sky changes. A crushed dress has a hundred pinks in it.\n\nThere is one more thing that paper does not have, and it is skin. Under the clothes there is always a person whose skin has its own colour, and it changes the dress as much as the floor does. Albers would probably have made an exercise of that."
+  },
+  "vibes": [
+    "art and artists",
+    "bold colour",
+    "oversized shapes",
+    "grand evening gowns",
+    "workwear and utility"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/roksanda/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Roksanda Spring 2020 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2019-09-16",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/roksanda"
+    },
+    {
+      "title": "Roksanda Spring 2020 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2019-09-16",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/roksanda/slideshow/collection"
+    },
+    {
+      "title": "Roksanda S/S 2020 London Fashion Week Women's",
+      "author": "Laura Hawkins",
+      "publication": "Wallpaper",
+      "date": "2019-09-17",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/womenswear-ss-2020/london/roksanda-ss-2020-london-fashion-week-womens"
+    },
+    {
+      "title": "The Brand Group comes to Roksanda's rescue",
+      "author": "Chloe Burney",
+      "publication": "TheIndustry.fashion",
+      "date": "2024-05-16",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/the-brand-group-comes-to-roksandas-rescue/"
+    },
+    {
+      "title": "Freeths advises FTS Recovery on the sale of Roksanda to The Brand Group",
+      "publication": "Freeths",
+      "date": "2024-05-16",
+      "type": "article",
+      "url": "https://www.freeths.co.uk/insights-events/press-releases/2024/freeths-advises-fts-recovery-on-the-sale-of-roksanda-to-the-brand-group/"
+    },
+    {
+      "title": "Interaction of Color",
+      "publication": "The Josef and Anni Albers Foundation",
+      "type": "article",
+      "url": "https://www.albersfoundation.org/alberses/teaching/interaction-of-color"
+    }
+  ]
+}

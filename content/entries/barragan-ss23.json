@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "barragan-ss23",
+  "title": "Barragán SS 2023",
+  "subtitle": "After the chaos, a look at America",
+  "year": 2023,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Victor Barragán came back to New York with rubbish, fake dollars and a door from a portable toilet. The Mexican designer cast only white models on purpose. He wanted to look at white America as others usually look at people like him.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Dark Sweatshirt",
+          "description": "The washed sweatshirt has a sign in violet on the chest."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Large Belt Buckle",
+          "description": "The round buckle looks like a sports badge and makes a rough joke."
+        },
+        {
+          "x": 49,
+          "y": 69,
+          "label": "Camouflage With Patches",
+          "description": "Plain sand coloured pieces cover the hips and knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Brown Leather Jacket",
+          "description": "The short jacket is closed up to the neck."
+        },
+        {
+          "x": 47,
+          "y": 54,
+          "label": "Yellow Shorts",
+          "description": "The shorts are as bright as those of a boxer."
+        },
+        {
+          "x": 53,
+          "y": 77,
+          "label": "Denim Boot",
+          "description": "A high boot of blue denim covers one leg only."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 37,
+          "label": "Shirt Within a Shirt",
+          "description": "Buttons at the side open a second layer."
+        },
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Striped Tie",
+          "description": "The tie belongs in an office and nothing else does."
+        },
+        {
+          "x": 49,
+          "y": 59,
+          "label": "Shorts for the Gym",
+          "description": "Green, brown and yellow pieces run around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Dress of Dollars",
+          "description": "Printed notes are wrapped around the body like tape."
+        },
+        {
+          "x": 32,
+          "y": 43,
+          "label": "Coat Falling Off",
+          "description": "The black leather coat hangs from the arms."
+        },
+        {
+          "x": 53,
+          "y": 7,
+          "label": "Striped Crown",
+          "description": "The headpiece reminds us of a famous statue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Name as a Sponsor",
+          "description": "The name of the label takes the place of a company."
+        },
+        {
+          "x": 35,
+          "y": 29,
+          "label": "Stars on the Sleeve",
+          "description": "The sleeve has stripes and stars like a flag."
+        },
+        {
+          "x": 52,
+          "y": 71,
+          "label": "Striped Trousers",
+          "description": "Wide black and white stripes make us think of a prison."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Tie With Stripes",
+          "description": "The blue striped tie lies on a small checked shirt."
+        },
+        {
+          "x": 51,
+          "y": 57,
+          "label": "Flag as Shorts",
+          "description": "Stars and stripes run down the tight cycling shorts."
+        },
+        {
+          "x": 34,
+          "y": 67,
+          "label": "Metal Case",
+          "description": "The silver case could hold money or nothing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Three Shirts in One",
+          "description": "Grey, green and red pieces meet across the chest."
+        },
+        {
+          "x": 59,
+          "y": 33,
+          "label": "Belt With a Bag",
+          "description": "A small brown bag sits on a wide strap."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Denim in Folds",
+          "description": "The blue dungarees are gathered below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Camouflage Shirt",
+          "description": "The shirt is tight and carries a pale sign."
+        },
+        {
+          "x": 67,
+          "y": 39,
+          "label": "Cloth With Stars",
+          "description": "A piece of blue cloth with stars is held in the arm."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Mixed Trousers",
+          "description": "Two sorts of camouflage meet a plain dark cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Shirt With One Shoulder",
+          "description": "The polo shirt is cut away at one side."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Short Camouflage Tights",
+          "description": "The stretch shorts have dark pieces at the side."
+        },
+        {
+          "x": 48,
+          "y": 86,
+          "label": "Boots With Metal",
+          "description": "Silver pieces cover the heavy black boots like bandages."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 42,
+          "label": "Wide Trench Coat",
+          "description": "The coat is much broader than the shoulders below."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Orange Shirt and Tie",
+          "description": "A dark tie lies on a warm orange shirt."
+        },
+        {
+          "x": 52,
+          "y": 82,
+          "label": "Silver Boots",
+          "description": "The high boots shine like foil from the kitchen."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 41,
+          "label": "Chain on the Chest",
+          "description": "A thin chain with beads hangs on the shirt like a prayer."
+        },
+        {
+          "x": 61,
+          "y": 31,
+          "label": "Shirt Without Sleeves",
+          "description": "The red shirt has grey pieces at the shoulder."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Frayed Denim",
+          "description": "Rough blue threads cover the knees like fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Shirt of Soft Towel",
+          "description": "The brown shirt has the surface of a towel."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Pink Striped Tie",
+          "description": "The pink and black tie is short and loud."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Denim Shorts",
+          "description": "The dark shorts are worn with white sports socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Two Sorts of Grey",
+          "description": "The jacket joins a rough and a smooth cloth."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Threads in Circles",
+          "description": "Rows of loose threads turn around the trousers."
+        },
+        {
+          "x": 54,
+          "y": 86,
+          "label": "Narrow Grey Leg",
+          "description": "The lower leg is smooth again and goes over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Star on the Jacket",
+          "description": "A large white star fills the red sports jacket."
+        },
+        {
+          "x": 51,
+          "y": 56,
+          "label": "Second Star",
+          "description": "The star comes back on the front of the trousers."
+        },
+        {
+          "x": 47,
+          "y": 92,
+          "label": "Shoes Like Metal",
+          "description": "The shoes are silver and have a flat front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Top of Silver Tape",
+          "description": "Strips like tape are wrapped around the chest."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Low Camouflage Edge",
+          "description": "The trousers begin low with a band of brown spots."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Trousers Full of Stars",
+          "description": "White stars cover the violet cloth down to the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/barragan-ss23/barragan-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 36,
+          "label": "Yellow Striped Jacket",
+          "description": "The jacket has the colours of a tent at a fair."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Tie Again",
+          "description": "The black and white tie lies on a checked shirt."
+        },
+        {
+          "x": 70,
+          "y": 71,
+          "label": "Silver Case",
+          "description": "The hard case is carried like a trophy."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Barragán",
+    "designer": "Victor Barragán",
+    "era": "2020s",
+    "politics": "Race & Representation | Activism & Crisis",
+    "theories": "Institutional Critique | Camp and Kitsch Subversion | Post-Colonial Critique",
+    "gender": "Womenswear | Menswear",
+    "materials": "Denim | Leather & Skins | Prints, Checks & Patchwork",
+    "geography": "New York",
+    "anatomy": "Deconstructed Assembly | Topographic Layering",
+    "format": "Immersive Set"
+  },
+  "notes": {
+    "provenance": "Victor Barragán comes from Mexico and never went to a fashion school. His label began in 2010 with printed T-shirts. Later he moved to New York, and in 2019 he was a candidate for the fashion fund of the American council of designers.\n\nAfter the pandemic he stayed away from the fashion week for a while. In September 2022 he came back with a show in a warehouse in the West Village. Its Spanish title means that after the chaos comes the light.\n\nThe floor was covered with bottles, cans and fake dollar notes. There were metal fences, and the models came in through the door of a portable toilet. It should remind people of Woodstock 99, a music festival in America that ended in violence and fire.\n\nAll the models were white or could be taken for white. This was a decision. Barragán said that he was tired of the talk about diversity in fashion, and tired of being only the Mexican designer. This time white America was the subject.\n\nThe clothes are pieces of American life. There are ties, briefcases, camouflage, stars and stripes, sports shirts and denim, and many of them are cut and put together in the wrong way. Some belts and shirts in the show carried rude words and jokes about drugs. We left out the loudest of them.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "Let us be honest. This show was not made to please shops.\n\nBarragán has said that for three years he tried hard to turn his label into a real business, and that the pressure was too much. Now he wants to have fun first. He calls it a really small brand, and it does not follow every season of the calendar. We found no sales figures, and we do not think that they would tell us much.\n\nBut there is a plan behind the rubbish. A small label cannot buy attention, so it must earn it. A casting of only white models by a Mexican designer was a risk that a large house would never take, because it has shareholders and lawyers. For this reason people talked about it. The label paid with courage and not with money.\n\nAnd between the jokes there are things that one can sell. The polo shirt with the cut shoulder, the denim with the frayed knees and the football shirt with the name on the front are all simple pieces with one good idea. A loyal group of friends and artists wears them, and such a group is worth more than a thousand curious visitors.\n\nOur verdict is half yes and half no. The show made the name stronger, and freedom is the only luxury that a small label really has. But freedom does not pay the rent in New York. If Barragán took five of these pieces, made them well and sold them the whole year through, he could be as angry as he likes on the runway.",
+    "critique": "It is ugly, loud and very well observed. We laughed, and then we did not feel good about it.\n\nLook 4 is a tight dress printed with dollar notes, with a leather coat falling from the shoulders and a crown like the one of the Statue of Liberty. You think of a bachelor party, of a bank and of a street after midnight. It is a cheap joke. But America is also a country that prints a face on its money and then steps on it, as the models do here with every step.\n\nThe office gets its share too. In look 3 a brown shirt has a second shirt inside, and to it belongs a striped tie, a briefcase and shorts for the gym. The upper half goes to a meeting and the lower half has already left the job. Look 6 has the same split, with a silver case and cycling shorts in the colours of the flag. These two are the best pieces of comedy in the show, because every one of us has worn such a day.\n\nIs it fair? Not always. The white America of this show is poor, tattooed and badly dressed. The people with real power do not wear camouflage. They wear a plain blue suit and own the warehouse. By laughing at the trash on the floor, the show sometimes hits those who have to clean it.\n\nLook 10 points to a better way. It is only a good long trench coat, an orange shirt and silver boots, but the shoulder is too wide and the skirt too short. Something is wrong, and we cannot say what. There the show is dangerous, and it does not need a single dollar note.",
+    "theory": "Richard Dyer is a British scholar of film. In 1997 he published a book with a very short title, White. It begins with something that is so common that nobody sees it.\n\nWhen we describe a person who is not white, we often say so. When the person is white, we say only a man, a woman, a neighbour. Dyer found that white people are seen as just people, and all the others have a race. Whoever is the normal case never has to explain himself. That is a kind of power, and it works best when nobody notices.\n\nWe know this from the kitchen. In many shops there is a shelf for world food. The bread and the milk stand somewhere else, as if they came from nowhere.\n\nDyer did not want people to feel guilty. He wanted to make white strange, so that one can look at it like at any other thing. He studied how the light in films was set for pale skin, how strong heroes were shown, and why whiteness is so often close to death.\n\nThis is the plan of the show as well. A room full of white models is nothing new in fashion. For a long time it was called a normal casting. Barragán repeats it, but now it is on purpose, and suddenly everybody sees it. In look 8 the camouflage and the cloth with stars look like the costume of a far away people. In look 14 the red tracksuit with its large stars could stand in a museum with a small card beside it.\n\nThe limits are clear too. If the whole room is white once more, then the jobs also went to white models once more. A joke about a closed door does not open it. And Dyer wrote mostly about pictures from Britain and America, while Mexico has its own long story with light and dark skin.\n\nStill, the trick is good. It holds up a mirror and asks who is standing in it."
+  },
+  "vibes": [
+    "protest",
+    "unexpected casting",
+    "clashing mixes",
+    "pop culture",
+    "punk, grunge and club culture"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/barragan/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Barragán Spring 2023 Ready-to-Wear Collection",
+      "author": "José Criales-Unzueta",
+      "publication": "Vogue Runway",
+      "date": "2022-09-11",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/barragan"
+    },
+    {
+      "title": "Barragán Spring 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2022-09-11",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/barragan/slideshow/collection"
+    },
+    {
+      "title": "Mexican designer Victor Barragán’s runway on American culture and diversity",
+      "author": "Jorge Rodriguez-Jimenez",
+      "publication": "Remezcla",
+      "date": "2022-10-04",
+      "type": "interview",
+      "url": "https://remezcla.com/art/mexican-designer-victor-barragan-runaway-american-culture-diversity/"
+    },
+    {
+      "title": "Victor Barragán interview",
+      "author": "Tori Lopez",
+      "publication": "W Magazine",
+      "date": "2022-10-10",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/fashion/victor-barragan-designer-nyfw-interview"
+    },
+    {
+      "title": "White: Twentieth Anniversary Edition",
+      "author": "Richard Dyer",
+      "publication": "Routledge",
+      "date": "2017-02-02",
+      "type": "book",
+      "url": "https://www.routledge.com/White-Twentieth-Anniversary-Edition-2nd-Edition/Dyer/p/book/9781138683044"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "yuhan-wang-aw20",
+  "title": "Yuhan Wang AW 2020",
+  "subtitle": "A funeral with roses, and a first show alone",
+  "year": 2020,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "The invitation to Yuhan Wang’s first show of her own looked like an old notice of a funeral. Then came roses, lace, veils and red shoes. Wang took the mourning clothes of the Victorians and made them speak about the joy of being alive.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Black Satin Jacket",
+          "description": "The tight jacket opens over the hips like a small bell."
+        },
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Lace Flowers",
+          "description": "White flowers run down the front and cover the opening."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "White Frills",
+          "description": "Thick rolls of cloth sit on a thin lace skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 22,
+          "label": "Edge of the Veil",
+          "description": "The black net falls from the hat over the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Roses on Black",
+          "description": "Red roses with green leaves cover the silk."
+        },
+        {
+          "x": 57,
+          "y": 75,
+          "label": "Fish Tail Hem",
+          "description": "The narrow skirt opens only at the end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 43,
+          "label": "Bag Like a Rose",
+          "description": "The small white bag hangs from a cord across the body."
+        },
+        {
+          "x": 54,
+          "y": 18,
+          "label": "Blue Lace Collar",
+          "description": "The high collar has many small frills of lace."
+        },
+        {
+          "x": 58,
+          "y": 63,
+          "label": "Blue Flowers",
+          "description": "Pale blue flowers shine on the dark cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 20,
+          "label": "Green Collar",
+          "description": "Bright green lace stands up around the neck."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Drawn Rosebuds",
+          "description": "Little red buds are spread over the white dress."
+        },
+        {
+          "x": 43,
+          "y": 80,
+          "label": "Soft Threads",
+          "description": "Loose white threads hang from the lower part."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Flowered Jacket",
+          "description": "The small jacket has large orange and green flowers."
+        },
+        {
+          "x": 45,
+          "y": 47,
+          "label": "White Pockets",
+          "description": "Two pale pockets lie over the hip like shells."
+        },
+        {
+          "x": 50,
+          "y": 79,
+          "label": "Trousers With a Flare",
+          "description": "The trousers are narrow and open at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 22,
+          "label": "Red Buttons",
+          "description": "Three red buttons are the only strong colour on top."
+        },
+        {
+          "x": 56,
+          "y": 63,
+          "label": "Wide Lace Skirt",
+          "description": "A frame below the lace holds the skirt open."
+        },
+        {
+          "x": 52,
+          "y": 81,
+          "label": "Puffed Hem",
+          "description": "A thick white roll of cloth ends the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Flowered Coat",
+          "description": "The brushed coat is pale green and violet like a garden."
+        },
+        {
+          "x": 39,
+          "y": 23,
+          "label": "Large Collar",
+          "description": "The wide collar lies flat over the shoulders."
+        },
+        {
+          "x": 54,
+          "y": 91,
+          "label": "Green Boots",
+          "description": "The boots are gathered at the ankle like gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Blue Velvet Jacket",
+          "description": "The crushed velvet changes from light to dark blue."
+        },
+        {
+          "x": 53,
+          "y": 63,
+          "label": "White Lace Skirt",
+          "description": "The lace is gathered into soft waves over the knee."
+        },
+        {
+          "x": 51,
+          "y": 91,
+          "label": "Black Lace Boots",
+          "description": "The lace follows the foot like a stocking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Jacket With Curls",
+          "description": "The rust brown cloth looks like the wool of a sheep."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Gold Satin Skirt",
+          "description": "The long skirt shines and has a rough hem."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "Shoes With Curls",
+          "description": "The same brown curls cover the shoes as well."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 30,
+          "label": "Lace Cape",
+          "description": "The white lace cape has two long rounded ends."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Woollen Coat",
+          "description": "The blue grey coat is thick and falls straight."
+        },
+        {
+          "x": 53,
+          "y": 93,
+          "label": "Shoes Like the Coat",
+          "description": "The shoes are made in the same wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Blue Sash",
+          "description": "A crumpled blue band crosses the chest and shoulder."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Flowers Like Old Paper",
+          "description": "The green and white print looks like a wall in an old house."
+        },
+        {
+          "x": 43,
+          "y": 82,
+          "label": "Fringed Edge",
+          "description": "The coat ends in a line of loose threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-12.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 21,
+          "label": "Light Blue Hood",
+          "description": "The hood has a flowered pattern and a soft frill."
+        },
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Short Printed Top",
+          "description": "Dark silk with green leaves is gathered above the waist."
+        },
+        {
+          "x": 52,
+          "y": 57,
+          "label": "White Lace Dress",
+          "description": "The long lace falls in folds down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Lace at the Chest",
+          "description": "A white lace piece fills the open front."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "White Lace Edge",
+          "description": "Two round pieces of lace lie over the hip."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Gathered Skirt",
+          "description": "The flowered silk is pulled into small folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Sheer Dark Cape",
+          "description": "The thin black cape is gathered at the neck."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Silk in Folds",
+          "description": "The narrow dress is crumpled from the hip to the knee."
+        },
+        {
+          "x": 53,
+          "y": 92,
+          "label": "Bright Blue Boots",
+          "description": "The blue shoes are a surprise under the dark dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Brown Fur Cape",
+          "description": "The round cape has two points like large leaves."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "White Satin",
+          "description": "The smooth satin catches the light at the hip."
+        },
+        {
+          "x": 52,
+          "y": 86,
+          "label": "Lace Stockings",
+          "description": "White lace covers the leg down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yuhan-wang-aw20/yuhan-wang-aw20-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Green Frills",
+          "description": "Wide frills run around the dress like waves."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "String of Pearls",
+          "description": "A long row of pearls hangs down the front."
+        },
+        {
+          "x": 33,
+          "y": 49,
+          "label": "Frill at the Hand",
+          "description": "The sleeve ends in a round frill of satin."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Yuhan Wang",
+    "designer": "Yuhan Wang",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze | Globalisation & Mixed Cultures",
+    "theories": "Radical Romanticism | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Historical Pastiche | Membrane and Transparency",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Yuhan Wang comes from Weihai, a town by the sea in China. She studied at Central Saint Martins in London, where she finished her master’s degree in 2018. For three seasons she showed as part of Fashion East, the group that helps young designers.\n\nIn February 2020 she had her first show alone, and it opened the fashion week in London. On the same morning it became known that she had reached the semi-final of the LVMH Prize.\n\nThe invitation carried the words Funeral Notice and looked like an old printed card. Wang was thinking of the Victorians in England, who had strict rules for the clothes of mourning. But the show was not meant to be sad. Her idea was that people who know about death take better care of life.\n\nShe mixed high necks and long sleeves with small tight jackets and skirts in the form of a fish tail. There were hats that become veils, and leggings under long tops. The rosebuds of the print were drawn by hand. Some of the lace had been left over from other productions. The soft pointed boots with pearl buttons were made in China. New for the label were tailored jackets and warm coats. A gown in green satin closed the show.\n\nThese photographs show 16 looks from the runway.",
+    "strategy": "A first show alone is like a first flat. It is exciting, and suddenly you pay the bills yourself.\n\nFor three seasons Fashion East had taken over a large part of this work for Wang. Now she had to show that she could fill a whole runway and also a shop. Look at what was new. There are jackets with lapels, thick coats and a cape. Thin dresses with lace are difficult to sell in November. With a coat a label can earn money in winter.\n\nThe timing helped. The semi-final of a big prize brings the names of powerful buyers and editors into the same room, and the news came on the same morning. Such a day does not come twice.\n\nThe clothes are also made in a sensible way. Lace that is left over is cheap. Boots from China are possible because Wang knows the country and the language, and this is an advantage that many designers in London do not have.\n\nWe found no sales figures. The date tells us something else. A few weeks after this show the shops closed because of the pandemic, and a young label with its first large collection stood in front of locked doors.\n\nOur verdict is that the plan was good and the luck was bad. The style is so clear that one can recognise it from across a street. What we still miss is a simple piece for a small price, perhaps a collar or a scarf, that lets a new customer begin.",
+    "critique": "We expected black, and we got spring.\n\nLook 2 is the one with the funeral in it. A dark net falls over the face, and under it are red roses on black silk. It is a person who has cried and then put on her best dress. The skirt is tight to the knee and swings only at the end, so the walk is small and proud. There is not one careless line.\n\nLook 9 is the opposite and just as good. A rust coloured jacket with curls like a sheep stands over a long gold skirt, and the shoes have curls too. It is funny and warm, and you want to put your hands in it.\n\nThe lace is always more than decoration here. In look 1 white lace flowers climb down the front of a black satin jacket and hold it together. In look 10 a lace cape as large as a tablecloth lies on a woollen coat. It looks as if somebody had gone out in a hurry with half of the house.\n\nBut sometimes the sweetness wins. Look 6 is all white with a bag like a powder puff and a skirt like a cake. Only the red buttons save it. When everything is lovely, we stop looking, and the thought about death is gone.\n\nIt is also a very polite show. The Victorian widow had to wear her sadness for years, and this was also a prison. We feel the beauty of the rule and hardly the weight of it.\n\nAs a first show alone it is remarkable all the same. Many designers need ten years to find their own flowers. Wang had drawn hers already.",
+    "theory": "The French historian Philippe Ariès studied something that everybody does and nobody talks about. In 1977 he published The Hour of Our Death. It follows the way that people in Europe thought about dying through a thousand years.\n\nFor a very long time, he says, death was no surprise. People felt that it was coming. They lay down, the family came into the room, and the dying person said goodbye and gave advice. It was sad, but it was in order. The oldest picture for it was sleep.\n\nIn the twentieth century this changed. People began to die in hospitals, among machines and far from home. Often nobody told them the truth. Death became something that one hides, almost like a mistake.\n\nYou notice it when a neighbour has lost somebody. We cross the street, not because we are bad, but because we do not know the words. Once a black dress or a veil said it for us.\n\nThis show brings the words back. In look 2 the veil tells everybody to be gentle, and nobody has to ask. In look 14 a sheer dark cape lies on the shoulders, but blue shoes come out below it, and so sadness and appetite walk together. In look 12 the hood is light blue, as if mourning could also have the colour of the morning.\n\nThe invitation did the same. It called the guests to a funeral as one calls friends to a table. Ariès would have liked that, because for him death had once been a thing for the whole community.\n\nBut we should be careful with the good old days. One can ask how he could know what a whole continent felt, since he looked for one common soul behind all the pictures. And a peaceful death in the middle of the family was surely not given to everyone. Clothes have the same problem. They keep the lace and forget the smell. Wang knows that she is using a beautiful memory, and she does not say that it is history."
+  },
+  "vibes": [
+    "historical dress",
+    "flowers",
+    "romance",
+    "covered or painted faces",
+    "bold colour"
+  ],
+  "photo_credit": "Carlo Scarpato / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/yuhan-wang/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Yuhan Wang Fall 2020 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2020-02-14",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/yuhan-wang"
+    },
+    {
+      "title": "Yuhan Wang Fall 2020 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2020-02-14",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-ready-to-wear/yuhan-wang/slideshow/collection"
+    },
+    {
+      "title": "Yuhan Wang AW20 review",
+      "author": "Mahoro Seward",
+      "publication": "i-D",
+      "date": "2020-02-14",
+      "type": "review",
+      "url": "https://i-d.co/article/yuhan-wang-aw20-lfw-review/"
+    },
+    {
+      "title": "Yuhan Wang, semi-finalist 2020",
+      "publication": "LVMH Prize for Young Fashion Designers",
+      "date": "2020",
+      "type": "catalogue",
+      "url": "https://www.lvmhprize.com/en/yuhan-wang"
+    },
+    {
+      "title": "The Hour of Our Death by Philippe Ariès (1982)",
+      "author": "Zach Doleshal",
+      "publication": "Not Even Past, University of Texas at Austin",
+      "date": "2011-02-07",
+      "type": "article",
+      "url": "https://notevenpast.org/hour-our-death-1982/"
+    }
+  ]
+}
