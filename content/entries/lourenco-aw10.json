@@ -1,0 +1,363 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lourenco-aw10",
+  "title": "Pedro Lourenço AW 2010",
+  "subtitle": "Nineteen years old, with leather like a building",
+  "year": 2010,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Pedro Lourenço from São Paulo was nineteen when he first showed in Paris. He built short dresses from leather bars and plastic fins, like the sun blinds on Brazilian houses. It was a brilliant start, but the label closed five years later.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-01.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Smooth Leather Top",
+          "description": "The black leather follows the body without a visible button."
+        },
+        {
+          "x": 59,
+          "y": 69,
+          "label": "Open Blind",
+          "description": "Narrow bars lie over the skin above the hem."
+        },
+        {
+          "x": 62,
+          "y": 84,
+          "label": "Swinging Edge",
+          "description": "The leather opens at the bottom into round folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Leather Grid",
+          "description": "Small bars and lines form a net over light cloth."
+        },
+        {
+          "x": 64,
+          "y": 67,
+          "label": "Cream Panel",
+          "description": "A light strip runs from the chest to the hem."
+        },
+        {
+          "x": 73,
+          "y": 46,
+          "label": "Striped Sleeve",
+          "description": "Thin lines follow the whole length of the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-03.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Panel Like Skin",
+          "description": "The beige piece looks at first like bare skin."
+        },
+        {
+          "x": 53,
+          "y": 84,
+          "label": "Moving Skirt",
+          "description": "The stiff parts open when the model turns."
+        },
+        {
+          "x": 92,
+          "y": 28,
+          "label": "Drawings on the Wall",
+          "description": "The looks are sketched and pinned up for the dressers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Black Line",
+          "description": "One line divides the pale front into two halves."
+        },
+        {
+          "x": 55,
+          "y": 81,
+          "label": "Triangles as Pleats",
+          "description": "Long triangles stand side by side in the skirt."
+        },
+        {
+          "x": 64,
+          "y": 29,
+          "label": "Raised Collar",
+          "description": "The leather rises at the side of the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Bars Around the Body",
+          "description": "The strips go around the chest and the arm."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Line of Studs",
+          "description": "Small round studs hold each strip in its place."
+        },
+        {
+          "x": 49,
+          "y": 84,
+          "label": "Short Flared Hem",
+          "description": "Below the hip the leather becomes soft and wavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Strips From Near",
+          "description": "Between the bars there is a small dark gap."
+        },
+        {
+          "x": 66,
+          "y": 28,
+          "label": "Metal Heads",
+          "description": "Every single strip is held by its own tiny stud."
+        },
+        {
+          "x": 58,
+          "y": 74,
+          "label": "Plain Leather",
+          "description": "The smooth middle part gives the eye a rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-07.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 69,
+          "label": "Ribs of Leather",
+          "description": "The strips curve over the chest like ribs."
+        },
+        {
+          "x": 39,
+          "y": 52,
+          "label": "Wide Shoulder",
+          "description": "The bars go on over the shoulder without a seam."
+        },
+        {
+          "x": 82,
+          "y": 40,
+          "label": "Name Card",
+          "description": "A card shows which model gets dressed here."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Dark Green Leather",
+          "description": "The strips have a dull shine in the light."
+        },
+        {
+          "x": 55,
+          "y": 88,
+          "label": "Skirt With Folds",
+          "description": "The hem moves out a little around the leg."
+        },
+        {
+          "x": 61,
+          "y": 47,
+          "label": "Sleeve With Bars",
+          "description": "The barred sleeve ends just a little below the elbow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-09.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 42,
+          "label": "Round Sleeve",
+          "description": "The brown leather sleeve is blown up like a ball."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "Black Front",
+          "description": "A flat dark piece closes the top in the middle."
+        },
+        {
+          "x": 52,
+          "y": 84,
+          "label": "Long Fringes",
+          "description": "Long thin threads hang down from the skirt over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Line on the Trousers",
+          "description": "A black line runs down the pale trouser leg."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Leather Point",
+          "description": "A dark triangle covers the front of the ankle."
+        },
+        {
+          "x": 51,
+          "y": 83,
+          "label": "Open Shoe",
+          "description": "The simple black shoe is open and shows the toes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 58,
+          "label": "Yellow Plastic",
+          "description": "The clear yellow material shows every crease and every fold."
+        },
+        {
+          "x": 24,
+          "y": 42,
+          "label": "Black Tabs",
+          "description": "Small black leather tabs mark the place of the pocket."
+        },
+        {
+          "x": 63,
+          "y": 17,
+          "label": "High Dark Collar",
+          "description": "The second jacket closes high with black leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lourenco-aw10/lourenco-aw10-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 50,
+          "label": "The Grid Again",
+          "description": "The same dress as in look 2 from further away."
+        },
+        {
+          "x": 55,
+          "y": 78,
+          "label": "Light Side",
+          "description": "The cream part makes the body look narrower."
+        },
+        {
+          "x": 61,
+          "y": 36,
+          "label": "Lines on the Arm",
+          "description": "The stripes begin at the open shoulder and run down."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Pedro Lourenço",
+    "designer": "Pedro Lourenço",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures",
+    "theories": "Craft and Technology | Globalisation and Diaspora | Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Plastics, Vinyl & Rubber | Metal & Hardware",
+    "geography": "Paris",
+    "anatomy": "Geometric Abstraction | Architectural Shielding and Armour | Pleat and Fold Architecture",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "Pedro Lourenço was born in 1990 into a family of fashion. His mother Glória Coelho and his father Reinaldo Lourenço both have labels in São Paulo with their own workshops. At twelve he designed his first collection for a line of his mother.\n\nIn March 2010, at nineteen, he came to Paris for the first time. The show took place at eight in the evening in a hotel, in a room full of gold in which Yves Saint Laurent had once shown his couture. Lourenço had a well known press office and an experienced stylist. It was not a poor beginning.\n\nThe dresses are short and made mostly of leather, in black, brown, beige and cream. Stiff bars lie across the body and are held by small studs. Plastic triangles stand side by side in the skirts, so that they look like pleats. There was also a strong yellow.\n\nHe named two sources. One was Diana, the goddess of hunting. The other was Oscar Niemeyer, the architect who built Brasília. The bars come from the brise-soleil, the fixed blinds which keep the sun out of modern houses in Brazil.\n\nLater he designed for the underwear house La Perla for half a year. He closed his own label in 2015.\n\nThe pictures here were taken backstage by Morgan O'Donovan, not on the runway. We have only twelve, and some show the same dress twice.",
+    "strategy": "A nineteen year old who rents a golden room in Paris needs either a lot of help or a good plan. Lourenço had both, and still it was not enough.\n\nHis parents gave him what most beginners never have, a factory. The leather bars must be cut and riveted one by one, and no normal supplier would do that for a new name. In the family workshop it was possible. So he could start at the level where others arrive after ten years.\n\nThe plan was also clear. Brazil was growing fast at that time, and the world wanted to see something from there that was not a bikini. He gave Paris an architect and not a beach. He then worked in two directions, with two international collections a year and two smaller ones for Brazil. He made shoes with Melissa and pieces with Swarovski, which surely helped to pay the bills.\n\nBut a dress like this is expensive and hard to wear, and you cannot sit well in a skirt of plastic fins. We found no sales figures. We only know the end. In 2015 he gave up the label and said that women's fashion had become a narrow place for him.\n\nOur verdict is that the start was too big. When the first show is in the room of Saint Laurent, everything after it must feel smaller. A few quiet seasons in São Paulo with ten good leather jackets could have carried him further. The talent was real. The business around it was a stage, and stages are taken down.",
+    "critique": "First the good news, and there is a lot of it. Nobody could guess the age of this designer from the clothes.\n\nIn look 5 thin bars of dark leather go around the body from the shoulder to the hip. They open a little where the person is round and close where it is narrow. It is like a blind that breathes. In look 6 we see it from very near, with each stud in its place. This is patient work and it has a real idea in it.\n\nLook 4 is the other strong one. A nude panel lies between two pieces of black leather, and a black line runs down the middle like a drawing on a plan. The skirt under it swings, although it is made of hard pieces.\n\nNow the less good news. Everything is serious. There is not one piece that a person would put on for breakfast. A short tight dress with a hard shell was also what everybody else did in 2010, and here he followed more than he led. The clothes also seem to imagine only one kind of body, a very thin one.\n\nWhat we would have liked to see is more of the yellow plastic in look 11. It is light, it is strange, and it looks like something that could only come from him. The black leather is perfect, but Paris had enough of that already.\n\nSo we remember this show with joy and a little regret. It has the confidence of somebody who has never failed. The clothes would have become even better after the first failure.",
+    "theory": "Oswald de Andrade was a poet from São Paulo. In 1928 he wrote a short and very funny text with the title Cannibalist Manifesto. It became one of the most important texts of modern Brazil.\n\nAt that time educated people in Brazil copied Europe. The poems came from Paris, the manners too. Andrade said that there is a better way than copying, and also a better way than closing the door. Eat them. The Europeans had always called the people of Brazil cannibals, so he took the insult and made a method out of it. You swallow what is strong in the foreign culture, you digest it, and it becomes your own muscle.\n\nFood is indeed a good example. The tomato came to Italy from America. Today nobody would say that an Italian sauce is a copy.\n\nWe can read this collection like that. The golden room and the short leather dress belong to Paris. The bars belong to a hot country, because there a house needs a blind before it needs a window. In look 1 the two meet in one garment. Above there is a strict French bodice, and below a small open blind of leather lies over the skin. He has eaten Paris and it tastes of Brasília.\n\nAndrade also gives us a hard question. Who eats whom? Lourenço had to travel to Paris to be seen, and Paris decides if the meal was good. That is not quite the victory which the poet had in mind.\n\nAnd the poet was not alone in the jungle. His circle lived well from the money of coffee barons, and the native people in his text are mostly an idea and not real neighbours. Lourenço also came from a good house. So we use the word with care. But as a picture for a young designer with a big appetite it is hard to find a better one."
+  },
+  "vibes": [
+    "first ever show",
+    "unexpected materials",
+    "armour",
+    "short and tight",
+    "handcraft"
+  ],
+  "photo_credit": "Morgan O’Donovan, backstage, via Dazed",
+  "image_source": {
+    "name": "Dazed",
+    "url": "https://www.dazeddigital.com/fashion/article/6994/1/pedro-lourenco-womenswear-a-w10"
+  },
+  "sources": [
+    {
+      "title": "Pedro Lourenço Fall 2010 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2010-03-04",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2010-ready-to-wear/pedro-lourenco"
+    },
+    {
+      "title": "Pedro Lourenço Womenswear A/W10",
+      "publication": "Dazed",
+      "date": "2010",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/6994/1/pedro-lourenco-womenswear-a-w10"
+    },
+    {
+      "title": "Pedro Lourenço’s A/W 2010-11",
+      "author": "Anna Battista",
+      "publication": "Irenebrination",
+      "date": "2010-03-06",
+      "type": "review",
+      "url": "https://www.irenebrination.com/2010/03/06/pedro-lourencos-aw-201011/"
+    },
+    {
+      "title": "Pedro Lourenço",
+      "publication": "The Business of Fashion",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/community/people/pedro-lourenco"
+    },
+    {
+      "title": "Pedro Lourenço appointed creative director at La Perla",
+      "publication": "FashionUnited",
+      "date": "2016-01-26",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/people/pedro-lourenc-o-appointed-creative-director-at-la-perla/2016012619179"
+    },
+    {
+      "title": "Oswald de Andrade’s Manifesto Antropófago",
+      "publication": "The Public Domain Review",
+      "type": "article",
+      "url": "https://publicdomainreview.org/collection/manifesto-antropofago/"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "balenciaga-ss22",
+  "title": "Balenciaga SS 2022",
+  "subtitle": "The guests did not know that they were the show",
+  "year": 2022,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Balenciaga invited its guests to a red carpet in Paris. Only when they sat inside did they learn that their own arrival had been the show. Afterwards came a new episode of The Simpsons. The joke was good, and it sold a lot of hoodies.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Mountain of Ruffles",
+          "description": "Many small rows of black cloth cover both shoulders."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Rows of Black",
+          "description": "Each wide row lies over the next one like roof tiles."
+        },
+        {
+          "x": 85,
+          "y": 88,
+          "label": "Edge Out of Sight",
+          "description": "The skirt is wider than the picture itself."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 24,
+          "label": "Twisted Silver Collar",
+          "description": "The collar is knotted at the side of the neck."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Crushed Silver",
+          "description": "The cloth has creases like paper that was thrown away."
+        },
+        {
+          "x": 82,
+          "y": 86,
+          "label": "Long Tail",
+          "description": "The dress lies on the red ground far behind the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-03.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 32,
+          "label": "Hood From the Gym",
+          "description": "The upper half is a plain black hooded sweater."
+        },
+        {
+          "x": 51,
+          "y": 63,
+          "label": "Glittering Barrel",
+          "description": "The stiff skirt is covered with dark shining dots."
+        },
+        {
+          "x": 60,
+          "y": 51,
+          "label": "Hand in the Pocket",
+          "description": "The evening skirt has a pocket like a pair of jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Lapel of Satin",
+          "description": "A shiny band runs from the neck down to the knee."
+        },
+        {
+          "x": 35,
+          "y": 70,
+          "label": "Large Leather Bag",
+          "description": "The bag has the pattern of crocodile skin."
+        },
+        {
+          "x": 57,
+          "y": 80,
+          "label": "Black on Black",
+          "description": "Wide black trousers fall softly over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Dinner Jacket",
+          "description": "The satin lapel crosses the front in one long line."
+        },
+        {
+          "x": 68,
+          "y": 31,
+          "label": "Shoulder Like a Wall",
+          "description": "The shoulder stands far out and drops straight down."
+        },
+        {
+          "x": 62,
+          "y": 70,
+          "label": "Small Handbag",
+          "description": "The little black bag looks tiny beside the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Grey Office Jacket",
+          "description": "The jacket is so wide that the hands disappear."
+        },
+        {
+          "x": 59,
+          "y": 73,
+          "label": "Sports Stripes",
+          "description": "White stripes run down the side of the trousers."
+        },
+        {
+          "x": 52,
+          "y": 88,
+          "label": "Pointed Boots",
+          "description": "The sharp boots do not belong to any sport."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Blue Square",
+          "description": "The jacket makes the upper body almost square."
+        },
+        {
+          "x": 65,
+          "y": 28,
+          "label": "Hard Corner",
+          "description": "The shoulder ends in a clear edge outside the arm."
+        },
+        {
+          "x": 39,
+          "y": 71,
+          "label": "Boots Like Stockings",
+          "description": "The shiny black boots go far above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Fine Blue Pleats",
+          "description": "The bright cloth moves in many thin folds."
+        },
+        {
+          "x": 39,
+          "y": 68,
+          "label": "Blue Bag",
+          "description": "The bag repeats the colour in a darker tone."
+        },
+        {
+          "x": 59,
+          "y": 75,
+          "label": "Uneven Hem",
+          "description": "The dress is short in front and long behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 46,
+          "label": "Endless White Scarf",
+          "description": "The soft white scarf hangs down behind the back."
+        },
+        {
+          "x": 20,
+          "y": 81,
+          "label": "Tail on the Floor",
+          "description": "The end of the scarf lies there like an animal."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Creased Dark Coat",
+          "description": "The belted coat looks as if it came from a suitcase."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "White Dots",
+          "description": "The large dots are cut by the folds of the coat."
+        },
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Lime Collar",
+          "description": "A bright fluffy collar sits around the neck."
+        },
+        {
+          "x": 35,
+          "y": 51,
+          "label": "Red Bag",
+          "description": "The red bag hangs from a chain across the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Coat Full of Pictures",
+          "description": "Hundreds of small bright pictures cover the gown."
+        },
+        {
+          "x": 68,
+          "y": 34,
+          "label": "Wide Sleeve",
+          "description": "The sleeve hangs open like a small cape."
+        },
+        {
+          "x": 33,
+          "y": 81,
+          "label": "Printed Train",
+          "description": "The print goes on until it lies on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Shirt Over Shirt",
+          "description": "A short sleeved shirt lies over a longer one."
+        },
+        {
+          "x": 56,
+          "y": 67,
+          "label": "Skirt Over Trousers",
+          "description": "A black skirt is worn over very wide trousers."
+        },
+        {
+          "x": 41,
+          "y": 73,
+          "label": "Brown Bag",
+          "description": "The large bag has a handle for the whole arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 49,
+          "label": "Metal Shine",
+          "description": "The short tight dress glows softly like old bronze."
+        },
+        {
+          "x": 43,
+          "y": 42,
+          "label": "Neon Bag",
+          "description": "The small bag is yellow like a safety vest."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "High Black Boots",
+          "description": "The boots begin where the short dress ends."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Coat With Paint",
+          "description": "The green trench coat has white spots and splashes."
+        },
+        {
+          "x": 38,
+          "y": 27,
+          "label": "Crooked Collar",
+          "description": "The collar has slipped away from the shoulder."
+        },
+        {
+          "x": 47,
+          "y": 78,
+          "label": "Frayed Edge",
+          "description": "Loose threads hang from the hem of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-15.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 42,
+          "label": "Warm Lining",
+          "description": "Thick cream wool comes out of the open coat."
+        },
+        {
+          "x": 44,
+          "y": 71,
+          "label": "Torn Knee",
+          "description": "The dirty blue jeans have big holes at the knee."
+        },
+        {
+          "x": 38,
+          "y": 89,
+          "label": "Heavy Shoes",
+          "description": "The round shoes look like garden clogs with studs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/balenciaga-ss22/balenciaga-ss22-16.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 16,
+          "label": "Face of Cloth",
+          "description": "Black cloth closes the opening of the hood."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Plain Black Jacket",
+          "description": "The jacket has no logo and nearly no detail."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Loose Black Trousers",
+          "description": "The trousers fall wide over soft black shoes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Balenciaga",
+    "designer": "Demna Gvasalia",
+    "era": "2020s",
+    "politics": "Against the Fashion System | Technology & Surveillance",
+    "theories": "The Society of the Spectacle (Debord) | Consumer Culture & Capitalism | Institutional Critique",
+    "gender": "Womenswear | Menswear",
+    "materials": "Sequins, Crystals & Shine | Wool & Tweed | Denim",
+    "geography": "Paris",
+    "anatomy": "Monolithic Massing | Topographic Layering | Bodily Obfuscation",
+    "format": "Theatrical Show | Live Performance | Digital Release"
+  },
+  "notes": {
+    "provenance": "On the evening of 2 October 2021 a tent stood in front of the Théâtre du Châtelet in Paris. In the tent was a bright red carpet with photographers and reporters behind a barrier. Everybody who had an invitation had to walk over it.\n\nInside the theatre the others watched the arrivals on a large screen. Some of the people on the carpet were known faces, such as Cardi B, Offset, Lewis Hamilton, Isabelle Huppert and Elliot Page. Others were models of the house who behaved like stars and wore the new collection. Every look had a number. Only in their seats did the famous guests hear that they had been the show.\n\nDemna, the designer, came last. He wore jeans, a hoodie and a black veil over the whole face.\n\nThen a special episode of The Simpsons was shown. It lasts ten minutes. The people of Springfield fly to Paris and walk for Balenciaga.\n\nThe clothes went from gowns with large shoulders to old looking jeans, padded coats and tailoring that is several sizes too big.\n\nThe photographs on this page are the official pictures of the collection against a red wall. They were not taken on the carpet.",
+    "strategy": "Most fashion shows cost a lot and are seen by people who already care. This one was made for everybody else.\n\nThe numbers are clear. The Simpsons episode had 8.4 million views in less than two weeks. The couture show of the house in July had 2.3 million. In the list of names with the most media value in that Paris season, Balenciaga came fourth, behind Dior, Louis Vuitton and Chanel, which are all much larger.\n\nAnd there was something to buy at once. A hoodie with the cartoon family cost 750 euros and a T-shirt 495. A cap was 295. For a young fan the cap is the ticket to the house, and it carries a very healthy margin.\n\nThe owner Kering does not publish the sales of Balenciaga. The smaller houses of the group, and Balenciaga is one of them, took 3.2 billion euros together in 2021, a billion more than the year before. So something was going very well.\n\nThere is a price for it. When you become famous with jokes, people wait for the next one, and it has to be louder. One day a joke will go wrong, and then nobody remembers the good ones.\n\nOur verdict is that this was the smartest evening of the decade, and that no one should try to repeat it. A house can be the most talked about name in the world for a time. It is a rented place, and the rent goes up.",
+    "critique": "Do you know the feeling when you are the last person in the room to understand a joke? A few hundred very important people had it on this evening, and it did them good.\n\nWe think it is one of the cleverest shows that we have in this archive. It says something true without a lecture. People come to a fashion week to be seen. So Demna took away the runway, kept the being seen, and there was nothing missing.\n\nBut what about the clothes? In the excitement hardly anybody spoke of them, and that is unfair. Look 1 is an enormous black gown in many rows, and the person in it seems to stand inside a mountain. Look 2 is a silver dress with a long tail, and it is crushed as if somebody had slept in it. That is a beautiful thought about glamour. It is always a bit used when it arrives.\n\nThe other half is less new. The jacket with giant shoulders in look 7 and the shirt over a shirt in look 12 are things that Demna had already done for years. They are good, he knows it, and he repeats them.\n\nOur real problem is a different one. The evening laughs about fame and lives from it. It laughs about the price of a hoodie and then it sells the hoodie. We are allowed to smile because we have understood, and after that we pay the same as those who have not. Is it still a joke when the shop is open?\n\nMaybe the honest picture is look 16. There a black figure has no face at all. It gives us nothing to admire, and it is the one we remember.",
+    "theory": "Daniel Boorstin was an American historian who later led the Library of Congress. In 1962 he published a book called The Image. It is about things which happen only in order to be reported.\n\nHe called them pseudo-events. A storm is an event. A press conference is not quite one, because without the cameras nobody would hold it. It is planned, it has a time that suits the newspapers, and afterwards it is hard to say if anything took place.\n\nBoorstin also gave us a famous sentence about celebrities. In his view the celebrity is a person who is known for being well known. Earlier a hero did something and then came the picture. Now the picture comes first and the rest is not so important.\n\nThink of a wedding where the couple has to kiss again because the photographer was too late. The second kiss is a small pseudo-event. It looks better than the first one.\n\nThis show is the purest example that we know in fashion. There was nothing but arrival. Look 8 is a blue pleated dress, and on a carpet such a dress has only one job, namely to turn and be photographed. With the house models it became even more interesting. The cameras turned to them, because someone on a red carpet must be somebody. The place made the star, and not the other way round.\n\nIs Boorstin too strict? We think so. He longed for a time of real heroes, and such times are often invented later. Scholars of celebrity have also noted that his formula is too small for the stars of today, whose fame is made with much more effort and with much more self awareness.\n\nAnd there is a last turn that he did not foresee. Here the pseudo-event knows what it is and tells us so. That does not make it real. But it is at least good company."
+  },
+  "vibes": [
+    "fashion about fashion",
+    "film and online",
+    "pop culture",
+    "oversized shapes",
+    "unexpected casting"
+  ],
+  "photo_credit": "Courtesy of Balenciaga",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balenciaga/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Balenciaga Spring 2022 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2021-10-02",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balenciaga"
+    },
+    {
+      "title": "Balenciaga Spring 2022 Ready-to-Wear, look book",
+      "publication": "Vogue Runway",
+      "date": "2021-10-02",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/balenciaga/slideshow/collection"
+    },
+    {
+      "title": "Balenciaga SS22 and The Simpsons",
+      "publication": "Dazed",
+      "date": "2021-10-02",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/54375/1/balenciaga-ss22-show-special-episode-paris-the-simpsons-demna-gvasalia"
+    },
+    {
+      "title": "Balenciaga drops Simpsons collection",
+      "author": "Miles Socha",
+      "publication": "WWD",
+      "date": "2021-10-13",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/balenciaga-drops-simpsons-collection-hoodies-124734011.html"
+    },
+    {
+      "title": "Balenciaga presents its collection on a red carpet and in The Simpsons",
+      "publication": "Dezeen",
+      "date": "2021-10-07",
+      "type": "article",
+      "url": "https://www.dezeen.com/2021/10/07/balenciaga-spring-summer-2022-the-simpsons-fashion/"
+    },
+    {
+      "title": "Kering affiche des résultats records pour 2021",
+      "publication": "Journal du Luxe",
+      "date": "2022-02-17",
+      "type": "article",
+      "url": "https://journalduluxe.fr/fr/business/kering-chiffres-2021"
+    },
+    {
+      "title": "The Image by Daniel J. Boorstin",
+      "publication": "Penguin Random House",
+      "date": "1962",
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/16085/the-image-by-daniel-j-boorstin/9780307819161"
+    },
+    {
+      "title": "Hypertrophic Celebrity",
+      "author": "Tom Mole",
+      "publication": "M/C Journal",
+      "date": "2004",
+      "type": "article",
+      "url": "https://journal.media-culture.org.au/mcjournal/article/view/2424"
+    }
+  ]
+}

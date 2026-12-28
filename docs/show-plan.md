@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (28 December 2026):** 218 on the site · 0 in progress · 68
-candidates · 286 in all. 20 candidates have a Vogue Runway gallery (3 of
+**Status (28 December 2026):** 228 on the site · 0 in progress · 63
+candidates · 291 in all. 15 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -60,13 +60,31 @@ Strategy and Critique rewrites. Every other rule on this page stands.
    Courrèges, Ermenegildo Zegna, Max Mara, Missoni, Salvatore Ferragamo,
    Stella McCartney, Trussardi. Done in round 29: Etro, Kiko Kostadinov,
    Michael Kors, Oscar de la Renta. Done in round 31: Ganni, Khaite, Roberto
-   Cavalli, Tod's). Still to do: Brunello Cucinelli, Loro Piana.
+   Cavalli, Tod's. Done in round 32: Azzedine Alaïa, Brunello Cucinelli,
+   Loro Piana). None are left. The Row is the only listed brand without a
+   show, because no credited photo set was found.
 4. Remaining menswear and unisex candidates, oldest first.
 5. Everything else, oldest first.
 
-Azzedine Alaïa is also a listed brand with no show, but its candidate only
-has small photos. It stays held for the owner's decision with the other
-small-photo shows.
+**Shows whose Vogue photos are too small (the owner's instruction, 28
+December 2026).** Look for larger photos on other reputable sites: the
+house's own archive first, then magazines and photo archives. Ask the owner
+before downloading from a site for the first time, and say what credit it
+prints. Never get around a refusal or a bot check. What was found:
+
+- **Used in round 32:** Prada SS08 from the archive on prada.com (1680×2275,
+  no photographer named, so "Courtesy of Prada". Prada's terms allow personal
+  use only). Maison Margiela SS09 from Dazed (1400×2100, no photographer
+  named). Pedro Lourenço AW10 from Dazed (backstage, Morgan O'Donovan).
+- **Jil Sander menswear SS13 (#33):** The Fashionisto has it at 800×1200, but
+  its server refuses automated downloads (403). Not worked around. Held.
+- **Alaïa couture AW11 (#30):** Europeana only has 598×897. Held. The house
+  is on the site with SS22 instead.
+- **Dior couture AW12 (#32):** W Magazine has 900×1244, but it prints the
+  names of a different shoot as the credit, so the credit is not safe. Held.
+- **Number (N)ine AW08 (#24):** also only 320×480 elsewhere. Held.
+- **Louis Vuitton SS01 (#15), Dior Homme AW07 (#20), Rodarte SS10 (#28),
+  Manish Arora SS12 (#31):** nothing larger with a credit found yet. Held.
 
 **History first (the owner's yes, 26 December 2026).** This now comes before
 steps 2 to 5 above. Fill the gaps in fashion history before adding more shows
@@ -111,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (218)
+## On the site (228)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -158,11 +176,14 @@ Held, and why:
 | 2007 | SS | Hussein Chalayan | One Hundred and Eleven | chalayan-ss07 |
 | 2008 | SS | Louis Vuitton | | vuitton-ss08 |
 | 2008 | SS | Marc Jacobs | | marc-jacobs-ss08 |
+| 2008 | SS | Prada | The fairies of James Jean | prada-ss08 |
 | 2008 | Couture SS | Valentino | | valentino-ss08 |
 | 2009 | Couture AW | Christian Lacroix | | lacroix-aw09 |
+| 2009 | SS | Maison Margiela | The 20th-anniversary show | margiela-ss09 |
 | 2010 | SS | Alexander McQueen | Plato's Atlantis | mcqueen-ss10 |
 | 2010 | SS | Celine | | celine-ss10 |
 | 2010 | SS | Mark Fast | Three models in sizes 12 and 14 | fast-ss10 |
+| 2010 | AW | Pedro Lourenço | His Paris debut at 19, backstage photos | lourenco-aw10 |
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
 | 2012 | AW | Thom Browne | | browne-aw12 |
@@ -258,6 +279,8 @@ Held, and why:
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | SS | Balmain | Ten years of Olivier Rousteing, a festival and an archive show | balmain-ss22 |
 | 2022 | SS | Stella McCartney | The first mushroom leather bag on a runway | mccartney-ss22 |
+| 2022 | SS | Alaïa | Pieter Mulier's first show | alaia-ss22 |
+| 2022 | SS | Balenciaga | The red carpet and The Simpsons | balenciaga-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
@@ -279,16 +302,20 @@ Held, and why:
 | 2023 | AW | Dilara Findikoglu | "Not a Man's Territory" | findikoglu-aw23 |
 | 2023 | AW | Wooyoungmi | Menswear with smoke and fire prints | wooyoungmi-aw23 |
 | 2023 | AW | Khaite | | khaite-aw23 |
+| 2023 | AW | Talia Byre | "Sadie, Sadie", in a wine bar | byre-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2024 | SS | Undercover | The glowing dresses with live butterflies | undercover-ss24 |
 | 2024 | SS | Robert Wun | "For Love", couture | wun-ss24 |
 | 2024 | SS | Gaurav Gupta | Couture | gupta-ss24 |
 | 2024 | SS | Natasha Zinko | The Camp, in Soho Square | zinko-ss24 |
+| 2024 | SS | Masha Popova | "Monster" | popova-ss24 |
+| 2024 | SS | Louis Vuitton | Pharrell Williams' first show, menswear on the Pont Neuf | vuitton-ss24 |
 | 2024 | Couture SS | Maison Margiela | Artisanal, under the Pont Alexandre III, by John Galliano | margiela-ss24 |
 | 2024 | AW | Chloé | Chemena Kamali's first collection | chloe-aw24 |
 | 2024 | AW | Collina Strada | The fitness show | collina-strada-aw24 |
 | 2024 | AW | Susan Fang | Air and bubbles | fang-aw24 |
 | 2024 | AW | Tod's | Matteo Tamburini's first show | tods-aw24 |
+| 2024 | AW | Loro Piana | A hundred years of the house | piana-aw24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2025 | AW | Tom Ford | Haider Ackermann's first collection | tom-ford-aw25 |
 | 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
@@ -305,6 +332,7 @@ Held, and why:
 | 2026 | SS | Christian Dior | Jonathan Anderson's first women's collection | dior-ss26 |
 | 2026 | SS | Balenciaga | Pierpaolo Piccioli's first show | balenciaga-ss26 |
 | 2026 | SS | Loewe | Jack McCollough and Lazaro Hernandez's first show | loewe-ss26 |
+| 2026 | SS | Brunello Cucinelli | The four elements | cucinelli-ss26 |
 | 2026 | AW | Matières Fécales | The One Percent, a satire of the rich in the former stock exchange | matieres-fecales-aw26 |
 | 2026 | AW | Tolu Coker | Survivor's Remorse, the King in the front row | coker-aw26 |
 | 2026 | AW | Mithridate | The wisteria from Guangzhou, at Tate Britain | mithridate-aw26 |
@@ -341,28 +369,25 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (20)
+## Candidates with a Vogue Runway gallery (15)
 
 ### 1990s (0)
 
 All the 1990s candidates are on the site.
 
-### 2000s (5)
+### 2000s (3)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 15 | Louis Vuitton × Stephen Sprouse (2nd) | The graffiti monogram, SS01 | 60 · JB Villareal/Shoot Digital (only 240×360: skipped in the fourth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/louis-vuitton) |
 | 20 | Dior Homme by Hedi Slimane | His last collection, AW07 | 45 · Marcio Madeira (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2007-menswear/dior-homme) |
-| 21 | Prada (2nd) | The "fairy" collection with James Jean, SS08 | 46 (only 320×480: skipped in the fifth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/prada) |
 | 24 | Number (N)ine | AW08 | 40 · Marcio Madeira (only 320×480: skipped in the sixth round, needs a `photo_limits` choice) | [Grailed](https://www.grailed.com/drycleanonly/number-nine) |
-| 25 | Maison Margiela (2nd) | The 20th-anniversary show, SS09 | 40 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Palais Galliera](https://www.palaisgalliera.paris.fr/en/node/2424) |
 
-### 2010s (6)
+### 2010s (5)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 28 | Rodarte | SS10 | 35 · Marcio Madeira (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte) |
-| 29 | Pedro Lourenço | His Paris debut at 19, AW10 | 26 · Marcio Madeira / FirstView.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Dazed](https://www.dazeddigital.com/fashion/article/6994/1/pedro-lourenco-womenswear-a-w10) |
 | 30 | Azzedine Alaïa | Couture AW11, his first show in eight years | 25 · Courtesy of Azzedine Alaïa (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [AnOther](https://www.anothermag.com/fashion-beauty/1214/haute-couture-highlights-a-w11) |
 | 31 | Manish Arora | SS12 | 48 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [The National](https://www.thenationalnews.com/arts/manish-arora-showcases-disco-gypsy-collection-during-paris-fashion-week-1.61291) |
 | 32 | Christian Dior by Raf Simons (2nd) | First couture collection, AW12 | 54 · Yannis Vlamos / GoRunway.com (only 683×1024: skipped in the sixth round, needs a `photo_limits` choice) | [Vogue Runway](https://www.vogue.com/fashion-shows/fall-2012-couture/christian-dior) |
@@ -402,7 +427,7 @@ Tom Ford, The Row and Noir Kei Ninomiya are in the reserve (R41–R43).
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 
-### London Fashion Week (3)
+### London Fashion Week (1)
 
 Added on 24 December 2026, with priority. The British Fashion Council's
 line-up for February 2027 (Autumn/Winter 2027, 18 to 22 February) sets the
@@ -497,16 +522,23 @@ SS25, Khaite AW23, Toga SS16, Roksanda SS20, Paolo Carzana AW25, Natasha
 Zinko SS24, Yuhan Wang AW20 and Barragán SS23. Ashi Studio SS24 (#114) was
 passed over: its gallery prints no photo credit. Paolo Carzana AW25 has 14 of
 the 15 looks, because the gallery holds only 14.
-Two of the 218 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 216 shows.
+
+Round 32 (28 December 2026) added Prada SS08, Maison Margiela SS09, Pedro
+Lourenço AW10, Alaïa SS22, Balenciaga SS22, Masha Popova SS24, Talia Byre
+AW23, Loro Piana AW24, Brunello Cucinelli SS26 and Louis Vuitton menswear
+SS24. Louis Vuitton was not in the plan. It took the place of Jil Sander
+menswear SS13, and it meets the inclusion line because giving the largest
+menswear job in luxury to a musician changed the argument about what a
+designer is. Alaïa SS22 and Balenciaga SS22 are turning points of their
+houses. Lourenço has 12 photos, because Dazed holds no more that fit.
+Two of the 228 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
+since 27 December 2026, so the site lists 226 shows.
 
 **Showed in September 2026, not on the February 2027 line-up**
 
 | # | Brand | Show | Photos | Source | Why this season |
 |---|---|---|---|---|---|
-| 152 | Masha Popova | SS24 "Monster" | 35 · Daniele Oberrauch / Gorunway.com | [Vogue Ukraine](https://vogue.ua/article/vogueuainenglish/masha-popova-s-spring-summer-2024-collection-rages-through-london-fashion-week-53638.html) | It keeps the denim made in Ukraine at the centre and adds new cloth, so it shows both the signature and the growth. |
 | 153 | Susan Fang (AW24 is #84) | SS26, at the Barbican Conservatory | 34 · Daniele Oberrauch / Gorunway.com | [Metal](https://metalmagazine.eu/en/post/susan-fang-ss-2026) | The best reviewed of her shows we found, built on the air-flower technique she is known for. #84 now waits, as one Fang show is enough for now. |
-| 156 | Talia Byre | AW23, in a wine bar | 22 · Isidore Montag / Gorunway.com | [AnOther](https://www.anothermag.com/fashion-beauty/14687/the-very-best-collections-from-london-fashion-week) | Her second runway show and the one that got her noticed: two round-ups picked it out. Sources differ on whether it was her first on the official schedule. |
 
 **On the February 2027 line-up, no Spring/Summer 2027 gallery on Vogue
 Runway:** Agro Studio, Karoline Vitto, Keburia, Kyle Ho, Leo Prothmann,
@@ -665,7 +697,7 @@ tags match none of these lands in "Who is looking" by default.
 | Theme | On the site | Candidates most likely to land here |
 |---|---|---|
 | Changing the body | 21 | Rick Owens #99, Schiaparelli SS23 #71, Robert Wun #80 |
-| Fashion vs. fashion | 26 | Margiela's 20th anniversary #25, Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales (on the site) |
+| Fashion vs. fashion | 26 | Margiela's 20th anniversary (on the site), Burberry's see-now-buy-now #108, JW Anderson's box #110, Matières Fécales (on the site) |
 | Street to runway | 8 | Number (N)ine #24, Martine Rose (on the site), Telfar (on the site), Charles Jeffrey Loverboy #59, Luar #76, Stephen Sprouse R17 |
 | Borders and belonging | 10 | Manish Arora #31, Thebe Magugu #65, Kenneth Ize #66, Lukhanyo Mdingi #72, Wales Bonner (on the site), Dsquared2 #98, Valentino SS16 #100, Barragán #115, Lagos Space Programme #116, Vivienne Tam R33 |
 | Technology and the future | 6 | Anrealage #74, Balenciaga's video game #111, Hanifa's 3D show R37 |
@@ -749,7 +781,7 @@ a second value, for example `Paris (Chambre Syndicale) | Tokyo Avant-Garde`:
 - NYC Ballroom: Hood By Air (on the site), Luar #76
 - Nordic / Scandinavian Functionalism: Cecilie Bahnsen #113
 - Eastern Bloc / Post-Soviet Archive: Gosha Rubchinskiy and Vetements (on the site)
-- Latin American Surrealism / Craft: Pedro Lourenço #29, Barragán #115
+- Latin American Surrealism / Craft: Pedro Lourenço (on the site), Barragán (on the site)
 - Global South / Indigenous: Lagos Space Programme #116, Hanifa R37, Indigenous New York Fashion Week R39
 - Diasporic Narrative / Hybrid Identity: Xuly Bët, Pyer Moss, Chalayan, Elie Saab and Erdem (on the site), Wales Bonner (on the site)
 - Digital / Meta-Geographic Space: Balenciaga's video game #111, Hanifa R37

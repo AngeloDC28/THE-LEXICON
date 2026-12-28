@@ -1,0 +1,471 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "prada-ss08",
+  "title": "Prada SS 2008",
+  "subtitle": "Fairies on the wall and on the clothes",
+  "year": 2008,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Miuccia Prada asked the artist James Jean to draw a dark fairy world. The drawings covered the walls of the show, the silk clothes and later the shops and the bags. It is one of the clearest examples of one idea used everywhere.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Curled Piping",
+          "description": "The light piping leaves the collar and draws a small loop."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Silk Like Pyjamas",
+          "description": "The green striped shirt and trousers belong together like nightwear."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Wine Red Leather",
+          "description": "The leather covers the ankle and leaves the toe free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-02.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 23,
+          "label": "Small Ruffles",
+          "description": "Short gathered edges stand up at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Rows of Little Marks",
+          "description": "Dark marks run down the orange cloth in narrow lines."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Checked Stockings",
+          "description": "The stockings have a grid in nearly the same orange."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Pink Grid Top",
+          "description": "The sleeveless top has thin lines and a light border."
+        },
+        {
+          "x": 47,
+          "y": 57,
+          "label": "Puffed Skirt",
+          "description": "The white checks grow larger toward the hem."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Dark Stockings",
+          "description": "Brown patterned stockings end in shoes with white straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 18,
+          "label": "Knitted Collar",
+          "description": "A tight band of the same green sits around the neck."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Long Thin Knit",
+          "description": "The knit is as long as a tunic and quite plain."
+        },
+        {
+          "x": 52,
+          "y": 74,
+          "label": "Loose Checkerboard",
+          "description": "The small squares swim over the wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Narrow Belt",
+          "description": "The belt is the only clear line on the body."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Knitted Legs",
+          "description": "The trousers are made from the same rib as the top."
+        },
+        {
+          "x": 49,
+          "y": 18,
+          "label": "Band at the Neck",
+          "description": "The dark band returns in almost every look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Opening Under the Collar",
+          "description": "A drop shaped hole shows the skin below the neck."
+        },
+        {
+          "x": 47,
+          "y": 51,
+          "label": "Green Spots",
+          "description": "The rows of spots bend with the shape of the body."
+        },
+        {
+          "x": 45,
+          "y": 74,
+          "label": "Yellow Leather",
+          "description": "The leather is laced and leaves the foot open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Painted Chiffon",
+          "description": "Orange, blue and purple run into each other like ink."
+        },
+        {
+          "x": 36,
+          "y": 62,
+          "label": "Loose Points",
+          "description": "The thin cloth ends in long hanging corners."
+        },
+        {
+          "x": 48,
+          "y": 81,
+          "label": "Cut Out Boots",
+          "description": "The black leather has openings at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Knitted Jacket",
+          "description": "The jacket is made from thick and thin green yarn."
+        },
+        {
+          "x": 44,
+          "y": 22,
+          "label": "Yellow Loops",
+          "description": "Two loops of cord replace a normal collar."
+        },
+        {
+          "x": 46,
+          "y": 64,
+          "label": "Long Tube Skirt",
+          "description": "The knit falls narrow and opens a little below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Red on Blue",
+          "description": "The red squares are knitted into the blue ground."
+        },
+        {
+          "x": 54,
+          "y": 63,
+          "label": "Crooked Fold",
+          "description": "The dress is pulled to one side and the grid breaks."
+        },
+        {
+          "x": 49,
+          "y": 18,
+          "label": "High Black Neck",
+          "description": "A row of small buttons runs from the collar down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "White Squares",
+          "description": "The check becomes narrow at the waist and wide again."
+        },
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Small Bright Bag",
+          "description": "The little bag is gathered like a flower."
+        },
+        {
+          "x": 48,
+          "y": 80,
+          "label": "Red Lines",
+          "description": "The stockings carry a grid of their own."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Changing Checkerboard",
+          "description": "The squares are small at the waist and larger below."
+        },
+        {
+          "x": 35,
+          "y": 47,
+          "label": "Purple Purse",
+          "description": "A tiny soft purse hangs down from one hand."
+        },
+        {
+          "x": 47,
+          "y": 81,
+          "label": "Red Leather Leg",
+          "description": "Shiny red leather closes tightly around the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Golden Leather",
+          "description": "The metallic top has short sleeves and an open throat."
+        },
+        {
+          "x": 49,
+          "y": 57,
+          "label": "Stitched Folds",
+          "description": "Two rows of folds run around the skirt."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Unequal Stockings",
+          "description": "One leg is darker and plainer than the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Gold Without Sleeves",
+          "description": "The upper part shines like a piece of armour."
+        },
+        {
+          "x": 46,
+          "y": 55,
+          "label": "Gathered Skirt",
+          "description": "The brown striped skirt is stitched in uneven waves."
+        },
+        {
+          "x": 47,
+          "y": 79,
+          "label": "Pink Knit Stockings",
+          "description": "The bright pink works against the quiet brown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-14.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 32,
+          "label": "Flower on the Heart",
+          "description": "A dark green plant with a pink bloom crosses the shirt."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Drawing on the Leg",
+          "description": "Thin brown lines go on over the trousers."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Black Cord",
+          "description": "The cord ends in a loop below the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Simple Grey Vest",
+          "description": "The knitted vest has a deep open neck."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Garden on the Skirt",
+          "description": "Large dark plants grow upwards from the round hem."
+        },
+        {
+          "x": 35,
+          "y": 47,
+          "label": "Folds Around the Hip",
+          "description": "Stitched folds push the skirt out like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/prada-ss08/prada-ss08-16.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Purple Petals",
+          "description": "A white and purple form lies across the green silk."
+        },
+        {
+          "x": 49,
+          "y": 23,
+          "label": "White Shape at the Chest",
+          "description": "A small white figure stands out from the dark ground."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Plants to the Ankle",
+          "description": "The green drawing continues all over the cropped trousers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Prada",
+    "designer": "Miuccia Prada",
+    "era": "2000s",
+    "politics": "Technology & Surveillance | Labour & Industry",
+    "theories": "Narrative Curation | Consumer Culture & Capitalism | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Prints, Checks & Patchwork | Knit & Jersey",
+    "geography": "Milan",
+    "anatomy": "Linear Elongation | Historical Pastiche | Suspended Drape",
+    "format": "Runway | Immersive Set"
+  },
+  "notes": {
+    "provenance": "Prada showed this collection in Milan in September 2007. The two seasons before had been hard and cold. Now the house turned to silk pyjamas, thin knits and fairies.\n\nThe drawings are by the artist James Jean. Prada worked with him and with the design studio 2x4 from the summer on, first for the fabrics and then for the room. The walls and a turning screen were covered with his plants and naked spirits. The room was built by AMO, the research office of the architects OMA. The floor had the shape of a cloverleaf and the models walked around three islands. A part of the public stood on scaffolds.\n\nThere were 45 looks. The silhouette is long and narrow, with tunics over cropped flared trousers, and it remembers the late 1960s and the early 1970s. Some people thought of the shops of Biba in London.\n\nAfter the show the same drawings became a short animated story called Trembled Blossoms, directed by James Lima. It was shown in the Prada stores in New York, Beverly Hills and Tokyo. The Victoria and Albert Museum in London has a complete outfit from the collection, which was a gift of the house.\n\nThe photographs come from the archive on the website of Prada. No photographer is named there. We show 16 of the 45 looks.",
+    "strategy": "One artist, one drawing, and then it is on everything. That was the plan, and it was a very good one.\n\nLook at how often Prada used the same work. It was first on the cloth, then on the wall of the show, then on shoeboxes and bags, then on the wall of the shop in Soho, and at last in an animated story for the internet. A drawing costs little when it is used so many times. And the customer who had seen the story on a screen knew the bag at first sight.\n\nThere is proof that it sold. The bag with the fairies cost 2,290 dollars, and the first delivery was gone within days. The four minute story had more than 200,000 views in about one month. For 2008 that was a lot, because most luxury houses still did not know what to do online.\n\nThe year as a whole was less magical. The Prada group kept its sales at the record level of 2007, but the net profit fell by 22 percent to nearly 99 million euros. It was the year of the financial crisis, so nobody should blame the fairies for it. They also could not stop it.\n\nOur verdict is very positive. Many houses now ask an artist for a print each season, and most of these prints are forgotten because they are only a print. Prada built a whole place around the drawing. The risk is that such a strong picture gets old fast. A bag with a fairy says 2008 very loudly, and a plain black one does not.",
+    "critique": "A fairy is a dangerous thing in fashion. She can turn a grown woman into a birthday card within one second.\n\nHere it does not happen, and the reason is that these spirits are not nice. On the wall behind every look you see dark lines, red clouds and bodies without clothes. They look tired and a bit hungry. The clothes in front of them are strict. In look 1 a green silk shirt is buttoned to the throat, and only the piping makes a small curl, as if it wanted to escape.\n\nThe best idea is how badly the patterns fit together. In look 4 a plain knit sits on trousers with a wild checkerboard. In look 6 yellow leather covers the leg under a green spotted dress. It should be ugly, and for a moment it is. Then the eye gets used to it and wants more.\n\nWe are less in love with the flowers when they are big and complete. Look 15 has a pale green skirt with the whole garden on it, and it comes close to a painted tea set. The small and strange pieces are stronger, for example the knitted dress in look 9 with its crooked fold at the side.\n\nOne more thing bothers us. The collection feels rich because it borrows a lot, from old posters, from the hippies, from children's books. It never says what it wants from them. Maybe it does not have to. A dream also does not explain itself, and this one is still better than most clear ideas of that year.",
+    "theory": "Ernst Gombrich was a historian of art. In The Sense of Order (1979) he wrote about something that people in museums usually walk past, namely ornament. He wanted to know why humans put patterns on nearly everything.\n\nHis answer starts in the brain. We are born with a sense of order, he says. The eye does not wait quietly for pictures. It searches first and sees afterwards. It expects that things go on as they began, and it notices at once when they do not.\n\nYou know this from a bathroom floor. A hundred equal tiles are invisible. One tile is turned the wrong way, and from that day on you see only this one.\n\nSo a very simple pattern bores us, because there is nothing to find. A pattern that is too wild makes us give up. The best ones lie between the two. There is an order inside another order, and the eye can walk around in it for a long time.\n\nPrada plays exactly this game. Look 10 gives us a green and white check, and we think that we have understood it. But the squares bend with the body and become smaller at the waist, so the rule breaks because somebody is wearing it. In look 11 the checkerboard changes its size on the way down. And then in look 16 the plants arrive, which follow no grid at all, and after so many squares they feel like a window that has been opened.\n\nGombrich helps us with the how, but not with the why now. He looked for something that is the same in all people at all times. A fairy from 2007 also has to do with shops, with fear before a crisis and with the wish to be a child again. His book is quiet about that. A sense of order can tell us why we look at the bag. It cannot tell us why we pay for it."
+  },
+  "vibes": [
+    "myth and folklore",
+    "flowers",
+    "art and artists",
+    "pictures on clothes",
+    "decade revival"
+  ],
+  "photo_credit": "Courtesy of Prada",
+  "image_source": {
+    "name": "Prada, Pradasphere archive",
+    "url": "https://www.prada.com/ww/en/pradasphere/fashion-shows/2008/ss-womenswear.html"
+  },
+  "sources": [
+    {
+      "title": "Prada Spring 2008 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2007-09-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2008-ready-to-wear/prada"
+    },
+    {
+      "title": "Spring Summer 2008 womenswear show, Pradasphere",
+      "publication": "Prada",
+      "date": "2007",
+      "type": "press-release",
+      "url": "https://www.prada.com/ww/en/pradasphere/fashion-shows/2008/ss-womenswear.html"
+    },
+    {
+      "title": "Trembled Blossoms, Pradasphere",
+      "publication": "Prada",
+      "date": "2008",
+      "type": "press-release",
+      "url": "https://www.prada.com/us/en/pradasphere/films/2008/trembled-blossom.html"
+    },
+    {
+      "title": "Prada and its animated fairies",
+      "author": "Booth Moore",
+      "publication": "The Honolulu Advertiser",
+      "date": "2008-04-14",
+      "type": "article",
+      "url": "https://the.honoluluadvertiser.com/article/2008/Apr/14/il/hawaii804140307.html"
+    },
+    {
+      "title": "Prada orchid shoes, Spring Summer 2008",
+      "publication": "ASU FIDM Museum",
+      "type": "catalogue",
+      "url": "https://asufidmmuseum.asu.edu/learn/articles/prada-orchid-shoes-springsummer-2008"
+    },
+    {
+      "title": "Ensemble, Prada, Spring Summer 2008",
+      "publication": "Victoria and Albert Museum",
+      "date": "2009",
+      "type": "catalogue",
+      "url": "https://collections.vam.ac.uk/item/O1131780/ensemble-prada"
+    },
+    {
+      "title": "Prada: Gewinn um 22% geschrumpft",
+      "author": "Sabine Fiedler",
+      "publication": "TextilWirtschaft",
+      "date": "2009-04-29",
+      "type": "article",
+      "url": "https://www.textilwirtschaft.de/fashion-management/prada-gewinn-um-22-geschrumpft-73416"
+    },
+    {
+      "title": "The Sense of Order by E. H. Gombrich, book review",
+      "author": "Michael Dunn",
+      "publication": "Art New Zealand",
+      "date": "1979",
+      "type": "article",
+      "url": "https://art-newzealand.com/13-books01/"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "piana-aw24",
+  "title": "Loro Piana AW 2024",
+  "subtitle": "A hundred years of very good wool",
+  "year": 2024,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "The Italian wool house Loro Piana became one hundred years old and showed clothes made from its own archive of cloth. Everything is soft, brown and expensive. The same spring people began to ask who is paid for this softness, and how much.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Coat and Scarf",
+          "description": "Coat and scarf are cut from the same camel cloth."
+        },
+        {
+          "x": 30,
+          "y": 73,
+          "label": "Soft Travel Bag",
+          "description": "The big leather bag has room for a weekend."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Brown Felt Hat",
+          "description": "The wide hat puts the whole face in shadow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 31,
+          "label": "Shining Pile",
+          "description": "The rust red jacket shines where the pile is bent."
+        },
+        {
+          "x": 45,
+          "y": 68,
+          "label": "Trousers Like a Blanket",
+          "description": "The thick wool trousers end above the ankle."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Orange Felt Pot",
+          "description": "The tall hat looks like a flowerpot upside down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 33,
+          "label": "Dark Corduroy Coat",
+          "description": "The long coat has a high back and big lapels."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Shirt of the Same Colour",
+          "description": "A buttoned top repeats the dark brown of the coat."
+        },
+        {
+          "x": 52,
+          "y": 86,
+          "label": "Riding Boots",
+          "description": "The brown leather boots give a little light below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Small Brown Check",
+          "description": "The jacket has the fine check of old country suits."
+        },
+        {
+          "x": 44,
+          "y": 58,
+          "label": "Skirt to the Knee",
+          "description": "The narrow skirt is cut from the same cloth."
+        },
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Hat Over the Eyes",
+          "description": "The brim falls so low that nobody can look in."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 45,
+          "label": "Dark Green Pile",
+          "description": "The big coat has no collar and no visible seams."
+        },
+        {
+          "x": 53,
+          "y": 81,
+          "label": "Speckled Trousers",
+          "description": "Light and dark threads are twisted together in the wool."
+        },
+        {
+          "x": 49,
+          "y": 5,
+          "label": "Tweed Cap",
+          "description": "The round cap uses the cloth of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 47,
+          "label": "One Piece of Wool",
+          "description": "The knitted suit goes from the neck to the ankle."
+        },
+        {
+          "x": 29,
+          "y": 73,
+          "label": "Green Leather Sack",
+          "description": "The soft bag folds together under its own weight."
+        },
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Heavy Chain",
+          "description": "A thick light chain is the only jewellery here."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Buttoned Jacket",
+          "description": "The short jacket sits like the upper part of a uniform."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "One Deep Fold",
+          "description": "A single fold opens the straight skirt in front."
+        },
+        {
+          "x": 48,
+          "y": 7,
+          "label": "Small Brim",
+          "description": "The knitted hat turns up its edge like a sailor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 32,
+          "label": "Round Shoulder",
+          "description": "The sleeve grows out of the coat without a seam."
+        },
+        {
+          "x": 57,
+          "y": 46,
+          "label": "Collar Without End",
+          "description": "The collar goes down along the whole open front."
+        },
+        {
+          "x": 54,
+          "y": 8,
+          "label": "Knitted Bell",
+          "description": "The ribbed hat covers the eyes and throws a shadow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 6,
+          "label": "Flat Black Hat",
+          "description": "The hat reminds us of riders in the south."
+        },
+        {
+          "x": 47,
+          "y": 19,
+          "label": "Golden Collar",
+          "description": "A small golden ornament closes the neck of the shirt."
+        },
+        {
+          "x": 62,
+          "y": 50,
+          "label": "Long Dark Coat",
+          "description": "The simple dark wool falls straight down to the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Scarf as Wide as a Coat",
+          "description": "The checked scarf hangs down to the knee."
+        },
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Row of Buttons",
+          "description": "Small dark buttons run down the checked shirt."
+        },
+        {
+          "x": 58,
+          "y": 76,
+          "label": "Check to the Floor",
+          "description": "The trousers repeat the large brown squares exactly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 6,
+          "label": "Checked Hood",
+          "description": "The hood is cut from the same thick wool."
+        },
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Rough Weave",
+          "description": "The threads are so thick that you can count them."
+        },
+        {
+          "x": 45,
+          "y": 95,
+          "label": "Shoes in Check",
+          "description": "Even the pointed shoes are covered with the cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 46,
+          "label": "Purple Velvet Coat",
+          "description": "The deep purple is nearly black in the folds."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Suit of Rough Tweed",
+          "description": "The brown weave looks like the bark of a tree."
+        },
+        {
+          "x": 52,
+          "y": 15,
+          "label": "Knotted Scarf",
+          "description": "A thin patterned scarf fills the open collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 5,
+          "label": "Hat With Flowers",
+          "description": "The little box hat has the pattern of the coat."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Blue Flowers",
+          "description": "Blue flowers and green leaves cover coat and dress."
+        },
+        {
+          "x": 46,
+          "y": 94,
+          "label": "Flowers on the Shoes",
+          "description": "The flat shoes disappear in the same pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 42,
+          "label": "Scarf of Cables",
+          "description": "The thick knitted scarf falls down to the knee."
+        },
+        {
+          "x": 41,
+          "y": 72,
+          "label": "Knitted Trousers",
+          "description": "The wide trousers are gathered above the ankle."
+        },
+        {
+          "x": 52,
+          "y": 8,
+          "label": "Loose Knitted Cap",
+          "description": "The thick cap folds softly down over the forehead."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 46,
+          "label": "Night Blue Coat",
+          "description": "The soft dark coat has a thin smooth edge."
+        },
+        {
+          "x": 59,
+          "y": 68,
+          "label": "Dark Grass",
+          "description": "Black leaves and stems grow over the long dress."
+        },
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Riding Hat",
+          "description": "The black hat with a flat top looks severe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/piana-aw24/piana-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Short Cream Jacket",
+          "description": "The curly wool stands a little away from the body."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Skirt Without Decoration",
+          "description": "The plain skirt widens slowly toward the knee."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Hat of Curly Wool",
+          "description": "The small hat has the same surface as the suit."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Loro Piana",
+    "designer": "In-house Design Team",
+    "era": "2020s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Class Distinctions and Signalling | Craft and Technology | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Knit & Jersey | Fur & Shearling",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering | Tailored Rigidity",
+    "format": "Salon Presentation | Lookbook",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Loro Piana was founded in 1924 as a wool business in the north of Italy. For a long time it only traded and wove cloth, and other houses sewed with it. Its own ready to wear began in the 1980s. The brothers Sergio and Pier Luigi led the company from the 1970s until 2013. Then LVMH bought 80 percent for two billion euros.\n\nFor the hundredth birthday there was a presentation in Milan in February 2024. The clothes stood on figures that did not move. Visitors also saw old sample books. The oldest one is from 1926.\n\nA striped charcoal wool was woven again after the first one and used for a double breasted suit. The thistle appears again and again, on brocade, on buttons and on pins for hats and collars. It has been part of the coat of arms of the house since 1951, because dried thistles were used to raise the soft surface of cashmere. The pins remember Sergio, who liked to fix his jackets with them.\n\nThere was wool from dark sheep in New Zealand and from an old Italian breed. At a kiosk in the city people could take thistles home for free.\n\nThe house does not name a designer for its clothes. The photographs come from its own look book, and we show 16 of them.",
+    "strategy": "Most luxury brands sell a name and look for a material. Loro Piana had the material and grew a name on it very slowly.\n\nThis order is the secret. The house weaves for itself and also for others, so it knows what the best wool in the world costs and it gets the first choice. There is no star designer who can leave or say something stupid in an interview. A sweater begins at about a thousand euros and a coat can cost more than ten thousand. In 2023 the sales reached around 2.4 billion euros, and the owner LVMH spoke of a record.\n\nThe birthday was used well. No big spectacle, no famous singer. Old sample books are the best advertising for a company that wants to say that it was here before fashion and will be here after it.\n\nBut then came two stories about the bottom of the business. In March 2024 an investigation reported from Lucanas in Peru, where the fibre of the vicuña comes from. A sweater for 9,050 dollars contained fibre for which the village received about 280. In July 2025 a court in Milan put the company under an administrator for a year, because it had not controlled workshops in which people were exploited. The house said that a supplier had hidden these workshops from it.\n\nOur verdict is therefore clear. The product is excellent and the model is one of the strongest in luxury. But who asks such prices in the name of quality must know each hand that touched the thing. If customers pay for a clear conscience, they should also receive one.",
+    "critique": "It is hard to say something bad about these clothes. That is exactly what makes us suspicious.\n\nLook 1 is a camel coat with a scarf of the same cloth, a brown hat and a big leather bag. Nothing is wrong with it. You could wear it in 1974 or in 2044. The person in it has never run for a bus. In look 8 the coat is even larger and has almost no details, and the hat hides the face. This is what money looks like when it does not want to be asked.\n\nThe hand of the material is present even in a photograph. In look 14 a mint green scarf with thick cables falls down like a warm waterfall. In look 12 purple velvet lies over rough tweed, and we find that daring for this house. Look 10 has a brown check from the neck to the shoe, and here the calm becomes nearly funny.\n\nThe hats are the surprise. There is a felt pot, a riding hat, a knitted bell. They give the clothes a bit of theatre, and sometimes too much of it. With the high boots in look 9 we are suddenly on a ranch that exists only in a magazine.\n\nOur objection goes deeper. All of this pretends to have no fashion, no message and no class. It says that it is just good wool. But quietness is a message too. It says that the others are loud. Someone who cannot pay for this coat will understand that very well.\n\nWould we take look 14 if somebody gave it to us? Yes, at once, and we would never wash it. The beauty is real. We only do not believe in its innocence.",
+    "theory": "Igor Kopytoff was an anthropologist. In 1986 he published an essay with a charming idea in the title, The Cultural Biography of Things. He asked what would happen if we wrote the life of an object as we write the life of a person.\n\nWhere was it born? Who made it? When was it goods, and when did it stop? A thing is not simply a commodity, he says. It is one only in certain parts of its life. No object has a fixed value or meaning that belongs to it for ever. People keep sorting it anew.\n\nTake the ring of your grandmother. In the shop it had a price. Then it was given away and became the only one in the world. If you sell it one day, it gets a price again, and it feels a little like betrayal.\n\nLoro Piana sells the second part of this life in advance. The coat in look 1 is new, but it comes with a century, with sample books and with thistles. We are told that it will soon be an heirloom. Studies of families have shown that things become special through use, through years and stories. Here the story is already sewn in when you pay, because a thing with a biography may cost more than a thing without one.\n\nBut a biography must be complete, or it is only an advertisement. The soft sweater also has a childhood. There was a wild animal in the mountains, a village that catches and shears it, and a price per kilo that sank over the years. This chapter was missing in the look book.\n\nKopytoff himself began with a much harder comparison. He thought about slaves, people who were turned into goods. Later scholars found it dangerous to put persons and things side by side in this way, and we agree that a coat has no suffering of its own. The people in its biography do. That is the reason to read the whole life and not only the last page."
+  },
+  "vibes": [
+    "quiet and plain",
+    "soft neutral colours",
+    "hometown and heritage",
+    "statement hats and headpieces",
+    "tartan and checks"
+  ],
+  "photo_credit": "Courtesy of Loro Piana",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/loro-piana/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Loro Piana Fall 2024 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2024-02-26",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/loro-piana"
+    },
+    {
+      "title": "Loro Piana Fall 2024 Ready-to-Wear, look book",
+      "publication": "Vogue Runway",
+      "date": "2024-02-26",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/loro-piana/slideshow/collection"
+    },
+    {
+      "title": "Loro Piana celebrates 100 years",
+      "publication": "Hypebeast",
+      "date": "2024-02",
+      "type": "article",
+      "url": "https://hypebeast.com/2024/2/loro-piana-100-years-fw24-milan-fashion-week-info"
+    },
+    {
+      "title": "Loro Piana’s quiet ascent to become LVMH’s Hermès",
+      "author": "Don-Alvin Adegeest",
+      "publication": "FashionUnited",
+      "date": "2025-03-14",
+      "type": "article",
+      "url": "https://fashionunited.in/news/fashion/loro-pianas-quiet-ascent-to-become-lvmhs-hermes/2025031449222"
+    },
+    {
+      "title": "Milan court orders judicial administration for Loro Piana",
+      "publication": "FashionUnited",
+      "date": "2025-07-14",
+      "type": "article",
+      "url": "https://fashionunited.com/news/fashion/milan-court-orders-judicial-administration-for-loro-piana/2025071467134"
+    },
+    {
+      "title": "L’inchiesta su come Loro Piana si rifornisce della sua lana più pregiata",
+      "publication": "Il Post",
+      "date": "2024-03-18",
+      "type": "article",
+      "url": "https://www.ilpost.it/2024/03/18/loro-piana-lana-vigogna-bloomberg/"
+    },
+    {
+      "title": "2023: new record year for LVMH",
+      "publication": "LVMH",
+      "date": "2024-01-25",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/2023-new-record-year-for-lvmh"
+    },
+    {
+      "title": "Animaux et objets marrons",
+      "author": "Julien Bondaz",
+      "publication": "Civilisations",
+      "date": "2012",
+      "type": "article",
+      "url": "https://journals.openedition.org/civilisations/3166"
+    },
+    {
+      "title": "The Storied Life of Singularized Objects",
+      "author": "Amber M. Epp and Linda L. Price",
+      "publication": "Journal of Consumer Research",
+      "date": "2010",
+      "type": "article",
+      "url": "https://ideas.repec.org/a/oup/jconrs/v36y2010i5p820-837.html"
+    }
+  ]
+}

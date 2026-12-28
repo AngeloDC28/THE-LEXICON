@@ -1,0 +1,419 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "margiela-ss09",
+  "title": "Maison Martin Margiela SS 2009",
+  "subtitle": "Twenty years without a face",
+  "year": 2009,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "For its twentieth birthday the house of Martin Margiela brought back its own old ideas and covered nearly every face with stockings, cloth or hair. There was a cake and a brass band. The designer himself stayed hidden, as always, and soon he was gone.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-01.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 24,
+          "label": "Confetti",
+          "description": "White paper falls over everybody at the end."
+        },
+        {
+          "x": 81,
+          "y": 61,
+          "label": "Black Dress in Front",
+          "description": "A wide dark collar opens above a short dress."
+        },
+        {
+          "x": 33,
+          "y": 59,
+          "label": "White Coats",
+          "description": "The crowd behind is dressed in white coats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 8,
+          "label": "Head in a Stocking",
+          "description": "Pale nylon is stretched over the head and folded."
+        },
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Twisted Black Cloth",
+          "description": "Dark shiny strips are wound around the upper body."
+        },
+        {
+          "x": 53,
+          "y": 44,
+          "label": "Puffed Skirt",
+          "description": "The short skirt stands out in large loose bubbles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-03.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 19,
+          "label": "Red Cloth",
+          "description": "One piece of red cloth falls over the whole head."
+        },
+        {
+          "x": 30,
+          "y": 27,
+          "label": "White Corner",
+          "description": "A pointed shoulder comes out at the side."
+        },
+        {
+          "x": 40,
+          "y": 53,
+          "label": "Uneven Hem",
+          "description": "The cloth hangs down to the knee in folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-04.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 24,
+          "label": "Pointed Shoulder",
+          "description": "The shoulder goes out into a sharp corner."
+        },
+        {
+          "x": 42,
+          "y": 32,
+          "label": "Red Strap",
+          "description": "The strap crosses the skin coloured body like a ribbon."
+        },
+        {
+          "x": 26,
+          "y": 69,
+          "label": "Dress Carried Along",
+          "description": "A red satin garment hangs from the strap like a bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Hair as a Helmet",
+          "description": "Smooth blond hair covers the head and the eyes."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Thick White Loops",
+          "description": "The short top is made from rows of fat yarn."
+        },
+        {
+          "x": 46,
+          "y": 52,
+          "label": "White Second Skin",
+          "description": "The tight white cloth goes down to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-06.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Jacket of Hair",
+          "description": "Long dark hair hangs down from both wide shoulders."
+        },
+        {
+          "x": 46,
+          "y": 44,
+          "label": "Bare Looking Suit",
+          "description": "The tight suit has the colour of skin."
+        },
+        {
+          "x": 42,
+          "y": 69,
+          "label": "Leg Into Shoe",
+          "description": "The cloth runs on over the foot without a break."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-07.jpg",
+      "hotspots": [
+        {
+          "x": 23,
+          "y": 22,
+          "label": "Letters on the Board",
+          "description": "Black letters cover the white board behind the figure."
+        },
+        {
+          "x": 43,
+          "y": 27,
+          "label": "Grey Ball of Hair",
+          "description": "The large spotted ball hides the complete human head."
+        },
+        {
+          "x": 39,
+          "y": 45,
+          "label": "Long T-Shirt",
+          "description": "The plain shirt has red words under the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 21,
+          "label": "Blond Ball",
+          "description": "A round light wig takes the place of the face."
+        },
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Raised Shoulder",
+          "description": "The white cloth stands up stiffly at the arm."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Narrow Belt",
+          "description": "A pale belt marks the waist of the bodysuit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Wig Like a Bush",
+          "description": "The huge round black wig swallows the whole head."
+        },
+        {
+          "x": 40,
+          "y": 32,
+          "label": "Sharp Jacket",
+          "description": "The strict black jacket has high pointed shoulders."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Extra Panel",
+          "description": "A flat piece of cloth hangs beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-10.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Flat Circle",
+          "description": "The top is a big black disc that hides the arms."
+        },
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Hair in Front",
+          "description": "Long brown hair falls forward over the head."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Trousers With Feet",
+          "description": "The brown cloth goes from the waist into the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-11.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Blue Bands",
+          "description": "Bright blue bands are wound around the body."
+        },
+        {
+          "x": 53,
+          "y": 20,
+          "label": "Wrapped Head",
+          "description": "A skin coloured stocking closes over the head."
+        },
+        {
+          "x": 51,
+          "y": 52,
+          "label": "Skin Coloured Suit",
+          "description": "Under the bands lies a smooth tight suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Holes in the Shirt",
+          "description": "Large oval holes open the black cloth in front."
+        },
+        {
+          "x": 45,
+          "y": 16,
+          "label": "Black Hood",
+          "description": "The black stocking leaves nothing of the head visible."
+        },
+        {
+          "x": 35,
+          "y": 24,
+          "label": "Stretched Shoulder",
+          "description": "The cloth is pulled over a hard corner."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Shiny Black",
+          "description": "The very short black dress shines like wet leather."
+        },
+        {
+          "x": 47,
+          "y": 39,
+          "label": "White Zip",
+          "description": "A light zip runs straight down the middle in front."
+        },
+        {
+          "x": 35,
+          "y": 23,
+          "label": "Caps on the Arms",
+          "description": "Small stiff caps stand out over the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/margiela-ss09/margiela-ss09-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Clean White Jacket",
+          "description": "The jacket has no visible buttons and a simple V."
+        },
+        {
+          "x": 36,
+          "y": 31,
+          "label": "Small Puffed Shoulder",
+          "description": "The narrow raised shoulder comes from the first collection."
+        },
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Folded Stocking",
+          "description": "The nylon lies in fine lines over the head."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Maison Margiela",
+    "designer": "Martin Margiela",
+    "era": "2000s",
+    "politics": "Against the Fashion System",
+    "theories": "Institutional Critique | Deconstructionist Logic (Derrida) | Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Technical & Stretch Fabrics | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Bodily Obfuscation | Trompe l'Oeil (Body Illusion) | Geometric Abstraction",
+    "format": "Runway | Theatrical Show",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Martin Margiela and Jenny Meirens founded their house in 1988. He came from Belgium and had worked for Jean Paul Gaultier. He did not come out for applause, and when somebody asked a question, the house answered as a group.\n\nThis show in Paris at the end of September 2008 closed twenty years and forty collections. In the same month the fashion museum in Antwerp had opened a large exhibition about the house.\n\nMany looks repeat older ideas. The jacket with narrow puffed shoulders belongs to the first collection. The pointed shoulders come from 2006. The wigs made into jackets go back to the 1990s. Instead of quoting them exactly, the house made them stranger.\n\nThe faces were hidden under nylon stockings, cloth and hair. One white bodysuit had a picture of jeans and a T-shirt printed on it. At the end there was a brass band, a walking birthday cake and a crowd in white lab coats.\n\nBefore the show people already said that Margiela wanted to stop. The house denied it. In December 2009 it announced that he had left. Years later he wrote that he could no longer bear the pressure of the trade.\n\nThese photographs were taken at the show, and the page where we found them does not name the photographer.",
+    "strategy": "How do you sell a birthday when the birthday child is not in the room? This house had practised it for twenty years.\n\nThe whole business was built on a missing person. No portrait, no bow, no answer signed with a personal name. It sounds like bad advertising. In fact it is very clever, because it makes the customer feel that he has found a secret. It also makes the designer replaceable, and that is the part which matters here.\n\nFor a company a star is a risk. He can get ill, he can become expensive, he can leave. When Margiela really left in 2009, the head of the company, Giovanni Pungetti, said that a team of 28 people would go on without a new creative director. No other famous house could have said this so calmly.\n\nSo the show had a second job. It put the archive on the runway and said that these ideas belong to the house. The shoulder, the wig, the circle, the print of another garment. Whoever works there next can use them like a kitchen uses its recipes.\n\nWe found no sales figures for this season, so we cannot say how much it earned.\n\nOur verdict is divided. As a plan for the brand it was smart, and the name still lives. But a recipe is not a cook. The last collections before the news were already received with disappointment, and later the house did hire a star after all, John Galliano. A secret works only as long as somebody is really behind the door.",
+    "critique": "This is a funny show about a sad thing, and we like it for both.\n\nIt starts with fear. A head in look 2 is wrapped in a stocking, and only red lips are painted on it. In look 3 a red cloth lies over the whole person, and one can see just an arm and two legs. No eyes look back. We notice how much we normally depend on them. Without a face we begin to look at a shoulder or at the way somebody walks.\n\nThen it becomes silly. In look 9 there is a wig as big as a bush, and under it a very correct black jacket. In look 10 the body is standing behind a flat black circle like a plate. These are good jokes, because they are made with real skill and with a straight face, or rather with none.\n\nBut is it fair to the women who wear it? We are not sure. They are anonymous, their heads are packed, and some of them wear almost nothing. A designer who hides himself does it by his own choice. The models did not choose it, and that is a difference which the show never mentions.\n\nWe also think that a best of is always a little lazy. The house was famous for not looking at its own monument, and here it walks around it for a whole evening.\n\nWhat saves it is the end. In look 1 the confetti falls, everybody comes out, and suddenly there are faces. After all the stockings it feels like fresh air, and it is the kindest moment that this cold house ever allowed itself.",
+    "theory": "Emmanuel Levinas was a French philosopher, born in Lithuania in 1905. In Totality and Infinity (1961) he asked where our duty toward other people begins. His answer is short. It begins in the face.\n\nHe does not mean the colour of the eyes. He means that somebody looks at me and interrupts me. I was busy with my own plans, and now there is a person who can be hurt. The face is naked, he says, it has no protection. It asks me not to kill, and it does so before I have thought about anything.\n\nEverybody has felt it in a small way. You pass a person who asks for money, and you look at your phone. Why the phone? Because you know that after one look into the face it would be harder to go on walking.\n\nNow put a stocking over it. In look 14 the white jacket is beautiful, and we study its shoulder like an object in a shop, because nothing looks back at us. In look 8 a blond ball sits where the person should be. The show makes us feel how easy it is to turn somebody into a thing. Fashion does this every day, only with more polite lighting.\n\nAnd it works in the other direction too. Margiela hid his own face so that people would talk about the clothes. He asked us for less, not for more.\n\nThere are limits. Levinas did not write about masks, and for him the face is more than the front of the head. A back or a hand can also call us. That is why the arm in look 3 is so touching. He also wrote about life and death, and this is an evening with a cake. We should not say that a wig is a crime. But when the faces come back at the end, we understand him better than after many pages."
+  },
+  "vibes": [
+    "covered or painted faces",
+    "hair as a statement",
+    "reshaped body",
+    "famous finale",
+    "fashion about fashion"
+  ],
+  "photo_credit": "Photographer not named, via Dazed",
+  "image_source": {
+    "name": "Dazed",
+    "url": "https://www.dazeddigital.com/fashion/article/1213/1/maison-martin-margiela-s-s-09"
+  },
+  "sources": [
+    {
+      "title": "Maison Martin Margiela Spring 2009 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2008-09-28",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2009-ready-to-wear/maison-martin-margiela"
+    },
+    {
+      "title": "Maison Martin Margiela S/S 09",
+      "publication": "Dazed",
+      "date": "2008",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/1213/1/maison-martin-margiela-s-s-09"
+    },
+    {
+      "title": "Maison Martin Margiela S/S 09 Resee",
+      "publication": "Dazed",
+      "date": "2008",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/1300/1/maison-martin-margiela-s-s-09-resee"
+    },
+    {
+      "title": "Maison Martin Margiela 20, the exhibition",
+      "publication": "MoMu Fashion Museum Antwerp",
+      "date": "2008-09-12",
+      "type": "catalogue",
+      "url": "https://www.momu.be/en/exhibitions/maison-martin-margiela-20-the-exhibition"
+    },
+    {
+      "title": "Martin Margiela no longer a part of Maison Martin Margiela",
+      "author": "Anna Cipollone",
+      "publication": "FASHION Magazine",
+      "date": "2009-12-08",
+      "type": "article",
+      "url": "https://fashionmagazine.com/style/martin-margiela-no-longer-a-part-of-maison-martin-margiela/"
+    },
+    {
+      "title": "Martin Margiela comes out of hiding for a rare statement",
+      "author": "Katherine Cusumano",
+      "publication": "W Magazine",
+      "date": "2018-10-12",
+      "type": "article",
+      "url": "https://www.wmagazine.com/story/why-martin-margiela-quite-fashion"
+    },
+    {
+      "title": "Emmanuel Levinas",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "date": "2025-09-29",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    }
+  ]
+}

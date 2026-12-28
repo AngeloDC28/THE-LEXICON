@@ -228,3 +228,8 @@ outcome is reasoned from what can be seen, and move on.
   roksanda-ss20, carzana-aw25, zinko-ss24, yuhan-wang-aw20,
   barragan-ss23). Where no figures exist for a label the text says so.
   218 shows on the new format.
+- 2026-12-28: round 32, ten new shows written in this format from the
+  start (prada-ss08, margiela-ss09, lourenco-aw10, alaia-ss22,
+  balenciaga-ss22, popova-ss24, byre-aw23, piana-aw24, cucinelli-ss26,
+  vuitton-ss24). Where no figures exist for a label the text says so.
+  228 shows on the new format.

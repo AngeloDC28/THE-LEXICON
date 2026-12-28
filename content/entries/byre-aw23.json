@@ -1,0 +1,462 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "byre-aw23",
+  "title": "Talia Byre AW 2023",
+  "subtitle": "No wedding bells, red tights",
+  "year": 2023,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Talia Byre showed in a wine bar in south London, by candlelight. She called the collection Sadie, Sadie and thought of women who do not behave. Twisted shirts, leather, leopard and bright red tights make good clothes look as if somebody had better plans.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Brown Leather Jacket",
+          "description": "The jacket is short, narrow and closed at the side."
+        },
+        {
+          "x": 51,
+          "y": 54,
+          "label": "Skirt With a Wave",
+          "description": "Below the hip the leather opens into a small wave."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Red Tights",
+          "description": "The red begins where the serious suit stops."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Crossed Stripes",
+          "description": "The stripes run in several directions over the blouse."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Folded Waist",
+          "description": "The waistband hangs down as if it were still open."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Striped Skirt",
+          "description": "The narrow skirt has a long opening at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Blue Jacket",
+          "description": "The seams stay visible and the edges are left rough."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "White Frill",
+          "description": "The frills of a white shirt look out in front."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Turning Skirt",
+          "description": "The seams of the skirt turn around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Three Openings",
+          "description": "The knitted vest closes only at a few points."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Full Red Skirt",
+          "description": "The cotton skirt is wide and full of deep folds."
+        },
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Twist at the Hip",
+          "description": "The cloth is turned here and falls to all sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 31,
+          "label": "Balloon Sleeve",
+          "description": "The pink sleeve becomes very big above the elbow."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Gathered Side",
+          "description": "The short dress is pulled together at the hip."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Red Again",
+          "description": "The red tights make the pink stripes louder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Bra on Top",
+          "description": "A leather bra lies over the plain black shirt."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Turned Down Waist",
+          "description": "The light waistband is folded out like a collar."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Long Side Slit",
+          "description": "The straight grey skirt is open at both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pale Ribs",
+          "description": "The ribs of the knit run around the body."
+        },
+        {
+          "x": 71,
+          "y": 60,
+          "label": "Little Leopard Bag",
+          "description": "The soft little bag ends in long pale tassels."
+        },
+        {
+          "x": 65,
+          "y": 80,
+          "label": "Scarf to the Floor",
+          "description": "The end of the scarf reaches nearly to the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 5,
+          "label": "Leopard Scarf",
+          "description": "The scarf covers the hair and is tied at the side."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Washed Out Spots",
+          "description": "The brown spots are printed softly, like an old photo."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Spots on the Leg",
+          "description": "The same pattern runs down into the white shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 4,
+          "label": "Knitted Hood",
+          "description": "The dark hood has a small peak above the forehead."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Dark Blue Knit",
+          "description": "Two kinds of ribs meet in the middle of the dress."
+        },
+        {
+          "x": 58,
+          "y": 80,
+          "label": "Crooked Hem",
+          "description": "The dress is longer on one side than on the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Long Wool Coat",
+          "description": "The coat is narrow above and very wide below."
+        },
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Orange Hood",
+          "description": "A bright thin hood shines out of the dark coat."
+        },
+        {
+          "x": 39,
+          "y": 43,
+          "label": "Orange Cuff",
+          "description": "The same orange looks out at the end of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Fine Pinstripes",
+          "description": "The jacket bends the thin lines around the waist."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Leather Trousers",
+          "description": "The dark red leather is wide and softly creased."
+        },
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Flap on the Chest",
+          "description": "A loose flap crosses the front above the chest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Slanted Stripes",
+          "description": "The stripes run across the shirt and not down."
+        },
+        {
+          "x": 53,
+          "y": 56,
+          "label": "Leather Frill",
+          "description": "A tiny leather skirt looks out below the shirt."
+        },
+        {
+          "x": 53,
+          "y": 76,
+          "label": "Pale Purple Tights",
+          "description": "The tights take up the soft purple of the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 40,
+          "label": "Leather Scarf",
+          "description": "The scarf is made of the same leather as the top."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Wide Dark Trousers",
+          "description": "The leather is gathered at the waist like pyjamas."
+        },
+        {
+          "x": 73,
+          "y": 66,
+          "label": "Pouch With Tassel",
+          "description": "The leather bag hangs down like an old purse."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Shirt Out of Line",
+          "description": "The front of the shirt closes far to the side."
+        },
+        {
+          "x": 63,
+          "y": 54,
+          "label": "Sharp Point",
+          "description": "The shirt ends in a point over the short skirt."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Tights With Texture",
+          "description": "The red tights have a fine pattern of small dots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Shiny Black Top",
+          "description": "The leather is gathered over the chest like cloth."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Blue Skirt",
+          "description": "The skirt bends to one side at the knee."
+        },
+        {
+          "x": 51,
+          "y": 91,
+          "label": "Thin White Straps",
+          "description": "The light sandals are only a few narrow bands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/byre-aw23/byre-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Tight Green Dress",
+          "description": "The green dress is pulled over a complete shirt."
+        },
+        {
+          "x": 36,
+          "y": 32,
+          "label": "Pink Sleeve",
+          "description": "The big striped sleeve comes out beside the strap."
+        },
+        {
+          "x": 59,
+          "y": 87,
+          "label": "Green Tail",
+          "description": "A loose end of the dress hangs behind the leg."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Talia Byre",
+    "designer": "Talia Byre",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Feminist Theory & the Gaze | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Wool & Tweed | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Radical Asymmetry | Anatomical Interaction",
+    "format": "Runway | Site-Specific"
+  },
+  "notes": {
+    "provenance": "The designer Talia Lipkin-Connor finished Central Saint Martins in 2020 and works in London. Her family comes from Liverpool and from tailoring. She named her label after the shop of a great uncle, Lucinda Byre. It stood in Bold Street in Liverpool from 1964 to 1982 and was a meeting place for many people.\n\nThis show took place on a Sunday evening in February 2023 at Lant Street Wines in Southwark. Jermaine Gallacher, who makes and sells furniture, had arranged the room. There were candles, and only a small number of guests, among them family and friends.\n\nThe collection is called Sadie, Sadie, after a song from Funny Girl. In the song a woman is very proud that she is married now. Byre turned it around. She thought of women who do not follow the rules, for example Mrs Robinson from The Graduate.\n\nBefore this season she was known for knitwear in soft colours. Now there was leather, wool, striped cotton and a cloth against the rain. The leopard pattern was printed by hand with a screen on wool and cashmere. In the family there is an old leopard cardigan which four generations have worn. The strong colours come from a painting by Helen Frankenthaler, Jacob's Ladder of 1957.\n\nWe show 16 of the looks.",
+    "strategy": "Here is a label that does not try to be bigger than it is. In fashion that is almost a secret weapon.\n\nA wine bar has chairs, light and something to drink already. So the show was surely not expensive, and still it was counted among the best of the week. The guests sat close and could see the stitches. Earlier she had used a fish restaurant in the City, so this is a method and not an accident.\n\nThe product is well chosen. A shirt with a twist, a leather jacket, a dress that can be worn to the office with a little courage. These are things that a shop can explain in one sentence. Moving away from pastel knitwear was also right, because many young labels in London were living from the same tight little cardigans.\n\nThe shops on her official page are few but good, such as Browns and H Lorenzo. She also says that her clothes should be repaired and passed on. That is a nice thought, but a small company can only live from it if the first price is high enough. We found no sales figures, so we cannot tell if it is.\n\nOur verdict is positive with one worry. The story of the family is warm and true, and nobody can copy it. But it can be told only so many times. The next step should be one piece which everybody knows by her name, maybe the slanted striped shirt. A shop from 1964 is a good root. It is not yet a tree.",
+    "critique": "We would like to have a drink with the women in this collection. We would also hide our good glasses.\n\nEverything is a little bit wrong, and always on purpose. In look 14 the striped shirt is cut so that it closes far on the side, and it ends in a point. In look 2 the waist of the skirt is folded down like somebody who got dressed in a taxi. In look 6 a leather bra sits on top of a simple black shirt. No single thing is mad. Together they tell us that this person arrived late and is not sorry.\n\nAnd then the red tights. They come back again and again, under brown leather, under blue cotton, under a white shirt. It is the cheapest idea of the evening and the best one. Without them look 3 would be a suit for a job interview.\n\nThe leopard in look 8 covers the figure from the scarf to the shoes. We know that this print is in every second shop. Here it is washed out and a bit tired, like something from an aunt, and so it becomes tender.\n\nWhat does not convince us are the long knitted looks. Look 7 is pretty, but a pale ribbed dress with a scarf can be found in many places, and nobody in it would break a rule.\n\nShe talks of women who refuse. The clothes are braver at the edges than in the middle, and often a tidy dress remains if you take away the tights. We hope that next time the refusal goes right through the cloth. The way she cuts, she could do it.",
+    "theory": "Kathleen Rowe is a scholar of the screen. In 1995 she published The Unruly Woman, and it is a serious book about women who are too much. Too loud, too large, too funny.\n\nHer examples are Miss Piggy, the actress Mae West and the comedian Roseanne. What do a puppet, a star and a housewife from the television have in common? They take up space. They laugh loudly and speak when nobody asked them. Society finds this ridiculous and a bit frightening. Rowe finds it useful. A woman who makes a spectacle of herself, she argues, decides herself what there is to see. She is not only somebody's object. She has wishes of her own and says so.\n\nWe all know the aunt who laughs so loudly in the restaurant that the other tables turn around. The family is ashamed. Twenty years later she is the only person from that dinner whom anyone remembers.\n\nThe heroine of this show has the same talent. The red tights in look 1 are a loud laugh under a very polite leather suit. In look 16 a tight green dress is pulled over a puffed pink shirt, and the sleeves escape on both sides because the dress is not able to hold them. It is a picture of somebody who does not fit in, and who likes it.\n\nBut Rowe wrote about big voices and also about big bodies. On this runway we see slim young women who walk quietly in a row. That is a mild form of disorder. It is unruly for London in February and not for Miss Piggy.\n\nLater scholars took the idea further, for example to Black women on the comedy stage who used their loud voices against racism. There the laughter had to do real work. A leopard scarf does not have to do that. It can only remind us to laugh along with the right person."
+  },
+  "vibes": [
+    "family and memory",
+    "everyday places recreated",
+    "clashing mixes",
+    "hometown and heritage",
+    "animals and nature"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/talia-byre/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Talia Byre Fall 2023 Ready-to-Wear Collection",
+      "author": "Alex Kessler",
+      "publication": "Vogue Runway",
+      "date": "2023-02-19",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/talia-byre"
+    },
+    {
+      "title": "Talia Byre Fall 2023 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-02-19",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/talia-byre/slideshow/collection"
+    },
+    {
+      "title": "Unconventional and noteworthy shows from London Fashion Week",
+      "publication": "Dezeen",
+      "date": "2023-02-24",
+      "type": "article",
+      "url": "https://www.dezeen.com/2023/02/24/unconventional-noteworthy-shows-london-fashion-week-roundups/"
+    },
+    {
+      "title": "The very best collections from London Fashion Week",
+      "publication": "AnOther",
+      "date": "2023-02",
+      "type": "review",
+      "url": "https://www.anothermag.com/fashion-beauty/14687/the-very-best-collections-from-london-fashion-week"
+    },
+    {
+      "title": "Talia Byre: new romance",
+      "publication": "INDIE Magazine",
+      "date": "2023-08",
+      "type": "interview",
+      "url": "https://www.indie-mag.com/2023/08/talia-byre-new-romance/"
+    },
+    {
+      "title": "Talia Byre, designer profile",
+      "publication": "London Fashion Week",
+      "type": "catalogue",
+      "url": "https://londonfashionweek.co.uk/designers/talia-byre"
+    },
+    {
+      "title": "Feminist comedy and the unruly woman",
+      "author": "Linda Mizejewski",
+      "publication": "Jump Cut",
+      "date": "2018",
+      "type": "article",
+      "url": "https://www.ejumpcut.org/archive/jc58.2018/MizejewskiFeministCom/index.html"
+    }
+  ]
+}

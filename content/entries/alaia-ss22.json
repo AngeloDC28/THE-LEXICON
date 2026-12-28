@@ -1,0 +1,443 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "alaia-ss22",
+  "title": "Alaïa SS 2022",
+  "subtitle": "A new hand in an old street",
+  "year": 2022,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Pieter Mulier was the first designer at Alaïa after the death of its founder. He held his first show in the Paris street where the house began. Hoods, knit, wide belts and moulded leather show how carefully he had looked at the past.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-01.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 45,
+          "label": "Loose Black Jacket",
+          "description": "The jacket has a deep front and hangs open below."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Strap With Studs",
+          "description": "The strap crosses the chest like a piece of jewellery."
+        },
+        {
+          "x": 36,
+          "y": 70,
+          "label": "Round Hard Bag",
+          "description": "The small bag hangs very low beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Belt Like a Corset",
+          "description": "Several thin buckles close the broad black leather."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Pleats in Motion",
+          "description": "The knitted pleats jump away from the narrow waist."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Cut Leather Boots",
+          "description": "The high boots are open and full of small teeth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Two Drawn Curves",
+          "description": "Thin light lines run over the chest and the waist."
+        },
+        {
+          "x": 35,
+          "y": 44,
+          "label": "Wide Sleeve",
+          "description": "The sleeve opens over a glove with a fringe."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Studded Boots",
+          "description": "The black leather is cut out along the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "The Curves Again",
+          "description": "The same drawing returns here on dark purple."
+        },
+        {
+          "x": 35,
+          "y": 78,
+          "label": "Half Moon Bag",
+          "description": "The soft black bag hangs open like a shell."
+        },
+        {
+          "x": 56,
+          "y": 52,
+          "label": "Short Swinging Hem",
+          "description": "The tight dress ends in one small wave."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Long Pink Dress",
+          "description": "The thin cloth lies on the body and falls straight."
+        },
+        {
+          "x": 35,
+          "y": 46,
+          "label": "Slipped Wrap",
+          "description": "The pink wrap has fallen from the shoulders to the arms."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Tight Pink Cap",
+          "description": "The cap covers all the hair in the same colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 23,
+          "label": "Scarf and Top in One",
+          "description": "The pale pink cloth covers the hair and the chest."
+        },
+        {
+          "x": 51,
+          "y": 35,
+          "label": "White Belt With Holes",
+          "description": "The leather is cut out like lace and closed with buckles."
+        },
+        {
+          "x": 27,
+          "y": 67,
+          "label": "Dark Red Bag",
+          "description": "The bag is flat and closed with a long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 44,
+          "label": "Grey Wool Coat",
+          "description": "The simple large coat protects the bright colours below."
+        },
+        {
+          "x": 55,
+          "y": 34,
+          "label": "Red Corset Belt",
+          "description": "The shiny red leather has a pattern of small holes."
+        },
+        {
+          "x": 52,
+          "y": 5,
+          "label": "Pink Hood",
+          "description": "The hood leaves only the front of the head free."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "White Clouds",
+          "description": "Long soft hair makes the shoulders very wide."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Short Pale Skirt",
+          "description": "The simple skirt has a rough and dry surface."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Matching Cap",
+          "description": "The white cap is closed tightly around the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Mint Green Coat",
+          "description": "The coat is made of long hair and has no edges."
+        },
+        {
+          "x": 64,
+          "y": 20,
+          "label": "Huge Collar",
+          "description": "The collar climbs up beside the head like a wave."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Flat Black Shoe",
+          "description": "The pointed shoe is held by a thin band."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-10.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 16,
+          "label": "Hood of Denim",
+          "description": "The hood falls into a deep collar at the front."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Braided Belt",
+          "description": "The broad black belt is tied with thin cords."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Simple Blue Jeans",
+          "description": "The straight trousers are cut close and end above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 46,
+          "label": "Spotted Coat",
+          "description": "The black and white coat reaches almost to the foot."
+        },
+        {
+          "x": 62,
+          "y": 24,
+          "label": "Broad Lapel",
+          "description": "The big soft collar lies open on the shoulder."
+        },
+        {
+          "x": 52,
+          "y": 92,
+          "label": "Red Shoes",
+          "description": "Small dark red shoes shine under the long coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "White Cuts",
+          "description": "Pointed white forms cross the dress from both sides."
+        },
+        {
+          "x": 61,
+          "y": 71,
+          "label": "Threads of Knit",
+          "description": "The white strips become fringes that swing at the side."
+        },
+        {
+          "x": 51,
+          "y": 19,
+          "label": "High Neck",
+          "description": "The first stripes begin directly under the high collar."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Leather Without Straps",
+          "description": "The top stands by itself and holds the body."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "No Decoration",
+          "description": "The black surface has only a few quiet seams."
+        },
+        {
+          "x": 50,
+          "y": 83,
+          "label": "Bell at the Hem",
+          "description": "Below the knee the hard leather opens a little."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 6,
+          "label": "Hood With Studs",
+          "description": "Small round studs sit on the tight black hood."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Large White Sleeve",
+          "description": "The white sleeve hangs loose beside the black dress."
+        },
+        {
+          "x": 50,
+          "y": 84,
+          "label": "Studs at the Ankle",
+          "description": "A narrow band of studs closes the leg above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/alaia-ss22/alaia-ss22-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Row of Small Windows",
+          "description": "Narrow openings run from the neck to the waist."
+        },
+        {
+          "x": 47,
+          "y": 5,
+          "label": "Scalloped Edge",
+          "description": "The black cap ends in small round teeth."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Quiet Train",
+          "description": "The velvet dress lies on the ground behind."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Azzedine Alaïa",
+    "designer": "Pieter Mulier",
+    "era": "2020s",
+    "politics": "The Body | Class & Taste",
+    "theories": "Narrative Curation | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Leather & Skins | Denim",
+    "geography": "Paris",
+    "anatomy": "Anatomical Interaction | Linear Elongation | Suspended Drape",
+    "format": "Street Show | Runway",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Azzedine Alaïa died in 2017. For more than three years the house had no new head. Then the owner, the Swiss group Richemont, chose Pieter Mulier from Belgium. For many years he had been the right hand of Raf Simons, at Jil Sander, at Dior and at Calvin Klein, and he was known mostly inside the trade.\n\nHe showed in early July 2021 in the rue de Moussy in Paris. The first shop of the house was in this street, and today the foundation of the founder is there. Chairs stood on both sides of the road and the models walked in the middle, in the evening light.\n\nNine looks belonged to the couture and the rest was ready to wear. The season had its own name, Winter Spring, because the clothes would come to the shops between December and May.\n\nMulier went back to the basic ideas of the house. There were hoods, tight knits, leggings somewhere between cycling shorts and stockings, and broad belts with holes. One long strapless dress was moulded from three layers of leather, and the leather came from a single hide. He said that he wanted Alaïa to be open to more people, and that it should be the opposite of sportswear.\n\nHe stayed for five years and left in 2026.",
+    "strategy": "What do you do with a house whose founder was its face and its hands? You can hire a star, or you can wait for somebody who knows how to listen.\n\nThe owner waited a long time, and this patience was good business. A quick star would have brought noise and perhaps destroyed the thing. Mulier brought knowledge and no big name. For the price of one modest man they got somebody who had seen three large houses from the inside.\n\nThe first show was cheap and precious together. A street surely costs less than a palace. But it was the right street, and every guest understood it without a press text. He also kept the name of the founder in the first place and his own in the second.\n\nThen came the part that earns money. The house became known again for things you can buy without a fitting, flat ballet shoes and a long narrow bag called Le Teckel. Richemont does not publish a number for Alaïa alone. But in the last months of 2024 its fashion houses together grew by 7 percent, and the group named Alaïa as one of the reasons. For such a small house it is a compliment to be named at all.\n\nOur verdict is that this is one of the best handovers of the decade. The danger comes now. The shoes are easy to copy, and the man who made them wanted has gone. The house has learned that it can live without its founder. Next it must learn that it can live without Mulier.",
+    "critique": "We were afraid of this one. A great name, a dead master, a new man who has to be respectful. Usually that ends in a museum with better shoes.\n\nIt did not. The first thing we notice is the skin of the street. The stones are uneven, the guests sit near enough to touch a sleeve. And in this ordinary place comes look 6, with a pink scarf as a hood, a white belt full of holes and purple leggings. It is elegant and slightly mad.\n\nMulier understood that Alaïa was never about nakedness. It was about holding. In look 2 a broad leather belt closes the waist, and from there the pleated skirt jumps away. In look 3 two thin curves are drawn on a dark blue top, and they describe a body without showing it.\n\nLook 13 is the masterpiece. Black leather without any decoration stands around the body like a vase. You forget to ask how one gets into it.\n\nNot everything has this calm. The mint green coat in look 9 is as big as a tent, and next to the exact pieces it looks like a guest from another party. The denim suit in look 10 is good, but it is there because somebody must sell jeans.\n\nWe also ask for whom this is made. He wanted to be open to many people. But a cloth that follows every line of the body is only friendly to those who like their lines. In this street we see mostly one kind.\n\nStill, it is a first show with manners and with nerve, and that combination is rare.",
+    "theory": "T. S. Eliot was a poet, and in 1919 he wrote a short essay with the title Tradition and the Individual Talent. It is directed against people who praise only what is new.\n\nWe like to say that an artist is good because he is different from everybody before him. Eliot turns it around. The best parts of a work may be those in which the dead speak most strongly. But tradition is not something you simply receive. You have to work for it, and you need a feeling for the past that is still present today.\n\nThen comes his finest thought. All the existing works stand in an order, like books on a shelf. When a really new one arrives, the others have to move a little. So the present changes the past, too.\n\nYou know it from families. A grandchild laughs in a certain way, and suddenly everybody remembers how the grandfather laughed. He laughed like that all his life, but only now it means something.\n\nMulier does this at Alaïa. The hood is an old idea of the house. In look 10 it is made from blue denim, and because it is so ordinary there, we see that the old hoods were also practical and not only like a statue. Look 3 draws the famous curves with a thin line, and afterwards we look at the old dresses and discover the line in them.\n\nEliot also said that the artist must give up his own personality, again and again. For a man who had stood behind somebody else for so many years this sounds almost like a job description.\n\nNot everybody accepts the essay. Who decides which books stand on the shelf? Eliot thought mostly of Europe and mostly of men. A tradition is never only a treasure. It is also a door with somebody standing in front of it."
+  },
+  "vibes": [
+    "first show at a house",
+    "corsets and cages",
+    "gyms, halls and streets",
+    "short and tight",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Courtesy of Alaïa",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/azzedine-alaia/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alaïa Spring 2022 Ready-to-Wear Collection",
+      "author": "Sarah Mower",
+      "publication": "Vogue Runway",
+      "date": "2021-07-05",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/azzedine-alaia"
+    },
+    {
+      "title": "Alaïa Spring 2022 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2021-07-05",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/azzedine-alaia/slideshow/collection"
+    },
+    {
+      "title": "Pieter Mulier brings the heat to Alaïa",
+      "author": "Alison S. Cohn",
+      "publication": "Harper’s Bazaar",
+      "date": "2021-07-06",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/pieter-mulier-brings-heat-ala-185800312.html"
+    },
+    {
+      "title": "Pieter Mulier exits Alaïa",
+      "publication": "Vogue Scandinavia",
+      "date": "2026",
+      "type": "article",
+      "url": "https://www.voguescandinavia.com/articles/pieter-mulier-exits-alaia"
+    },
+    {
+      "title": "Sales for the third quarter ended 31 December 2024",
+      "publication": "Richemont",
+      "date": "2025",
+      "type": "press-release",
+      "url": "https://www.richemont.com/news-media/press-releases-news/richemont-reports-strong-performance-with-sales-up-10-for-its-third-quarter-ended-31-december-2024/"
+    },
+    {
+      "title": "Pieter Mulier leaves Alaïa",
+      "author": "Julia Garel",
+      "publication": "FashionUnited",
+      "date": "2026-01-30",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/people/pieter-mulier-leaves-alaia/2026013086028"
+    },
+    {
+      "title": "Tradition and the Individual Talent",
+      "author": "T. S. Eliot",
+      "publication": "Poetry Foundation",
+      "date": "1919",
+      "type": "article",
+      "url": "https://www.poetryfoundation.org/articles/69400/tradition-and-the-individual-talent"
+    }
+  ]
+}

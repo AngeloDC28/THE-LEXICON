@@ -1,0 +1,465 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-ss24",
+  "title": "Louis Vuitton Menswear SS 2024",
+  "subtitle": "A singer gets a bridge",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Pharrell Williams, a musician, became head of menswear at Louis Vuitton and took over a famous bridge in Paris for his first show. The checkerboard of the house became camouflage. A billion views followed, and a discussion about what a designer is.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Pale Clean Suit",
+          "description": "The jacket is long and has only a few quiet lines."
+        },
+        {
+          "x": 67,
+          "y": 42,
+          "label": "Bag Under the Arm",
+          "description": "The dark leather bag is carried like a rugby ball."
+        },
+        {
+          "x": 46,
+          "y": 86,
+          "label": "Pixel Boots",
+          "description": "The rubber boots show the camouflage made of small squares."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Damouflage",
+          "description": "The old check of the house turns into army colours."
+        },
+        {
+          "x": 34,
+          "y": 68,
+          "label": "Small Trunk",
+          "description": "The little case has the same squares as the suit."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Trousers in Pixels",
+          "description": "The pattern goes on down to the black shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Fine Grey Check",
+          "description": "The checkerboard is woven so finely that it nearly disappears."
+        },
+        {
+          "x": 73,
+          "y": 66,
+          "label": "Black Trunk",
+          "description": "The hard case has white corners and a leather handle."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Suit With Shorts",
+          "description": "The wide shorts are cut from the cloth of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Checked Beret",
+          "description": "The white and green check sits high on the head."
+        },
+        {
+          "x": 62,
+          "y": 28,
+          "label": "Short Camouflage Jacket",
+          "description": "The jacket stops at the waist and shows the belt."
+        },
+        {
+          "x": 51,
+          "y": 54,
+          "label": "Plain Green Shorts",
+          "description": "The simple shorts calm down the wild pattern above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Shining Bomber Jacket",
+          "description": "The bright green satin has folds like crushed foil."
+        },
+        {
+          "x": 49,
+          "y": 59,
+          "label": "Printed Shorts",
+          "description": "Dark branches seem to grow over the green cloth."
+        },
+        {
+          "x": 44,
+          "y": 85,
+          "label": "Mint Boots",
+          "description": "The high boots are smooth and without any pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 36,
+          "label": "Pixels in Fur",
+          "description": "The squares are put together from soft coloured pieces."
+        },
+        {
+          "x": 73,
+          "y": 60,
+          "label": "Case in Camouflage",
+          "description": "The small trunk repeats the pattern in leather."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Narrow Dark Trousers",
+          "description": "The plain trousers leave all the noise to the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Bleached Squares",
+          "description": "The blue denim is divided into light and dark points."
+        },
+        {
+          "x": 48,
+          "y": 9,
+          "label": "High Knitted Cap",
+          "description": "The cap takes up the blue squares once more."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Loose Jeans",
+          "description": "The wide trousers fall in folds over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 46,
+          "label": "Wine Red Trench Coat",
+          "description": "A dark check covers the long coat from top to bottom."
+        },
+        {
+          "x": 62,
+          "y": 55,
+          "label": "Yellow Speedy",
+          "description": "The old travel bag gets the colours of a taxi."
+        },
+        {
+          "x": 68,
+          "y": 37,
+          "label": "Rolled Blanket",
+          "description": "A thick green knit is carried over the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Rugby Shirt in Leather",
+          "description": "Wide red and black bands cross the heavy shirt."
+        },
+        {
+          "x": 71,
+          "y": 63,
+          "label": "Bag Like Paper",
+          "description": "The leather bag has the shape of a shopping bag."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Leather Shorts",
+          "description": "The shorts mix dark red and blue squares."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 46,
+          "label": "Coat in Large Check",
+          "description": "The big squares are woven in yellow and dark blue."
+        },
+        {
+          "x": 70,
+          "y": 71,
+          "label": "Green Travel Bag",
+          "description": "The check becomes loud and bright on the old bag."
+        },
+        {
+          "x": 51,
+          "y": 7,
+          "label": "Blue Cap",
+          "description": "The cap has the same check in two blues."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 24,
+          "label": "Hat With Long Flaps",
+          "description": "The flaps hang down over the chest like a scarf."
+        },
+        {
+          "x": 63,
+          "y": 54,
+          "label": "Green and Brown Check",
+          "description": "The open coat has squares as large as a hand."
+        },
+        {
+          "x": 76,
+          "y": 62,
+          "label": "Red Checked Pouch",
+          "description": "The small red bag has a strap of light leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Letters Like a Fairground",
+          "description": "Fat green letters stand out from the blue jacket."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Printed Blue Trousers",
+          "description": "The blue colours run into each other like paint."
+        },
+        {
+          "x": 27,
+          "y": 36,
+          "label": "Words on the Sleeve",
+          "description": "The letters go on over the arms of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 44,
+          "label": "City in Pixels",
+          "description": "A bridge and houses are built from small squares."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Green Like Water",
+          "description": "Light green waves cover the long straight lower part."
+        },
+        {
+          "x": 74,
+          "y": 68,
+          "label": "Black and White Bag",
+          "description": "The bag carries a picture of the city as well."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "LVers",
+          "description": "The white letters join the logo with the word lovers."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Plain Black Trousers",
+          "description": "The trousers are wide and have no pattern at all."
+        },
+        {
+          "x": 72,
+          "y": 35,
+          "label": "Patch on the Sleeve",
+          "description": "A round white sign sits on the blue leather sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Wood in Denim",
+          "description": "The blue lines look like the grain of a board."
+        },
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Round Case on a Chain",
+          "description": "A small round case hangs from the belt."
+        },
+        {
+          "x": 57,
+          "y": 73,
+          "label": "Matching Jeans",
+          "description": "The same wavy lines run down along the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss24/vuitton-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 30,
+          "label": "College Jacket",
+          "description": "The red wool jacket has white leather sleeves."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "The Classic Bag",
+          "description": "The soft Speedy wears the brown monogram of the house."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Pleated Shorts",
+          "description": "The black shorts swing like a skirt while walking."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "designer": "Pharrell Williams",
+    "era": "2020s",
+    "politics": "Race & Representation | Class & Taste",
+    "theories": "Consumer Culture & Capitalism | The Society of the Spectacle (Debord) | Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Denim | Leather & Skins | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Geometric Abstraction",
+    "format": "Runway | Site-Specific | Live Performance",
+    "moment": "Debut | New Creative Director"
+  },
+  "notes": {
+    "provenance": "Virgil Abloh was the first Black designer of menswear at Louis Vuitton. He died in 2021. Early in 2023 the house gave his place to Pharrell Williams, who had been famous as a musician and producer for more than twenty years. Pietro Beccari, the new head of the company, had chosen him.\n\nThe first show was on 20 June 2023 on the Pont Neuf in Paris. The stones of the bridge were covered with a golden checkerboard, and the guests came by boat over the river. Among them were Beyoncé, Rihanna, Zendaya and Kim Kardashian. A gospel choir from Virginia, Voices of Fire, sang a new song. Virginia is the home of Williams. At the end Jay-Z gave a concert.\n\nThe most important pattern is called Damouflage. It mixes the old Damier check of the house with camouflage, in square points like an early computer game. The artist ET designed pictures of this kind. Henry Taylor painted small portraits, and they were embroidered on suits. Bags came in many bright colours, among them a very soft Speedy which remembers the copies from Canal Street in New York. Some trunks drove by on a small open car.\n\nWilliams dedicated the show to Abloh.\n\nThese photographs show 16 of more than seventy looks.",
+    "strategy": "Why would the largest luxury brand in the world give a department to a man who is known for songs and not for jackets? Because the jacket was not the problem.\n\nLouis Vuitton has excellent studios. They can make everything. What a company of this size needs is attention, each season again and in every country. Williams had it already. He also had friends, and they sat in the front row for the price of a boat ride.\n\nThe result can be counted. The videos of the show had 775 million views on the channels of the house, and another 300 million on those of the press. The show before it had reached 441 million altogether. The fashion and leather group of LVMH, of which Louis Vuitton is the biggest part, grew by 14 percent in 2023. It would be silly to say that one evening did this. But it surely did not hurt.\n\nThe products were also ready. Look at the bags. The old Speedy came in red, green and yellow, in soft leather, and even somebody who does not care for menswear could want it. A check with a new name can be printed on nearly everything.\n\nThere is a risk in it. A star has other work, and one day he will have less time. And when the show becomes a concert, the next one must be a bigger concert. That is expensive even for this house.\n\nOur verdict is yes, with a small stomach ache. It is the most effective hiring of these years. It has also told all young designers that ten years at a cutting table count less than a good telephone book.",
+    "critique": "We wanted to be strict with him. Then the choir began to sing, and it became difficult.\n\nSo let us turn off the sound and look at the clothes. The idea of the pixels is good. In look 2 a serious suit falls apart into small squares, green, brown and white, and it is at the same time military and a children's game. In look 7 the denim is bleached in these squares, and it looks like the sky on an old screen. It is a pattern which knows our time, and it also belongs to the house.\n\nThe tailoring is better than people had expected. Look 1 is a pale suit with short trousers, very clean and a little shy. We believe that good hands in the studio helped, and that is no shame.\n\nBut there are so many things. A trunk, a cap, a bag, another bag and a belt. In look 9 two leather shopping bags are carried on one side. After thirty looks we had the feeling of walking through an airport shop with a very nice soundtrack.\n\nAnd what does he want to say? He speaks of love, and on the jacket in look 14 you can read it, LVers. It is friendly. It is also a logo. When love has a trademark, we become careful.\n\nSomething here is really moving, and it should not be made small. On an old bridge of kings stood a gospel choir from Virginia, and nobody asked them what they were doing there. Abloh had opened this door. Williams walked through it with many friends and a band. The clothes will be forgotten sooner than that picture.",
+    "theory": "P. David Marshall studies fame. His book Celebrity and Power came out in 1997, at a time when many people still thought that stars were a subject for the hairdresser.\n\nHis point is that fame is not simply a property of a person, like red hair. It is a connection. The public puts feelings into somebody, and this person then stands for something larger, for success, for youth or for a whole group. That is where the power comes from. It also means that the power is borrowed. The feelings can move on to somebody else, he writes, while the machine that makes stars goes on working.\n\nA good school teacher knows this. For two years the children would walk through fire for her. Then comes a new one with a guitar.\n\nLouis Vuitton bought such a connection. When Williams stands on the bridge, all the people who danced to his songs are standing there too, in a certain way. Look 14 shows it best. The jacket says LVers in large white letters, and because it is a jacket like those for a school team, it does not say that you own something. It says that you belong. The fan becomes a customer without noticing the step.\n\nThis theory also explains why it hardly mattered whether he can sew. He does not bring the skill of making a coat. He brings the skill of being loved, and that is work as well, and most of us could not do it.\n\nBut Marshall is not enough here. If we see only a machine, we miss the choir. For many people it meant a lot that a second Black American in a row was given this place, in a house of kings and trunks. That is not only a feeling to be used. The machine may have invited them for its own reasons. They still sang what they wanted to sing."
+  },
+  "vibes": [
+    "first show at a house",
+    "logos",
+    "live music and sound",
+    "statement bags",
+    "historic and grand venues"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-menswear/louis-vuitton/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Louis Vuitton Spring 2024 Menswear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-06-20",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-menswear/louis-vuitton"
+    },
+    {
+      "title": "Louis Vuitton Spring 2024 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-06-20",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-menswear/louis-vuitton/slideshow/collection"
+    },
+    {
+      "title": "Pharrell Williams lights up Paris for Louis Vuitton",
+      "publication": "LVMH",
+      "date": "2023-06-22",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/news-lvmh/pharrell-williams-lights-up-paris-for-louis-vuitton"
+    },
+    {
+      "title": "Louis Vuitton: Pharrell Williams’ debut menswear show in Paris",
+      "author": "Jack Moss",
+      "publication": "Wallpaper*",
+      "date": "2023-06-21",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion-beauty/louis-vuitton-pharrell-williams-menswear-paris"
+    },
+    {
+      "title": "Pharrell hits a billion",
+      "publication": "WWD",
+      "date": "2023-07-03",
+      "type": "article",
+      "url": "https://ca.style.yahoo.com/pharrell-hits-billion-moschino-taps-050100019.html"
+    },
+    {
+      "title": "2023: new record year for LVMH",
+      "publication": "LVMH",
+      "date": "2024-01-25",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/2023-new-record-year-for-lvmh"
+    },
+    {
+      "title": "Fame’s Perpetual Moment",
+      "author": "P. David Marshall",
+      "publication": "M/C Journal",
+      "date": "2004",
+      "type": "article",
+      "url": "https://journal.media-culture.org.au/mcjournal/article/view/2401"
+    }
+  ]
+}

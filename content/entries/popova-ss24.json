@@ -1,0 +1,455 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "popova-ss24",
+  "title": "Masha Popova SS 2024",
+  "subtitle": "Mud, tyres and velvet",
+  "year": 2024,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Masha Popova from Odesa went to see monster trucks and then made a collection about them. Denim and velvet are printed, dyed and scratched until they look like the ground after a race. Most of it was sewn in Ukraine during the war.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Star in Relief",
+          "description": "A black star is pressed into the dark halter top."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Tyre Tracks",
+          "description": "Black curves run over the grey trousers like wheel marks."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Boots Under Denim",
+          "description": "The trousers and the boots carry the same dark pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Jacket With Zip",
+          "description": "The blue denim jacket opens below into a long tail."
+        },
+        {
+          "x": 51,
+          "y": 54,
+          "label": "Large Stars",
+          "description": "White zigzag lines grow into stars on both legs."
+        },
+        {
+          "x": 64,
+          "y": 68,
+          "label": "Loose Coat Tail",
+          "description": "The light inside of the denim shows at the back."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Two Kinds of Purple",
+          "description": "The sleeves are lighter than the body of the jacket."
+        },
+        {
+          "x": 51,
+          "y": 57,
+          "label": "Faded Shorts",
+          "description": "The lilac denim has been bleached in broad strokes."
+        },
+        {
+          "x": 56,
+          "y": 83,
+          "label": "Striped Boots",
+          "description": "The black and grey lines continue on the high boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Plain Brown Top",
+          "description": "The simple brown knit gives the eyes some rest."
+        },
+        {
+          "x": 47,
+          "y": 59,
+          "label": "Skirt Like Rust",
+          "description": "Orange stains and dark stars cover the denim skirt."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Trousers Below",
+          "description": "Lilac trousers with dark lines appear under the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Soft Blue Hood",
+          "description": "The hood belongs to a long dress of jersey."
+        },
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Dark Arcs",
+          "description": "The darker curves cross the hip and the legs."
+        },
+        {
+          "x": 49,
+          "y": 88,
+          "label": "Green Boots",
+          "description": "The boots look as if they had walked through a pond."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Rings on the Chest",
+          "description": "Pale rings begin in the middle and become larger."
+        },
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Small Dark Belt",
+          "description": "The thin belt hangs a little loose on the waist."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Lines of a Wheel",
+          "description": "The curves run down over the whole green skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Wine Red Bustier",
+          "description": "The top is closed with two small hanging ornaments."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Small Tornadoes",
+          "description": "Rough pink rings climb up along the trousers."
+        },
+        {
+          "x": 51,
+          "y": 88,
+          "label": "Flared Hem",
+          "description": "The dark red leg becomes wide over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Open Denim Collar",
+          "description": "The blue collar is folded back over the shoulders."
+        },
+        {
+          "x": 56,
+          "y": 66,
+          "label": "Flowers and Bleach",
+          "description": "Blue petals swim on trousers that are almost white."
+        },
+        {
+          "x": 31,
+          "y": 42,
+          "label": "Grey Knitted Sleeve",
+          "description": "The sleeve looks like a part of another sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Velvet Cardigan",
+          "description": "The red and gold change with every movement."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Sleeve Like a Bell",
+          "description": "The sleeve becomes very wide at the hand."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Long Velvet Skirt",
+          "description": "The heavy skirt shines like oil on water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Spiral on the Chest",
+          "description": "A pale blue spiral turns on the green halter."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Wild Green Trousers",
+          "description": "Blue strips are glued on the dark green cloth."
+        },
+        {
+          "x": 58,
+          "y": 43,
+          "label": "Crooked Belt",
+          "description": "The broad belt sits low and to one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Worn Velvet",
+          "description": "The brown velvet has lost its shine in the middle."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Blue Waves",
+          "description": "Light blue pieces lie on the brown trousers."
+        },
+        {
+          "x": 64,
+          "y": 78,
+          "label": "Loose Strap",
+          "description": "A strap hangs down freely beside the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Dark Blue Star",
+          "description": "The star with bent points looks like a propeller."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Low Red Belt",
+          "description": "The brown red upper part sits like a second belt."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Big Blossoms",
+          "description": "White flowers and blue stains cover the whole leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Burst of Light",
+          "description": "Pale rays are printed on the short grey hoodie."
+        },
+        {
+          "x": 52,
+          "y": 52,
+          "label": "Red Zigzag",
+          "description": "The stripes change direction on the long red skirt."
+        },
+        {
+          "x": 47,
+          "y": 81,
+          "label": "Twisted Hem",
+          "description": "The skirt is turned around the leg like a towel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Faded Sun",
+          "description": "A dark star with soft edges sits on the light blue."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "White Belt",
+          "description": "The thick white belt hangs low on the hip."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Washed Blue",
+          "description": "The blue of the skirt looks like cloudy water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Green Lines",
+          "description": "Narrow green lines shine on the velvet top."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Purple Point",
+          "description": "The purple velvet ends in a point over the skirt."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Raised Curves",
+          "description": "The brown lines are pressed into the skirt like tracks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/popova-ss24/popova-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Holes and Stains",
+          "description": "The orange shirt looks as if it had been eaten."
+        },
+        {
+          "x": 43,
+          "y": 14,
+          "label": "Blue Hood",
+          "description": "The blue hood belongs to a different garment below."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Green and Rust",
+          "description": "The flared jeans have turquoise lines on brown."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Masha Popova",
+    "designer": "Masha Popova",
+    "era": "2020s",
+    "politics": "Queer & Subculture | Activism & Crisis",
+    "theories": "The Grotesque and Abject | Craft and Technology | Subcultural Resistance Theory",
+    "gender": "Womenswear | Menswear",
+    "materials": "Denim | Velvet | Distressed & Coated Fabrics",
+    "geography": "London",
+    "anatomy": "Surface Erosion and Degradation | Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Masha Popova was born in Odesa in 1991. She grew up near a railway depot and first studied architecture. Then she went to London to Central Saint Martins, and she did internships at Celine and at Maison Margiela. Her first runway show was one year before this one.\n\nIn July 2023 she visited a Monster Jam, an event where huge trucks jump over old cars. The collection of September 2023 is called Monster. She showed it early on a Sunday morning in London, together with pieces from the winter before.\n\nThere were 34 looks. You can see the marks of tyres, spirals, stars and simple flowers on nearly all of them. They are made with flock, a kind of glued fluff, with dye put over dye and with rough pleats. Silk, jersey and velvet were new for her, because earlier she was known mostly for jeans. For the first time there were also clothes for men. She made jewellery with Rebekah Kosonen Bide, and the shoes from Dr. Martens had been dented on purpose.\n\nMost of the clothes were made in Ukraine. After the Russian attack in 2022 she had stock which could not cross the border.\n\nThese photographs show 16 of the looks.",
+    "strategy": "She has nearly no money, a war at home and a studio in one of the most expensive cities of the world. Let us be honest, no bank would like this plan.\n\nPopova said herself that people expect a young label to spend more than it can earn. Her team worked almost for nothing in the first years. There are no public sales figures, and we will not guess.\n\nWhat she does have is one product that people recognise from far away. It is a pair of low jeans with a wild surface. The cut can stay the same for years, and only the treatment changes. That is clever, because a cut costs money to develop and a dye bath does not cost so much. The jeans open the door, and behind it the velvet skirts and the boots can follow.\n\nThe list of shops is good. Browns and Dover Street Market sold her, also 10 Corso Como and Antonioli in Italy. For a label of this age that is a serious address book.\n\nSewing in Ukraine is a question of loyalty and also a risk. One closed border can kill a season. On the other hand the workshops there know her, and the customer understands at once why it matters.\n\nOur verdict is careful respect. The idea is strong enough for a real business. But she needs somebody who takes care of the money, and soon. Showing two seasons in one morning was a sign that every pound was counted. It was the right decision, and it should not have to be made every year.",
+    "critique": "Imagine that you wash your jeans together with a swamp. The result would be close to look 1, and it would be wonderful.\n\nWhat we love is that the surface does all the talking. The shapes are simple, a halter top, a long skirt, a pair of flared trousers. But on the back of this simplicity there is a real storm. In look 6 pale lines run in circles over the whole body, as if a wheel had turned on it. In look 7 rings like small tornadoes climb up the leg. You want to touch it, and you also want to wash your hands afterwards.\n\nThe colours are braver than in most of London. Rust against lilac in look 4 should not work. It works because everything is equally dirty.\n\nShe also cast people whom one does not see so often. Look 8 is worn with a round pregnant belly over the low jeans, and there is nothing sweet about it. It looks strong and a little bored, exactly like the others.\n\nAnd what is wrong? There are too many flowers and stars. In look 12 the big blue and white blossoms on the trousers belong to a surf shop and not to a monster. When the pattern becomes a clear picture, the danger is gone.\n\nWe also miss a moment of quiet. All the looks shout with the same voice, and after twenty of them we were a bit deaf. The brown velvet top in look 11 shows that she can whisper. It is worn out, it shines only at the edges, and it is our favourite.",
+    "theory": "Jeffrey Jerome Cohen is a professor of English in the United States. In 1996 he brought together the essays of several authors in a book called Monster Theory. It goes from Beowulf to Dracula and on to the dinosaurs of Jurassic Park.\n\nThe book proposes that we read a culture through its monsters. The monster is not simply a bad animal. It is a body on which people have written their fears and also their wishes. If you want to know what a town is afraid of, do not ask the mayor. Look at the stories which the children tell each other in the dark.\n\nA monster also stands at the border of what is possible. It guards the line between what is allowed and what is not. And exactly for this reason it attracts us. We are afraid of it and we would like to be it, at least for one night.\n\nLook at the truck. It is a family car that has grown too large and has lost its manners. It drives over everything which normal cars must obey. Popova takes the traces of its wheels and puts them on a slim skirt. In look 6 the person carries the marks of being run over, but she walks on like the driver.\n\nThere is another monster in the room, and nobody has to name it. The designer comes from a country in which real heavy vehicles leave tracks in the fields. Look 5 is a soft blue dress with a hood, and dark arcs lie across it. We think of a race and a second later of something else.\n\nBut this is our reading, and we have to be careful. She spoke of a funny day out and not of a battlefield. A key that opens every door is suspicious, and with enough good will one can find a monster anywhere. Perhaps the right thing is to leave the mud on the dress and not to make it into a message."
+  },
+  "vibes": [
+    "punk, grunge and club culture",
+    "bold colour",
+    "unexpected materials",
+    "clashing mixes",
+    "handcraft"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/masha-popova/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Masha Popova Spring 2024 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2023-09-17",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/masha-popova"
+    },
+    {
+      "title": "Masha Popova Spring 2024 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "date": "2023-09-17",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/masha-popova/slideshow/collection"
+    },
+    {
+      "title": "Masha Popova’s Spring Summer 2024 collection rages through London Fashion Week",
+      "author": "Pedro Vasconcelos",
+      "publication": "Vogue Ukraine",
+      "date": "2023-09-28",
+      "type": "review",
+      "url": "https://vogue.ua/article/vogueuainenglish/masha-popova-s-spring-summer-2024-collection-rages-through-london-fashion-week-53638.html"
+    },
+    {
+      "title": "Masha Popova is finding velocity",
+      "author": "Rebecca Storm",
+      "publication": "SSENSE",
+      "type": "interview",
+      "url": "https://www.ssense.com/en-us/editorial/fashion/masha-popova-is-finding-velocity"
+    },
+    {
+      "title": "Masha Popova, designer profile",
+      "publication": "London Fashion Week",
+      "type": "catalogue",
+      "url": "https://londonfashionweek.co.uk/designers/masha-popova"
+    },
+    {
+      "title": "Monster Theory: Reading Culture",
+      "publication": "ASU Library",
+      "date": "1996",
+      "type": "catalogue",
+      "url": "https://lib.asu.edu/shelf-life/monster-theory"
+    }
+  ]
+}

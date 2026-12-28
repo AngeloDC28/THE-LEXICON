@@ -1,0 +1,480 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "cucinelli-ss26",
+  "title": "Brunello Cucinelli SS 2026",
+  "subtitle": "Earth, water and a hailstorm",
+  "year": 2026,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Brunello Cucinelli presented clothes about earth, air, water and fire, and a hailstorm sent the guests running indoors. The pieces are pale, knitted and full of slow handwork. One day later the shares of the company fell by 17 percent.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Sequins in the Knit",
+          "description": "Small shining discs sit between the threads of the top."
+        },
+        {
+          "x": 44,
+          "y": 41,
+          "label": "Long Soft Threads",
+          "description": "The lower part ends in a thick fringe of yarn."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Wide Linen Leg",
+          "description": "The cream trousers are so wide that they look like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-02.jpg",
+      "hotspots": [
+        {
+          "x": 26,
+          "y": 39,
+          "label": "Sleeve Like a Sail",
+          "description": "The thin white sleeve is blown up by the air."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Vest From a Suit",
+          "description": "The long vest looks like a jacket without its sleeves."
+        },
+        {
+          "x": 53,
+          "y": 76,
+          "label": "Skirt With Tufts",
+          "description": "Little tufts of yarn stand up all over the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Net of Cords",
+          "description": "Thick beige cords are knotted into a loose grid."
+        },
+        {
+          "x": 24,
+          "y": 41,
+          "label": "Blouse Below",
+          "description": "The transparent sleeve is much lighter than the top."
+        },
+        {
+          "x": 41,
+          "y": 77,
+          "label": "Gathered Leather Bag",
+          "description": "The small bag is closed with a leather cord."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Long Beige Jacket",
+          "description": "The big jacket falls straight like one for a man."
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "label": "Shaggy Skirt",
+          "description": "The long fringes move like dry grass in the wind."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Bag With Handles",
+          "description": "The square bag has the surface of reptile skin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-05.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Open Knit",
+          "description": "The regular holes let the air through the sweater."
+        },
+        {
+          "x": 62,
+          "y": 24,
+          "label": "Buttons on the Shoulder",
+          "description": "Four dark buttons close the knit at one side."
+        },
+        {
+          "x": 45,
+          "y": 71,
+          "label": "White Skirt",
+          "description": "The smooth long skirt swings out behind the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 37,
+          "label": "Dark Suede Jacket",
+          "description": "The brown jacket has pockets like one for the field."
+        },
+        {
+          "x": 44,
+          "y": 76,
+          "label": "White Tulle",
+          "description": "Several thin layers of tulle make the skirt float."
+        },
+        {
+          "x": 69,
+          "y": 69,
+          "label": "Bag Like an Envelope",
+          "description": "The flat suede bag hangs from a thin strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Short Linen Jacket",
+          "description": "The jacket ends high above the waist of the skirt."
+        },
+        {
+          "x": 47,
+          "y": 72,
+          "label": "Gold on the Skirt",
+          "description": "Small golden pieces are sewn on in loose lines."
+        },
+        {
+          "x": 65,
+          "y": 52,
+          "label": "Little Case",
+          "description": "The pale bag is as firm as a small suitcase."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 34,
+          "label": "Glossy Brown Coat",
+          "description": "The long coat shines as if it were a little wet."
+        },
+        {
+          "x": 56,
+          "y": 29,
+          "label": "Striped Sweater",
+          "description": "Brown lines cross the thin cream coloured knit."
+        },
+        {
+          "x": 53,
+          "y": 60,
+          "label": "Shiny Shorts",
+          "description": "The wide shining shorts end just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 38,
+          "label": "Shirt as a Cape",
+          "description": "The wide sleeves hang down loosely from the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Large Chevrons",
+          "description": "Dark and light threads form a zigzag on the skirt."
+        },
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Glasses on a Chain",
+          "description": "The glasses are worn around the neck like jewellery."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Braided Top",
+          "description": "Thick flat braids cross the body in waves."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Very Wide Suede",
+          "description": "The soft trousers fall over the whole shoe."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Narrow Belt",
+          "description": "A thin tie of suede closes the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 17,
+          "label": "Standing Collar",
+          "description": "The white lining turns the collar into a frame."
+        },
+        {
+          "x": 65,
+          "y": 62,
+          "label": "Full Cotton Shape",
+          "description": "The cotton is cut so full that it swings aside."
+        },
+        {
+          "x": 32,
+          "y": 71,
+          "label": "Red Brown Bag",
+          "description": "The only strong colour of this look is the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-12.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 31,
+          "label": "Vest of Threads",
+          "description": "The dark vest looks like the feathers of a bird."
+        },
+        {
+          "x": 69,
+          "y": 28,
+          "label": "Satin Sleeve",
+          "description": "The light sleeve shines softly beside the rough vest."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Pale Denim",
+          "description": "The long shorts have a rough open edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Soft Green Shirt",
+          "description": "The shirt has two pockets and rolled up sleeves."
+        },
+        {
+          "x": 59,
+          "y": 45,
+          "label": "Knot at the Waist",
+          "description": "The shirt is tied at the front above the skirt."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Fine Zigzag",
+          "description": "The long skirt has a small pattern like fish bones."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-14.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 37,
+          "label": "Standing Threads",
+          "description": "The zigzag is made from short threads that stand up."
+        },
+        {
+          "x": 38,
+          "y": 39,
+          "label": "Big White Sleeve",
+          "description": "The quiet blouse gives the wild dress a frame."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Loose Hem",
+          "description": "The threads hang free over the edge of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-15.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Brown Stripes",
+          "description": "The jacket has wide stripes like an old deckchair."
+        },
+        {
+          "x": 55,
+          "y": 75,
+          "label": "Stripes to the Floor",
+          "description": "The trousers take up the stripes and become very wide."
+        },
+        {
+          "x": 34,
+          "y": 53,
+          "label": "Flat Leather Bag",
+          "description": "The small bag is simply held in the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/cucinelli-ss26/cucinelli-ss26-16.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 38,
+          "label": "Short Suede Jacket",
+          "description": "The jacket stands away from the body like a box."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Large Pale Flowers",
+          "description": "Big open flowers lie on the shiny trousers."
+        },
+        {
+          "x": 56,
+          "y": 30,
+          "label": "Dark Buttons",
+          "description": "Round buttons run down one side of the jacket."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Brunello Cucinelli",
+    "designer": "Brunello Cucinelli",
+    "era": "2020s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Craft and Technology | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Leather & Skins | Sequins, Crystals & Shine",
+    "geography": "Milan",
+    "anatomy": "Suspended Drape | Topographic Layering",
+    "format": "Salon Presentation | Lookbook"
+  },
+  "notes": {
+    "provenance": "Brunello Cucinelli makes cashmere and other quiet clothes in Solomeo, a village in Umbria. The company carries his name and is listed on the stock market.\n\nOn 24 September 2025 it presented the women's collection for summer 2026 in Milan. The guests stood in a pavilion when hail began to fall, and everybody had to run into the building. That was fitting, because the subject was the four elements.\n\nEarth means sand, unbleached cloth and clay, with large chevrons like the lines in a field. Air means open knits and mesh. For water there is embroidery that looks like coral on the ground of the sea. Fire brings the darker shades, from rhubarb to a brick red.\n\nThe handwork is the centre. Sequins are knitted into cashmere sweaters. A top and a dress are crocheted from small scales. Leather is perforated, and other cloth is cut into fringes. There are also jackets that come from riding, bags like envelopes and glasses worn on a chain.\n\nOn the next day a firm that bets on falling shares published a report about the business of the company in Russia. The company rejected it.\n\nThe pictures on this page are from the look book. We chose 16 of them, and they show mostly the pale side of the collection.",
+    "strategy": "Two things happened within two days, and together they explain this house better than any brochure.\n\nOn Wednesday there were clothes, on Thursday there was a crash. The firm Morpheus Research claimed that the company had misled people about its shops in Russia. The shares lost 17 percent and more than a billion euros of value was gone. The company answered that the shops are closed, that it only serves single customers and sells to partners as the law permits, and that Russia is 2 percent of its sales. It thought about going to court.\n\nAnd then? The customers simply went on buying. In 2025 the sales grew by 11.5 percent to 1.41 billion euros. America alone brought 520 million. The firm hired more than 200 people, spent about 145 million on buildings and workshops and wants to reach 1.8 billion in 2028.\n\nHow is that possible while others in luxury complain? The answer is a customer who is rich and not fashionable. He or she does not wait for a new designer. The person comes back because the sweater from last year is still good, and wants the next one in a slightly different sand.\n\nThe weak point is trust. Cucinelli does not sell clothes only, he sells the idea that a company can be decent. A logo survives a scandal. A good conscience does so less easily.\n\nOur verdict is that the business is healthier than its share price was on that Thursday. But the more a house talks about goodness, the more exactly it will be measured. It should welcome that, and publish every number before somebody else does.",
+    "critique": "If beige had a parliament, this would be its session. We say it with affection.\n\nYou need some time with these pictures. At first there is only a wall in the colour of coffee with milk, and in front of it a person in the colour of milk with coffee. Then the eye wakes up. In look 1 the soft top begins with sequins and ends in long threads, as if it had been pulled out of the water. In look 3 a net of thick cords lies over a thin white blouse, and every knot is a little different.\n\nLook 10 is the best. Broad braids run across the short top, and below there are suede trousers as wide as a river. It is simple, warm and a bit wild. In look 14 the chevrons stand up from the cloth like short grass.\n\nSo the work is admirable. What do we miss? A mistake, maybe. Everybody here is calm, everybody has clean shoes, and the four elements behave very well. Fire is a pleasant brown. The storm outside was obviously more in the mood for this theme than the collection.\n\nThe styling also makes it too easy. A cap, a bag, a loose jacket, and once again a cap. The look book tells you about a holiday where it never rains and nobody has to cook.\n\nBut then we return to look 6. A dark suede jacket hangs over a skirt of white tulle, and for a moment the good taste has a crack. Something could happen now. We would love to see a whole collection which begins at this point. The hands in Solomeo could certainly do it.",
+    "theory": "John Ruskin was an English writer on art. In The Stones of Venice, whose second volume came out in 1853, there is a chapter about the old cathedrals, The Nature of Gothic. It changed how people thought about work.\n\nRuskin looked at the crooked figures on those churches. The educated people of his time found them clumsy. He found freedom in them. Somebody had been allowed to try, and to fail a little. No building can be really noble, he wrote, if it is not imperfect.\n\nHis argument is about the worker and not about the stone. You can ask a man to cut a perfect straight line all day, and he will do it. But then you have made him into a tool. If you want the whole man, you must accept that his line will tremble.\n\nEverybody who has a cup from a potter at home understands this. One side is thicker. In the factory it would have been thrown away. You take it every morning because of this side.\n\nNow look at the net in look 3. The knots are not equal, because a hand made them, and nobody has corrected it. In look 10 the braids move up and down like a breath. This is close to what Ruskin wanted. The house speaks a lot about the dignity of its craftspeople, and here you can at least see that a person was there.\n\nBut he would ask some rude questions. Did the woman who knotted this top decide anything? Or did she follow a drawing in which the irregular part had already been planned? A tremble that is ordered is only another straight line.\n\nRuskin also dreamed of a Middle Ages which never existed, and his own readers were rich. In that sense he fits in here a little too well. The imperfect used to be the mark of poor people. Today it costs several thousand euros, and we are proud of it."
+  },
+  "vibes": [
+    "handcraft",
+    "soft neutral colours",
+    "quiet and plain",
+    "relaxed tailoring",
+    "animals and nature"
+  ],
+  "photo_credit": "Courtesy of Brunello Cucinelli",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/brunello-cucinelli/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Brunello Cucinelli Spring 2026 Ready-to-Wear Collection",
+      "author": "Luke Leitch",
+      "publication": "Vogue Runway",
+      "date": "2025-09-24",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/brunello-cucinelli"
+    },
+    {
+      "title": "Brunello Cucinelli Spring 2026 Ready-to-Wear, look book",
+      "publication": "Vogue Runway",
+      "date": "2025-09-24",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/brunello-cucinelli/slideshow/collection"
+    },
+    {
+      "title": "MFW SS26: Brunello Cucinelli",
+      "author": "Chidozie Obasi",
+      "publication": "Glass Magazine",
+      "date": "2025-09-25",
+      "type": "review",
+      "url": "https://theglassmagazine.com/mfw-ss26-brunello-cucinelli/"
+    },
+    {
+      "title": "Brunello Cucinelli brings earth, air, water and fire to Milan Fashion Week",
+      "author": "Emma Hodgson",
+      "publication": "A&E Magazine",
+      "date": "2025-09-24",
+      "type": "review",
+      "url": "https://aeworld.com/fashion/brunello-cucinelli-brings-earth-air-water-and-fire-to-milan-fashion-week/"
+    },
+    {
+      "title": "Brunello Cucinelli posts record revenues in 2025",
+      "publication": "TheIndustry.fashion",
+      "date": "2026-01-14",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/brunello-cucinelli-posts-record-e1-4bn-revenues-in-2025/"
+    },
+    {
+      "title": "Brunello Cucinelli calls 2025 exceptional",
+      "publication": "TheIndustry.fashion",
+      "date": "2025-12-11",
+      "type": "article",
+      "url": "https://www.theindustry.fashion/brunello-cucinelli-calls-2025-exceptional-as-it-reports-record-performance/"
+    },
+    {
+      "title": "Brunello Cucinelli shares plunge after short seller flags Russia operations",
+      "publication": "Hedgeweek",
+      "date": "2025-09-26",
+      "type": "article",
+      "url": "https://www.hedgeweek.com/brunello-cucinelli-shares-plunge-after-short-seller-flags-russia-operations/"
+    },
+    {
+      "title": "The Stones of Venice, volume II, page 202",
+      "author": "John Ruskin",
+      "publication": "Lancaster University",
+      "date": "1853",
+      "type": "book",
+      "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p202.html"
+    },
+    {
+      "title": "The Stones of Venice, volume II, page 191",
+      "author": "John Ruskin",
+      "publication": "Lancaster University",
+      "date": "1853",
+      "type": "book",
+      "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p191.html"
+    }
+  ]
+}
