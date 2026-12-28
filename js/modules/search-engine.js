@@ -234,6 +234,17 @@ export function renderTaxonomyGrid() {
   }).join('');
 }
 
+// Designers are listed by surname. Names written family name first, and
+// two-word surnames without a particle, are given here.
+const SURNAME_AS = { 'Guo Pei': 'Guo', 'Woo Youngmi': 'Woo', 'Yves Saint Laurent': 'Saint Laurent', 'Grace Wales Bonner': 'Wales Bonner' };
+function surnameKey(name) {
+  if (name === 'In-house Design Team') return '\uffff'; // not a person: last
+  if (SURNAME_AS[name]) return `${SURNAME_AS[name]} ${name}`;
+  const words = name.split(' ');
+  const particle = words.findIndex((w, i) => i > 0 && /^(van|von|de|di|del|da|du|le)$/i.test(w));
+  return `${words.slice(particle > 0 ? particle : words.length - 1).join(' ')} ${name}`;
+}
+
 export function renderTaxonomySub(callbacks, archiveData) {
   const container = $('taxonomy-sub');
   const grid = $('taxonomy-grid');
@@ -270,6 +281,7 @@ export function renderTaxonomySub(callbacks, archiveData) {
 
   // Only offer options that some show actually has.
   const values = all.filter(v => !archiveData?.length || countMap.has(v) || activeVals.includes(v));
+  if (type === 'designer') values.sort((a, b) => surnameKey(a).localeCompare(surnameKey(b)));
 
   container.innerHTML = `
     <div class="taxonomy-sub-header flex items-center justify-between gap-3 mb-3 pb-2 border-b border-black/10 dark:border-white/10">
