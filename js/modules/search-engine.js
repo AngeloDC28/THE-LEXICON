@@ -236,7 +236,7 @@ export function renderTaxonomyGrid() {
 
 // Designers are listed by surname. Names written family name first, and
 // two-word surnames without a particle, are given here.
-const SURNAME_AS = { 'Guo Pei': 'Guo', 'Woo Youngmi': 'Woo', 'Yves Saint Laurent': 'Saint Laurent', 'Grace Wales Bonner': 'Wales Bonner' };
+const SURNAME_AS = { 'Guo Pei': 'Guo', 'Woo Youngmi': 'Woo', 'Yves Saint Laurent': 'Saint Laurent', 'Hubert de Givenchy': 'Givenchy', 'Grace Wales Bonner': 'Wales Bonner' };
 function surnameKey(name) {
   if (name === 'In-house Design Team') return '\uffff'; // not a person: last
   if (SURNAME_AS[name]) return `${SURNAME_AS[name]} ${name}`;
