@@ -1,0 +1,445 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "oldham-ss95",
+  "title": "Todd Oldham SS 1995",
+  "subtitle": "Too much is just enough",
+  "year": 1995,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Todd Oldham came from Texas and never learned fashion at a school. For this summer he printed paper parasols, tiger stripes and polka dots on simple clothes and covered them with beads. In a quiet decade it was a very loud show.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-01.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Small Black Jacket",
+          "description": "The black jacket is short and calms the loud dress."
+        },
+        {
+          "x": 48,
+          "y": 51,
+          "label": "Dots on Pink",
+          "description": "Large black dots cover the pink wrap dress."
+        },
+        {
+          "x": 55,
+          "y": 41,
+          "label": "Thin Black Tie",
+          "description": "A thin black cord closes the dress at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Wrapped Front",
+          "description": "The two sides of the dress cross in a deep point."
+        },
+        {
+          "x": 45,
+          "y": 51,
+          "label": "Cord at the Waist",
+          "description": "The black cord is tied in a small loose bow."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "Orange and Black",
+          "description": "The orange satin has a soft shine between the dots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-03.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 37,
+          "label": "Short Dotted Waistcoat",
+          "description": "The orange waistcoat with black dots ends above the waist."
+        },
+        {
+          "x": 28,
+          "y": 45,
+          "label": "Long Black Jacket",
+          "description": "The plain black jacket is worn open over the dots."
+        },
+        {
+          "x": 46,
+          "y": 50,
+          "label": "Coloured Belt",
+          "description": "A thin glittering belt sits on top of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 28,
+          "label": "Tiny Jacket",
+          "description": "The flowered jacket stops high above the waist."
+        },
+        {
+          "x": 48,
+          "y": 51,
+          "label": "Skirt With Flowers",
+          "description": "Pink and white flowers bloom on the green satin."
+        },
+        {
+          "x": 62,
+          "y": 58,
+          "label": "Falling Fold",
+          "description": "One side of the skirt falls in a loose fold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-05.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Paper Parasol",
+          "description": "The painted parasol is held in front of the jacket."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Flowered Trousers",
+          "description": "The same green flowers run down the narrow trousers."
+        },
+        {
+          "x": 68,
+          "y": 38,
+          "label": "Mixed Sleeve",
+          "description": "Flowers in other colours appear on the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-06.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 51,
+          "label": "Printed Parasols",
+          "description": "Little paper parasols in many colours float on black."
+        },
+        {
+          "x": 76,
+          "y": 38,
+          "label": "Short Sleeve",
+          "description": "The sleeve ends above the elbow with a pink edge."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Short Hem",
+          "description": "The dress ends high above the knee and is quite narrow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 69,
+          "label": "Round Embroidery",
+          "description": "A circle of embroidered flowers lies on the red satin."
+        },
+        {
+          "x": 55,
+          "y": 83,
+          "label": "Border at the Hem",
+          "description": "A dark flowered ribbon closes the short dress."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Red Satin",
+          "description": "The stiff satin is cut close and very simple."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-08.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 55,
+          "label": "Pink Blazer",
+          "description": "The jacket comes from the office and is left open."
+        },
+        {
+          "x": 64,
+          "y": 82,
+          "label": "Sequin Skirt",
+          "description": "The purple skirt is a tube full of sequins."
+        },
+        {
+          "x": 73,
+          "y": 34,
+          "label": "Wide Lapel",
+          "description": "The lapel is cut sharply like on a suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-09.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 44,
+          "label": "Tiger Jacket",
+          "description": "Golden tiger stripes run over the shining jacket."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Skirt to Match",
+          "description": "The short skirt repeats the tiger without a break."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "High Waist",
+          "description": "The skirt sits high and makes the waist small."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-10.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 27,
+          "label": "Black Satin Jacket",
+          "description": "The small satin jacket is closed with one button."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Tiger in Sequins",
+          "description": "Here the stripes of the tiger are made to glitter."
+        },
+        {
+          "x": 32,
+          "y": 37,
+          "label": "Three Quarter Sleeve",
+          "description": "The sleeve ends in the middle of the lower arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 54,
+          "label": "Embroidered Roses",
+          "description": "Red roses with green leaves cover the black waistcoat."
+        },
+        {
+          "x": 56,
+          "y": 10,
+          "label": "Black Hat",
+          "description": "The hat has a high crown and a red band."
+        },
+        {
+          "x": 64,
+          "y": 69,
+          "label": "White Cord",
+          "description": "A twisted white cord follows every edge of it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-12.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 30,
+          "label": "Roses on the Shoulder",
+          "description": "The black shoulder piece comes from cowboy shirts."
+        },
+        {
+          "x": 55,
+          "y": 58,
+          "label": "Embroidered Pocket",
+          "description": "The pocket flap has the same red roses."
+        },
+        {
+          "x": 42,
+          "y": 73,
+          "label": "Shorts With Small Checks",
+          "description": "The very short shorts shine in red and black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-13.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Bandana Pattern",
+          "description": "The pattern of a red neckerchief becomes a shirt."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Glittering Belt",
+          "description": "The wide belt is covered with small crystals."
+        },
+        {
+          "x": 42,
+          "y": 77,
+          "label": "Large Pattern",
+          "description": "On the skirt the pattern becomes big and regular."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Crossed Straps",
+          "description": "Thin blue straps cross over the open neckline."
+        },
+        {
+          "x": 42,
+          "y": 61,
+          "label": "Blue Stripes",
+          "description": "Rows of small shining stitches make soft stripes."
+        },
+        {
+          "x": 39,
+          "y": 87,
+          "label": "Swinging Hem",
+          "description": "The short dress opens a little towards the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Golden Bodice",
+          "description": "The bodice looks as if it were poured from metal."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Folds in Gold",
+          "description": "The tight golden skirt is gathered at the side."
+        },
+        {
+          "x": 77,
+          "y": 61,
+          "label": "Flying Scarf Skirt",
+          "description": "A printed skirt is tied around it and flies open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/oldham-ss95/oldham-ss95-16.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Golden Shirt",
+          "description": "A normal shirt is made of shining golden cloth."
+        },
+        {
+          "x": 47,
+          "y": 39,
+          "label": "Knot in Front",
+          "description": "The shirt is pulled together in the middle."
+        },
+        {
+          "x": 42,
+          "y": 63,
+          "label": "Slanting Sequins",
+          "description": "Golden lines run diagonally over the black trousers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Todd Oldham",
+    "designer": "Todd Oldham",
+    "era": "1990s",
+    "politics": "Class & Taste",
+    "theories": "Camp and Kitsch Subversion | Consumer Culture & Capitalism | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Sequins, Crystals & Shine | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Compressed Proportions | Tailored Rigidity",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Todd Oldham was born in Corpus Christi in Texas in 1961. He learned to sew from his grandmother and has no fashion degree. In 1988 he had a small company for shirts. A year later the Japanese company Onward Kashiyama gave him the money for a full collection, and he began to show in New York.\n\nBy this season he had his own shop in SoHo, opened in 1994.\n\nThe collection for the summer of 1995 has many small stories in it. The dresses with big dots are a greeting to Diane von Furstenberg, who made the wrap dress famous. Another print came from books about decorating cakes. A man who worked with an airbrush at a fair in Dallas painted the names of the models on their T-shirts. A few very short skirts were made of crystals and net.\n\nThe beading was done by Mystic Beading, a company in New York with a workshop in Mumbai.\n\nIn 2016 the museum of the Rhode Island School of Design showed more than 65 of his pieces from the years 1989 to 1999. He had given them to the museum himself.\n\nThere are 93 photographs in the archive, and this page shows 16.",
+    "strategy": "At first sight this is chaos, but there is a clear plan behind it. The cut is always easy. A short skirt, a small jacket, a wrap dress. Everybody knows how to wear them. All the money and the work go into the surface.\n\nThat makes sense for a small company. A complicated cut costs a lot in every size, and a print can be put on ten different pieces. In looks 4 and 5 the same flowers appear on a skirt, on trousers and on two jackets. In looks 9 and 10 it is the tiger. The shop can fill a whole rail with one idea.\n\nThe second part of the plan was his name. Oldham was known for his friendly and funny manner, and from 1995 he also worked for the German house Escada. A big company paid him for his eye, and this was safer than selling beaded jackets.\n\nThe danger is also easy to see. Beads that are sewn on by hand are expensive, and a joke is hard to sell for a high price. Many women who loved the humour could not pay for it, and many who could pay wanted something calmer.\n\nWe found no sales figures. The museum show covers his clothes only up to 1999.\n\nOur verdict is that it was clever as a beginning. It made him impossible to confuse with anyone else. It did not make him a big house, and we are not sure that he ever wanted one.",
+    "critique": "This show makes us smile, and we do not mean this in a kind and tired way. It is really well made.\n\nTake look 11. A black waistcoat is covered with red roses, and white cord runs around every edge. This is the costume of a country singer. But the waist is cut so exactly that it could stand next to any suit from Paris.\n\nLook 6 has paper parasols on a black dress, and in look 5 a real parasol is carried in the hand. This is the kind of joke that children make, and it is good because nobody explains it.\n\nWe like look 15 best. A tight golden dress has a printed scarf tied around it, and the scarf flies like a flag. It is evening wear for somebody who wants to dance and not only stand on stairs.\n\nNot everything is good. In looks 4 and 7 the clothes borrow flowers and embroidery that look Chinese, and they are mixed with roses and cowboys as if it were all the same drawer. Today one would have to ask where these things come from. In 1995 hardly anybody did.\n\nThere is also very little for women who do not have the body of a model. The skirts end where other skirts begin.\n\nStill, we prefer this to a grey room. While others took things away until almost nothing was left, Oldham trusted that people can enjoy a tiger and a rose at the same time.",
+    "theory": "Clement Greenberg was an American writer on art. In 1939 he published an essay with the title Avant-Garde and Kitsch, and for a long time it decided what serious people were allowed to like.\n\nFor him there were two sides. On one side stood the avant-garde, the artists who make something new and difficult. On the other side stood kitsch. By this he meant magazine covers, pop songs, advertising and cheap novels. Kitsch takes the ideas that real art has found, makes them simple and sells them. The feeling in it is borrowed. It asks nothing of you except your money.\n\nEveryone has seen an example. A sunset on a calendar wants to move you, but it only reminds you of other sunsets.\n\nBy this measure Oldham should fail, because his whole collection is made of such things. Look 6 has parasols, look 9 has a tiger, and look 13 is the red pattern of a cheap bandana. Nothing here comes from high art.\n\nBut look at the work. The bandana in look 13 has a belt full of crystals, and the roses in look 11 are embroidered. According to Greenberg kitsch saves effort, and here the effort is enormous. Someone sat over these flowers for many hours. The feeling is not borrowed, it is paid for with time.\n\nOldham himself does not like the word kitsch, and we understand why. The word already says that somebody has bad taste, and usually it is somebody with less money. Greenberg later moved away from his own definition. In our opinion he drew the line in the wrong place. The question is not where a flower comes from. The question is whether somebody cared about it."
+  },
+  "vibes": [
+    "bold colour",
+    "clashing mixes",
+    "handcraft",
+    "pop culture",
+    "pictures on clothes"
+  ],
+  "photo_credit": "Courtesy of Todd Oldham",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/todd-oldham/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Todd Oldham Spring 1995 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/todd-oldham"
+    },
+    {
+      "title": "Todd Oldham Spring 1995 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1995-ready-to-wear/todd-oldham/slideshow/collection"
+    },
+    {
+      "title": "Oldham, Todd",
+      "publication": "Contemporary Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/oldham-todd"
+    },
+    {
+      "title": "Todd Oldham at the RISD Museum",
+      "publication": "1stDibs Introspective",
+      "date": "2016-04-11",
+      "type": "article",
+      "url": "https://www.1stdibs.com/introspective-magazine/todd-oldham-at-the-risd-museum/"
+    },
+    {
+      "title": "The Avant-Garde and Kitsch, 1939, by Clement Greenberg",
+      "author": "Jeanne Willette",
+      "publication": "Art History Unstuffed",
+      "date": "2011-11-11",
+      "type": "article",
+      "url": "https://arthistoryunstuffed.com/the-avant-garde-and-kitsch-1939/"
+    }
+  ]
+}

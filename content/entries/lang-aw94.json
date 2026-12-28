@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "lang-aw94",
+  "title": "Helmut Lang AW 1994",
+  "subtitle": "Lace that was turned into rubber",
+  "year": 1994,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Helmut Lang pressed lace into latex and made plain dresses from it in red and pink. Next to them walked black suits with strips that light up in the dark. The shapes are as simple as a T-shirt, and the materials come from a factory.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Silver and Red",
+          "description": "Two shining pieces meet in a slanting line on the chest."
+        },
+        {
+          "x": 58,
+          "y": 47,
+          "label": "Black Coat",
+          "description": "The long black coat hangs open and very straight."
+        },
+        {
+          "x": 38,
+          "y": 69,
+          "label": "Strip That Shines",
+          "description": "A strip on the trouser leg throws back the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Crinkled Top",
+          "description": "The black top shines as if it were wet."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Straight Coat",
+          "description": "The coat has no decoration and falls to the knee."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Smooth Trousers",
+          "description": "The trousers are made of a thin shining cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-03.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Red Under Black",
+          "description": "A red layer glows through the dark thin top."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Red Edge",
+          "description": "Several thin tops end at the hip, one below the other."
+        },
+        {
+          "x": 42,
+          "y": 71,
+          "label": "Line on the Leg",
+          "description": "A light line runs down the whole trouser leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-04.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 22,
+          "label": "Pink Corner",
+          "description": "The top has a shining pink corner at the shoulder."
+        },
+        {
+          "x": 59,
+          "y": 37,
+          "label": "Like Foil",
+          "description": "The black material folds like the foil around chocolate."
+        },
+        {
+          "x": 59,
+          "y": 67,
+          "label": "Long Black Skirt",
+          "description": "A plain narrow skirt goes down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-05.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 31,
+          "label": "Pink Top",
+          "description": "The thin pink top is worn under a small jacket."
+        },
+        {
+          "x": 56,
+          "y": 63,
+          "label": "Red Trousers",
+          "description": "The red trousers are narrow and have a hard shine."
+        },
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Short Black Jacket",
+          "description": "The small black jacket ends exactly at the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Pink Band",
+          "description": "A bright band runs from the shoulder over the chest."
+        },
+        {
+          "x": 59,
+          "y": 46,
+          "label": "Black Plastic",
+          "description": "The dark top has a surface like a raincoat."
+        },
+        {
+          "x": 73,
+          "y": 72,
+          "label": "Reflecting Strip",
+          "description": "The strip on the side lights up in the flash."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-07.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 31,
+          "label": "One Shoulder",
+          "description": "The red dress is held on only one side."
+        },
+        {
+          "x": 62,
+          "y": 42,
+          "label": "Creased Surface",
+          "description": "The shining red material has many small creases."
+        },
+        {
+          "x": 61,
+          "y": 59,
+          "label": "Simple Hem",
+          "description": "The dress ends at the knee without any border."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-08.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 36,
+          "label": "Silver Flowers",
+          "description": "Silver spots lie on the red like pressed flowers."
+        },
+        {
+          "x": 58,
+          "y": 49,
+          "label": "No Waist",
+          "description": "The dress falls straight down past the waist."
+        },
+        {
+          "x": 59,
+          "y": 24,
+          "label": "Round Neck",
+          "description": "The neck is cut round like on a T-shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-09.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 28,
+          "label": "Red Panel",
+          "description": "A red shining piece is set in across the chest."
+        },
+        {
+          "x": 42,
+          "y": 45,
+          "label": "Black Panel",
+          "description": "Under the red there is black with the same shine."
+        },
+        {
+          "x": 45,
+          "y": 76,
+          "label": "Slit in the Skirt",
+          "description": "The narrow skirt opens a little over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 15,
+          "label": "Black Visor",
+          "description": "A band of cloth covers the eyes completely."
+        },
+        {
+          "x": 54,
+          "y": 64,
+          "label": "Silver at the Waist",
+          "description": "A silver piece looks out between the jacket and the trousers."
+        },
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Plain Jacket",
+          "description": "The black jacket could be worn in any office."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-11.jpg",
+      "hotspots": [
+        {
+          "x": 76,
+          "y": 21,
+          "label": "Collar of Light",
+          "description": "The white collar throws the flash straight back."
+        },
+        {
+          "x": 70,
+          "y": 44,
+          "label": "Silver Edge",
+          "description": "The end of a silver top shines below the sweater."
+        },
+        {
+          "x": 68,
+          "y": 67,
+          "label": "Straight Trousers",
+          "description": "The black trousers are simple and quite narrow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Red Lace on Black",
+          "description": "Red lace lies in the shining black surface."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Lace at the Edge",
+          "description": "At the hem the lace comes out and becomes soft."
+        },
+        {
+          "x": 55,
+          "y": 77,
+          "label": "Pale Trousers",
+          "description": "The light grey trousers look like working clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Pink Latex",
+          "description": "The strong pink material shows the pattern of lace."
+        },
+        {
+          "x": 57,
+          "y": 44,
+          "label": "Straight Shape",
+          "description": "The short dress has no seam at the waist."
+        },
+        {
+          "x": 58,
+          "y": 55,
+          "label": "Edge Like Lace",
+          "description": "The hem keeps the small curves of the lace."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Red Latex",
+          "description": "The surface is as shiny as fresh paint."
+        },
+        {
+          "x": 52,
+          "y": 57,
+          "label": "Lace Inside",
+          "description": "In the light one can see small flowers."
+        },
+        {
+          "x": 45,
+          "y": 79,
+          "label": "Ragged Hem",
+          "description": "The edge was left uneven like torn lace."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-15.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 30,
+          "label": "Red Band",
+          "description": "A shining red band holds the dress at the top."
+        },
+        {
+          "x": 58,
+          "y": 48,
+          "label": "Pale Dress",
+          "description": "The dress has almost the colour of skin."
+        },
+        {
+          "x": 58,
+          "y": 62,
+          "label": "Cut Straight",
+          "description": "The hem is a clean line above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/lang-aw94/lang-aw94-16.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 8,
+          "label": "Cap Over the Eyes",
+          "description": "The dark visor hides the eyes from the audience."
+        },
+        {
+          "x": 41,
+          "y": 36,
+          "label": "Pale Rubber",
+          "description": "The pale material hangs smoothly from the shoulders."
+        },
+        {
+          "x": 41,
+          "y": 59,
+          "label": "Two Seams",
+          "description": "Two thin seams are the only drawing on the dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Helmut Lang",
+    "designer": "Helmut Lang",
+    "era": "1990s",
+    "politics": "Labour & Industry",
+    "theories": "Minimalism & Reduction | Craft and Technology | Techno-Optimism and Accelerationism",
+    "gender": "Womenswear | Menswear",
+    "materials": "Plastics, Vinyl & Rubber | Lace, Tulle & Sheers | Technical & Stretch Fabrics",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Geometric Abstraction",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Helmut Lang was born in Austria in 1956 and never studied fashion in the usual way. He opened a studio in Vienna in the late 1970s and showed in Paris for the first time in 1986.\n\nIn those years Paris loved big shoulders and big gestures. Lang showed narrow coats, T-shirts and trousers, and in the middle of the 1990s he was named together with Martin Margiela, Ann Demeulemeester and Jil Sander.\n\nThis collection is remembered for a dress without sleeves. It is made of latex in a strong pink, and the pattern of a piece of lace has been pressed into it. The same idea appears in red.\n\nMen and women walked in the same show. So did people of different ages, because Lang liked to invite his friends next to the professional models.\n\nIn 1999 Prada bought 51 percent of the company, and later the rest. Lang left in January 2005 and has worked as an artist since then.\n\nThere are 42 photographs in the archive, and this page shows 16. The very transparent tops from the end of the show are not among them.",
+    "strategy": "Lang had understood something about luxury before most of the others. A rich person does not always want to look rich. So he put the value into the material and left the shape alone.\n\nThe dress in look 14 is a good example. Anybody could draw it. It has no sleeves, no collar and no waist. But the latex with the lace inside had to be invented, and nobody could buy it from a normal fabric seller. That is how a simple dress becomes a thing that only one house has.\n\nNext to it he always offered the uniform. There are black coats, black trousers and black tops in looks 1, 2, 3 and 10. These are clothes that one can wear every day and buy again. The special piece brings people in, and the black trousers keep the house alive.\n\nThis worked very well as long as Lang decided everything himself. Later it became difficult. Under Prada the sales fell from about 46 million dollars in 2001 to about 25 million in 2004. The new owner had bought a name, and the name did not want to become a big bag business.\n\nWe found no figures for 1994.\n\nOur verdict is that the plan of this season was very strong, and that it depended on one person. A shape like this looks easy to continue without the designer. The numbers show that it was not.",
+    "critique": "There is a lot of plastic in this show, and it is surprisingly tender.\n\nLook 14 is the reason. From far away it is a red lacquered dress, hard and bright like a new car. Then you come closer and find lace, with its small flowers and its ragged edge. Grandmother's table is locked into rubber. It is a little sad and very beautiful.\n\nWe like how calm the cut stays. In look 16 a dress of pale rubber hangs from the shoulders, and two seams are all that happens. A worse designer would have added a zip or a belt. Lang trusts the light, which does the rest.\n\nThe strips on the trousers are another good idea. In looks 1, 3 and 6 a line of reflecting tape runs down the leg like on the clothes of a fireman. On a dark street it would be the only thing you see. It protects, and it shows off.\n\nLook 15 is worn by a woman with grey hair, and nobody makes a big thing of it. This was rare then and it is rare now.\n\nWhat does not work is the pile of layers in look 3. Red, black and silver lie over each other at the waist, and the thin tops begin to look like a badly packed suitcase.\n\nAnd we would not like to sit in this latex through a long dinner. Lang makes the future look wonderful. He does not say how warm it will be.",
+    "theory": "Gottfried Semper was a German architect of the nineteenth century. He built opera houses, but he also thought a lot about cloth. His great book is called Der Stil, which means style, and its first part came out in 1860.\n\nSemper believed that building began with textiles. Before there were walls, people hung up mats and carpets. Later they built with stone, but the patterns of the woven mat stayed on the wall. He had a word from chemistry for this, Stoffwechsel, a change of material. A form moves from one material into another and takes its memory with it.\n\nYou surely have an example at home. The handle of a plastic basket often shows a woven pattern, although nobody has woven anything. The plastic remembers the willow.\n\nLang does exactly this. Lace is a net of threads. In looks 13 and 14 the threads are covered with latex, and only their picture remains. It is no longer light, it does not breathe, and water runs off it. But we still say lace when we see it, and we still think of a wedding or of underwear.\n\nSemper was thinking about buildings, so there is a difference. In his story the soft thing becomes hard and stays for centuries. Latex does the opposite, because it gets old faster than the lace would have. The memory is put into a material that will forget it sooner.\n\nThis makes the dress more modern than any silver suit. It does not say that the past is over. It says that the past has been packed in plastic, and that somebody will wear it tonight."
+  },
+  "vibes": [
+    "unexpected materials",
+    "quiet and plain",
+    "sharp tailoring",
+    "workwear and utility",
+    "unexpected casting"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/helmut-lang/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Helmut Lang Fall 1994 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/helmut-lang"
+    },
+    {
+      "title": "Helmut Lang Fall 1994 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/helmut-lang/slideshow/collection"
+    },
+    {
+      "title": "Helmut Lang sheer dress, c. 1994",
+      "publication": "FIDM Museum",
+      "type": "catalogue",
+      "url": "https://fidmmuseum.org/learn/articles/helmut-lang-sheer-dress-c-1994"
+    },
+    {
+      "title": "On the history of the label Helmut Lang",
+      "publication": "nss magazine",
+      "date": "2022-09-07",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/30628/prada-helmut-lang-italian-luxury-group"
+    },
+    {
+      "title": "The Modern Relevance of Early 90s Helmut Lang",
+      "author": "Sophie Bew",
+      "publication": "AnOther",
+      "date": "2017-05-04",
+      "type": "article",
+      "url": "https://www.anothermag.com/fashion-beauty/9795/the-modern-relevance-of-early-90s-helmut-lang"
+    },
+    {
+      "title": "La confection des édifices: analogies textiles en architecture aux XIXe et XXe siècles",
+      "author": "Estelle Thibault",
+      "publication": "Perspective",
+      "date": "2016",
+      "type": "article",
+      "url": "https://journals.openedition.org/perspective/6311"
+    }
+  ]
+}

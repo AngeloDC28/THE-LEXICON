@@ -1,0 +1,442 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "garcons-aw95",
+  "title": "Comme des Garçons AW 1995",
+  "subtitle": "Sweeter than Sweet",
+  "year": 1995,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Rei Kawakubo was famous for black clothes with holes. In this winter she did the opposite and used pink, flowers, frills and tulle. But the sweet coats hold the arms close to the body, and after a while all this sugar becomes a little frightening.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Woolly Collar",
+          "description": "A black woolly collar lies around the neck like a wreath."
+        },
+        {
+          "x": 43,
+          "y": 48,
+          "label": "Crumpled Satin",
+          "description": "The purple jacket looks as if someone had slept in it."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "White Trousers",
+          "description": "The wide white trousers shine under the dark jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-02.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 48,
+          "label": "Closed Cape",
+          "description": "The dark blue cape covers the arms almost completely."
+        },
+        {
+          "x": 45,
+          "y": 31,
+          "label": "Buttons in a Line",
+          "description": "The buttons are the only thing that one can hold."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Pale Skirt",
+          "description": "The light skirt is wide and stiff like paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 14,
+          "label": "Paper Wig",
+          "description": "A round cloud of black strips hides the hair and eyes."
+        },
+        {
+          "x": 54,
+          "y": 55,
+          "label": "Brown Wool Dress",
+          "description": "The brown dress is simple and has a rough surface."
+        },
+        {
+          "x": 55,
+          "y": 83,
+          "label": "Loose Edge",
+          "description": "Small torn frills run all around the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 45,
+          "label": "Round Shoulders",
+          "description": "The grey coat is wide at the top like an egg."
+        },
+        {
+          "x": 47,
+          "y": 40,
+          "label": "Seams Like Rings",
+          "description": "The seams run around the body in large curves."
+        },
+        {
+          "x": 33,
+          "y": 59,
+          "label": "Hidden Hands",
+          "description": "The flaps look like cuffs, but no hands come out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Red Egg",
+          "description": "The coat has the same round shape in a warm red."
+        },
+        {
+          "x": 46,
+          "y": 62,
+          "label": "Narrow Below",
+          "description": "Towards the knee the coat becomes narrow again."
+        },
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Small Collar",
+          "description": "A small neat collar sits on top of the big shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Spots Like a Cow",
+          "description": "Brown spots are spread over the white felted wool."
+        },
+        {
+          "x": 43,
+          "y": 82,
+          "label": "Wide Frill",
+          "description": "The skirt stands out in two thick frills."
+        },
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Open Collar",
+          "description": "The big collar falls open over the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-07.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 42,
+          "label": "Purple Clouds",
+          "description": "Purple and red colours run into each other on the wool."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Heavy Frills",
+          "description": "The frills are made of thick wool and not of silk."
+        },
+        {
+          "x": 47,
+          "y": 30,
+          "label": "Wide Neck",
+          "description": "The collar lies far away from the neck."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Round Collar",
+          "description": "The collar belongs on the dress of a small child."
+        },
+        {
+          "x": 43,
+          "y": 47,
+          "label": "Dress Over a Sweater",
+          "description": "A thin pale dress is worn over the red sweater."
+        },
+        {
+          "x": 42,
+          "y": 77,
+          "label": "Sewn Flowers",
+          "description": "Little white flowers cover the black see-through skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-09.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Hanging Flowers",
+          "description": "A thick garland of flowers falls from the collar."
+        },
+        {
+          "x": 44,
+          "y": 60,
+          "label": "Little Rings",
+          "description": "The light blue cloth is covered with small raised rings."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Caught Hands",
+          "description": "The hands meet in front, under the closed cape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Flowers at the Neck",
+          "description": "Pale flowers are packed closely around the neck."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Bumpy Jacket",
+          "description": "The cream jacket has the surface of a soft blanket."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Tulle Skirt",
+          "description": "The white tulle stands out like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "White Cape",
+          "description": "The white cape is as thick and curly as a lamb."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Pink Pleats",
+          "description": "Fine pink pleats hang in several loose layers."
+        },
+        {
+          "x": 47,
+          "y": 85,
+          "label": "Dark Pink Hem",
+          "description": "A strong pink layer is longer than all the others."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Cream Jacket",
+          "description": "The curly jacket is short and buttoned up to the neck."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Red Frills",
+          "description": "Row after row of red tulle runs down the skirt."
+        },
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Child Collar",
+          "description": "The small round collar is the same as before."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-13.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 30,
+          "label": "Frills on the Shoulder",
+          "description": "Pink frills lie on the shoulders like small wings."
+        },
+        {
+          "x": 47,
+          "y": 55,
+          "label": "Pink Sack Dress",
+          "description": "The dress hangs straight and has no waist at all."
+        },
+        {
+          "x": 60,
+          "y": 80,
+          "label": "Red Below",
+          "description": "A little red tulle looks out under the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Big Rose",
+          "description": "Red strips are turned into one enormous rose."
+        },
+        {
+          "x": 55,
+          "y": 64,
+          "label": "Padded White Skirt",
+          "description": "The white skirt is puffed up in thick rings."
+        },
+        {
+          "x": 36,
+          "y": 66,
+          "label": "Red Ribbons",
+          "description": "Thin red ribbons hang down over the white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 13,
+          "label": "Black Cloud",
+          "description": "The black wig covers the eyes like a hat."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Jacket Under Tulle",
+          "description": "A strict grey jacket is wrapped in white tulle."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "White Layers",
+          "description": "The tulle becomes a short skirt with many layers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw95/garcons-aw95-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Simple Sweater",
+          "description": "The small white sweater could come from any wardrobe."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Woolly Trousers",
+          "description": "White curls cover the wide hips and the legs."
+        },
+        {
+          "x": 23,
+          "y": 82,
+          "label": "Cloud of Tulle",
+          "description": "The tulle opens on both sides like a huge skirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Comme des Garçons",
+    "designer": "Rei Kawakubo",
+    "era": "1990s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Feminist Theory & the Gaze | The Grotesque and Abject",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Wool & Tweed | Silk & Satin",
+    "geography": "Paris",
+    "anatomy": "Sartorial Restriction | Historical Pastiche | Bodily Obfuscation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Rei Kawakubo used the name Comme des Garçons for the first time in 1969 and made it a company in 1973. In 1981 she brought her clothes to Paris. They were dark and had holes, and many people were shocked.\n\nOne year before this show she had worked with felted wool, damaged surfaces and pieces that looked like uniforms. The collection for the winter of 1995 turned in the other direction. She called it Sweeter than Sweet.\n\nIt begins calmly, with grey and navy coats and capes. Then the colours arrive. There are round collars as on children's dresses, frills, garlands of flowers and a great deal of tulle.\n\nSome of the coats and capes are closed in such a way that the wearer can hardly lift the arms.\n\nAt the end the tulle was used for wide hoop skirts and padded hips like in the eighteenth century, mostly in the colours of pearls. The photographer Irving Penn took pictures of these last looks for a magazine in October.\n\nThere are 95 photographs in the archive, and this page shows 16.",
+    "strategy": "Kawakubo had a problem that other designers would like to have. Everyone thought they knew her. Black, torn, serious, difficult. A label with such a clear picture sells well for years, and then it slowly turns into a museum.\n\nSo she took the one thing that nobody expected from her, and this was sweetness. It cost her nothing in advertising. The surprise did the work.\n\nIf you look at the clothes with the eyes of a shop, the show is less crazy than it seems. The dark cape in look 2 and the jacket in look 1 are pieces for customers who had always bought from her. The pink dress in look 13 is simple and easy to wear. The huge tulle skirts were there to be photographed, and only few people will have needed one.\n\nThe company belongs to her and not to a group. That matters a lot here. A manager would have asked why one should give up a style that works. She did not have to answer this question.\n\nWe found no sales figures for the season, so we cannot say if the pink sold better than the black.\n\nOur verdict is that it was a brave step and a sensible one. The next famous collections of the house all depend on the fact that nobody knows what comes next. This is where the audience learned to expect it.",
+    "critique": "Sugar is not harmless. Everyone who has eaten too much of it knows the moment when sweet becomes sickening, and Kawakubo stops exactly there.\n\nLook 9 is our favourite. A light blue coat is covered with little rings, and big bunches of flowers hang from the collar. It is a pretty picture. Then you notice the arms. They are caught under the cloth, and the hands come out in front as if they were tied. The birthday child cannot move.\n\nLook 5 is a red coat in the shape of an egg. It is funny and strong at once, and the person inside has all the room in the world. We could not decide if it is a shelter or a shell.\n\nThe clever thing is that she does not make fun of sweetness. The knitted roses in look 14 are made with real care. She takes the ribbon and the frill as seriously as she took the hole in the black sweater.\n\nSome ideas repeat themselves too often. There are three or four coats with the same bumps and the same flowers, and look 12 is not as good as look 11, although it has more layers.\n\nLook 16 makes up for it. A plain short sweater is worn over a pair of white woolly trousers, and behind them opens an enormous cloud of tulle. It is a queen from the front of a palace and a child in pyjamas. We do not know another designer who could have thought of both.",
+    "theory": "Sharon Kinsella studies Japanese society. In 1995, the same year as this show, she published a text with the title Cuties in Japan. It is about the Japanese idea of kawaii, which means cute.\n\nAt that time many young people in Japan dressed as cutely as they could. Kinsella did not find this silly. She asked what they got from it. Her answer was that they were putting off adult life with all its duties. Somebody who stayed cute could keep a little freedom for a few more years.\n\nBut there was a price. One had to act stupid and hide everything that comes with being grown up. You know this from the office, where the nicest colleague is loved by everyone and never asked for an opinion.\n\nThe coats in this show look like a drawing of that price. In look 8 a dress for a little girl is put on over a red sweater. In look 9 the flowers are lovely and the arms are caught. The sweetness is the freedom, and the same sweetness is the rope.\n\nLater researchers talked to people who dress in this way, and they heard something else. Many of them do not want to flee from adult life. They go to work, and the colours make the week brighter.\n\nKawakubo was over fifty when she made this collection, and she ran her own company. She did not need to play a child in order to be free. Maybe this is why it feels so strange. She looks at cuteness from the outside, like someone who picks up a toy and wants to know how it works. She does not tell us what she thinks of it. She only closes the coat a bit tighter."
+  },
+  "vibes": [
+    "flowers",
+    "romance",
+    "oversized shapes",
+    "anti-pretty",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/comme-des-garcons/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Comme des Garçons Fall 1995 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/comme-des-garcons"
+    },
+    {
+      "title": "Comme des Garçons Fall 1995 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/comme-des-garcons/slideshow/collection"
+    },
+    {
+      "title": "Rei Kawakubo: Reframing Fashion",
+      "publication": "National Gallery of Victoria",
+      "type": "catalogue",
+      "url": "https://www.ngv.vic.gov.au/collecting-comme/rei-kawakubo-reframing-fashion/"
+    },
+    {
+      "title": "Comme des Garçons",
+      "publication": "Encyclopedia of Clothing and Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/comme-des-garcons"
+    },
+    {
+      "title": "Child's Play? Exploring the Significance of Kawaii for Decora and Fairy-Kei Fashion Practitioners in Harajuku",
+      "publication": "New Voices in Japanese Studies",
+      "type": "article",
+      "url": "https://newvoices.org.au/volume-12/childs-play-exploring-the-significance-of-kawaii-for-decora-and-fairy-kei-fashion-practitioners-in-harajuku-through-a-case-focused-analysis/index.html"
+    }
+  ]
+}

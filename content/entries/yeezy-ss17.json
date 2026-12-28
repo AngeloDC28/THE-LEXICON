@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "yeezy-ss17",
+  "title": "Yeezy SS 2017",
+  "subtitle": "Season 4, a long wait in the sun",
+  "year": 2017,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Kanye West showed the fourth season of Yeezy on an island in New York. A group of women waited on the runway in the heat, and one of them fainted. The casting call had already made people angry, and the clothes were almost forgotten.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Fluffy Knit",
+          "description": "The cream knit is thick and hairy like a blanket."
+        },
+        {
+          "x": 57,
+          "y": 24,
+          "label": "Slipped Neckline",
+          "description": "The wide neck slides down over one shoulder."
+        },
+        {
+          "x": 40,
+          "y": 72,
+          "label": "Clear Boots",
+          "description": "The high boots are made of see-through plastic."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Huge Sweatshirt",
+          "description": "The white sweatshirt is as long as a short dress."
+        },
+        {
+          "x": 32,
+          "y": 42,
+          "label": "Double Sleeve",
+          "description": "A second sleeve seems to come out of the first."
+        },
+        {
+          "x": 44,
+          "y": 73,
+          "label": "Boots Like Trousers",
+          "description": "The canvas boots are as wide as trouser legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Grey Sweatshirt",
+          "description": "The light grey sweatshirt covers the whole hip."
+        },
+        {
+          "x": 43,
+          "y": 68,
+          "label": "Jogging Trousers",
+          "description": "The wide jogging trousers are gathered under the knee."
+        },
+        {
+          "x": 44,
+          "y": 88,
+          "label": "Laced Heels",
+          "description": "The sand coloured boots are laced over a high heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 46,
+          "label": "Open Hoodie",
+          "description": "The hoodie hangs open and is made of thin jersey."
+        },
+        {
+          "x": 57,
+          "y": 55,
+          "label": "Wide Shorts",
+          "description": "The shorts are wide and reach almost to the knee."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Sock Boots",
+          "description": "The boots are tight like socks around the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 43,
+          "label": "Big Pockets",
+          "description": "Four large soft pockets sit on the white parka."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "High Hood",
+          "description": "The hood is pulled up and frames the head."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "White Tight Boots",
+          "description": "The white boots lie on the leg like stockings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Thick Padding",
+          "description": "The pale padded jacket is almost as wide as it is long."
+        },
+        {
+          "x": 57,
+          "y": 42,
+          "label": "Ribbed Dress",
+          "description": "A short ribbed dress is hidden under the jacket."
+        },
+        {
+          "x": 50,
+          "y": 78,
+          "label": "Loose Canvas Boots",
+          "description": "The canvas falls in folds around the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Mustard Shearling",
+          "description": "The jacket is made of leather with the wool inside."
+        },
+        {
+          "x": 32,
+          "y": 56,
+          "label": "Yellow Wool Cuff",
+          "description": "At the cuff the yellow wool is turned outside."
+        },
+        {
+          "x": 42,
+          "y": 75,
+          "label": "Pale Yellow Boots",
+          "description": "The boots have the lightest colour of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Long Parka",
+          "description": "The sand coloured parka hangs straight down to the thigh."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Low Pockets",
+          "description": "The large pockets sit far below the waist."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "Second Skin Boots",
+          "description": "The tight boots have the same colour as the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Pale Green Shearling",
+          "description": "The soft jacket has a big pocket in front."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Woolly Hood",
+          "description": "The hood is lined with thick light wool."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "High Pale Boots",
+          "description": "The boots reach up under the hem of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Printed Grass",
+          "description": "Dry grass and branches are printed all over the top."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Shorts With Pockets",
+          "description": "The shorts have the same print and a side pocket."
+        },
+        {
+          "x": 46,
+          "y": 82,
+          "label": "Yellow Boots",
+          "description": "The pale yellow boots are loose around the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Camouflage Jacket",
+          "description": "The army jacket is several sizes too large."
+        },
+        {
+          "x": 43,
+          "y": 29,
+          "label": "Chest Pocket",
+          "description": "The pockets and flaps come from real army clothing."
+        },
+        {
+          "x": 44,
+          "y": 75,
+          "label": "Plastic Legs",
+          "description": "The clear plastic boots shine in the sun."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 42,
+          "label": "Soft Dark Coat",
+          "description": "The dark coat looks like velvet and is thickly padded."
+        },
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Zipped Top",
+          "description": "A short zipped top is worn under the coat."
+        },
+        {
+          "x": 45,
+          "y": 91,
+          "label": "Open Lacing",
+          "description": "The black boots are open in front and laced."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Long Black Jacket",
+          "description": "The jacket has a plain front with small snaps."
+        },
+        {
+          "x": 43,
+          "y": 11,
+          "label": "Black Hood",
+          "description": "The dark hood closes tightly around the face."
+        },
+        {
+          "x": 42,
+          "y": 80,
+          "label": "Dark Loose Boots",
+          "description": "The boots fold at the knee and at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Black Shearling",
+          "description": "The black leather jacket has the wool on the inside."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "Woolly Cuff",
+          "description": "Black wool comes out at the end of the sleeve."
+        },
+        {
+          "x": 42,
+          "y": 78,
+          "label": "Clear Plastic Boots",
+          "description": "The seams of the clear boots draw lines on the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 38,
+          "label": "Four Pockets",
+          "description": "The grey parka has four pockets that stand out."
+        },
+        {
+          "x": 47,
+          "y": 18,
+          "label": "Zipped Collar",
+          "description": "The collar can be closed up to the chin."
+        },
+        {
+          "x": 45,
+          "y": 78,
+          "label": "Brown Boots",
+          "description": "The brown canvas boots reach over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/yeezy-ss17/yeezy-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 38,
+          "label": "Black Padded Jacket",
+          "description": "The jacket is short, square and lightly padded."
+        },
+        {
+          "x": 66,
+          "y": 70,
+          "label": "Red Stripe",
+          "description": "A red stripe runs down the side of the trousers."
+        },
+        {
+          "x": 42,
+          "y": 75,
+          "label": "Gathered Leg",
+          "description": "The black trousers are pushed up into thick folds."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Yeezy",
+    "designer": "Kanye West",
+    "era": "2010s",
+    "politics": "Race & Representation | Labour & Industry",
+    "theories": "The Society of the Spectacle (Debord) | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Fur & Shearling | Plastics, Vinyl & Rubber",
+    "geography": "New York",
+    "anatomy": "Monolithic Massing | Utilitarian Hardware | Linear Elongation",
+    "format": "Live Performance | Site-Specific",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "The fourth collection of Yeezy was shown on 7 September 2016 in New York. The place was Four Freedoms Park on Roosevelt Island. The park remembers a speech of President Franklin D. Roosevelt about four freedoms.\n\nSome days before, a casting call for the show had asked for multiracial women only. Many people understood it as a message to women with darker skin that they were not wanted. Others defended him and said that all his shows had included Black models.\n\nThe guests were taken to the island in buses. The show was announced for three in the afternoon, and the first model walked at about half past four. It was around 28 degrees.\n\nTogether with the artist Vanessa Beecroft, Kanye West had placed women from the casting in the middle of the runway. They wore tight clothes in the colours of skin. Some stood, some sat, and one of them fainted. During the show some of the high boots gave way, and a guest climbed onto the runway to help a model who could not go on.\n\nIn June of the same year adidas and Kanye West had made their partnership bigger, with plans for sports clothes and shops.\n\nThe photographs on this page do not show the runway. They are posed portraits of the looks, taken outdoors and credited to Jackie Nickerson.\n\nThere are 38 photographs in the archive, and this page shows 16.",
+    "strategy": "Yeezy made its money with shoes. The sneakers cost 200 or 350 dollars and were a great success, and adidas wanted more of this. In June 2016 the two sides announced a whole new unit, with shops and sports clothes.\n\nSo the clothes had a special task. They did not have to sell in large numbers. They had to keep the name in the news, so that the next shoe would be wanted as much as the last one. A normal show with thirty looks could never have done that. An event on an island could.\n\nIn this sense everything worked, because everyone talked about it. But they talked about a woman who fainted and about boots that broke. The product in the pictures was a problem and not a wish.\n\nThere is a lesson about cost as well. The long wait, the heat and the bad boots did not come from a lack of money. They came from a lack of planning. A few parasols and bottles of water would have been the cheapest thing of the whole day.\n\nWe did not find sales figures for this season, and we cannot say if it hurt the business.\n\nOur verdict is that it was a bad day for a strategy that had been working. Attention is only useful if people remember what you wanted to show them. Here they remember what you forgot.",
+    "critique": "Let us begin with the clothes, because on the day nobody could.\n\nThey are better than their reputation. Look 5 is a white parka with big soft pockets, and it has the calm of a thing that was washed a hundred times. Look 9 is a pale green shearling jacket, wide and warm, and it makes the shoulders round. The colours go slowly from white to sand and then to black. West has a real feeling for this kind of silence.\n\nThe best idea is the size. In look 11 the camouflage jacket hangs on the body like a tent, and still it looks intentional. We have seen this shape in many other places since then.\n\nThe boots are the opposite. In looks 1, 11 and 14 they are made of clear plastic and go high up the leg. In September. One does not need to be an engineer to know what happens in there. They look interesting in a photograph, and that is all they can do.\n\nBut we cannot speak of the event as if it were an unlucky afternoon. A person who invites people to work for him has to take care of them. The women on the runway were the picture. They waited in the heat for a show that began much too late, and one of them could not bear it. That is not provocation. It is bad manners with a big budget.\n\nThe casting call was bad in another way. He wanted to show many kinds of women, and he found words that shut out some of them. His defenders were right that he had always worked with Black models. That makes it even stranger. It would have been so easy to say it well.",
+    "theory": "Claire Bishop is a historian of art in New York. In 2012 she published an essay called Delegated Performance. The title sounds complicated, but the thing is simple.\n\nIn the 1960s and 1970s performance artists used their own bodies. If something hurt, it hurt the artist. Later, from the 1990s on, many artists began to hire other people. These people are not professionals, and they follow the instructions of the artist. One artist hired museum guards. Another one put together a football club of foreign players and let them play against local teams. Bishop calls this delegated. The work is handed over to somebody else.\n\nIt is like a boss who has a great idea on a Friday evening. The idea is his, and the weekend is yours.\n\nThe women on the island are a very clear case. They were found through a casting call, and it asked for a certain kind of person. They got a place on the runway and their instructions. The names of West and Beecroft belong to the work. The sun belonged to the others.\n\nWe have read only the summary of her essay, so we do not want to guess what she would say about this afternoon. For us the question is what the audience should learn from the picture. Good art can make people uncomfortable for a reason. Here they were uncomfortable because somebody needed help.\n\nAnd something else comes in. This was also a sales event for jackets and boots like those in look 6. When the picture sells something, the person in the picture is a worker. Then we do not have to ask only what it means. We may ask about the break, the shade and the water."
+  },
+  "vibes": [
+    "soft neutral colours",
+    "oversized shapes",
+    "sportswear",
+    "statement shoes",
+    "art and artists"
+  ],
+  "photo_credit": "Jackie Nickerson",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/kanye-west-adidas-originals/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Kanye West Adidas Originals Spring 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/kanye-west-adidas-originals"
+    },
+    {
+      "title": "Kanye West Adidas Originals Spring 2017 Ready-to-Wear, photographs of the looks",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/kanye-west-adidas-originals/slideshow/collection"
+    },
+    {
+      "title": "Why Kanye's show in the sun left some feeling cold",
+      "author": "Patrik Sandberg",
+      "publication": "Dazed",
+      "date": "2016-09",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/32723/1/kanye-west-yeezy-season-4-show-fainting-controversy"
+    },
+    {
+      "title": "Kanye's Multiracial Women Only Casting Call Sparks Outrage on Twitter",
+      "author": "Rachaell Davis",
+      "publication": "Essence",
+      "date": "2016-09-06",
+      "type": "article",
+      "url": "https://www.essence.com/news/yeezy-season-4-model-casting-multiracial-women-only/"
+    },
+    {
+      "title": "Adidas and Kanye West expand their partnership with planned sports gear and Yeezy retail stores",
+      "publication": "TechCrunch",
+      "date": "2016-06-29",
+      "type": "article",
+      "url": "https://techcrunch.com/2016/06/29/adidas-and-kanye-west-expand-their-partnership-with-planned-sports-gear-and-yeezy-retail-stores"
+    },
+    {
+      "title": "Delegated Performance: Outsourcing Authenticity, abstract",
+      "author": "Claire Bishop",
+      "publication": "CUNY Academic Works, first in October 140",
+      "date": "2012",
+      "type": "article",
+      "url": "https://academicworks.cuny.edu/gc_pubs/45"
+    }
+  ]
+}

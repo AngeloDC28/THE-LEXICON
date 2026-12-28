@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dolce-gabbana-ss13",
+  "title": "Dolce & Gabbana SS 2013",
+  "subtitle": "A Sicilian holiday, and the heads on the dresses",
+  "year": 2013,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Dolce & Gabbana sent a Sicilian summer down the runway in Milan, with striped dresses, straw and painted puppets. Some earrings and prints showed the heads of Black women as decoration. Many people called this racist. The house spoke of tradition.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Knights on the Chest",
+          "description": "Knights from the puppet theatre fight on the front."
+        },
+        {
+          "x": 51,
+          "y": 50,
+          "label": "Battle on the Skirt",
+          "description": "The battle goes on down the narrow red skirt."
+        },
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Pleated Sleeve",
+          "description": "The red sleeve is made of very fine pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Painted Scene",
+          "description": "The top looks like the side of a painted cart."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Folded Skirt",
+          "description": "The printed silk is folded at the waist like a cloth."
+        },
+        {
+          "x": 68,
+          "y": 58,
+          "label": "Red Silk Behind",
+          "description": "Plain red silk hangs down at the sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Striped Jacket",
+          "description": "Black and white stripes run across the small jacket."
+        },
+        {
+          "x": 46,
+          "y": 63,
+          "label": "Same Stripes Below",
+          "description": "The stripes of the skirt are a little wider."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "Shoes With Buttons",
+          "description": "Large yellow buttons decorate the high red sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Stripes Across",
+          "description": "On the top the stripes go from side to side."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Stripes Down",
+          "description": "On the wide skirt the stripes run to the hem."
+        },
+        {
+          "x": 42,
+          "y": 23,
+          "label": "Broad Straps",
+          "description": "Two broad black straps hold up the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 45,
+          "label": "Red and White",
+          "description": "The narrow stripes look like those of a beach chair."
+        },
+        {
+          "x": 33,
+          "y": 63,
+          "label": "Red Bag",
+          "description": "The round red bag has the form of a small bucket."
+        },
+        {
+          "x": 38,
+          "y": 23,
+          "label": "Small Sleeve",
+          "description": "The sleeve covers only the edge of the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Printed Top",
+          "description": "The short silk top has a pattern like a scarf."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Tight Waistband",
+          "description": "The straw is cut close around the waist."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Skirt of Straw",
+          "description": "The woven skirt swings out and ends in loose threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-07.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 21,
+          "label": "Puffed Sleeve",
+          "description": "The sleeve is as round as a balloon."
+        },
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Decorated Belt",
+          "description": "Small coloured pieces are sewn onto the wide belt."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Silk Like Scarves",
+          "description": "Several scarf patterns meet on the wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Flowers of Straw",
+          "description": "Blue and white flowers are fixed to the front."
+        },
+        {
+          "x": 47,
+          "y": 54,
+          "label": "Brown Straw",
+          "description": "The brown dress is stiff and very wide at the bottom."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Thick Fringe",
+          "description": "A thick straw fringe runs around the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 23,
+          "label": "The Word Sicilia",
+          "description": "The name of the island is printed like on a sack."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Red Letters",
+          "description": "More printed words follow further down the front."
+        },
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Open Sleeve",
+          "description": "The wide sleeve has a fringe at the edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Flowers on Black",
+          "description": "White and green flowers cover the black top."
+        },
+        {
+          "x": 58,
+          "y": 49,
+          "label": "White Head",
+          "description": "A painted theatre head with a moustache lies on the hip."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Cart Wheel",
+          "description": "The wheel of a painted cart fills the lower skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-11.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Crochet Jacket",
+          "description": "The straw coloured jacket is crocheted in thick knots."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Crochet Top",
+          "description": "A short top in the same stitch is worn below."
+        },
+        {
+          "x": 30,
+          "y": 69,
+          "label": "Red Bag",
+          "description": "The little bag is covered with a big flower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Plate at the Neck",
+          "description": "The pattern follows the round form of a painted plate."
+        },
+        {
+          "x": 49,
+          "y": 51,
+          "label": "Lemons",
+          "description": "Lemons lie in the middle of the pattern."
+        },
+        {
+          "x": 33,
+          "y": 71,
+          "label": "Green Bag",
+          "description": "The green bag is decorated like the clothes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-13.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 30,
+          "label": "Large Roses",
+          "description": "Pale roses are printed on the wide black sleeves."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Heads With Moustaches",
+          "description": "A row of painted theatre heads runs around the skirt."
+        },
+        {
+          "x": 30,
+          "y": 66,
+          "label": "Wicker Basket",
+          "description": "A small basket is carried as a handbag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Black Head as Ornament",
+          "description": "A dark painted head lies between fruit and flowers."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Wheels",
+          "description": "Painted cart wheels cover both sides of the dress."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Borders",
+          "description": "Bright borders divide the dress into several parts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Leaves in Gold",
+          "description": "Dark leaves are drawn on the pale stiff top."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Stones and Balls",
+          "description": "Stones and red balls cover the short skirt."
+        },
+        {
+          "x": 56,
+          "y": 52,
+          "label": "Coloured Tassels",
+          "description": "Tassels in blue, green and purple swing at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dolce-gabbana-ss13/dolce-gabbana-ss13-16.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 32,
+          "label": "Red Embroidery",
+          "description": "Thick red embroidery grows over the whole front."
+        },
+        {
+          "x": 54,
+          "y": 60,
+          "label": "Plain Straw",
+          "description": "The lower part of the dress is left plain."
+        },
+        {
+          "x": 38,
+          "y": 30,
+          "label": "Embroidered Cuff",
+          "description": "A small red branch ends at the edge of the sleeve."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Dolce & Gabbana",
+    "designer": "Domenico Dolce | Stefano Gabbana",
+    "era": "2010s",
+    "politics": "Race & Representation | Colonialism & Diaspora",
+    "theories": "Post-Colonial Critique | Consumer Culture & Capitalism | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Cotton & Plant Fibres | Knit & Jersey",
+    "geography": "Milan",
+    "anatomy": "Compressed Proportions",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Domenico Dolce comes from Sicily, and the island has been the main subject of the house for a long time. For the summer of 2013 the designers went back to it once more. The collection was shown in Milan in September 2012.\n\nThere were stripes like on beach umbrellas and dresses made of the rough cloth of sacks, with the word Sicilia on them. Prints came from the painted carts and from the puppet theatre, where knights fight each other. The models wore scarves in their hair and very large earrings.\n\nOther prints and some earrings showed heads. They come from ceramic vases that are made in the town of Caltagirone. Some of these heads are of Black people.\n\nAt the end of September there was an international protest, because the heads of Black women were used as jewellery and as a pattern. The earrings were called Blackamoor earrings, after the old figures of Black servants in rich European houses. The house answered on its own website. It explained the vases, called the heads Moorish and spoke of the Muslim conquest of Sicily in the ninth century.\n\nThe earrings with the heads are not among our photographs. The printed heads can be seen in look 10 and look 14.\n\nThere are 88 photographs in the archive, and this page shows 16.",
+    "strategy": "In 2012 the house was changing its business. It had closed its second, cheaper line D&G and wanted to be only at the top. In the year up to March 2012 sales fell slightly, by 0.9 percent, to 1.12 billion euros. The number of shops went down from 258 to 187, and 21 new ones were planned.\n\nIn such a moment you need a story that nobody else can tell. Sicily is this story. Other houses have a famous founder or a famous bag, and Dolce & Gabbana have an island.\n\nThe collection was made to be sold in many small parts. The scarf, the earrings, the basket and the shoes are all souvenirs. A woman who cannot buy the dress in look 7 can buy something to put in her hair. The prints also work well in photographs, and in 2012 this began to be more important than any advertisement.\n\nThen the protest came. The answer of the house was a history lesson. It explained where the heads come from. We found nothing in it for the people who were hurt by them.\n\nWe do not know if the protest cost any sales, because we found no figures for it.\n\nOur verdict is that the plan was strong and the reaction was poor. A house that sells to the whole world cannot say that a picture means only what it means at home. The clients come from everywhere, and they bring their own history with them.",
+    "critique": "There are two collections here, and it would be too easy to talk about only one of them.\n\nThe first one is full of joy. The striped dress in look 4 is black and white, and it is as simple as a deck chair. Look 6 is a skirt of straw with an open edge, and it swings beautifully. In look 9 a sack has become a short dress, with the printing still on it. It is funny, and it is also a very good cut.\n\nThe second one starts with the heads. In look 14 a dark face with golden lips looks out from the chest between fruit and flowers. It wears earrings and a crown, and it has no body. Around it there are cart wheels and ornaments, and it is treated as one more of them.\n\nWe believe that these vases are a normal sight in Sicily. We do not believe that this is enough. A vase in a kitchen in Sicily has a story around it. On a runway in Milan the story is gone, and what stays is a Black head as a decoration.\n\nSomebody in the studio could have asked the question. That is the real failure. Among all these people nobody seems to have said it out loud, or nobody listened.\n\nThere is another, smaller weakness. Sicily had been on this runway many times before. The house knows how to do it perfectly, and one feels the routine. We remember the straw and the stripes with pleasure. But we remember the heads first, and this is not the fault of the public.",
+    "theory": "Adrienne Childs is an American historian of art. Her book Ornamental Blackness came out in 2025. It is about European objects with Black figures, such as tables, cabinets and silver.\n\nThese things became popular from the seventeenth century on. In the same years Europe grew rich through its colonies and through the trade with enslaved people from Africa. Childs says that this is no coincidence. In the palace the Black figure carries a table top on its head or decorates a chandelier. It is beautiful, it is expensive, and it serves for ever. A real person was turned into an ornament. She thinks that this was also a way to feel in control.\n\nYou may know such a figure from a hotel or from the house of a grandmother. Nobody in the room has bad thoughts, and exactly this makes it so hard to talk about it. The object looks innocent.\n\nWith this in mind the answer of the house sounds different. It said that the heads are an old tradition, and that is true. But for Childs the tradition is the problem and not the excuse. When a head is painted on a skirt, as in look 10, or worn on the ear, it does the same work as the figure under the table. It makes somebody else look rich.\n\nWe should be fair. Childs writes about the luxury of the courts, and the Sicilian vase has a history of its own. She does not talk about this show in the text that we have read.\n\nLook 13 is a good test. There the heads belong to white men with moustaches from the theatre. They are a joke about characters, and everyone knows their stories. The Black head in look 14 has no name and no story on the page. This is the difference between a figure and an ornament."
+  },
+  "vibes": [
+    "hometown and heritage",
+    "pictures on clothes",
+    "bold colour",
+    "statement bags",
+    "handcraft"
+  ],
+  "photo_credit": "Yannis Vlamos / GoRunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/dolce-gabbana/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Dolce & Gabbana Spring 2013 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/dolce-gabbana"
+    },
+    {
+      "title": "Dolce & Gabbana Spring 2013 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/dolce-gabbana/slideshow/collection"
+    },
+    {
+      "title": "Dolce & Gabbana Responds To Accusations That Blackamoor Earrings Are Racist",
+      "publication": "America's Black Holocaust Museum",
+      "date": "2012-09-30",
+      "type": "article",
+      "url": "https://www.abhmuseum.org/dolce-gabbana-responds-to-accusations-that-blackamoor-earrings-are-racist/"
+    },
+    {
+      "title": "Dolce & Gabbana: Earrings Not Meant To Be Racist In Nature",
+      "publication": "Atlanta Black Star",
+      "date": "2012-09-29",
+      "type": "article",
+      "url": "https://atlantablackstar.com/2012/09/29/dolce-gabanna-says-earrings-not-meant-to-be-racist-in-nature/"
+    },
+    {
+      "title": "Dolce & Gabbana: Kleines Umsatzminus",
+      "publication": "TextilWirtschaft",
+      "date": "2012-06-01",
+      "type": "article",
+      "url": "https://www.textilwirtschaft.de/fashion-management/dolce-gabbana-kleines-umsatzminus-99108"
+    },
+    {
+      "title": "Figuring the Black Body in European Decorative Arts",
+      "author": "Adrienne Childs",
+      "publication": "Decorative Arts Trust",
+      "type": "article",
+      "url": "https://decorativeartstrust.org/?p=14972"
+    }
+  ]
+}

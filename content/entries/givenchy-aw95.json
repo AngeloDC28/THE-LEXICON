@@ -1,0 +1,451 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "givenchy-aw95",
+  "title": "Givenchy Couture AW 1995",
+  "subtitle": "The Last Show",
+  "year": 1995,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "After more than forty years Hubert de Givenchy showed his final couture collection in Paris. There were strict suits, big hats and long evening dresses. Other famous designers sat in the audience, and the workroom took the bow with him.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-01.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 32,
+          "label": "Fur Over the Shoulder",
+          "description": "A black fur lies over one shoulder and falls behind."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Wide Black Belt",
+          "description": "The black belt is wide and full of small holes."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Low Pocket",
+          "description": "A black pocket hangs low on the violet hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Large Check",
+          "description": "Red and black lines cross on the light blue wool."
+        },
+        {
+          "x": 43,
+          "y": 51,
+          "label": "Belt Over the Jacket",
+          "description": "A black belt pulls the jacket in at the waist."
+        },
+        {
+          "x": 41,
+          "y": 78,
+          "label": "Skirt to Match",
+          "description": "The lines of the skirt continue those of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 53,
+          "label": "Red Belt",
+          "description": "The red belt is the centre of the green coat."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "Full Sleeves",
+          "description": "The sleeves are full and gathered at the wrist."
+        },
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Red Hat",
+          "description": "The small red hat has the same colour as the belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Brown Tweed",
+          "description": "The brown tweed jacket has four pockets and many buttons."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Leopard Scarf",
+          "description": "A silk scarf with spots fills the open collar."
+        },
+        {
+          "x": 41,
+          "y": 82,
+          "label": "Straight Skirt",
+          "description": "The tweed skirt is straight and ends above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 42,
+          "label": "Tied Collar",
+          "description": "The collar is a long scarf that is tied in front."
+        },
+        {
+          "x": 35,
+          "y": 60,
+          "label": "Wide Green Coat",
+          "description": "The light green coat hangs loosely from the shoulders."
+        },
+        {
+          "x": 64,
+          "y": 69,
+          "label": "Black Gloves",
+          "description": "Black gloves and a black dress calm the green."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-06.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Enormous Hat",
+          "description": "The black hat is wider than the shoulders."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Black Front",
+          "description": "The black front has two rows of dark buttons."
+        },
+        {
+          "x": 33,
+          "y": 51,
+          "label": "Dusty Pink Wool",
+          "description": "The sides of the jacket are made of soft pink wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-07.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 36,
+          "label": "Pink Dress",
+          "description": "The pink dress is plain and has a round neck."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Black Band",
+          "description": "A wide black band lies low on the hips."
+        },
+        {
+          "x": 74,
+          "y": 54,
+          "label": "Buttons on the Sleeve",
+          "description": "A long row of black buttons closes the cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-08.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 10,
+          "label": "Pleated Hat",
+          "description": "Fine black pleats stand up around the little hat."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Blue Satin",
+          "description": "The blue satin jacket is wrapped and closed at the side."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Bell Skirt",
+          "description": "The black satin skirt is stiff and full like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-09.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 47,
+          "label": "Copper Glitter",
+          "description": "The shining cloth looks like crumpled copper foil."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Golden Necklace",
+          "description": "A heavy golden necklace replaces the missing collar."
+        },
+        {
+          "x": 33,
+          "y": 58,
+          "label": "Bow at the Back",
+          "description": "A large bow stands out behind the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-10.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 9,
+          "label": "Slanting Hat",
+          "description": "The large hat sits at an angle like a plate."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Velvet Belt",
+          "description": "A velvet belt breaks the shine of the satin."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Black Satin",
+          "description": "The black satin is so smooth that it reflects the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 12,
+          "label": "Hat With a Wide Brim",
+          "description": "The brim of the green hat hides one eye."
+        },
+        {
+          "x": 43,
+          "y": 60,
+          "label": "Gathered Silk",
+          "description": "The dark green silk is gathered from top to bottom."
+        },
+        {
+          "x": 64,
+          "y": 80,
+          "label": "Hanging Ends",
+          "description": "The ends of a large bow hang down at the back."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-12.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 36,
+          "label": "Black Lace on Blue",
+          "description": "Black lace flowers lie on a light blue ground."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Row of Buttons",
+          "description": "Round black buttons run down the middle of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 14,
+          "label": "Flat Hat",
+          "description": "The flat black hat has a wide straight brim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Deep Neckline",
+          "description": "The neckline is cut in a long narrow point."
+        },
+        {
+          "x": 58,
+          "y": 32,
+          "label": "Green Pattern",
+          "description": "Black leaves grow over the bright green silk."
+        },
+        {
+          "x": 35,
+          "y": 58,
+          "label": "Wide Skirt",
+          "description": "The short skirt stands away from the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Tulle Around the Top",
+          "description": "A black tulle frill follows the edge of the dress."
+        },
+        {
+          "x": 43,
+          "y": 52,
+          "label": "Little Black Tufts",
+          "description": "Small black tufts are scattered over the pink satin."
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Long Gloves",
+          "description": "The black gloves go up over the elbow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-15.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Thin Cape",
+          "description": "The thin black cape floats around the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Satin Bow",
+          "description": "A satin bow is tied at the front of the waist."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Velvet Dress",
+          "description": "Under the light cape there is a narrow velvet dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-aw95/givenchy-aw95-16.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 28,
+          "label": "Golden Jewellery",
+          "description": "Golden pieces fill the deep neck of the black top."
+        },
+        {
+          "x": 47,
+          "y": 51,
+          "label": "Black Roll",
+          "description": "A thick velvet roll runs around the hip in a slant."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Blue Ball Skirt",
+          "description": "The bright blue silk falls to the floor in wide folds."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Givenchy",
+    "designer": "Hubert de Givenchy",
+    "era": "1990s",
+    "politics": "Class & Taste | Labour & Industry",
+    "theories": "Class Distinctions and Signalling | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Silk & Satin | Velvet",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Linear Elongation",
+    "format": "Runway",
+    "moment": "Farewell"
+  },
+  "notes": {
+    "provenance": "Hubert de Givenchy opened his house in Paris in 1952. The first collection brought so many orders that he could soon pay back the people who had lent him money. For many of the first blouses he used cotton that is normally made for shirts, because it was cheap.\n\nHe became known all over the world through Audrey Hepburn, who wore his clothes for decades. The older designer Cristóbal Balenciaga was his friend and his model.\n\nIn 1988 he sold the company to the group LVMH and stayed as designer with a contract for seven years. This contract was over in 1995.\n\nThe last couture show took place in Paris on 11 July 1995 and was simply called The Last Show. It went through the whole day of a rich woman, from the morning suit to the cocktail dress and the ball. A collection of ready-to-wear still followed later in the year. Yves Saint Laurent, Christian Lacroix, Valentino and Issey Miyake were among the guests.\n\nAt the end he did not come out alone. He had asked the people from the workroom to take the bow with him, and he said that he knew all their names.\n\nA few hours later the group announced his successor, John Galliano. In the following year Galliano went to Dior, and Alexander McQueen took over.\n\nThere are 90 photographs in the archive, and this page shows 16.",
+    "strategy": "A last show has no clothes to sell for the next season, or so one could think. In fact it was very useful for everyone.\n\nCouture itself brings in little money. Only a few women can buy a suit that is made by hand for them. What it does is give a name its shine, and with this shine the group sells perfume and make-up to millions. A dignified goodbye with famous guests was therefore a good investment.\n\nFor Givenchy himself the collection was a kind of receipt. He showed what he had been paid for in all these years. Look 6 is a suit in two colours, look 10 is a black dress, look 15 has a cape. Nothing here tries to be young.\n\nThe group had other plans. It needed attention, and it got it by naming Galliano on the same day. The old customers were surely not happy, and new people began to talk about the house. According to one account Givenchy had been pushed gently towards the door. He had sold the name, so he could not say no.\n\nWe found no figures for the couture business of this year.\n\nOur verdict is that both sides did what was good for them, and that the group did it with little tact. One can say goodbye to a man for one evening before one announces who gets his chair.",
+    "critique": "This is not an exciting collection, and it does not pretend to be one. We respect that very much.\n\nLook 1 shows everything he could do. It is a violet dress with a black belt, and a black fur lies over one shoulder. There are only two colours, and the pocket sits a bit too low. This small mistake is no mistake. It gives a serious dress a little swing.\n\nLook 6 is even better. The black front of the jacket makes the body long and narrow, and the enormous hat hides the eyes. You do not see a face, you see an entrance.\n\nLook 14 is the one we would steal. Tiny black tufts are spread over pink satin, and black tulle runs around the top. It could be a cake, and it stays elegant because the line of the dress is absolutely straight.\n\nBut it was the summer of 1995, and the world outside looked different. The shoulders in look 9 and look 12 still come from the decade before. The gloves and the hats belong to a woman who has a driver. It is hard to imagine any of them running after a bus.\n\nHe knew that, of course. A person who has done something well for forty years does not have to become somebody else on the last day. We only regret that he did not give himself one surprise. A single white cotton blouse, like the ones from the beginning, would have said more than the ball gown in look 16.",
+    "theory": "Arnold van Gennep collected customs from many countries. In 1909 he published a book in French called Les rites de passage, the rites of passage. He had noticed that people everywhere do something special when somebody changes from one life into another. They do it at a birth, at a wedding and at a funeral.\n\nHe found the same three steps again and again. First the person is separated from the old life. Then comes a time in between, on the threshold, when one is no longer the old thing and not yet the new one. At the end the person is taken in again, with a new place.\n\nA wedding shows it clearly. The bride leaves the house of her parents, everybody waits in the church, and after the party the two are a married couple.\n\nThe last show of a designer works in the same way. The separation began long before, when the company was sold. The show itself is the threshold. For a short time Givenchy is still the head of the house, and everybody in the room knows that he is not. This is why the clothes go through a whole day, from the wool suit in look 2 to the evening dress in look 15. It is a day that is allowed to end properly.\n\nThe people from the workroom belong to this as well. A ritual needs witnesses, and these people had the best right to be there.\n\nOnly the third step went wrong. Van Gennep says that the community takes the person in again. Here the group named the next designer after a few hours. There was a new place for Galliano, and for the old man there was applause. Fashion is good at the beginning of a ritual. It is usually in too much of a hurry for the end."
+  },
+  "vibes": [
+    "farewell show",
+    "grand evening gowns",
+    "statement hats and headpieces",
+    "sharp tailoring",
+    "bold colour"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/givenchy/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Givenchy Fall 1995 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/givenchy"
+    },
+    {
+      "title": "Givenchy Fall 1995 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/givenchy/slideshow/collection"
+    },
+    {
+      "title": "Givenchy, Hubert de",
+      "publication": "Contemporary Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/givenchy-hubert-de"
+    },
+    {
+      "title": "Hubert de Givenchy, Famed Couturier, Dies At 91",
+      "publication": "NPR",
+      "date": "2018-03-12",
+      "type": "article",
+      "url": "https://www.npr.org/sections/thetwo-way/2018/03/12/592866390/hubert-de-givenchy-famed-couturier-dies-at-91"
+    },
+    {
+      "title": "Gennep, Arnold van",
+      "publication": "Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/gennep-arnold-van"
+    },
+    {
+      "title": "The Rites of Passage, description of the book",
+      "author": "Arnold van Gennep",
+      "publication": "University of Chicago Press",
+      "type": "book",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo38180827.html"
+    }
+  ]
+}

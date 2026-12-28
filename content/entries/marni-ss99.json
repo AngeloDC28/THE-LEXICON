@@ -1,0 +1,452 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "marni-ss99",
+  "title": "Marni SS 1999",
+  "subtitle": "A summer of thin layers and heavy clogs",
+  "year": 1999,
+  "season": "SS",
+  "published": "2026-12-28",
+  "summary_plain": "Consuelo Castiglioni came from a family business in fur and had never studied fashion. For this summer she laid thin skirts over other skirts, mixed small flowers with bright leather and put heavy clogs under everything. It looked homemade, and it was very expensive.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 42,
+          "label": "White Top",
+          "description": "The white top is wide and has a straight neck."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Yellow Leather Skirt",
+          "description": "The yellow skirt is stiff and falls to the calf."
+        },
+        {
+          "x": 48,
+          "y": 92,
+          "label": "Flat Clogs",
+          "description": "The heavy clogs have black and white patches."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-02.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 43,
+          "label": "Pink Jacket",
+          "description": "The small pink jacket has square buttons and red edges."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Painted Stripe",
+          "description": "Red and grey marks run down the white top."
+        },
+        {
+          "x": 55,
+          "y": 62,
+          "label": "White Skirt",
+          "description": "The white skirt is narrow and looks slightly crumpled."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Knitted Waistcoat",
+          "description": "The thin yellow knit has very short sleeves."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Small Red Flowers",
+          "description": "Red flowers are spread over the light blue skirt."
+        },
+        {
+          "x": 47,
+          "y": 94,
+          "label": "Yellow Shoes",
+          "description": "Here the clogs are yellow and have a buckle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Yellow Leather",
+          "description": "The yellow leather jacket is short and has a high collar."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Green Trousers",
+          "description": "The green trousers are wide like those of pyjamas."
+        },
+        {
+          "x": 46,
+          "y": 46,
+          "label": "Loose Waistband",
+          "description": "The trousers are held by a cord at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 36,
+          "label": "Shining Blue",
+          "description": "The light blue leather shines like the paint of a car."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Plain White Top",
+          "description": "A simple white top lies under the jacket."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Blue Trousers",
+          "description": "The trousers have the same blue without any shine."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-06.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 38,
+          "label": "White Leather",
+          "description": "The white leather jacket has no collar and a clean front."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Skirt in Pieces",
+          "description": "The blue skirt is put together from several panels."
+        },
+        {
+          "x": 55,
+          "y": 85,
+          "label": "White Edge Below",
+          "description": "A thin white layer looks out at the bottom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-07.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 45,
+          "label": "Pale Coat",
+          "description": "The long pale coat has fine lines along the front."
+        },
+        {
+          "x": 49,
+          "y": 60,
+          "label": "Skirt With Roses",
+          "description": "Small red roses cover the thin white skirt."
+        },
+        {
+          "x": 38,
+          "y": 57,
+          "label": "Red Lining",
+          "description": "The inside of the pale coat is dark red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-08.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 62,
+          "label": "Pink Coat",
+          "description": "The pink coat is open and swings behind the dress."
+        },
+        {
+          "x": 52,
+          "y": 50,
+          "label": "Pale Flowered Dress",
+          "description": "The flowers on the dress are light and look faded."
+        },
+        {
+          "x": 53,
+          "y": 67,
+          "label": "Wrinkled Hem",
+          "description": "The cloth is creased on purpose near the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-09.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 36,
+          "label": "Green Leather",
+          "description": "The green leather jacket ends above the waist."
+        },
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Plain Long Skirt",
+          "description": "The linen coloured skirt is long and very plain."
+        },
+        {
+          "x": 58,
+          "y": 89,
+          "label": "Trousers Under the Skirt",
+          "description": "Trousers in the same colour fall over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 37,
+          "label": "White Blouse",
+          "description": "The white blouse closes on one side only."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Pink Wrap Skirt",
+          "description": "The pink skirt is wrapped and closed at the side."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Red Lace Edge",
+          "description": "A thin dark red layer hangs out under the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Blouse With Roses",
+          "description": "Little red roses are printed on the short blouse."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Long Yellow Skirt",
+          "description": "The yellow skirt is twisted slightly around the legs."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Narrow at the Feet",
+          "description": "The long skirt gets narrow towards the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "White Shirt",
+          "description": "The white shirt has a zip and a small collar."
+        },
+        {
+          "x": 56,
+          "y": 60,
+          "label": "Red Shape",
+          "description": "A large red shape swims across the thin skirt."
+        },
+        {
+          "x": 43,
+          "y": 69,
+          "label": "Blue Stripes",
+          "description": "Blue stripes are painted down the side of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Short White Top",
+          "description": "The white top is gathered at the neck like a blouse."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Red Stain",
+          "description": "The red patch looks like wine on a tablecloth."
+        },
+        {
+          "x": 44,
+          "y": 82,
+          "label": "White Hem",
+          "description": "A white underskirt appears below the beige one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-14.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Blue Top",
+          "description": "The blue top has the shape of a simple apron."
+        },
+        {
+          "x": 51,
+          "y": 60,
+          "label": "Pink Skirt",
+          "description": "The soft pink skirt reaches well over the knee."
+        },
+        {
+          "x": 52,
+          "y": 79,
+          "label": "Points of Red",
+          "description": "Dark red points hang down below the pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-15.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 42,
+          "label": "Blue Zip Jacket",
+          "description": "The blue jacket is plain and closes up to the chin."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Blue and Black Marks",
+          "description": "The marks on the skirt look like ink on wet paper."
+        },
+        {
+          "x": 52,
+          "y": 80,
+          "label": "Second Skirt",
+          "description": "A flowered skirt comes out under the first one."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/marni-ss99/marni-ss99-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Yellow Top",
+          "description": "The yellow top has no sleeves and stands away from the body."
+        },
+        {
+          "x": 43,
+          "y": 57,
+          "label": "Flat Bag",
+          "description": "The flat yellow bag hangs on a very long strap."
+        },
+        {
+          "x": 52,
+          "y": 84,
+          "label": "Beige Layer",
+          "description": "Beige trousers or a skirt end wide below the white."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Marni",
+    "designer": "Consuelo Castiglioni",
+    "era": "1990s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Affect Theory | Feminist Theory & the Gaze | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Prints, Checks & Patchwork | Lace, Tulle & Sheers",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering | Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Consuelo Castiglioni was born in Lugano in Switzerland. She had no training as a designer. Her husband Gianni ran a fur company that worked for Fendi, Prada, Dior and Louis Vuitton.\n\nIn 1994 she began to make furs of her own, and the label got the name of her husband's sister Marina. The first collection was fur only. She shaved it, dyed it and used it like a normal cloth.\n\nOn 10 October 1998 she showed this summer collection in Milan. By then fur was no longer the main thing. There were light fabrics and bright leather, many thin layers, embroidery and coloured shapes set into the cloth. Castiglioni was not interested in the usual idea of sexy clothes. The British stylist Lucinda Chambers worked with her.\n\nThe shoes were clogs with an open toe in brown and white. People either loved them or could not stand them.\n\nMarni did not pay for advertising in those years. In 2012 the group of the Diesel founder Renzo Rosso took the majority of the company. Castiglioni left in 2016.\n\nThere are 51 photographs in the archive, and this page shows 16.",
+    "strategy": "Marni was built by people who knew factories better than fashion magazines. The family already had a company that could produce for the best houses in the world. So the new label did not have to learn how to make a good leather jacket. It only had to decide what the jacket should look like.\n\nThis explains why they could live without advertising. The money stayed in the material, and the customers told each other about it. For a small house this is slow, but it is healthy.\n\nThe collection is also very practical to sell. Almost nothing here is a finished outfit. The yellow jacket in look 4 can be worn with the white skirt from look 2, and the flowered skirt in look 3 goes with the shirt in look 12. A woman who bought one piece could add another one a year later. Castiglioni said later that she wanted old and new Marni to be worn together.\n\nIt is a promise that most brands do not dare to make, because it means that the old things are still good.\n\nWe have no numbers for 1998. In 2012 the company expected sales of 130 million euros, and most of it came from outside Italy.\n\nOur verdict is that it was a patient strategy and a very good one. It took almost twenty years. The last step, the sale to a big group, brought more shops and ended with the founder leaving.",
+    "critique": "We like clothes that look as if a clever person got dressed in the dark. This is not an insult. It is much harder than it sounds.\n\nIn look 7 a pale coat with a red edge is worn over a skirt with roses, and nothing has been matched on purpose. In look 14 a blue top meets a pink skirt that hangs down in rags. The colours should fight. They do not, because all of them look a little washed out, as if they had spent the same summer on the same washing line.\n\nThe best piece is the skirt in look 12. A big red shape and blue stripes swim over a thin white cloth like a painting that got wet. Every woman who wears it will look different, because it wraps in another way each time.\n\nAnd then there are the clogs. They are wide and flat and they have the pattern of a cow. They spoil every elegant line, and we are thankful for it. Without them these clothes would be too sweet.\n\nOur complaint is about the middle of the show. Looks 9 and 11 are long and beige or yellow, with one layer too many, and the body disappears without getting anything in return.\n\nIt is also easier to look poor when one is rich. A torn hem from Milan is charming. A torn hem on the bus is only a torn hem. The collection never thinks about this, and we wish it did.",
+    "theory": "Peter Stallybrass is a professor of literature. In 1993 he wrote an essay called Worn Worlds. It begins with a jacket. His colleague Allon White had died, and Stallybrass was wearing White's jacket at a conference when he suddenly felt that White was there.\n\nFrom this he takes a simple thought. Clothes keep something of the people who wear them. They take on the smell and the shape of the elbows. In sewing, he tells us, the wrinkles at the elbow have a special name. They are called memory. Bodies come and go, and the clothes stay behind.\n\nAlmost everybody owns something like this. You have a sweater that you never wear and cannot throw away, and it is not because of the wool.\n\nMarni does something strange with this idea. The clothes are new, but they already look as if they had a past. In look 16 blue stains lie on the white skirt, and in look 10 the hem is loose and thin like that of an old petticoat. The flowers in look 8 could come from the dress of an aunt. Whose memory is this? Nobody's, because nobody has worn it yet.\n\nOne could say that this is a lie. We see it in a more friendly way. A perfect dress is afraid of its owner, because every stain makes it worth less. These clothes are prepared for a life. The next wrinkle will not hurt them.\n\nThere is a limit. Stallybrass is moved by one jacket because it belonged to one person. A shop can sell the wrinkle, and it cannot sell the person. That part takes years, and you have to do it yourself."
+  },
+  "vibes": [
+    "clashing mixes",
+    "statement shoes",
+    "flowers",
+    "handcraft",
+    "relaxed tailoring"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/marni/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Marni Spring 1999 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/marni"
+    },
+    {
+      "title": "Marni Spring 1999 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/marni/slideshow/collection"
+    },
+    {
+      "title": "On Marni and Consuelo Castiglioni",
+      "publication": "nss magazine",
+      "date": "2022-09-09",
+      "type": "article",
+      "url": "https://www.nssmag.com/en/fashion/30829/marni-consuelo-castiglioni"
+    },
+    {
+      "title": "The reluctant fashion star behind Marni",
+      "publication": "The National",
+      "type": "interview",
+      "url": "https://www.thenationalnews.com/arts/the-reluctant-fashion-star-behind-marni-1.645274"
+    },
+    {
+      "title": "Diesel founder invests in Marni",
+      "publication": "FashionUnited",
+      "date": "2012-12-21",
+      "type": "article",
+      "url": "https://fashionunited.uk/v1/fashion/diesel-founder-invests-in-marni/2012122112147"
+    },
+    {
+      "title": "On Peter Stallybrass, Worn Worlds",
+      "author": "Francesca Granata",
+      "publication": "Fashion Projects",
+      "date": "2010-02-26",
+      "type": "article",
+      "url": "https://www.fashionprojects.org/blog/674"
+    }
+  ]
+}

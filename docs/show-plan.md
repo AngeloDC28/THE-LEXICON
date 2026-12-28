@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (28 December 2026):** 238 on the site · 0 in progress · 63
-candidates · 301 in all. 15 candidates have a Vogue Runway gallery (1 of
+**Status (28 December 2026):** 248 on the site · 0 in progress · 62
+candidates · 310 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (238)
+## On the site (248)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -148,11 +148,17 @@ Held, and why:
 | 1994 | SS | Calvin Klein | The slip dresses | klein-ss94 |
 | 1994 | SS | Anna Sui | Babydoll dresses for women and men, and the cake bags | sui-ss94 |
 | 1994 | AW | John Galliano | Shown in São Schlumberger's Paris house | galliano-aw94 |
+| 1994 | AW | Isaac Mizrahi | Fake fur, hoods and ball skirts | mizrahi-aw94 |
+| 1994 | AW | Helmut Lang | Lace pressed into latex | lang-aw94 |
 | 1995 | SS | Xuly Bët | At Le Palace, Paris | xuly-bet-ss95 |
 | 1995 | SS | Issey Miyake | | miyake-ss95 |
+| 1995 | SS | Todd Oldham | Paper parasols, tigers and bandanas | oldham-ss95 |
 | 1995 | AW | Thierry Mugler | Anniversaire | mugler-aw95 |
 | 1995 | AW | Gucci | Tom Ford's velvet and satin | gucci-aw95 |
+| 1995 | AW | Comme des Garçons | Sweet until it hurts, with hoop skirts of tulle | garcons-aw95 |
+| 1995 | AW | Givenchy | "The Last Show", the last couture of Hubert de Givenchy | givenchy-aw95 |
 | 1996 | SS | Prada | Banal Eccentricity | prada-ss96 |
+| 1996 | AW | Alexander McQueen | "Dante" | mcqueen-aw96 |
 | 1997 | SS | Comme des Garçons | Body Meets Dress, Dress Meets Body | garcons-ss97 |
 | 1997 | SS | Ann Demeulemeester | | demeulemeester-ss97 |
 | 1997 | Couture SS | Thierry Mugler | Les Insectes | mugler-ss97 |
@@ -160,6 +166,7 @@ Held, and why:
 | 1997 | SS | Maison Margiela | The tailor's dummy worn as a waistcoat | margiela-ss97 |
 | 1997 | SS | Alexander McQueen | "La Poupée", a runway of water | mcqueen-ss97 |
 | 1997 | AW | Philip Treacy | A show of hats only | treacy-aw97 |
+| 1997 | AW | Martine Sitbon | Branches burnt out of velvet | sitbon-aw97 |
 | 1998 | SS | Hussein Chalayan | Between | chalayan-ss98 |
 | 1998 | SS | Raf Simons | "Black Palms", in a parking garage | simons-ss98 |
 | 1998 | AW | Helmut Lang | Séance de Travail | lang-aw98 |
@@ -168,6 +175,7 @@ Held, and why:
 | 1998 | AW | Olivier Theyskens | | theyskens-aw98 |
 | 1998 | AW | Louis Vuitton | Marc Jacobs' first show, one bag and no logo | vuitton-aw98 |
 | 1999 | SS | Alexander McQueen | No. 13 | mcqueen-ss99 |
+| 1999 | SS | Marni | Skirts over skirts, clogs and faded flowers | marni-ss99 |
 | 1999 | AW | Viktor & Rolf | Russian Doll | viktor-rolf-aw99 |
 | 2000 | SS | Christian Dior | Clochard | galliano-dior-ss00 |
 | 2000 | AW | Christian Dior | The newspaper print and the logo | dior-aw00 |
@@ -200,6 +208,7 @@ Held, and why:
 | 2013 | AW | Proenza Schouler | | proenza-aw13 |
 | 2013 | AW | Saint Laurent | | saint-laurent-aw13 |
 | 2013 | SS | Saint Laurent | Hedi Slimane's first womenswear show | saint-laurent-ss13 |
+| 2013 | SS | Dolce & Gabbana | The Sicilian summer and the heads on the dresses | dolce-gabbana-ss13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
@@ -229,6 +238,7 @@ Held, and why:
 | 2016 | AW | Walter Van Beirendonck | Woest | van-beirendonck-aw16 |
 | 2017 | SS | Christian Dior | | dior-ss17 |
 | 2017 | SS | Marc Jacobs | The coloured dreadlocks | marc-jacobs-ss17 |
+| 2017 | SS | Yeezy | Season 4, a long wait in the sun | yeezy-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
@@ -379,7 +389,7 @@ SS19, Jacquemus SS20, Simone Rocha AW23) are on the site.
 
 ---
 
-## Candidates with a Vogue Runway gallery (15)
+## Candidates with a Vogue Runway gallery (14)
 
 ### 1990s (0)
 
@@ -409,13 +419,12 @@ All the 1990s candidates are on the site.
 |---|---|---|---|---|
 | 86 | Shushu/Tong | Tenth-anniversary show, SS25, Shanghai | 60 · Courtesy of Shushu/Tong | [NSS Magazine](https://www.nssmag.com/en/article/40609) |
 
-### Controversial and badly received (3)
+### Controversial and badly received (2)
 
 | # | Brand | Show | Photos | Source |
 |---|---|---|---|---|
 | 95 | Christian Dior (2nd) | The collection shown days after John Galliano's dismissal, AW11 | 63 · Yannis Vlamos / GoRunway.com | [CBS News](https://www.cbsnews.com/news/dior-presents-last-collection-by-disgraced-designer-john-galliano) |
 | 96 | Kanye West | DW, his womenswear debut, panned by the critics, SS12 | 24 · Gianni Pucci / GoRunway.com | [The Week](https://theweek.com/articles/481318/kanye-wests-painful-fashion-debut) |
-| 102 | Yeezy | Season 4, Roosevelt Island, SS17: hours in the heat, models fainting | 38 · Jackie Nickerson | [Dazed](https://www.dazeddigital.com/fashion/article/32723/1/kanye-west-yeezy-season-4-show-fainting-controversy) |
 
 ### Landmark shows (0)
 
@@ -554,8 +563,21 @@ through the house's lookbook photos, not through a runway.
 Vogue has more large 1990s galleries for later rounds, among them Helmut Lang,
 Gucci, Yohji Yamamoto, Comme des Garçons, Todd Oldham, Isaac Mizrahi and
 Martine Sitbon.
-Two of the 238 entries, galliano-dior-ss00 and undercover-ss03, are unlisted
-since 27 December 2026, so the site lists 236 shows.
+
+Round 34 (28 December 2026): Isaac Mizrahi AW94, Helmut Lang AW94, Todd Oldham
+SS95, Comme des Garçons AW95, Givenchy couture AW95, Alexander McQueen AW96,
+Martine Sitbon AW97, Marni SS99, Dolce & Gabbana SS13 and Yeezy SS17 (#102).
+Only Yeezy was in the plan. The others meet the inclusion line as a farewell
+(Givenchy), a turning point for the designer (McQueen, Marni) or a show with
+an idea that others took up or argued about. Dolce & Gabbana and Yeezy went in
+early because the owner wants more Controversy shows. Both have a public
+complaint from the time as a source.
+Looked for and not possible with Vogue photos: McQueen AW95 "Highland Rape"
+and Gaultier AW93 (no gallery), the Chanel dresses with verses (couture SS94,
+no gallery), Gucci AW96 (no photo credits) and Dior AW11 (photos too small).
+One of the 248 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 247 shows. galliano-dior-ss00 is listed again since 28
+December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**
 

@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-aw96",
+  "title": "Alexander McQueen AW 1996",
+  "subtitle": "Dante, in a church by candlelight",
+  "year": 1996,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Alexander McQueen showed this collection in a London church full of candles, with a skeleton among the guests. It was about religion and war. There were antlers, black masks with a crucifix, torn denim and sharp suits, and it brought him orders and respect.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Straight Bodice",
+          "description": "The dress stands on its own without any straps."
+        },
+        {
+          "x": 43,
+          "y": 52,
+          "label": "Pinstripes on Purple",
+          "description": "White stripes from a business suit run over purple cloth."
+        },
+        {
+          "x": 48,
+          "y": 93,
+          "label": "Buckled Shoes",
+          "description": "The black shoes have a large buckle like old church shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Zip in Front",
+          "description": "A metal zip opens the tight denim bodice."
+        },
+        {
+          "x": 40,
+          "y": 51,
+          "label": "White Stitching",
+          "description": "Thick white seams draw the shape of the body."
+        },
+        {
+          "x": 42,
+          "y": 71,
+          "label": "Torn Hem",
+          "description": "The denim is torn at the knee and hangs in threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-03.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Dark Sleeves",
+          "description": "The sleeves are darker and shinier than the jacket."
+        },
+        {
+          "x": 49,
+          "y": 38,
+          "label": "Pinstripe Jacket",
+          "description": "The jacket is cut very narrow with a sharp lapel."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Slim Trousers",
+          "description": "The checked trousers end high above the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Golden Skull",
+          "description": "A small golden animal skull sits on the forehead."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Lilac Band",
+          "description": "A lilac band falls across the suit to the knee."
+        },
+        {
+          "x": 39,
+          "y": 37,
+          "label": "Buttons to the Side",
+          "description": "The dark jacket closes on one side like a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Grey Roll Neck",
+          "description": "The knitted sweater is soft and has a high collar."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Stripes of an Officer",
+          "description": "Two light stripes form a point on the grey skirt."
+        },
+        {
+          "x": 47,
+          "y": 73,
+          "label": "Long at the Back",
+          "description": "The skirt is short in front and long behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-06.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Flowered Jacket",
+          "description": "Small white flowers cover the dark shining jacket."
+        },
+        {
+          "x": 40,
+          "y": 67,
+          "label": "Trousers to Match",
+          "description": "The same flowers go down to the ankle."
+        },
+        {
+          "x": 41,
+          "y": 91,
+          "label": "Shoes With Lace",
+          "description": "Black lace is laid over the pointed shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 42,
+          "label": "Points on the Chest",
+          "description": "Light stripes point down the front like an arrow."
+        },
+        {
+          "x": 45,
+          "y": 56,
+          "label": "Very Short Hem",
+          "description": "The knitted dress ends high on the leg."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Knitted Leg Warmers",
+          "description": "The grey knit appears again on the lower leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-08.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 18,
+          "label": "Mask With a Crucifix",
+          "description": "A small figure on a cross sits on the black mask."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Row of Buttons",
+          "description": "The dark jacket closes in a slanting line."
+        },
+        {
+          "x": 42,
+          "y": 63,
+          "label": "Swirling Print",
+          "description": "Black lines curl over the white skirt like smoke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-09.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 17,
+          "label": "The Same Mask",
+          "description": "The crucifix lies exactly between the two eyes."
+        },
+        {
+          "x": 40,
+          "y": 47,
+          "label": "Suit With Flowers",
+          "description": "The flowered suit is tight like a second skin."
+        },
+        {
+          "x": 42,
+          "y": 68,
+          "label": "Narrow Skirt",
+          "description": "The skirt is slit a little so that one can walk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Light Stripes",
+          "description": "Two pale stripes shine on the black chest."
+        },
+        {
+          "x": 44,
+          "y": 55,
+          "label": "Long Black Coat",
+          "description": "The coat dress is closed and falls almost to the floor."
+        },
+        {
+          "x": 56,
+          "y": 77,
+          "label": "Dark Train",
+          "description": "At the back the coat becomes long and pointed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 34,
+          "label": "Black and Lilac",
+          "description": "Black points lie on the pale lilac wool."
+        },
+        {
+          "x": 45,
+          "y": 60,
+          "label": "Tight to the Knee",
+          "description": "The dress is so narrow that the steps become small."
+        },
+        {
+          "x": 50,
+          "y": 89,
+          "label": "Violet Shoes",
+          "description": "The laced shoes have a strong violet colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Striped Shirt",
+          "description": "The purple shirt has the same stripes as the first dress."
+        },
+        {
+          "x": 43,
+          "y": 59,
+          "label": "Grey Skirt",
+          "description": "A calm grey skirt starts under the tight waist."
+        },
+        {
+          "x": 57,
+          "y": 75,
+          "label": "Falling Corner",
+          "description": "One corner of the skirt hangs low at the back."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-13.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 31,
+          "label": "Pale Corset",
+          "description": "The corset has fine lines and a long point in front."
+        },
+        {
+          "x": 36,
+          "y": 22,
+          "label": "Black Lace",
+          "description": "Under the corset there is a high top of black lace."
+        },
+        {
+          "x": 44,
+          "y": 63,
+          "label": "Lilac Trousers",
+          "description": "The wide trousers fall straight down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Denim Bodice",
+          "description": "The blue denim is shaped with many long seams."
+        },
+        {
+          "x": 48,
+          "y": 81,
+          "label": "Flared Legs",
+          "description": "The trousers become wide only below the knee."
+        },
+        {
+          "x": 31,
+          "y": 44,
+          "label": "Thorns on the Arm",
+          "description": "A thin branch with thorns climbs along the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-15.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 8,
+          "label": "Antlers",
+          "description": "Two real looking antlers stand high over the head."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Dark Violet Dress",
+          "description": "The sleeveless dress has a pattern that is hardly visible."
+        },
+        {
+          "x": 68,
+          "y": 77,
+          "label": "Red Train",
+          "description": "A long red train is pulled along the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw96/mcqueen-aw96-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Golden Pattern",
+          "description": "Golden shapes shine on the close fitting top."
+        },
+        {
+          "x": 67,
+          "y": 32,
+          "label": "Open Sleeve",
+          "description": "The sleeve is cut open at the elbow."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Net of Denim",
+          "description": "The jeans are made of squares with torn white edges."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "1990s",
+    "politics": "Activism & Crisis",
+    "theories": "The Grotesque and Abject | Radical Romanticism | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Denim | Wool & Tweed | Lace, Tulle & Sheers",
+    "geography": "London",
+    "anatomy": "Tailored Rigidity | Sartorial Restriction | Historical Pastiche",
+    "format": "Theatrical Show | Site-Specific"
+  },
+  "notes": {
+    "provenance": "On 1 March 1996 Lee Alexander McQueen showed this collection in Christ Church in Spitalfields. The church is in the East End of London, and his family had roots in the same area.\n\nThe show was called Dante, after the Italian poet who described hell. It was dedicated to Isabella Blow, the stylist who had bought his first collection.\n\nThe runway had the shape of a cross. Candles stood on the steps, and a skeleton sat among the guests. Organ music was mixed with club music and the sound of guns.\n\nMcQueen said that religion had been the cause of every war. Some jackets were printed with photographs from Vietnam by Don McCullin. The black mask with a small crucifix follows a self-portrait by the photographer Joel-Peter Witkin. Other pieces look back to Flemish paintings and to the clothes that Victorians wore when they were in mourning.\n\nPhilip Treacy made the headpiece with the antlers, and Shaun Leane made a crown of thorns in silver.\n\nAfterwards the parish wrote to newspapers. It wanted people to know that the church was still in use.\n\nThe show was repeated in New York, in an old synagogue.\n\nThere are 82 photographs in the archive, and this page shows 16.",
+    "strategy": "McQueen had almost no money at this time. The people who helped with his early shows worked for nothing. So the church was a good choice in two ways. It gave him a stage that no designer could have built, and it gave everybody something to talk about.\n\nThe clothes were planned more soberly than the skeleton makes you think. Behind the masks there is a lot that can be sold. Look 3 is a pinstripe suit, look 12 is a shirt with a grey skirt, and in look 14 the jeans are cut like an evening dress. Denim is cheap to make and easy to order.\n\nHe also took the show to New York, which is unusual for a house of this size. It cost effort and it brought a result. The department store Bergdorf Goodman placed an order.\n\nThe rest of the year shows how well it worked. In October he was named designer of Givenchy, and at the end of 1996 the Japanese company Onward Kashiyama became his backer. The Italian factory Gibo then made his line. In the same year he was British Designer of the Year.\n\nWe do not know what this one collection earned, because we found no figures for it.\n\nOur verdict is that this was the most useful show of his early years. The ones before it had made people angry. This one made them trust that he could cut a jacket, and that is what a buyer wants to know.",
+    "critique": "Many designers have used a church as a nice background. McQueen came with a complaint, and this is why it still works.\n\nHe puts soldiers and mourners in the same room. In look 10 a long black coat has light stripes on the chest, like the rank of an officer. In look 13 a pale lilac corset is worn over black lace. Lilac was a colour for the later part of mourning. One person gives the order, and the other one buries the dead.\n\nLook 4 is unforgettable. The antlers rise from a small golden skull, and a lilac band falls over the dark suit like a sash or like a wound. It should be ridiculous. It is not, because the suit under it is perfect.\n\nWe also admire how he treats denim. In look 2 the seams are drawn with white thread and the hem is torn. In look 16 the trousers are only a net of blue squares and loose threads, and the top is made of heavy gold cloth. It is rich and poor on one body.\n\nBut we are not convinced by everything. The mask with the crucifix in looks 8 and 9 is taken from another artist almost without a change. It frightens us, and it does not tell us anything new.\n\nThere is also the parish. A place where people pray was used to say that religion makes war. He was allowed to say it. We think he owed them a little more politeness than they got.",
+    "theory": "René Girard was a French thinker who taught in America. His most famous book is called Violence and the Sacred and came out in 1972.\n\nGirard asks why people need religion at all. His answer is dark. When a group is full of anger, everybody could fight against everybody. Then the group finds one victim and puts all the blame on it. The victim is killed or driven out, and suddenly there is peace. The peace feels like a miracle. So the same victim that was hated before is now called holy. According to Girard sacrifice and ritual repeat this moment again and again.\n\nYou can see a small form of it in an office. Something goes wrong, one person has to leave, and for a few weeks all the others are very nice to each other.\n\nMcQueen says something similar with clothes. In look 15 the model wears antlers, and behind the dark dress a red train is dragged over the floor. It is the animal that was hunted and the queen of the evening in one person. In look 14 a branch with thorns grows around the arm and the neck. Because of the church we think of the most famous victim of all.\n\nGirard and McQueen agree that violence sits inside the holy, but they do not end in the same place. McQueen said that religion makes the wars. Girard believed that Christianity had uncovered the trick, because in its story the victim is innocent. For him it was a way out.\n\nWe cannot decide that here. But the show itself has the form of a ritual. There is a cross on the floor, there is music, and one after the other they walk to the front to be looked at. He attacked the church and used everything it had taught him."
+  },
+  "vibes": [
+    "dark and gothic",
+    "historic and grand venues",
+    "statement hats and headpieces",
+    "covered or painted faces",
+    "corsets and cages"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1996-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Fall 1996 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1996-ready-to-wear/alexander-mcqueen"
+    },
+    {
+      "title": "Alexander McQueen Fall 1996 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1996-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "Encyclopedia of Collections: Dante",
+      "author": "Kate Bethune",
+      "publication": "Victoria and Albert Museum",
+      "date": "2015",
+      "type": "catalogue",
+      "url": "https://www.vam.ac.uk/museumofsavagebeauty/rel/encyclopedia-of-collections-dante/"
+    },
+    {
+      "title": "The Era-Defining Alexander McQueen Show Which Took Fashion to Church",
+      "author": "Osman Ahmed",
+      "publication": "AnOther",
+      "date": "2018-05-04",
+      "type": "article",
+      "url": "https://www.anothermag.com/fashion-beauty/10818/the-era-defining-alexander-mcqueen-show-which-took-fashion-to-church"
+    },
+    {
+      "title": "McQueen, Alexander",
+      "author": "Caroline Evans",
+      "publication": "Encyclopedia of Clothing and Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/mcqueen-alexander"
+    },
+    {
+      "title": "René Girard (1923 to 2015)",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/girard/"
+    }
+  ]
+}

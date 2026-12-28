@@ -1,0 +1,445 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "sitbon-aw97",
+  "title": "Martine Sitbon AW 1997",
+  "subtitle": "A wood at night, burned into velvet",
+  "year": 1997,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Martine Sitbon called this collection The Trees. Black branches grow over dresses, and the velvet is partly eaten away by acid so that bare twigs seem to appear. The coats are strict and the mood is dark. Many pieces could be from today.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 48,
+          "label": "Long Dark Coat",
+          "description": "The coat reaches the calf and has a clean line."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Silver Buttons",
+          "description": "Two rows of silver buttons are the only decoration."
+        },
+        {
+          "x": 53,
+          "y": 28,
+          "label": "Large Collar",
+          "description": "The wide collar lies flat over the narrow shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 24,
+          "label": "Fur at the Neck",
+          "description": "A grey fur collar stands up around the neck."
+        },
+        {
+          "x": 46,
+          "y": 46,
+          "label": "Shining Stripes",
+          "description": "The dark coat has stripes that change with the light."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "Black Trousers",
+          "description": "Narrow black trousers and laced shoes end the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-03.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 21,
+          "label": "Wild Collar",
+          "description": "The fur collar is much larger than the jacket needs."
+        },
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Short Jacket",
+          "description": "The jacket closes with a zip and sits at the waist."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Pinstripe Skirt",
+          "description": "A very fine stripe runs over the narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Branches in Red",
+          "description": "Thin red twigs appear where the velvet was taken away."
+        },
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Small Sleeve",
+          "description": "The sleeve covers only the top of the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Black Skirt",
+          "description": "A plain dark skirt leaves all the attention to the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Branch at the Neck",
+          "description": "The drawing starts at the neck and goes downwards."
+        },
+        {
+          "x": 51,
+          "y": 55,
+          "label": "Red Velvet",
+          "description": "The soft velvet follows the body without being tight."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Hanging Point",
+          "description": "On one side the hem falls into a long point."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Pinstripe Coat",
+          "description": "The coat is cut like the jacket of a man."
+        },
+        {
+          "x": 54,
+          "y": 23,
+          "label": "Silver Chain",
+          "description": "A heavy silver chain lies around the black collar."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Wide Below",
+          "description": "From the waist the coat becomes wider and swings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Leather Like Brass",
+          "description": "The leather shines in the colour of old metal."
+        },
+        {
+          "x": 57,
+          "y": 26,
+          "label": "Pointed Collar",
+          "description": "The collar is pointed and lies open over the black knit."
+        },
+        {
+          "x": 54,
+          "y": 79,
+          "label": "Loose Leather Trousers",
+          "description": "The dark trousers fall in folds over the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 39,
+          "label": "Golden Triangles",
+          "description": "Thin golden triangles sit inside each other at the waist."
+        },
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Fine Dark Knit",
+          "description": "The blue knit is so thin that it looks like a shadow."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Narrow Skirt",
+          "description": "The skirt is as dark and as quiet as the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-09.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 23,
+          "label": "Light Fur Collar",
+          "description": "The pale fur is a bright spot over the green."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Olive Suede",
+          "description": "The jacket has a zip and two slanting pockets."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Skirt With Shine",
+          "description": "The skirt has the same green, but polished."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-10.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Ribs of Fur",
+          "description": "The fur is cut in rows like a ploughed field."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Turned Collar",
+          "description": "The collar runs around the neck in a spiral."
+        },
+        {
+          "x": 62,
+          "y": 68,
+          "label": "Straight Hem",
+          "description": "The heavy coat ends below the knee in a straight line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 24,
+          "label": "Leaves on the Shoulder",
+          "description": "The black leaves sit on the shoulder like a dark cloud."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Pale Ground",
+          "description": "The light cloth makes every branch easy to see."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Branches at the Hem",
+          "description": "Black branches grow upwards from the edge of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 29,
+          "label": "Striped Fur",
+          "description": "Dark and pale stripes run down the short jacket."
+        },
+        {
+          "x": 44,
+          "y": 55,
+          "label": "Tree on the Skirt",
+          "description": "A single black tree stands in the middle of the skirt."
+        },
+        {
+          "x": 34,
+          "y": 44,
+          "label": "Fur Cuff",
+          "description": "The sleeve ends in a small cuff of fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 34,
+          "label": "Black on Grey",
+          "description": "The twigs are black velvet on a thin grey knit."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Blue Shine",
+          "description": "The blue skirt looks wet under the lamps."
+        },
+        {
+          "x": 52,
+          "y": 90,
+          "label": "Painted Boots",
+          "description": "Even the short boots have a pattern in red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Blue Second Skin",
+          "description": "The blue top is thin, tight and very shiny."
+        },
+        {
+          "x": 58,
+          "y": 58,
+          "label": "Red on Leather",
+          "description": "Red velvet spots lie on a dark shining skirt."
+        },
+        {
+          "x": 53,
+          "y": 42,
+          "label": "Dark Waist",
+          "description": "A dark band separates the blue from the red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-15.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Red Eaten Away",
+          "description": "The red velvet is gone in some places and dark cloth appears."
+        },
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Pulled to the Side",
+          "description": "The dress is gathered at the hip in soft folds."
+        },
+        {
+          "x": 64,
+          "y": 43,
+          "label": "Holes in the Sleeve",
+          "description": "Small openings in the sleeve show the arm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sitbon-aw97/sitbon-aw97-16.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 32,
+          "label": "White Feather",
+          "description": "A pale feather is drawn across the black dress."
+        },
+        {
+          "x": 37,
+          "y": 40,
+          "label": "Leather on the Arm",
+          "description": "Long leather pieces cover the arm without a hand."
+        },
+        {
+          "x": 65,
+          "y": 58,
+          "label": "Second Feather",
+          "description": "The drawing continues lower down on the other side."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Martine Sitbon",
+    "designer": "Martine Sitbon",
+    "era": "1990s",
+    "politics": "Queer & Subculture",
+    "theories": "Radical Romanticism | Subcultural Resistance Theory | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Velvet | Fur & Shearling | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Linear Elongation | Surface Erosion and Degradation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Martine Sitbon was born in Casablanca and studied at the Studio Berçot in Paris. She started a collection under her own name in the middle of the 1980s. From 1988 she also designed for Chloé for more than four years. In 1995 she opened a shop in Paris.\n\nThe collection for the winter of 1997 is called Les Arbres, which means the trees. It begins with severe coats and suits in black and grey. Then come fur, leather and thin fabrics with branches.\n\nThe branches are often made with a method called devoré. The cloth has two kinds of thread, and a chemical removes one of them. The velvet disappears in some places and stays in others. In this way a drawing appears without a pencil.\n\nAt the time the show was called gothic. The art director Marc Ascoli, her partner in life and in work, was part of the creative side of the house.\n\nIn 2004 she had to close the label for lack of money and lost the right to use her name in business. In 2023 she returned with a new label called Rev, together with Arik and Laurent Bitton. It brings back pieces from her archive.\n\nPieces from this season were also part of an exhibition about the year 1997 at the fashion museum in Paris.\n\nThere are 92 photographs in the archive, and this page shows 16.",
+    "strategy": "Sitbon had a small house, and small houses need one thing that nobody else has. For her it was the fabric. The cut of the dress in look 5 is quite simple. What you pay for is the velvet with its burned branches, and this cannot be copied quickly.\n\nThe show is built like a good shop. First come the coats in looks 1 and 6, which many women can wear to work. Then comes the fur collar, then the leather, and the trees arrive only when the eye has become used to the dark. A buyer could order the safe pieces and take three dresses for the window.\n\nIn the year after this show an Italian company received the licence to make the clothes. That gave her a proper factory behind the name. Before that the costs of such fabrics must have been hard to carry, although we have no figures for it.\n\nThe weak point was ownership. When the label was closed in 2004, she lost her own name as well. She could still design, but not as Martine Sitbon. This has happened to many designers, and it always looks the same. The person has the ideas, and somebody else has the paper.\n\nOur verdict is that the creative plan was excellent and the legal one was poor. The proof is the new label. More than twenty years later the old pieces are good enough to be sold again, only with another name inside.",
+    "critique": "We think this is one of the most beautiful collections of the 1990s, and hardly anybody talks about it.\n\nThe trees are the reason. In look 11 a pale dress is covered with black branches, and they are placed so that they climb up from the hem to the shoulder. You do not see a print on a dress. You see a person who is standing behind a tree.\n\nLook 5 does the same in red. The branch begins at the neck and runs over the body, and the hem falls down on one side like something that was torn by the wind. It is romantic, and it is not sweet for a second.\n\nThe hard pieces are just as good. The coat in look 1 has eight silver buttons and nothing more. Look 7 is made of leather with the colour of old brass, and it makes the model look like a knight on a day off.\n\nWhat we like most is how these two worlds need each other. Without the coats the trees would be too poetic. Without the trees the coats would be only correct.\n\nSome looks fall out of the story. The three golden triangles in look 8 seem to belong to another collection. The blue skirt in look 13 shines so much that it fights with the branches above it.\n\nAnd there is a great deal of fur. In look 10 it is cut into ribs like a ploughed field. It is brilliant work, and we still find it difficult to enjoy.",
+    "theory": "Catherine Spooner teaches English literature and is an expert on Gothic stories. Her book Fashioning Gothic Bodies was published in 2004.\n\nUsually people think that Gothic is about ghosts and old castles. Spooner looks at the clothes. She connects the bodies in Gothic stories with the fashion that people really wore, from the 1790s up to the 1990s. The last big chapter is about the decade of this show. She calls it undead fashion, because the Gothic look returns again and again, no matter how often it is declared finished.\n\nYou can see this in any school. There is always one group in black, and it is never the same group as ten years before.\n\nThe idea helps us with Sitbon. The word gothic was used for her show as if it were only a mood of the season. But look 11 does something older. The body is hidden behind black branches, as in a story in which somebody is watched from the wood. In look 15 the red velvet is eaten away, and the dark cloth below comes out like something that was buried there. The dress has a surface and a secret.\n\nIt is also undead in a very practical sense. In 2023 pieces from her archive were made again. They had been gone for years, and they walked back into the shops.\n\nWe have to be careful, because we have read only the outline of the book, and we do not know if Spooner has ever written about Sitbon. And one thing does not fit. In a Gothic story the woman in the wood is usually afraid. The models here, with their painted black eyes, look as if the wood belonged to them. If someone should be nervous, it is the person who meets them."
+  },
+  "vibes": [
+    "dark and gothic",
+    "animals and nature",
+    "pictures on clothes",
+    "sharp tailoring",
+    "romance"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/martine-sitbon/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Martine Sitbon Fall 1997 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/martine-sitbon"
+    },
+    {
+      "title": "Martine Sitbon Fall 1997 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/martine-sitbon/slideshow/collection"
+    },
+    {
+      "title": "Sitbon, Martine",
+      "publication": "Contemporary Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/sitbon-martine"
+    },
+    {
+      "title": "Rev and the Return of Cult Designer Martine Sitbon",
+      "publication": "AnOther",
+      "date": "2023-09-18",
+      "type": "interview",
+      "url": "https://www.anothermag.com/fashion-beauty/15095/rev-and-the-return-of-cult-designer-martine-sitbon"
+    },
+    {
+      "title": "Fashioning Gothic Bodies, description and contents",
+      "author": "Catherine Spooner",
+      "publication": "Manchester University Press",
+      "date": "2004-05",
+      "type": "book",
+      "url": "https://manchesteruniversitypress.co.uk/9780719064012/"
+    }
+  ]
+}

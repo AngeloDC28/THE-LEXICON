@@ -1,0 +1,437 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mizrahi-aw94",
+  "title": "Isaac Mizrahi AW 1994",
+  "subtitle": "Fur for the North Pole, in orange",
+  "year": 1994,
+  "season": "AW",
+  "published": "2026-12-28",
+  "summary_plain": "Isaac Mizrahi showed fake fur, shiny coats and wide ball skirts in the brightest colours of the season. The idea came from old pictures of life in the Arctic. The show was a big success, and the business behind it was closed four years later.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-01.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 40,
+          "label": "Camel Jacket",
+          "description": "The short wool jacket is wide and has large pale buttons."
+        },
+        {
+          "x": 55,
+          "y": 61,
+          "label": "Small Checked Skirt",
+          "description": "A tiny check covers the short and simple skirt."
+        },
+        {
+          "x": 53,
+          "y": 95,
+          "label": "White Furry Boots",
+          "description": "The boots are as soft and white as fresh snow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 51,
+          "label": "Diamonds in Black and White",
+          "description": "The short skirt has a pattern like the coat of a clown."
+        },
+        {
+          "x": 30,
+          "y": 46,
+          "label": "Fur Around the Arms",
+          "description": "The striped fur has slipped down from the shoulders."
+        },
+        {
+          "x": 48,
+          "y": 87,
+          "label": "Boots With Eyelets",
+          "description": "Rows of metal eyelets shine on the high black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Velvet Corset",
+          "description": "The brown velvet ends in a long sharp point."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Two Pom-Poms",
+          "description": "Two fur balls hang down on white cords."
+        },
+        {
+          "x": 58,
+          "y": 81,
+          "label": "Pale Full Skirt",
+          "description": "The light skirt starts low and is very wide."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Plain Grey Sweater",
+          "description": "A simple knitted sweater is worn like a T-shirt."
+        },
+        {
+          "x": 58,
+          "y": 81,
+          "label": "Yellow Tulle",
+          "description": "Many layers of tulle make the yellow almost glow."
+        },
+        {
+          "x": 32,
+          "y": 50,
+          "label": "Long Sleeves",
+          "description": "The sleeves are so long that they fold at the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-05.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Short Grey Knit",
+          "description": "The sweater stops above the waist of the skirt."
+        },
+        {
+          "x": 45,
+          "y": 73,
+          "label": "Pink Tulle",
+          "description": "The pink skirt moves like a cloud with every step."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Flat Waistband",
+          "description": "A narrow band holds all the gathers of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Sky Blue Padding",
+          "description": "The padded jacket is short, light and very blue."
+        },
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Black Top",
+          "description": "A plain black top lies under the open jacket."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Tweed Trousers",
+          "description": "The brown tweed trousers have pleats and wide legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-07.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 26,
+          "label": "Short Wool Coat",
+          "description": "The brown wool coat is as short as a jacket."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Pocket With a Flap",
+          "description": "A flat pocket sits exactly on the line of the hip."
+        },
+        {
+          "x": 48,
+          "y": 87,
+          "label": "Yellow Laced Boots",
+          "description": "The boots are laced up to the knee and bright yellow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 43,
+          "label": "Shiny Leather",
+          "description": "The rust coloured leather jacket has metal snaps."
+        },
+        {
+          "x": 27,
+          "y": 50,
+          "label": "Knitted Sleeves",
+          "description": "The sleeves are made of knit and stay soft."
+        },
+        {
+          "x": 53,
+          "y": 63,
+          "label": "Tied Belt",
+          "description": "A leather belt is knotted around the narrow waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-09.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 36,
+          "label": "Red Plaid Jacket",
+          "description": "The jacket is cut long and has broad shoulders."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "White Shirt",
+          "description": "An open white shirt breaks the dark pattern."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Trousers to Match",
+          "description": "The same plaid runs down over the wide trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-10.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 24,
+          "label": "Woolly Collar",
+          "description": "The big collar shows the white wool of the inside."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Striped Knit",
+          "description": "A thin striped knit lies under the heavy jacket."
+        },
+        {
+          "x": 44,
+          "y": 64,
+          "label": "Fringed Skirt",
+          "description": "The black skirt ends in a short fringe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-11.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 57,
+          "label": "Orange Inside",
+          "description": "The whole lining of the long coat is orange fur."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Red Dress",
+          "description": "The short dress is plain, with an open collar."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Yellow Boots",
+          "description": "The bright boots come back in many of the looks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-12.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 44,
+          "label": "Blue and Shiny",
+          "description": "The surface of the blue coat reflects the light like plastic."
+        },
+        {
+          "x": 42,
+          "y": 66,
+          "label": "Fur at the Edge",
+          "description": "Light blue fur runs along all the edges."
+        },
+        {
+          "x": 55,
+          "y": 51,
+          "label": "Purple Dress",
+          "description": "A simple purple dress is worn under the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-13.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 20,
+          "label": "Yellow Hood",
+          "description": "Long yellow fur stands around the face like a mane."
+        },
+        {
+          "x": 33,
+          "y": 71,
+          "label": "Pink Wool Coat",
+          "description": "The coat is wide, plain and has a soft pink colour."
+        },
+        {
+          "x": 82,
+          "y": 81,
+          "label": "Fur Ball Bag",
+          "description": "A round yellow fur ball hangs from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-14.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 46,
+          "label": "Long Pink Coat",
+          "description": "The soft coat reaches the floor and swings out behind."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Sequin Top",
+          "description": "Small golden sequins cover the loose sleeveless top."
+        },
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Tiny Pleated Skirt",
+          "description": "The pale skirt is hardly longer than the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-15.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Salmon Cardigan",
+          "description": "The fluffy cardigan is closed only at the top."
+        },
+        {
+          "x": 52,
+          "y": 73,
+          "label": "Orange and Pink Stripes",
+          "description": "The stiff silk skirt stands far away from the legs."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Pointed Waist",
+          "description": "The skirt begins with a point under the navel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mizrahi-aw94/mizrahi-aw94-16.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 33,
+          "label": "Blue Fur Jacket",
+          "description": "The short jacket has long hair like a toy animal."
+        },
+        {
+          "x": 42,
+          "y": 30,
+          "label": "White Tank Top",
+          "description": "A simple white tank top is worn to the ball skirt."
+        },
+        {
+          "x": 61,
+          "y": 75,
+          "label": "Ball Skirt",
+          "description": "Blue and purple stripes turn around the huge silk skirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Isaac Mizrahi",
+    "designer": "Isaac Mizrahi",
+    "era": "1990s",
+    "politics": "Colonialism & Diaspora",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche | Camp and Kitsch Subversion",
+    "gender": "Womenswear",
+    "materials": "Fur & Shearling | Velvet | Lace, Tulle & Sheers",
+    "geography": "New York",
+    "anatomy": "Topographic Layering | Tailored Rigidity",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Isaac Mizrahi was born in New York in 1961. He studied at Parsons and worked for Perry Ellis, Jeffrey Banks and Calvin Klein. In 1987 he opened his own company. The American fashion council gave him a prize in 1988, in 1989 and again in 1991.\n\nThe season before this one had been received badly. On 12 April 1994 he showed the answer in the tents at Bryant Park in New York.\n\nHe had been looking at old pictures of an Inuit family in the snow, made in 1922. Out of this came fake fur, hoods, padded jackets, boots and pom-poms. Shortly before the show another designer, Jean Paul Gaultier, appeared in the trade press with a similar theme.\n\nA thin curtain hung behind the runway. When the light was right, the audience could see the models getting changed.\n\nMizrahi said that black had become obvious and that colour was now the daring choice. A documentary called Unzipped followed him while he made this collection. It came out in 1995 and made the show known far outside of fashion.\n\nThere are 117 photographs in the archive, and this page shows 16.",
+    "strategy": "This collection had to repair something. A bad season costs a small house more than a big one, because the shops order less and there is no perfume to help out.\n\nHis plan was colour. New York was full of grey and beige at that time, and next to Calvin Klein a yellow tulle skirt is impossible to miss. It was a way to be different without spending more money.\n\nThe clothes themselves are easier than they look. In look 4 the tulle is worn with a plain grey sweater, and in look 1 a camel jacket goes with a small checked skirt. A customer could buy the sweater first and the ball skirt later. This is how American sportswear is sold, piece by piece.\n\nThe curtain and the documentary did the rest. People saw how hard the work was, and they began to like the person who did it. Few young designers had that kind of attention.\n\nBut attention did not pay the bills. Chanel had put money into the company, and in 1998 it stopped. The house was closed in the same year. We did not find reliable sales figures, so we cannot say how large the gap was.\n\nOur verdict is that the strategy was right for the name and too weak for the business. Everybody knew Isaac Mizrahi, and not enough people bought him.",
+    "critique": "These clothes are in a good mood, and it is honest. Many designers use bright colours when they have nothing else to say. Here the colours are placed with great care.\n\nLook 11 is the best example. The coat is orange fur on the inside, the dress is red, the boots are yellow. It should hurt the eyes. It works because everything belongs to the same warm family, and because the shapes under it are completely simple.\n\nWe also love look 3. A corset of brown velvet comes to a sharp point over a pale skirt, and around the neck hangs a little fur collar with two pom-poms. It is a ball gown for somebody who has been outside building a snowman.\n\nLook 13 hides the face in a yellow hood like a lion. Look 16 throws a blue fur jacket over a skirt that would be fit for a queen. The high and the low are always together, and nobody has to choose.\n\nThere are weak moments. The plaid suit in look 9 and the brown jacket in look 10 are correct and a little sleepy. One could find them in many shops of that year.\n\nWhat bothers us more is the source. The Arctic is used here like a box of costumes. The people who invented these hoods in order to survive do not appear at all. It is meant with love, and we believe that. Still, love would have been a good reason to say their name louder.",
+    "theory": "Fatimah Tobing Rony writes about how the West has made pictures of other peoples. Her book The Third Eye came out in 1996. She was interested in a certain kind of picture, the kind that shows people as if they were already part of the past.\n\nHer word for it is taxidermy. A taxidermist takes a dead animal and prepares it so that it looks alive. In her view many famous pictures of Inuit life did something similar, only with living people. They were shown in an old way of life, without anything modern, because the audience wanted to see a world that was being lost. The picture seems full of life, and at the same time it says that these people have no present.\n\nYou know this from souvenir shops. The postcard shows the fisherman with his old wooden boat, while the real fisherman stands next to it with a phone.\n\nMizrahi started from exactly such pictures. In look 13 the hood is taken from the clothes of the Arctic, and in look 1 the boots are white and furry. They look wonderful. But they come from an image that was arranged, and the collection does not ask who arranged it.\n\nThere is also something to say in his defence. Rony's problem is with pictures that claim to be true. Mizrahi claims nothing, because no one has ever worn orange fur with yellow lace-up boots in the snow. The joke is open for everybody to see.\n\nSo the idea of taxidermy fits the source better than the clothes. We would say that he did not stuff the animal again. He painted it pink and took it dancing. The question of whose animal it was stays open."
+  },
+  "vibes": [
+    "bold colour",
+    "clashing mixes",
+    "sportswear",
+    "grand evening gowns",
+    "statement shoes"
+  ],
+  "photo_credit": "Getty Images",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/isaac-mizrahi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Isaac Mizrahi Fall 1994 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/isaac-mizrahi"
+    },
+    {
+      "title": "Isaac Mizrahi Fall 1994 Ready-to-Wear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1994-ready-to-wear/isaac-mizrahi/slideshow/collection"
+    },
+    {
+      "title": "Mizrahi, Isaac",
+      "publication": "Contemporary Fashion, Encyclopedia.com",
+      "type": "book",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/mizrahi-isaac"
+    },
+    {
+      "title": "Essay on Fatimah Tobing Rony, The Third Eye and the idea of taxidermy",
+      "author": "Payton McCarty-Simas",
+      "publication": "Bright Lights",
+      "type": "article",
+      "url": "https://brightlightsfilm.com/captivating-and-captive-hunting-and-taxidermy-as-liminal-control-in-nanook-of-the-north/"
+    }
+  ]
+}

@@ -238,3 +238,8 @@ outcome is reasoned from what can be seen, and move on.
   versace-aw92, margiela-ss97, mcqueen-ss97, treacy-aw97, vuitton-aw98,
   simons-ss98). Where no figures exist for a label the text says so.
   238 shows on the new format.
+- 2026-12-28: round 34, ten new shows written in this format from the
+  start (mizrahi-aw94, oldham-ss95, sitbon-aw97, mcqueen-aw96, lang-aw94,
+  marni-ss99, garcons-aw95, givenchy-aw95, dolce-gabbana-ss13,
+  yeezy-ss17). Where no figures exist for a label the text says so.
+  248 shows on the new format.
