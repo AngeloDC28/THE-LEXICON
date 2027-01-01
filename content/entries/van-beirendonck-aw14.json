@@ -1,0 +1,464 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "van-beirendonck-aw14",
+  "title": "Walter Van Beirendonck AW 2014",
+  "subtitle": "Two words in red paint",
+  "year": 2014,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "The Belgian designer dressed young men as soldiers in pink and blue felt helmets. Their striped suits were cut into armour. Huge feather crowns carried the words Stop Racism. It was a cheerful show about an ugly thing, and it raised questions about itself.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Striped Blazer",
+          "description": "The blazer is cut open and crossed by a harness."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Dark Helmet",
+          "description": "The felt helmet carries a small feather with a word."
+        },
+        {
+          "x": 62,
+          "y": 85,
+          "label": "Red Shoes",
+          "description": "Red sneakers light up under the white trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Crown with Two Words",
+          "description": "Red paint on tall feathers says Stop Racism."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Fur Collar",
+          "description": "A collar of fur lies on the striped jacket."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Striped Trousers",
+          "description": "The stripes of the trousers run straight to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Strap on the Chest",
+          "description": "A buckled strap lies on the coat like part of a shield."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Lilac Helmet",
+          "description": "The soft helmet is closed with a strap at the chin."
+        },
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Green Coat",
+          "description": "The long wool coat is dark and very classical."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Red Breastplate",
+          "description": "Openings turn the red blazer into light armour."
+        },
+        {
+          "x": 53,
+          "y": 4,
+          "label": "Red Helmet",
+          "description": "The helmet has exactly the same red as the suit."
+        },
+        {
+          "x": 61,
+          "y": 68,
+          "label": "White Teeth",
+          "description": "White points run down the red leggings like teeth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Many Stripes",
+          "description": "Pieces of several striped jackets make a single one."
+        },
+        {
+          "x": 53,
+          "y": 4,
+          "label": "Pink Helmet",
+          "description": "A soldier's helmet is made of soft pink felt."
+        },
+        {
+          "x": 60,
+          "y": 68,
+          "label": "Crocodile Legs",
+          "description": "White teeth run down the bright blue leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Jacket with a Face",
+          "description": "Pink stripes meet on the blue blazer like a face."
+        },
+        {
+          "x": 50,
+          "y": 4,
+          "label": "Chin Strap",
+          "description": "The pink helmet is fixed tightly below the chin."
+        },
+        {
+          "x": 60,
+          "y": 68,
+          "label": "Row of Teeth",
+          "description": "The side seam of the leggings has become a jaw."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-07.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 34,
+          "label": "Blanket Coat",
+          "description": "The short coat is made of thick striped cloth."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Painted Shirt",
+          "description": "Lines and circles on the shirt could be a mask."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Dark Trousers",
+          "description": "Thin pale stripes make the trousers long and calm."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Jacket of All Colours",
+          "description": "Stripes in many colours run over the whole jacket."
+        },
+        {
+          "x": 50,
+          "y": 5,
+          "label": "Beige Helmet",
+          "description": "The pale felt helmet is the quiet part of the look."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Knitted Trousers",
+          "description": "The knitted trousers have a pattern of small figures."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Thick Scarf",
+          "description": "A heavy scarf is pushed into the collar."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Yellow and Navy",
+          "description": "Yellow stripes make the dark blue jacket cheerful and loud."
+        },
+        {
+          "x": 49,
+          "y": 55,
+          "label": "Shiny Shorts",
+          "description": "Black shiny shorts are worn over long blue socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Giant Cape",
+          "description": "The knitted cape is as wide as a blanket for two."
+        },
+        {
+          "x": 35,
+          "y": 37,
+          "label": "Blue and Beige",
+          "description": "Large fields of blue and beige change places."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Black Trousers",
+          "description": "The smooth black trousers hold the soft cape down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Teeth on the Chest",
+          "description": "White teeth cross the green and orange sweatshirt."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Knitted Scarf",
+          "description": "A scarf fills the space below the helmet."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "White Trousers",
+          "description": "Plain white trousers give the eye some rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-12.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 38,
+          "label": "Pink Parka",
+          "description": "A light pink parka is worn over a striped suit."
+        },
+        {
+          "x": 52,
+          "y": 5,
+          "label": "Pale Blue Helmet",
+          "description": "The helmet has the colour of a nursery."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Suit Trousers",
+          "description": "The striped trousers belong to a serious suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-13.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 28,
+          "label": "Loops of Wool",
+          "description": "Loops of wool draw a pattern on the green sweater."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Metal Green",
+          "description": "The green trousers shine like the back of a beetle."
+        },
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Scarf Below",
+          "description": "A scarf closes the gap between helmet and sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Hairy Shirt",
+          "description": "Small tufts draw lines on the short-sleeved shirt."
+        },
+        {
+          "x": 52,
+          "y": 5,
+          "label": "Helmet Again",
+          "description": "The pink helmet makes the shirt look less gentle."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wide Stripes",
+          "description": "The wide trousers fall in long straight stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Another Language",
+          "description": "The message on the feathers is repeated for other readers."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "White Shirt",
+          "description": "White tufts stand up on the short-sleeved shirt."
+        },
+        {
+          "x": 39,
+          "y": 57,
+          "label": "Red Arms",
+          "description": "Tight red sleeves cover both arms down to the hands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-beirendonck-aw14/van-beirendonck-aw14-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 23,
+          "label": "Feather Crown",
+          "description": "The tall feathers turn the person below into a giant."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Long White Shirt",
+          "description": "White tufts form an animal face that hides in the shirt."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Green Stripes",
+          "description": "The trousers have stripes in green and dark colours."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Walter Van Beirendonck",
+    "designer": "Walter Van Beirendonck",
+    "era": "2010s",
+    "politics": "Race & Representation | Activism & Crisis",
+    "theories": "Post-Colonial Critique | Signs and Myths (Barthes)",
+    "gender": "Menswear",
+    "materials": "Feathers & Organic Matter | Wool & Tweed | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Architectural Shielding and Armour | Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Walter Van Beirendonck, born in 1957, is a Belgian designer who shows his menswear in Paris. In January 2014 he called his collection Crossed Crocodiles Growl.\n\nTwo crocodiles that cross each other are a symbol in parts of Africa. They stand for people who are different and still belong together. This was the idea behind the show. Racism was a problem everywhere, the designer said, and he mentioned Russia, where the Winter Olympics were about to begin.\n\nThe models were young men found on the street. They wore soldiers' helmets of soft felt in pink, lilac and blue, with straps below the chin. Blazers in college stripes were cut open and built into breastplates. The leggings had rows of white teeth, and so did the soles of the shoes. One sweater showed the designer's own face with a beard of wool.\n\nA few looks wore very large feather headdresses by the hat maker Stephen Jones. The words Stop Racism were painted on them, in English and also in Russian. Only weeks before, a famous French house had shown feather headdresses in Dallas and had been attacked for it.\n\nThe archive has 42 photographs, and this page shows 16.",
+    "strategy": "Two words on a hat went around the world in one day. No advertisement of this label could have paid for that.\n\nVan Beirendonck runs one of the few labels in Paris that still belong to nobody but the designer. Such a house has hardly any money for campaigns. What it has is the freedom to say something. A large company would first ask its lawyers and then choose a friendlier sentence. Here the sentence could be painted on in red.\n\nThe clothes behind it are less wild than they look. Under the breastplate in look 3 is a good wool coat, and the striped trousers in look 7 would fit into many wardrobes. The crown is for the newspaper, and the trousers are for the shop.\n\nWe did not find sales figures. The designer has explained elsewhere that even jeans are complicated and expensive for an independent label. So we should not imagine a rich business.\n\nThere is a risk in this method. People remember the headdress and forget who made the coat. And a message that sells is always a bit suspicious, even when it is honest. In this case the designer had put politics into his collections for years, and that protects him from the suspicion of using a fashion.\n\nOur verdict is that the show used its only real capital, independence, in the right way. It brought attention and trust, and probably only a modest number of orders.",
+    "critique": "You smile first, and then you are ashamed of smiling. This is how the show is meant.\n\nLook 4 is completely red, from the helmet to the teeth on the legs. It could be a toy, and it could also be a soldier. Look 6 uses pink stripes that come together on the blazer as if it had a face. The cutting here is brilliant. A school jacket, the dullest piece in the world, is taken apart and becomes a shield.\n\nWe also love the soft things. The blue and beige knitted cape in look 10 is so large that the person inside it cannot hurt anybody.\n\nNow to the crown in look 2. It says the correct thing, and it takes the feathers of a people to say it. The designer wanted to remember a culture that racism had nearly destroyed. But nobody from this culture was asked, as far as we could find out. It is a little like shouting for silence.\n\nThe cast is the second problem. Somebody counted, and six of 41 looks were worn by models of colour. For an ordinary show of 2014 this was not rare. For a show with these two words on its head it is too few. The stage was there, and one could have filled it differently.\n\nWe still think it was right to do it. An imperfect sentence against racism is better than a perfect silence. But the clothes had been thought through to the last stripe, and the message had not.",
+    "theory": "A word is never finished. This is the thought of Valentin Voloshinov, who wrote about language in the Soviet Union. In 1929 he published Marxism and the Philosophy of Language, and we have read its first chapter.\n\nVoloshinov says that different groups in a society use the same signs, but each group gives them another accent. A sign is therefore a place where people fight. Those who have power like to pretend that a sign has only one meaning for ever. Yet only the argument keeps it alive. A sign that nobody argues about any more grows weak and ends up in the museum.\n\nYou can test it with the word freedom. Everybody is in favour of it, and everybody means something else.\n\nThe feather headdress is such a sign, and in the winter of 2014 the fight was loud. For its first owners it is an honour that must be earned. For a fashion house in Dallas it was decoration, and for shops it was a party hat. Van Beirendonck gave it a new accent by painting two words on it. In look 2 the feathers and the slogan pull against each other, because the crown itself is part of the history that the words complain about.\n\nThe helmets work in the same way. A soldier's hat in pink felt, as in look 5, still says army. It also says pillow. The two accents cross, and for a moment the army sounds ridiculous.\n\nWhat the theory also shows is who is missing. If a sign is a place of struggle, then everybody who has a share in it should be able to speak. Here one designer spoke for the others. The sign came alive again, and this is a success. Whose voice it got is another question, and it is still open."
+  },
+  "vibes": [
+    "protest",
+    "statement hats and headpieces",
+    "armour",
+    "animals and nature",
+    "bold colour"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2014-menswear/walter-van-beirendonck/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Walter Van Beirendonck Fall 2014 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-menswear/walter-van-beirendonck",
+      "date": "2014-01-14"
+    },
+    {
+      "title": "Walter Van Beirendonck Fall 2014, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2014-menswear/walter-van-beirendonck/slideshow/collection"
+    },
+    {
+      "title": "Walter Van Beirendonck AW14",
+      "publication": "Dazed",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/18460/1/walter-van-beirendonck-aw14",
+      "author": "Isabella Burley",
+      "date": "2014-01"
+    },
+    {
+      "title": "Walter Van Beirendonck's Runway Against Racism",
+      "publication": "The Fader",
+      "type": "article",
+      "url": "https://www.thefader.com/2014/01/15/walter-van-beirendoncks-runway-against-racism",
+      "author": "Alex Frank",
+      "date": "2014-01-15"
+    },
+    {
+      "title": "Designer's Stop Racism headdress calls out industry appropriation",
+      "publication": "Jezebel",
+      "type": "article",
+      "url": "https://jezebel.com/designers-stop-racism-headdress-calls-out-industry-a-1502629370",
+      "author": "Callie Beusman",
+      "date": "2014-01-16"
+    },
+    {
+      "title": "Interview with Walter Van Beirendonck",
+      "publication": "G-Star",
+      "type": "interview",
+      "url": "https://www.g-star.com/en_gb/stories/collaborations/walter-van-beirendonck",
+      "date": "2025-02-25"
+    },
+    {
+      "title": "Marxism and the Philosophy of Language, chapter 1",
+      "publication": "Marxists Internet Archive",
+      "type": "book",
+      "url": "https://www.marxists.org/archive/voloshinov/1929/marxism-language.htm",
+      "author": "Valentin Voloshinov",
+      "date": "1929"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-couture-ss98",
+  "title": "Christian Dior Haute Couture SS 1998",
+  "subtitle": "Down the stairs of the Opera",
+  "year": 1998,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "John Galliano showed Dior couture on the great marble staircase of the Paris Opera. Women in huge hats and velvet gowns came down the steps like guests at a ball around 1910. At the end, paper butterflies rained from above.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Hat under Net",
+          "description": "A cloud of white net is wrapped around the wide hat."
+        },
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Tiny Buttons",
+          "description": "A long row of small buttons closes the white jacket."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Draped Skirt",
+          "description": "The heavy white cloth is pulled up on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Lace in Gold",
+          "description": "The high bodice is covered with pale golden lace."
+        },
+        {
+          "x": 68,
+          "y": 58,
+          "label": "Lifted Side",
+          "description": "One side of the skirt swings up like a wave."
+        },
+        {
+          "x": 52,
+          "y": 12,
+          "label": "Short Curls",
+          "description": "The blonde curls stand around the head like feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Plate of a Hat",
+          "description": "The flat grey hat is as wide as the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Narrow Jacket",
+          "description": "The jacket in soft blue-grey follows the waist very closely."
+        },
+        {
+          "x": 55,
+          "y": 67,
+          "label": "Skirt in Folds",
+          "description": "Large folds run across the skirt and end at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Lace Collar",
+          "description": "A wide collar of white lace lies around the shoulders."
+        },
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Pearl Choker",
+          "description": "Several rows of pearls make the neck look longer."
+        },
+        {
+          "x": 55,
+          "y": 67,
+          "label": "Soft Hem",
+          "description": "The short dress ends in a small lace wave."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-05.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 23,
+          "label": "Giant Sleeves",
+          "description": "The round white sleeves are larger than the head."
+        },
+        {
+          "x": 59,
+          "y": 32,
+          "label": "Front Line",
+          "description": "Small covered buttons draw one straight line down the front."
+        },
+        {
+          "x": 58,
+          "y": 46,
+          "label": "Little Skirt",
+          "description": "The jacket opens over the hips like a flower."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 13,
+          "label": "Black Hat",
+          "description": "A long pin holds the big black hat in its place."
+        },
+        {
+          "x": 56,
+          "y": 34,
+          "label": "Beaded Jacket",
+          "description": "Black beads cover the jacket and catch a little light."
+        },
+        {
+          "x": 53,
+          "y": 71,
+          "label": "Long Silk Skirt",
+          "description": "The dark silk falls straight and gathers near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 13,
+          "label": "Spiral of Straw",
+          "description": "The hat turns around itself like the shell of a snail."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Cream Suit",
+          "description": "Small beads cover the short suit from top to bottom."
+        },
+        {
+          "x": 53,
+          "y": 63,
+          "label": "Wavy Hem",
+          "description": "The skirt opens in soft waves above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 17,
+          "label": "Tilted Hat",
+          "description": "The pale hat with flowers hides one side of the face."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Short Jacket",
+          "description": "The edge of the white jacket is cut in soft curves."
+        },
+        {
+          "x": 45,
+          "y": 68,
+          "label": "Lace Border",
+          "description": "Fine lace was set into the hem of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Roses on the Brim",
+          "description": "Dark red roses are pinned to the straw hat."
+        },
+        {
+          "x": 55,
+          "y": 52,
+          "label": "Big Pink Flowers",
+          "description": "Large painted flowers grow over the narrow silk dress."
+        },
+        {
+          "x": 68,
+          "y": 4,
+          "label": "Butterfly Net",
+          "description": "A long golden stick carries a violet net."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 49,
+          "label": "Applied Roses",
+          "description": "Violet roses with leaves are sewn onto the white coat."
+        },
+        {
+          "x": 38,
+          "y": 78,
+          "label": "Band of Fur",
+          "description": "A very wide dark band of fur ends the coat."
+        },
+        {
+          "x": 35,
+          "y": 30,
+          "label": "High Fur Collar",
+          "description": "The collar closes around the neck like a scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 50,
+          "label": "Night Sky",
+          "description": "Tiny stones shine on dark blue silk like stars."
+        },
+        {
+          "x": 65,
+          "y": 73,
+          "label": "Loose Veil",
+          "description": "A thin dark veil hangs from the hand to the floor."
+        },
+        {
+          "x": 44,
+          "y": 27,
+          "label": "Thin Straps",
+          "description": "Two fine straps hold the whole long gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 11,
+          "label": "Green Feathers",
+          "description": "A bunch of feathers sits high in the dark hair."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Metal Silk",
+          "description": "The dark silk shines like polished metal in the lamplight."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Folded Side",
+          "description": "The skirt is folded up and shows the silver shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 26,
+          "label": "Garland of Roses",
+          "description": "Pink and orange roses hang above the entrance."
+        },
+        {
+          "x": 62,
+          "y": 72,
+          "label": "Copper Gown",
+          "description": "The narrow dress has the colour of an old coin."
+        },
+        {
+          "x": 94,
+          "y": 40,
+          "label": "Orange Curtain",
+          "description": "Strong orange cloth is hung beside the opening."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 13,
+          "label": "Yellow Feathers",
+          "description": "Yellow and orange feathers burn around the head."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "Golden Cloth",
+          "description": "Heavy gold fabric is wrapped around the legs."
+        },
+        {
+          "x": 68,
+          "y": 47,
+          "label": "Bow at the Back",
+          "description": "The cloth is tied into a stiff bow behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-15.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 26,
+          "label": "Chains on the Back",
+          "description": "Golden beads cross the open back of the gown."
+        },
+        {
+          "x": 70,
+          "y": 39,
+          "label": "Wide Sleeve",
+          "description": "The sleeve falls open and ends in beaded fringe."
+        },
+        {
+          "x": 55,
+          "y": 81,
+          "label": "Train with Circles",
+          "description": "Patterns like peacock eyes run over the long velvet train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss98/dior-couture-ss98-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Bow on the Chest",
+          "description": "A green bow closes the small strapless top."
+        },
+        {
+          "x": 42,
+          "y": 52,
+          "label": "Golden Edges",
+          "description": "Each ruffle has a thin line of gold."
+        },
+        {
+          "x": 28,
+          "y": 72,
+          "label": "Enormous Skirt",
+          "description": "The gown is so wide that both hands must lift it."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "John Galliano",
+    "era": "1990s",
+    "politics": "Class & Taste",
+    "theories": "Narrative Curation | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Lace, Tulle & Sheers | Fur & Shearling",
+    "geography": "Paris",
+    "anatomy": "Historical Pastiche | Suspended Drape",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "In January 1998 John Galliano had been at Dior for about one year. For the spring couture collection he chose the Opéra Garnier in Paris, and the staircase of white marble became the runway.\n\nHis heroine was the Marchesa Luisa Casati. She was an Italian noblewoman of the early twentieth century who wanted to be a living work of art. She gave famous parties, wore costumes of feathers and even of electric lights, and sat for well-known painters and photographers.\n\nThe show told her world from day to night. First came narrow suits in white, grey and black with tiny buttons, long draped skirts and enormous hats. Lace and short cream dresses followed. Then the evening began, with flowered silk, coats with fur, and velvet gowns with an open back and patterns from the time of Art Nouveau. At the end a ball gown covered half of the staircase.\n\nGarlands of roses hung over the entrance, and orange cloth was draped over the stone. One of the women came down on the arm of a companion in a straw hat. As a finale, paper in the shape of butterflies fell on everybody.\n\nPeople who were there called it the richest show that the house had ever given.\n\nThe archive keeps 35 photographs, and this page shows 16.",
+    "strategy": "Very few people buy haute couture, so the show cannot pay for itself. Its customers are somewhere else.\n\nLook at the situation of the house. In 1989 the name Dior was on the goods of 280 licence partners, and anybody could find it on ties and stockings. The owner Bernard Arnault cut this number to fewer than 150 by 1992 and to about 120 a few years later. Each contract that ended meant less easy money. In the middle of the 1990s licences still brought almost a third of the sales of Dior Couture.\n\nNow the name had to be worth more, or the whole operation made no sense. That was Galliano's job. A staircase full of roses tells the world that Dior is not a pair of stockings. It says so in every newspaper, and the picture then helps to sell perfume, bags and shoes to people who will never own a gown.\n\nWe did not find the cost of this evening or sales figures for the months after it, so nobody should claim an exact effect.\n\nThe danger is also clear. When the show is so rich, the next one must be richer. A house can become dependent on its own fireworks.\n\nOur verdict is that this was the right show at the right time. Dior had thrown away a lot of cheap business, and it needed one unforgettable evening to show why.",
+    "critique": "You can forget that this is fashion and think that you are looking at a party. This is the strength of the show, and a little bit its weakness.\n\nThe first looks are the best ones for us. Look 1 and look 3 have a severe small jacket with a long row of buttons, and then the skirt below suddenly loses its discipline and falls in heavy folds to one side. It is Dior's old idea of a narrow waist, but it has been out dancing. The sleeves in look 5 stand on the shoulders like two white birds. All of this is cutting of the highest level.\n\nIn the evening part there is almost too much. Look 15 has circles, squares, fringe, gold chains on the naked back and a train. Every detail is wonderful, and together they are like a room in which everybody is talking. Look 11 is much calmer, a dark blue cloud with tiny lights, and we look at it longer.\n\nWhat does the show say about the woman whose name it uses? By the age of fifty Casati had enormous debts, and she spent her last years poor in London. The stairs here only go down in the sense of an entrance. The sad end is missing, and with it the truth about such a life.\n\nMaybe this is not a fair demand. Galliano wanted to give people pleasure, and he was honest about that. We would still wear look 3 tomorrow, and we would leave the butterflies to the cleaners.",
+    "theory": "Charles Garnier was an architect and no philosopher. But he had a theory, and he built it in stone. His Opera in Paris opened in 1875 after fourteen years of work.\n\nBefore he drew the building, Garnier watched people. He studied how crowds move and how close strangers like to stand. He also noticed something that musicians would not enjoy. Most visitors did not come for the music. They came to see who else was there, what these people wore and with whom they spoke. So he gave them what they wanted. A very large part of the building is made of stairs, halls and landings. From the balconies around the staircase you can look at everybody who arrives.\n\nWe do the same in simpler places. In a café with tables on the street, all chairs face the pavement.\n\nGalliano understood this building perfectly because he used it as it was meant. He did not put a stage into the Opera. He saw that the staircase already was the stage. A dress on a flat runway comes towards you and is gone. On stairs it has to be managed. The long skirt in look 1 must be held, the hat in look 9 must be balanced, and the gown in look 16 spreads over the steps like water. The body becomes slow, and slowness looks rich.\n\nThere is a less friendly side. Garnier also planned different entrances, one for the emperor and another for subscribers. Who could look down on whom was never an accident.\n\nThat is true for a couture show as well. Everybody can admire the staircase in a photograph. Only a few were invited to stand on it."
+  },
+  "vibes": [
+    "historic and grand venues",
+    "grand evening gowns",
+    "statement hats and headpieces",
+    "romance",
+    "historical dress"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-1998-couture/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Spring 1998 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-couture/christian-dior",
+      "date": "1998-01-26"
+    },
+    {
+      "title": "Christian Dior Spring 1998 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-1998-couture/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "Christian Dior S.A.",
+      "publication": "Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/christian-dior-sa"
+    },
+    {
+      "title": "Galliano's excess, made in Dior",
+      "publication": "L'Orient Today",
+      "type": "article",
+      "url": "https://today.lorientlejour.com/article/1473296/before-hell-and-antisemitic-remarks-gallianos-excess-made-in-dior.html",
+      "date": "2025-08-12"
+    },
+    {
+      "title": "Luisa Casati (1881-1957)",
+      "publication": "The Royal Parks",
+      "type": "article",
+      "url": "https://www.royalparks.org.uk/visit/parks/brompton-cemetery/famous-graves-burials/luisa-casati-1881-1957"
+    },
+    {
+      "title": "To See and Be Seen",
+      "publication": "Cooper Hewitt, Smithsonian Design Museum",
+      "type": "article",
+      "url": "https://www.cooperhewitt.org/2016/08/13/to-see-and-be-seen/",
+      "author": "Danielle Johnson",
+      "date": "2016-08-13"
+    },
+    {
+      "title": "Charles Garnier",
+      "publication": "The History of Art",
+      "type": "article",
+      "url": "https://www.thehistoryofart.org/architecture/architects/charles-garnier/"
+    }
+  ]
+}

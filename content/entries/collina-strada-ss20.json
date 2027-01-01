@@ -1,0 +1,457 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "collina-strada-ss20",
+  "title": "Collina Strada SS 2020",
+  "subtitle": "Take the fruit home",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Hillary Taymour put a farmers' market on a New York street and sent friends of all ages past the bread and the fruit. Most of the clothes were made from leftover cloth. At the end the guests were allowed to take the vegetables home.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Blue Velvet",
+          "description": "The soft blue velvet carries a print like frost on a window."
+        },
+        {
+          "x": 69,
+          "y": 45,
+          "label": "Checked Shirt",
+          "description": "A large red checked shirt is worn like a light coat."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Gathered Side",
+          "description": "The long dress is pulled up a little at one knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Yellow Patches",
+          "description": "The jacket is put together from old yellow and orange cloth."
+        },
+        {
+          "x": 66,
+          "y": 37,
+          "label": "Grapes",
+          "description": "Green grapes from the market are carried in one hand."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Flowered Trousers",
+          "description": "Drawn flowers grow over the dark blue trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 36,
+          "label": "Painted Shirt",
+          "description": "Pale green and pink run over the open shirt."
+        },
+        {
+          "x": 24,
+          "y": 29,
+          "label": "Single Flower",
+          "description": "A white flower from the table is held like a candle."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Printed Jeans",
+          "description": "The trousers have drawings like a page from a notebook."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 23,
+          "label": "Pink Ribbon",
+          "description": "A long pink ribbon is tied on top of the shoulder."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Drawn Flowers",
+          "description": "White lines draw flowers and fences on the blue dress."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Painted Sneakers",
+          "description": "Even the white sneakers have small spots of colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Simple Top",
+          "description": "The top with thin straps ends in a small waist."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Big Flowers",
+          "description": "Red and blue flowers remind us of old kitchen curtains."
+        },
+        {
+          "x": 59,
+          "y": 76,
+          "label": "Wavy Hem",
+          "description": "The skirt is cut so that the hem swings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Swirls",
+          "description": "Orange and pink swirls run around the whole body."
+        },
+        {
+          "x": 40,
+          "y": 26,
+          "label": "Stones on the Straps",
+          "description": "Small shiny stones sit where the straps begin."
+        },
+        {
+          "x": 59,
+          "y": 67,
+          "label": "Little Wave",
+          "description": "The dress ends in a soft wave at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Brooch with Fringe",
+          "description": "A brooch hangs at the neck like a small chandelier."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Sherbet Colours",
+          "description": "Pink, yellow and white melt into each other on thin cloth."
+        },
+        {
+          "x": 62,
+          "y": 79,
+          "label": "Wide Hem",
+          "description": "The dress is so wide that it floats over the street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 69,
+          "y": 45,
+          "label": "Pink Satin Dress",
+          "description": "The bright satin dress moves like water around the body."
+        },
+        {
+          "x": 38,
+          "y": 67,
+          "label": "Shopping Cart",
+          "description": "An ordinary cart is filled with leftover pink cloth."
+        },
+        {
+          "x": 76,
+          "y": 21,
+          "label": "Long Bow",
+          "description": "A satin ribbon hangs from the hair to the shoulder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 24,
+          "label": "Crossed Top",
+          "description": "The short satin top is folded over the chest."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Orange",
+          "description": "An orange is peeled while the show goes on."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Satin Skirt",
+          "description": "The long skirt shines and has a seam like a river."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Fringe of Stones",
+          "description": "Strings of shiny stones hang down from the hoodie."
+        },
+        {
+          "x": 74,
+          "y": 50,
+          "label": "Very Long Sleeve",
+          "description": "The sleeve is so long that the hand disappears."
+        },
+        {
+          "x": 56,
+          "y": 70,
+          "label": "Two Blues",
+          "description": "Light and dark blue share one pair of sweatpants."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Golden Drawing",
+          "description": "Small golden figures are painted on the soft sweatshirt."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Gathered Hem",
+          "description": "A string with stones pulls up the edge of the sweatshirt."
+        },
+        {
+          "x": 55,
+          "y": 71,
+          "label": "Ruffled Skirt",
+          "description": "The printed skirt has ruffles of different lengths."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 26,
+          "label": "Thank You Shirt",
+          "description": "The printed shirt says thank you for helping the earth."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Velvet Belt",
+          "description": "A piece of printed velvet is tied around the waist."
+        },
+        {
+          "x": 40,
+          "y": 64,
+          "label": "Long Ribbons",
+          "description": "Thin printed ribbons hang down over the pale trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 24,
+          "label": "Puffed Shoulders",
+          "description": "The blue shoulders of the jacket stand up like small balloons."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Printed Suit",
+          "description": "Jacket and skirt share one print of drawn flowers."
+        },
+        {
+          "x": 47,
+          "y": 56,
+          "label": "Short Skirt",
+          "description": "The short skirt is a little longer on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Without Straps",
+          "description": "The dress holds above the chest with gathered cloth."
+        },
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Green Marble",
+          "description": "The green print looks like marbled paper in old books."
+        },
+        {
+          "x": 42,
+          "y": 71,
+          "label": "Loose Hem",
+          "description": "The dress hangs free and ends below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "High Collar",
+          "description": "The tight top closes around the neck and wrists."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Cloth at the Hip",
+          "description": "Extra cloth is tied around the hips in a knot."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Bent Checks",
+          "description": "Small checks bend around the leg like moving water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/collina-strada-ss20/collina-strada-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Scarf Print",
+          "description": "The blouse looks as if it was made from old scarves."
+        },
+        {
+          "x": 26,
+          "y": 50,
+          "label": "Wide Cuffs",
+          "description": "The sleeves are gathered at the wrist and open again."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Cycling Shorts",
+          "description": "Tight printed shorts come from sport and not from parties."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Collina Strada",
+    "designer": "Hillary Taymour",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Activism & Crisis",
+    "theories": "Ecocriticism (The Anthropocene)",
+    "gender": "Womenswear",
+    "materials": "Recycled & Found Materials | Prints, Checks & Patchwork | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Suspended Drape",
+    "format": "Street Show"
+  },
+  "notes": {
+    "provenance": "On 8 September 2019 Hillary Taymour showed her label Collina Strada on the pavement beside Stuyvesant Square Park in New York. Long tables stood along the way, and they were full of oranges, root vegetables, loaves of bread and big flowers.\n\nThe collection was called Thank You Very Much for Helping Me. On each seat lay a bag for vegetables that can be used again and again, and a page with advice. Eat less meat, it said, cook at home, and plant a tree. Céline Semaan of the group Slow Factory had written the words.\n\nThe cast were mostly friends and not professional models. There were mothers with children, older women and people from the queer community. The singer Zsela opened the show, and Tei-Shi sang at the end. Some people danced, others took an apple from the table, and one pulled a shopping cart full of cloth.\n\nAlmost everything was sewn from cloth that already existed. Only the jersey was new, and Taymour wrote openly that she was still looking for a better one.\n\nWhen it was over, the guests ran to the tables and filled their bags.\n\nThe archive has 40 photographs, and this page shows 16. We left out the looks with very little clothing.",
+    "strategy": "Old cloth sounds like cheap cloth, but this is a mistake.\n\nA designer who buys leftover rolls gets what is there. Perhaps it is enough for thirty dresses and not for three hundred. When a shop wants more, there is no more. Taymour's team has explained that this way of working costs extra money and that many ideas must be given up. Large companies therefore avoid it, and a small label can make it its own.\n\nThe show turned this limit into a strong point. A street probably costs less than a hall, friends cost less than famous models, and vegetables make a better picture than an expensive set. About three times as many people came as two seasons before. The label had also been nominated for support from an important American fashion fund, so the timing was good.\n\nThe weak point lay in the shops. Collina Strada sold much of its work through other stores. In the following year the pandemic left the label with a large stock that could not be delivered. Taymour then sold it directly to customers, and this part of the business grew quickly. So the friends and followers who had been won on the street became the customers.\n\nWe found no sales figures for 2019.\n\nOur verdict is that the market was clever marketing in the best sense. It gave something away, and people remember a loaf of bread longer than an invitation.",
+    "critique": "It is easy to like this show, and we try to say why we like it.\n\nThe clothes are happy without being stupid. Look 2 puts an old yellow quilt together with blue flowered trousers, and a bunch of grapes in the hand completes it. Look 9 is a simple pink satin two-piece that gets its charm from the orange that is being peeled. Look 15 covers the whole body in small green and orange checks that bend like water. Nothing matches, and everything belongs together.\n\nWe also like who is wearing them. Look 7 is a long dress in the colours of sherbet with fringed glasses, worn by somebody who looks at us very seriously. It is the best picture of the day.\n\nAre the clothes beautifully made? Some are, and some are only nice pieces of cloth with a string in them. The slip dress in look 6 hangs well. The printed trousers in look 3 could have been finished with more care. A label that asks us to buy less should sew for eternity.\n\nThere is another question that the fruit cannot answer. Is a fashion show against waste still a fashion show that produces more things? Taymour knows this problem and says openly that she has not solved it. We respect that, and we prefer an honest half to a perfect promise.\n\nIt was long, people say. A market needs its time too.",
+    "theory": "Some things are so big that nobody can see them. The philosopher Timothy Morton, born in 1968, has invented a word for this, hyperobject. Climate change is the best example. You notice a hot day or a flood, but you never see the whole thing. In the book Dark Ecology from 2016 Morton thinks about how we should live with that. We rely here on a long introduction to these ideas and not on the book itself.\n\nMorton does not like the word nature. It sounds like something out there, a green place that we visit on Sunday. In truth we are knotted into a net with plants, animals and bacteria, and we cannot step out of it. Dark means that we will never fully understand this net. We should stop wanting to control it and learn to live together with the others.\n\nEverybody who has a garden knows a little of that. You plan tomatoes, and the snails have another plan.\n\nCollina Strada fits this thought because the show does not keep the vegetables behind glass. People in satin eat them. In look 2 the grapes are part of the outfit, and in look 8 an ordinary shopping cart rolls through the picture with flowers and old cloth. Clothing, rubbish, food and people are on the same level, and no one is in charge.\n\nThe page of advice on the seats is less dark. Plant a tree, cook at home. Such sentences promise that the problem can be solved by good behaviour. Morton would probably doubt that, because small acts do not make a hyperobject smaller.\n\nBut what does one do with a truth that is too large? Perhaps one begins with an orange. The theory says that we are connected with everything, and the market lets you feel it in a bag that gets heavy on the way home."
+  },
+  "vibes": [
+    "flowers",
+    "remade and reused",
+    "unexpected casting",
+    "gyms, halls and streets",
+    "protest"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/collina-strada/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Collina Strada Spring 2020 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/collina-strada",
+      "date": "2019-09-09"
+    },
+    {
+      "title": "Collina Strada Spring 2020, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/collina-strada/slideshow/collection"
+    },
+    {
+      "title": "Collina Strada's sustainable nod to the future of fashion",
+      "publication": "Refinery29",
+      "type": "review",
+      "url": "https://www.refinery29.com/en-us/2019/09/8370369/collina-strada-nyfw-review",
+      "author": "Gabrielle Korn",
+      "date": "2019-09-09"
+    },
+    {
+      "title": "Hillary Taymour, founder of Collina Strada",
+      "publication": "Lampoon Magazine",
+      "type": "interview",
+      "url": "https://lampoonmagazine.com/collina-strada-sustainable-brand/",
+      "author": "Jennifer Paccione",
+      "date": "2023-02-20"
+    },
+    {
+      "title": "Behind the Seams: Collina Strada's Hillary Taymour on strategies for success",
+      "publication": "CFDA",
+      "type": "interview",
+      "url": "https://cfda.com/news/behind-the-seams-collina-stradas-hillary-taymour-on-strategies-for-success/",
+      "author": "Sam Falb",
+      "date": "2024-07-31"
+    },
+    {
+      "title": "What Is Timothy Morton's Dark Ecology?",
+      "publication": "TheCollector",
+      "type": "article",
+      "url": "https://www.thecollector.com/what-is-timothy-morton-dark-ecology/",
+      "author": "Viktoriya Sus",
+      "date": "2024-08-27"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-aw98",
+  "title": "Alexander McQueen AW 1998",
+  "subtitle": "A saint in silver mesh",
+  "year": 1998,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Alexander McQueen named this London show Joan, after Joan of Arc. Models with red eyes and partly shaved heads walked over dark ground in silver mesh, tartan and red leather. At the end a single figure stood inside a ring of real fire.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 15,
+          "label": "Hood of Mesh",
+          "description": "Fine silver mesh covers the hair like the hood of a knight."
+        },
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Silver Body",
+          "description": "The mesh follows the body and falls to the floor."
+        },
+        {
+          "x": 55,
+          "y": 72,
+          "label": "Heavy Hem",
+          "description": "The metal cloth is pulled straight by its own weight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-02.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 24,
+          "label": "Folded Collar",
+          "description": "The wide folded collar lies softly around both arms."
+        },
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Rows of Silver",
+          "description": "Small silver pieces lie in rows like the skin of a fish."
+        },
+        {
+          "x": 44,
+          "y": 77,
+          "label": "Narrow Skirt",
+          "description": "The long skirt leaves only little room for the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-03.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Printed Faces",
+          "description": "Old portraits are printed on the dark shiny jacket."
+        },
+        {
+          "x": 38,
+          "y": 23,
+          "label": "Strong Shoulder",
+          "description": "The shoulder stands up like part of a uniform."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Low Trousers",
+          "description": "The dark trousers hang low between the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "High Collar",
+          "description": "The collar closes the throat like a piece of armour."
+        },
+        {
+          "x": 65,
+          "y": 39,
+          "label": "Long Gloves",
+          "description": "Black gloves shine and end above the elbow."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Grey Silk",
+          "description": "Light runs over the long grey skirt like moonlight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Red Leather",
+          "description": "The dark red leather jacket shines like a shell."
+        },
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Grey Tie",
+          "description": "A neat tie belongs to an office and not to a battle."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Grey Trousers",
+          "description": "The trousers are made of the cloth of a bank."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 23,
+          "label": "Short Cape",
+          "description": "A small cape lies on the shoulders like two wings."
+        },
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Row of Buttons",
+          "description": "Many small buttons close the tight jacket in front."
+        },
+        {
+          "x": 54,
+          "y": 70,
+          "label": "Narrow Legs",
+          "description": "The soft trousers become very narrow towards the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Soft Folds",
+          "description": "The dark cloth falls in round folds from the neck."
+        },
+        {
+          "x": 20,
+          "y": 50,
+          "label": "Wide Sleeve",
+          "description": "The sleeve is open and loose at the wrist."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Straight Skirt",
+          "description": "The skirt below the knee is plain and strict."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 34,
+          "label": "Row of Hooks",
+          "description": "The dress is closed from the neck down the front."
+        },
+        {
+          "x": 35,
+          "y": 46,
+          "label": "Tight Sleeve",
+          "description": "The sleeve is tight and ends in small buttons."
+        },
+        {
+          "x": 50,
+          "y": 74,
+          "label": "Dark Column",
+          "description": "Dark red becomes black on the way to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-09.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 32,
+          "label": "Black Lilies",
+          "description": "Black lilies are embroidered on the chest of the coat."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "More Flowers",
+          "description": "The flowers return low on the skirt of the coat."
+        },
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Blue Satin",
+          "description": "The long coat of blue satin is cut like a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 43,
+          "label": "Rust Red Coat",
+          "description": "The coat has the colour of old iron."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Collar and Bow",
+          "description": "A dark blouse is closed high at the neck."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Matching Trousers",
+          "description": "The trousers below have exactly the same colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-11.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 33,
+          "label": "Slashes",
+          "description": "Cuts in the black jacket show a red lining."
+        },
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Striped Shirt",
+          "description": "Red lines run across the shirt like scratches."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Low Cut",
+          "description": "The wide part of the trousers hangs to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Tartan Points",
+          "description": "The checks meet in points on the chest."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Straps of Cloth",
+          "description": "Folds of the same tartan run around the hips."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Long Tartan",
+          "description": "Red and black checks fall straight down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Tartan Cape",
+          "description": "A short cape is part of the checked top."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Leather Skirt",
+          "description": "A very short black skirt sits under the wool."
+        },
+        {
+          "x": 45,
+          "y": 17,
+          "label": "Closed Collar",
+          "description": "The high collar goes up to the chin like a uniform."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Folded Top",
+          "description": "The stiff shiny cloth is folded around the shoulders."
+        },
+        {
+          "x": 46,
+          "y": 55,
+          "label": "Red Skin",
+          "description": "The red surface looks wet in the light."
+        },
+        {
+          "x": 38,
+          "y": 90,
+          "label": "Red Boots",
+          "description": "The pointed boots continue the red of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Straight Shoulders",
+          "description": "The top is cut in one straight line from arm to arm."
+        },
+        {
+          "x": 48,
+          "y": 53,
+          "label": "Black Shine",
+          "description": "The narrow black skirt shines like oil on water."
+        },
+        {
+          "x": 46,
+          "y": 85,
+          "label": "Red Shoes",
+          "description": "Red ankle boots pick up the colour of the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw98/mcqueen-aw98-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 4,
+          "label": "Red Hood",
+          "description": "A tight red hood with sequins frames the face."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Red Sequins",
+          "description": "Thousands of red sequins cover the short dress."
+        },
+        {
+          "x": 41,
+          "y": 67,
+          "label": "Pointed Hem",
+          "description": "The hem ends in points like small flames."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "1990s",
+    "politics": "Feminism & The Gaze | Gender & Fluidity",
+    "theories": "Narrative Curation | Gender Deconstruction",
+    "gender": "Womenswear",
+    "materials": "Metal & Hardware | Wool & Tweed | Sequins, Crystals & Shine",
+    "geography": "London",
+    "anatomy": "Architectural Shielding and Armour | Tailored Rigidity",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "In early 1998 Alexander McQueen had two jobs. In Paris he designed for Givenchy, and in London he made his own collection. This one he called Joan, after the French peasant girl who led an army and was burned in 1431.\n\nThe show took place in a large shed on Gatliff Road that had been used for recycling. Lamps hung low over a runway that looked like cooled lava. When the black curtain opened, one saw red behind it.\n\nThere were 82 looks. They began in silver, with mesh like the shirt of a knight, and the designer Sarah Harmarnee had made real pieces of armour. Jackets with strong shoulders followed, and red tartan for Mary, Queen of Scots. Printed on some pieces were portraits of the children of the last Russian tsar. Red leather and sequins ended the collection.\n\nSome heads were partly shaved, and the models wore red contact lenses. In the finale a figure stood in a circle of flames while a song by Diana Ross promised that she would make it.\n\nA dress of mesh and glass beads from the collection is now in a museum in Melbourne.\n\nThe archive has 86 photographs, and this page shows 16.",
+    "strategy": "Why does a man with a famous job in Paris set a shed in London on fire?\n\nThe two jobs fed each other. Givenchy belonged to a rich group, and its contract gave McQueen the money to go on with his own label. It also gave him a school. People who know his work say that the cutting in Joan was finer than before, because he had learned in the couture workrooms in Paris. So the large house paid for the lesson, and the small one wore the result.\n\nHis own show had another task. It had to prove that the name McQueen was worth something without Givenchy. A ring of fire does that better than a price list. Less than three years later, in December 2000, the Gucci Group bought 51 percent of the label. Evenings such as this one were a good reason to want it.\n\nWe did not find the cost of the show or the turnover of the label in 1998. A small company that spends heavily on one evening takes a big risk, and we cannot say how big it was.\n\nThere is one more danger, a personal one. Two houses and several collections a year are too much for one person. The pace was part of the business, and it was not healthy.\n\nOur verdict is that the fire was an investment. It burned for a few minutes, and it gave the label a value that a larger company was ready to pay for.",
+    "critique": "Armour is normally a cage with a good conscience. Here it flows.\n\nThe silver dress in look 2 is the best example. It falls from the shoulders like water and still looks as if it could stop a knife. Look 1 pulls the same mesh over the head, and a queen, a nun and a soldier appear in one person. We cannot think of many clothes that are so tender and so dangerous.\n\nThe tailoring is just as good. In look 11 the black jacket is slashed, and red shines through as if the cloth were bleeding. Look 9 puts black lilies on blue satin, and it is almost quiet.\n\nLess convincing is the jacket with the faces in look 3. The dead children of the tsar are printed on it in sequins. Joan chose her fight, and these children did not choose anything. To put them on a party jacket beside a saint mixes two griefs, and the show gives no reason for it.\n\nThe red part at the end is very strong in colour and weaker in cut. Look 14 is a wonderful red skin. Look 15 is only a shiny top with a shiny skirt.\n\nAnd the fire? It is one of the great images in fashion, and we have a problem with it. Once again a woman suffers so that we have something beautiful to look at. The song says that she will make it. History says something else. We believe the clothes more than the flames, because in the clothes she is protected.",
+    "theory": "Joan of Arc cannot defend herself against her admirers. This is how one could sum up the study that Marina Warner published in 1981, Joan of Arc: The Image of Female Heroism. We know it from the description by the publisher and from a long review of that year.\n\nWarner read the papers of the trial of 1431. The facts about the real girl are few. Everything else was added later by people who needed her. For some she was an Amazon, for others a saint, a child of nature or the picture of virtue. Each time took the Joan that it could use. Warner also looks at the men's clothes. Joan does not fit into any of the usual roles, neither wife nor mother nor queen, and the suit of a knight makes this visible.\n\nIt is the same with a famous dead relative. At every family party the story gets better, and the real person gets smaller.\n\nMcQueen belongs to this long line because he too takes the Joan that he needs. His Joan is a fighter and a martyr. He puts her in mesh in look 1, in a suit with a tie in look 5, and in red sequins in look 16. She is a knight, a banker and a flame. In this way the show tells us more about him than about her.\n\nThe clothes do keep one thing of the historical girl. They ignore the rule that says what a woman should put on. Joan went to war in men's clothes, and people have argued about it ever since. On this runway trousers are simply well cut.\n\nWarner's work has been called stimulating and not quite coherent, and her findings were too many for one frame. That could be said of the collection, too. Perhaps it cannot be otherwise. Whoever tries to hold Joan gets a piece of armour in the hand, and nobody is inside it."
+  },
+  "vibes": [
+    "armour",
+    "famous finale",
+    "tartan and checks",
+    "sharp tailoring",
+    "myth and folklore"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Fall 1998 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/alexander-mcqueen",
+      "date": "2015-10-03"
+    },
+    {
+      "title": "Alexander McQueen Fall 1998, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "Inverno de fogo: o desfile Joan de Alexander McQueen",
+      "publication": "ELLE Brasil",
+      "type": "article",
+      "url": "https://elle.com.br/moda/alexander-mcqueen-inverno-1998",
+      "author": "Guilherme de Beauharnais",
+      "date": "2021-07-03"
+    },
+    {
+      "title": "Look 55, dress, Joan collection, autumn-winter 1998-99",
+      "publication": "National Gallery of Victoria",
+      "type": "catalogue",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/149499/"
+    },
+    {
+      "title": "McQueen, Alexander",
+      "publication": "Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/mcqueen-alexander"
+    },
+    {
+      "title": "McQueen and the Gucci Group",
+      "publication": "RTÉ",
+      "type": "article",
+      "url": "https://www.rte.ie/entertainment/2000/1205/392639-mcqueen/",
+      "date": "2000-12-05"
+    },
+    {
+      "title": "Joan of Arc: The Image of Female Heroism, publisher's description",
+      "publication": "University of California Press",
+      "type": "book",
+      "url": "https://ucpress.edu/books/joan-of-arc/paper",
+      "author": "Marina Warner"
+    },
+    {
+      "title": "Review of Joan of Arc: The Image of Female Heroism",
+      "publication": "Kirkus Reviews",
+      "type": "review",
+      "url": "https://kirkusreviews.com/book-reviews/a/marina-warner-6/joan-of-arc-the-image-of-female-heroism",
+      "date": "1981-05-01"
+    }
+  ]
+}

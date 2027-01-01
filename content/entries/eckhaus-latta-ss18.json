@@ -1,0 +1,448 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "eckhaus-latta-ss18",
+  "title": "Eckhaus Latta SS 2018",
+  "subtitle": "Small windows in the cloth",
+  "year": 2018,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Mike Eckhaus and Zoe Latta showed in a Brooklyn warehouse. They began with a proper suit and then opened their clothes at the sides, the waist and the knee. A woman in late pregnancy walked too, and nobody made a fuss about it.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Wide Shoulders",
+          "description": "The black jacket is much wider than the person in it."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Long Jacket",
+          "description": "The straight jacket ends low on the hips."
+        },
+        {
+          "x": 50,
+          "y": 73,
+          "label": "Short Trousers",
+          "description": "The trousers stop early and show the black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Loose Knitting",
+          "description": "The dark blue knitting is loose and a little hairy."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Lines of Air",
+          "description": "Thin open lines run through the wool like ladders."
+        },
+        {
+          "x": 42,
+          "y": 64,
+          "label": "Soft Hem",
+          "description": "The dress hangs down without any hard edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "White Knit",
+          "description": "The white top is knitted thickly and ends at the waist."
+        },
+        {
+          "x": 36,
+          "y": 41,
+          "label": "Wide Sleeves",
+          "description": "The sleeves open like bells around the hands."
+        },
+        {
+          "x": 64,
+          "y": 66,
+          "label": "Yellow Fringe",
+          "description": "A yellow fringe runs down the side of the satin trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Cropped Shirt",
+          "description": "The blue striped shirt was cut off at the waist."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Low Waist",
+          "description": "The trousers sit low and leave a strip of skin."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Wide Legs",
+          "description": "Grey cloth falls in soft folds over the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Big Brother's Jacket",
+          "description": "The striped jacket has shoulders for a much larger person."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Buttons at the Side",
+          "description": "The buttons sit further to one side than usual."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Suit Trousers",
+          "description": "Thin lines make the wide trousers look longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Small Top",
+          "description": "A tiny top in grey looks like soft leather."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Long Zip",
+          "description": "One zip runs from the waist to the hem."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Plain Waistband",
+          "description": "The blue skirt starts with a simple flat band."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Four Squares",
+          "description": "Red and white squares divide the sweater like a flag."
+        },
+        {
+          "x": 37,
+          "y": 37,
+          "label": "Long Sleeve",
+          "description": "One long sleeve is white and the other one is red."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Black Skirt",
+          "description": "A short black skirt lets the sweater speak."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 24,
+          "label": "Window at the Top",
+          "description": "A small opening shows the skin above the chest."
+        },
+        {
+          "x": 54,
+          "y": 36,
+          "label": "Window at the Waist",
+          "description": "Another slit opens where the dress is narrow."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Brown Flowers",
+          "description": "Yellow flowers on brown cloth look like old wallpaper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Fuzzy Sweater",
+          "description": "The peach sweater is soft like the skin of the fruit."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Orange Shine",
+          "description": "The smooth orange trousers reflect the light like wet leather."
+        },
+        {
+          "x": 36,
+          "y": 45,
+          "label": "Loose Cuff",
+          "description": "The long soft sleeve falls far over the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 40,
+          "label": "Open Side",
+          "description": "The red sweater is open along the ribs."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Strong Red",
+          "description": "The knitting is simple, so the opening is the event."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Visible Stitches",
+          "description": "Seams in another colour draw lines on the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Dark Windbreaker",
+          "description": "The thin jacket comes from sport and has a high collar."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Crochet Trousers",
+          "description": "The mustard trousers are made by hand with a hook."
+        },
+        {
+          "x": 50,
+          "y": 47,
+          "label": "Loose Hem",
+          "description": "The light jacket hangs free and loose over the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Dots",
+          "description": "Red and yellow dots jump over the thin dress."
+        },
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Second Strap",
+          "description": "An extra strap runs across below the neck."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Short Hem",
+          "description": "The slip ends early like something worn at home."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Small Collar",
+          "description": "A flat collar makes the white top look polite."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Wrinkled Knit",
+          "description": "The surface has small waves like paper that got wet."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Cut Hem",
+          "description": "The edge of the skirt is open and uneven."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "White Denim Jacket",
+          "description": "Black thread shows how the jacket is built."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "White Jeans",
+          "description": "The same dark line runs down the legs."
+        },
+        {
+          "x": 41,
+          "y": 43,
+          "label": "Front Pocket",
+          "description": "Dark thread draws the pocket of the jeans very clearly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Lilac Top",
+          "description": "Orange thread runs over the short lilac top."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "High Waist",
+          "description": "The pale jeans close tightly at the waist."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Dark Seams",
+          "description": "Dark stitches follow the whole leg down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/eckhaus-latta-ss18/eckhaus-latta-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 46,
+          "label": "Field Jacket",
+          "description": "The pale grey jacket has pockets for real work."
+        },
+        {
+          "x": 53,
+          "y": 19,
+          "label": "Lace Below",
+          "description": "A high collar of lace looks out of the jacket."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Washed Green",
+          "description": "The light green trousers look old and soft."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Eckhaus Latta",
+    "designer": "Mike Eckhaus | Zoe Latta",
+    "era": "2010s",
+    "politics": "The Body",
+    "theories": "Bodily Autonomy and Transgression",
+    "gender": "Womenswear | Menswear",
+    "materials": "Knit & Jersey | Denim | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Anatomical Interaction | Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Mike Eckhaus and Zoe Latta founded their label in 2011. By 2017 fashion people in New York had learned that an Eckhaus Latta show means a long journey, because the two like places far away from the official halls.\n\nOn 9 September 2017 the place was a warehouse in Bushwick, in Brooklyn. It had a concrete floor and an old brick wall with white paint coming off.\n\nThe label was known for strange knitting. This time the first look was a suit for men with very wide shoulders and short trousers. That was a message. The designers wanted to show that they could do tailoring as well.\n\nAfter that came sweaters with open sides, skirts with long zips, and dresses in which a slit shows the knee or the waist. Many seams were stitched in thread of another colour. A woman with a large pregnant belly walked among the others. At the end there were transparent pieces. The designers said that they expected their customers to wear something below.\n\nJeans with clear white or black stitching were also part of the show.\n\nThe archive has 42 photographs, and this page shows 16. We left out the transparent looks, so the page is more covered than the show was.",
+    "strategy": "Most young labels with difficult clothes lose money for years. This one apparently did not.\n\nA year after this show a report said that the label had been profitable for two years. Its sales had doubled from 2016 to 2017, which is exactly the time of this collection. About 35 percent of the sales came through its own channels, and the rest through department stores and online shops. Actual sums were not given, so we know the direction and not the size.\n\nHow does that work with sweaters that are open at the side? The answer hangs in look 14 and look 15. It is denim. A pair of jeans cost 290 dollars. That is a lot, but it is a price that a normal person can pay once. The knitted experiment brings the newspapers, and the jeans pay the rent.\n\nThe places are also a part of the calculation. A warehouse in Bushwick is probably cheaper than a hall in Manhattan, and the long way makes the evening special. In 2018 the designers opened a small shop on the upper floor of a mall in Chinatown, which follows the same idea. They let the customer travel.\n\nThe danger is that the trick wears out. If every outsider shows in a warehouse, then the warehouse is the new centre.\n\nOur verdict is that this was one of the healthiest small businesses in New York fashion of those years. It was carried by a plain pair of trousers, and we mean that as praise.",
+    "critique": "The best thing about these clothes is that they do not want to seduce you, although there is skin everywhere.\n\nLook at the red sweater in look 10. It is open along the side of the body, where nobody expects it. It is not sexy in the usual way. It looks more as if the body needed some air. In look 8 the tight flowered dress has openings at the chest, the waist and the knee, and they are placed as carefully as the windows of a house.\n\nThe tailoring is the surprise. Look 5 has huge shoulders and buttons that sit a little too far to the side. It is funny and elegant, like somebody who wears the suit of a big brother and is right to do so.\n\nSome of it is too thin in thought. Look 13 is nice, but another label could have made it. And the peach sweater with shiny orange trousers in look 9 makes us hungry for fruit and for nothing else.\n\nWhat we admire most is the calm. A pregnant belly is often shown in fashion as a sensation or as a holy picture. Here it was one body among others. We do not show this look because it was very bare, and we are sorry about it, for it was the heart of the show.\n\nOur wish would be a little more courage in the covered pieces. When the cut is as good as in look 5, one does not need a window.",
+    "theory": "Why is a naked body in a museum art, in a hospital normal and in a tram a case for the police? Ruth Barcan, a scholar of culture, wrote a whole book about this, Nudity from 2004. We have only read the summary by the publisher, so we take the question from it and not a finished theory.\n\nThe summary describes a contradiction. We treat nakedness as something dirty, and we treat it as a state of innocence. Both are in our heads at the same time. To find out why, Barcan spoke with people who see naked bodies at work or for pleasure. Among them were nurses, tattoo artists, strippers, nudists and the people who prepare the dead. What the body means depends on the room and on who is looking.\n\nEverybody has felt this at the seaside. In a swimsuit on the sand you think about ice cream. In the same swimsuit at the station you would like to disappear.\n\nEckhaus Latta works with this border because its openings are in the wrong places. A deep neckline is an old sign, and we know how to read it. A hole at the side of the ribs, as in look 10, has no fixed meaning. We cannot decide at once if it is innocent or indecent. So we notice our own eye, which is searching for a rule.\n\nThe pregnant body is the strongest case. It is praised everywhere, and it is still expected to be covered in public. On this runway it was simply there.\n\nA limit remains. The guests had been invited, and they were used to skin. The true test of Barcan's question would be the tram. Would the red sweater be innocent there as well? We do not know, and the sweater is cold in winter."
+  },
+  "vibes": [
+    "bare skin and cut-outs",
+    "relaxed tailoring",
+    "undone and unfinished",
+    "unexpected casting",
+    "handcraft"
+  ],
+  "photo_credit": "Luca Tombolini / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/eckhaus-latta/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Eckhaus Latta Spring 2018 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/eckhaus-latta",
+      "date": "2017-09-09"
+    },
+    {
+      "title": "Eckhaus Latta Spring 2018, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/eckhaus-latta/slideshow/collection"
+    },
+    {
+      "title": "Eckhaus Latta's first New York store is the anti-flagship",
+      "publication": "Glossy",
+      "type": "article",
+      "url": "https://www.glossy.co/fashion/eckhaus-lattas-first-new-york-store-is-the-anti-flagship/",
+      "author": "Jill Manoff",
+      "date": "2018-11-27"
+    },
+    {
+      "title": "Eckhaus Latta puts motherhood on display for spring 18",
+      "publication": "Out",
+      "type": "article",
+      "url": "https://out.com/fashion/2017/9/11/eckhaus-latta-puts-motherhood-display-spring-18",
+      "date": "2017-09-11"
+    },
+    {
+      "title": "Nudity: A Cultural Anatomy, publisher's summary in a library catalogue",
+      "publication": "Auckland University of Technology Library",
+      "type": "catalogue",
+      "url": "https://librarysearch.aut.ac.nz/vufind/Record/1151156",
+      "author": "Ruth Barcan",
+      "date": "2004"
+    }
+  ]
+}

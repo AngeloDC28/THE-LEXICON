@@ -1,0 +1,459 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "hood-by-air-ss17",
+  "title": "Hood By Air SS 2017",
+  "subtitle": "Suits for the night shift",
+  "year": 2017,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Hood By Air let an adult website pay for a fashion show. On the runway, office suits were cut open, polo shirts carried the name of a sex magazine and hair looked wet. It was rude, funny and also serious about money.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Shifted Shirt",
+          "description": "The front of the white shirt closes a little too far to one side."
+        },
+        {
+          "x": 56,
+          "y": 48,
+          "label": "Long Zips",
+          "description": "Silver zips run from the waist down both trouser legs."
+        },
+        {
+          "x": 69,
+          "y": 45,
+          "label": "Name on the Cuff",
+          "description": "Three small black letters stand on the long white cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Crossed Straps",
+          "description": "White straps with red writing cross over the chest like tape."
+        },
+        {
+          "x": 48,
+          "y": 39,
+          "label": "High Satin Waist",
+          "description": "The shiny black trousers climb far above the normal waist."
+        },
+        {
+          "x": 47,
+          "y": 87,
+          "label": "Heavy Boots",
+          "description": "The black boots have a metal piece at the toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Uneven Jacket",
+          "description": "One front of the dark jacket falls lower than the other."
+        },
+        {
+          "x": 55,
+          "y": 61,
+          "label": "Zip in the Crease",
+          "description": "A metal zip replaces the ironed line of the trousers."
+        },
+        {
+          "x": 47,
+          "y": 89,
+          "label": "Brown Boot",
+          "description": "A western boot in brown leather shows under the black cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Tie in Plastic",
+          "description": "Shirt and tie hang behind clear plastic like clean laundry."
+        },
+        {
+          "x": 68,
+          "y": 28,
+          "label": "Fallen Jacket",
+          "description": "The jacket has slipped down and leaves the shoulders free."
+        },
+        {
+          "x": 53,
+          "y": 59,
+          "label": "Plain Dark Skirt",
+          "description": "A straight knee-length skirt is made of suit cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Name Label",
+          "description": "A printed sticker says wench, the main word of the show."
+        },
+        {
+          "x": 50,
+          "y": 44,
+          "label": "Front Zip",
+          "description": "One long zip closes the black overall from chest to hip."
+        },
+        {
+          "x": 71,
+          "y": 59,
+          "label": "Flying Strip",
+          "description": "A loose piece of black cloth flies behind the walking body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 14,
+          "label": "Deep Hood",
+          "description": "The hood covers the hair and falls softly onto the shoulders."
+        },
+        {
+          "x": 59,
+          "y": 38,
+          "label": "White Question",
+          "description": "A line of print asks about your children."
+        },
+        {
+          "x": 48,
+          "y": 81,
+          "label": "Gathered Hem",
+          "description": "A lot of black satin is pulled together above the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Shirt Collar",
+          "description": "The dress begins politely with a small buttoned collar."
+        },
+        {
+          "x": 30,
+          "y": 46,
+          "label": "Folds on One Side",
+          "description": "The cloth is piled up in ruffles around one hip."
+        },
+        {
+          "x": 67,
+          "y": 77,
+          "label": "Loose Sash",
+          "description": "A long knotted band hangs down and swings beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Borrowed Title",
+          "description": "The name of a sex magazine stands in red on white."
+        },
+        {
+          "x": 50,
+          "y": 51,
+          "label": "Leather Trousers",
+          "description": "The black leather is soft and shines at the knees."
+        },
+        {
+          "x": 43,
+          "y": 92,
+          "label": "Bag on the Foot",
+          "description": "A small black bag on a long strap hangs beside the boot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 26,
+          "label": "Polite Polo Shirt",
+          "description": "A clean white polo shirt carries a very impolite word."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Corset Waist",
+          "description": "The black trousers have a wide band like a corset."
+        },
+        {
+          "x": 47,
+          "y": 95,
+          "label": "Steel Toes",
+          "description": "Silver metal shines at the front of both boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 43,
+          "label": "Longer Side",
+          "description": "The shirt is cut much longer on one side."
+        },
+        {
+          "x": 64,
+          "y": 27,
+          "label": "Printed Sleeve",
+          "description": "The three letters of the label run down the short sleeve."
+        },
+        {
+          "x": 56,
+          "y": 61,
+          "label": "Curved Zip",
+          "description": "A zip wanders across the wide red-brown trousers in a curve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "White Collar",
+          "description": "A neat shirt collar sits on a simple black sweater."
+        },
+        {
+          "x": 48,
+          "y": 39,
+          "label": "Red Waistband",
+          "description": "The bright trousers begin high and have a double waistband."
+        },
+        {
+          "x": 50,
+          "y": 91,
+          "label": "Yellow Boots",
+          "description": "Strong yellow boots make the red look even louder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 20,
+          "label": "Square Shoulders",
+          "description": "The stiff coat stands away from the body like a box."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Front Pocket",
+          "description": "A wide pocket with a zip sits across the stomach."
+        },
+        {
+          "x": 36,
+          "y": 81,
+          "label": "Open Trouser Leg",
+          "description": "The shiny trouser leg is open and swings like a flag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Two Logos",
+          "description": "A second name is printed over the three letters HBA."
+        },
+        {
+          "x": 53,
+          "y": 45,
+          "label": "Satin Knot",
+          "description": "Silver satin is tied in a knot around the hips."
+        },
+        {
+          "x": 53,
+          "y": 85,
+          "label": "Wrapped Skirt",
+          "description": "The cloth falls in long folds down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Small Collar",
+          "description": "The red polo shirt is narrow and buttoned to the top."
+        },
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sports Stripe",
+          "description": "A dark band with white lines crosses the chest."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Pleated Mini Skirt",
+          "description": "The short skirt could belong to a tennis player."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 20,
+          "label": "Small Label",
+          "description": "Only a little box with three letters decorates the white shirt."
+        },
+        {
+          "x": 76,
+          "y": 51,
+          "label": "Flying Side",
+          "description": "One side of the shirt is so long that it flies."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Red Boots",
+          "description": "The red western boots are the only colour in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hood-by-air-ss17/hood-by-air-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Printed List",
+          "description": "Small white lines look like the concert dates on a tour shirt."
+        },
+        {
+          "x": 33,
+          "y": 33,
+          "label": "Cut Sleeves",
+          "description": "The sleeves are open at the top and carry big letters."
+        },
+        {
+          "x": 44,
+          "y": 69,
+          "label": "Word on the Leg",
+          "description": "White letters run down the side of the wide trousers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Hood By Air",
+    "designer": "Shayne Oliver",
+    "era": "2010s",
+    "politics": "Queer & Subculture | Against the Fashion System",
+    "theories": "Consumer Culture & Capitalism | Gender Deconstruction",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Silk & Satin | Leather & Skins | Plastics, Vinyl & Rubber",
+    "geography": "New York",
+    "anatomy": "Deconstructed Assembly | Radical Asymmetry",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Shayne Oliver started Hood By Air in New York in 2006, and by 2016 everybody in the city who cared about streetwear knew the three letters HBA.\n\nThe show on 11 September 2016 had an unusual sponsor, the adult website Pornhub. When the lights went down, the guests heard the sounds of people having sex. Many of them did not know where to look.\n\nOliver called the show Handkerchief. Its main word was wench, an old English name for a young servant girl. Wench was also the name of Oliver's own music project with the producer Arca, so part of the collection looked like the shirts that bands sell at concerts.\n\nThe rest began with the clothes of Wall Street. Suits lost their shoulders, trousers opened with long zips, and shirts grew extra straps. Some polo shirts carried the word Hustler, the title of a well-known sex magazine. The models had shining faces and wet hair, and the photographer Wolfgang Tillmans walked among them.\n\nSeven months later, in April 2017, the label announced a break. Oliver went to design for Helmut Lang.\n\nThe archive has 42 photographs of this show, and this page shows 16.",
+    "strategy": "Young labels need money for shows, and the usual helpers are car makers, drinks and make-up. Hood By Air asked an adult website.\n\nOliver explained the choice with a business argument. He did not want to work with other clothing companies, and he preferred firms with open-minded ideas. For him this was a good way of selling thoughts and not only things.\n\nThere is sense in that. The partner paid, and the partner also did half of the advertising, because every newspaper wanted to tell this story. The logo went onto the clothes as well, so a sponsor became a product. A normal sponsor puts a sign on the wall. This one could be worn to a party.\n\nBut noise and income are different things. We found no public numbers for sales in this season. What we do know is that the label stopped only seven months later. Oliver and the company's head both moved on to other work at once. Two years after that Oliver said that the team had stopped protecting its own ideas.\n\nThis is the weak point, and the show makes it visible. A label that lives from surprises has to find a bigger one every half year. That is expensive, and it makes the people tired.\n\nOur verdict is that the sponsor was a brilliant idea for one evening. It was no answer to the question of how the label should live in the following years.",
+    "critique": "The best thing about this collection is its tailoring, and hardly anybody talked about it.\n\nLook 3 is a good example. It is a proper dark jacket, but one front falls lower than the other, and a shirt with a printed name label sits below it like something borrowed. In look 4 the jacket has slid down until the shoulders are bare. A tie hangs behind clear plastic, as if it had just come from the dry cleaner. These are jokes about the office, and they are very well sewn.\n\nThen look at the polo shirts in look 8 and look 9. Here the joke is only a word on the chest. It works for a photograph, and after two minutes it is finished. The cutting in the same show says so much more.\n\nThe long black dress in look 6 is the surprise. It is quiet and almost holy, until you read the white line of print on it, which asks about your children.\n\nWe also like that nobody here is dressed as a man or a woman in the ordinary way. Look 13 knots silver satin around the hips below a football shirt, and it seems the most natural thing in the world.\n\nOur complaint is about the sponsor. It shouted so loudly that the clothes had to whisper. Oliver could cut a jacket better than most people in New York, and that week this was the best kept secret in town.",
+    "theory": "Paul B. Preciado is a philosopher who writes about bodies and power. Testo Junkie, which came out in English in 2013, is half theory and half diary. For a year Preciado took the hormone testosterone every day and wrote down what happened. We have read a long review of the book and not the book itself.\n\nPreciado gives our time a very long name, pharmacopornographic. Two industries are hidden in the word. One makes medicine and the other makes sexual pictures. Together, says the book, they tell people how to feel, whom to desire and what a man or a woman should be. They do not forbid anything. They sell it.\n\nYou know this from the telephone in your pocket. Nobody orders you to look, and you still look, and someone earns a little with every minute.\n\nHood By Air put this hidden business on the runway because it let the business pay the bill in public. Fashion has always sold desire, only with nicer words. When the name of a sex magazine stands on the clean polo shirt in look 9, the polite shirt and the impolite word turn out to be relatives. The shining skin of the models belongs to the same idea. They look like people who have been working and not resting.\n\nThe review finds that the personal part and the theory in the book do not fit together well, and that trans women are almost forgotten. Something similar is true of the show. It says that desire is an industry, but it took the cheque from that industry and did not say who does the work there.\n\nSo is it protest or advertising? Preciado would perhaps answer that in our time the two wear the same shirt."
+  },
+  "vibes": [
+    "logos",
+    "collaborations",
+    "punk, grunge and club culture",
+    "sharp tailoring",
+    "anti-pretty"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/hood-by-air/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Hood By Air Spring 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/hood-by-air",
+      "date": "2016-09-11"
+    },
+    {
+      "title": "Hood By Air Spring 2017, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/hood-by-air/slideshow/collection"
+    },
+    {
+      "title": "Hood By Air at New York Fashion Week",
+      "publication": "Complex",
+      "type": "article",
+      "url": "https://www.complex.com/style/a/morgan-baskin/hood-by-air-nyfw",
+      "date": "2016-09-11"
+    },
+    {
+      "title": "Hood By Air and Shayne Oliver's designs",
+      "publication": "Hypebeast",
+      "type": "article",
+      "url": "https://hypebeast.com/2017/4/hood-by-air-shayne-oliver-designs",
+      "date": "2017-04"
+    },
+    {
+      "title": "Hood By Air announces a hiatus",
+      "publication": "The Fader",
+      "type": "article",
+      "url": "https://thefader.com/2017/04/06/hood-by-air-hiatus",
+      "date": "2017-04-06"
+    },
+    {
+      "title": "Shayne Oliver on Hood By Air, New York and Leilah Weinraub",
+      "publication": "Dazed",
+      "type": "interview",
+      "url": "https://www.dazeddigital.com/fashion/article/43527/1/shayne-oliver-hood-by-air-new-york-leilah-weinraub",
+      "date": "2019-02-27"
+    },
+    {
+      "title": "Review of Testo Junkie by Paul B. Preciado",
+      "publication": "Publishers Weekly",
+      "type": "review",
+      "url": "https://publishersweekly.com/9781558618374"
+    }
+  ]
+}

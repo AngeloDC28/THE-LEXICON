@@ -249,3 +249,8 @@ outcome is reasoned from what can be seen, and move on.
   from the start (mcqueen-ss05, mcqueen-aw09, garcons-aw12, browne-ss18,
   westwood-ss13, rykiel-ss09, givenchy-ss22, adrover-aw01,
   vuitton-mens-aw21). 258 shows on the new format.
+- 2027-01-01: round 36, second half, ten new shows written in this format
+  from the start (hood-by-air-ss17, imitation-of-christ-ss01,
+  dior-couture-ss98, dior-couture-ss03, telfar-ss20, collina-strada-ss20,
+  serre-aw19, van-beirendonck-aw14, eckhaus-latta-ss18, mcqueen-aw98).
+  268 shows on the new format.

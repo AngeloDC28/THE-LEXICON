@@ -101,9 +101,9 @@ export const taxonomyData = {
     'Brunello Cucinelli','Burberry','Calvin Klein','Carolina Herrera','Celine','Chanel','Charles Jeffrey Loverboy','Charlie Constantinou',
     'Chloé', 'Chopova Lowena','Chromat','Christian Dior','Christian Lacroix','Christopher John Rogers','Christopher Kane','Collina Strada','Comme des Garçons',
     'Coperni','Courrèges','Craig Green','Di Petsa','Diesel','Dilara Findikoglu','Dolce & Gabbana','Donna Karan',
-    'Dries Van Noten','Dsquared2','Duran Lantink','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fashion East','Fear of God',
+    'Dries Van Noten','Dsquared2','Duran Lantink','Eckhaus Latta','Edeline Lee','Elie Saab','Emilia Wickstead','Erdem','Ermenegildo Zegna','Etro','Eudon Choi','Fashion East','Fear of God',
     'Fendi','Francesca Lake','Ganni','Gareth Pugh','Gaurav Gupta','Giorgio Armani','Givenchy','Gosha Rubchinskiy','Gucci','Guo Pei',
-    'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Iris van Herpen','Isaac Mizrahi','Issey Miyake',
+    'Haider Ackermann','Harris Reed','Helmut Lang','Hermès','Hood By Air','Hussein Chalayan','Imitation of Christ','Iris van Herpen','Isaac Mizrahi','Issey Miyake',
     'JW Anderson','Jacquemus','Jean Paul Gaultier','Jil Sander','John Galliano',
     'Junya Watanabe','Kenneth Ize','Kenzo','Khaite','Kiko Kostadinov','Labrum London','Lagos Space Programme','Lanvin','Loewe','Loro Piana',
     'Louis Vuitton','Luar','Lukhanyo Mdingi','Maison Margiela','Marc Jacobs','Marine Serre','Mark Fast','Marni','Martine Rose','Martine Sitbon','Masha Popova','Matières Fécales','Max Mara',
@@ -130,17 +130,17 @@ export const taxonomyData = {
     'John Galliano','Jonathan Anderson','Jonny Johansson','Joseph Altuzarra','Julien Dossena','Jun Takahashi','Junya Watanabe',
     'Kanye West','Karl Lagerfeld','Kei Ninomiya','Kenneth Ize','Kerby Jean-Raymond','Kiko Kostadinov','Kim Jones','Kunihiko Morinaga',
     'Lamine Badian Kouyaté','Laura Kim','Laura Lowena','Lazaro Hernandez','Lukhanyo Mdingi','Marc Jacobs',
-    'Marco De Vincenzo','Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose','Martine Sitbon','Masha Popova','Matteo Tamburini','Matthew M. Williams','Matthieu Blazy','Maximilian Davis',
-    'Michael Kors','Miguel Adrover','Miuccia Prada','Molly Goddard','Mowalola Ogunlesi',
+    'Marco De Vincenzo','Maria Grazia Chiuri','Marine Serre','Mark Fast','Martin Margiela','Martine Rose','Martine Sitbon','Masha Popova','Matt Damhave','Matteo Tamburini','Matthew M. Williams','Matthieu Blazy','Maximilian Davis',
+    'Michael Kors','Miguel Adrover','Mike Eckhaus','Miuccia Prada','Molly Goddard','Mowalola Ogunlesi',
     'Natasha Zinko','Nicolas Di Felice','Nicolas Ghesquière','Nigo','Olivier Rousteing','Olivier Theyskens','Oscar Ouyang','Paolo Carzana','Patrick McDowell',
     'Pauline Dujancourt','Pedro Lourenço','Petra Fagerström','Pharrell Williams','Philip Treacy','Phoebe Philo','Pierpaolo Piccioli',
     'Pieter Mulier','Raf Simons','Rahul Mishra','Ralph Lauren','Raul Lopez','Rei Kawakubo','Riccardo Tisci','Richard Quinn',
     'Rick Owens','Robert Wun','Robyn Lynch','Roksanda Ilincic','Rolf Snoeren','Romeo Gigli',
     'Seán McGirr','Sébastien Meyer','Serhat Işık','Shayne Oliver','Simon Porte Jacquemus',
     'Simone Rocha','Sonia Rykiel','Stefan Cooke','Stefano Gabbana','Stella McCartney','Steven Raj Bhaskaran',
-    'Susan Fang','Talia Byre','Taylor Thompson','Telfar Clemens','Thebe Magugu','Thierry Mugler','Thom Browne','Todd Oldham','Tolu Coker',
+    'Susan Fang','Talia Byre','Tara Subkoff','Taylor Thompson','Telfar Clemens','Thebe Magugu','Thierry Mugler','Thom Browne','Todd Oldham','Tolu Coker',
     'Tom Ford','Tomo Koizumi','Valentino Garavani','Victor Barragán','Viktor Horsting','Virgil Abloh','Vivienne Westwood',
-    'Walter Van Beirendonck','Willy Chavarria','Woo Youngmi','Yaku Stapleton','Yasuko Furuta','Yohji Yamamoto','Yuhan Wang','Yves Saint Laurent'
+    'Walter Van Beirendonck','Willy Chavarria','Woo Youngmi','Yaku Stapleton','Yasuko Furuta','Yohji Yamamoto','Yuhan Wang','Yves Saint Laurent','Zoe Latta'
   ],
   moment: [
     'Debut', 'New Creative Director', 'Farewell', 'Anniversary', 'Controversy'

@@ -1,0 +1,447 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-couture-ss03",
+  "title": "Christian Dior Haute Couture SS 2003",
+  "subtitle": "Three weeks in Asia",
+  "year": 2003,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "After a three-week journey through China and Japan, John Galliano mixed everything that he had seen. The gowns were as large as tents, with brocade, feathers, paint and platform shoes. Chinese acrobats and dancers shared the red runway with them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-01.jpg",
+      "hotspots": [
+        {
+          "x": 18,
+          "y": 32,
+          "label": "Pink Taffeta",
+          "description": "The stiff pink silk with painted leaves stands away from the body."
+        },
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Black Vinyl",
+          "description": "Shiny black vinyl runs down the middle like wet paint."
+        },
+        {
+          "x": 45,
+          "y": 85,
+          "label": "Ruffled Hem",
+          "description": "Black ruffles spread out over the red floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 12,
+          "label": "Mountain of Fur",
+          "description": "The black hat is so large that it covers the eyes."
+        },
+        {
+          "x": 44,
+          "y": 51,
+          "label": "Wrapped Brocade",
+          "description": "Pink brocade is folded around the body in big curves."
+        },
+        {
+          "x": 73,
+          "y": 45,
+          "label": "Furry Cuff",
+          "description": "Long black hair grows out of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-03.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 7,
+          "label": "Lacquered Hat",
+          "description": "The flat black hat shines like a lacquer box."
+        },
+        {
+          "x": 58,
+          "y": 57,
+          "label": "Silk Lantern",
+          "description": "The thin orange silk is round and glows like a lantern."
+        },
+        {
+          "x": 15,
+          "y": 57,
+          "label": "Pink Side",
+          "description": "On one side the skirt changes its colour to pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 12,
+          "label": "Blue Feathers",
+          "description": "Soft blue feathers fall over the hat on all sides."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Yellow Ruffles",
+          "description": "Yellow and green silk is rolled up like a big flower."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Dark Hem",
+          "description": "A ring of black feathers closes the narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-05.jpg",
+      "hotspots": [
+        {
+          "x": 76,
+          "y": 40,
+          "label": "Red Silk",
+          "description": "Small pictures decorate the red silk on the arm."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Striped Panel",
+          "description": "Cream stripes remind us of the covers of European chairs."
+        },
+        {
+          "x": 44,
+          "y": 81,
+          "label": "Golden Border",
+          "description": "A wide band of gold makes the hem heavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 17,
+          "label": "Hood of Gold",
+          "description": "Black and gold brocade is pulled over the head."
+        },
+        {
+          "x": 42,
+          "y": 51,
+          "label": "Shell of Brocade",
+          "description": "The stiff coat closes around the body like a shell."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Yellow Feathers",
+          "description": "A bunch of yellow feathers looks out below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-07.jpg",
+      "hotspots": [
+        {
+          "x": 21,
+          "y": 34,
+          "label": "Large Flowers",
+          "description": "Red and pink flowers of silk sit on the arm."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Checked Silk",
+          "description": "Yellow silk with thin lines is folded like a parcel."
+        },
+        {
+          "x": 66,
+          "y": 9,
+          "label": "Silver Branches",
+          "description": "Metal leaves grow out of the hair at both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 15,
+          "label": "Yellow Hat",
+          "description": "The feather hat is almost as wide as the gown."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Vinyl on Gold",
+          "description": "Black vinyl shapes are set onto the golden cloth."
+        },
+        {
+          "x": 48,
+          "y": 87,
+          "label": "Lilac Ruffles",
+          "description": "Below the gold a full skirt of lilac silk appears."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-09.jpg",
+      "hotspots": [
+        {
+          "x": 14,
+          "y": 37,
+          "label": "Endless Sleeve",
+          "description": "The pink sleeve is much longer than the arm."
+        },
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Yellow Collar",
+          "description": "Thin yellow silk is gathered tightly around the neck."
+        },
+        {
+          "x": 52,
+          "y": 74,
+          "label": "Knot at the Hem",
+          "description": "The loose silk is tied together above the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-10.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 26,
+          "label": "Feather Collar",
+          "description": "Lilac feathers lie around the shoulders like a cloud."
+        },
+        {
+          "x": 33,
+          "y": 48,
+          "label": "Wide Sash",
+          "description": "A lilac band holds the waist and hangs down."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Golden Flowers",
+          "description": "Flowers in gold cover the wide white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-11.jpg",
+      "hotspots": [
+        {
+          "x": 17,
+          "y": 20,
+          "label": "Green Creature",
+          "description": "A green animal with big eyes sits on the hand."
+        },
+        {
+          "x": 53,
+          "y": 57,
+          "label": "Silk with Blossoms",
+          "description": "Pink flowers swim on green silk with a pattern of waves."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Folded Front",
+          "description": "The silk is folded at the neck like gift paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Blue Panels",
+          "description": "Two long panels hang down like a very wide scarf."
+        },
+        {
+          "x": 47,
+          "y": 81,
+          "label": "Storm of Ruffles",
+          "description": "Many thin blue layers open up below the knee."
+        },
+        {
+          "x": 45,
+          "y": 5,
+          "label": "Roll of Hair",
+          "description": "The hair is rolled up and held by a red frame."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-13.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 8,
+          "label": "Black Feather Hat",
+          "description": "The wide hat throws the whole face into shadow."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Zebra Sash",
+          "description": "A striped black and white cloth is tied at the waist."
+        },
+        {
+          "x": 45,
+          "y": 32,
+          "label": "Feather Shoulders",
+          "description": "Black feathers make the shoulders twice as broad."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-14.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 16,
+          "label": "Printed Hood",
+          "description": "The hood is made of cloth with large grey patterns."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Black and White Layers",
+          "description": "Thin ruffles in black and white are mixed on the body."
+        },
+        {
+          "x": 45,
+          "y": 63,
+          "label": "Zigzag Hem",
+          "description": "A strong zigzag pattern ends the short skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 9,
+          "label": "Giant Daisies",
+          "description": "Two daisies as big as plates sit on the head."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Yellow Shawl",
+          "description": "A striped yellow cloth is thrown over one shoulder."
+        },
+        {
+          "x": 45,
+          "y": 59,
+          "label": "Stripes of Grey",
+          "description": "Blue-grey stripes run around the many layers of the gown."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss03/dior-couture-ss03-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Crossed Brocade",
+          "description": "Brown silk with flowers is crossed over the chest."
+        },
+        {
+          "x": 58,
+          "y": 65,
+          "label": "White Ribbons",
+          "description": "Pale lines wander over the coat like paper ribbons."
+        },
+        {
+          "x": 30,
+          "y": 65,
+          "label": "Wide Skirt",
+          "description": "The skirt is stiff and opens like a bell."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "John Galliano",
+    "era": "2000s",
+    "politics": "Globalisation & Mixed Cultures | Colonialism & Diaspora",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Feathers & Organic Matter | Plastics, Vinyl & Rubber",
+    "geography": "Paris",
+    "anatomy": "Monolithic Massing | Topographic Layering",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Before this collection John Galliano travelled through China and Japan for three weeks. In January 2003 he showed in Paris what had come back with him.\n\nChinese dancers and circus artists performed between the looks. The runway was red and shining, and large red lamps glowed in the dark like lanterns.\n\nThe clothes were enormous. Coats and wraps in brocade, taffeta and thin silk were piled around the body until only the face and the feet could be seen. The faces were painted white, pink and blue. Under the big shapes the models balanced on very high platform shoes.\n\nNothing came from one place only. Kimono sleeves met the wide skirts of eighteenth-century Europe. Feathers and shiny black vinyl met flowered silk, and some hats seemed to remember the English Queen Mother. Galliano himself spoke of a hard kind of romance.\n\nA few weeks later, in March 2003, the house showed its ready-to-wear. It used the same journey, in a form that people could actually wear.\n\nThere are 51 photographs in the archive, and this page shows 16. We have left out the acrobats, because this page is about the clothes.",
+    "strategy": "Nobody goes to the office in look 8. So why did Dior pay for it?\n\nThe answer is in the calendar. Couture was shown in January and ready-to-wear in March, and the second collection was a quieter version of the first. The giant gowns were the loud announcement, and the normal clothes were the goods. Customers bought a small piece of a journey that they had already seen in the newspaper.\n\nThe numbers were friendly. In 2003 the sales of Christian Dior Couture reached 523 million euros. That was 15 percent more than the year before if you leave out the changes in currencies, and 6 percent more in real euros. In 2002 they had already grown by 41 percent. The operating profit rose by more than 20 percent.\n\nJapan was one of the reasons for this growth, and Dior opened a large shop on the Omotesando street in Tokyo. A collection that bows to Japan and China was therefore also a polite greeting to customers. The company did not say so. We only notice that the two things fit together well.\n\nIt would be wrong to thank the big gowns for all of this. Bags and shops did most of the work, and the report does not separate the effects.\n\nOur verdict is that the show did its job very well. It was expensive nonsense with a sensible timetable behind it.",
+    "critique": "At first you laugh, and then you begin to respect it.\n\nThese gowns are far too big, and they are built with great care. Look 11 wraps green silk with pink flowers around the body like a present, and the folds stay exactly where they should. Look 12 puts long blue panels with rows of beads over a storm of ruffles. Somebody in the workrooms spent weeks on this, and it does not look heavy.\n\nColour is the other great pleasure. Yellow beside grey, lilac beside gold, pink inside orange. In most collections such pairs would hurt. Here they have enough room.\n\nBut the women disappear. The face is painted, the hands are hidden, and the feet stand on blocks. In look 2 you see a mountain of fur and brocade with two legs. We do not learn who she is, and perhaps the show does not want to know.\n\nThe same is true for the countries. A Chinese and a Japanese idea stand next to each other as if they were the same thing, and neither of them is explained. That is how a tourist sees after three weeks, with open eyes and no grammar. The joy is real. The knowledge is small.\n\nOur favourite is look 15 with its giant daisies. It comes from no country at all, and for this reason it offends nobody and looks the most free. We would have liked more looks from that imaginary place.",
+    "theory": "Victor Segalen was a French ship's doctor and poet who lived in China for years. Between 1904 and 1918 he worked on a small book that he never finished, the Essay on Exoticism. We have read the description by the publisher of the English edition from 2002.\n\nSegalen was angry about the word exotic. In his time it meant palm trees, camels and pretty colours for bored Europeans. Or it meant the colonies, which belonged to somebody. He wanted to save the word. For him true exoticism is the joy of meeting something that stays different. You do not swallow it and you do not explain it away. You enjoy that it is not you.\n\nThink of a friend's kitchen in another country. A bad guest says that it tastes almost like at home. A good guest is happy because it does not.\n\nNow the show can be tested with this idea. On one side Galliano is a good guest, because nothing on the runway was made small and harmless. The strange thing stays strange. The sleeves in look 9 are longer than any arm, and the green animal in look 11 looks at us with big eyes.\n\nOn the other side everything is mixed into one big soup. Segalen valued the distance between two things, and here the distance is gone. In look 5 we find red silk with Asian pictures, European stripes and a golden hem, all in one dress. When everything touches everything, nothing is foreign any more. It is simply Galliano.\n\nSegalen's own view has limits as well. He wrote as a European about others, and the others did not get to answer. The acrobats on this runway were in the same position. They were admired, and nobody asked them what they thought."
+  },
+  "vibes": [
+    "oversized shapes",
+    "covered or painted faces",
+    "bold colour",
+    "clashing mixes",
+    "performance on the runway"
+  ],
+  "photo_credit": "Style.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2003-couture/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Spring 2003 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2003-couture/christian-dior",
+      "date": "2003-01-19"
+    },
+    {
+      "title": "Christian Dior Spring 2003 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2003-couture/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "2003: organic sales growth of 5%, operating income grows by over 7%",
+      "publication": "Pambianco News",
+      "type": "article",
+      "url": "https://www.pambianconews.com/2003-organic-sales-growth-of-5-operating-income-grows-by-over-7/",
+      "date": "2004-01-27"
+    },
+    {
+      "title": "Paris fashion, March 2003",
+      "publication": "HELLO!",
+      "type": "article",
+      "url": "https://www.hellomagazine.com/fashion/457727/parisfashion/",
+      "date": "2003-03-06"
+    },
+    {
+      "title": "Essay on Exoticism: An Aesthetics of Diversity, publisher's description",
+      "publication": "BiblioVault / Duke University Press",
+      "type": "book",
+      "url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780822328223",
+      "author": "Victor Segalen",
+      "date": "2002"
+    }
+  ]
+}

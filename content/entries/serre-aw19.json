@@ -1,0 +1,448 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "serre-aw19",
+  "title": "Marine Serre AW 2019",
+  "subtitle": "Friends under the ground",
+  "year": 2019,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Marine Serre led her guests into an old wine cellar at the edge of Paris. There she showed what a group of friends might wear after the end of the world. Almost half of the clothes came from old scarves, blankets and other leftovers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Leather Jacket",
+          "description": "The black jacket is cut like a dress with a deep collar."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Belt of Coins",
+          "description": "Golden coins hang close together on the belt."
+        },
+        {
+          "x": 54,
+          "y": 74,
+          "label": "Moon Suit",
+          "description": "Small moons cover the legs down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "White Padding",
+          "description": "The shiny white jacket is thick like a bed cover."
+        },
+        {
+          "x": 41,
+          "y": 21,
+          "label": "Woolly Collar",
+          "description": "A wide soft collar protects the neck and the chin."
+        },
+        {
+          "x": 48,
+          "y": 49,
+          "label": "Golden Chains",
+          "description": "Chains lie around the waist like jewellery on a parcel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Red Waves",
+          "description": "The red velvet has a pattern like wood or water."
+        },
+        {
+          "x": 39,
+          "y": 34,
+          "label": "Moon Sleeve",
+          "description": "One arm belongs to the tight suit with the moons."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Shells on a Chain",
+          "description": "White shells swing from a metal chain on the hips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-04.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 34,
+          "label": "Many Seams",
+          "description": "The leather jacket is built from long curved pieces."
+        },
+        {
+          "x": 49,
+          "y": 6,
+          "label": "Covered Head",
+          "description": "The tight hood covers everything except for the eyes."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Moon Trousers",
+          "description": "Small moons run over the narrow trousers to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 35,
+          "label": "Wool Cape",
+          "description": "The black cape hangs over both arms like a small tent."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Green Collar",
+          "description": "A high collar in green stands around the chin."
+        },
+        {
+          "x": 73,
+          "y": 48,
+          "label": "Green Cuffs",
+          "description": "Soft green fur ends the sleeve like a mitten."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 29,
+          "label": "Crossed Ruffle",
+          "description": "A green ruffle runs across the chest to one shoulder."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Skirt in Layers",
+          "description": "Several short green ruffles move a little with every step."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Printed Leggings",
+          "description": "The same dark pattern goes down to the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Green Checks",
+          "description": "Green checked wool follows the waist of the long coat."
+        },
+        {
+          "x": 50,
+          "y": 13,
+          "label": "Mask",
+          "description": "A mask covers the mouth and the nose."
+        },
+        {
+          "x": 51,
+          "y": 82,
+          "label": "Moons Below",
+          "description": "The moon suit looks out under the good coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Brown Satin",
+          "description": "The parka is made of shiny brown satin."
+        },
+        {
+          "x": 37,
+          "y": 43,
+          "label": "Orange Sleeves",
+          "description": "Thick orange fur covers both arms and the hood."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Moon Skirt",
+          "description": "A narrow skirt with moons ends above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Pale Pink Padding",
+          "description": "The quilted jacket is soft in colour and strong in form."
+        },
+        {
+          "x": 33,
+          "y": 61,
+          "label": "Ball of Metal",
+          "description": "A round metal bag hangs from a chain."
+        },
+        {
+          "x": 49,
+          "y": 75,
+          "label": "Tight Moons",
+          "description": "The tight suit covers legs and feet with moons."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Moon Denim",
+          "description": "The jacket is a jeans jacket with pale moons all over."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Matching Jeans",
+          "description": "The trousers repeat the pattern of the jacket."
+        },
+        {
+          "x": 37,
+          "y": 28,
+          "label": "Second Skin",
+          "description": "Long tight sleeves come out of the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Lilac Corset",
+          "description": "Seams shape the lilac dress like an old corset."
+        },
+        {
+          "x": 39,
+          "y": 24,
+          "label": "White Layer",
+          "description": "A plain white top is worn under the dress."
+        },
+        {
+          "x": 56,
+          "y": 90,
+          "label": "Hiking Shoes",
+          "description": "Heavy shoes are made for stones and mud."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Warning Yellow",
+          "description": "The jacket has the yellow of a road worker."
+        },
+        {
+          "x": 33,
+          "y": 41,
+          "label": "Soft Cuffs",
+          "description": "Pale fur on the sleeves makes the strict jacket friendly."
+        },
+        {
+          "x": 53,
+          "y": 85,
+          "label": "Lilac Boots",
+          "description": "Pale lilac boots give the white leggings a soft end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Checked Scarf",
+          "description": "A red checked scarf was turned into a dress."
+        },
+        {
+          "x": 57,
+          "y": 57,
+          "label": "Fringe",
+          "description": "The fringe of the old blanket is still there."
+        },
+        {
+          "x": 34,
+          "y": 36,
+          "label": "White Suit",
+          "description": "A white tight suit protects arms and legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Denim Coat",
+          "description": "The long brown denim coat is buttoned like a dress."
+        },
+        {
+          "x": 39,
+          "y": 25,
+          "label": "Orange Collar",
+          "description": "A very large orange collar lies on the shoulders."
+        },
+        {
+          "x": 54,
+          "y": 86,
+          "label": "Zebra Boots",
+          "description": "Violet zebra stripes cover the pointed boots from top to toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Old Scarves",
+          "description": "Turquoise scarves with flowers were sewn into one dress."
+        },
+        {
+          "x": 35,
+          "y": 36,
+          "label": "Stones on the Sleeve",
+          "description": "Little stones are fixed on the thin sleeve."
+        },
+        {
+          "x": 54,
+          "y": 87,
+          "label": "Pink Boots",
+          "description": "Shiny pink boots make the flowers even brighter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/serre-aw19/serre-aw19-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Violet Flowers",
+          "description": "Large flowers bloom on the dark violet denim."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Shells as Buttons",
+          "description": "Shells and stones sit where you would expect normal buttons."
+        },
+        {
+          "x": 53,
+          "y": 83,
+          "label": "Blue Boots",
+          "description": "Blue boots with a print finish the look."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Marine Serre",
+    "designer": "Marine Serre",
+    "era": "2010s",
+    "politics": "Ecology & Resources | Activism & Crisis",
+    "theories": "Ecocriticism (The Anthropocene) | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Recycled & Found Materials | Fur & Shearling | Technical & Stretch Fabrics",
+    "geography": "Paris",
+    "anatomy": "Bodily Obfuscation | Architectural Shielding and Armour",
+    "format": "Immersive Set"
+  },
+  "notes": {
+    "provenance": "The designer Marine Serre had given her first runway show only one year before this one. Now, on 26 February 2019, she invited people to a former wine cellar at the outer edge of Paris.\n\nIt was a dark place with long corridors deep in the ground. Ultraviolet lamps and green light made white cloth glow. Serre told a story for it. The end of the world has happened, and a group of friends live below the earth, where they are safe. They are building a new world. The collection was called Radiation.\n\nUnder the clothes were tight suits with the crescent moon, the sign of the label. Some covered the whole face. Over them came leather coats with many seams, thick parkas, checked tailoring and dresses made of flowered scarves. Some models wore masks for breathing. Shells, coins and computer chips hung on belts and chains, like things that somebody digs up in the future.\n\nAlmost half of the pieces were made from material that had been used before.\n\nThe first four looks were a greeting to the late Karl Lagerfeld, who had supported her.\n\nThe archive has 45 photographs, and this page shows 16.",
+    "strategy": "A young label needs a sign that people recognise from the other side of the street. Serre has the moon.\n\nThe moon is printed on a thin stretch suit that can be made in any number. It is easy to produce, easy to understand and easy to photograph. The dresses made of old scarves are the opposite. Every scarf is different, somebody has to find it, wash it and cut it, and no two dresses are equal. This kind of work is slow and expensive.\n\nThe two belong together as a business. The moon brings in customers, and the old scarves give the label its good name. At this show almost half of the clothes came from used material. That is a very high share for a label that also wants to sell in normal shops. It means that the difficult part is not only there for decoration.\n\nPrize money from a large luxury group had helped at the beginning. But we found no sales figures and no list of shops, so we cannot say if the label was earning money in 2019.\n\nThe danger is also easy to see. If people only buy the moon, the scarves become advertising for it. Then the recycling would be a nice story on top of an ordinary printed top.\n\nOur verdict is that the plan is one of the smartest of its generation. It needs discipline, because the easy half will always sell better than the good half.",
+    "critique": "Fashion loves the end of the world because it looks good in black. This show is better than most, for it has colour and hope.\n\nThe best pieces come from your grandmother's cupboard. Look 15 is sewn from flowered scarves in turquoise, and the thin sleeves carry little stones. Look 13 is a red checked blanket with fringe that has become a dress, and under it is a white suit for an emergency. In both you can still see what the cloth was before. That gives them a warmth that new clothes do not have.\n\nLook 12 is the other side. The bright yellow jacket shines like a road sign, and furry sleeves make it friendly again. You would be found in the snow with it.\n\nThe belts with shells and coins in look 3 are fun. They are also loud, and sometimes the collection carries too many lucky charms. A survivor would have left half of them at home.\n\nOur doubts begin with the masks. In 2019 they were an effect, something strange for a picture. One year later the whole world wore them, and nobody found it exciting. This is not Serre's fault. It only shows how quickly a bold image can turn into an ordinary morning.\n\nWhat remains is the tailoring. The green checked coat in look 7 would be wonderful in any century, before the catastrophe or after it. We would take that one into the cellar.",
+    "theory": "What do people do after a catastrophe? They steal and fight, we think. Rebecca Solnit looked at real disasters and found something else. Her book A Paradise Built in Hell appeared in 2009. We know it from the publisher's description.\n\nAccording to Solnit, many people become better in such hours. They cook for strangers, they carry the injured, and they share what they have. What surprised her most is that they often do it with joy. In normal life many of us miss a community and a task that makes sense. The disaster is terrible, but it suddenly gives both. From this she takes the hope that a society could be less fearful and more helpful also without a flood.\n\nA small version of it happens when the electricity goes out. Neighbours who have never spoken stand in the corridor with candles and laugh.\n\nSerre's story is the same one, told in clothes. She did not speak of lonely fighters but of a group of friends. That is why the suits with the moon are important. Everybody wears the same skin below and something personal above, so each one is different and all belong together. The scarf dress in look 15 shows how such a group works. Nothing is thrown away, and somebody has the patience to sew it.\n\nThere is a catch. In a real disaster help costs nothing. Here the safe place has a guest list, and the clothes have a price.\n\nSolnit's idea also carries a danger that one should name. When we admire brave neighbours too much, we may forget to ask why nobody prevented the flood. The cellar is cosy in its green light. It would be nicer not to need it."
+  },
+  "vibes": [
+    "covered or painted faces",
+    "remade and reused",
+    "jewellery and metal details",
+    "dark and gothic",
+    "armour"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/marine-serre/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Marine Serre Fall 2019 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/marine-serre",
+      "date": "2019-02-26"
+    },
+    {
+      "title": "Marine Serre Fall 2019, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2019-ready-to-wear/marine-serre/slideshow/collection"
+    },
+    {
+      "title": "Marine Serre planned for the apocalypse at her AW19 show",
+      "publication": "Dazed",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/43501/1/marine-serre-paris-fashion-week-winter-2019-apocalypse-climate-change",
+      "author": "Emma Elizabeth Davidson",
+      "date": "2019-02-26"
+    },
+    {
+      "title": "Marine Serre Fall/Winter 2019 Radiation collection",
+      "publication": "HBX Journal",
+      "type": "article",
+      "url": "https://hbx.com/journal/2019/10/marine-serre-womens-fashion-streetwear-fw19",
+      "date": "2019-10"
+    },
+    {
+      "title": "A Paradise Built in Hell, publisher's description",
+      "publication": "Penguin Random House",
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/301070/a-paradise-built-in-hell-by-rebecca-solnit/9780143118077/",
+      "author": "Rebecca Solnit",
+      "date": "2009"
+    }
+  ]
+}

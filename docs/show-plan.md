@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (1 January 2027):** 258 on the site · 0 in progress · 62
-candidates · 320 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (1 January 2027):** 268 on the site · 0 in progress · 62
+candidates · 330 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (258)
+## On the site (268)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -169,11 +169,13 @@ Held, and why:
 | 1997 | AW | Martine Sitbon | Branches burnt out of velvet | sitbon-aw97 |
 | 1998 | SS | Hussein Chalayan | Between | chalayan-ss98 |
 | 1998 | SS | Raf Simons | "Black Palms", in a parking garage | simons-ss98 |
+| 1998 | SS | Christian Dior couture | The Marchesa Casati at the Paris opera house | dior-couture-ss98 |
 | 1998 | AW | Helmut Lang | Séance de Travail | lang-aw98 |
 | 1998 | AW | Yohji Yamamoto | | yamamoto-aw98 |
 | 1998 | AW | Hermès | By Martin Margiela | hermes-aw98 |
 | 1998 | AW | Olivier Theyskens | | theyskens-aw98 |
 | 1998 | AW | Louis Vuitton | Marc Jacobs' first show, one bag and no logo | vuitton-aw98 |
+| 1998 | AW | Alexander McQueen | "Joan", silver mesh and a ring of fire | mcqueen-aw98 |
 | 1999 | SS | Alexander McQueen | No. 13 | mcqueen-ss99 |
 | 1999 | SS | Marni | Skirts over skirts, clogs and faded flowers | marni-ss99 |
 | 1999 | AW | Viktor & Rolf | Russian Doll | viktor-rolf-aw99 |
@@ -184,9 +186,11 @@ Held, and why:
 | 2000 | AW | Miguel Adrover | Midtown | adrover-aw00 |
 | 2000 | AW | Christian Dior | Couture, the wedding that turned into a masked ball | dior-couture-aw00 |
 | 2001 | SS | Alexander McQueen | VOSS | mcqueen-ss01 |
+| 2001 | SS | Imitation of Christ | A funeral parlour and remade old clothes | imitation-of-christ-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
 | 2001 | AW | Miguel Adrover | "Meeteast", robes, veils and colonial uniforms | adrover-aw01 |
 | 2003 | SS | Undercover | Scab | undercover-ss03 |
+| 2003 | SS | Christian Dior couture | Galliano after a journey to China and Japan | dior-couture-ss03 |
 | 2003 | Couture AW | Elie Saab | | saab-aw03 |
 | 2005 | Couture SS | Giorgio Armani | Armani Privé | armani-prive-ss05 |
 | 2005 | SS | Alexander McQueen | "It's Only a Game", a chess match | mcqueen-ss05 |
@@ -224,6 +228,7 @@ Held, and why:
 | 2014 | AW | Moschino | | moschino-aw14 |
 | 2014 | AW | Alexander Wang | The Brooklyn Navy Yard and the leather that changed colour | wang-aw14 |
 | 2014 | AW | Donna Karan | The 30th anniversary on Wall Street | karan-aw14 |
+| 2014 | AW | Walter Van Beirendonck | "Crossed Crocodiles Growl", Stop Racism | van-beirendonck-aw14 |
 | 2015 | SS | Chanel | Boulevard Chanel | chanel-ss15 |
 | 2015 | SS | Craig Green | | green-ss15 |
 | 2015 | SS | Dries Van Noten | | van-noten-ss15 |
@@ -246,6 +251,7 @@ Held, and why:
 | 2017 | SS | Christian Dior | | dior-ss17 |
 | 2017 | SS | Marc Jacobs | The coloured dreadlocks | marc-jacobs-ss17 |
 | 2017 | SS | Yeezy | Season 4, a long wait in the sun | yeezy-ss17 |
+| 2017 | SS | Hood By Air | Two-sided boots and a sponsor from the internet | hood-by-air-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
@@ -262,6 +268,7 @@ Held, and why:
 | 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2018 | SS | Thom Browne | Skirts and dresses for men | browne-ss18 |
+| 2018 | SS | Eckhaus Latta | Openings in knitwear, a warehouse in Bushwick | eckhaus-latta-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
 | 2019 | AW | Chanel | Karl Lagerfeld's last collection | chanel-aw19 |
@@ -277,6 +284,7 @@ Held, and why:
 | 2019 | AW | Burberry | Tempest, and the noose hoodie | burberry-aw19 |
 | 2019 | AW | Tomo Koizumi | The New York debut | koizumi-aw19 |
 | 2019 | AW | Charles Jeffrey Loverboy | Peter Pan and 1920s Berlin, menswear | loverboy-aw19 |
+| 2019 | AW | Marine Serre | "Radiation", used scarves in a wine cellar | serre-aw19 |
 | 2020 | SS | Chromat | | chromat-ss20 |
 | 2020 | SS | Marine Serre | Marée Noire | serre-ss20 |
 | 2020 | SS | Jacquemus | Le Coup de Soleil | jacquemus-ss20 |
@@ -289,6 +297,8 @@ Held, and why:
 | 2020 | SS | Christopher John Rogers | The runway debut | rogers-ss20 |
 | 2020 | SS | Roksanda | At the Serpentine Pavilion | roksanda-ss20 |
 | 2020 | Couture SS | Rahul Mishra | The first couture show in Paris | mishra-ss20 |
+| 2020 | SS | Collina Strada | A produce market on a New York street | collina-strada-ss20 |
+| 2020 | SS | Telfar | A first show in Paris about airport security | telfar-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
 | 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
 | 2020 | AW | Comme des Garçons Homme Plus | The cornrow wigs | garcons-homme-aw20 |
@@ -603,6 +613,14 @@ Rykiel leave out see-through looks and a bare chest.
 Three galleries exist only at 683 by 1024 (McQueen AW09, Comme des Garçons,
 Rykiel), with the reason in their research files.
 Written but on hold: Dior Homme AW05, because Vogue has it only at 320 by 480.
+
+Round 36, second half (1 January 2027): Hood By Air SS17, Imitation of Christ
+SS01, Christian Dior couture SS98 and SS03, Telfar SS20, Collina Strada SS20,
+Marine Serre AW19, Walter Van Beirendonck AW14, Eckhaus Latta SS18 and
+Alexander McQueen AW98. They were chosen for ecology, race, technology,
+menswear and New York, and for the wish for more shows by John Galliano. All
+photos come from Vogue Runway at full size. Looks with very bare or see-through
+clothes were left out, and the pages of Eckhaus Latta and Collina Strada say so.
 Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
 digital lookbook and not a show).
 
@@ -620,8 +638,8 @@ Filipino show needs its own argument and not one shared heritage frame.
   AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
 - Issey Miyake SS99 "A-POC": no Vogue gallery.
 
-One of the 258 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 257 shows. galliano-dior-ss00 is listed again since 28
+One of the 268 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 267 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**

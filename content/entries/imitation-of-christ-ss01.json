@@ -1,0 +1,447 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "imitation-of-christ-ss01",
+  "title": "Imitation of Christ SS 2001",
+  "subtitle": "A funeral for new clothes",
+  "year": 2001,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Two young Americans held their first New York show in a funeral parlour. The models stood around a coffin as sad widows and soldiers. All the clothes were old pieces from thrift shops, sewn into something new by hand.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Old Uniform",
+          "description": "The olive jacket looks as if it has seen a war."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Narrow Tie",
+          "description": "A thin dark tie makes the soldier ready for church."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Metal Buttons",
+          "description": "The dull buttons are closed right up to the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-02.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 32,
+          "label": "Lace Sleeves",
+          "description": "The sleeves of the black dress are made of open lace."
+        },
+        {
+          "x": 56,
+          "y": 26,
+          "label": "Small Necklace",
+          "description": "A thin chain lies close around the neck."
+        },
+        {
+          "x": 53,
+          "y": 40,
+          "label": "Black Dress",
+          "description": "The dress has the rough surface of something well used."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "One Bare Shoulder",
+          "description": "The dark top has slipped down from one shoulder."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Belt with Letters",
+          "description": "Small letters run around the belt like a message."
+        },
+        {
+          "x": 95,
+          "y": 50,
+          "label": "Printed Poem",
+          "description": "The second mourner has lines of text on the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 54,
+          "label": "Black Bow",
+          "description": "A long black bow with a pale edge closes the collar."
+        },
+        {
+          "x": 20,
+          "y": 65,
+          "label": "Puffed Sleeve",
+          "description": "The striped sleeve is full at the top and narrow below."
+        },
+        {
+          "x": 42,
+          "y": 81,
+          "label": "Row of Buttons",
+          "description": "Dark buttons go down the whole front of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-05.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 48,
+          "label": "School Blazer",
+          "description": "The jacket could come from a school or a club."
+        },
+        {
+          "x": 55,
+          "y": 53,
+          "label": "Stitched Name",
+          "description": "A name is sewn in yellow thread on the chest."
+        },
+        {
+          "x": 45,
+          "y": 91,
+          "label": "Striped Trousers",
+          "description": "The dark trousers have thin pale stripes and do not match."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-06.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 35,
+          "label": "Shoulder Straps",
+          "description": "The straps on the shoulder show that this was a uniform."
+        },
+        {
+          "x": 57,
+          "y": 67,
+          "label": "Gold Button",
+          "description": "One gold button shines on the dark blue cloth."
+        },
+        {
+          "x": 27,
+          "y": 53,
+          "label": "Full Sleeve",
+          "description": "The sleeve is wide and was changed by hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-07.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 51,
+          "label": "Braid of Hair",
+          "description": "A long braid is fixed to the jacket like a medal."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Grey Jacket",
+          "description": "The short jacket with its high collar is very serious."
+        },
+        {
+          "x": 42,
+          "y": 89,
+          "label": "Buttoned Skirt",
+          "description": "A few buttons hold the front of the narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-08.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 20,
+          "label": "Veil with Dots",
+          "description": "A short net with dots covers half of the face."
+        },
+        {
+          "x": 29,
+          "y": 33,
+          "label": "Satin Blouse",
+          "description": "The black satin falls loosely from the shoulders."
+        },
+        {
+          "x": 17,
+          "y": 61,
+          "label": "Red Bow",
+          "description": "A bright bow at the side breaks the rule of black."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-09.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 45,
+          "label": "Pale Oval",
+          "description": "A light oval is sewn on like the print of a shoe."
+        },
+        {
+          "x": 68,
+          "y": 54,
+          "label": "Red Oval",
+          "description": "Red marks run over the second patch on the arm."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Dark Patches",
+          "description": "More ovals in red and grey wander down the sweater."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 12,
+          "label": "Widow's Veil",
+          "description": "A black net stands up over the long dark hair."
+        },
+        {
+          "x": 10,
+          "y": 73,
+          "label": "Long Gloves",
+          "description": "Black gloves belong to an older kind of mourning."
+        },
+        {
+          "x": 37,
+          "y": 68,
+          "label": "Silver Buckle",
+          "description": "An old buckle holds the thin layers at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Grey Suit",
+          "description": "The jacket is long and straight like a suit of the past."
+        },
+        {
+          "x": 38,
+          "y": 25,
+          "label": "Standing Collar",
+          "description": "The white shirt has a small high collar and no tie."
+        },
+        {
+          "x": 24,
+          "y": 72,
+          "label": "Flat Pocket",
+          "description": "The simple pocket shows how carefully the old suit was made."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Cloud of Net",
+          "description": "The black net is bunched on top and falls forward."
+        },
+        {
+          "x": 20,
+          "y": 55,
+          "label": "Rows of Ruffles",
+          "description": "Small ruffles lie in rows across the shoulder."
+        },
+        {
+          "x": 41,
+          "y": 67,
+          "label": "Braided Edge",
+          "description": "A braided ribbon runs down the front of the blouse."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 41,
+          "label": "Ruffled Collar",
+          "description": "Several layers of ruffles make a wide soft collar."
+        },
+        {
+          "x": 59,
+          "y": 30,
+          "label": "Fallen Veil",
+          "description": "The veil has slipped and lies around the neck."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Black Bodice",
+          "description": "The simple top lets the collar do all the talking."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-14.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 29,
+          "label": "White Collar",
+          "description": "A stiff white collar stands out from the dark blouse."
+        },
+        {
+          "x": 41,
+          "y": 47,
+          "label": "Short Sleeve",
+          "description": "The sleeve is round and full like on a nurse's dress."
+        },
+        {
+          "x": 48,
+          "y": 89,
+          "label": "Pleated Skirt",
+          "description": "The pleats open a little when the mourner walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Small Black Hat",
+          "description": "The hat sits at the back and hides the hair."
+        },
+        {
+          "x": 56,
+          "y": 47,
+          "label": "Gathered Waist",
+          "description": "The dress is pulled together and falls to the knee."
+        },
+        {
+          "x": 39,
+          "y": 49,
+          "label": "One Lily",
+          "description": "A single white flower is brought to the coffin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/imitation-of-christ-ss01/imitation-of-christ-ss01-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 49,
+          "label": "Oval Picture",
+          "description": "A pale picture sits on the chest like a family portrait."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "High Neck",
+          "description": "The sleeveless top closes tightly around the neck."
+        },
+        {
+          "x": 70,
+          "y": 65,
+          "label": "Leather Cuff",
+          "description": "A wide brown band is worn around the wrist."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Imitation of Christ",
+    "designer": "Tara Subkoff | Matt Damhave",
+    "era": "2000s",
+    "politics": "Ecology & Resources | Against the Fashion System",
+    "theories": "Consumer Culture & Capitalism | Institutional Critique",
+    "gender": "Womenswear | Menswear",
+    "materials": "Recycled & Found Materials | Lace, Tulle & Sheers",
+    "geography": "New York",
+    "anatomy": "Historical Pastiche",
+    "format": "Site-Specific"
+  },
+  "notes": {
+    "provenance": "Imitation of Christ was founded in 2000 by Tara Subkoff and Matt Damhave. It was half a fashion label and half an art group, and the actress Chloë Sevigny was its creative director.\n\nThe method was simple. They took clothes that nobody wanted, from thrift shops, from friends and from their own wardrobes. They cut them up and sewed them together again by hand, so there was only one of each piece. In their manifesto they spoke against the waste of cheap mass production.\n\nA first presentation had taken place on a long escalator in a Los Angeles subway station. In September 2000 they came to New York, and they invited the public to a funeral parlour in the East Village.\n\nThere was a coffin with white lilies. Around it stood 51 mourners, among them the widow, the orphans, war heroes and several mistresses of the dead man. A sad song by The Smiths was playing. The women wore dark dresses with ruffles and pleats, and the men wore worn uniforms and old suits that had been changed.\n\nThe label had well-known friends from the start, and one account says that the queue went around the block.\n\nThere are 43 photographs in the archive, and this page shows 16.",
+    "strategy": "How do you sell old clothes for the price of new luxury? This label found an answer, and the funeral was a part of it.\n\nThe material cost almost nothing. The value came from handwork and from the fact that every piece was single. Damhave said openly that the high price was a message. Something expensive will not be thrown away. So the department store Barneys sold pieces made of old sweatshirts for several hundred dollars.\n\nThe show did the rest. A funeral parlour is a small room, and few people can come in, so a long queue forms outside. That queue is the best advertisement that a young label can have. Buyers who came late to the showroom got nothing.\n\nBut a business like this cannot grow. If each piece is made by hand from a different old shirt, you cannot order a hundred of them. Sevigny later said that this was perhaps why the industry never took the label as seriously as it deserved. We found no sales figures.\n\nThe founders also wanted to stay in expensive shops and out of galleries. Subkoff later wondered if this had been a mistake, and we think it was at least a hard road. In a gallery a single piece is normal. In a shop it is a problem.\n\nOur verdict is that the plan was excellent for becoming known and poor for staying alive. It was ahead of its time by about fifteen years, and being early does not pay.",
+    "critique": "This is a funny idea that was played with a straight face, and that is why it is still good today.\n\nA fashion show normally celebrates the new. This one buries somebody. It is easy to see who the dead person is. It is the new dress, the thing that you must buy every half year.\n\nThe clothes are better than they needed to be. Look 4 takes a striped cotton dress that could come from somebody's aunt and gives it a black bow at the neck, and suddenly it has manners and a secret. In look 9 pale and red ovals are sewn onto a dark sweater like footprints. Look 12 piles small ruffles on the shoulder of an old blouse until it looks royal. You can see the hand in all of them.\n\nThe men get less. Look 11 is simply a grey suit, a handsome one, and only the collar is strange. Perhaps they were needed to carry the coffin.\n\nThere is one thing that bothers us. Beautiful young people play grief in front of guests who have come to be amused. For somebody who had really lost a person that week, the joke would have been hard to take. The show knows this, because nobody smiles, but it does not solve it.\n\nAnd we ask ourselves why the clothes had to cost so much. A label against waste could also have taught people to sew. That would have been a real funeral for shopping, and not such an elegant one.",
+    "theory": "In 1963 a book about funerals became a great success in America. Its author Jessica Mitford looked at undertakers as others look at car dealers. The American Way of Death describes how a family in mourning is sold an expensive coffin. We know the book from a long review written in the same year.\n\nMitford's point is about the buyer. Who buys a funeral is confused. The person wants to do the right thing but does not know what that is. Nobody has experience with such a purchase. It feels wrong to compare prices, and the law is unknown. In this weak hour, somebody in a dark suit gives advice. In 1960 Americans paid 1.6 billion dollars for their funerals.\n\nSomething similar happens in a bridal shop. You do it once, everybody is watching, and nobody dares to ask for the cheaper one.\n\nImitation of Christ put its clothes next to a coffin because fashion uses the same weak spot. We are afraid to do something wrong, we do not know the rules, and a serious person tells us what one wears this season. The widow in look 8 has a veil and a red bow, and she is perfectly dressed for a feeling. Both industries sell you the correct surface for an important day.\n\nA reader of 1963 was not fully satisfied. Mitford blames only the sellers, the complaint goes, and never asks why Americans let it happen. That objection also fits the show.\n\nThe clothes give one answer. The dead man's suit, like the one in look 11, does not have to go under the earth. It can be opened, changed and worn by somebody else. Against the fear of doing it wrong, this is a cheap and friendly medicine, even if the label itself was never cheap."
+  },
+  "vibes": [
+    "remade and reused",
+    "dark and gothic",
+    "performance on the runway",
+    "handcraft",
+    "everyday places recreated"
+  ],
+  "photo_credit": "JB Villareal / Shoot Digital for Style.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/imitation-of-christ/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Imitation of Christ Spring 2001 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/imitation-of-christ",
+      "date": "2000-09-17"
+    },
+    {
+      "title": "Imitation of Christ Spring 2001, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2001-ready-to-wear/imitation-of-christ/slideshow/collection"
+    },
+    {
+      "title": "Tara Subkoff, artist",
+      "publication": "Interview Magazine",
+      "type": "interview",
+      "url": "https://interviewmagazine.com/art/tara-subkoff-artist-the-hole-imitation-of-christ"
+    },
+    {
+      "title": "20 years on, Imitation of Christ rises again",
+      "publication": "i-D",
+      "type": "article",
+      "url": "https://i-d.co/article/20-years-on-imitation-of-christ-rises-again/",
+      "author": "Zoë Kendall",
+      "date": "2020-08-06"
+    },
+    {
+      "title": "The American Way of Life and Death",
+      "publication": "The Harvard Crimson",
+      "type": "review",
+      "url": "https://www.thecrimson.com/article/1963/11/21/the-american-way-of-life-and/",
+      "author": "J. Michael Crichton",
+      "date": "1963-11-21"
+    }
+  ]
+}

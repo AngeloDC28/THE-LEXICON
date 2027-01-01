@@ -1,0 +1,445 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "telfar-ss20",
+  "title": "Telfar SS 2020",
+  "subtitle": "Nothing to declare",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "The New York label Telfar came to Paris for its first show there and turned airport security into a theme. Cargo trousers, tracksuits and jeans were cut apart and joined again. The clothes ask who can travel without being stopped.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Own Name",
+          "description": "The name of the label stands on the dark T-shirt."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Loose Strings",
+          "description": "Strings hold the waist, so no metal belt is needed."
+        },
+        {
+          "x": 58,
+          "y": 69,
+          "label": "Ties on the Leg",
+          "description": "Thin bands at the pockets pull the trousers together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 51,
+          "label": "Travel Coat",
+          "description": "The long thin coat flies open at every step."
+        },
+        {
+          "x": 48,
+          "y": 29,
+          "label": "One Shoulder",
+          "description": "The soft top covers one shoulder and leaves the other free."
+        },
+        {
+          "x": 55,
+          "y": 57,
+          "label": "Cargo Shorts",
+          "description": "Large pockets hang at the sides of the brown shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Shirt of Signs",
+          "description": "Black symbols and letters are printed all over the shirt."
+        },
+        {
+          "x": 42,
+          "y": 75,
+          "label": "Split Hem",
+          "description": "The purple trousers are open at the side below the knee."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Strong Sandals",
+          "description": "Black sandals with wide bands are ready for long walks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Leather Jacket",
+          "description": "The dark jacket has the shape of an office blazer."
+        },
+        {
+          "x": 26,
+          "y": 67,
+          "label": "Green Bag",
+          "description": "The well-known shopping bag appears here in green."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Torn Windows",
+          "description": "Frayed holes in the jeans form curved pictures."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Vest of Pockets",
+          "description": "Four big pockets sit on the front of the vest."
+        },
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Second Layer",
+          "description": "A bag-like belt with more pockets hangs below the vest."
+        },
+        {
+          "x": 43,
+          "y": 13,
+          "label": "Covered Head",
+          "description": "A smooth brown cloth covers the hair and falls behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 24,
+          "label": "Patched Tank Top",
+          "description": "A darker patch fills a round window on the chest."
+        },
+        {
+          "x": 58,
+          "y": 36,
+          "label": "Open Side",
+          "description": "A curved hole at the waist shows some skin."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Sand Trousers",
+          "description": "The long straight trousers are cut like old jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Collar with Zip",
+          "description": "The red knitted shirt has a white collar and a zip."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Red Bag",
+          "description": "The bag has the same red as the shirt."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "White Shorts",
+          "description": "Simple cotton shorts end just above the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Light Top",
+          "description": "The thin white top can be closed with strings everywhere."
+        },
+        {
+          "x": 58,
+          "y": 52,
+          "label": "Round Logo",
+          "description": "The sign of the label is printed high on the leg."
+        },
+        {
+          "x": 71,
+          "y": 59,
+          "label": "Hanging Cords",
+          "description": "Long cords swing from the cuffs at every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Shirt without Sleeves",
+          "description": "The olive shirt comes from a uniform and lost its sleeves."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Change of Cloth",
+          "description": "Blue jeans turn into sand-coloured cotton at the thigh."
+        },
+        {
+          "x": 29,
+          "y": 68,
+          "label": "Pink Bag",
+          "description": "A soft pink bag hangs from long handles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Logo Top",
+          "description": "The grey top shows the large sign of the label."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Jeans above",
+          "description": "The upper part of these sports trousers is made of denim."
+        },
+        {
+          "x": 44,
+          "y": 77,
+          "label": "White Lines",
+          "description": "Two pale lines run down the leg to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Divided Jacket",
+          "description": "The sports jacket is half red and half cream."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Denim Hips",
+          "description": "Blue jeans end early and make place for olive cotton."
+        },
+        {
+          "x": 59,
+          "y": 59,
+          "label": "Side Pocket",
+          "description": "A full cargo pocket is fixed beside the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Pale Pink Shirt",
+          "description": "The short shirt with an open collar is fresh and simple."
+        },
+        {
+          "x": 57,
+          "y": 29,
+          "label": "Curved Pocket",
+          "description": "The edge of the small pocket is cut like a smile."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Dark Trousers",
+          "description": "The brown trousers fall wide and straight to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Picture on the Chest",
+          "description": "A colourful picture is printed on the white T-shirt."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Trousers of Net",
+          "description": "Pale net in a big curve is set into dark blue cloth."
+        },
+        {
+          "x": 30,
+          "y": 71,
+          "label": "Large Travel Bag",
+          "description": "The soft bag is big enough for a weekend."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Green Zip",
+          "description": "Green lines and a zip decorate the sleeveless polo shirt."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Small Opening",
+          "description": "A little green pocket sits low at the side."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Name at the Waist",
+          "description": "The waistband is white and carries the name."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Bleached Jacket",
+          "description": "Blue and white run into each other on the denim."
+        },
+        {
+          "x": 54,
+          "y": 37,
+          "label": "Net Shirt",
+          "description": "A black net shirt is worn under the jacket."
+        },
+        {
+          "x": 55,
+          "y": 59,
+          "label": "Turning Seams",
+          "description": "The seams turn around the legs of the dark jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/telfar-ss20/telfar-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Wrapped Shirt",
+          "description": "The pale shirt is crossed in front like a coat."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Champion's Belt",
+          "description": "The wide belt looks like a prize for a boxer."
+        },
+        {
+          "x": 58,
+          "y": 14,
+          "label": "Cap with Cords",
+          "description": "Brown cords hang from the cap like hair."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Telfar",
+    "designer": "Telfar Clemens",
+    "era": "2020s",
+    "politics": "Race & Representation | Technology & Surveillance",
+    "theories": "Biopolitics and Surveillance (Foucault) | Identity and Subjectivity",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Denim | Cotton & Plant Fibres | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Modular Componentry | Utilitarian Hardware",
+    "format": "Live Performance"
+  },
+  "notes": {
+    "provenance": "Telfar Clemens founded the label in New York in 2005. It calls itself a Black-owned fashion project without gender, and its motto speaks of clothes for everybody.\n\nIn September 2019 the label left New York and showed in Paris, in the old concert hall La Cigale. Friends and artists in New York had prepared a short film for the evening, with the actor Ashton Sanders and the musician Kelsey Lu. It ran on a huge screen, and the models then walked out in front of it in the same clothes. The musicians Crystallmess and Klein played live. At the end everybody danced in a circle.\n\nThe starting point was the airport. Clemens thought of the queue at passport control and security, where you must empty your pockets and take off your belt. This moment can be risky for people of colour.\n\nThe clothes are made for travelling. There are cargo trousers with many pockets, safari vests, long coats and tracksuits with holes. Jeans turn into cargo trousers halfway down the leg. Some parts are made of net, like the string vests from Jamaica.\n\nThe archive has 38 photographs, and this page shows 16.",
+    "strategy": "Going to Paris is expensive for a small label. Telfar could afford the idea because something at home was selling well, a shopping bag.\n\nIt is made of imitation leather, it comes in several sizes and it has the logo pressed into the front. In May 2019 a report said that this bag had lifted the sales of the label by more than one million dollars within two years. There had been no big advertising campaign. People saw it on other people.\n\nLook at the show again with this in mind. The bag appears in green, in red and in pink, in look 4, look 7 and look 9. The clothes tell the story, and the bag pays for the ticket. This is the same system as in the big houses, only with a product that many people can afford.\n\nParis then adds something that money from bags cannot buy. Buyers and newspapers from the whole world sit in the same room. For a label that was almost fifteen years old and still treated as a newcomer at home, this is a promotion.\n\nThere is a risk. If everybody knows the bag and nobody knows the trousers, the clothing becomes decoration for an accessory. We found no figures that separate the two.\n\nOur verdict is that the trip was sensible. The label went abroad when it had its own money, and it did not have to ask a large group for permission.",
+    "critique": "The idea is serious and the clothes are relaxed, and this is exactly the right mixture.\n\nMany designers would have made heavy clothes about control, with straps and locks. Telfar makes trousers that you want to wear at once. Look 9 begins as blue jeans at the hips and becomes sand-coloured cargo trousers below. Look 11 does it with jeans and olive cotton. They are two pieces of luggage in one garment, and they are surprisingly elegant.\n\nThe holes are the cleverest detail. In look 6 small windows are cut into a simple cream top. Every alarm gate wants to know what is under your clothes, and this shirt answers before anybody asks.\n\nLook 5 is a whole apartment made of pockets. It is funny and also a bit sad, because it is dressed for somebody who may have to leave quickly.\n\nSome things are weaker. The symbols on the shirt in look 3 say a lot at the same time, and we could not read all of them. A few looks, such as look 12, are simply nice clothes, and without the evening around them you would not find the airport in them.\n\nBut this is also an advantage. You can take this collection home and wear it on a Tuesday. It carries its message in the seams, and it does not need a label that explains it.\n\nWe think it is one of the calmest angry collections of its time.",
+    "theory": "Why do some travellers walk through the gate while others are taken aside? The American scholar Simone Browne gives a historical answer in her book Dark Matters from 2015. She teaches at the University of Texas. What we know about the book comes from a university's reading list with a description of it.\n\nMost people think that surveillance began with cameras and computers. Browne starts much earlier, with slavery. Enslaved people were branded. Newspapers printed descriptions of those who had run away. In New York laws once said that Black people had to carry a lantern after dark, so that they could be seen. For Browne, today's airport checks and machines that read faces are the grandchildren of these methods.\n\nA small example shows how this feels. A shop assistant follows one customer through the shop and not the other. Nothing has been said, and both customers know it.\n\nTelfar's collection belongs to this history because it is made for the person who will be searched. Pockets are on the outside, where they can be checked. The net trousers in look 13 hide nothing. Even the wide belt in look 16, the first thing one has to take off, has become the best piece.\n\nBrowne also writes that people have always resisted being watched, and this is the hopeful part. At the end of the show the models did not walk in a line. They danced in a circle, and in a circle nobody is first in the queue.\n\nA pair of trousers cannot change a border, of course. The guests flew home with the same passports as before. But for one evening those who are usually looked at with suspicion decided themselves how they would be seen."
+  },
+  "vibes": [
+    "workwear and utility",
+    "live music and sound",
+    "statement bags",
+    "sportswear",
+    "everyday basics"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/telfar/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Telfar Spring 2020 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/telfar",
+      "date": "2019-09-23"
+    },
+    {
+      "title": "Telfar Spring 2020, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/telfar/slideshow/collection"
+    },
+    {
+      "title": "Telfar touches down in Paris",
+      "publication": "CFDA",
+      "type": "article",
+      "url": "https://cfda.com/news/telfar-touches-down-in-paris/",
+      "date": "2019-09-24"
+    },
+    {
+      "title": "Telfar's shopping bag helped to boost sales by more than one million dollars in two years",
+      "publication": "The Fashion Law",
+      "type": "article",
+      "url": "https://www.thefashionlaw.com/?p=464",
+      "date": "2019-05-15"
+    },
+    {
+      "title": "Dark Matters: On the Surveillance of Blackness",
+      "publication": "York University, Faculty of Liberal Arts & Professional Studies",
+      "type": "article",
+      "url": "https://www.yorku.ca/laps/aabr-archive/dark-matters-on-the-surveillance-of-blackness/"
+    }
+  ]
+}
