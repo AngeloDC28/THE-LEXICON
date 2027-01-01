@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "browne-ss18",
+  "title": "Thom Browne SS 2018",
+  "subtitle": "Why not?",
+  "year": 2018,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Thom Browne put a whole menswear show into skirts, dresses and shoes with heels. Everything else stayed as strict as ever, with grey wool, ties and short jackets. In the middle stood a glass case with the shoes of a baby.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Short Jacket",
+          "description": "The grey jacket is cut short and fits very closely."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Very Short Shorts",
+          "description": "The suit has shorts that end high on the leg."
+        },
+        {
+          "x": 56,
+          "y": 75,
+          "label": "One Striped Sock",
+          "description": "Only one of the black socks has the white stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Sand Coloured Jacket",
+          "description": "The straight jacket is longer and looser than the suit below."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Hard Case",
+          "description": "The black case looks like one for papers."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Skirt With Turn-up",
+          "description": "The grey skirt has a turned-up hem like trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Little Dogs",
+          "description": "Small golden dachshunds walk all over the navy jacket."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Long Pleats",
+          "description": "The pleated skirt moves while the jacket stays stiff."
+        },
+        {
+          "x": 36,
+          "y": 84,
+          "label": "Striped Ribbon",
+          "description": "A small red, white and blue ribbon marks the slit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 19,
+          "label": "Plain Neckline",
+          "description": "The round neckline has no collar and no tie."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Dress in Suit Cloth",
+          "description": "Grey suit cloth becomes a long dress without sleeves."
+        },
+        {
+          "x": 35,
+          "y": 79,
+          "label": "Slit at the Side",
+          "description": "The side is open and trimmed with the striped ribbon."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Tie With a Clip",
+          "description": "The grey tie is held by a small silver clip."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Row of Buttons",
+          "description": "Buttons close the long skirt all the way down."
+        },
+        {
+          "x": 52,
+          "y": 83,
+          "label": "Four Stripes",
+          "description": "Four white stripes on the sock are the sign of the house."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Round Neck",
+          "description": "The long coat closes with a round neck like a cardigan."
+        },
+        {
+          "x": 49,
+          "y": 61,
+          "label": "Buttoned Skirt",
+          "description": "The buttons go on in the skirt under the coat."
+        },
+        {
+          "x": 52,
+          "y": 94,
+          "label": "Shoes With a Heel",
+          "description": "The black lace-up shoes stand on a small heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Small Checks",
+          "description": "The jacket has a fine white check on dark blue."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Large Checks",
+          "description": "The long skirt has a bigger and softer check."
+        },
+        {
+          "x": 45,
+          "y": 93,
+          "label": "Pointed Shoe",
+          "description": "The narrow shoe makes the whole figure look longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Office Jacket",
+          "description": "A dark jacket, a waistcoat and a tie, as for work."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Straight Skirt",
+          "description": "The narrow grey skirt ends just above the knee."
+        },
+        {
+          "x": 48,
+          "y": 94,
+          "label": "Black Lace-ups",
+          "description": "The shoes are classic in front and have a heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Thin Stripes",
+          "description": "Thin blue and white stripes make the jacket look light."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Striped Pleats",
+          "description": "The same summer cloth is pleated for the skirt."
+        },
+        {
+          "x": 62,
+          "y": 69,
+          "label": "Longer at the Back",
+          "description": "The skirt hangs lower at the back than in front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Shirt Without Sleeves",
+          "description": "The white shirt is stiff and has lost its sleeves."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Tennis Skirt",
+          "description": "The short black skirt has wide pleats like for tennis."
+        },
+        {
+          "x": 30,
+          "y": 61,
+          "label": "Small Office Bag",
+          "description": "The black leather bag closes with two narrow straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Short Cape",
+          "description": "A dark blue cape covers only the shoulders."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Shirt Below",
+          "description": "The white shirt is longer than the pleated skirt."
+        },
+        {
+          "x": 32,
+          "y": 67,
+          "label": "Travel Bag",
+          "description": "The large black bag looks packed for a weekend."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Two Rows of Buttons",
+          "description": "The grey coat closes with two rows of dark buttons."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Flared Hem",
+          "description": "The coat opens in small pleats below the hips."
+        },
+        {
+          "x": 52,
+          "y": 72,
+          "label": "White Shirt Tail",
+          "description": "The shirt looks out under the coat like a slip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Striped Cape",
+          "description": "The grey striped cape even has a pocket."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Long Narrow Skirt",
+          "description": "The dark striped skirt reaches almost to the ankle."
+        },
+        {
+          "x": 40,
+          "y": 79,
+          "label": "Coloured Edge",
+          "description": "The ribbon in three colours runs along the open side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Wide Stripes",
+          "description": "Broad white stripes run down the long navy jacket."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Other Stripes",
+          "description": "The grey skirt answers with stripes of another width."
+        },
+        {
+          "x": 52,
+          "y": 82,
+          "label": "Turned-up Hem",
+          "description": "The hem is turned up like on old trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 48,
+          "label": "Jacket Becomes a Dress",
+          "description": "The double-breasted jacket simply goes on down to the ankle."
+        },
+        {
+          "x": 59,
+          "y": 75,
+          "label": "Flash of Red",
+          "description": "A red line shows when the long side opens."
+        },
+        {
+          "x": 27,
+          "y": 63,
+          "label": "Flat Case",
+          "description": "The stiff case repeats the straight lines of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/browne-ss18/browne-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 18,
+          "label": "Bow Tie",
+          "description": "The black bow tie belongs to a classic evening suit."
+        },
+        {
+          "x": 53,
+          "y": 28,
+          "label": "Black Suit",
+          "description": "From the front this is a simple black evening suit."
+        },
+        {
+          "x": 28,
+          "y": 78,
+          "label": "White Train",
+          "description": "A long white wedding train hangs at the back."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Thom Browne",
+    "designer": "Thom Browne",
+    "era": "2010s",
+    "politics": "Gender & Fluidity",
+    "theories": "Gender Deconstruction | Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Cotton & Plant Fibres",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Compressed Proportions | Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Thom Browne showed this men's collection in Paris in June 2017. The question behind it was why a man should wear a skirt, and his answer was another question. Why not?\n\nThree glass cases stood on marble blocks along the runway. In them lay shoes covered with shining metal. There was a pair of men's lace-up shoes, a tiny pair for a baby and a pair with heels. The models looked at the baby shoes as they passed. They stood for a time in life when clothes are not yet divided so strictly.\n\nAll the looks were worn by men. At the beginning there were short suits. Then came straight skirts, pleated skirts, long dresses and coats in grey wool, in striped cotton and in fine shirt cloth. Every look had the typical lace-up shoe of the house, and most of them stood on a heel.\n\nIn the last look the front was a black evening suit. Behind it hung the long white train of a wedding dress.\n\nEverything was meant to be sold and was not only made for the show. There are 47 photographs in the archive, and this page shows 16.",
+    "strategy": "One year after this show somebody paid a great deal of money for Thom Browne. In August 2018 the Italian company Ermenegildo Zegna took 85 percent of the house. The sum of 500 million dollars was named. Reports differ on whether this was the price of the share or the value of the whole company.\n\nZegna is a maker of very classic suits for men. It did not buy the skirts. But the skirts were part of what made the name valuable. They showed that Browne owns a uniform so strong that you recognise it in any form. Put grey wool, a tie and four white stripes on a skirt, and it is still Thom Browne.\n\nThat is the clever part of this show. It looks like a risk, but it uses only the house's own materials. The jackets in look 2, look 7 and look 8 can be sold with trousers to a customer who would never try a skirt. Nothing has to be thrown away if the idea does not work.\n\nWe found no figures for this collection, so we do not know how many skirts were sold to men. Probably not very many.\n\nOur verdict is that it was good business without looking like business. The show widened the audience and did not frighten the old one. And soon afterwards a serious buyer was convinced that this small grey world could grow.",
+    "critique": "The best thing about this show is that nobody in it makes a fuss.\n\nA man in a skirt is often shown as a joke or as a shock. Browne does neither. Look 8 is a dark jacket, a waistcoat, a tie and a straight grey skirt. The model carries a folder and looks as if he were on his way to the office. After five minutes you stop counting the skirts and begin to look at the cut. We find this much more radical than any scandal.\n\nThe cut is wonderful. Look 15 makes one long coat out of a double-breasted jacket, and it falls to the ankle without a single wrong fold. In look 4 a grey dress has no sleeves, no collar and no ornament, only a small striped slit at the side.\n\nBut the freedom has a narrow door. Almost all the models are young and very slim, and they move like soldiers. So the skirt is allowed here as long as everything else is under control. We would have liked to see one man who enjoys it.\n\nThe last look is also a step back. A suit in front and a wedding dress behind is a beautiful picture. But it says again that there are two halves, and the rest of the show had just proved that you do not need them.\n\nEven so, this is one of Browne's clearest collections. He asked a simple question, and the clothes gave a calm answer.",
+    "theory": "Is there a skirt because there are women, or are there women because there are skirts? It sounds silly. Monique Wittig would have taken it seriously.\n\nWittig was a French writer and feminist. In her essay The Category of Sex from 1976 she says that the division into men and women is not simply nature. It is political. A society that lives from this division explains it as something natural, and so nobody asks who profits from it. In her words it is oppression that creates sex, and not the other way round. Just as there are no slaves without masters, there are no women in this sense without men. She does not want to make the two groups more equal. She wants the division to end.\n\nThink of a shop for baby clothes. The child cannot speak yet, but there is already a pink shelf and a blue one.\n\nThe little shoes in the glass case stand for this moment. Browne's show is close to Wittig because it treats the division as something that somebody has made and that can also be undone. Look 5 has a shirt, a tie and a long buttoned skirt. None of these pieces knows who should wear it. Only habit tells us.\n\nWittig would not be satisfied, though. A skirt on a man does not change who earns more or who looks after the children. She writes about work, power and violence, and here we see very expensive clothes. And the show still needs the old rule, because a skirt on a man is only interesting as long as it is an exception.\n\nThe real success would be boring. Nobody would write about it any more."
+  },
+  "vibes": [
+    "sharp tailoring",
+    "uniforms",
+    "bridal looks",
+    "statement shoes",
+    "short and tight"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Thom Browne Spring 2018 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne",
+      "date": "2017-06-25"
+    },
+    {
+      "title": "Thom Browne Spring 2018 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne/slideshow/collection"
+    },
+    {
+      "title": "Thom Browne S/S 2018",
+      "publication": "Wallpaper",
+      "type": "review",
+      "url": "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne",
+      "date": "2017"
+    },
+    {
+      "title": "What Zegna's acquisition means for Thom Browne",
+      "publication": "CFDA",
+      "type": "article",
+      "url": "https://cfda.com/news/what-zegnas-acquisition-means-for-thom-browne/",
+      "date": "2018-08-28"
+    },
+    {
+      "title": "The Category of Sex",
+      "publication": "The Anarchist Library",
+      "type": "book",
+      "url": "https://theanarchistlibrary.org/library/monique-wittig-the-category-ofsex",
+      "author": "Monique Wittig",
+      "date": "1976"
+    },
+    {
+      "title": "The Category of Sex, Monique Wittig, catalogue note",
+      "publication": "University of Waterloo",
+      "type": "catalogue",
+      "url": "https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/catalogs/educational-catalogue-resources/1976-category-sex-monique-wittig"
+    }
+  ]
+}

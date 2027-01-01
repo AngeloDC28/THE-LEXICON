@@ -1,0 +1,467 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "givenchy-ss22",
+  "title": "Givenchy SS 2022",
+  "subtitle": "The necklace that everyone saw",
+  "year": 2022,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Matthew M. Williams showed his first Givenchy collection in front of an audience. There were sharp jackets, high boots and pictures by the painter Josh Smith. But people talked about one necklace only, because it looked like a noose.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Collar With a Zip",
+          "description": "The zip runs right up into the wide collar."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Stiff Little Skirt",
+          "description": "The jacket opens in stiff folds below the waist."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Very High Boots",
+          "description": "The leather boots reach almost up to the shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Leather Pockets",
+          "description": "Four big leather pockets sit on a classic jacket."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Long Wrapped Layer",
+          "description": "A long dark layer hangs over the trousers like a skirt."
+        },
+        {
+          "x": 55,
+          "y": 91,
+          "label": "Heavy Soles",
+          "description": "The black boots have thick soles and a round toe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Leather Collar",
+          "description": "The stiff leather collar frames the neck like a funnel."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Folded Leather",
+          "description": "Thick brown leather is folded into a small stiff skirt."
+        },
+        {
+          "x": 62,
+          "y": 48,
+          "label": "Tulle Below",
+          "description": "Thin black tulle appears under the heavy leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-04.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 34,
+          "label": "Many Pockets",
+          "description": "The brown jacket carries pockets in several sizes."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "White T-shirt",
+          "description": "A simple white shirt calms down the busy jacket."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Dark Shirt Hem",
+          "description": "A black layer looks out between the jacket and the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Curved Neckline",
+          "description": "The top edge is cut in small curves over thin straps."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Couture Waist",
+          "description": "The jacket is tight at the waist and opens below it."
+        },
+        {
+          "x": 52,
+          "y": 52,
+          "label": "Ruffled Edge",
+          "description": "A pale ruffle runs along the short skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Grey Check",
+          "description": "A cloth for office suits is fitted here like a corset."
+        },
+        {
+          "x": 61,
+          "y": 22,
+          "label": "Glittering Edge",
+          "description": "Small bright beads follow the line of the neck."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Lilac Boots",
+          "description": "Soft lilac boots cover the whole leg below the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Velvet Collar",
+          "description": "The dark collar belongs to an old type of city coat."
+        },
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Metal Lock",
+          "description": "A metal lock closes the coat in place of a button."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Checked Coat",
+          "description": "The brown check falls straight down without a belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Zip in Green",
+          "description": "A long zip divides the light green leather top."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Three Layers",
+          "description": "Leather, pleats and tulle lie over each other."
+        },
+        {
+          "x": 48,
+          "y": 69,
+          "label": "Black Boots",
+          "description": "The black boots make the sweet green look harder."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Painted Face",
+          "description": "A painted face with dark holes fills the white shirt."
+        },
+        {
+          "x": 36,
+          "y": 40,
+          "label": "Checked Coat",
+          "description": "A long quiet coat is open over the loud pictures."
+        },
+        {
+          "x": 59,
+          "y": 54,
+          "label": "Pictures on the Legs",
+          "description": "The same paintings are sewn onto the trousers like patches."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "The Same Picture",
+          "description": "The face returns here under a short white jacket."
+        },
+        {
+          "x": 59,
+          "y": 53,
+          "label": "Painted Patches",
+          "description": "Small paintings are sewn all over the pale lilac jeans."
+        },
+        {
+          "x": 52,
+          "y": 89,
+          "label": "Lilac Shoes",
+          "description": "The boots have the same colour as the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Knotted Top",
+          "description": "Thick cord is knotted into a top with a hood."
+        },
+        {
+          "x": 48,
+          "y": 51,
+          "label": "Fringe",
+          "description": "Loose cords hang down from the lower edge."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Green Trousers",
+          "description": "Dark green spots spread over the trousers like moss."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Knitted Picture",
+          "description": "Bright lines and circles are knitted into a wild picture."
+        },
+        {
+          "x": 70,
+          "y": 38,
+          "label": "Edge of Flowers",
+          "description": "Small yellow flowers run down the outside of the sleeve."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Hanging Sequins",
+          "description": "Large loose sequins cover the legs and move with them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Dark Painting",
+          "description": "The loose shirt looks like a painting at night."
+        },
+        {
+          "x": 36,
+          "y": 65,
+          "label": "Chain on the Bag",
+          "description": "A thick golden chain hangs from the small blue bag."
+        },
+        {
+          "x": 53,
+          "y": 73,
+          "label": "Bright Green Boots",
+          "description": "The green boots are the clearest colour in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-14.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 24,
+          "label": "Short Jacket",
+          "description": "The black jacket is cut off sharply above the waist."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Silver Sequins",
+          "description": "Small silver sequins begin right under the chin."
+        },
+        {
+          "x": 48,
+          "y": 69,
+          "label": "Falling Colours",
+          "description": "The sequins get larger and more colourful towards the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Tied Picture Shirt",
+          "description": "The blue shirt with a painting is tied at one side."
+        },
+        {
+          "x": 29,
+          "y": 55,
+          "label": "Long End",
+          "description": "One end of the shirt hangs down like a scarf."
+        },
+        {
+          "x": 49,
+          "y": 89,
+          "label": "Yellow Boots",
+          "description": "The yellow boots pick up a colour from the painting."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/givenchy-ss22/givenchy-ss22-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Pointed Collar",
+          "description": "The cream leather collar has two long points."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Stacked Folds",
+          "description": "Two stiff skirts stand out below the narrow waist."
+        },
+        {
+          "x": 37,
+          "y": 65,
+          "label": "Golden Bag",
+          "description": "A golden ball lies in a small woven bag."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Givenchy",
+    "designer": "Matthew M. Williams",
+    "era": "2020s",
+    "politics": "Class & Taste | The Body",
+    "theories": "Signs and Myths (Barthes) | Institutional Critique",
+    "gender": "Womenswear | Menswear",
+    "materials": "Leather & Skins | Sequins, Crystals & Shine | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Utilitarian Hardware",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Matthew M. Williams showed this collection for Givenchy on 3 October 2021 in a large sports hall near Paris. He had led the house since 2020. Because of the pandemic it was his first show there with a real audience. About 70 models walked around under a huge oval of light, and the rapper Young Thug worked on the sound.\n\nWilliams mixed the couture past of the house with clothes for the street. There were jackets with strong shoulders, small waists like corsets and short stiff skirts that stand out. They were worn with very high boots. Next to them came pockets, zips and caps.\n\nThe painter Josh Smith gave his pictures to the collection. They appeared on knitwear, leather and thin shirts. Williams said that some of them show the Grim Reaper, the figure of death.\n\nWith one red outfit a model wore a necklace that looked like a noose. People protested at once. They pointed to suicide and to the history of lynching. They also remembered that Burberry had apologised for a similar hoodie only two years before. The house said that it had no official answer.\n\nThis page does not show that look. There are 76 photographs in the archive, and we have chosen 16.",
+    "strategy": "One necklace became bigger than 70 looks, and the house had nothing to say about it.\n\nThe timing was bad. In 2021 the group LVMH, which owns Givenchy, had its best year ever. Sales in fashion and leather goods were 47 percent higher than the year before. The group proudly named the houses with records. They were Louis Vuitton, Dior, Fendi, Celine and Loewe. Givenchy was not on the list. The group publishes no figures for a single house, so we do not know how big the gap was.\n\nThis show was supposed to close it. Williams had a live audience at last. The plan in the clothes is easy to see. Look 2 and look 4 bring pockets and leather for young men with money, and the bags and boots are made to be sold alone. It was a sensible plan, and we find nothing foolish in it.\n\nThen came the silence. Burberry had shown in 2019 what to do in such a case. You say sorry, you take the piece away, and you explain how it could happen. Givenchy let others tell the story.\n\nWilliams left the house about two years later. An analyst thought then that the sales might even be lower than before the pandemic. Nobody can prove that the necklace was the reason.\n\nOur verdict is that the collection was a fair try and the answer to the protest was a real mistake. Silence is also a message, and it is a cheap one.",
+    "critique": "It is not easy to talk fairly about the clothes, but we want to try.\n\nThe best part comes first. Look 1, look 3 and look 5 take the small waist of old couture and build it from hard modern cloth. The stiff little skirt stands away from the body, a zip runs up the middle, and high boots give the whole thing a strong base. This is severe and a little bit sporty, and it suits the house. Look 16 shows the same idea in cream, and it is the most beautiful piece of the evening.\n\nThe pictures by Josh Smith are more difficult. In look 9 and look 10 a painted face with holes for eyes is repeated on the chest, the legs and the bag until it is only a pattern. In look 11 and look 13, where the surface itself becomes rich and dark, the exchange between art and clothing is much better.\n\nWhat we miss is a clear voice. Each group is good by itself. But together they look like three collections by three people, one for couture, one for the street and one for the gallery.\n\nAnd the necklace? We do not believe that anyone wanted to hurt people. That makes it worse in a way. Many people must have looked at it before the show, and nobody said stop. In a house that checks every seam, nobody checked the meaning.\n\nA show is not only a cut and a cloth. It is also what other people see in it.",
+    "theory": "How can a piece of metal around the neck mean death? The art historian Erwin Panofsky built a method for such questions. It stands in his book Studies in Iconology from 1939. We know the method from an encyclopedia and have not read the book itself.\n\nPanofsky looks at a picture in three steps. In the first step you only say what is there, such as a man, a table or a rope. In the second step you need to know the customs and the stories of a culture. Then you understand that 13 people at a table are the Last Supper. In the third step you ask what the picture tells us about its time, even if the artist did not plan it. It becomes a symptom, like a fever.\n\nA thumb held up works the same way. First it is a finger. Then it is a sign for good. And finally it says something about people who want to answer everything in one second.\n\nThe protest against this show can be explained with the three steps because the two sides stood on different ones. Seen in the first step, there was a thick necklace with a loop. The studio may have stopped there. The public was already at the second step. They saw a noose, and with it suicide and the murder of Black people by a mob.\n\nThe third step is the most unpleasant. What does it say about fashion in 2021 that nobody noticed? The same thing had happened at another house in 2019. So it is hard to call it an accident. It looks more like a symptom of closed rooms in which too many people think the same.\n\nThe method has a weak point too. It trusts that the clever viewer finds the right meaning. But signs change, and different people bring different wounds. This is why it helps to ask more than one person."
+  },
+  "vibes": [
+    "art and artists",
+    "pictures on clothes",
+    "statement shoes",
+    "workwear and utility",
+    "jewellery and metal details"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/givenchy/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Givenchy Spring 2022 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/givenchy",
+      "date": "2021-10-03"
+    },
+    {
+      "title": "Givenchy Spring 2022, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2022-ready-to-wear/givenchy/slideshow/collection"
+    },
+    {
+      "title": "Givenchy Criticized for Controversial 'Noose' Necklace",
+      "publication": "Snopes",
+      "type": "article",
+      "url": "https://www.snopes.com/news/2021/10/04/givenchy-noose-necklace/",
+      "date": "2021-10-04"
+    },
+    {
+      "title": "Matthew M. Williams Givenchy SS22 \"Noose Necklace\" Criticism",
+      "publication": "Hypebeast",
+      "type": "article",
+      "url": "https://hypebeast.com/2021/10/matthew-m-williams-givenchy-spring-summer-2022-noose-necklace-criticism",
+      "date": "2021-10"
+    },
+    {
+      "title": "New records for LVMH in 2021",
+      "publication": "LVMH",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/new-records-for-lvmh-in-2021",
+      "date": "2022-01-27"
+    },
+    {
+      "title": "Matthew Williams to exit Givenchy",
+      "publication": "The Business of Fashion",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/articles/luxury/matthew-williams-to-exit-givenchy/",
+      "date": "2023-12"
+    },
+    {
+      "title": "Iconology and Iconography",
+      "publication": "Encyclopedia.com, New Catholic Encyclopedia",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/article-1G2-3407705539/iconology-and-iconography.html"
+    },
+    {
+      "title": "Ernst Cassirer",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/cassirer/",
+      "date": "2004"
+    }
+  ]
+}

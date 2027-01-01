@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "westwood-ss13",
+  "title": "Vivienne Westwood Red Label SS 2013",
+  "subtitle": "Climate Revolution",
+  "year": 2013,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Vivienne Westwood showed ladylike dresses, pearls and hats on models with green and yellow faces. At the end she walked out in a T-shirt that called for a climate revolution. She said that she hoped nobody would buy the clothes.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-01.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Wreath of Flowers",
+          "description": "Red, white and violet flowers sit on the pink hair."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Gathered Red Dress",
+          "description": "The red dress is pulled up on one side."
+        },
+        {
+          "x": 36,
+          "y": 78,
+          "label": "Striped Bag",
+          "description": "A small purple bag hangs from a golden chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 19,
+          "label": "Large Pearls",
+          "description": "Two rows of pearls lie around the neck."
+        },
+        {
+          "x": 30,
+          "y": 48,
+          "label": "White Gloves",
+          "description": "Short white gloves belong to the picture of a lady."
+        },
+        {
+          "x": 65,
+          "y": 67,
+          "label": "Matching Bag",
+          "description": "The little bag is made of the same cloth as the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 6,
+          "label": "Straw Hat",
+          "description": "The flat straw hat sits far on one side."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Neat Jacket",
+          "description": "The fitted jacket has a fine check and three buttons."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Broad Stripes",
+          "description": "The skirt has wide stripes in blue, green and white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Knitted Check",
+          "description": "The knitted dress has a small red and blue pattern."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Soft Belt",
+          "description": "A light blue belt is tied in a loose knot."
+        },
+        {
+          "x": 47,
+          "y": 89,
+          "label": "Boots With Straps",
+          "description": "Wide orange leather straps hold the open boots together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 6,
+          "label": "Golden Beret",
+          "description": "The beret shines like the inside of a shell."
+        },
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Short Jacket",
+          "description": "The boxy jacket has short sleeves and large pockets."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Striped Trousers",
+          "description": "Patterned stripes run down the trousers to the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Painted Top",
+          "description": "The top looks like a picture with paint running down."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Curling Leaves",
+          "description": "Large blue leaves curl over the wide yellow trousers."
+        },
+        {
+          "x": 72,
+          "y": 81,
+          "label": "Soft Bag",
+          "description": "The big soft bag mixes brown letters with blue."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Crossed White Cloth",
+          "description": "The white jersey is pulled across the chest in folds."
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "label": "Flowered Gloves",
+          "description": "Long gloves with a flower print reach over the elbows."
+        },
+        {
+          "x": 47,
+          "y": 91,
+          "label": "Open Boots",
+          "description": "The boots are closed only with wide leather straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Knitted Set",
+          "description": "The cardigan and the top have the same red check."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Pleated Skirt",
+          "description": "The red skirt with fine pleats swings to one side."
+        },
+        {
+          "x": 68,
+          "y": 73,
+          "label": "Shiny Red Bag",
+          "description": "The red bag shines as if the paint were wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Striped Shirt",
+          "description": "The pink and white stripes look like an old sweet shop."
+        },
+        {
+          "x": 47,
+          "y": 51,
+          "label": "Simple Skirt",
+          "description": "The straight skirt is held by a thin belt."
+        },
+        {
+          "x": 48,
+          "y": 93,
+          "label": "Flat Clogs",
+          "description": "Brown clogs bring the lady back to the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Red and Green World",
+          "description": "Most of the world map is red, with five degrees more."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Mini Skirt",
+          "description": "The short red skirt is closed with buttons in front."
+        },
+        {
+          "x": 68,
+          "y": 79,
+          "label": "Huge Bag",
+          "description": "The dark patterned bag is big enough for a whole trip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Blue Collar",
+          "description": "A wide blue band leaves the shoulders free."
+        },
+        {
+          "x": 50,
+          "y": 53,
+          "label": "Checked Trousers",
+          "description": "The grey checked trousers are narrow and high at the waist."
+        },
+        {
+          "x": 73,
+          "y": 65,
+          "label": "Pink Bag",
+          "description": "The small bright pink bag is the loudest thing here."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Red Zip Jacket",
+          "description": "The loose red jacket closes with a zip."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "Full Skirt",
+          "description": "The red cotton skirt falls in deep folds."
+        },
+        {
+          "x": 51,
+          "y": 91,
+          "label": "Purple Boots",
+          "description": "Shiny purple boots make the red even stronger."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Folded Bodice",
+          "description": "Striped and dark cloth cross each other on the chest."
+        },
+        {
+          "x": 32,
+          "y": 44,
+          "label": "Striped Gloves",
+          "description": "The gloves have the same stripes as the dress."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "Turning Stripes",
+          "description": "The wide stripes turn around the body in the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-14.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 6,
+          "label": "Flowers on the Scarf",
+          "description": "Flowers are pinned on top of the blue headscarf."
+        },
+        {
+          "x": 45,
+          "y": 24,
+          "label": "Knotted Scarf",
+          "description": "The long silk scarf is tied under the chin."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Flowered Dress",
+          "description": "Small garden flowers cover the tightly gathered dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Patterned Belt",
+          "description": "A belt with little holes marks the waist."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Yellow Satin",
+          "description": "The mustard yellow satin shines and fits closely."
+        },
+        {
+          "x": 42,
+          "y": 87,
+          "label": "Golden Boots",
+          "description": "Pointed golden boots go with the yellow dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/westwood-ss13/westwood-ss13-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 22,
+          "label": "Draped Shoulder",
+          "description": "The pink cloth falls over one shoulder like a scarf."
+        },
+        {
+          "x": 62,
+          "y": 38,
+          "label": "Tied Waist",
+          "description": "The soft cloth is tied with a bow at the side."
+        },
+        {
+          "x": 42,
+          "y": 77,
+          "label": "Long Pink Cloth",
+          "description": "The long wide cloth flies behind and touches the marble."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Vivienne Westwood",
+    "designer": "Vivienne Westwood",
+    "era": "2010s",
+    "politics": "Ecology & Resources | Activism & Crisis",
+    "theories": "Ecocriticism (The Anthropocene) | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "London",
+    "anatomy": "Historical Pastiche",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Vivienne Westwood showed her Red Label line in London in September 2012. The place was the Foreign Office, a government building with marble floors.\n\nThe clothes looked back to the ladies of the 1950s. There were fitted dresses, knitted sets, suits, striped shirts, short trousers, gloves and very large pearls. Stephen Jones made the hats. The faces did not fit this picture at all. Many were painted green, yellow, blue or pink. A band called Rooster played live.\n\nWestwood said that the collection recycled good ideas from her own past.\n\nAt the end she came out herself. She had drawn a moustache on her face and wore a T-shirt with the words Climate Revolution. A banner carried the same words.\n\nShe used the evening to talk about shopping. She told people to buy less, to choose well and to make it last. She even said that she wished nobody would buy this new collection, and that people should wait until they really needed something.\n\nThere are 43 photographs in the archive, and this page shows 16. The designer's own walk is not among them.",
+    "strategy": "To ask people not to buy anything is strange for somebody who owns shops. It did not hurt her.\n\nA database of company figures gives the sales of Vivienne Westwood as about 25.5 million pounds in 2011 and 30.1 million pounds in 2012. In 2013 they went down a little to 29.5 million, and in 2014 they reached 32 million. These numbers are not from the official accounts, so we treat them with care. But they do not look like a company whose customers obeyed the founder.\n\nRed Label was the line for normal life, with dresses, jackets and bags that many people could wear to work. So the message met exactly the customers who buy more often than once in ten years.\n\nWas it only a trick? We do not think so. A trick would have been less embarrassing for her own sales people. Still, it worked like good advertising. Somebody who feels guilty about shopping feels better in a shop that understands the guilt. Buy less and choose well is also a good argument for an expensive dress against five cheap ones.\n\nWhat was missing was a plan. She did not say that the house would make fewer pieces.\n\nOur verdict is that it was honest as a wish and comfortable as a business. The customers could applaud and go on buying.",
+    "critique": "This show is charming, clever and full of holes, like most things that are worth arguing about.\n\nThe mix is wonderful. A woman in look 2 wears a neat little dress, white gloves and pearls, and everything about her says tea at four. Then there are the green face in look 1 and the yellow face in look 13, and the tea party has landed on another planet. It is funny, and it is also a warning. These ladies look as if something in the water had changed them.\n\nLook 10 says it most clearly. On the T-shirt most of the map of the world is red, and next to it stands a rise of five degrees. With it comes a mini skirt and a huge bag. That is a very exact picture of us. We know everything, and we go shopping.\n\nThe clothes are good, and they are not new. Westwood said so herself. We like the honesty. If you ask others to keep their things for a long time, you should be allowed to use your own ideas again.\n\nBut we cannot overlook the contradiction. A whole new collection was made to tell us that we need no new collection. She could have shown twenty looks. She could have shown the old pieces themselves.\n\nThe moustache did not help either. At least one report wondered if she meant it seriously. A message that is so serious needs at least one calm moment, and this evening did not have one.",
+    "theory": "Most speeches about the climate tell us what we have to give up. The British philosopher Kate Soper tries it the other way round. Her book Post-Growth Living came out in 2020. We know it from a detailed review.\n\nSoper says that the life we are supposed to give up is not even that nice. We work too much, we have no time, the cities are full of cars, and after shopping we feel empty again. Many people notice this already. She calls her answer alternative hedonism. Hedonism means that you look for pleasure. So she does not ask for sacrifice. She asks for better pleasures which cost the earth less, such as more free time and a day that is not filled with work.\n\nCooking is an example. A ready meal is faster. But an evening with friends around a big pot is the better evening, and it makes less rubbish.\n\nWestwood's sentence about buying less belongs here because it does not sound like a punishment. Choose well is a promise. Look 16 is a long pink evening look that could still be good in twenty years. Somebody who loves one dress for so long has more pleasure than somebody with ten that are forgotten. The old shapes in look 14 and look 2 tell the same story, for they had already lasted half a century.\n\nBut Soper's thought is bigger than a wardrobe. She wants a different economy, in which companies do not have to grow. No designer can do this alone, and Westwood's own company grew.\n\nThere is also a question of money. To choose well is easy when you can pay for it. Somebody with little money buys the cheap shirt because the good one is out of reach. A politics of pleasure must have an answer for this person too."
+  },
+  "vibes": [
+    "protest",
+    "covered or painted faces",
+    "decade revival",
+    "statement hats and headpieces",
+    "live music and sound"
+  ],
+  "photo_credit": "Yannis Vlamos / GoRunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Vivienne Westwood Red Label Spring 2013 Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood",
+      "date": "2012-09-15"
+    },
+    {
+      "title": "Vivienne Westwood Spring 2013, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood/slideshow/collection"
+    },
+    {
+      "title": "Designer Vivienne Westwood recycles ideas for latest collection",
+      "publication": "Dawn",
+      "type": "article",
+      "url": "https://www.dawn.com/news/750052",
+      "date": "2012-09-17"
+    },
+    {
+      "title": "Climate change T-shirt outfit almost star of London's fashion week",
+      "publication": "Grist",
+      "type": "article",
+      "url": "https://grist.org/article/climate-change-t-shirt-outfit-almost-star-of-londons-fashion-week/",
+      "date": "2012-09-20"
+    },
+    {
+      "title": "Vivienne Westwood financials",
+      "publication": "Fashionbi",
+      "type": "other",
+      "url": "https://fashionbi.com/brands/vivienne-westwood/financials"
+    },
+    {
+      "title": "Review of Post-Growth Living by Kate Soper",
+      "publication": "Centre for the Understanding of Sustainable Prosperity",
+      "type": "review",
+      "url": "https://cusp.ac.uk/themes/aetw/blog-nt-postgrowth-living-review/",
+      "date": "2020-09-09",
+      "author": "Nick Taylor"
+    }
+  ]
+}

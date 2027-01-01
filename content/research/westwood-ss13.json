@@ -1,0 +1,201 @@
+{
+  "id": "westwood-ss13",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood/slideshow/collection",
+    "credit": "Yannis Vlamos / GoRunway.com",
+    "ids": [
+      "55c650f608298d8be2191334",
+      "55c650f608298d8be2191335",
+      "55c650f608298d8be2191336",
+      "55c650f608298d8be2191337",
+      "55c650f608298d8be2191338",
+      "55c650f608298d8be2191339",
+      "55c650f608298d8be219133a",
+      "55c650f608298d8be219133b",
+      "55c650f608298d8be219133c",
+      "55c650f608298d8be219133d",
+      "55c650f608298d8be219133e",
+      "55c650f608298d8be219133f",
+      "55c650f608298d8be2191340",
+      "55c650f608298d8be2191341",
+      "55c650f608298d8be2191342",
+      "55c650f608298d8be2191343",
+      "55c650f608298d8be2191344",
+      "55c650f608298d8be2191345",
+      "55c650f608298d8be2191346",
+      "55c650f608298d8be2191347",
+      "55c650f608298d8be2191348",
+      "55c650f608298d8be2191349",
+      "55c650f608298d8be219134a",
+      "55c650f608298d8be219134b",
+      "55c650f608298d8be219134c",
+      "55c650f608298d8be219134d",
+      "55c650f608298d8be219134e",
+      "55c650f608298d8be219134f",
+      "55c650f608298d8be2191350",
+      "55c650f608298d8be2191351",
+      "55c650f608298d8be2191352",
+      "55c650f608298d8be2191353",
+      "55c650f608298d8be2191354",
+      "55c650f608298d8be2191355",
+      "55c650f608298d8be2191356",
+      "55c650f608298d8be2191357",
+      "55c650f608298d8be2191358",
+      "55c650f608298d8be2191359",
+      "55c650f608298d8be219135a",
+      "55c650f608298d8be219135b",
+      "55c650f608298d8be219135c",
+      "55c650f608298d8be219135d",
+      "55c650f608298d8be219135f"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "6e860e18c7135309751cc914ad111d50ed70ecb8abb9e9b9e3b8c4b0cc90f85c"
+    },
+    {
+      "look": 2,
+      "h": "d661d721c31c5e0c9f0cf70eba0ada8c32acbe8c6a2cbabc30dcf46cf02cfc2e"
+    },
+    {
+      "look": 4,
+      "h": "4f204e34eb605b1af6182e091c8bac83b108b3a63063106836f434da965be12c"
+    },
+    {
+      "look": 7,
+      "h": "4f246611da93f6593c4b1643b0d1b0c9b0ce30c614a420b696ded6d9966dd027"
+    },
+    {
+      "look": 10,
+      "h": "ae0c8c60cc743cc3ba93e633c613368176b0c6763473e431e4b2ecd2b4d8b668"
+    },
+    {
+      "look": 12,
+      "h": "6b041b3ac31b770972b9c731af30cc90ee92aca8ac7be859c82ccc6cc8ddf05d"
+    },
+    {
+      "look": 15,
+      "h": "acc68f78cb6a7f4b3e997f956eb96c906c90ae98861b6c7168b06490f859e45c"
+    },
+    {
+      "look": 17,
+      "h": "af22af128f196f193f0c39586b58ba487288b798969d869d749c6098e458e44c"
+    },
+    {
+      "look": 18,
+      "h": "52082734ad27ed83eb129332cc23bc03dc015c24d2e692e38b619962a172d898"
+    },
+    {
+      "look": 22,
+      "h": "a958895846493e44b2b4ebb46634ac63c4d9e04c68cbec49ecace4ac249de45f"
+    },
+    {
+      "look": 23,
+      "h": "59c659d604739713a719f7b58a35ceb1b690da384b38483bd9f9d970c8b0dcb4"
+    },
+    {
+      "look": 24,
+      "h": "ad82adba81bb6db13a8ce298ed1ca4584fd82598b69d84bd64b86498e458fc5c"
+    },
+    {
+      "look": 28,
+      "h": "52511b218c4b660cf724d327ee45d6465b2359a8c6a6d173d961c0e4586248b1"
+    },
+    {
+      "look": 30,
+      "h": "5742d702c71496c59f88f798f71836c816485b9c631d109834d8f458f46c7b2c"
+    },
+    {
+      "look": 40,
+      "h": "59d81b60872575067f069b262e225e826e810f80da26c9e3c961f164c9b248b1"
+    },
+    {
+      "look": 41,
+      "h": "94c68578c6182e8b3b99f011d2992ad8b69096b8d3f921f965b0e1d8cc59b66c"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Vivienne Westwood",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood",
+        "https://www.dawn.com/news/750052"
+      ]
+    },
+    {
+      "claim": "Red Label, shown in London in September 2012 in the Foreign Office",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood",
+        "https://www.dawn.com/news/750052"
+      ]
+    },
+    {
+      "claim": "Ladylike 1950s clothes, painted faces in green, blue, yellow and pink, giant pearls, hats by Stephen Jones, the band Rooster",
+      "in": "summary, provenance, critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood"
+      ]
+    },
+    {
+      "claim": "T-shirt and banner with the words Climate Revolution at the end",
+      "in": "summary, provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood",
+        "https://grist.org/article/climate-change-t-shirt-outfit-almost-star-of-londons-fashion-week/"
+      ]
+    },
+    {
+      "claim": "She wore a drawn moustache, and it was doubted whether the message was meant seriously",
+      "in": "provenance, critique",
+      "sources": [
+        "https://grist.org/article/climate-change-t-shirt-outfit-almost-star-of-londons-fashion-week/"
+      ]
+    },
+    {
+      "claim": "She wished nobody would buy the collection, buy less, choose well, make it last, and called it a recycling of her own good ideas",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.dawn.com/news/750052"
+      ]
+    },
+    {
+      "claim": "Sales about 25.5 million pounds in 2011, 30.1 in 2012, 29.5 in 2013, 32 in 2014, according to a database",
+      "in": "strategy, theory",
+      "sources": [
+        "https://fashionbi.com/brands/vivienne-westwood/financials"
+      ]
+    },
+    {
+      "claim": "Kate Soper, Post-Growth Living 2020: a good life does not need endless growth, alternative hedonism instead of sacrifice",
+      "in": "theory",
+      "sources": [
+        "https://cusp.ac.uk/themes/aetw/blog-nt-postgrowth-living-review/"
+      ]
+    },
+    {
+      "claim": "Soper: people are already unhappy with shopping, loneliness and lack of time, example of cooking instead of ready meals",
+      "in": "theory",
+      "sources": [
+        "https://cusp.ac.uk/themes/aetw/blog-nt-postgrowth-living-review/"
+      ]
+    },
+    {
+      "claim": "The looks described on the page, seen in the photographs of the show",
+      "in": "strategy, critique, theory, hotspots",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2013-ready-to-wear/vivienne-westwood/slideshow/collection"
+      ]
+    }
+  ],
+  "conflicts": [
+    "The sales figures come from a database and not from the filed accounts. The page says so."
+  ],
+  "unread": [
+    "Post-Growth Living was read only in a review. The page says so."
+  ]
+}

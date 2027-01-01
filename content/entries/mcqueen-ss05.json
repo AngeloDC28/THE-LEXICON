@@ -1,0 +1,458 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-ss05",
+  "title": "Alexander McQueen SS 2005",
+  "subtitle": "It's Only a Game",
+  "year": 2005,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Thirty-six models took their places on a giant chessboard. Alexander McQueen used the game to look back at his own clothes, from school blazers to American football armour. Two teams of women stood opposite each other, and every look was a piece.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 22,
+          "label": "Sailor Collar",
+          "description": "Two white stripes run around the collar like on a uniform."
+        },
+        {
+          "x": 63,
+          "y": 41,
+          "label": "Striped Cuff",
+          "description": "The sleeve ends early, and the stripes come back here."
+        },
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Short Trousers",
+          "description": "The dark blue trousers are wide and stop at the calf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Small Black Ribbon",
+          "description": "A black ribbon closes the collar like in a school."
+        },
+        {
+          "x": 37,
+          "y": 47,
+          "label": "Big Pockets",
+          "description": "Two large pockets sit on the front of the dark skirt."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Lace Under the Hem",
+          "description": "A strip of white lace shows under the scalloped edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-03.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 22,
+          "label": "Dark Piping",
+          "description": "A thin dark line follows the whole edge of the jacket."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Loops of Cord",
+          "description": "White cord makes big loops on the short black skirt."
+        },
+        {
+          "x": 47,
+          "y": 93,
+          "label": "Laced Boots",
+          "description": "The dark blue ankle boots are worn with white socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Old Lace",
+          "description": "Lace and fine cloth are set together like an old blouse."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Flowered Pleats",
+          "description": "The pleated skirt has red flowers between narrow stripes."
+        },
+        {
+          "x": 49,
+          "y": 90,
+          "label": "Gathered Ankles",
+          "description": "Soft cloth is gathered around the ankle like a sock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Curling Red Bands",
+          "description": "Red bands curl around the front like the frame of a mirror."
+        },
+        {
+          "x": 29,
+          "y": 40,
+          "label": "Embroidered Sleeve",
+          "description": "Small red flowers climb up the wide open sleeve."
+        },
+        {
+          "x": 52,
+          "y": 57,
+          "label": "Puffball Skirt",
+          "description": "The pink striped skirt is gathered in again at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 20,
+          "label": "Silver Rosettes",
+          "description": "Round silver flowers sit on the chest like badges."
+        },
+        {
+          "x": 76,
+          "y": 28,
+          "label": "Painted Sleeve",
+          "description": "A dark drawing runs over the white leather of the arm."
+        },
+        {
+          "x": 43,
+          "y": 50,
+          "label": "Racing Seams",
+          "description": "Green and white panels follow the leg like a racing suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Flowered Bodice",
+          "description": "Little grey flowers are scattered over the fitted top."
+        },
+        {
+          "x": 39,
+          "y": 50,
+          "label": "Loose Ribbons",
+          "description": "Long ribbons hang down from the waist over the skirt."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "Lifted Skirt",
+          "description": "The green cloth is caught up so that it forms corners."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-08.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 20,
+          "label": "Standing Collar",
+          "description": "The wide collar stands away from the neck and shoulders."
+        },
+        {
+          "x": 44,
+          "y": 34,
+          "label": "Wrapped Belt",
+          "description": "Green leather is wrapped around the waist like a wide sash."
+        },
+        {
+          "x": 44,
+          "y": 55,
+          "label": "Fine Pleats",
+          "description": "Hundreds of small pleats open out in the cream skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Yellow Top",
+          "description": "The soft yellow top is closed with a row of buttons."
+        },
+        {
+          "x": 45,
+          "y": 55,
+          "label": "Band of Lace",
+          "description": "A grey band of lace is set into the skirt."
+        },
+        {
+          "x": 36,
+          "y": 69,
+          "label": "Mixed Flowers",
+          "description": "The hem has another flower print than the part above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-10.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 6,
+          "label": "Ponytail of Hair",
+          "description": "A long lilac ponytail comes out of the leather helmet."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Moulded Hips",
+          "description": "The leather is shaped like a bell over the hips."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Horsehair Skirt",
+          "description": "Long horsehair hangs from the curved edge and swings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-11.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 21,
+          "label": "Collar Like a Shell",
+          "description": "The stiff collar opens around the shoulders like a shell."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Wide Belt",
+          "description": "The pale lilac belt is tied like the belt of a kimono."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "Painted Waves",
+          "description": "Green and blue shapes flow over the long silver skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 12,
+          "label": "Little Wooden Landscape",
+          "description": "Tiny trees and houses of wood stand on the hair."
+        },
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Folded Belt",
+          "description": "The cloth is folded flat and tied behind the back."
+        },
+        {
+          "x": 29,
+          "y": 42,
+          "label": "Flowered Arm",
+          "description": "Bright embroidered flowers cover the sleeve like a tattoo."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Golden Scales",
+          "description": "Shining golden scales cover the neck under the coat."
+        },
+        {
+          "x": 48,
+          "y": 51,
+          "label": "Silver Coat",
+          "description": "The straight coat shines like metal and has no buttons."
+        },
+        {
+          "x": 41,
+          "y": 77,
+          "label": "Patterned Legs",
+          "description": "Embroidered branches climb up the grey legs above brown sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Striped Ropes",
+          "description": "Red and white ropes cross the body like on a tent."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Layers of Tulle",
+          "description": "Thin sand coloured tulle falls in many layers."
+        },
+        {
+          "x": 48,
+          "y": 79,
+          "label": "Carousel Horses",
+          "description": "Embroidered horses jump along the hem of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-15.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 18,
+          "label": "Football Shoulders",
+          "description": "The painted shoulder pads come from American football."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Laced Corset",
+          "description": "Pink and white panels hold the waist like a corset."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "High White Boots",
+          "description": "The smooth white boots reach over the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-ss05/mcqueen-ss05-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Ribbon of Sweets",
+          "description": "The striped ribbon looks like a red and white sweet."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Cut-out Flowers",
+          "description": "Pale flowers are sewn onto the thin tulle one by one."
+        },
+        {
+          "x": 33,
+          "y": 87,
+          "label": "Wide Hem",
+          "description": "The skirt opens wide and touches the white floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "2000s",
+    "politics": "Feminism & The Gaze | Globalisation & Mixed Cultures",
+    "theories": "Narrative Curation | Feminist Theory & the Gaze",
+    "gender": "Womenswear",
+    "materials": "Leather & Skins | Lace, Tulle & Sheers | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Architectural Shielding and Armour | Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "Alexander McQueen showed this collection in Paris in October 2004. The title was It's Only a Game.\n\nThe models came out one after another and stopped at fixed places. When all 36 of them stood there, the floor turned into a chessboard and they began to play against each other.\n\nMcQueen explained the idea himself. There were six types of women on two opposing sides. Americans faced Japanese women, and redheads faced Latin women with tanned skin.\n\nThe clothes looked back at his earlier work. There were Edwardian jackets with sailor stripes, school blazers, grey shorts and white lace. Jackets with flowers in the style of the eighteenth century were worn over striped puffball skirts. Then came light high-waisted dresses, tailcoats, jackets like kimonos with wide belts, tight bodysuits, moulded bodices and shoulder pads with helmets.\n\nOne dress is made of lilac leather and horsehair. It was later shown in the big McQueen exhibition in New York. There are 37 photographs in the archive, and this page shows 16.",
+    "strategy": "In 2004 McQueen's owner had run out of patience. The label belonged to Gucci Group, and the head of the group gave it a clear target. It had to make a profit.\n\nThis show looks like an answer to that. It has the big idea that people expected from McQueen. But under it there are short jackets, pleated skirts and summer dresses that a shop can hang on a rail. Look 1, look 3 and look 9 need no explanation at all.\n\nThree years later the plan had worked. The label made its first profit in the financial year 2007 and reached the target from 2004. The group did not publish any numbers for McQueen alone, so we cannot say how much it was, and we cannot say how much this one collection helped.\n\nThe retrospective idea was also good for business. A young house that quotes itself is telling its customers that it has classics. If a jacket comes back after five years, it is no longer only fashion, and people are less afraid to pay a lot for it.\n\nThe weak point is the price of such an evening. A moving chess match costs far more than a white runway, and it sells no jacket directly.\n\nOur verdict is that this was one of the smartest shows he made for his owners. The game got the attention, and the clothes could earn the money.",
+    "critique": "The chess match is brilliant, and the teams are the problem.\n\nWhat works so well is the patience. For a long time you see a normal show in which the models strangely do not leave. Only at the end do you understand why. Every look waited there as a piece, and suddenly you look at all the clothes again.\n\nThe clothes deserve the second look. Look 5 has a jacket so full of curls and flowers that the pink skirt under it has to be plain. Look 10 is the masterpiece. The lilac leather is as smooth as a chess piece, and then a curtain of horsehair swings under it. Something hard ends in something soft, and that makes the figure alive.\n\nNow the teams. Americans play against Japanese women, and the looks help you to sort them. In look 15 America is football armour, and in look 11 and look 12 Japan is a wide belt and a small wooden landscape on the head. These are souvenirs and not people. Women are divided here by hair colour and country, as if this were the natural thing to do.\n\nOf course the title says that it is only a game. But that is what people always say when somebody complains.\n\nThe collection is also a little too polite in the middle. The yellow dresses are pretty, and they could come from many other houses. McQueen is better when he is less charming.",
+    "theory": "Why would a grown person push a little horse across a board? The philosopher Bernard Suits wrote a whole book about questions like this. It is called The Grasshopper and came out in 1978.\n\nAnother philosopher had said that games cannot be defined, and Suits disagreed. In a game you want to reach a goal, but you are only allowed to use certain ways. The rules forbid the easiest way. You accept them for one reason only, because without them there would be no game. He called this the attitude of a player.\n\nGolf shows it well. If you only wanted the ball in the hole, you would carry it there. Instead you stand far away and hit it with a stick.\n\nMcQueen's show is a game in this sense because it makes its own work harder without any need. He could have sent the models out and back again. He gave himself a rule, and then every look had to stand on a certain square. Look 10 cannot even sit down. The stiff leather hips and the helmet are obstacles that somebody chose, and the beauty comes from them.\n\nYou could say that all high fashion works like this. Nobody needs the shoulder pads in look 15 to stay warm. We accept the rule because we enjoy what it makes possible.\n\nBut Suits also shows where the comparison stops. Players have to agree to the rules. The women on this board did not choose their team. Somebody else decided that one of them stands for Japan and another for America. For a chess piece it is only a game, because a chess piece cannot mind."
+  },
+  "vibes": [
+    "performance on the runway",
+    "youth and school days",
+    "historical dress",
+    "hair as a statement",
+    "armour"
+  ],
+  "photo_credit": "Olivier Claisse, Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Spring 2005 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen",
+      "date": "2004-10-07"
+    },
+    {
+      "title": "Alexander McQueen Spring 2005, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "Dress, It's Only a Game, spring/summer 2005",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "catalogue",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-its-only-a-game/"
+    },
+    {
+      "title": "Alexander McQueen Spring/Summer 2005 chess show",
+      "publication": "L'Officiel USA",
+      "type": "article",
+      "url": "https://www.lofficielusa.com/fashion/alexander-mcqueen-spring-summer-2005-chess-show",
+      "date": "2025-04-29"
+    },
+    {
+      "title": "McQueen, McCartney on their way up",
+      "publication": "FashionUnited",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/fashion/mcqueen-mccartney-on-their-way-up/2008030333902",
+      "date": "2008-03-03"
+    },
+    {
+      "title": "Philosophy of Sport",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/sport/",
+      "date": "2020"
+    },
+    {
+      "title": "The Grasshopper by Bernard Suits, reading notes",
+      "publication": "University of York",
+      "type": "article",
+      "url": "https://www-users.cs.york.ac.uk/ss44/books/pages/s/BernardSuits.htm"
+    }
+  ]
+}

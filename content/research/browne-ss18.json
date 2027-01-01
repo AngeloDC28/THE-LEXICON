@@ -1,0 +1,213 @@
+{
+  "id": "browne-ss18",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne/slideshow/collection",
+    "credit": "Yannis Vlamos / Indigital.tv",
+    "ids": [
+      "594fe5da4514600cf04e5337",
+      "594fe5dd387b891949d913d0",
+      "594fe5dc4514600cf04e5339",
+      "594fe5db84c31711105b8dee",
+      "594fe61d84c31711105b8df0",
+      "594fe65b4514600cf04e533b",
+      "594fe65d18e02f5522c2c6d8",
+      "594fe65e84c31711105b8df2",
+      "594fe69a123d867c614a93bb",
+      "594fe69c84c31711105b8df4",
+      "594fe6da1d0e280c18fecc5f",
+      "594fe7735029c9670eb7bfdc",
+      "594fe7b118e02f5522c2c6da",
+      "594fe7b5123d867c614a93bd",
+      "594fe7b37465dd44ddf58fb4",
+      "594fe7fb5029c9670eb7bfde",
+      "594fe7fd18e02f5522c2c6dc",
+      "594fe83318e02f5522c2c6df",
+      "594fe8365029c9670eb7bfe0",
+      "594fe834123d867c614a93bf",
+      "594fe8735046b8101a07cc71",
+      "594fe8741d0e280c18fecc61",
+      "594fe8b04514600cf04e5340",
+      "594fe8ef84c31711105b8df6",
+      "594fe8f16707530ac3c61d89",
+      "594fe92e123d867c614a93c2",
+      "594fe9725029c9670eb7bfe2",
+      "594fe975387b891949d913d3",
+      "594fe9b27465dd44ddf58fb8",
+      "594fe9b4387b891949d913d5",
+      "594fe9f65046b8101a07cc73",
+      "594fea347465dd44ddf58fba",
+      "594fea7484c31711105b8df8",
+      "594feab71d0e280c18fecc63",
+      "594feb4c6707530ac3c61d8b",
+      "594febcf123d867c614a93c6",
+      "594fec0f84208126ba126b19",
+      "594fec8d1d0e280c18fecc65",
+      "594fed104514600cf04e5345",
+      "594fed5099437c55410d222d",
+      "594fed934514600cf04e5347",
+      "594fedd284208126ba126b24",
+      "594fee10387b891949d913e0",
+      "594fee8e7465dd44ddf58fc0",
+      "594fee9099437c55410d2240",
+      "594fef824514600cf04e5350",
+      "594ff0cc99437c55410d2242"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "69592958abcb693be3344a39529930f988f93df93de93d613d60b5605de099f1"
+    },
+    {
+      "look": 2,
+      "h": "70ac726c5acc76cc5e887e8c3aacb6c5369c36d8a6c2e7c0e150e150e25ce6fc"
+    },
+    {
+      "look": 5,
+      "h": "382b3b3b6772227a363ea63f8233da67d4672466926452647264f2ecf9ccb1ee"
+    },
+    {
+      "look": 7,
+      "h": "a6cc9d282722278eb76f3b735b7377b266b00a703ae4bbe433fec9fdccfdccfd"
+    },
+    {
+      "look": 11,
+      "h": "3e873e2ee60c36cd2686170719e499f0e1f9dbf92bf91b7999f9d9f978f150f2"
+    },
+    {
+      "look": 15,
+      "h": "2e1b2d39ad31e3b5633773319319993be33bd7321af23bf2bdf67df778df98fe"
+    },
+    {
+      "look": 18,
+      "h": "9e1d9c3dda3c9b3697339ab3dab3c938673c6e2c9e5c9c7ccc78287c6cfcedf9"
+    },
+    {
+      "look": 19,
+      "h": "2ee26d22ad3da3366537673673399969e1f9e579567819f93dfa7df37cff7cfe"
+    },
+    {
+      "look": 24,
+      "h": "4e9b5b1b4f4bcf0f4f4f6e033eb39f13cfb23f303a6078e479e4f8fe79de39fd"
+    },
+    {
+      "look": 28,
+      "h": "9d1799939ecb5ecf9e8fce81cf33797393f3c5f425f0e9e0f9e4f9e6d9aef9ff"
+    },
+    {
+      "look": 31,
+      "h": "9e95960dd333913b933fdb2bedb3c93311b397b627e4a7e0e4e4fce4f8eef0ee"
+    },
+    {
+      "look": 35,
+      "h": "5e8bda1bdb438fcea92e67336d338966ca74336471647a64f96cf8ee78fe3dfd"
+    },
+    {
+      "look": 38,
+      "h": "9d9a759af39e1dd22ec3c2b3c13ae9f968f95179c9f9297929f9fdf9fcfbf8fb"
+    },
+    {
+      "look": 41,
+      "h": "d38a579ef7b631b2bb13da98e299c13939f98df91c78dc7b3c7bbc6b9ceee4fe"
+    },
+    {
+      "look": 45,
+      "h": "0e3f69376ecf651ef7365fa6a2a432e05be12be0abe863eef3fe9bfad9bad9fa"
+    },
+    {
+      "look": 46,
+      "h": "df363794b51c9134c936b0bcb9b08cb05c7c9cb4dcb47cbc7cb474fc3cfc7cdc"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Thom Browne",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne",
+        "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne"
+      ]
+    },
+    {
+      "claim": "Shown in Paris in June 2017, skirts and dresses for men, asked as why not",
+      "in": "summary, provenance, critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne",
+        "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne"
+      ]
+    },
+    {
+      "claim": "Three cases with metal-covered shoes: brogues, baby shoes and a heeled pair, the models glanced at the baby shoes",
+      "in": "summary, provenance, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne",
+        "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne"
+      ]
+    },
+    {
+      "claim": "All looks worn by men, in the lace-up shoe of the house with a heel added",
+      "in": "provenance, critique",
+      "sources": [
+        "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne",
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne"
+      ]
+    },
+    {
+      "claim": "Skirts in grey wool, seersucker and poplin, short suits, cropped jackets",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne",
+        "https://www.wallpaper.com/fashion/fashionweeks/menswear-ss-2018/paris/thom-browne"
+      ]
+    },
+    {
+      "claim": "The last look was a suit in front and a wedding dress behind",
+      "in": "provenance, critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne"
+      ]
+    },
+    {
+      "claim": "Everything was for sale",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne"
+      ]
+    },
+    {
+      "claim": "In August 2018 Ermenegildo Zegna took 85 percent of Thom Browne, 500 million dollars were named",
+      "in": "strategy",
+      "sources": [
+        "https://cfda.com/news/what-zegnas-acquisition-means-for-thom-browne/"
+      ]
+    },
+    {
+      "claim": "Wittig, The Category of Sex 1976: oppression creates sex and not the contrary, no slaves without masters, difference is presented as natural and hides an order",
+      "in": "theory",
+      "sources": [
+        "https://theanarchistlibrary.org/library/monique-wittig-the-category-ofsex"
+      ]
+    },
+    {
+      "claim": "Wittig treats sex as a political category and wants to end it",
+      "in": "theory",
+      "sources": [
+        "https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/catalogs/educational-catalogue-resources/1976-category-sex-monique-wittig",
+        "https://theanarchistlibrary.org/library/monique-wittig-the-category-ofsex"
+      ]
+    },
+    {
+      "claim": "The looks described on the page, seen in the photographs of the show",
+      "in": "strategy, critique, theory, hotspots",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2018-menswear/thom-browne/slideshow/collection"
+      ]
+    }
+  ],
+  "conflicts": [
+    "One report gives 500 million dollars as the price of 85 percent, others as the value of the whole company. The page says that reports differ."
+  ],
+  "unread": []
+}

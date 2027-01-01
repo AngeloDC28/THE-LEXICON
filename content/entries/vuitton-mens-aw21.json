@@ -1,0 +1,460 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-mens-aw21",
+  "title": "Louis Vuitton Menswear AW 2021",
+  "subtitle": "Tourist or purist",
+  "year": 2021,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Virgil Abloh asked who feels at home in Paris and who is treated as a stranger. His men wore long coats, cowboy hats, kilts, Ghanaian Kente patterns and whole cities on their jackets. It was shown online, in an empty hall.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 9,
+          "label": "Hat With a Flat Top",
+          "description": "The dark hat has a flat top and a striped band."
+        },
+        {
+          "x": 49,
+          "y": 44,
+          "label": "Planes as Buttons",
+          "description": "Three little silver planes close the long black coat."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Silver Case",
+          "description": "The shiny case is covered with the pattern of the house."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 33,
+          "label": "Newspaper",
+          "description": "A folded newspaper is held under the arm."
+        },
+        {
+          "x": 68,
+          "y": 46,
+          "label": "Long Gloves",
+          "description": "A brown leather glove reaches up to the elbow."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Wide Jeans",
+          "description": "The dark jeans get wider towards the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Sash With Words",
+          "description": "A yellow sash with blue words crosses the jacket."
+        },
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Silver Planes",
+          "description": "Here too the jacket closes with small planes."
+        },
+        {
+          "x": 61,
+          "y": 88,
+          "label": "Shoes With a Shine",
+          "description": "The black shoes have silver parts at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "White Evening Jacket",
+          "description": "The white jacket has two rows of buttons."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Red Tartan",
+          "description": "The pleated kilt has a red Scottish check."
+        },
+        {
+          "x": 42,
+          "y": 87,
+          "label": "White Trainers",
+          "description": "Thick sports shoes end a very elegant look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Black Cords",
+          "description": "Black cords cross the red jacket like on an old uniform."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Half a Skirt",
+          "description": "A pleated black piece hangs at one side only."
+        },
+        {
+          "x": 36,
+          "y": 51,
+          "label": "Curled Cuff",
+          "description": "The cord makes a loop at the end of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-06.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 10,
+          "label": "Very Wide Hat",
+          "description": "The black hat is bent like the hat of a cowboy."
+        },
+        {
+          "x": 68,
+          "y": 29,
+          "label": "Cloth Rose",
+          "description": "A big red rose is made of the same padded cloth."
+        },
+        {
+          "x": 15,
+          "y": 71,
+          "label": "Trunk on Wheels",
+          "description": "The silver trunk is pulled along like a shopping trolley."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 38,
+          "label": "Red Skyscraper",
+          "description": "A red tower stands between many grey ones."
+        },
+        {
+          "x": 57,
+          "y": 40,
+          "label": "City on a Jacket",
+          "description": "Soft padded towers grow out of the front of the jacket."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Black Trousers",
+          "description": "The plain trousers leave all the attention to the city."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-08.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 34,
+          "label": "Green Coat",
+          "description": "The bright green coat has big flaps on the chest."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Brown Trousers",
+          "description": "The warm brown suit looks out of the open coat."
+        },
+        {
+          "x": 73,
+          "y": 87,
+          "label": "Coat on the Floor",
+          "description": "The coat is so long that it lies on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 10,
+          "label": "Fur Around the Hood",
+          "description": "A ring of green fur closes the hood around the head."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Signs in the Knit",
+          "description": "The signs of the house are knitted in green and black."
+        },
+        {
+          "x": 31,
+          "y": 68,
+          "label": "Tourist or Purist",
+          "description": "Labels with the two words cover the green bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-10.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Eiffel Tower",
+          "description": "A soft orange tower sticks out at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Notre-Dame",
+          "description": "The front of the cathedral covers the whole chest."
+        },
+        {
+          "x": 59,
+          "y": 44,
+          "label": "Glass Pyramid",
+          "description": "The pyramid of the Louvre stands out below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Figure on the Shirt",
+          "description": "A blue figure with a red square dances on the shirt."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Skirt Over Trousers",
+          "description": "A grey pleated skirt is worn over grey trousers."
+        },
+        {
+          "x": 32,
+          "y": 67,
+          "label": "Two-coloured Bag",
+          "description": "The travel bag mixes light brown and blue leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Quilted Jacket",
+          "description": "The padded jacket is sewn together from green and violet checks."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Tied Front",
+          "description": "Two knots close the jacket in place of buttons."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Quilted Skirt",
+          "description": "The long skirt is padded like a blanket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-13.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Case for Records",
+          "description": "White letters on the brown case speak of a record club."
+        },
+        {
+          "x": 42,
+          "y": 57,
+          "label": "Open Trench Coat",
+          "description": "The light brown coat opens and shows black trousers."
+        },
+        {
+          "x": 21,
+          "y": 87,
+          "label": "Long Train",
+          "description": "The back of the coat spreads out on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Cloth Over the Shoulder",
+          "description": "The cloth is laid over one shoulder as in Ghana."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Golden Buckle",
+          "description": "A large golden buckle holds the cloth at the waist."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Kente Pattern",
+          "description": "Green, orange and blue stripes change in small blocks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Green Tartan",
+          "description": "The long jacket has a large green and violet check."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Pleated Kilt",
+          "description": "The kilt has the same check as the jacket."
+        },
+        {
+          "x": 56,
+          "y": 87,
+          "label": "Red Boots",
+          "description": "The shiny red cowboy boots have small metal tips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-mens-aw21/vuitton-mens-aw21-16.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Velvet Coat",
+          "description": "The soft black coat hangs open over a striped shirt."
+        },
+        {
+          "x": 32,
+          "y": 66,
+          "label": "Case With Lace",
+          "description": "A piece of white lace hangs from the silver case."
+        },
+        {
+          "x": 21,
+          "y": 88,
+          "label": "Train Like a Gown",
+          "description": "The coat trails on the floor like an evening gown."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "designer": "Virgil Abloh",
+    "era": "2020s",
+    "politics": "Race & Representation | Colonialism & Diaspora",
+    "theories": "Identity and Subjectivity | Globalisation and Diaspora | Signs and Myths (Barthes)",
+    "gender": "Menswear",
+    "materials": "Padding & Quilting | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Tailored Rigidity",
+    "format": "Digital Release"
+  },
+  "notes": {
+    "provenance": "Virgil Abloh showed this collection for Louis Vuitton on 21 January 2021. The place was a tennis club in Paris with walls of green marble. Because of the pandemic there was no audience, and people watched online. The presentation was called Peculiar Contrast, Perfect Light. Different names for the collection were reported.\n\nThe starting point was an essay from 1953 by the American writer James Baldwin. In it he describes how he came to a village in Switzerland where nobody had ever seen a Black man before.\n\nThere were about 70 models, and very few of them were white. Spoken words and music were part of the performance. Abloh worked with types that everybody knows, for example the artist, the salesman, the architect and the drifter.\n\nHe asked what makes a cloth belong to a place. His parents came from Ghana, and so he used patterns from Kente, a famous Ghanaian cloth. He put them next to Scottish tartan. Two padded jackets carried small models of skyscrapers and of famous buildings in Paris. Small planes served as buttons.\n\nThe notes for the show were 71 pages long. The words tourist and purist stood on a bag.\n\nThere are 104 photographs in the archive, and this page shows 16.",
+    "strategy": "Seventy-one pages of notes do not sell a single bag. But they made this brand the most interesting one in its field.\n\nFor Louis Vuitton the year 2021 became a record year. The whole group sold goods for 64.2 billion euros, which was 44 percent more than in the year before. In fashion and leather goods the increase was 47 percent, and Louis Vuitton was named first among the houses with records. The group gives no figure for menswear, so we cannot say what share Abloh had.\n\nThe collection was built in two levels. At the top stood pieces which almost nobody would buy, like the jacket with Notre-Dame in look 10. They were made for the pictures. Below them were good coats, suits and above all bags. Nearly every look on this page carries a case or a bag, and that is where the house earns its money.\n\nAbloh also opened the door for young customers who had never felt welcome in such a shop. When people see themselves, they come in more easily. This is a question of respect, and it is good for the cash desk too.\n\nThe risk was that the message would be too heavy. A reader of 71 pages is rare among people who want a belt.\n\nOur verdict is that it worked because everybody could take what they wanted. Some read Baldwin, and others bought the bag. Abloh died at the end of the same year, and this remains one of his strongest plans.",
+    "critique": "Abloh wanted to say a hundred things here, and about eighty of them are good.\n\nThe silhouette is the finest part. The coats are so long that they lie on the floor behind the wearer, as in look 8, look 13 and look 16. They make a man as tall and solemn as a king, and he carries a silver case and looks as if he were waiting for a train. Dignity and travel in one picture, that is exactly the subject.\n\nLook 14 is the heart of the show. A grey hooded sweater is worn with a large cloth in a Kente pattern, which is thrown over the shoulder in the old way. Nothing is explained and nothing is funny. You see a young man with two homes.\n\nThe buildings in look 7 and look 10 are more of a joke. The idea is clear at once. Somebody carries the city that he conquered, or a souvenir shop has exploded on him. We laughed, but we did not look for long.\n\nWhat bothers us is the Kente itself. The cloth comes from weavers who have made it for generations. Here its pattern is mixed with the sign of a French luxury house and sold at a French luxury price. Abloh had a right to this heritage. But the house has no such right, and we did not find the names of any weavers.\n\nAnd the whole thing is too full. Cowboys, kilts, newspapers, planes and a whole city on a jacket. A stranger who wants to be understood should not say everything at once.",
+    "theory": "In the winter of the early 1950s a Black American writer sat in a Swiss village and worked. Children ran behind him and shouted. Some people touched his hair. They did not mean any harm, and it hurt him anyway. James Baldwin wrote about it in the essay Stranger in the Village from 1953. We have used a summary of the essay and a study about it.\n\nBaldwin then asks a bigger question. The simple people in the village have never left it, and still the great culture of Europe belongs to them in a way. The cathedrals were built by people like them. He knows more about these things than they do, and yet he is the visitor. They cannot be strangers anywhere in the world, he says.\n\nYou can feel something like this in a very elegant shop. Some people walk in and look around. Others are asked at once if they need help, and it does not sound like help.\n\nAbloh takes up this question because he was in the same position in Paris. He was a Black American with parents from Ghana, and he led the menswear of one of the most French houses there are. So he dresses strangers in the things that prove you belong. In look 10 somebody wears Notre-Dame on his own body. In look 4 a kilt goes with a white evening jacket. Who is the tourist here, and who is the owner?\n\nA scholar who has compared Baldwin with younger artists says that they also look for a way beyond his fears. Abloh does this. He does not ask for permission any more.\n\nBut one thing has changed since 1953. The stranger is welcome today if he brings an idea that sells. Baldwin wanted to be seen as a human being, and that is more than a good customer or a good designer."
+  },
+  "vibes": [
+    "hometown and heritage",
+    "statement bags",
+    "statement hats and headpieces",
+    "tartan and checks",
+    "logos"
+  ],
+  "photo_credit": "Courtesy of Louis Vuitton",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2021-menswear/louis-vuitton/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Louis Vuitton Fall 2021 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-menswear/louis-vuitton",
+      "date": "2021-01-21"
+    },
+    {
+      "title": "Louis Vuitton Fall 2021 Menswear, photographs of the collection",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2021-menswear/louis-vuitton/slideshow/collection"
+    },
+    {
+      "title": "Virgil Abloh's Louis Vuitton men's collection 2021",
+      "publication": "W Magazine",
+      "type": "review",
+      "url": "https://www.wmagazine.com/story/virgil-abloh-louis-vuitton-mens-2021",
+      "date": "2021-01-21"
+    },
+    {
+      "title": "Louis Vuitton Men's Fall Winter 2021 show",
+      "publication": "Grazia USA",
+      "type": "review",
+      "url": "https://graziamagazine.com/us/articles/louis-vuitton-mens-fall-winter-2021-show/",
+      "date": "2021-01"
+    },
+    {
+      "title": "New records for LVMH in 2021",
+      "publication": "LVMH",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/new-records-for-lvmh-in-2021",
+      "date": "2022-01-27"
+    },
+    {
+      "title": "Strangers in the Village: James Baldwin, Teju Cole, and Glenn Ligon, abstract",
+      "publication": "University of Southern Mississippi",
+      "type": "article",
+      "url": "https://aquila.usm.edu/fac_pubs/16703",
+      "author": "Monika Gehlawat",
+      "date": "2019-09-01"
+    },
+    {
+      "title": "Notes of a Native Son, Stranger in the Village, summary and analysis",
+      "publication": "LitCharts",
+      "type": "article",
+      "url": "https://www.litcharts.com/lit/notes-of-a-native-son/stranger-in-the-village"
+    }
+  ]
+}

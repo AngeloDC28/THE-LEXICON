@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (28 December 2026):** 249 on the site · 0 in progress · 62
-candidates · 311 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (1 January 2027):** 258 on the site · 0 in progress · 62
+candidates · 320 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (249)
+## On the site (258)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -185,9 +185,11 @@ Held, and why:
 | 2000 | AW | Christian Dior | Couture, the wedding that turned into a masked ball | dior-couture-aw00 |
 | 2001 | SS | Alexander McQueen | VOSS | mcqueen-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
+| 2001 | AW | Miguel Adrover | "Meeteast", robes, veils and colonial uniforms | adrover-aw01 |
 | 2003 | SS | Undercover | Scab | undercover-ss03 |
 | 2003 | Couture AW | Elie Saab | | saab-aw03 |
 | 2005 | Couture SS | Giorgio Armani | Armani Privé | armani-prive-ss05 |
+| 2005 | SS | Alexander McQueen | "It's Only a Game", a chess match | mcqueen-ss05 |
 | 2006 | AW | Gareth Pugh | Solo Debut | pugh-aw06 |
 | 2006 | AW | Alexander McQueen | The Widows of Culloden | mcqueen-aw06 |
 | 2007 | SS | Balenciaga | | balenciaga-ss07 |
@@ -199,6 +201,8 @@ Held, and why:
 | 2008 | Couture SS | Valentino | | valentino-ss08 |
 | 2009 | Couture AW | Christian Lacroix | | lacroix-aw09 |
 | 2009 | SS | Maison Margiela | The 20th-anniversary show | margiela-ss09 |
+| 2009 | SS | Sonia Rykiel | Forty years and tributes from other designers | rykiel-ss09 |
+| 2009 | AW | Alexander McQueen | "The Horn of Plenty", a heap of old sets | mcqueen-aw09 |
 | 2010 | SS | Alexander McQueen | Plato's Atlantis | mcqueen-ss10 |
 | 2010 | SS | Celine | | celine-ss10 |
 | 2010 | SS | Mark Fast | Three models in sizes 12 and 14 | fast-ss10 |
@@ -206,10 +210,12 @@ Held, and why:
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
 | 2012 | AW | Thom Browne | | browne-aw12 |
+| 2012 | AW | Comme des Garçons | "2 Dimensions", flat felt | garcons-aw12 |
 | 2013 | AW | Proenza Schouler | | proenza-aw13 |
 | 2013 | AW | Saint Laurent | | saint-laurent-aw13 |
 | 2013 | SS | Saint Laurent | Hedi Slimane's first womenswear show | saint-laurent-ss13 |
 | 2013 | SS | Dolce & Gabbana | The Sicilian summer and the heads on the dresses | dolce-gabbana-ss13 |
+| 2013 | SS | Vivienne Westwood | Red Label, "Climate Revolution" | westwood-ss13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
@@ -255,6 +261,7 @@ Held, and why:
 | 2018 | AW | Carolina Herrera | The founder's last collection, at the Museum of Modern Art | herrera-aw18 |
 | 2018 | SS | Off-White | Natural Woman, the Princess Diana collection | off-white-ss18 |
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
+| 2018 | SS | Thom Browne | Skirts and dresses for men | browne-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
 | 2019 | AW | Chanel | Karl Lagerfeld's last collection | chanel-aw19 |
@@ -297,11 +304,13 @@ Held, and why:
 | 2023 | AW | Anrealage | The clothes that change colour | anrealage-aw23 |
 | 2023 | AW | Christian Dior | Maria Grazia Chiuri's show in Mumbai | dior-aw23 |
 | 2021 | Couture SS | Schiaparelli | 231 Seconds of Haute Couture | schiaparelli-ss21 |
+| 2021 | AW | Louis Vuitton menswear | Virgil Abloh after James Baldwin | vuitton-mens-aw21 |
 | 2022 | SS | Miu Miu | Basic Instincts | miu-miu-ss22 |
 | 2022 | SS | Balmain | Ten years of Olivier Rousteing, a festival and an archive show | balmain-ss22 |
 | 2022 | SS | Stella McCartney | The first mushroom leather bag on a runway | mccartney-ss22 |
 | 2022 | SS | Alaïa | Pieter Mulier's first show | alaia-ss22 |
 | 2022 | SS | Balenciaga | The red carpet and The Simpsons | balenciaga-ss22 |
+| 2022 | SS | Givenchy | The protest about a necklace | givenchy-ss22 |
 | 2022 | AW | JW Anderson | | anderson-aw22 |
 | 2022 | AW | Valentino | Pink PP | valentino-aw22 |
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
@@ -582,8 +591,37 @@ Galliano. It was not in the plan. It went in because the owner wants more
 Controversy and Galliano shows, and a guest walked out over the music. The
 photos of the child flower girls, a look with a noose and the most revealing
 looks were left out on purpose.
-One of the 249 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 248 shows. galliano-dior-ss00 is listed again since 28
+
+Round 36, first half (1 January 2027): Alexander McQueen SS05 and AW09, Comme
+des Garçons AW12, Thom Browne SS18, Vivienne Westwood SS13, Sonia Rykiel SS09,
+Givenchy SS22, Miguel Adrover AW01 and Louis Vuitton menswear AW21. McQueen,
+Comme des Garçons and Rykiel were suggested by the owner. The others were
+chosen for areas with few shows (ecology, menswear, race, colonialism, New
+York) or for a public complaint from the time (McQueen AW09, Givenchy,
+Adrover). Givenchy leaves out the look with the necklace, McQueen SS05 and
+Rykiel leave out see-through looks and a bare chest.
+Three galleries exist only at 683 by 1024 (McQueen AW09, Comme des Garçons,
+Rykiel), with the reason in their research files.
+Written but on hold: Dior Homme AW05, because Vogue has it only at 320 by 480.
+Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
+digital lookbook and not a show).
+
+**Suggested by the owner, not yet checked in full (1 January 2027).** These are
+not counted as candidates until photos and sources are confirmed. Each
+Filipino show needs its own argument and not one shared heritage frame.
+
+- Michael Cinco, first couture show in Paris, July 2016: no Vogue gallery.
+  It is not "The Impalpable Dream of Versailles", which is AW17.
+- TernoCon, Manila 2018: no Vogue gallery.
+- FILIPINXT, New York, February 2025: no Vogue gallery.
+- Nicomede Talavera AW26: no Vogue gallery, and no proof yet of a runway show.
+- Anna Bayle and Roy Gonzales: leads for research, not shows.
+- Vivienne Westwood AW87 "Harris Tweed", Chanel's comeback of 1954, Balenciaga
+  AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
+- Issey Miyake SS99 "A-POC": no Vogue gallery.
+
+One of the 258 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 257 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**

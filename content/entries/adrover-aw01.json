@@ -1,0 +1,460 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "adrover-aw01",
+  "title": "Miguel Adrover AW 2001",
+  "subtitle": "Meeteast",
+  "year": 2001,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Miguel Adrover spent weeks in Egypt and then showed caftans, turbans, veils and colonial uniforms in New York. Seven months before September 2001 he wanted America to look at the Arab world. Some people were moved, and others were angry.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-01.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 8,
+          "label": "White Turban",
+          "description": "The white cloth is wound high around the head."
+        },
+        {
+          "x": 35,
+          "y": 40,
+          "label": "Open Sleeve",
+          "description": "The sleeve gets wider and wider down to the hand."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "White Robe",
+          "description": "The long white robe swings out at the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-02.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 19,
+          "label": "Red Collar",
+          "description": "A dark red roll neck shows under the pale robe."
+        },
+        {
+          "x": 58,
+          "y": 27,
+          "label": "Wrapped Front",
+          "description": "The front is laid over and closed like a coat."
+        },
+        {
+          "x": 58,
+          "y": 61,
+          "label": "Knitted Ribs",
+          "description": "Fine ribs run down the long soft robe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-03.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 30,
+          "label": "Short Waistcoat",
+          "description": "The grey waistcoat is open and much too short."
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "label": "Striped Shirt",
+          "description": "The long striped shirt hangs loosely over the skirt."
+        },
+        {
+          "x": 55,
+          "y": 77,
+          "label": "Heavy Skirt",
+          "description": "The grey wool skirt falls down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "English Blazer",
+          "description": "The brown blazer could come from a tailor in London."
+        },
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Long Shirt",
+          "description": "A long pale shirt opens in panels under the blazer."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Wide Trousers",
+          "description": "The trousers have the same cloth as the blazer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 22,
+          "label": "Slit at the Neck",
+          "description": "The neck has only a small slit and no collar."
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "label": "Black Birds",
+          "description": "Painted black birds fly across the pale cloth."
+        },
+        {
+          "x": 52,
+          "y": 85,
+          "label": "Dark Hem",
+          "description": "The cloth gets darker towards the floor, as if it were wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-06.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 26,
+          "label": "Large Scarf",
+          "description": "The sand coloured scarf covers the head and the shoulders."
+        },
+        {
+          "x": 58,
+          "y": 61,
+          "label": "Soft Folds",
+          "description": "The thin cloth lies close and falls in long folds."
+        },
+        {
+          "x": 36,
+          "y": 93,
+          "label": "Hem on the Floor",
+          "description": "The dress is so long that it touches the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Stained Jacket",
+          "description": "The fitted jacket is full of grey and brown stains."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Matching Trousers",
+          "description": "The stains go on over the narrow trousers."
+        },
+        {
+          "x": 48,
+          "y": 96,
+          "label": "Brown Shoes",
+          "description": "Simple brown leather shoes go with the dusty suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-08.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 23,
+          "label": "Printed Shirt",
+          "description": "A small red pattern looks out at the collar."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Two Jackets in One",
+          "description": "A black front is sewn onto a pale grey jacket."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Gathered Skirt",
+          "description": "The yellow green skirt is caught up at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Bundle on the Head",
+          "description": "A large tied bundle of cloth is carried on the head."
+        },
+        {
+          "x": 38,
+          "y": 27,
+          "label": "Ruffled Shoulder",
+          "description": "Small ruffles stand up from the shoulder of the dress."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Flowered Dress",
+          "description": "Tiny pale flowers cover the long dark dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 6,
+          "label": "Checked Headscarf",
+          "description": "The checked headscarf hangs down softly over both shoulders."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Woven Blanket",
+          "description": "The top is cut from a heavy blanket with stripes."
+        },
+        {
+          "x": 64,
+          "y": 65,
+          "label": "White Fringe",
+          "description": "The edges of the blanket end in thick white fringe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-11.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 36,
+          "label": "Curved Patches",
+          "description": "Blue, green and red pieces form large curved patterns."
+        },
+        {
+          "x": 76,
+          "y": 40,
+          "label": "Torn Sleeve",
+          "description": "The sleeve is open, and threads hang out of it."
+        },
+        {
+          "x": 33,
+          "y": 75,
+          "label": "Loose Strips",
+          "description": "Long strips of cloth hang down at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "White Uniform",
+          "description": "The jacket has brass buttons and two pockets on the chest."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Black Belt",
+          "description": "A wide black belt holds the uniform tightly together."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Riding Trousers",
+          "description": "The wide white trousers are gathered above the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 15,
+          "label": "Luxury Bag as Basket",
+          "description": "A bag with a famous pattern is carried like a basket."
+        },
+        {
+          "x": 64,
+          "y": 4,
+          "label": "Green Leaves",
+          "description": "Fresh green leaves look out of the open bag."
+        },
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Black Veil Cloth",
+          "description": "Thin black cloth falls from the arms like a tent."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 5,
+          "label": "Dark Red Fez",
+          "description": "The small stiff hat has a flat top."
+        },
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Office Clothes",
+          "description": "A dark blazer, a tie and a waistcoat look very correct."
+        },
+        {
+          "x": 32,
+          "y": 71,
+          "label": "Small Suitcase",
+          "description": "The red brown case looks packed for a long journey."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-15.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 26,
+          "label": "Red Scarf",
+          "description": "The bright red scarf is wound around the head and neck."
+        },
+        {
+          "x": 35,
+          "y": 36,
+          "label": "Sports Jacket",
+          "description": "A blue sports jacket is worn over the long dress."
+        },
+        {
+          "x": 52,
+          "y": 65,
+          "label": "Dark Blue Dress",
+          "description": "The plain dress falls straight down over white trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/adrover-aw01/adrover-aw01-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Ruffled Front",
+          "description": "Narrow ruffles go across the shoulders and the chest."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Narrow Waist",
+          "description": "The black dress is fitted closely around the waist."
+        },
+        {
+          "x": 48,
+          "y": 91,
+          "label": "Wide Ruffle",
+          "description": "A deep ruffle makes the long hem heavy."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Miguel Adrover",
+    "designer": "Miguel Adrover",
+    "era": "2000s",
+    "politics": "Colonialism & Diaspora | Globalisation & Mixed Cultures",
+    "theories": "Post-Colonial Critique | Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Prints, Checks & Patchwork | Distressed & Coated Fabrics",
+    "geography": "New York",
+    "anatomy": "Bodily Obfuscation | Topographic Layering | Suspended Drape",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Miguel Adrover showed Meeteast in New York in February 2001. He was born on Majorca, left school at 12 to work on the farm and later came to New York, where he cleaned buildings. He taught himself to make clothes.\n\nBefore this collection he went to Egypt for several weeks and lived with a family for part of the time. He brought back clothes, cloths and ideas. Some of the fabrics had been laid in the water of the Nile so that they changed their colour. He also wanted this to be a political sign about poor countries.\n\nThe room was decorated like a market with a tent, and it smelled of incense. On the runway came long robes, caftans, wide trousers, turbans, headscarves and veils. Between them walked cadets, officials from colonial times and a shepherdess. Many looks put two worlds together, such as a blazer over a long shirt.\n\nThe reactions were strongly divided. Some people in the trade found the show too literal. Others called it sexist and even hostile to women.\n\nAdrover had a different aim. He said that fashion lives in the West and rules over the rest. He wanted to show another culture, another religion and another way to dress.\n\nThere are 88 photographs in the archive, and this page shows 16.",
+    "strategy": "Almost no designer in New York had a better chance than Adrover in 2001, and hardly anyone lost it so fast.\n\nIn the year before he had won the prize for the best new designer in America. A young company called Pegasus took him under its wing. It wanted to collect labels like the big French and Italian groups. Adrover's clothes were now sold in America, Europe and the Far East.\n\nPegasus had paid for a star, and then it got a show about Egypt, colonialism and poverty. The two sides did not fit together. Adrover later said that they wanted to tame him.\n\nThere was a shop inside this collection. The blazers, the waistcoats and the wide trousers in look 3, look 4 and look 8 could have been sold very well. But nobody saw them, because the veils got all the attention.\n\nThen came 11 September 2001. Orders were cancelled, and magazines did not want to borrow the clothes any more. Pegasus dropped him. Adrover went on with his own money for some years and left New York in 2004.\n\nWe found no sales figures for the label. It would also be unfair to say that this show destroyed the business. A terrible event did that, and nobody could plan for it.\n\nOur verdict is that the partnership was wrong from the beginning. Investors want to grow quietly, and Adrover wanted to ask loud questions. He needed a small house of his own.",
+    "critique": "This is one of the bravest shows that New York has seen, and it is also one of the hardest to judge.\n\nLet us begin with the beauty. Look 1 is only a white robe and a white turban, and the cloth falls like water. In look 5 black birds fly across a stained dress. In look 11 torn pieces of cloth with big curved patterns are sewn into a coat which seems to be a hundred years old. Nobody else in the city made clothes with so much dust and so much dignity.\n\nThe best looks are the ones that mix. A striped shirt, a waistcoat and a long skirt in look 3 could belong to a student in Cairo or in Brooklyn. Nothing here is a costume. It is simply a good way to dress.\n\nIt gets difficult when Adrover tells stories with people. Look 9 carries a bundle on the head, and look 13 holds a bag full of green leaves up there. These are pictures of poor women, and here they are played by models for an audience with front row seats. He meant it as respect. But respect needs more than a good heart, and nobody asked the women in the pictures.\n\nWe also do not agree with everyone who was angry. Some of them only found it unpleasant that the runway was full of covered women. A covered body is not automatically a prison, as a bare one is not automatically free.\n\nSo we admire the show and keep our doubts.",
+    "theory": "History is written by people who have a desk. The anthropologist Michel-Rolph Trouillot came from Haiti, and he was interested in everything that gets lost on the way to this desk. His book Silencing the Past came out in 1995. We know it only from the publisher's description and from an article that uses it.\n\nTrouillot shows how power works when history is made. His great example is the revolution in Haiti, in which enslaved people freed themselves. For a long time the West hardly talked about it. Nobody had to forbid the story. It was enough to leave it out.\n\nIt happens in families as well. There is an uncle nobody mentions. No one tells a lie, but at some point the children stop asking.\n\nAdrover's show breaks such a silence because it puts the missing part on the runway. Look 12 wears the white uniform of a colonial officer, and look 14 wears a fez, a tie and a little suitcase. Next to them walk robes and veils. So you see who gave orders and who was there before. Fashion had taken patterns from the Arab world for a very long time and rarely said thank you.\n\nAnd yet he makes a silence of his own. Philosophers who write about culture and ownership warn of this. If one small part of a culture stands for the whole, it becomes a caricature, and the people themselves are heard even less. In this show Egypt is a market, a veil and a shepherdess. There is no dentist and no pop singer. The Egyptians do not speak. A man from Majorca speaks for them.\n\nPerhaps that was the most that one person could do in one evening. He opened a door, and then history slammed it shut."
+  },
+  "vibes": [
+    "clashing mixes",
+    "uniforms",
+    "oversized shapes",
+    "statement hats and headpieces",
+    "undone and unfinished"
+  ],
+  "photo_credit": "Shoot Digital",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2001-ready-to-wear/miguel-adrover/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Miguel Adrover Fall 2001 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2001-ready-to-wear/miguel-adrover",
+      "date": "2001-02-10"
+    },
+    {
+      "title": "Miguel Adrover Fall 2001, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2001-ready-to-wear/miguel-adrover/slideshow/collection"
+    },
+    {
+      "title": "Adrover, Miguel",
+      "publication": "Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/adrover-miguel"
+    },
+    {
+      "title": "Miguel Adrover",
+      "publication": "Bidoun",
+      "type": "interview",
+      "url": "https://bidoun.org/articles/miguel-adrover"
+    },
+    {
+      "title": "When Miguel Adrover Became the Downtown Doyen of New York",
+      "publication": "AnOther",
+      "type": "article",
+      "url": "https://www.anothermag.com/fashion-beauty/9017/when-miguel-adrover-became-the-downtown-doyen-of-new-york"
+    },
+    {
+      "title": "Silencing the Past, description of the book",
+      "publication": "Penguin Random House",
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/246609/silencing-the-past-by-michel-rolph-trouillot/9780807080535/",
+      "author": "Michel-Rolph Trouillot",
+      "date": "1995"
+    },
+    {
+      "title": "The Ethics of Cultural Heritage",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/ethics-cultural-heritage/",
+      "date": "2018",
+      "author": "Erich Hatala Matthes"
+    }
+  ]
+}

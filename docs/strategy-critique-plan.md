@@ -245,3 +245,7 @@ outcome is reasoned from what can be seen, and move on.
   248 shows on the new format.
 - 2026-12-28: round 35, one new show written in this format from the
   start (dior-couture-aw00). 249 shows on the new format.
+- 2027-01-01: round 36, first half, nine new shows written in this format
+  from the start (mcqueen-ss05, mcqueen-aw09, garcons-aw12, browne-ss18,
+  westwood-ss13, rykiel-ss09, givenchy-ss22, adrover-aw01,
+  vuitton-mens-aw21). 258 shows on the new format.

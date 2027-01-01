@@ -32,6 +32,17 @@
     "theories: Subcultural Resistance Theory": "changing the settled meaning of an everyday object by putting it to new use",
     "anatomy: Deconstructed Assembly": "turned a Burberry mac inside out into a dress"
   },
+  "adrover-aw01": {
+    "materials: Wool & Tweed": "The grey wool skirt falls down to the shoes.",
+    "materials: Prints, Checks & Patchwork": "Blue, green and red pieces form large curved patterns.",
+    "materials: Distressed & Coated Fabrics": "The fitted jacket is full of grey and brown stains.",
+    "theories: Post-Colonial Critique": "Look 12 wears the white uniform of a colonial officer",
+    "theories: Narrative Curation": "The room was decorated like a market with a tent",
+    "anatomy: Bodily Obfuscation": "A covered body is not automatically a prison",
+    "anatomy: Topographic Layering": "A long pale shirt opens in panels under the blazer.",
+    "anatomy: Suspended Drape": "the cloth falls like water",
+    "moment: Controversy": "Others called it sexist and even hostile to women"
+  },
   "aksu-ss27": {
     "materials: Lace, Tulle & Sheers": "lace-trimmed pastoral dresses",
     "materials: Silk & Satin": "draw threads out of silk cloth",
@@ -216,6 +227,15 @@
     "theories: Surrealism and the Uncanny": "a strange, formal dream",
     "anatomy: Monolithic Massing": "a huge curved panel rising from one shoulder",
     "anatomy: Bodily Obfuscation": "sheer black hoods over the face"
+  },
+  "browne-ss18": {
+    "materials: Wool & Tweed": "coats in grey wool",
+    "materials: Cotton & Plant Fibres": "in striped cotton and in fine shirt cloth",
+    "theories: Gender Deconstruction": "treats the division as something that somebody has made and that can also be undone",
+    "theories: Identity and Subjectivity": "None of these pieces knows who should wear it",
+    "anatomy: Tailored Rigidity": "The pleated skirt moves while the jacket stays stiff.",
+    "anatomy: Compressed Proportions": "The grey jacket is cut short and fits very closely.",
+    "anatomy: Linear Elongation": "The narrow shoe makes the whole figure look longer."
   },
   "burberry-aw19": {
     "materials: Padding & Quilting": "padded jackets worn upside down over tweed",
@@ -734,6 +754,16 @@
     "anatomy: Topographic Layering": "a green baseball shirt is worn over a jumper and shiny trousers with studs",
     "anatomy: Displaced Anatomy and Padding": "The short skirt is gathered below and puffs out"
   },
+  "garcons-aw12": {
+    "materials: Wool & Tweed": "One report says the felt was wool",
+    "materials: Prints, Checks & Patchwork": "Then came big patterns with flowers, leopard spots, camouflage and dots",
+    "materials: Sequins, Crystals & Shine": "Small blue sequins cover the cloth like fish skin.",
+    "theories: Minimalism & Reduction": "The idea is so simple that a child could explain it",
+    "theories: Hyperreality (Baudrillard)": "Kawakubo's flat clothes fit this thought because they look as if they had already been photographed",
+    "anatomy: Geometric Abstraction": "were cut as large flat pieces",
+    "anatomy: Monolithic Massing": "The thick red felt hangs straight and hardly makes a fold.",
+    "anatomy: Bodily Obfuscation": "the dress makes the border between body and clothing unclear"
+  },
   "garcons-aw95": {
     "materials: Lace, Tulle & Sheers": "At the end the tulle was used for wide hoop skirts",
     "materials: Wool & Tweed": "Brown spots are spread over the white felted wool",
@@ -810,6 +840,16 @@
     "anatomy: Tailored Rigidity": "There were strict suits, big hats and long evening dresses",
     "anatomy: Linear Elongation": "The black front of the jacket makes the body long and narrow",
     "moment: Farewell": "The last couture show took place in Paris on 11 July 1995"
+  },
+  "givenchy-ss22": {
+    "materials: Leather & Skins": "Four big leather pockets sit on a classic jacket.",
+    "materials: Sequins, Crystals & Shine": "Large loose sequins cover the legs and move with them.",
+    "materials: Knit & Jersey": "Bright lines and circles are knitted into a wild picture.",
+    "theories: Signs and Myths (Barthes)": "They saw a noose, and with it suicide and the murder of Black people by a mob",
+    "theories: Institutional Critique": "Many people must have looked at it before the show, and nobody said stop",
+    "anatomy: Tailored Rigidity": "jackets with strong shoulders, small waists like corsets",
+    "anatomy: Utilitarian Hardware": "The zip runs right up into the wide collar.",
+    "moment: Controversy": "People protested at once"
   },
   "givenchy-ss97": {
     "materials: Sequins, Crystals & Shine": "Gold embroidery climbs the gowns",
@@ -1304,6 +1344,18 @@
     "anatomy: Tailored Rigidity": "The checks turn on the diagonal and sharpen the waist",
     "anatomy: Historical Pastiche": "a dress wrapped over one shoulder like an old Highland plaid"
   },
+  "mcqueen-aw09": {
+    "materials: Wool & Tweed": "Houndstooth and tweed, the cloths of two very famous Paris houses",
+    "materials: Feathers & Organic Matter": "The black one is made of dyed duck feathers",
+    "materials: Knit & Jersey": "Orange and black stripes run around the knitted dress.",
+    "theories: Postmodern Pastiche": "The clothes were a joke about the history of fashion",
+    "theories: Institutional Critique": "McQueen wanted to laugh at the fashion world",
+    "theories: Ecocriticism (The Anthropocene)": "Nixon writes about damage that happens gradually and often out of sight",
+    "anatomy: Historical Pastiche": "The collection took the small waist and the hard big shoulders of 1950s couture",
+    "anatomy: Bodily Obfuscation": "The arms disappear completely under the wide coat.",
+    "anatomy: Tailored Rigidity": "Look 1 is a fitted houndstooth coat",
+    "moment: Controversy": "Others found the show ugly and hostile to women"
+  },
   "mcqueen-aw96": {
     "materials: Denim": "The denim is torn at the knee and hangs in threads",
     "materials: Wool & Tweed": "Black points lie on the pale lilac wool",
@@ -1322,6 +1374,15 @@
     "theories: The Grotesque and Abject": "moths she had freed",
     "anatomy: Clinical Exposure and Nudity": "a cell in a psychiatric hospital",
     "anatomy: Bodily Obfuscation": "heads bound in bandages"
+  },
+  "mcqueen-ss05": {
+    "materials: Leather & Skins": "One dress is made of lilac leather and horsehair",
+    "materials: Lace, Tulle & Sheers": "A strip of white lace shows under the scalloped edge.",
+    "materials: Feathers & Organic Matter": "Long horsehair hangs from the curved edge and swings.",
+    "theories: Narrative Curation": "When all 36 of them stood there, the floor turned into a chessboard",
+    "theories: Feminist Theory & the Gaze": "Women are divided here by hair colour and country, as if this were the natural thing to do",
+    "anatomy: Architectural Shielding and Armour": "The painted shoulder pads come from American football.",
+    "anatomy: Historical Pastiche": "Jackets with flowers in the style of the eighteenth century were worn over striped puffball skirts"
   },
   "mcqueen-ss10": {
     "materials: Prints, Checks & Patchwork": "Every print was made digitally",
@@ -1783,6 +1844,15 @@
     "anatomy: Tailored Rigidity": "The tailoring is cut wide",
     "anatomy: Utilitarian Hardware": "Knitted Gloves"
   },
+  "rykiel-ss09": {
+    "materials: Knit & Jersey": "she became famous for knitwear with the seams on the outside",
+    "materials: Feathers & Organic Matter": "Pink feathers lie in straight rows all around the body.",
+    "materials: Sequins, Crystals & Shine": "The words of Martin Luther King are written in little stones.",
+    "theories: Postmodern Pastiche": "thirty other people can imitate her hand",
+    "theories: Camp and Kitsch Subversion": "When a style is so easy to quote, it can become a costume",
+    "anatomy: Kinetic Movement": "the cloth is soft and everything moves",
+    "moment: Anniversary": "Sonia Rykiel celebrated 40 years of her house"
+  },
   "saab-aw03": {
     "materials: Lace, Tulle & Sheers": "sheer chiffon, tulle and lace",
     "materials: Sequins, Crystals & Shine": "sequins, beads and small metal discs",
@@ -2126,6 +2196,15 @@
     "moment: Debut": "The first show took place in Paris in March 1998",
     "moment: New Creative Director": "asked the American designer Marc Jacobs to begin with clothes"
   },
+  "vuitton-mens-aw21": {
+    "materials: Padding & Quilting": "The long skirt is padded like a blanket.",
+    "materials: Prints, Checks & Patchwork": "The long jacket has a large green and violet check.",
+    "theories: Identity and Subjectivity": "who feels at home in Paris and who is treated as a stranger",
+    "theories: Globalisation and Diaspora": "he used patterns from Kente, a famous Ghanaian cloth",
+    "theories: Signs and Myths (Barthes)": "Abloh worked with types that everybody knows",
+    "anatomy: Linear Elongation": "The coats are so long that they lie on the floor behind the wearer",
+    "anatomy: Tailored Rigidity": "The white jacket has two rows of buttons."
+  },
   "vuitton-ss08": {
     "materials: Silk & Satin": "crumpled taffeta",
     "materials: Sequins, Crystals & Shine": "glittering Lurex",
@@ -2198,6 +2277,13 @@
     "anatomy: Tailored Rigidity": "nineteenth-century tailoring",
     "anatomy: Sartorial Restriction": "boned bodices",
     "anatomy: Historical Pastiche": "eighteenth-century ball gowns"
+  },
+  "westwood-ss13": {
+    "materials: Silk & Satin": "The mustard yellow satin shines and fits closely.",
+    "materials: Prints, Checks & Patchwork": "Small garden flowers cover the tightly gathered dress.",
+    "theories: Ecocriticism (The Anthropocene)": "She asks for better pleasures which cost the earth less",
+    "theories: Consumer Culture & Capitalism": "She told people to buy less, to choose well and to make it last",
+    "anatomy: Historical Pastiche": "The clothes looked back to the ladies of the 1950s"
   },
   "wickstead-ss27": {
     "materials: Wool & Tweed": "A light cotton tweed",

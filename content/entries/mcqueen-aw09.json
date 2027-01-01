@@ -1,0 +1,466 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "mcqueen-aw09",
+  "title": "Alexander McQueen AW 2009",
+  "subtitle": "The Horn of Plenty",
+  "year": 2009,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "A heap of rubbish stood in the middle of the runway. Around it walked women with huge painted lips, in famous old couture shapes that had gone wrong. Alexander McQueen laughed at fashion in the middle of an economic crisis, and people argued.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-01.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 24,
+          "label": "Knotted Scarf",
+          "description": "The scarf has the same check as the jacket, only larger."
+        },
+        {
+          "x": 41,
+          "y": 39,
+          "label": "Black Gloves",
+          "description": "Long black leather gloves rest on the narrow waist."
+        },
+        {
+          "x": 50,
+          "y": 85,
+          "label": "Checked Boots",
+          "description": "Even the boots are covered with the black and white check."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 9,
+          "label": "Hat Like a Lampshade",
+          "description": "The shining red hat has the shape of a lampshade."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Tweed Jacket",
+          "description": "The short tweed jacket hangs around the body like a cape."
+        },
+        {
+          "x": 32,
+          "y": 57,
+          "label": "Leather Gloves",
+          "description": "Black gloves fill the space that the short sleeves leave."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-03.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 19,
+          "label": "Silver Neck",
+          "description": "Wide silver rings make the neck look longer and stiff."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "The Check Breaks Off",
+          "description": "The check falls apart and lets the black come through."
+        },
+        {
+          "x": 74,
+          "y": 65,
+          "label": "Shiny Black Hem",
+          "description": "The hem looks like burnt plastic or the skin of a snake."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 16,
+          "label": "High Scarf",
+          "description": "The cloth is wrapped up to the chin and hides the neck."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Coat Without Arms",
+          "description": "The arms disappear completely under the wide coat."
+        },
+        {
+          "x": 52,
+          "y": 81,
+          "label": "Checked Legs",
+          "description": "A smaller check covers the legs down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 9,
+          "label": "Folded White Hat",
+          "description": "The white hat is folded like a very large napkin."
+        },
+        {
+          "x": 52,
+          "y": 32,
+          "label": "Twisted Stripes",
+          "description": "Stripes and checks are twisted together on the chest."
+        },
+        {
+          "x": 52,
+          "y": 55,
+          "label": "Pointed Stripes",
+          "description": "The stripes meet in the middle and point downwards."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Bag on the Head",
+          "description": "A black bag seems to be tied up on top of the head."
+        },
+        {
+          "x": 52,
+          "y": 53,
+          "label": "Blown-up Dress",
+          "description": "The orange diamonds bulge as if air were under them."
+        },
+        {
+          "x": 52,
+          "y": 81,
+          "label": "Striped Tights",
+          "description": "Thin stripes make the legs look long and a bit funny."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-07.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 6,
+          "label": "Hat of Tubes",
+          "description": "The black hat is put together from many round tubes."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Coat Like a Bin Bag",
+          "description": "The black cloth shines and creases like a bin bag."
+        },
+        {
+          "x": 56,
+          "y": 43,
+          "label": "Bow at the Waist",
+          "description": "A soft bow pulls the wide coat together in front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Knitted Hat",
+          "description": "Thick knitted ropes are wound into a large black hat."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Rings of Wool",
+          "description": "The same knitted ropes lie around the neck many times."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Rolled Hem",
+          "description": "The long knitted skirt ends in a thick roll."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-09.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 6,
+          "label": "Striped Hood",
+          "description": "The soft knitted hood goes over into the shoulders."
+        },
+        {
+          "x": 33,
+          "y": 22,
+          "label": "Huge Sleeve",
+          "description": "The sleeve is as wide as the whole body."
+        },
+        {
+          "x": 53,
+          "y": 55,
+          "label": "Slanting Stripes",
+          "description": "Orange and black stripes run around the knitted dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 13,
+          "label": "Umbrella Hat",
+          "description": "The flat black hat looks like an opened umbrella."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "Giant Pattern",
+          "description": "Red, white and black shapes meet in a large circle."
+        },
+        {
+          "x": 21,
+          "y": 87,
+          "label": "Red Lining",
+          "description": "The dress is open in front and shows its red inside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 9,
+          "label": "Tied-up Hat",
+          "description": "The black hat is twisted to a point like a bag."
+        },
+        {
+          "x": 71,
+          "y": 32,
+          "label": "Enormous Bow",
+          "description": "A striped bow stands up from the shoulder like a wing."
+        },
+        {
+          "x": 42,
+          "y": 76,
+          "label": "Black Tulle",
+          "description": "A layer of black tulle looks out under the wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-12.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Pleated Hat",
+          "description": "The red hat is pleated like a paper lamp."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Stripes of Fur",
+          "description": "Red and black stripes of fur go around the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Little Pictures",
+          "description": "The narrow skirt is covered with small shining pictures."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 12,
+          "label": "Cage Hat",
+          "description": "A black basket covers the head, and red twigs stick out."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Shaggy Top",
+          "description": "Long red and black hair falls over the chest."
+        },
+        {
+          "x": 53,
+          "y": 59,
+          "label": "Narrow Skirt",
+          "description": "The dark skirt shines and holds the knees together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 6,
+          "label": "Black Flower Hat",
+          "description": "The small hat looks like a flower of black plastic."
+        },
+        {
+          "x": 32,
+          "y": 18,
+          "label": "Twisted Shoulder",
+          "description": "Only one shoulder is covered, with a big twisted knot."
+        },
+        {
+          "x": 45,
+          "y": 81,
+          "label": "Flying Birds",
+          "description": "Black birds fly over the red silk, where the check began."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-15.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 18,
+          "label": "White Shell",
+          "description": "A huge white shell stands around the head and the arms."
+        },
+        {
+          "x": 52,
+          "y": 61,
+          "label": "White Feathers",
+          "description": "The long narrow skirt is covered with white feathers."
+        },
+        {
+          "x": 55,
+          "y": 93,
+          "label": "Red Shoes",
+          "description": "Very high red shoes are tied around the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/mcqueen-aw09/mcqueen-aw09-16.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 16,
+          "label": "Wings for Shoulders",
+          "description": "The shoulders rise over the ears like folded wings."
+        },
+        {
+          "x": 48,
+          "y": 44,
+          "label": "Dyed Feathers",
+          "description": "Black duck feathers cover the body from neck to knee."
+        },
+        {
+          "x": 53,
+          "y": 85,
+          "label": "Leather Boots",
+          "description": "Smooth black boots end the heavy shape of the dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Alexander McQueen",
+    "designer": "Alexander McQueen",
+    "era": "2000s",
+    "politics": "Against the Fashion System | Ecology & Resources",
+    "theories": "Postmodern Pastiche | Institutional Critique | Ecocriticism (The Anthropocene)",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Feathers & Organic Matter | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Historical Pastiche | Bodily Obfuscation | Tailored Rigidity",
+    "format": "Theatrical Show",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "Alexander McQueen showed The Horn of Plenty in Paris in March 2009. It was his last autumn and winter collection that was finished with a full show.\n\nIn the middle of the room lay a heap of scrap. It was made from pieces of his old stage sets. The floor around it looked like broken glass.\n\nThe clothes were a joke about the history of fashion. The collection took the small waist and the hard big shoulders of 1950s couture. Houndstooth and tweed, the cloths of two very famous Paris houses, came back much too large or falling apart. Some coats looked like rubbish bags, and hats were made to look like cans, lampshades and umbrellas. McQueen also used older silhouettes and cloths of his own again.\n\nAt the end came one white dress and one black dress of feathers. The black one is made of dyed duck feathers and makes the wearer look like a raven.\n\nThe reactions were very divided. Some people were thrilled. Others found the show ugly and hostile to women, above all because of the huge painted lips.\n\nA photographer, Nick Waplington, followed the work on this collection. His pictures from the studio were later shown in a London museum next to photographs of recycling plants and rubbish dumps.",
+    "strategy": "It takes courage to tell your customers that fashion is rubbish while you are asking them to buy it.\n\nIn March 2009 the economy was in a deep crisis, and many houses answered with quiet clothes. McQueen could afford to do the opposite. His label had made its first profit in the financial year 2007, so for once he was not the problem child of the group that owned him. The group never published figures for the label alone. We do not know how this collection sold.\n\nThe show is less mad than it looks. Look 1 is a fitted houndstooth coat, and look 2 is a tweed suit. Take away the hat and the lips, and both could be sold to a woman who has never heard of this show. The joke was in the styling, and the styling costs nothing in the shop.\n\nThere was a real danger too. A customer who pays thousands for a dress does not want to feel laughed at. The heap in the middle said that last year's dress is already waste, and this is not a good sentence next to a price.\n\nOur verdict is that it was a good risk for the name and a bad one for the mood in the shops. In the long run the name won. Museums show these clothes today, and a museum is the best advertisement that money cannot buy.",
+    "critique": "We think this is one of the great shows of its time, and we also understand everyone who hated it.\n\nIts greatest strength is that the jokes are made with perfect hands. In look 3 the houndstooth breaks off at the hem and turns into a shiny black skin, as if the cloth had been burned. You can only make fun of an old couture jacket like this if you can cut it just as well. That is why the show hurts. It knows exactly what it is destroying.\n\nThe hats are the second great thing. An umbrella, a lampshade and a cage sit on the heads as proudly as crowns. In look 7 a coat hangs like a bin bag and still has a beautiful line. So you begin to wonder what the difference between couture and rubbish really is.\n\nThe lips are another matter. They are funny for three looks. After that every woman has the same mouth, and it is the mouth of a doll. McQueen wanted to laugh at the fashion world, but the face that he used for the joke belongs to the women who work for him. He could have painted the guests.\n\nThere is something else. A show against waste that builds a mountain of waste is a little too comfortable. He used old pieces, and that is honest, but the clothes themselves were as new and as expensive as ever.\n\nStill, the last two looks make us forgive a lot. White and black feathers, and no joke any more.",
+    "theory": "A bomb is on the news the same evening. A river that is slowly poisoned is not. This difference interests Rob Nixon, a scholar of literature and the environment. His book Slow Violence and the Environmentalism of the Poor came out in 2011. We know it from his own short description and from a review, and have not read the whole book.\n\nNixon writes about damage that happens gradually and often out of sight. He means climate change, poison that spreads, and oil that runs into the sea. Nobody sees a beginning and an end, so it is easy to look away. Poor people suffer most from it. Nixon thinks that writers have to find pictures and stories for this kind of harm.\n\nEveryone has a small version at home. One plastic bag is nothing. Ten years of plastic bags are a hill, but you never see them together.\n\nMcQueen shows the hill. His heap of scrap works like one of Nixon's stories because it pulls years of old shows into one single picture. Each season seemed to be over and gone. Here all the seasons lie on top of each other. The clothes do the same thing. In look 7 a shiny black coat reminds you of a bin bag, and the hat in look 6 could have been pulled out of the heap.\n\nThe comparison has limits. The review of the book says that the word violence makes us think of somebody who does it on purpose, and waste is mostly made without any bad intention. And the people Nixon writes about live next to real poison. The guests in Paris only looked at rubbish for a quarter of an hour.\n\nMaybe this is why the show made some people so angry. They had come to see something new, and they were shown where the new things go."
+  },
+  "vibes": [
+    "fashion about fashion",
+    "covered or painted faces",
+    "statement hats and headpieces",
+    "remade and reused",
+    "black and white"
+  ],
+  "photo_credit": "Don Ashby & Olivier Claisse",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2009-ready-to-wear/alexander-mcqueen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Alexander McQueen Fall 2009 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2009-ready-to-wear/alexander-mcqueen",
+      "date": "2009-03-09"
+    },
+    {
+      "title": "Alexander McQueen Fall 2009, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2009-ready-to-wear/alexander-mcqueen/slideshow/collection"
+    },
+    {
+      "title": "Dress, The Horn of Plenty, autumn/winter 2009–10",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "catalogue",
+      "url": "https://blog.metmuseum.org/alexandermcqueen/dress-horn-of-plenty/"
+    },
+    {
+      "title": "Nick Waplington / Alexander McQueen: Working Process",
+      "publication": "Tate",
+      "type": "catalogue",
+      "url": "https://www.tate.org.uk/whats-on/tate-britain/nick-waplington-alexander-mcqueen-working-process",
+      "date": "2015"
+    },
+    {
+      "title": "Alexander McQueen: Evolution and existence, exhibition label",
+      "publication": "National Gallery of Victoria",
+      "type": "catalogue",
+      "url": "https://www.ngv.vic.gov.au/labels/alexander-mcqueen-evolution-and-existence"
+    },
+    {
+      "title": "McQueen, McCartney on their way up",
+      "publication": "FashionUnited",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/fashion/mcqueen-mccartney-on-their-way-up/2008030333902",
+      "date": "2008-03-03"
+    },
+    {
+      "title": "Slow Violence and the Environmentalism of the Poor, description by the author",
+      "publication": "Princeton University",
+      "type": "book",
+      "url": "https://robnixon.scholar.princeton.edu/publications/slow-violence-and-environmentalism-poor-0",
+      "author": "Rob Nixon",
+      "date": "2011"
+    },
+    {
+      "title": "Slow Violence and the Environmentalism of the Poor, review",
+      "publication": "Times Higher Education",
+      "type": "review",
+      "url": "https://www.timeshighereducation.com/node/80505"
+    }
+  ]
+}

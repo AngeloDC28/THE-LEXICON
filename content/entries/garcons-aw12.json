@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "garcons-aw12",
+  "title": "Comme des Garçons AW 2012",
+  "subtitle": "2 Dimensions",
+  "year": 2012,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Rei Kawakubo made clothes that look as flat as paper. Big coats and dresses of stiff felt came out in red, pink, blue and yellow, like shapes cut out with scissors. It was a clever joke about fashion on a screen.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 46,
+          "label": "Flat Red Felt",
+          "description": "The thick red felt hangs straight and hardly makes a fold."
+        },
+        {
+          "x": 73,
+          "y": 48,
+          "label": "Edge at the Side",
+          "description": "The front and the back meet in a sharp outer edge."
+        },
+        {
+          "x": 30,
+          "y": 70,
+          "label": "Wide Hem",
+          "description": "The coat opens at the bottom like a cut-out triangle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "One Quiet Colour",
+          "description": "Jacket and trousers are made of the same lilac felt."
+        },
+        {
+          "x": 70,
+          "y": 40,
+          "label": "Sleeve Without a Curve",
+          "description": "The sleeve is flat like the sleeve of a paper doll."
+        },
+        {
+          "x": 64,
+          "y": 67,
+          "label": "Curved Leg",
+          "description": "The trouser leg bends outwards although no leg is there."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Small Collar",
+          "description": "A normal little collar sits on a very unusual jacket."
+        },
+        {
+          "x": 70,
+          "y": 61,
+          "label": "Empty Space",
+          "description": "The trousers are much wider than the body inside them."
+        },
+        {
+          "x": 50,
+          "y": 71,
+          "label": "Blue Felt",
+          "description": "The bright blue has no pattern, so you see the cut."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Giant Leopard",
+          "description": "Red shapes crawl over the enlarged spots of a leopard."
+        },
+        {
+          "x": 26,
+          "y": 40,
+          "label": "Round Side",
+          "description": "The coat swells at the side like a balloon."
+        },
+        {
+          "x": 50,
+          "y": 94,
+          "label": "Heavy Shoes",
+          "description": "The black shoes are flat and heavy, with white socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-05.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 20,
+          "label": "Corner at the Shoulder",
+          "description": "The pink felt forms a corner next to the neck."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Short Jacket",
+          "description": "The wide jacket stands away from the body like a bell."
+        },
+        {
+          "x": 73,
+          "y": 59,
+          "label": "Skirt With Corners",
+          "description": "The skirt has a sharp corner where the hip should be."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Simple Collar",
+          "description": "The collar is small and folded like on a shirt."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Painted Flowers",
+          "description": "White flowers look as if somebody painted them quickly."
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "label": "Long Flat Sleeve",
+          "description": "The sleeve falls straight down and covers the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Checks and Flowers",
+          "description": "Pink flowers lie over a large black and white check."
+        },
+        {
+          "x": 27,
+          "y": 57,
+          "label": "One Big Flower",
+          "description": "A single flower is as large as a whole hand."
+        },
+        {
+          "x": 77,
+          "y": 75,
+          "label": "Pointed Hem",
+          "description": "The corner of the skirt points away from the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 20,
+          "label": "Turned-up Collar",
+          "description": "The collar stands up like the corner of a page."
+        },
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Blue Splashes",
+          "description": "Blue shapes with points look like paint that exploded."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Red Underneath",
+          "description": "A plain red skirt comes out under the busy coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-09.jpg",
+      "hotspots": [
+        {
+          "x": 70,
+          "y": 40,
+          "label": "Flowered Sleeve",
+          "description": "Even the long sleeve is a flat piece with roses."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "All in Roses",
+          "description": "The same roses cover jacket and trousers without a pause."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Narrow End",
+          "description": "The wide trousers become narrow just above the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Pointed Hood",
+          "description": "The hood ends in a thin point above the head."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Small Flowers",
+          "description": "Tiny bright flowers are scattered over the black cloth."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Closed Shape",
+          "description": "The suit gets narrow at the bottom like a leaf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Yellow on Top",
+          "description": "A flat yellow dress lies on the red one."
+        },
+        {
+          "x": 30,
+          "y": 57,
+          "label": "Red Behind",
+          "description": "The red part stands out at the back like a shadow."
+        },
+        {
+          "x": 47,
+          "y": 95,
+          "label": "Red Shoes",
+          "description": "The shoes have the same red as the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-12.jpg",
+      "hotspots": [
+        {
+          "x": 24,
+          "y": 32,
+          "label": "Blue Sleeve",
+          "description": "The blue sleeve is cut as a big round bag."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Pink Sticker",
+          "description": "The pink dress sits on the blue like a sticker."
+        },
+        {
+          "x": 70,
+          "y": 73,
+          "label": "Blue Edge",
+          "description": "A wide blue edge runs around the pink shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 20,
+          "label": "Petals",
+          "description": "Round pieces of felt stand around the neck like petals."
+        },
+        {
+          "x": 61,
+          "y": 46,
+          "label": "Lilac Flower",
+          "description": "A large flat flower of lilac felt covers the hip."
+        },
+        {
+          "x": 45,
+          "y": 71,
+          "label": "Long Pink Legs",
+          "description": "The trousers fall straight, and their edges stay visible."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 19,
+          "label": "High Collar",
+          "description": "The collar closes high and hides the neck."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Dark Roses",
+          "description": "Large red and yellow roses grow on a black ground."
+        },
+        {
+          "x": 67,
+          "y": 40,
+          "label": "Sleeve as a Flap",
+          "description": "The sleeve hangs at the side like a flat flap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Blue Sequins",
+          "description": "Small blue sequins cover the cloth like fish skin."
+        },
+        {
+          "x": 33,
+          "y": 57,
+          "label": "Round Hip",
+          "description": "The side is curved like the edge of a large leaf."
+        },
+        {
+          "x": 55,
+          "y": 82,
+          "label": "Straight Hem",
+          "description": "The hem is cut off straight, as if with scissors."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/garcons-aw12/garcons-aw12-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 26,
+          "label": "Short Sleeve",
+          "description": "The little sleeve is flat and ends in a corner."
+        },
+        {
+          "x": 79,
+          "y": 44,
+          "label": "The Long Curve",
+          "description": "One single curve runs from the arm down to the hem."
+        },
+        {
+          "x": 21,
+          "y": 69,
+          "label": "Light on a Bend",
+          "description": "The red sequins light up where the cloth bends."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Comme des Garçons",
+    "designer": "Rei Kawakubo",
+    "era": "2010s",
+    "politics": "The Body | Technology & Surveillance",
+    "theories": "Minimalism & Reduction | Hyperreality (Baudrillard)",
+    "gender": "Womenswear",
+    "materials": "Wool & Tweed | Prints, Checks & Patchwork | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Geometric Abstraction | Monolithic Massing | Bodily Obfuscation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Rei Kawakubo showed this collection in Paris in March 2012. Her message was very short. The future is in two dimensions, it said.\n\nThe clothes did exactly that. Coats, jackets, dresses and trousers were cut as large flat pieces. The front and the back were joined at the sides, and the edges of the seams stuck out. One report says the felt was wool, and a museum that owns a dress lists polyester. Either way the cloth is stiff and keeps its shape.\n\nThe first looks had one bright colour each. Then came big patterns with flowers, leopard spots, camouflage and dots, and at the end dresses with shining sequins. The models wore smooth wigs in pink, red and yellow.\n\nFor a long time there was no music. People only heard the heavy shoes on the wooden floor. Kawakubo did not come out to bow at the end.\n\nThe museum writes that the dress makes the border between body and clothing unclear. It also sees a comment on the rule that women should dress for their age.\n\nThere are 40 photographs in the archive, and this page shows 16.",
+    "strategy": "These clothes look impossible to sell, and that is exactly why they are useful.\n\nIn 2012 the company of Comme des Garçons sold goods for about 200 million dollars a year. That is a lot for a house whose founder hardly speaks and never bows. The money does not come from coats like look 1. It comes from a whole family of smaller lines, from shops and from perfume. We found no figure for this collection alone.\n\nThe show has another job. It proves every season that the house still has ideas. Somebody who buys a simple shirt from one of the smaller lines is also buying a little of this courage.\n\nThis collection did the job especially well, because it was made to be seen in a small picture. A flat red coat is clear on a telephone, and you recognise it at once. In 2012 more and more people saw shows this way. Kawakubo made a joke about it and profited from it at the same time.\n\nThere is also a practical side. A flat coat is easy to fold, to pack and to hang on a wall. But it is difficult to sit in, and a shop cannot explain it in one sentence.\n\nOur verdict is that this was very good advertising that did not look like advertising. It costs a lot of felt, and it saves a campaign.",
+    "critique": "It sounds like a school exercise, and it became one of her happiest shows.\n\nThe idea is so simple that a child could explain it. Take a drawing of a coat, cut it out twice and put a person between the two halves. What we love is how far Kawakubo goes with it. In look 3 the jacket and the trousers have sharp edges on the outside of the body, where no edge should be. In look 12 a pink dress lies on top of a blue one like a sticker. You understand it at once, and you still want to walk around it.\n\nAnd this is the trick. From the front the clothes are flat. As soon as somebody moves, they have sides, folds and shadows. So the photographs show only half of the joke.\n\nThe colours help a lot. They are as clear as the colours in a paint box, and nobody looks serious in them. After many dark and heavy collections from this house, this is a relief.\n\nWe are less happy with the patterned part in the middle. In look 9 and look 10 the heads are covered too, and suddenly the playful mood turns into something strange. The flat cut is also harder to see when roses are growing all over it. A plain colour does the work better.\n\nThe end repairs this. The sequins in look 16 catch the light only where the cloth bends. A flat thing shows us that it was never flat.",
+    "theory": "Vilém Flusser was born in Prague in 1920 and lived in Brazil for a long time. His small book Towards a Philosophy of Photography came out in German in 1983 and in English a year later.\n\nFlusser says that an image is a surface that stands between us and the world. We make images so that we can find our way. But then something turns around. We begin to live for the images, and we forget that they are only surfaces. With photographs this is very strong. They look like windows. In truth they come out of a machine, and somebody has built a programme into it. The photograph shows what the programme allows.\n\nYou know this from holidays. People stand in front of a famous view, hold up the telephone and look at the small picture. They see the mountain later, at home.\n\nKawakubo's flat clothes fit this thought because they look as if they had already been photographed. A coat normally has a front, a back and a body between them. Look 1 behaves like its own picture. Look 11 goes further, because one flat dress lies on another like two open windows on a screen. It is as if the clothes had adapted to the camera before the camera came.\n\nBut here the clothes are smarter than the picture. The edges in look 2 bend, and the felt makes a real shadow. Somebody breathes inside. The body does not let itself be pressed flat.\n\nFlusser would perhaps warn us at this point. We know this show from photographs, and this page shows it in photographs too. What we call flat may also be the work of our own machine."
+  },
+  "vibes": [
+    "oversized shapes",
+    "bold colour",
+    "flowers",
+    "reshaped body",
+    "hair as a statement"
+  ],
+  "photo_credit": "Gianni Pucci / GoRunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2012-ready-to-wear/comme-des-garcons/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Comme des Garçons Fall 2012 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2012-ready-to-wear/comme-des-garcons",
+      "date": "2012-03-02"
+    },
+    {
+      "title": "Comme des Garçons Fall 2012, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2012-ready-to-wear/comme-des-garcons/slideshow/collection"
+    },
+    {
+      "title": "Dress, Comme des Garçons, fall/winter 2012–13",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "catalogue",
+      "url": "https://www.metmuseum.org/art/collection/search/172906"
+    },
+    {
+      "title": "Comme des Garçons Womenswear A/W12",
+      "publication": "Dazed",
+      "type": "review",
+      "url": "https://www.dazeddigital.com/fashion/article/12937/1/comme-des-garcons-womenswear-a-w12",
+      "date": "2012"
+    },
+    {
+      "title": "Fashion's Sphinx: honoring Rei Kawakubo",
+      "publication": "Newsweek",
+      "type": "article",
+      "url": "https://www.newsweek.com/fashions-sphinx-honoring-rei-kawakubo-cfda-64919",
+      "date": "2012"
+    },
+    {
+      "title": "Flusser's philosophy of photography",
+      "publication": "TheCollector",
+      "type": "article",
+      "url": "https://www.thecollector.com/flussers-philosophy-photography/",
+      "date": "2026-03-11",
+      "author": "Calum Jenkins"
+    }
+  ]
+}

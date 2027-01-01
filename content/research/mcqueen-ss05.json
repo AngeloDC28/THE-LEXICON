@@ -1,0 +1,195 @@
+{
+  "id": "mcqueen-ss05",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen/slideshow/collection",
+    "credit": "Olivier Claisse, Marcio Madeira",
+    "ids": [
+      "5b2326c847b9940fb269b225",
+      "5b2326c747b9940fb269b223",
+      "5b2326c947b9940fb269b229",
+      "5b2326c97357fe57e6f16c36",
+      "5b2326c947b9940fb269b228",
+      "5b2326cb748d2059b83633e0",
+      "5b2326cbdfb55f5d708a2661",
+      "5b2326cbf90cc35fe4d597b6",
+      "5b2326cd30f94b78490aec3e",
+      "5b2326cd13302553811d7da6",
+      "5b2326cd644aeb44b1837523",
+      "5b2326cf7e0ad8413011a363",
+      "5b2326d173868676444b4aad",
+      "5b2326d1dfb55f5d708a2665",
+      "5b2326d27e0ad8413011a366",
+      "5b2326d273868676444b4aaf",
+      "5b2326d3748d2059b83633e2",
+      "5b2326d413302553811d7da8",
+      "5b2326d473868676444b4ab2",
+      "5b2326d4f90cc35fe4d597bb",
+      "5b2326d57357fe57e6f16c39",
+      "5b2326bd7e0ad8413011a35a",
+      "5b2326bd30f94b78490aec35",
+      "5b2326be13302553811d7da2",
+      "5b2326be73868676444b4aa7",
+      "5b2326be7e0ad8413011a35c",
+      "5b2326c04c6bbc393b0c8f43",
+      "5b2326c0644aeb44b183751e",
+      "5b2326c0748d2059b83633de",
+      "5b2326c273868676444b4aa9",
+      "5b2326c37357fe57e6f16c32",
+      "5b2326c2405ee337f2a02e5f",
+      "5b2326c430f94b78490aec38",
+      "5b2326c54c6bbc393b0c8f45",
+      "5b2326c513302553811d7da4",
+      "5b2326c630f94b78490aec3a",
+      "5b2326c77357fe57e6f16c34"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "44c3acc9917512b47374e2b420f4227721f769d108d408dd048e048400dd01f8"
+    },
+    {
+      "look": 3,
+      "h": "88d4896080d0a4f48230c1f0c1700274a2b0243b09c088dc09dfc8d5d4d401bf"
+    },
+    {
+      "look": 6,
+      "h": "49e85960e8d1ecd1dcd0de08dc80d13841f808d018d000d044d004d004b000fc"
+    },
+    {
+      "look": 9,
+      "h": "b86db96ab4f2accd29b112b4129a92fae65ac63cc23db0d888cd44c800f801f8"
+    },
+    {
+      "look": 11,
+      "h": "f8fbf97be15bf255e24f21dac52ac732e4a7c9fdc0fae8fee1dec8d004c000f0"
+    },
+    {
+      "look": 13,
+      "h": "6860693169bbf6e2e4a06da17931fad0fa40b9d5f9417b1ff13df93dfebcfffc"
+    },
+    {
+      "look": 15,
+      "h": "58e1a969b8c9a0f58c989a4aa37eb6926d9bc98c237a10b48cc8e4d800d081fe"
+    },
+    {
+      "look": 17,
+      "h": "18c99960bdd27cc87368376935312cb16890fc49f9808994d9b0e9b181f1c1f0"
+    },
+    {
+      "look": 20,
+      "h": "48c87b6279c218b172b032b1b6b47494e6f4ee78ee62ae64f1d0c4bc81bcc19c"
+    },
+    {
+      "look": 25,
+      "h": "3662346ab46ab2f2fe9cef0d737a65726d9a4b18cf1cc89cc8d8fcc000fe80fc"
+    },
+    {
+      "look": 26,
+      "h": "6169e179696960f1f4ccc534c134c934c8b1b1e0a368a360c364c77080f0c0f8"
+    },
+    {
+      "look": 28,
+      "h": "1cd14cd0acf02d6499721a701b7158b1799939cb31d061d071f9d1abe1f001fc"
+    },
+    {
+      "look": 29,
+      "h": "9ec84cc844f98cb96eb17f319ab39eb09498b0b060b06130896e017f017fc16e"
+    },
+    {
+      "look": 32,
+      "h": "98e11ac939e33b633a9372d3736760e760e04170e1f189d9c998092d886ee66e"
+    },
+    {
+      "look": 33,
+      "h": "8d28dcf018e438983ad912d9f931b1e978e368d0dcc0dcc0fcd8e0d0d0e080ff"
+    },
+    {
+      "look": 35,
+      "h": "91e0d174ecf260f662b262f6d358d639d67ed27ae07aa17ac27a847c877c84de"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Alexander McQueen",
+      "in": "summary, provenance, strategy, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen",
+        "https://blog.metmuseum.org/alexandermcqueen/dress-its-only-a-game/"
+      ]
+    },
+    {
+      "claim": "Shown in October 2004 in Paris, 36 models took places on a giant chessboard and played against each other",
+      "in": "summary, provenance, critique, theory",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen",
+        "https://www.lofficielusa.com/fashion/alexander-mcqueen-spring-summer-2005-chess-show"
+      ]
+    },
+    {
+      "claim": "McQueen: six types of women on opposing sides, Americans against Japanese, redheads against tanned Latinas",
+      "in": "summary, provenance, critique, theory",
+      "sources": [
+        "https://blog.metmuseum.org/alexandermcqueen/dress-its-only-a-game/"
+      ]
+    },
+    {
+      "claim": "Lilac leather and horsehair dress, shown in the Metropolitan Museum exhibition",
+      "in": "provenance, critique, theory",
+      "sources": [
+        "https://blog.metmuseum.org/alexandermcqueen/dress-its-only-a-game/"
+      ]
+    },
+    {
+      "claim": "A look back at his own work: Edwardian jackets, school blazers, lace, eighteenth-century flower jackets, puffball skirts, tailcoats, bodysuits, moulded bodices",
+      "in": "provenance, strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen",
+        "https://www.lofficielusa.com/fashion/alexander-mcqueen-spring-summer-2005-chess-show"
+      ]
+    },
+    {
+      "claim": "Shoulder pads, helmets, kimonos and obi belts",
+      "in": "provenance, critique",
+      "sources": [
+        "https://www.lofficielusa.com/fashion/alexander-mcqueen-spring-summer-2005-chess-show",
+        "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen"
+      ]
+    },
+    {
+      "claim": "The label made its first profit in the financial year 2007 and met targets the head of Gucci Group set in 2004, no numbers per brand were published",
+      "in": "strategy",
+      "sources": [
+        "https://fashionunited.uk/news/fashion/mcqueen-mccartney-on-their-way-up/2008030333902"
+      ]
+    },
+    {
+      "claim": "Bernard Suits: a game has a goal, rules that forbid the easier way, and players who accept the rules so that the game can take place",
+      "in": "theory",
+      "sources": [
+        "https://plato.stanford.edu/entries/sport/",
+        "https://www-users.cs.york.ac.uk/ss44/books/pages/s/BernardSuits.htm"
+      ]
+    },
+    {
+      "claim": "The Grasshopper came out in 1978 and answers the claim that games cannot be defined",
+      "in": "theory",
+      "sources": [
+        "https://www-users.cs.york.ac.uk/ss44/books/pages/s/BernardSuits.htm"
+      ]
+    },
+    {
+      "claim": "The looks described on the page, seen in the photographs of the show",
+      "in": "strategy, critique, theory, hotspots",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2005-ready-to-wear/alexander-mcqueen/slideshow/collection"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [
+    "The Grasshopper itself was not read, only an encyclopedia article and the notes of a York academic about it."
+  ]
+}
