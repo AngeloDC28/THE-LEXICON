@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (1 January 2027):** 268 on the site · 0 in progress · 62
-candidates · 330 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (1 January 2027):** 278 on the site · 0 in progress · 62
+candidates · 340 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (268)
+## On the site (278)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -220,6 +220,7 @@ Held, and why:
 | 2013 | SS | Saint Laurent | Hedi Slimane's first womenswear show | saint-laurent-ss13 |
 | 2013 | SS | Dolce & Gabbana | The Sicilian summer and the heads on the dresses | dolce-gabbana-ss13 |
 | 2013 | SS | Vivienne Westwood | Red Label, "Climate Revolution" | westwood-ss13 |
+| 2013 | AW | JW Anderson menswear | Frilled shorts and riding boots | anderson-aw13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
@@ -252,6 +253,7 @@ Held, and why:
 | 2017 | SS | Marc Jacobs | The coloured dreadlocks | marc-jacobs-ss17 |
 | 2017 | SS | Yeezy | Season 4, a long wait in the sun | yeezy-ss17 |
 | 2017 | SS | Hood By Air | Two-sided boots and a sponsor from the internet | hood-by-air-ss17 |
+| 2017 | SS | Wales Bonner | "Ezekiel", her first solo show | wales-bonner-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
@@ -280,6 +282,7 @@ Held, and why:
 | 2019 | SS | Sacai | Menswear, the first doubled Nike shoes | sacai-ss19 |
 | 2019 | SS | Celine | Hedi Slimane's first collection | celine-ss19 |
 | 2019 | SS | Kiko Kostadinov | "Interviews by the River", menswear | kostadinov-ss19 |
+| 2019 | SS | Valentino couture | The 1948 ballroom photograph recast | valentino-couture-ss19 |
 | 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
 | 2019 | AW | Burberry | Tempest, and the noose hoodie | burberry-aw19 |
 | 2019 | AW | Tomo Koizumi | The New York debut | koizumi-aw19 |
@@ -299,6 +302,9 @@ Held, and why:
 | 2020 | Couture SS | Rahul Mishra | The first couture show in Paris | mishra-ss20 |
 | 2020 | SS | Collina Strada | A produce market on a New York street | collina-strada-ss20 |
 | 2020 | SS | Telfar | A first show in Paris about airport security | telfar-ss20 |
+| 2020 | SS | Imane Ayissi couture | "Akouma", first designer from sub-Saharan Africa on the couture calendar | ayissi-ss20 |
+| 2020 | SS | Vetements | McDonald's on the Champs Élysées, Gvasalia's last show | vetements-ss20 |
+| 2020 | SS | Gabriela Hearst | A carbon neutral show | hearst-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
 | 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
 | 2020 | AW | Comme des Garçons Homme Plus | The cornrow wigs | garcons-homme-aw20 |
@@ -334,6 +340,7 @@ Held, and why:
 | 2023 | SS | Lukhanyo Mdingi | "Burkina" | mdingi-ss23 |
 | 2023 | SS | Etro | Marco De Vincenzo's first show | etro-ss23 |
 | 2023 | SS | Barragán | "After the chaos", in New York | barragan-ss23 |
+| 2023 | SS | Gucci | "Twinsburg", 68 pairs of twins | gucci-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
@@ -351,11 +358,14 @@ Held, and why:
 | 2024 | SS | Masha Popova | "Monster" | popova-ss24 |
 | 2024 | SS | Louis Vuitton | Pharrell Williams' first show, menswear on the Pont Neuf | vuitton-ss24 |
 | 2024 | Couture SS | Maison Margiela | Artisanal, under the Pont Alexandre III, by John Galliano | margiela-ss24 |
+| 2024 | SS | Elena Velez | "The Longhouse", mud and unpaid models | velez-ss24 |
 | 2024 | AW | Chloé | Chemena Kamali's first collection | chloe-aw24 |
 | 2024 | AW | Collina Strada | The fitness show | collina-strada-aw24 |
 | 2024 | AW | Susan Fang | Air and bubbles | fang-aw24 |
 | 2024 | AW | Tod's | Matteo Tamburini's first show | tods-aw24 |
 | 2024 | AW | Loro Piana | A hundred years of the house | piana-aw24 |
+| 2024 | AW | Avavav | Rubbish thrown at the runway | avavav-aw24 |
+| 2024 | AW | Batsheva | A cast over forty | batsheva-aw24 |
 | 2025 | AW | Matières Fécales | The Other, the first runway show, in a Paris mansion | matieres-fecales-aw25 |
 | 2025 | AW | Tom Ford | Haider Ackermann's first collection | tom-ford-aw25 |
 | 2025 | AW | Pauline Dujancourt | Everything Is Moving, Nothing Feels Safe, the first runway show | dujancourt-aw25 |
@@ -621,6 +631,13 @@ Alexander McQueen AW98. They were chosen for ecology, race, technology,
 menswear and New York, and for the wish for more shows by John Galliano. All
 photos come from Vogue Runway at full size. Looks with very bare or see-through
 clothes were left out, and the pages of Eckhaus Latta and Collina Strada say so.
+
+Round 37 (1 January 2027): Imane Ayissi couture SS20, Valentino couture SS19,
+JW Anderson menswear AW13, Vetements SS20, Gabriela Hearst SS20, Gucci SS23,
+Elena Velez SS24, Wales Bonner SS17, Avavav AW24 and Batsheva AW24. They were
+chosen for race, labour, ecology, menswear, disputed shows and brands with one
+show or none. All photos come from Vogue Runway at full size. The goal set by
+the owner is 300 listed shows.
 Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
 digital lookbook and not a show).
 
@@ -638,8 +655,8 @@ Filipino show needs its own argument and not one shared heritage frame.
   AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
 - Issey Miyake SS99 "A-POC": no Vogue gallery.
 
-One of the 268 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 267 shows. galliano-dior-ss00 is listed again since 28
+One of the 278 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 277 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**

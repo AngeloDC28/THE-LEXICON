@@ -1,0 +1,457 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "hearst-ss20",
+  "title": "Gabriela Hearst SS 2020",
+  "subtitle": "The show that counted its carbon",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Gabriela Hearst had the carbon of her New York show counted and paid for a project in Kenya to balance it. On the runway came quiet coats with knotted leather, belts with polished stones and a dress in the yellow of sunflowers.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Knotted Leather",
+          "description": "The front of the coat is knotted from thin leather."
+        },
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Stone Buckle",
+          "description": "A dark polished stone closes the wide belt."
+        },
+        {
+          "x": 62,
+          "y": 84,
+          "label": "Leather Fringe",
+          "description": "The leather strings are left long and dance near the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Ivory Knots",
+          "description": "The same knotted work looks softer in ivory."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Brown Stone",
+          "description": "A natural stone sits in the middle of the white belt."
+        },
+        {
+          "x": 65,
+          "y": 83,
+          "label": "White Strings",
+          "description": "Loose strings fly to the side with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 26,
+          "label": "Simple Shirt",
+          "description": "The white dress is cut like a large shirt."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Leather Belt",
+          "description": "A brown belt with a stone makes the waist."
+        },
+        {
+          "x": 69,
+          "y": 67,
+          "label": "Brown Bag",
+          "description": "The small leather bag has the colour of the belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Woven Borders",
+          "description": "Light brown borders run down both sides of the front."
+        },
+        {
+          "x": 68,
+          "y": 75,
+          "label": "Soft Bag",
+          "description": "A woven bag with leather handles hangs from the hand."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "White Layers",
+          "description": "Thin white layers lie over a pair of trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Slit Sleeves",
+          "description": "Small slits open the shoulder of the blue dress."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Two Buckles",
+          "description": "Two short leather belts close the front at the waist."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Pleated Skirt",
+          "description": "Below the waist the sky blue silk opens in pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Blue Stone",
+          "description": "The big pale stone looks like a small planet."
+        },
+        {
+          "x": 36,
+          "y": 28,
+          "label": "Strict Shoulder",
+          "description": "The shoulder of the suit is straight but not hard."
+        },
+        {
+          "x": 45,
+          "y": 71,
+          "label": "Wide Trousers",
+          "description": "The trousers fall loosely and touch the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Bare Shoulders",
+          "description": "The striped knit dress begins below the shoulders."
+        },
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Silver Buckle",
+          "description": "A bright buckle interrupts the long vertical stripes."
+        },
+        {
+          "x": 70,
+          "y": 69,
+          "label": "Striped Box Bag",
+          "description": "The bag is striped like the dress and stands by itself."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Red Jacket",
+          "description": "The double breasted jacket is made from light red linen."
+        },
+        {
+          "x": 58,
+          "y": 40,
+          "label": "Flap Pocket",
+          "description": "Flat pockets keep the front of the jacket calm."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Same Red",
+          "description": "Trousers in the same red make the body look longer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 30,
+          "label": "Woven Bands",
+          "description": "Black and white bands run down the red tunic."
+        },
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Small Pouch",
+          "description": "A tiny pink bag hangs from the neck on a string."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Long Threads",
+          "description": "The bands end in threads that swing in front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Brown Straps",
+          "description": "Two brown straps hold the white dress together."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Hidden Pleats",
+          "description": "The pleats open only when the model walks."
+        },
+        {
+          "x": 71,
+          "y": 75,
+          "label": "Large Woven Bag",
+          "description": "A large bag in white and brown is carried low."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 20,
+          "label": "Black Collar",
+          "description": "A large black collar lies on the sand coloured coat."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Dark Belt",
+          "description": "The belt closes the trench coat with a black stone."
+        },
+        {
+          "x": 55,
+          "y": 77,
+          "label": "Black Border",
+          "description": "A broad black border makes the end of the coat heavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 43,
+          "label": "Visible Stitches",
+          "description": "Thick light stitches cross the front of the black jacket."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Round Stone",
+          "description": "A black stone shines on the wide leather belt."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Pieced Trousers",
+          "description": "Sand and black pieces are sewn together by hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Crossed Front",
+          "description": "The yellow cloth is crossed over the chest like a robe."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Thin Belt",
+          "description": "A narrow belt with a small stone is enough here."
+        },
+        {
+          "x": 68,
+          "y": 64,
+          "label": "Box Bag",
+          "description": "The little bag has corners like a folded lantern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 28,
+          "label": "Creased Shirt",
+          "description": "The purple cloth has fine folds like tree bark."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Dark Buckle",
+          "description": "A black belt is worn half under the shirt."
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "label": "Lilac Bag",
+          "description": "A lilac woven bag picks up the colour more softly."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Black Suit",
+          "description": "The black jacket is long and fits without effort."
+        },
+        {
+          "x": 57,
+          "y": 39,
+          "label": "Neck Pouch",
+          "description": "A small leather pouch is worn like a necklace."
+        },
+        {
+          "x": 45,
+          "y": 69,
+          "label": "Netted Openings",
+          "description": "The trousers open at the front and show knotted net."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/hearst-ss20/hearst-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Long Folds",
+          "description": "Flat folds run down the front of the white silk."
+        },
+        {
+          "x": 36,
+          "y": 34,
+          "label": "Round Sleeve",
+          "description": "The sleeve is gathered softly at the elbow."
+        },
+        {
+          "x": 72,
+          "y": 68,
+          "label": "White Nina Bag",
+          "description": "A round white bag hangs from one single ring."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gabriela Hearst",
+    "designer": "Gabriela Hearst",
+    "era": "2020s",
+    "politics": "Ecology & Resources",
+    "theories": "Ecocriticism (The Anthropocene) | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Leather & Skins | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Gabriela Hearst showed this collection in New York on 10 September 2019. It was announced as the first fashion show that was carbon neutral.\n\nHearst grew up in Uruguay on a family ranch of 17,000 acres. She founded her own label in 2015.\n\nFor the show she worked with the production company Bureau Betak. They used less electricity, less packaging and less transport, and they thought about the food backstage. The hair was done without electric tools. Models who already lived near the city were chosen, so that fewer people had to fly. What was left was counted by the advisers of EcoAct. Hearst then paid for the same amount of carbon to be saved elsewhere, by a project in the counties Embu and Tharaka Nithi in Kenya.\n\nThe clothes were slow in another way. The leather knots on the black trench coat that opened the show needed weeks of handwork in New York. Polished stones appeared as buckles and were even crocheted into silk. A smock dress was sewn from pieces of linen, because linen needs less water than cotton.\n\nThere were 38 looks, and this page shows 16.",
+    "strategy": "Being first is a kind of property, and Hearst bought it at a good moment.\n\nIn January 2019 the investment arm of the luxury group LVMH had taken a minority share in her label. The price was not made public. Such investments usually lie between two and fifteen million euros. It was the first time since Marc Jacobs and Donna Karan that the group had put money into an American fashion house. A store on Madison Avenue was already open.\n\nSo there was money, and there was also a question. Why should anybody need one more maker of beautiful coats? Hearst herself says that she does not make things that people need, because people buy what they desire. This is clever and a little dangerous. If nobody needs it, it should at least do no harm. The carbon neutral show gives the customer exactly this feeling.\n\nThe costs were probably modest. Using fewer lamps and hiring local models even saves money. The offset for one show is small beside the price of a runway production. In return the label got a headline that others could not use again. A few days later the much larger Gucci announced similar plans.\n\nWe found no sales figures that we could check.\n\nOur verdict is that this was honest and excellent business at the same time. The weak side is the word first. Next season others can do it too, and then the coats must be enough again. Luckily they are.",
+    "critique": "Good intentions often make boring clothes. Here they do not.\n\nLook 1 shows why. From far away it is a strict black trench coat. Then it comes closer, and one half of it turns into knotted leather that ends in wild fringe near the floor. The strict and the wild do not fight. They belong to one person. Look 2 repeats the thought in ivory and is even better, because one can see the work.\n\nWe like how little the clothes ask for attention. The blue suit in look 6 has only a belt with a stone, and the yellow dress in look 13 has only its colour. Both would look right in ten years, and in our opinion this is the real contribution to the climate.\n\nThe bags are very good too. They look like small buildings, and one wants to know what is inside.\n\nBut sometimes the quiet becomes sleepy. The white linen of looks 3 and 4 is pleasant and nothing more, and the off shoulder dress in look 7 belongs to a holiday brochure. There is also a polite perfection about the whole show that makes one long for a stain.\n\nAnd we have a doubt about the number that made it famous. A show is a few hours. The flights of the guests, the production of the next collection and the customer with four coats are much heavier. Hearst said that she wanted to set a standard for the industry. As a first step that is fair, and she never claimed it was the last.",
+    "theory": "May one pay for being careless? The American philosopher Michael Sandel is well known for such uncomfortable questions. In the book What Money Can't Buy from 2012 he asks about things that are now for sale, such as the right to put a tonne of carbon into the air. We use a long interview about the book and not the book itself.\n\nSandel has nothing against markets for shoes or bread. But he says that we have moved from having a market economy to being a market society, where everything has a price. Some things change when they are sold. A friend that you pay for is no friend.\n\nIn many kindergartens parents must pay a fine when they come late. You can imagine what happens. Soon the fine feels like a fee, and nobody is ashamed any more.\n\nCarbon is the hard case. Sandel supports a simple tax on emissions. He dislikes it when rich countries buy the right to go on as before, because then the feeling of a shared sacrifice is lost. An offset for a fashion show is a small version of this purchase. New York makes the smoke, and Kenya makes it good again.\n\nYet Hearst does not only pay. She first takes things away, the electric hair tools, the trucks, the flights of some models. That is a sacrifice, even if it is a small one. Look 1 belongs here because its leather was knotted by hand for weeks, and look 12 because its rough stitches stay visible. They say that time is a cost that one cannot send to another country.\n\nSandel would perhaps ask what is left when the headline is gone. If the next show is also quieter and smaller, it was a virtue. If only the invoice comes again, it was a fee."
+  },
+  "vibes": [
+    "handcraft",
+    "soft neutral colours",
+    "statement bags",
+    "relaxed tailoring",
+    "jewellery and metal details"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gabriela-hearst/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gabriela Hearst Spring 2020 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gabriela-hearst",
+      "author": "Nicole Phelps",
+      "date": "2019-09-10"
+    },
+    {
+      "title": "Gabriela Hearst Spring 2020, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-ready-to-wear/gabriela-hearst/slideshow/collection"
+    },
+    {
+      "title": "Gabriela Hearst and the carbon-neutral show",
+      "publication": "CFDA",
+      "type": "article",
+      "url": "https://cfda.com/news/gabriela-hearst-the-carbon-neutral-show",
+      "author": "Jackie Shihadeh",
+      "date": "2019-09-20"
+    },
+    {
+      "title": "Why LVMH's stake in Gabriela Hearst matters",
+      "publication": "CFDA",
+      "type": "article",
+      "url": "https://cfda.com/news/why-lvmhs-stake-in-gabriela-hearst-matters/",
+      "date": "2019-01"
+    },
+    {
+      "title": "Fueling Growth: LVMH Luxury Ventures invests in Gabriela Hearst",
+      "publication": "WWD",
+      "type": "article",
+      "url": "https://www.pressreader.com/usa/wwd-digital-daily/20190115/281479277581641",
+      "author": "Lisa Lockwood",
+      "date": "2019-01-15"
+    },
+    {
+      "title": "What money can't buy, interview with Michael Sandel",
+      "publication": "Dialogue Earth",
+      "type": "interview",
+      "url": "https://dialogue.earth/en/business/6212-what-money-can-t-buy",
+      "author": "Beth Walker",
+      "date": "2013-07-22"
+    }
+  ]
+}

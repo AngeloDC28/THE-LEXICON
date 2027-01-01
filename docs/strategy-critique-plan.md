@@ -254,3 +254,7 @@ outcome is reasoned from what can be seen, and move on.
   dior-couture-ss98, dior-couture-ss03, telfar-ss20, collina-strada-ss20,
   serre-aw19, van-beirendonck-aw14, eckhaus-latta-ss18, mcqueen-aw98).
   268 shows on the new format.
+- 2027-01-01: round 37, ten new shows written in this format from the start
+  (ayissi-ss20, valentino-couture-ss19, anderson-aw13, vetements-ss20,
+  hearst-ss20, gucci-ss23, velez-ss24, wales-bonner-ss17, avavav-aw24,
+  batsheva-aw24). 278 shows on the new format.

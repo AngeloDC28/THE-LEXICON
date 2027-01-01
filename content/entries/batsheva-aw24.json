@@ -1,0 +1,463 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "batsheva-aw24",
+  "title": "Batsheva AW 2024",
+  "subtitle": "Nobody under forty",
+  "year": 2024,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Batsheva Hay cast only women over forty for her New York show. An actress opened it in a black hood, a dancer moved down the runway, and a sweater carried the word hag. Her girlish dresses looked better on them than ever before.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "Black Hood",
+          "description": "The short cape and the hood are one single piece."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Velvet Muff",
+          "description": "Both hands rest in a muff with lace borders."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Velvet Dress",
+          "description": "The narrow dress ends quietly below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Lace Apron",
+          "description": "White lace draws the form of an apron on black."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Round Neckline",
+          "description": "The neckline is open and has no decoration."
+        },
+        {
+          "x": 52,
+          "y": 7,
+          "label": "Hair Bow",
+          "description": "A black bow sits on top of the head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Velvet Flower",
+          "description": "A flower made of velvet closes the belt."
+        },
+        {
+          "x": 39,
+          "y": 28,
+          "label": "Round Sleeve",
+          "description": "The sleeve is gathered softly at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Full Skirt",
+          "description": "Stiff layers below make the velvet skirt stand out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Leopard Muff",
+          "description": "The muff disappears on the dress with the same spots."
+        },
+        {
+          "x": 38,
+          "y": 23,
+          "label": "Ruffled Shoulder",
+          "description": "A wide ruffle stands up over each shoulder."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "False Fur",
+          "description": "The long straight dress is made of soft false fur."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 9,
+          "label": "Fur Hat",
+          "description": "The round hat repeats the spots of the coat."
+        },
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Black Ribbon",
+          "description": "Black velvet ribbon crosses the front of the coat."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Swing Coat",
+          "description": "The short coat is wide and swings at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Knitted Word",
+          "description": "Three white letters are knitted into the black sweater."
+        },
+        {
+          "x": 67,
+          "y": 35,
+          "label": "White Sleeve",
+          "description": "The thick white sleeves belong to a different sweater."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Gathered Skirt",
+          "description": "The wide skirt is pulled up like a curtain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Spotted Hood",
+          "description": "Hood and cape close around the head like a tent."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Grey Leopard",
+          "description": "Grey and black spots cover the smooth velvet."
+        },
+        {
+          "x": 49,
+          "y": 72,
+          "label": "Narrow Skirt",
+          "description": "The slim skirt reaches down to the calves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "High Ruffle",
+          "description": "The collar stands up around the whole neck."
+        },
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Belted Waist",
+          "description": "A belt of the same cloth gathers the dress."
+        },
+        {
+          "x": 45,
+          "y": 67,
+          "label": "Wild Stripes",
+          "description": "White broken stripes run down over the wide skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Many Pearls",
+          "description": "Several rows of pearls and a cross hang in front."
+        },
+        {
+          "x": 37,
+          "y": 22,
+          "label": "Puffed Shoulder",
+          "description": "The sleeve is set high like on an old portrait."
+        },
+        {
+          "x": 49,
+          "y": 74,
+          "label": "Three Ruffles",
+          "description": "Three stiff ruffles make the end of the dress heavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Velvet Bow",
+          "description": "A large black bow lies over the whole chest."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "White Dots",
+          "description": "Big and small dots are printed on the loose dress."
+        },
+        {
+          "x": 50,
+          "y": 92,
+          "label": "Dotted Shoes",
+          "description": "The thick soled shoes have dots as well."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 40,
+          "label": "White Button",
+          "description": "One big button holds all the folds at the hip."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Tight Jersey",
+          "description": "The black jersey fits closely without any decoration."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Swinging Skirt",
+          "description": "The skirt becomes wide and moves with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 31,
+          "label": "Huge Sleeves",
+          "description": "The sleeves are blown up like two pillows."
+        },
+        {
+          "x": 52,
+          "y": 35,
+          "label": "White Piping",
+          "description": "Thin white lines follow the collar and the front."
+        },
+        {
+          "x": 51,
+          "y": 61,
+          "label": "Velvet Skirt",
+          "description": "The blue skirt is narrow under the wide jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 25,
+          "label": "Framed Ruffle",
+          "description": "Black edges draw the line of the big ruffle."
+        },
+        {
+          "x": 47,
+          "y": 48,
+          "label": "Green Brocade",
+          "description": "Flowers are woven into the shining light green cloth."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Black Stockings",
+          "description": "Black stockings and shoes make the green still brighter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Golden Top",
+          "description": "The tight top is covered with small golden sequins."
+        },
+        {
+          "x": 66,
+          "y": 37,
+          "label": "Black Lace",
+          "description": "A little black lace looks out of the sleeves."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Red Satin",
+          "description": "The red satin skirt is gathered into many round folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Silver Ruffle",
+          "description": "A stiff ruffle runs over both shoulders like a collar."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Shining Flowers",
+          "description": "Silver and grey flowers reflect the light of the hall."
+        },
+        {
+          "x": 50,
+          "y": 83,
+          "label": "Ruffled Hem",
+          "description": "One more ruffle ends the long straight dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/batsheva-aw24/batsheva-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 45,
+          "label": "Open Sleeve",
+          "description": "The sleeve opens widely and shows a smooth lining."
+        },
+        {
+          "x": 52,
+          "y": 21,
+          "label": "Gathered Collar",
+          "description": "A small soft collar is gathered at the neck."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Long Velvet",
+          "description": "The dark velvet spreads out over the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Batsheva",
+    "designer": "Batsheva Hay",
+    "era": "2020s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Feminist Theory & the Gaze",
+    "gender": "Womenswear",
+    "materials": "Velvet | Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "New York",
+    "anatomy": "Historical Pastiche",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "On 13 February 2024 Batsheva Hay presented her collection in the Starrett-Lehigh Building in New York. Every model was older than forty.\n\nA small group of musicians played classical music. The dancer Lori Belilove came first and danced along the runway in a black velvet dress. Then the actress Molly Ringwald opened the show itself, in a hood and with her hands in a muff. Amy Fine Collins, who is known for her style, wore a dress with a white lace apron. The photographer Ming Smith was there as well, and so was a neighbour of a friend who was 75 years old.\n\nIn look 6 on this page the designer Victoria Bartlett wears a sweater with the word hag.\n\nHay said that she wanted to see women like herself on the runway. She had been a lawyer before she began her label in 2016. At first she was known for dresses that recalled little girls and the old American countryside.\n\nThis time there was much black velvet, false leopard fur and shining sequins. The flat shoes with dots were made together with the brand Keds.\n\nThe gallery has 36 looks, and this page shows 16.",
+    "strategy": "Who pays for an expensive dress? In most cases it is a woman with her own income, and she is rarely twenty. Fashion knows this and prefers not to talk about it.\n\nHay talked about it, and she did it without a speech. She simply put her possible customers on the runway. The news was out before the show began, so the casting worked as advertising that cost nothing extra.\n\nThe label can use such ideas. Hay had said in 2022 that she had never taken money from investors. She sold through shops and lived to a large part from the simple house dress. Partnerships with larger names, for example five collections with Laura Ashley, brought her style to people who would never pay the full price. The dotted Keds belong to the same plan.\n\nFive weeks later she opened her first own shop, on Elizabeth Street in Manhattan. She promised to stand there often and to ask customers what they would like. After this show that sounds natural, because the customers had already been on stage.\n\nWe found no sales figures.\n\nOur verdict is that the casting was generous and clever, and that the second does not spoil the first. But it must be repeated. If next season belongs to the twenty year olds again, older women will understand that they were a theme. Themes change every six months, and customers can stay for thirty years.",
+    "critique": "Batsheva dresses have always had a small problem. On a very young woman they looked like a costume for a school play. This evening solved it.\n\nLook 9 is the proof. It has a high ruffled collar, puffed sleeves, three rows of ruffles and far too many pearls. On a girl it would be dressing up. Here somebody wears it with a half smile, and it becomes a decision. Look 11 is the other side, a plain black jersey dress with one large white button on the hip. It has nothing of the nursery any more, and it is the best design in the show.\n\nWe also love look 13, a light green coat dress with a frill and black edges. It is a little mad, and it is worn with complete calm.\n\nLook 6 is the one that everybody photographed. The word on the sweater is an insult for old women, and it is knitted there as neatly as a name on a school jumper. The joke is good because it is worn and not explained. We would have been content with one such joke, and it is indeed only one.\n\nSome things do not work. The leopard fur with the same fur as a hat and as shoes, in look 5, is a cushion. The red skirt in look 14 is gathered so many times that it cannot decide what it wants to be.\n\nBut we looked at faces in this show and not only at hems, and that happens to us seldom.",
+    "theory": "Is there an age at which one must stop wearing red shoes? Julia Twigg, a British sociologist, went and asked. For her project on clothes and age she interviewed women between 55 and 81, and in 2013 she published Fashion and Age. We use the page of her university project and a long review of the book.\n\nTwigg found that age works like a strict mother inside the head. Women may know a great deal about fashion and have the money for it, and still a voice says that this is too short, too bright or too young. The clothes offered to them become boxes in quiet colours. Fashion, she writes, is for the young, and age slowly rubs it away. At the same time many women resist, and dress is one of the places where they do it.\n\nGo through any department store, and you will see it. The music becomes softer, the light becomes kinder, and the trousers get an elastic waist.\n\nHay turns the order around. She takes the very things that are forbidden after a certain birthday, because she wants to know who forbade them. Look 2 has a short dress with a lace apron, a joke that one allows only to young women. Look 12 is a velvet suit in a blue that can be seen from the other side of the street, and its sleeves take up a lot of room. Nobody here becomes quiet.\n\nAnother scholar who read the book noted a limit. All the women whom Twigg interviewed were white. The runway was more mixed than that, but it had limits of its own. Most of the women on it were slim, and several were famous. To be old and seen is easier when one was seen before.\n\nThe word in look 6 remains the shortest answer. A hag is a woman who is no longer useful as a picture. Put her on a runway, and the word has nothing left to hold."
+  },
+  "vibes": [
+    "unexpected casting",
+    "animals and nature",
+    "romance",
+    "performance on the runway",
+    "collaborations"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/batsheva/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Batsheva Fall 2024 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/batsheva",
+      "author": "Laia Garcia-Furtado",
+      "date": "2024-02-13"
+    },
+    {
+      "title": "Batsheva Fall 2024, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/batsheva/slideshow/collection"
+    },
+    {
+      "title": "Batsheva Hay on her vision-board goal of becoming the next Laura Ashley",
+      "publication": "Glossy",
+      "type": "interview",
+      "url": "https://www.glossy.co/fashion/batsheva-hay-on-her-vision-board-goal-of-becoming-the-next-laura-ashley/",
+      "author": "Jill Manoff",
+      "date": "2022-04-27"
+    },
+    {
+      "title": "Batsheva Hay, who tapped models over 40 for her NYFW show",
+      "publication": "Cultured",
+      "type": "interview",
+      "url": "https://culturedmag.com/article/2024/02/14/batsheva-hay-nyfw-style/",
+      "date": "2024-02-14"
+    },
+    {
+      "title": "Batsheva unveils first retail store on Elizabeth Street",
+      "publication": "CFDA",
+      "type": "article",
+      "url": "https://cfda.com/news/batsheva-unveils-first-retail-store-on-elizabeth-street/",
+      "date": "2024-03-26"
+    },
+    {
+      "title": "Clothing, Age and the Body",
+      "publication": "University of Kent",
+      "type": "article",
+      "url": "https://research.kent.ac.uk/caa/projects/clothing-age-and-the-body/",
+      "author": "Julia Twigg"
+    },
+    {
+      "title": "Fashion and Age: Dress, the Body and Later Life, by Julia Twigg, book review",
+      "publication": "Times Higher Education",
+      "type": "article",
+      "url": "https://www.timeshighereducation.com/books/fashion-and-age-dress-the-body-and-later-life-by-julia-twigg/2007341.article",
+      "author": "Cheryl Buckley",
+      "date": "2013-09-19"
+    }
+  ]
+}

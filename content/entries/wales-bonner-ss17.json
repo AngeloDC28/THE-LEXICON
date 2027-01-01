@@ -1,0 +1,452 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "wales-bonner-ss17",
+  "title": "Wales Bonner SS 2017",
+  "subtitle": "A coronation in a white room",
+  "year": 2017,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Grace Wales Bonner was 25 when she showed alone for the first time. Her London collection Ezekiel remembered the day in 1930 when Haile Selassie was crowned emperor of Ethiopia. Small capes, long coats and a few shells made young men look royal.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "One Line of Buttons",
+          "description": "Flat buttons close the white coat down the middle."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Fine Necklace",
+          "description": "A thin necklace lies in the round open neckline."
+        },
+        {
+          "x": 47,
+          "y": 65,
+          "label": "Wide Skirt",
+          "description": "The coat opens below the hip like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Short Cape",
+          "description": "The small cape covers the shoulders and ends above the waist."
+        },
+        {
+          "x": 56,
+          "y": 26,
+          "label": "White Embroidery",
+          "description": "White signs are embroidered on the white wool."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Ivory Trousers",
+          "description": "Narrow ivory trousers begin high and fall straight."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Very Wide Shirt",
+          "description": "The shirt is long and as wide as a tent."
+        },
+        {
+          "x": 51,
+          "y": 20,
+          "label": "Tied Neck",
+          "description": "A thin ribbon closes the deep opening at the neck."
+        },
+        {
+          "x": 50,
+          "y": 3,
+          "label": "Round Straw Hat",
+          "description": "The black hat throws a shadow over the face."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "High Jacket",
+          "description": "The narrow jacket is closed high above the waist."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Split Kilt",
+          "description": "The pleated black skirt opens at the knee."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "White Socks",
+          "description": "Long white socks are worn with flat black shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 23,
+          "label": "Large White Scarf",
+          "description": "Starched white cloth is tied loosely at the neck."
+        },
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Short Sleeve",
+          "description": "The sleeve is cut short and shows the wrist."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Pressed Pleats",
+          "description": "Exact pleats make the skirt swing like an accordion."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 36,
+          "label": "Blue Black Satin",
+          "description": "The long satin coat changes between blue and black."
+        },
+        {
+          "x": 45,
+          "y": 23,
+          "label": "Crossed Front",
+          "description": "The coat closes to one side with few buttons."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Bell Shape",
+          "description": "From the waist down the coat becomes wide."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Shining Vinyl",
+          "description": "The smooth black vinyl reflects the whole room."
+        },
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Red Lines",
+          "description": "Two red lines follow the border of the collar."
+        },
+        {
+          "x": 49,
+          "y": 73,
+          "label": "White Pleats",
+          "description": "A white pleated hem looks out below the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 18,
+          "label": "Striped Collar",
+          "description": "A knitted collar in warm stripes sits on the leather."
+        },
+        {
+          "x": 64,
+          "y": 31,
+          "label": "Leather Jacket",
+          "description": "The short jacket has zips like one for motorcycles."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Ivory Waistcoat",
+          "description": "Under the leather there is a formal ivory waistcoat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Red Stripes",
+          "description": "Thin red stripes run around the tight dark knit."
+        },
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Studded Belt",
+          "description": "A wide belt with silver studs holds the waist."
+        },
+        {
+          "x": 56,
+          "y": 63,
+          "label": "Padded Knees",
+          "description": "Shining patches are set on the knees of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Turned Shirt",
+          "description": "The white shirt is pulled to one side and folded."
+        },
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Gathered Cuff",
+          "description": "The sleeve ends early in a wide soft cuff."
+        },
+        {
+          "x": 45,
+          "y": 66,
+          "label": "Cropped Trousers",
+          "description": "The black trousers end well above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 28,
+          "label": "Rows of Shells",
+          "description": "Small shells run over the cape in slanted lines."
+        },
+        {
+          "x": 51,
+          "y": 25,
+          "label": "Crochet Front",
+          "description": "White crochet work lies along the opening of the cape."
+        },
+        {
+          "x": 54,
+          "y": 40,
+          "label": "Coloured Band",
+          "description": "A band in red and yellow marks the high waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Silk Shirt",
+          "description": "The ivory silk shirt is as long as a dress."
+        },
+        {
+          "x": 45,
+          "y": 64,
+          "label": "Leather Trousers",
+          "description": "Black leather trousers are cut off below the knee."
+        },
+        {
+          "x": 49,
+          "y": 86,
+          "label": "Knitted Socks",
+          "description": "White knitted socks fill the space above the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Long Frock Coat",
+          "description": "The black coat reaches far below the knees."
+        },
+        {
+          "x": 52,
+          "y": 20,
+          "label": "High White Collar",
+          "description": "A white collar stands up straight to the chin."
+        },
+        {
+          "x": 34,
+          "y": 49,
+          "label": "Turned Cuffs",
+          "description": "Large white cuffs are folded over the black sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 35,
+          "label": "Velvet Jacket",
+          "description": "Dark blue velvet catches the light in every fold."
+        },
+        {
+          "x": 51,
+          "y": 42,
+          "label": "Narrow Waist",
+          "description": "The jacket is cut close to the body at the waist."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Velvet Trousers",
+          "description": "The trousers are long, slim and made of velvet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Silver Flowers",
+          "description": "Silver embroidery is set in three rows like medals."
+        },
+        {
+          "x": 51,
+          "y": 15,
+          "label": "Coloured Border",
+          "description": "The standing collar has a border in warm colours."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Black Skirt",
+          "description": "A simple black skirt leaves the jacket all attention."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/wales-bonner-ss17/wales-bonner-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 29,
+          "label": "Hanging Medal",
+          "description": "Small golden pieces hang from a ring on the chest."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Striped Waistband",
+          "description": "The coloured band shows between jacket and trousers."
+        },
+        {
+          "x": 38,
+          "y": 31,
+          "label": "Cropped Jacket",
+          "description": "The black jacket ends high like one for a ceremony."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Wales Bonner",
+    "designer": "Grace Wales Bonner",
+    "era": "2010s",
+    "politics": "Colonialism & Diaspora | Race & Representation",
+    "theories": "Globalisation and Diaspora | Narrative Curation",
+    "gender": "Menswear | Womenswear",
+    "materials": "Wool & Tweed | Velvet | Plastics, Vinyl & Rubber",
+    "geography": "London",
+    "anatomy": "Linear Elongation | Historical Pastiche",
+    "format": "Runway",
+    "moment": "Debut"
+  },
+  "notes": {
+    "provenance": "On 12 June 2016 Grace Wales Bonner showed her first collection alone in London. Before that she had been part of two programmes for young designers, Fashion East and MAN.\n\nShe was born in London and has an English mother and a Jamaican father. Her grandfather was a tailor. She finished her studies in 2014.\n\nThe collection was called Ezekiel. It was dedicated to the year 1930, when Haile Selassie became emperor of Ethiopia. The house describes a journey between the Caribbean and East Africa. It names suits of mohair, starched white shirts, pleated kilts that open at the knee, black vinyl and ivory coats. The collars of crochet remember the handwork in Caribbean homes. Small palm trees of crystal were placed on the joints of the clothes.\n\nThere were a few looks for women too, because shops had already sold her menswear to them.\n\nSome days after the show she won a prize of 300,000 euros from the luxury group LVMH.\n\nThe archive has 24 looks. This page shows 16.",
+    "strategy": "Three hundred thousand euros is a small amount for a big company. For a label with one real show behind it, it is everything.\n\nWales Bonner won the LVMH Prize in June 2016. With such money one can hire people, pay a pattern cutter and order cloth before the shops have paid. The date was lucky too. The jury and the buyers saw a finished collection, a clear story and a designer who did not need to shout.\n\nWhat could be sold? Strange as it sounds, almost all of it. The white shirts, the black trousers and the narrow coats are clothes for real days. The shells and the crystals sit on a few pieces and give the rest their shine. A shop in New York had bought her work since the autumn of 2015, and private customers came to her as well, many of them women. She reacted quickly and put looks for women on the runway.\n\nThere is a risk in this beauty. Hand sewn beads and difficult tailoring are expensive, and a small team cannot make much of them. She could easily have become a designer for museums.\n\nWe found no sales figures for this season.\n\nOur verdict is that the show did its work perfectly. It turned a talented graduate into a house with its own world. Everything that she sold later, even sports shoes, draws its value from the seriousness of these first 24 looks.",
+    "critique": "Very young designers usually want to show everything that they can do. Wales Bonner shows what she can leave out.\n\nLook 1 is a long white coat with one line of buttons. The neck is free, a small necklace lies there, and nothing else happens. It is enough to make the room quiet. Look 3 adds a round black hat and a shirt that is far too wide, and we see a preacher, a farmer and a prince at the same time.\n\nThe tailoring is not perfect, and that does not disturb us. Some jackets pull a little at the button. What counts is the height. Everything is cut high and narrow, and the young men stand in it as if somebody had just called their name.\n\nOur favourite is look 11. Rows of shells run over a small black cape like the lights of a city seen from a plane. Look 15 does the same with silver on a black jacket, and it is the only look that is almost too rich.\n\nThe leather jacket in look 8 and the shiny black coat in look 7 bring a bit of street into the church. They are needed. Without them the collection would be so well behaved that one would be afraid to touch it.\n\nIs it too serious? Perhaps. Nobody laughs in this emperor's garden. But we have seen so many shows that treated African history as a pattern for a shirt. Here somebody treats it as a family album, and turns the pages slowly.",
+    "theory": "How does an emperor in Ethiopia become holy for poor people in Jamaica? Barry Chevannes, a sociologist from Jamaica, answered this question in 1994 with the book Rastafari: Roots and Ideology. We have read a review and the description of the publisher, and not the book.\n\nChevannes sat down with old believers and let them tell their lives. In the years before 1930 many people in Jamaica had listened to Marcus Garvey, who told Black people to look towards Africa with pride. Then pictures of a coronation arrived. A Black man sat on a throne. For the first Rastafarians this was the sign they had been waiting for. They understood their life in Jamaica as exile, and Africa, above all Ethiopia, as the home to which they would return.\n\nEveryone who has moved far away knows a small form of this. The village one left becomes more beautiful each year, and in the end it exists only in the head. But it still tells us how to live.\n\nWales Bonner works with this double place. Look 2 fits because the white cape is church dress and royal dress at once, and one cannot separate the two. In look 16 a cluster of small hanging pieces is pinned to a strict black jacket like an order from a country that gives its own medals. The coloured band at the waist returns in looks 11 and 15 and holds the English suit together from inside.\n\nOne should add a doubt. Haile Selassie was a ruler with great power, and the people who lived under him did not all see a saviour. The collection does not speak about that. It follows the dream and not the government.\n\nChevannes would probably understand. He did not ask if the believers were right about Ethiopia. He asked what the belief did for them. It allowed them to stand upright, and that is precisely what these coats do."
+  },
+  "vibes": [
+    "first ever show",
+    "sharp tailoring",
+    "black and white",
+    "hometown and heritage",
+    "handcraft"
+  ],
+  "photo_credit": "Marcus Tondo / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-menswear/wales-bonner/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Wales Bonner Spring 2017 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-menswear/wales-bonner",
+      "author": "Alexander Fury",
+      "date": "2016-06-12"
+    },
+    {
+      "title": "Wales Bonner Spring 2017 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-menswear/wales-bonner/slideshow/collection"
+    },
+    {
+      "title": "Ezekiel, Spring Summer 2017",
+      "publication": "Wales Bonner",
+      "type": "press-release",
+      "url": "https://walesbonner.com/pages/ezekiel"
+    },
+    {
+      "title": "Grace Wales Bonner",
+      "publication": "The Gentlewoman",
+      "type": "interview",
+      "url": "https://thegentlewoman.co.uk/library/grace-wales-bonner"
+    },
+    {
+      "title": "Rastafari: Roots and Ideology, review",
+      "publication": "Kirkus Reviews",
+      "type": "article",
+      "url": "https://www.kirkusreviews.com/book-reviews/a/barry-chevannes-2/rastafari-roots-and-ideology/"
+    },
+    {
+      "title": "Rastafari: Roots and Ideology",
+      "publication": "Syracuse University Press",
+      "type": "article",
+      "url": "https://press.syr.edu/supressbooks/469/rastafari/",
+      "date": "1994-12"
+    }
+  ]
+}

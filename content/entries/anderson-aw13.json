@@ -1,0 +1,476 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "anderson-aw13",
+  "title": "JW Anderson AW 2013",
+  "subtitle": "The shorts that would not go away",
+  "year": 2013,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Jonathan Anderson sent men onto a London runway in shorts with a frilled edge and riding boots with a ruffle at the knee. A newspaper was shocked, friends argued, and eight months later a large luxury group bought a share of his label.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-01.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Smooth Thick Top",
+          "description": "The thick beige cloth keeps its shape without visible seams."
+        },
+        {
+          "x": 47,
+          "y": 57,
+          "label": "Frilled Shorts",
+          "description": "A stiff frill runs around the edge of the shorts."
+        },
+        {
+          "x": 39,
+          "y": 72,
+          "label": "Ruffled Boots",
+          "description": "A leather ruffle ends the boot just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 18,
+          "label": "Gathered Collar",
+          "description": "Small folds begin directly below the standing collar."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "White Shorts",
+          "description": "Top and shorts are cut from the same pale cloth."
+        },
+        {
+          "x": 44,
+          "y": 83,
+          "label": "Riding Boots",
+          "description": "Black boots give the soft outfit a hard end."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Black Top",
+          "description": "In black the same top looks like a uniform."
+        },
+        {
+          "x": 32,
+          "y": 56,
+          "label": "Standing Frill",
+          "description": "The frill stands away from the leg like a small shelf."
+        },
+        {
+          "x": 53,
+          "y": 73,
+          "label": "Leather Ruffle",
+          "description": "The ruffle on the boot repeats the frill above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Pinstripes",
+          "description": "The stripes of a banker run down a short coat."
+        },
+        {
+          "x": 42,
+          "y": 43,
+          "label": "Straight Pocket",
+          "description": "A flat pocket is placed exactly like on a suit."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Black Boots",
+          "description": "The boots take the place of the missing trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Royal Blue Coat",
+          "description": "The blue wool coat is simple and perfectly cut."
+        },
+        {
+          "x": 58,
+          "y": 19,
+          "label": "Narrow Lapel",
+          "description": "Small lapels lie flat on the chest like on a jacket."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Same Boots",
+          "description": "Again the coat ends where the boots almost begin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Tight Knit",
+          "description": "The white sweater is as close as a second skin."
+        },
+        {
+          "x": 41,
+          "y": 46,
+          "label": "Folded Cloth",
+          "description": "Grey cloth hangs down from the waist like open flaps."
+        },
+        {
+          "x": 55,
+          "y": 69,
+          "label": "Grey Trousers",
+          "description": "The lower half of the look is an ordinary suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Mustard Sweater",
+          "description": "Fine folds are pressed into the front of the knit."
+        },
+        {
+          "x": 60,
+          "y": 53,
+          "label": "Loose Panel",
+          "description": "A pinstriped panel falls over the hip on each side."
+        },
+        {
+          "x": 52,
+          "y": 71,
+          "label": "Striped Trousers",
+          "description": "Below the panels the trousers are straight and serious."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "High Collar",
+          "description": "The blue shirt is closed tightly around the neck."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Long Shirt",
+          "description": "The shirt is long enough to be a dress."
+        },
+        {
+          "x": 65,
+          "y": 53,
+          "label": "White Gloves",
+          "description": "White gloves with a small frill cover both hands."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 30,
+          "label": "Grey Dot",
+          "description": "One big grey circle fills the white sweater."
+        },
+        {
+          "x": 31,
+          "y": 47,
+          "label": "Ribbed Cuffs",
+          "description": "The thick knit is held by wide and firm cuffs."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Narrow Trousers",
+          "description": "Grey wool trousers are short enough to show the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Blue Dot",
+          "description": "The same sweater is repeated with a blue circle."
+        },
+        {
+          "x": 45,
+          "y": 45,
+          "label": "Straight Hem",
+          "description": "The sweater ends in one clean line at the hip."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Pressed Crease",
+          "description": "A sharp crease runs down the front of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 22,
+          "label": "White Collar",
+          "description": "A large white collar lies open on the orange coat."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Belt with Buckle",
+          "description": "The belt is made from the same smooth cloth."
+        },
+        {
+          "x": 45,
+          "y": 57,
+          "label": "Orange Coat",
+          "description": "The thick coat falls straight and has almost no folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "No Collar",
+          "description": "The pale blue coat has no collar and no buttons."
+        },
+        {
+          "x": 36,
+          "y": 46,
+          "label": "Soft Mohair",
+          "description": "The wool is light and a little hairy on top."
+        },
+        {
+          "x": 52,
+          "y": 63,
+          "label": "Overlapping Front",
+          "description": "One half of the coat lies loosely over the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Garden Fence",
+          "description": "A white picket fence is knitted into the black sweater."
+        },
+        {
+          "x": 48,
+          "y": 49,
+          "label": "Very Short Shorts",
+          "description": "The shorts are hardly longer than the thick sweater."
+        },
+        {
+          "x": 50,
+          "y": 15,
+          "label": "Shirt Collar",
+          "description": "A white shirt collar makes the look polite again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Camel Coat",
+          "description": "A classic camel coat is shown without any change."
+        },
+        {
+          "x": 60,
+          "y": 43,
+          "label": "Flap Pocket",
+          "description": "The flat pocket is the only detail on the front."
+        },
+        {
+          "x": 56,
+          "y": 71,
+          "label": "Ruffle Below",
+          "description": "Under the quiet coat the ruffled boots appear again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Speckled Knit",
+          "description": "Blue and white threads are mixed in the thin sweater."
+        },
+        {
+          "x": 47,
+          "y": 46,
+          "label": "High Black Shorts",
+          "description": "The shorts begin high and stand away from the legs."
+        },
+        {
+          "x": 29,
+          "y": 46,
+          "label": "White Cuffs",
+          "description": "White cuffs and a white collar frame the knit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/anderson-aw13/anderson-aw13-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Leather Tunic",
+          "description": "A smooth piece of leather hangs down like an apron."
+        },
+        {
+          "x": 60,
+          "y": 50,
+          "label": "Side Pleats",
+          "description": "Black pleats at the side let the tunic move."
+        },
+        {
+          "x": 45,
+          "y": 83,
+          "label": "Boots Again",
+          "description": "The boots connect this look with the opening of the show."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "JW Anderson",
+    "designer": "Jonathan Anderson",
+    "era": "2010s",
+    "politics": "Gender & Fluidity",
+    "theories": "Gender Deconstruction",
+    "gender": "Menswear",
+    "materials": "Wool & Tweed | Leather & Skins | Knit & Jersey",
+    "geography": "London",
+    "anatomy": "Tailored Rigidity",
+    "format": "Runway",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "In January 2013 Jonathan Anderson showed menswear for his label J.W. Anderson in London. He had started the label in 2008, but he called this only his second real menswear collection.\n\nThe show opened with a set in one colour. The top had a small gathered collar, the shorts ended in a wide frill, and the black riding boots had a ruffle just below the knee. The cloth was thick and smooth, a little like the material of a diving suit, and one could not see how it was closed.\n\nLater came coats in camel, royal blue and pinstripe, mohair coats without collars in pale blue, and sweaters with a large dot or a white garden fence. One model wore a leather tunic like an apron.\n\nPeople did not agree about it. A student writer in Manchester showed the pictures to friends, and they were divided. A popular British newspaper printed shocked reports about Anderson's menswear in these seasons. Another writer defended him and asked why the same paper enjoys footballers without a shirt.\n\nAnderson said later that he had never tried to be controversial.\n\nThe archive has 36 looks, and we show 16.",
+    "strategy": "Nobody builds a business on frilled shorts for men. But one can build a name on them, and a name can be sold.\n\nAnderson understood the difference very well. He said at the time that there can be a big distance between shopping and clothing. The shorts were for the photographs. Behind them stood things that a man would really buy, for example a royal blue coat, a camel coat and a sweater with a dot. Whoever came to laugh saw the coats too.\n\nThe timing helped. In February 2013 his collection for the high street chain Topshop came out and sold quickly. So within a few weeks he was the man with the strangest show in London and the man whose sweater a student could afford.\n\nIn September of the same year the group LVMH bought a share of the label. Anderson kept the majority, and he also became creative director of Loewe, an old Spanish leather house. He was 29. A group like this does not look for the designer who sells the most shirts. It looks for somebody who can make an old house interesting again, and a shocked newspaper is a kind of proof.\n\nWe found no sales figures for the collection itself.\n\nOur verdict is that this was one of the cheapest and most useful scandals of the decade. It cost some ruffles. The risk was that he would be remembered only for them, and Loewe saved him from that.",
+    "critique": "Laughing about look 1 is easy. We would like to do something more difficult and look at it.\n\nThe shorts are well made. The frill is not soft and sweet, it stands out like the edge of a metal bell. The top has hardly any seams and covers the chest like armour. And then there are bare knees. The outfit is strict above and defenceless below, and this is why it makes people nervous. It has little to do with a woman's dress.\n\nThe coats are the other half of the joke. Look 5 is so blue and so correct that any banker could wear it, if only he could forget the boots. Look 12 wraps the body in pale blue wool without one button, and we think it is the most beautiful piece of the day.\n\nNot everything works. The high trousers with the cloth folded down in looks 6 and 7 look like an accident in a changing room. The leather tunic in look 16 is stiff and has no secret.\n\nWhat we like most is the face of the whole thing. Nobody winks. The hair is combed flat, and the walk is slow and serious. If the models had smiled, it would have been a party trick. Because they do not, one begins to ask oneself why a ruffle should belong to anybody.\n\nTen years later men wear much stranger things, and nobody writes to the newspaper.",
+    "theory": "Marjorie Garber teaches literature at Harvard, and in 1992 she published Vested Interests, a thick book about people who wear the clothes of the other sex. We know it from a detailed chapter summary and a short notice, not from our own full reading.\n\nHer main idea is called category crisis. We like to sort the world into boxes, men and women, rich and poor, holy and not holy. Clothes are the labels on the boxes. When somebody wears the wrong label, the order shakes, and not only the order of men and women. Garber says that such a person often appears where another border is also in danger. She reminds us of old laws that told each class what it was allowed to wear.\n\nThe signs on toilet doors show how simple the labels are. One figure has a triangle, the other has two legs, and the whole world knows where to go.\n\nLook 2 causes such a crisis because it mixes the labels on one body. Riding boots belong to officers, frills belong to little girls, and short trousers belong to schoolboys. In look 8 a shirt becomes a dress only because nobody added trousers, and white gloves make it almost a ceremony. Nobody is dressed as a woman here. That is exactly the disturbing part, because there is no new box to put him in.\n\nOne should be careful with the theory. Garber writes mostly about people who cross a border completely, on stage and in life, and some of them paid a high price. A model takes his boots off after ten minutes.\n\nBut the angry newspaper proves her point. If a ruffle were only a ruffle, nobody would have been upset. People were defending a border, and the border was only as wide as a ruffle."
+  },
+  "vibes": [
+    "short and tight",
+    "statement shoes",
+    "bold colour",
+    "sharp tailoring",
+    "unexpected materials"
+  ],
+  "photo_credit": "Yannis Vlamos / InDigital / GoRunway",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2013-menswear/j-w-anderson/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "J.W. Anderson Fall 2013 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2013-menswear/j-w-anderson",
+      "author": "Jo-Ann Furniss",
+      "date": "2013-01-08"
+    },
+    {
+      "title": "J.W. Anderson Fall 2013 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2013-menswear/j-w-anderson/slideshow/collection"
+    },
+    {
+      "title": "Profile: J.W. Anderson",
+      "publication": "The Mancunion",
+      "type": "article",
+      "url": "https://mancunion.com/2013/02/18/profile-j-w-anderson/",
+      "date": "2013-02-18"
+    },
+    {
+      "title": "LCM: J.W. Anderson AW13",
+      "publication": "Boys by Girls",
+      "type": "review",
+      "url": "https://boysbygirls.co.uk/news/lcm-j.w.-anderson-aw13",
+      "date": "2013-01-16"
+    },
+    {
+      "title": "Opinion: sexuality without the sex",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/17170/1/opinion-sexuality-without-the-sex",
+      "author": "Susie Lau",
+      "date": "2013-09"
+    },
+    {
+      "title": "J.W. Anderson: I will never see fashion as an art form",
+      "publication": "Dazed",
+      "type": "interview",
+      "url": "https://www.dazeddigital.com/fashion/article/17128/1/j-w-anderson-i-will-never-see-fashion-as-an-art-form",
+      "author": "Isabella Burley",
+      "date": "2013-09"
+    },
+    {
+      "title": "LVMH acquires J.W. Anderson and names the designer creative director for Loewe",
+      "publication": "The Daily Front Row",
+      "type": "article",
+      "url": "https://fashionweekdaily.com/lvmh-acquires-j-w-anderson-and-names-the-designer-creative-director-for-loewe/",
+      "date": "2013-09-25"
+    },
+    {
+      "title": "A window on vast changes in perceptions of cross-gender clothing and performance, summary of Vested Interests",
+      "publication": "Alpennia",
+      "type": "article",
+      "url": "https://alpennia.com/node/5804"
+    },
+    {
+      "title": "Vested Interests: Cross-Dressing and Cultural Anxiety",
+      "publication": "Publishers Weekly",
+      "type": "article",
+      "url": "https://www.publishersweekly.com/9780415900720"
+    }
+  ]
+}

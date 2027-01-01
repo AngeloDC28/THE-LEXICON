@@ -1,0 +1,232 @@
+{
+  "id": "vetements-ss20",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements/slideshow/collection",
+    "credit": "Filippo Fior / Gorunway.com",
+    "ids": [
+      "5d0bd9379042d229b9ad77e9",
+      "5d0bd9d1854347511fdfc2e3",
+      "5d0bd9c4d5df957449a6d873",
+      "5d0bd9cacfd16d4452c5ea46",
+      "5d0bdb17a751bc70b1ed5697",
+      "5d0bdb1e5061e77f168c7787",
+      "5d0bdb25c02906514647b64e",
+      "5d0bdb325061e70dac8c7789",
+      "5d0bdb3fcfd16d2774c5ea49",
+      "5d0bdb468543477a4fdfc2e7",
+      "5d0bdb38db86834dac339cda",
+      "5d0bdbabcfd16d8a5ac5ea4c",
+      "5d0bdbb2afaeea10bc5e4191",
+      "5d0bdbb8d5df9565c7a6d877",
+      "5d0bdc3bafaeea51ef5e4193",
+      "5d0bdc42c02906c1fc47b650",
+      "5d0bdc4947f2c23972fbfb7c",
+      "5d0bdd1c5061e739738c778c",
+      "5d0bdd23a751bcbb04ed569a",
+      "5d0bdd15db86830974339cde",
+      "5d0bdd0ecfd16d8672c5ea4e",
+      "5d0bdd3ccfd16d2f62c5ea50",
+      "5d0bdd42afaeea446d5e4196",
+      "5d0bdd6fcfd16d2dc2c5ea52",
+      "5d0bdd67eab5896b2855a389",
+      "5d0bddf0cfd16de859c5ea55",
+      "5d0bde88db8683f0a2339ce1",
+      "5d0bde82d5df953645a6d879",
+      "5d0bdeeb47f2c20ab8fbfb7f",
+      "5d0bdef29042d23016ad77ef",
+      "5d0bdf1bcfd16d7d5bc5ea58",
+      "5d0be2f7d4c3e94389210ef0",
+      "5d0bdf23a751bc47dbed569c",
+      "5d0bdfcb5061e7c0c08c778e",
+      "5d0bdfc4854347e387dfc2ea",
+      "5d0bdfe95061e76e828c7790",
+      "5d0bdff1db86836d82339ce4",
+      "5d0be069cdcf851cc4de11c8",
+      "5d0be070eab589767655a38b",
+      "5d0be078a751bc114eed569f",
+      "5d0be07f5061e762ec8c7792",
+      "5d0be0c347f2c2c592fbfb81",
+      "5d0be0bcd4c3e98274210eeb",
+      "5d0be12adb868300b7339ce8",
+      "5d0be123db86833408339ce6",
+      "5d0be13ddb86838d04339cea",
+      "5d0be136d4c3e9b0c2210eed",
+      "5d0be191cfd16d7d9dc5ea5b",
+      "5d0be1819042d25977ad77f4",
+      "5d0be188afaeeae1955e4199",
+      "5d0be1a3db868365d4339cec",
+      "5d0be19cafaeea0a205e419b",
+      "5d0be1b2afaeeaef035e419d",
+      "5d0be1abeab5893d1d55a38e"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "cc87c507c727c9abc9cbcf078f078e0686468ec62a1ee09f409b84dbc0d320c3"
+    },
+    {
+      "look": 2,
+      "h": "c9327914738e66427c667a660a45d925c9e7d6e84ea1fce9f468fa60d840f680"
+    },
+    {
+      "look": 4,
+      "h": "c18a698a638526817c2158b14cc38e83de438667c4e06de7e164e4615878d878"
+    },
+    {
+      "look": 5,
+      "h": "8848a588a79884588490869902985a9859995ce150e4fee49468ec6062601860"
+    },
+    {
+      "look": 7,
+      "h": "3a3291f2314e339633963346a34623462f4e27ce56bf21fee1f8ea606260a9b4"
+    },
+    {
+      "look": 8,
+      "h": "f8241134319c32d433c42304830466046e4c2716371b647ce868e8e0c060d935"
+    },
+    {
+      "look": 10,
+      "h": "c4ae718a3383360637c03f922992a90a4a486e446e646e60be657a3571b0b1c0"
+    },
+    {
+      "look": 14,
+      "h": "ec48398a118636c53ea13dd18dd32ee3274323402b485b0e7b0cf350e558a320"
+    },
+    {
+      "look": 15,
+      "h": "8ccc33c73307332933a1b28183012211264126413e4379667068b4e0e4e06160"
+    },
+    {
+      "look": 17,
+      "h": "29223ba6338637862ca68d245b267b5673527341334eedcaebc8e780d984db85"
+    },
+    {
+      "look": 19,
+      "h": "4e484b074b0acec26ee26ec60e870ec306cf0f4ec35fe31cf310730a730ac709"
+    },
+    {
+      "look": 21,
+      "h": "3cc965e2658b658a618271026b036bc30f449b4ef689e4c0ec646ce42665646d"
+    },
+    {
+      "look": 23,
+      "h": "09b1398e338a36e225422b665ba64b224ab25a92f3927299b219d9985b101b30"
+    },
+    {
+      "look": 25,
+      "h": "e4cc39c539e339ac398c398cab048a486a486e446e402e48f7437522b1b4e4c0"
+    },
+    {
+      "look": 29,
+      "h": "498a398b310d76c17ec1293303a344634c6b5460766bf6c4f4b1fcd069304344"
+    },
+    {
+      "look": 36,
+      "h": "8cd08d3889080f080d099b199924b9c868c86a206a24e64a3a606a58db449575"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Demna Gvasalia.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements",
+        "https://www.dazeddigital.com/fashion/article/46075/1/demna-gvasalia-leaving-vetements-opinion"
+      ]
+    },
+    {
+      "claim": "The show was held on 20 June 2019 in the McDonald's on the Champs Élysées, and the models came in from a truck on the street.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements",
+        "https://www.yahoo.com/lifestyle/vetements-mixed-fast-food-fast-131131565.html"
+      ]
+    },
+    {
+      "claim": "Invitations were printed on condoms and the notes on napkins.",
+      "in": "provenance",
+      "sources": [
+        "https://i-d.co/article/vetements-paris-fashion-week-menswear-spring-summer-20-mcdonalds",
+        "https://www.yahoo.com/lifestyle/vetements-mixed-fast-food-fast-131131565.html"
+      ]
+    },
+    {
+      "claim": "The uniforms were based on Russian police clothing.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements"
+      ]
+    },
+    {
+      "claim": "A sticker said Hello I am Capitalism and a red cap said For Rent.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements"
+      ]
+    },
+    {
+      "claim": "The patchwork dresses used leftover Vetements fabrics, and the tattoos were printed hosiery.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements",
+        "https://www.yahoo.com/lifestyle/vetements-mixed-fast-food-fast-131131565.html"
+      ]
+    },
+    {
+      "claim": "Gvasalia left the label in September 2019, and his brother Guram went on with it as a collective.",
+      "in": "provenance and strategy",
+      "sources": [
+        "https://www.dazeddigital.com/fashion/article/46075/1/demna-gvasalia-leaving-vetements-opinion"
+      ]
+    },
+    {
+      "claim": "Jeans cost about a thousand pounds and quantities were kept scarce.",
+      "in": "strategy",
+      "sources": [
+        "https://www.dazeddigital.com/fashion/article/46075/1/demna-gvasalia-leaving-vetements-opinion"
+      ]
+    },
+    {
+      "claim": "The label is based in Zurich.",
+      "in": "strategy",
+      "sources": [
+        "https://i-d.co/article/vetements-paris-fashion-week-menswear-spring-summer-20-mcdonalds",
+        "https://www.yahoo.com/lifestyle/vetements-guram-gvasalia-buyers-highsnobiety-095933619.html"
+      ]
+    },
+    {
+      "claim": "In March 2018 Guram Gvasalia claimed growth of over 50 percent, and a New York shop reported yearly sales of 350,000 to 450,000 dollars.",
+      "in": "strategy",
+      "sources": [
+        "https://www.yahoo.com/lifestyle/vetements-guram-gvasalia-buyers-highsnobiety-095933619.html"
+      ]
+    },
+    {
+      "claim": "54 looks are kept with photo credit.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "Ritzer describes McDonaldization in 1993 through efficiency, calculability, predictability and control, building on Weber.",
+      "in": "theory",
+      "sources": [
+        "https://umsl.edu/%7ekeelr/010/mcdonsoc.html"
+      ]
+    },
+    {
+      "claim": "He calls the outcome the irrationality of rationality, systems that deny human reason.",
+      "in": "theory",
+      "sources": [
+        "https://umsl.edu/%7ekeelr/010/mcdonsoc.html"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "sources_note": "The growth figure is a claim by the company. Ritzer is read through a university teaching page. Slogans with swear words are described and not repeated."
+}

@@ -1,0 +1,449 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ayissi-ss20",
+  "title": "Imane Ayissi Haute Couture SS 2020",
+  "subtitle": "Africa without the wax print",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Imane Ayissi from Cameroon became the first designer from Africa south of the Sahara on the official couture calendar in Paris. He showed woven stripes, raffia and tree bark, and he left out the wax prints that many people expected.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 32,
+          "label": "Green Silk Blouse",
+          "description": "The loose green blouse is gathered softly at the neck."
+        },
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Knotted Belt",
+          "description": "A wide belt is knotted by hand from green cord."
+        },
+        {
+          "x": 45,
+          "y": 62,
+          "label": "Long Fringe",
+          "description": "Green threads fall from the belt almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 30,
+          "label": "Meeting Stripes",
+          "description": "The stripes meet in the middle and form a point."
+        },
+        {
+          "x": 49,
+          "y": 58,
+          "label": "Woven Ruffles",
+          "description": "Three ruffles of striped cotton make the skirt swing."
+        },
+        {
+          "x": 49,
+          "y": 81,
+          "label": "Golden Boots",
+          "description": "High shiny boots reflect the light of the chandeliers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 34,
+          "label": "Very Wide Sleeves",
+          "description": "The shirt is so wide that the sleeves become wings."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Striped Waistband",
+          "description": "A broad waistband holds the full shirt close to the body."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Gathered Skirt",
+          "description": "On the skirt the same stripes run around the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 28,
+          "label": "Square Shoulders",
+          "description": "The top stands out at the shoulders like a small roof."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Pointed Stripes",
+          "description": "Brown, white and black stripes meet in a clear angle."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Pleated Skirt",
+          "description": "Deep pleats open and close the stripes of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Coat of Squares",
+          "description": "Light and dark squares alternate like a board game."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "Printed Dress",
+          "description": "A narrow pattern of small signs runs down the front."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Ruffled Hem",
+          "description": "A small ruffle looks out under the straight coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Open Sleeve",
+          "description": "The sleeve is open and falls beside the arm."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Letter Pattern",
+          "description": "Black triangles and lines look like an unknown alphabet."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Slanted Hem",
+          "description": "The dress ends much lower on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Dark Squares",
+          "description": "Black, blue and green squares are hard to tell apart."
+        },
+        {
+          "x": 58,
+          "y": 40,
+          "label": "Round Sleeve",
+          "description": "The sleeve is cut short and stands away from the arm."
+        },
+        {
+          "x": 47,
+          "y": 69,
+          "label": "Black Fringed Skirt",
+          "description": "Thin black feathers shake with every single step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 40,
+          "label": "Warm Squares",
+          "description": "Orange, red and purple strips are joined to a jacket."
+        },
+        {
+          "x": 62,
+          "y": 46,
+          "label": "Hidden Pocket",
+          "description": "The pocket disappears completely in the pattern of the squares."
+        },
+        {
+          "x": 56,
+          "y": 69,
+          "label": "Pink Fringe",
+          "description": "The pink feather skirt moves like grass in the wind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 36,
+          "label": "Grey Jacket",
+          "description": "Half of the look is a quiet and exact jacket."
+        },
+        {
+          "x": 65,
+          "y": 60,
+          "label": "Falling Side",
+          "description": "The other half falls down in one long piece of cloth."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Soft Trousers",
+          "description": "The narrow trousers are made from the same dark cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 33,
+          "label": "Full Sleeve",
+          "description": "The wide sleeve is gathered again just above the hand."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Narrow Waist",
+          "description": "A smooth band marks the waist of the shining dress."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Metallic Skirt",
+          "description": "The skirt glitters like old silver when it opens."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Yellow Flowers",
+          "description": "Large yellow flowers are fixed on the front of the top."
+        },
+        {
+          "x": 59,
+          "y": 23,
+          "label": "Pink Blossom",
+          "description": "A huge pink blossom covers the whole shoulder."
+        },
+        {
+          "x": 50,
+          "y": 60,
+          "label": "Grey Taffeta",
+          "description": "The long grey skirt has fine folds like paper."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 33,
+          "label": "Coloured Flowers",
+          "description": "Pink and yellow flowers sit on the black top."
+        },
+        {
+          "x": 58,
+          "y": 26,
+          "label": "Orange Leaf",
+          "description": "One large orange leaf lies near the left shoulder."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Wide Black Trousers",
+          "description": "The trousers are so wide that they look like a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 27,
+          "label": "Gathered Blouse",
+          "description": "Many small folds start at the round neck."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Soft Waist",
+          "description": "The silk blouses a little over the narrow waist."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Purple Silk",
+          "description": "The stiff purple silk makes big folds full of light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Shaggy Jacket",
+          "description": "Long dark threads cover the jacket from top to bottom."
+        },
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Round Shoulder",
+          "description": "The fringe makes the shoulders look soft and very wide."
+        },
+        {
+          "x": 48,
+          "y": 73,
+          "label": "Pink Trousers",
+          "description": "Smooth pink trousers calm the wild jacket above them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Rust Red Cape",
+          "description": "The short cape is as round as a lampshade."
+        },
+        {
+          "x": 35,
+          "y": 34,
+          "label": "Thick Fringe",
+          "description": "Hundreds of red threads hang close beside each other."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Dark Sequins",
+          "description": "The long dress below shines like water at night."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ayissi-ss20/ayissi-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "White Flowers",
+          "description": "Stiff white flowers are set around the open neckline."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "High Waist",
+          "description": "The skirt begins high and is gathered tightly there."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Wide White Skirt",
+          "description": "The plain white skirt opens like a large bell."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Imane Ayissi",
+    "designer": "Imane Ayissi",
+    "era": "2020s",
+    "politics": "Colonialism & Diaspora",
+    "theories": "Post-Colonial Critique | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Silk & Satin | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Suspended Drape",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "In January 2020 Imane Ayissi showed in Paris as a guest of the official haute couture week. No designer from a country south of the Sahara had been on that calendar before.\n\nAyissi was 51 years old. He was born in Cameroon as the son of a boxing champion and a former Miss Cameroon, and he worked as a dancer before he made clothes. His first fashion show in Paris had taken place in 1993. Later he showed five couture collections outside the official programme.\n\nThis collection was called Akouma, which means wealth in the Ewondo language. Ayissi used strips of kente weaving from Ghana, organic cotton called Faso Dan Fani from Burkina Faso, and raffia from Cameroon and Madagascar. He also used obom, a cloth that is made from the bark of a tree. Next to them lay silk taffeta, satin and wool.\n\nHe did not use wax prints. Many people think of these bright printed cottons when they hear the word Africa. Ayissi calls them colonial.\n\nThe archive has 25 photographs, and this page shows 16.",
+    "strategy": "An invitation to the couture calendar costs the organisers little, and for a small house it changes a great deal.\n\nBefore 2020 Ayissi had to explain who he was. Since January 2020 he can say one sentence, and every buyer understands it. He was the first. The federation that runs the week still tells this story five years later, so the title has not lost its value.\n\nBut a title does not pay for a dress. Couture is the most expensive way to work. Each piece needs many hours, and there are few clients. The house is small, with a studio in the Faubourg Saint Denis, and it stands beside brands that belong to large groups. Help from inside the trade mattered here. One of the people who supported him was Francesca Bellettini, who was then leading Saint Laurent.\n\nThe supply chain is the second difficulty. Strip weaving and bark cloth are made by hand in small amounts. Ayissi also buys organic fabric in France and sends it to workshops in Africa. This is slow and hard to plan, but nobody can copy it in a hurry.\n\nWe found no published sales figures, so we cannot say if the invitation brought money.\n\nOur verdict is that Ayissi chose the right product for the right day. He could have shown what Paris expected from Africa and would perhaps have sold it more easily. Instead he made the unknown materials into his signature, and a signature lasts longer than a surprise.",
+    "critique": "The best thing about this collection is that it does not shout where it comes from. One has to look.\n\nLook 4 is the proof. The stripes run to the middle of the chest, turn, and then lie flat around the skirt. Nothing was added. The cloth itself is the decoration, and the cut lets it speak. Looks 2 and 3 use the same idea with ruffles and with a big shirt, and together they show how much one weave can do.\n\nThen the temperature rises. Look 8 puts small squares of red, orange and purple over a pink skirt that trembles at every step. We love it because the jacket is strict and the skirt is not. Look 13 is a purple silk gown with a full blouse, and it needs no explanation at all.\n\nSome looks are weaker. The flowers in looks 11 and 12 are large and cheerful, but they sit on the body like stickers on a school book. The metal dress in look 10 could come from many houses. When Ayissi tries to look like couture, he becomes more ordinary. When he trusts his weavers, he is alone.\n\nThe high golden boots are a small mistake too. They pull the eye down to the floor, away from the cloth that should be the hero.\n\nStill, we remember this show gladly. It enters a golden room with chandeliers and does not behave like a guest who must be grateful.",
+    "theory": "What is African art for? Léopold Sédar Senghor asked this question long before he became the first president of Senegal. He was a poet, and together with Aimé Césaire and Léon Damas he stood for a movement called Négritude. In 1939 he wrote an essay with the title What the Black Man Contributes. We know it through a long philosophical encyclopedia article and not from the essay itself.\n\nSenghor says that African art does not want to copy how things look. It wants to show the forces behind them. The tool for this is rhythm. A mask or a statue is built from shapes that answer each other, like voices in a song.\n\nYou can test this with a striped towel. Hang it straight, and it is only a towel. Fold it so that the stripes meet at an angle, and suddenly something is moving.\n\nThis is what happens in look 4, because the stripes change their direction and the dress begins to beat like a drum. Look 7 works with dark squares that are almost the same and never quite the same. In look 8 the fringe takes over the rhythm and carries it into the walk. Nothing tells a story, and there is no picture of Africa. There is only the order of the parts.\n\nSenghor has also been strongly attacked. In the same essay he wrote that emotion is Black as reason is Greek, and many readers heard in this sentence the old prejudice of the colonisers. Others found that he spoke about Africa as if it were one single place.\n\nAyissi gives a useful answer, because he names his places. The cotton comes from Burkina Faso, the strips from Ghana, and the raffia from Cameroon and Madagascar. His Africa is not a feeling. It has addresses."
+  },
+  "vibes": [
+    "hometown and heritage",
+    "handcraft",
+    "historic and grand venues",
+    "bold colour",
+    "flowers"
+  ],
+  "photo_credit": "Fabrice Malard / Courtesy of Imane Ayissi",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/imane-ayissi/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Imane Ayissi Spring 2020 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/imane-ayissi/slideshow/collection",
+      "date": "2020-01-24"
+    },
+    {
+      "title": "Designer Ayissi is first black African at fashion's top table",
+      "publication": "The Jakarta Post",
+      "type": "article",
+      "url": "https://www.thejakartapost.com/life/2020/01/20/designer-ayissi-is-first-black-african-at-fashions-top-table.html",
+      "date": "2020-01-20"
+    },
+    {
+      "title": "Into Paris Couture Fashion Week with Cameroonian designer Imane Ayissi",
+      "publication": "Daily Maverick",
+      "type": "interview",
+      "url": "https://www.dailymaverick.co.za/article/2020-02-21-into-paris-couture-fashion-week-with-cameroonian-designer-imane-ayissi/",
+      "author": "Emilie Gambade",
+      "date": "2020-02-21"
+    },
+    {
+      "title": "Imane Ayissi, member portrait",
+      "publication": "Fédération de la Haute Couture et de la Mode",
+      "type": "article",
+      "url": "https://www.fhcm.paris/en/node/4569",
+      "date": "2025-01-27"
+    },
+    {
+      "title": "Négritude",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/negritude/",
+      "author": "Souleymane Bachir Diagne",
+      "date": "2023-01-24"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "valentino-couture-ss19",
+  "title": "Valentino Haute Couture SS 2019",
+  "subtitle": "The ballroom painted again",
+  "year": 2019,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Pierpaolo Piccioli looked at a famous photograph of white women in ballgowns and asked how it would look with Black women. His couture show for Valentino in Paris answered with pink, purple and lemon yellow dresses, most of them worn by Black models.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Hood of Roses",
+          "description": "Pink silk roses cover the head and both shoulders."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Flat Bow",
+          "description": "A long flat ribbon is tied at the front of the waist."
+        },
+        {
+          "x": 45,
+          "y": 64,
+          "label": "Pink Skirt",
+          "description": "The heavy silk falls straight and opens at the bottom."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "White Feathers",
+          "description": "Thin white feathers move around the whole upper body."
+        },
+        {
+          "x": 51,
+          "y": 60,
+          "label": "Coral Trousers",
+          "description": "Bright coral trousers are cut wide and very long."
+        },
+        {
+          "x": 76,
+          "y": 66,
+          "label": "Feather Train",
+          "description": "The feathers continue behind the body like a cloud."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 19,
+          "label": "Folded Scarf",
+          "description": "The mustard yellow coat has its own scarf."
+        },
+        {
+          "x": 35,
+          "y": 44,
+          "label": "Long Open Coat",
+          "description": "The coat is wide and hangs without any buttons."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Turquoise Trousers",
+          "description": "Turquoise next to mustard is surprising and looks right."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Lilac Cape",
+          "description": "A simple piece of lilac wool lies over the shoulders."
+        },
+        {
+          "x": 42,
+          "y": 67,
+          "label": "Floor Long Fringe",
+          "description": "Padded strings in pale lilac fall down to the floor."
+        },
+        {
+          "x": 53,
+          "y": 71,
+          "label": "Orange Trousers",
+          "description": "The fringe lets the strong orange shine through."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 38,
+          "label": "Pale Pink Coat",
+          "description": "The pink cashmere coat shows coral on its inner side."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Chocolate Blouse",
+          "description": "A soft brown blouse is draped at the neck."
+        },
+        {
+          "x": 53,
+          "y": 57,
+          "label": "Emerald Trousers",
+          "description": "Wide trousers in hard green hold the colours together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Ruffled Capelet",
+          "description": "Ruffles run around the shoulders and the high collar."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Gathered Waist",
+          "description": "A narrow belt of the same silk gathers the dress."
+        },
+        {
+          "x": 48,
+          "y": 63,
+          "label": "Wavy Lines",
+          "description": "Fine wavy lines cover the long pink skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 30,
+          "label": "Puffed Sleeve",
+          "description": "The sleeve of thin brown cloth is as light as smoke."
+        },
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Small Flowers",
+          "description": "Tiny flowers are embroidered on the dark brown top."
+        },
+        {
+          "x": 48,
+          "y": 59,
+          "label": "Brown Ruffles",
+          "description": "Row after row of ruffles makes the skirt look alive."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Silver Leaves",
+          "description": "Silver embroidery grows upwards from the small waist."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Two Layers",
+          "description": "A shorter stiff skirt lies over a longer one."
+        },
+        {
+          "x": 67,
+          "y": 77,
+          "label": "Drawn Flowers",
+          "description": "Large black flowers look like drawings with a pen."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 24,
+          "label": "Layered Collar",
+          "description": "Large ruffles lie over the shoulders like petals."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Red and Pink",
+          "description": "Every layer of the skirt changes between two colours."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Flower Pattern",
+          "description": "White blossoms are spread over the wide silk skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 24,
+          "label": "Winged Sleeves",
+          "description": "Two round sleeves stand up beside the head."
+        },
+        {
+          "x": 52,
+          "y": 35,
+          "label": "High Waist",
+          "description": "The dress is smooth and narrow just below the chest."
+        },
+        {
+          "x": 45,
+          "y": 67,
+          "label": "Blue Organza",
+          "description": "Layers of blue organza grow wider towards the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "Large Ruff",
+          "description": "A purple collar with many folds frames the neck."
+        },
+        {
+          "x": 48,
+          "y": 36,
+          "label": "Silk Bow",
+          "description": "A bow holds the short dress at the waist."
+        },
+        {
+          "x": 44,
+          "y": 71,
+          "label": "Lace Tights",
+          "description": "The tights are made of lace in the same purple."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Cut Out Neckline",
+          "description": "At the neck the flowers leave small open spaces."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Patchwork Flowers",
+          "description": "Pink and white flowers are put together from pieces."
+        },
+        {
+          "x": 24,
+          "y": 67,
+          "label": "Loose Leaves",
+          "description": "At the edge the leaves hang free like a hedge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Feathered Collar",
+          "description": "A huge dark collar of feathers rises up to the chin."
+        },
+        {
+          "x": 45,
+          "y": 53,
+          "label": "White Blossoms",
+          "description": "White blossoms are spread over the black skirt."
+        },
+        {
+          "x": 61,
+          "y": 75,
+          "label": "Heavy Folds",
+          "description": "The thick cloth falls in deep and quiet folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 26,
+          "label": "Giant Bow",
+          "description": "A yellow bow on the back looks out on both sides."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Straight Edge",
+          "description": "The dress begins in one clean line without straps."
+        },
+        {
+          "x": 48,
+          "y": 61,
+          "label": "Falling Silk",
+          "description": "The yellow silk is folded once and then just falls."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 22,
+          "label": "Round Sleeves",
+          "description": "The coral sleeves are as big as two balloons."
+        },
+        {
+          "x": 56,
+          "y": 29,
+          "label": "Smooth Band",
+          "description": "A narrow band gathers all the cloth below the chest."
+        },
+        {
+          "x": 52,
+          "y": 61,
+          "label": "Coral Taffeta",
+          "description": "The silk changes from orange to red in the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/valentino-couture-ss19/valentino-couture-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 17,
+          "label": "Ruffled Collar",
+          "description": "Small ruffles close the dress high at the neck."
+        },
+        {
+          "x": 38,
+          "y": 32,
+          "label": "Long Full Sleeve",
+          "description": "The full sleeve is gathered tightly at the wrist."
+        },
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Turquoise Pattern",
+          "description": "Flowers in the same colour are drawn into the cloth."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Valentino",
+    "designer": "Pierpaolo Piccioli",
+    "era": "2010s",
+    "politics": "Race & Representation",
+    "theories": "Feminist Theory & the Gaze | Institutional Critique",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Feathers & Organic Matter | Wool & Tweed",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "On 23 January 2019 Pierpaolo Piccioli showed his couture collection for Valentino at the Hôtel Salomon de Rothschild in Paris.\n\nIt began with a picture. In 1948 Cecil Beaton photographed a group of white women in gowns by Charles James. Piccioli hung this photograph on his wall and asked how it would look with Black women. Around it he placed pages from the magazines Ebony and Jet, old paintings of Black Madonnas, and a famous issue of an Italian fashion magazine from July 2008 that had shown only Black models.\n\nThe show had 65 looks. Most of the cast were Black, and the reports count 39 or 42 models. Liya Kebede walked, Ugbad Abdi had her first show, and Naomi Campbell came out at the end.\n\nThe dresses carried the names of flowers. The programme also told how much work was in them. A yellow gown with a large bow needed 63 metres of silk. Another gown with organza ruffles took 1,050 hours. Some models wore petals around their eyes.\n\nWe show 16 of the 65 looks and left out the transparent ones.",
+    "strategy": "Couture is the smallest part of Valentino, and it is the part that everybody sees.\n\nThe numbers make this clear. In 2018 the company turned over about 1.2 billion euros, around three percent more than the year before. Half of the money came from accessories. Formal dresses brought only four percent. A gown that takes a thousand hours is therefore not there to earn its own price. It tells people what the name on the shoebox means.\n\nGrowth had become slow, so the house needed a fresh reason to be talked about. Piccioli found one that did not look like advertising. He changed who the dream was for. A dress is discussed by people who love fashion. This question was discussed by others too.\n\nThere is a commercial reason as well. Black women have bought luxury for a long time and were seldom invited into its most expensive room. In the United States a travelling show called Ebony Fashion Fair brought couture to them from 1958. Its founder, Eunice Walker Johnson, was at first even turned away by European houses, and Valentino was one of them. So the show also paid an old debt.\n\nThe danger is clear. If the next casts look as before, the gesture becomes a costume.\n\nOur verdict is that this was the strongest hour of Piccioli at Valentino. The message and the product were the same thing, and that is rare.",
+    "critique": "This is a show that one can love without a single reservation about the clothes, and with one about the applause.\n\nFirst the clothes. Piccioli has an ear for colour. In look 5 a pale pink coat opens and shows coral inside, and below it are a chocolate brown blouse and trousers in hard green. It should hurt, and it sings. Look 4 throws a lilac cape over orange trousers and lets pale fringe fall to the floor. These daytime looks are the real invention, because they make couture look like something one could wear to a train station.\n\nLook 1 is the most beautiful opening we know from this house. Pink roses cover the head and shoulders, and a face looks out as if from a garden. Look 14 does the opposite and is almost nothing, only yellow silk and one enormous bow.\n\nA few ballgowns are too sweet. The red and pink flowers of look 9 are piled up like a cake, and the model inside has to carry all of them.\n\nNow the applause. A famous singer cried in the audience and told the designer that he had given women back their beauty. We understand the tears, but the sentence is wrong. Nobody had lost any beauty. What was missing was an invitation, and it was missing because of houses like this one. The show knows that better than its audience did.\n\nThe dresses make it easy to forgive much. They are proud, and they are not at all ironic.",
+    "theory": "Who decides what is beautiful? Deborah Willis, a photographer and professor in New York, noticed that Black people were often missing when the history of beauty was told. In 2009 she published Posing Beauty, a book with pictures of Black Americans from the 1890s to the present. An exhibition with the same name has travelled ever since. We know the project from its exhibition text and from an interview, and we have not read the whole book.\n\nHer title contains the idea. Beauty is posed. Somebody stands in front of a camera, chooses a dress, lifts the chin and decides how to be seen. The mother of Willis had a beauty shop, and there the daughter learned early that looking good is also work and self respect.\n\nEvery family album knows such pictures. Grandmother wears her best coat, and she does not smile because the matter is serious.\n\nPiccioli starts from the same point. He takes a picture that said for seventy years who belongs in a ballgown, and he poses it again. Look 10 fits this thought because the blue dress is as large and as formal as anything in the old photograph. Look 16 is closed up to the chin and stands like a portrait. The model is not decoration for the dress. She is the person who is being painted.\n\nThere is an important difference. In the pictures that Willis collects, Black people often pose for themselves and for each other. Here a white Italian designer chose the dress, the order and the light. An invitation is good, but the host still owns the house.\n\nPerhaps both things are true at once. A picture can be made by others and still be useful to those who are in it. Willis collected her images so that the next girl would find them. This show has added 65 more."
+  },
+  "vibes": [
+    "grand evening gowns",
+    "bold colour",
+    "flowers",
+    "unexpected casting",
+    "handcraft"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-couture/valentino/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Valentino Spring 2019 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-couture/valentino",
+      "author": "Hamish Bowles",
+      "date": "2019-01-23"
+    },
+    {
+      "title": "Valentino Spring 2019 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-couture/valentino/slideshow/collection"
+    },
+    {
+      "title": "Valentino couture show celebrates Black beauty with Naomi Campbell",
+      "publication": "TIME",
+      "type": "article",
+      "url": "https://time.com/5512324/valentino-couture-naomi-campbell-2019",
+      "date": "2019-01-24"
+    },
+    {
+      "title": "Was Valentino the best couture show?",
+      "publication": "i-D",
+      "type": "review",
+      "url": "https://i-d.co/article/was-valentino-the-best-couture-show/",
+      "author": "Osman Ahmed",
+      "date": "2019-01-24"
+    },
+    {
+      "title": "Valentino grows more slowly but it reaches 1.2 billion in 2018",
+      "publication": "LaConceria",
+      "type": "article",
+      "url": "https://www.laconceria.it/en/luxury/valentino-grows-more-slowly-but-it-reaches-1-2-billion-in-2018-brands-ceo-sassi-explains-present-and-future-of-the-luxury-brand/",
+      "date": "2019-04-18"
+    },
+    {
+      "title": "Posing Beauty in African American Culture",
+      "publication": "Center for Black Visual Culture, New York University",
+      "type": "article",
+      "url": "https://cbvc.nyu.edu/posing-beauty-in-african-american-culture",
+      "date": "2024-05-03"
+    },
+    {
+      "title": "Meet the Photographer Showcasing the History of Black Beauty Around the World",
+      "publication": "Essence",
+      "type": "interview",
+      "url": "https://www.essence.com/news/deborah-willis-posing-beauty-book-history-black-beauty-world",
+      "author": "Lyndsay Green",
+      "date": "2016-06-08"
+    }
+  ]
+}

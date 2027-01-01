@@ -1,0 +1,456 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gucci-ss23",
+  "title": "Gucci SS 2023",
+  "subtitle": "Everybody came twice",
+  "year": 2023,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Alessandro Michele showed one Gucci collection to two halves of an audience with a wall between them. Then the wall went up, and everybody saw that each model had a twin in the same clothes. Two months later Michele left the house.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 42,
+          "label": "Red Belted Coat",
+          "description": "The red coat is long and held by a wide belt."
+        },
+        {
+          "x": 74,
+          "y": 42,
+          "label": "The Same Again",
+          "description": "The second coat copies every fold of the first one."
+        },
+        {
+          "x": 27,
+          "y": 86,
+          "label": "Snake Boots",
+          "description": "Boots with a snake pattern break the calm red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 28,
+          "y": 34,
+          "label": "Cream Jacket",
+          "description": "The cream jacket is strict and closed with a belt."
+        },
+        {
+          "x": 70,
+          "y": 64,
+          "label": "Wide Trousers",
+          "description": "The trousers are wide and fall down to the shoes."
+        },
+        {
+          "x": 28,
+          "y": 7,
+          "label": "Flat Hat",
+          "description": "A flat hat with a straight edge shades the eyes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 37,
+          "label": "Checked Jacket",
+          "description": "The yellow checked jacket has a black border."
+        },
+        {
+          "x": 25,
+          "y": 60,
+          "label": "Leather Trousers",
+          "description": "Black leather trousers end in folds below the knee."
+        },
+        {
+          "x": 72,
+          "y": 42,
+          "label": "Canvas Bag",
+          "description": "A brown bag crosses the jacket on a long strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 31,
+          "label": "Silver Sequins",
+          "description": "The short jacket is covered with silver sequins."
+        },
+        {
+          "x": 68,
+          "y": 31,
+          "label": "Blue Flowers",
+          "description": "Blue flowers grow over the shining silver cloth."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Checked Trousers",
+          "description": "Grey office trousers bring the party jacket back to work."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 36,
+          "label": "Golden Buckle",
+          "description": "A golden buckle is the only light on black."
+        },
+        {
+          "x": 67,
+          "y": 28,
+          "label": "Strict Jacket",
+          "description": "The black jacket is narrow and closed to the top."
+        },
+        {
+          "x": 67,
+          "y": 64,
+          "label": "Long Trousers",
+          "description": "The trousers continue the black line to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 62,
+          "label": "Long Trench Coat",
+          "description": "The beige trench coat is so long that it hides the legs."
+        },
+        {
+          "x": 74,
+          "y": 45,
+          "label": "Green Bag",
+          "description": "A green bag is carried in front of the coat."
+        },
+        {
+          "x": 72,
+          "y": 15,
+          "label": "Black Hat",
+          "description": "A black hat makes the two figures look like officers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 30,
+          "label": "Purple Jacket",
+          "description": "The jacket of a tracksuit shines like purple silk."
+        },
+        {
+          "x": 68,
+          "y": 31,
+          "label": "Silver and Yellow",
+          "description": "Pieces in silver and yellow are set into the jacket."
+        },
+        {
+          "x": 68,
+          "y": 64,
+          "label": "Sports Trousers",
+          "description": "The same colours run down the wide sports trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 32,
+          "label": "White Wool Jacket",
+          "description": "A black line follows every border of the jacket."
+        },
+        {
+          "x": 70,
+          "y": 45,
+          "label": "White Handbag",
+          "description": "The white bag hangs from the arm like in an old advertisement."
+        },
+        {
+          "x": 32,
+          "y": 92,
+          "label": "Furry Slippers",
+          "description": "Small creatures with big ears sit on the slippers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 41,
+          "label": "Printed Boxes",
+          "description": "Blue and green boxes are printed on the red dress."
+        },
+        {
+          "x": 71,
+          "y": 28,
+          "label": "Black Tie",
+          "description": "A black tie is knotted over a light blue collar."
+        },
+        {
+          "x": 84,
+          "y": 72,
+          "label": "Furry Bag",
+          "description": "A black furry bag hangs from a golden chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 40,
+          "label": "Golden Belt",
+          "description": "A wide belt with a golden plate divides the pattern."
+        },
+        {
+          "x": 74,
+          "y": 34,
+          "label": "Two Colour Jacket",
+          "description": "Orange and turquoise lines cover the whole jacket."
+        },
+        {
+          "x": 76,
+          "y": 66,
+          "label": "Pointed Skirt",
+          "description": "The thin skirt falls down in many loose points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 38,
+          "label": "Gold on Black",
+          "description": "A golden plate closes the belt of the short jacket."
+        },
+        {
+          "x": 67,
+          "y": 55,
+          "label": "Garter Straps",
+          "description": "Straps connect the jacket with the loose trouser legs."
+        },
+        {
+          "x": 39,
+          "y": 28,
+          "label": "Black Beads",
+          "description": "Long strings of black beads hang down like hair."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 36,
+          "label": "Quilted Jacket",
+          "description": "The green jacket is padded and covered with flowers."
+        },
+        {
+          "x": 70,
+          "y": 48,
+          "label": "Patterned Border",
+          "description": "A brown border runs around the jacket like a frame."
+        },
+        {
+          "x": 70,
+          "y": 70,
+          "label": "Straight Skirt",
+          "description": "The skirt repeats the same flowers in the same cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 34,
+          "label": "Word on Denim",
+          "description": "The word FUORI stands on the front of the dungarees."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Words Everywhere",
+          "description": "The same word is scattered over both trouser legs."
+        },
+        {
+          "x": 77,
+          "y": 40,
+          "label": "Black Bag",
+          "description": "A small black bag hangs across the white shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 35,
+          "label": "Dark Red Sequins",
+          "description": "The suit glitters like the curtain of a theatre."
+        },
+        {
+          "x": 69,
+          "y": 64,
+          "label": "Shining Trousers",
+          "description": "The trousers are wide and covered with the same sequins."
+        },
+        {
+          "x": 69,
+          "y": 91,
+          "label": "White Shoes",
+          "description": "Plain white shoes end the suit without any glitter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 27,
+          "y": 62,
+          "label": "Yellow Roses",
+          "description": "Yellow roses are embroidered on the turquoise satin."
+        },
+        {
+          "x": 74,
+          "y": 25,
+          "label": "Purple Border",
+          "description": "A purple border crosses the chest to the side."
+        },
+        {
+          "x": 41,
+          "y": 60,
+          "label": "Long Fringe",
+          "description": "Thick black fringe hangs from the thin gloves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-ss23/gucci-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Velvet Cape",
+          "description": "The black velvet cape falls in large soft folds."
+        },
+        {
+          "x": 69,
+          "y": 66,
+          "label": "Purple Ruffles",
+          "description": "Many ruffles of purple satin lie above each other."
+        },
+        {
+          "x": 33,
+          "y": 24,
+          "label": "Black Bow",
+          "description": "A long black bow is tied below the white collar."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gucci",
+    "designer": "Alessandro Michele",
+    "era": "2020s",
+    "politics": "Against the Fashion System | Queer & Subculture",
+    "theories": "Identity and Subjectivity",
+    "gender": "Womenswear | Menswear",
+    "materials": "Sequins, Crystals & Shine | Silk & Satin | Denim",
+    "geography": "Milan",
+    "anatomy": "Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "On 23 September 2022 Gucci invited its guests in Milan to a show with the name Twinsburg. They sat in two groups, and a wall covered with portraits by the photographer Mark Peckmezian stood between them. Each group thought that it was seeing the whole show.\n\nAfter the last looks the wall was lifted. On the other side sat another audience, and there walked the same people in the same clothes. Michele had cast 68 pairs of twins. For the finale they met in the middle, took each other by the hand and came down the runway together. Marianne Faithfull spoke a text about twins.\n\nThe idea came from his family. His mother Eralda had a twin sister, Giuliana, and he says that he is the son of two mothers.\n\nThe word FUORI on some clothes was the name of an Italian magazine for gay liberation from the early 1970s. A handbag for riders from the early 1980s returned, and small furry creatures became bags and slippers.\n\nIn November 2022 Michele left Gucci. In January 2023 Sabato De Sarno was named as his successor.\n\nThe gallery has 69 photographs, and this page shows 16 pairs.",
+    "strategy": "What does a house do when its customers have seen everything? It can become quieter, or it can show everything twice. Michele chose the second way.\n\nFor Gucci the question was serious. In the last three months of 2022 its comparable sales fell by 14 percent to 2.73 billion euros. The profit for the whole year stayed at 3.73 billion, which is an enormous sum, but the competitors were growing. The explanations were simple. Gucci depended strongly on customers in China, and it had spent less on advertising than others.\n\nThere was one more reason, and a twin show could not hide it. After seven years everybody knew what a look by Michele was. It was rich, old fashioned, funny and full of details. People who loved it already owned it.\n\nThe show therefore worked in two opposite ways. As an event it was perfect, because nobody who was there will forget the wall. As a collection it offered very much of the same, and this time even literally. The bag from the archive was perhaps the most important object in the room, since bags carry a house like this.\n\nTwo months later his time was over.\n\nOur verdict is that Twinsburg was a great farewell and a poor cure. It proved that Michele could move people as few others can. It could not prove that they would also buy a new coat next spring.",
+    "critique": "We know very few shows that make a hall full of professionals feel like children. This is one of them.\n\nThe trick is old and simple. One believes that one is seeing everything, and then a wall rises and the world is twice as large. What happens afterwards is even better. The pairs walk hand in hand, and the clothes are suddenly not the main thing. One compares chins, steps and ways of looking. No two are really the same.\n\nThe clothes are good where Michele keeps his head cool. Look 2 is a cream suit with a flat hat, and it has the calm of an old photograph. Look 16 puts a black velvet cape over a purple skirt of many ruffles, and the pair look like the guardians of a secret. In look 13 the word FUORI is spread over simple dungarees, and a political word becomes as natural as a pocket.\n\nThere is also much that is only loud. The red dresses in look 9 with the printed boxes shout at us, and in look 10 the pattern eats the cut. With so many ideas, the eye gets tired after thirty pairs and would like to sit down.\n\nThe Chinese collar on the blue dress in look 15 is very beautiful and a bit thoughtless. It is borrowed from a country that mostly appears in such shows as a pattern and a market.\n\nEven so, we would not give the evening away. Two people who hold hands are a strong picture, and no logo was needed for it.",
+    "theory": "Around the year 1695 a princess walked with guests in the gardens of Herrenhausen near Hannover. The philosopher Gottfried Wilhelm Leibniz had claimed that there are never two things that are completely the same. A gentleman did not believe it and ran through the garden to find two equal leaves. He searched for a long time and found none.\n\nLeibniz made a rule out of it. If two things share every single property, they are not two things but one. Philosophers call this the identity of indiscernibles. It sounds like a game, but it means that everything that exists is special.\n\nIn 1952 Max Black answered him with a small story. Imagine an empty world with nothing in it except two iron balls. They have the same size, the same weight and the same colour. There is no left and no right, because nobody is there to look. Nothing distinguishes them, and still they are two.\n\nAnybody who has lost one sock of a pair has already thought about this problem.\n\nThe show is a walk between the two men. Before the wall rises, Black is right, because two rooms see the same thing and do not know of each other. When the pairs appear side by side, Leibniz wins. In look 14 both wear dark red sequins, and we notice at once that one has a different way of holding the head. In look 1 the same belt sits on two different bodies. The equal clothes help us to see the difference, like a ruler that is laid beside two lines.\n\nThe theory has a limit here. It speaks about things, and twins are people. They share a childhood, and no list of properties can contain that. Michele knew it from his two mothers. For him the important part was not if they were the same. It was that they held hands."
+  },
+  "vibes": [
+    "unexpected casting",
+    "family and memory",
+    "famous finale",
+    "covered or painted faces",
+    "clashing mixes"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/gucci/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gucci Spring 2023 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/gucci",
+      "author": "Nicole Phelps",
+      "date": "2022-09-23"
+    },
+    {
+      "title": "Gucci Spring 2023, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/gucci/slideshow/collection"
+    },
+    {
+      "title": "Gucci Twinsburg, the Spring/Summer 2023 show",
+      "publication": "AnOther",
+      "type": "review",
+      "url": "https://www.anothermag.com/fashion-beauty/14396/gucci-twinsberg-twins-ss23-show-collection-review-alessandro-michele",
+      "author": "Alexander Fury",
+      "date": "2022-09-28"
+    },
+    {
+      "title": "Gucci slump pushes Kering sales down 7%",
+      "publication": "RTÉ",
+      "type": "article",
+      "url": "https://www.rte.ie/news/business/2023/0215/1356746-gucci-slump-pushes-kering-sales-down-7",
+      "date": "2023-02-15"
+    },
+    {
+      "title": "The Identity of Indiscernibles",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/identity-indiscernible/",
+      "author": "Gonzalo Rodriguez-Pereyra",
+      "date": "2025-06-04"
+    },
+    {
+      "title": "Leibniz and the Leaves: Beyond Identity",
+      "publication": "Philosophy Now",
+      "type": "article",
+      "url": "https://philosophynow.org/issues/30/Leibniz_and_the_Leaves_Beyond_Identity",
+      "author": "Peter Pesic"
+    }
+  ]
+}

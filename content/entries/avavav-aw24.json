@@ -1,0 +1,448 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "avavav-aw24",
+  "title": "Avavav AW 2024",
+  "subtitle": "Please throw your rubbish here",
+  "year": 2024,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Beate Karlsson projected nasty comments from the internet next to her Milan runway and let people throw rubbish at the models. The models had agreed to it beforehand. Under the banana skins and paper balls she showed her most wearable clothes so far.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 32,
+          "label": "Lilac Hoodie",
+          "description": "The wide hoodie hangs over the hips like a blanket."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Lace Shorts",
+          "description": "Tiny purple shorts have pieces of lace at the front."
+        },
+        {
+          "x": 48,
+          "y": 82,
+          "label": "High Black Boots",
+          "description": "Smooth leather boots stand away from the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Velvet Top",
+          "description": "The long sleeves of the black top hide the hands."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Button Loops",
+          "description": "Rows of buttons and loops hold the grey skirt together."
+        },
+        {
+          "x": 55,
+          "y": 71,
+          "label": "Pointed Hem",
+          "description": "Below the knee the skirt ends in sharp points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Huge T-Shirt",
+          "description": "A washed black shirt is long enough for a dress."
+        },
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Black Cap",
+          "description": "The cap is pulled down and hides the eyes."
+        },
+        {
+          "x": 26,
+          "y": 64,
+          "label": "Small Bag",
+          "description": "The black bag hangs low from the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Blue Shirt",
+          "description": "The blue shirt has a hood where others have a collar."
+        },
+        {
+          "x": 39,
+          "y": 36,
+          "label": "Dark Jacket",
+          "description": "The jacket is cut wide and left open."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Long Trousers",
+          "description": "The wool trousers fall over black shoes with toes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Cross Tie",
+          "description": "The black tie ends in the shape of a sharp cross."
+        },
+        {
+          "x": 39,
+          "y": 26,
+          "label": "Written Lines",
+          "description": "Blue writing runs in a slant across the striped shirt."
+        },
+        {
+          "x": 33,
+          "y": 72,
+          "label": "Long Fringe",
+          "description": "A black bag loses its long leather strings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Black Velvet",
+          "description": "The tight velvet dress has its own small hood."
+        },
+        {
+          "x": 51,
+          "y": 45,
+          "label": "Silver Belt",
+          "description": "Open metal shapes form a belt around the hips."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Gathered Skirt",
+          "description": "The long skirt is pulled together in many folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-07.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 35,
+          "label": "Long T-Shirt",
+          "description": "The lilac T-shirt continues until it becomes a dress."
+        },
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Small Collar",
+          "description": "A hood is turned into a soft standing collar."
+        },
+        {
+          "x": 33,
+          "y": 63,
+          "label": "Knotted Bag",
+          "description": "The little black bag has long hanging straps."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-08.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Washed Hoodie",
+          "description": "The dark hoodie looks as if it had been worn for years."
+        },
+        {
+          "x": 49,
+          "y": 52,
+          "label": "Tight Shorts",
+          "description": "Black shorts end high above the grey tights."
+        },
+        {
+          "x": 30,
+          "y": 64,
+          "label": "Soft Bag",
+          "description": "A black bag hangs from the end of the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 11,
+          "label": "Large Glasses",
+          "description": "Black glasses cover the face like two wings."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Straight Shoulders",
+          "description": "The short dress sleeves stand away from the arms."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Twisted Skirt",
+          "description": "The cloth is turned around the legs and opens below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-10.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Bleached Pattern",
+          "description": "Bleach has made white clouds on the black hoodie."
+        },
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Cut Sleeve",
+          "description": "The sleeve is cut into strips from top to bottom."
+        },
+        {
+          "x": 52,
+          "y": 9,
+          "label": "Cap with Words",
+          "description": "The cap repeats the favourite joke of the label."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-11.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Black Bum Bag",
+          "description": "A bag with many pockets is tied across the chest."
+        },
+        {
+          "x": 67,
+          "y": 45,
+          "label": "Golden Sleeve",
+          "description": "Glittering sleeves look out under the green T-shirt."
+        },
+        {
+          "x": 50,
+          "y": 75,
+          "label": "Loose Trousers",
+          "description": "The dark trousers are wide and full of folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 17,
+          "label": "Giant Hood",
+          "description": "The hood is so large that the face sinks into it."
+        },
+        {
+          "x": 55,
+          "y": 37,
+          "label": "Cut Out Shapes",
+          "description": "Holes in the shape of leaves open the green cloth."
+        },
+        {
+          "x": 27,
+          "y": 70,
+          "label": "Travel Bag",
+          "description": "The big black bag could hold everything one owns."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Beige T-Shirt",
+          "description": "The sleeves are wide and the collar stands up."
+        },
+        {
+          "x": 48,
+          "y": 55,
+          "label": "Narrow Skirt",
+          "description": "From the waist the shirt turns into a tight skirt."
+        },
+        {
+          "x": 36,
+          "y": 68,
+          "label": "Small Black Bag",
+          "description": "The soft bag is carried low beside the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Red Hoodie",
+          "description": "White clouds of bleach lie on the strong red."
+        },
+        {
+          "x": 35,
+          "y": 35,
+          "label": "Sliced Sleeve",
+          "description": "The long sleeve is open in many small cuts."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Turned Skirt",
+          "description": "The matching skirt is turned around the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Red Fur",
+          "description": "Long red and black hair covers the wide top."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Bleached Skirt",
+          "description": "The narrow red skirt has soft white marks."
+        },
+        {
+          "x": 34,
+          "y": 52,
+          "label": "Hard Little Bag",
+          "description": "A hard black bag interrupts all the red."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/avavav-aw24/avavav-aw24-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Shirt Dress",
+          "description": "The blue shirt is long, wide and open at the sides."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Hood over Cap",
+          "description": "A hood made of shirt cotton lies over the blue cap."
+        },
+        {
+          "x": 50,
+          "y": 82,
+          "label": "Creased Boots",
+          "description": "Black leather boots are pushed down in thick folds."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Avavav",
+    "designer": "Beate Karlsson",
+    "era": "2020s",
+    "politics": "Technology & Surveillance | Against the Fashion System",
+    "theories": "The Society of the Spectacle (Debord)",
+    "gender": "Womenswear | Menswear",
+    "materials": "Knit & Jersey | Cotton & Plant Fibres | Velvet",
+    "geography": "Milan",
+    "anatomy": "Bodily Obfuscation",
+    "format": "Live Performance"
+  },
+  "notes": {
+    "provenance": "On 25 February 2024 the label Avavav showed in Milan. Two tall screens stood at the end of the runway. Comments appeared on them as they do under a video, and most of them were unfriendly.\n\nAt first the models walked in peace. Then people in the audience started to throw things, such as crumpled paper, cans, eggs and banana skins. They had been placed there by the label, and gloves and rubbish were ready for others who wanted to join. Soon some guests in the front row did. At the end the designer Beate Karlsson came out to bow and was hit in the face with a cream pie.\n\nThe models had heard about the plan at the casting and had agreed to it.\n\nAvavav was founded in 2019. Karlsson, who is Swedish, became its creative director in 2021. At the beginning of 2023 she bought the company together with Johanna Blom. Earlier shows had become famous on the internet because models fell over or clothes fell off. Some viewers had written that this was cruel, or that the clothes were boring. This show was the answer.\n\nThere are 27 photographs. We show 16 of them.",
+    "strategy": "Karlsson described the problem herself. The brand is now better known than the product. One can hardly say it more clearly.\n\nFor a small independent label a viral show is the cheapest advertising in the world. Two jokes, falling models and falling clothes, had brought Avavav more attention than many houses get for a fortune. But someone who watches a film of ten seconds does not buy a skirt. Karlsson also says that shows use up a great part of the resources of her small team.\n\nSo this collection had two tasks. The rubbish had to bring the viewers, and the clothes had to hold them. For the first time there was a real wardrobe. We see a suit, a striped shirt with a tie, a pencil skirt, T-shirts that were made longer until they became dresses, and the hoodies that people already know. The caps with the words filthy rich are the affordable souvenir.\n\nBuying the company back was the braver step. Since 2023 the two women own their name and can decide alone. They also carry every bill alone.\n\nNo sales figures are public, so we do not know if the jokes pay.\n\nOur verdict is that the plan is right but tiring. A label that lives from surprises must be funnier every half year. The long T-shirt dress can be sold for years. We would bet on the dress, and Karlsson seems to do the same.",
+    "critique": "A joke is good when one still thinks about it after laughing. This one passes the test, at least for an evening.\n\nWhat makes it work is the tempo. First there is only the walk, and one reads the sentences on the screen and feels a little ashamed, because they sound like things one has thought oneself. When the first paper ball flies, nobody is surprised any more. We like that Karlsson took the last pie herself. Without it the show would have been unfair.\n\nAnd the clothes? They are better than their reputation. Look 13 is a T-shirt that simply does not stop, and it is an elegant dress. Look 5 puts a tie in the shape of a sharp cross on a striped shirt, and one wants to have it at once. Look 16 makes an office shirt so long and so wide that it gives shelter, hood included. In such pieces she shows a real feeling for proportion.\n\nOther things are only noise. The cut up sleeves in looks 10 and 14 have been seen many times, and the torn tights want to look poor and do not succeed.\n\nThe weak point is the comparison itself. A paper ball is light. Real hate on the internet is heavy, it comes at night, and it does not stop after twelve minutes. Here the throwers wore gloves, and everybody had been asked. That is right and kind, and it also takes away the danger.\n\nStill, it is rare that fashion laughs about itself and not about its customers.",
+    "theory": "Whitney Phillips spent years with internet trolls, people who annoy others for fun. Her book from 2015 has a title that every mother knows, This Is Why We Can't Have Nice Things. We have read a long review by another scholar and not the book itself.\n\nOne could expect her to say that trolls are monsters. She says something more unpleasant. Trolls are like a mirror. Their hunger for attention, their cold laughter and their wish to win come from the normal culture around them, from television, advertising and news. The line between the troll and the good citizen is thin.\n\nYou can see it in traffic. A friendly person closes the car door and begins to shout at strangers, because the glass is between them.\n\nAvavav removes the glass. In look 9 the model wears large black glasses, and they work like a shield against the comments. Look 12 is the clearest picture of the evening because the hooded figure almost disappears inside the cloth, and one cannot tell if this person is a victim or a troll. Trolls hide as well.\n\nThe most interesting moment did not come from the label. Guests in the front row took part. Nobody had insulted them, and nobody had paid them. They threw because others were throwing and because it was fun. This is the thin line of Phillips, and it ran straight through the best seats.\n\nAnother scholar who read the book had an objection that we share. If we explain cruelty so well, we may forget that it is simply cruel. A mirror does not hurt anybody, but a troll does. The models at Avavav knew what was coming and could say no. Most people who open their phone in the morning were never asked."
+  },
+  "vibes": [
+    "performance on the runway",
+    "film and online",
+    "fashion about fashion",
+    "sportswear",
+    "undone and unfinished"
+  ],
+  "photo_credit": "Daniele Oberrauch / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/avavav/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Avavav Fall 2024 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/avavav",
+      "author": "Laird Borrelli-Persson",
+      "date": "2024-02-25"
+    },
+    {
+      "title": "Avavav Fall 2024, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/avavav/slideshow/collection"
+    },
+    {
+      "title": "Avavav AW24: Beate Karlsson at Milan Fashion Week",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/62036/1/avavav-aw24-fw24-beate-karlsson-milan-fashion-week-mfw-trash",
+      "author": "Emma Elizabeth Davidson",
+      "date": "2024-02-26"
+    },
+    {
+      "title": "Interview with Beate Skonare Karlsson of Avavav",
+      "publication": "nss magazine",
+      "type": "interview",
+      "url": "https://www.nssmag.com/en/fashion/44487/avavav-milan-interview-beate-skonare-karlsson-female-gaze"
+    },
+    {
+      "title": "This Is Why We Can't Have Nice Things, by Whitney Phillips, book review",
+      "publication": "Times Higher Education",
+      "type": "article",
+      "url": "https://www.timeshighereducation.com/books/this-is-why-we-cant-have-nice-things-mapping-the-relationship-between-online-trolling-and-mainstream-culture-by-whitney-phillips/2019982.article",
+      "author": "Tara Brabazon",
+      "date": "2015-05-07"
+    }
+  ]
+}

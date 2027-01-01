@@ -1,0 +1,458 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "velez-ss24",
+  "title": "Elena Velez SS 2024",
+  "subtitle": "Mud, corsets and an unpaid bill",
+  "year": 2024,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Elena Velez covered a New York warehouse floor with mud and ended her show with a fight in it. The corsets and the open seams were strong. But people were angry, because she had said that the models would get no money.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Washed Corset",
+          "description": "The beige corset is pulled tight and looks well used."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "Short Wide Trousers",
+          "description": "Loose trousers end below the knee with a raw edge."
+        },
+        {
+          "x": 28,
+          "y": 75,
+          "label": "Woven Band",
+          "description": "A long woven piece is carried like a tool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Short Shirt Dress",
+          "description": "A shirt became a tight black dress with sleeves."
+        },
+        {
+          "x": 49,
+          "y": 46,
+          "label": "Raised Seams",
+          "description": "The seams stand up and draw lines around the body."
+        },
+        {
+          "x": 54,
+          "y": 55,
+          "label": "Shiny Cloth",
+          "description": "The coated cloth shines like a wet street."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Pieced Coat",
+          "description": "The long coat is sewn together from thin pale pieces."
+        },
+        {
+          "x": 65,
+          "y": 29,
+          "label": "Gathered Sleeve",
+          "description": "The sleeves are pushed up and stay in rough folds."
+        },
+        {
+          "x": 38,
+          "y": 70,
+          "label": "Open Edge",
+          "description": "Nothing is hemmed, and threads hang from the edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Darts Outside",
+          "description": "The darts of the dress can be seen from outside."
+        },
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Folded Neckline",
+          "description": "The cloth falls in one soft fold below the neck."
+        },
+        {
+          "x": 63,
+          "y": 61,
+          "label": "Pointed Hem",
+          "description": "The short dress has a longer corner on one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-05.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 28,
+          "label": "Torn Seam",
+          "description": "A torn seam runs straight across the chest."
+        },
+        {
+          "x": 61,
+          "y": 46,
+          "label": "Loose Threads",
+          "description": "White threads hang from every end of the coat."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Cut Strips",
+          "description": "The lower half is made from long uneven strips."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Short Bomber Jacket",
+          "description": "The pale bomber jacket ends high above the waist."
+        },
+        {
+          "x": 62,
+          "y": 33,
+          "label": "Chest Pocket",
+          "description": "The flap of the pocket follows the shape of the chest."
+        },
+        {
+          "x": 49,
+          "y": 50,
+          "label": "Ribbed Shorts",
+          "description": "Ribbed shorts fit as closely as a pair of socks."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Canvas Jacket",
+          "description": "The stiff yellow jacket could belong to a craftsman."
+        },
+        {
+          "x": 62,
+          "y": 28,
+          "label": "Seam on Top",
+          "description": "On the shoulder the seam lies open on the outside."
+        },
+        {
+          "x": 45,
+          "y": 70,
+          "label": "Straight Trousers",
+          "description": "The canvas trousers are wide and much too long."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-08.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Small Black Jacket",
+          "description": "The shining jacket ends right under the chest."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Cycling Shorts",
+          "description": "Tight black shorts replace the skirt of a suit."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "One Long Stocking",
+          "description": "Only one leg has a stocking and a suspender."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Twisted Shirt",
+          "description": "A simple white shirt is pulled around the body."
+        },
+        {
+          "x": 52,
+          "y": 45,
+          "label": "Gathered Knot",
+          "description": "All folds of the skirt run to one point."
+        },
+        {
+          "x": 54,
+          "y": 67,
+          "label": "Frayed End",
+          "description": "The heavy cloth ends in a rough and frayed tip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Scars of Thread",
+          "description": "Thick seams divide the front of the brown dress."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Cut Opening",
+          "description": "An opening is cut into the skirt above the knee."
+        },
+        {
+          "x": 60,
+          "y": 74,
+          "label": "Hanging String",
+          "description": "A thin string is left hanging at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-11.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Large Denim Jacket",
+          "description": "A huge dark jacket is worn instead of a dress."
+        },
+        {
+          "x": 64,
+          "y": 38,
+          "label": "Creased Sleeve",
+          "description": "The sleeve is pushed together in many hard folds."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Frayed Border",
+          "description": "The border of the jacket has never been finished."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-12.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 33,
+          "label": "Loose Shirt",
+          "description": "The dark shirt is wide and has no clean edges."
+        },
+        {
+          "x": 67,
+          "y": 45,
+          "label": "Leather Glove",
+          "description": "Long black gloves cover the arm up to the elbow."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Laced Boots",
+          "description": "The boots are laced from the foot to the thigh."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 41,
+          "label": "Shirt without Sleeves",
+          "description": "The sleeves of the grey shirt were simply removed."
+        },
+        {
+          "x": 36,
+          "y": 50,
+          "label": "Long Glove",
+          "description": "One dark glove looks as if it came from a factory."
+        },
+        {
+          "x": 44,
+          "y": 74,
+          "label": "Wide Trousers",
+          "description": "Dust and plaster lie on the wide grey trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-14.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Laced Bodice",
+          "description": "A narrow bodice is closed with a small bow."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Balloon Skirt",
+          "description": "The skirt is gathered below like a balloon."
+        },
+        {
+          "x": 28,
+          "y": 70,
+          "label": "White Plaster",
+          "description": "Dry white plaster sticks to the border of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 32,
+          "label": "Wild Collar",
+          "description": "Long grey fur stands out around the shoulders."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Gathered Dress",
+          "description": "The narrow dress is pulled together from neck to hem."
+        },
+        {
+          "x": 50,
+          "y": 87,
+          "label": "Laced Shoes",
+          "description": "Tight laces continue the folds of the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/velez-ss24/velez-ss24-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Golden Corset",
+          "description": "Fine vertical folds make the corset look like bark."
+        },
+        {
+          "x": 52,
+          "y": 58,
+          "label": "Falling Drape",
+          "description": "The skirt hangs from the hip in tired folds."
+        },
+        {
+          "x": 40,
+          "y": 82,
+          "label": "Dirty Hem",
+          "description": "The thin cloth drags through the dark mud."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Elena Velez",
+    "designer": "Elena Velez",
+    "era": "2020s",
+    "politics": "Labour & Industry | Feminism & The Gaze",
+    "theories": "The Grotesque and Abject",
+    "gender": "Womenswear",
+    "materials": "Cotton & Plant Fibres | Knit & Jersey",
+    "geography": "New York",
+    "anatomy": "Deconstructed Assembly | Sartorial Restriction",
+    "format": "Live Performance",
+    "moment": "Controversy"
+  },
+  "notes": {
+    "provenance": "On 12 September 2023 Elena Velez showed in a warehouse in Bushwick, in New York. The collection was called The Longhouse. The guests had heard that they would stand in mud. In the end only the models had to walk through it, in small heels, in sports sandals and in shoes that looked homemade. After the last round some of them began to fight in the mud, and a few guests were hit.\n\nVelez grew up in Wisconsin, where her mother worked as a ship's captain. She studied in New York and London, and in 2022 she won a prize for new American designers.\n\nTwo weeks before this show she had said that the models would not be paid in money. They would get clothes and attention instead. Many people were angry and told her so online, and she answered them. After the show she gave no interviews. Her written notes asked where the antiheroines are.\n\nWe do not know how the models were paid in the end.\n\nWhite plaster covered arms, hair and clothes. Many garments had their seams on the outside.\n\nThere are 34 photographs, and we show 16. We left out looks with very little clothing.",
+    "strategy": "A young label has two kinds of money, real money and attention. Velez has always had much more of the second.\n\nShe said openly in the spring of 2023 that she was struggling to find working capital. She dreamed of a small factory in the Midwest, where metalworkers and sewers would make her clothes. A prize, famous singers in her dresses and many articles had not solved this. Fame does not pay the fabric bill in advance.\n\nIn this situation she saved money where it hurts, with the models. To pay with clothes and pictures was not her invention. Small labels do it quietly. But she said it aloud, and then she defended it. From that moment every picture of the collection also told the story of an unpaid job.\n\nDid it help? The warehouse was full, and the show was discussed more than many expensive ones. But buyers want a partner who delivers on time and does not frighten their customers. The pieces that could have brought money, such as the bomber jacket, the canvas shirts and the ribbed tights, were almost forgotten behind the mud.\n\nWe found no sales figures for the label.\n\nOur verdict is that this was a good collection inside a bad bargain. Attention is a loan, and the lender wants something louder every time. Velez would do better to speak less about the system and to write correct invoices, because her cutting does not need the noise.",
+    "critique": "We would have liked to dislike this show. The clothes made that impossible.\n\nLook 1 wears a corset with a washed cap and wide short trousers, and suddenly the corset has nothing to do with a boudoir. It looks like equipment. In look 10 the darts stick out on the front of the dress like scars that have healed well. Look 5 has open edges everywhere and is still as upright as a doctor's coat. Velez knows exactly where a garment carries its weight.\n\nLook 16 is the best of all. A narrow corset in dusty gold holds the body, and below it a skirt falls down as if it had become tired on the way. It is an evening dress after the evening, and it has more dignity than a clean one.\n\nThe mud is another matter. It makes wonderful photographs, and white plaster on dark skin and on pale skin has a strange beauty. But the fight at the end is cheap. Women who roll in the mud before paying guests are an old joke from the fairground, and the word antiheroine does not make it a new one.\n\nAnd there is the thing that cannot be cut away. Somebody who shows suffering women and then discusses whether they should be paid has not understood her own picture. Or she has understood it very well, and that would be worse.\n\nWe advise looking at the seams. They tell the truth here.",
+    "theory": "Ashley Mears was scouted as a model in a New York coffee shop, and she was studying sociology at the time. She did both. For years she went to castings with her portfolio and took notes, and in 2011 she published Pricing Beauty. We know the book through an interview with her and through a detailed account by another sociologist.\n\nMears wants to know how a price for a face is made. Nobody can explain what a good look is, not even the people who choose it. They say that they know it when they see it. So the models live in uncertainty. A few earn millions, and most earn little. In one of the agencies she studied, about a fifth of the models were in debt to the agency. The most respected jobs are often the worst paid, because honour is counted as part of the wage.\n\nMany people know this from an internship. It looks good on paper, one learns a lot, and somebody else pays the rent.\n\nThe Velez story is almost a page from this book. Clothes and pictures instead of money is exactly the honour that Mears describes, and it was offered in public. In look 4 the model wears plaster on both arms and walks through heavy mud, and this is work, because it needs strength and skill. Look 13 hides the whole face under a cap and long hair. We see a job and not a person.\n\nThe designer could answer that she was poor herself. This is also in the theory, in a way. Mears shows a market where the risk is handed down until it reaches the person who cannot hand it on. Velez had received it from banks and investors, and she passed it to the models.\n\nA limit remains. Mears studied agencies more than ten years earlier, before models could complain to thousands of people with one post. Here they were heard. Whether they were paid, we do not know."
+  },
+  "vibes": [
+    "performance on the runway",
+    "corsets and cages",
+    "undone and unfinished",
+    "anti-pretty",
+    "covered or painted faces"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/elena-velez/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Elena Velez Spring 2024 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/elena-velez",
+      "author": "José Criales-Unzueta",
+      "date": "2023-09-12"
+    },
+    {
+      "title": "Elena Velez Spring 2024, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/elena-velez/slideshow/collection"
+    },
+    {
+      "title": "Elena Velez, working-class Midwest New York designer",
+      "publication": "Dazed",
+      "type": "interview",
+      "url": "https://www.dazeddigital.com/fashion/article/59561/1/elena-velez-working-class-midwest-new-york-designer-eartheater-rosalia",
+      "author": "Kish Lal",
+      "date": "2023-04-03"
+    },
+    {
+      "title": "Elena Velez, New York Fashion Week SS24",
+      "publication": "Grazia USA",
+      "type": "review",
+      "url": "https://graziamagazine.com/us/articles/elena-velez-nyfw-ss24/",
+      "author": "Ava Gilchrist",
+      "date": "2023-09"
+    },
+    {
+      "title": "Pricing Beauty: The Making of a Fashion Model, book review",
+      "publication": "LSE Researching Sociology",
+      "type": "article",
+      "url": "https://blogs.lse.ac.uk/researchingsociology/2016/11/30/book-review-pricing-beauty-the-making-of-a-fashion-model-by-ashley-mears",
+      "author": "Aimee Nazroo",
+      "date": "2016-11-30"
+    },
+    {
+      "title": "High-Heeled Scholarship, interview with Ashley Mears",
+      "publication": "Boston University",
+      "type": "interview",
+      "url": "https://www.bu.edu/articles/2012/high-heeled-scholarship/",
+      "date": "2012"
+    }
+  ]
+}

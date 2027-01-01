@@ -82,6 +82,14 @@
     "anatomy: Suspended Drape": "pulled into soft folds at the hip",
     "anatomy: Trompe l'Oeil (Body Illusion)": "Some dresses only pretended to be two garments"
   },
+  "anderson-aw13": {
+    "materials: Wool & Tweed": "Look 12 wraps the body in pale blue wool without one button",
+    "materials: Leather & Skins": "A leather ruffle ends the boot just below the knee.",
+    "materials: Knit & Jersey": "The white sweater is as close as a second skin.",
+    "theories: Gender Deconstruction": "Clothes are the labels on the boxes.",
+    "anatomy: Tailored Rigidity": "The thick beige cloth keeps its shape without visible seams.",
+    "moment: Controversy": "A popular British newspaper printed shocked reports about Anderson's menswear in these seasons."
+  },
   "anderson-aw22": {
     "materials: Knit & Jersey": "cartoons, hairy knits",
     "materials: Plastics, Vinyl & Rubber": "made of inflated tubes",
@@ -117,6 +125,21 @@
     "anatomy: Linear Elongation": "close to the body as far as the knee and then flaring",
     "anatomy: Sartorial Restriction": "skirts cut to hug the leg",
     "moment: Debut": "first haute couture collection"
+  },
+  "avavav-aw24": {
+    "materials: Knit & Jersey": "The wide hoodie hangs over the hips like a blanket.",
+    "materials: Cotton & Plant Fibres": "A hood made of shirt cotton lies over the blue cap.",
+    "materials: Velvet": "The tight velvet dress has its own small hood.",
+    "theories: The Society of the Spectacle (Debord)": "For a small independent label a viral show is the cheapest advertising in the world.",
+    "anatomy: Bodily Obfuscation": "The hood is so large that the face sinks into it."
+  },
+  "ayissi-ss20": {
+    "materials: Cotton & Plant Fibres": "organic cotton called Faso Dan Fani from Burkina Faso",
+    "materials: Silk & Satin": "Next to them lay silk taffeta, satin and wool.",
+    "materials: Feathers & Organic Matter": "The pink feather skirt moves like grass in the wind.",
+    "theories: Post-Colonial Critique": "Ayissi calls them colonial.",
+    "theories: Craft and Technology": "Strip weaving and bark cloth are made by hand in small amounts.",
+    "anatomy: Suspended Drape": "The other half falls down in one long piece of cloth."
   },
   "balenciaga-aw16": {
     "materials: Wool & Tweed": "a grey flannel jacket",
@@ -193,6 +216,13 @@
     "theories: Post-Colonial Critique": "This time white America was the subject",
     "anatomy: Deconstructed Assembly": "many of them are cut and put together in the wrong way",
     "anatomy: Topographic Layering": "a brown shirt has a second shirt inside"
+  },
+  "batsheva-aw24": {
+    "materials: Velvet": "This time there was much black velvet, false leopard fur and shining sequins.",
+    "materials: Silk & Satin": "The red satin skirt is gathered into many round folds.",
+    "materials: Prints, Checks & Patchwork": "Big and small dots are printed on the loose dress.",
+    "theories: Feminist Theory & the Gaze": "A hag is a woman who is no longer useful as a picture.",
+    "anatomy: Historical Pastiche": "The sleeve is set high like on an old portrait."
   },
   "bode-ss20": {
     "materials: Cotton & Plant Fibres": "drawings on corduroy",
@@ -951,6 +981,13 @@
     "anatomy: Linear Elongation": "The plain dress has one colour and a very clean line",
     "moment: Controversy": "it also gave the newspapers a scandal"
   },
+  "gucci-ss23": {
+    "materials: Sequins, Crystals & Shine": "The short jacket is covered with silver sequins.",
+    "materials: Silk & Satin": "Yellow roses are embroidered on the turquoise satin.",
+    "materials: Denim": "The word FUORI stands on the front of the dungarees.",
+    "theories: Identity and Subjectivity": "If two things share every single property, they are not two things but one.",
+    "anatomy: Historical Pastiche": "It was rich, old fashioned, funny and full of details."
+  },
   "guo-pei-aw19": {
     "materials: Cotton & Plant Fibres": "Much of the pale fabric was made from the fibres of pineapple leaves",
     "materials: Feathers & Organic Matter": "The dress ends in a soft ring of feathers",
@@ -969,6 +1006,14 @@
     "theories: Craft and Technology": "The high waves of cloth are held by thin wires like those in a corset",
     "anatomy: Pleat and Fold Architecture": "Narrow blue folds rise from the shoulder to the hood",
     "anatomy: Architectural Shielding and Armour": "The black collar opens around the head like a dark shell"
+  },
+  "hearst-ss20": {
+    "materials: Cotton & Plant Fibres": "A smock dress was sewn from pieces of linen",
+    "materials: Leather & Skins": "The front of the coat is knotted from thin leather.",
+    "materials: Silk & Satin": "Flat folds run down the front of the white silk.",
+    "theories: Ecocriticism (The Anthropocene)": "They used less electricity, less packaging and less transport",
+    "theories: Craft and Technology": "The leather knots on the black trench coat that opened the show needed weeks of handwork in New York.",
+    "anatomy: Linear Elongation": "Trousers in the same red make the body look longer."
   },
   "hermes-aw98": {
     "materials: Wool & Tweed": "Cashmere, camel cloth and leather",
@@ -2155,6 +2200,14 @@
     "anatomy: Suspended Drape": "Plunging Chiffon Gown",
     "anatomy: Monolithic Massing": "Long Padded Coat"
   },
+  "valentino-couture-ss19": {
+    "materials: Silk & Satin": "A yellow gown with a large bow needed 63 metres of silk.",
+    "materials: Feathers & Organic Matter": "Thin white feathers move around the whole upper body.",
+    "materials: Wool & Tweed": "A simple piece of lilac wool lies over the shoulders.",
+    "theories: Feminist Theory & the Gaze": "Somebody stands in front of a camera, chooses a dress, lifts the chin and decides how to be seen.",
+    "theories: Institutional Critique": "What was missing was an invitation, and it was missing because of houses like this one.",
+    "anatomy: Topographic Layering": "Layers of blue organza grow wider towards the floor."
+  },
   "valentino-ss08": {
     "materials: Wool & Tweed": "ice blue and yellow wool coats",
     "materials: Silk & Satin": "long satin and chiffon",
@@ -2221,6 +2274,14 @@
     "anatomy: Suspended Drape": "sarong skirts",
     "anatomy: Topographic Layering": "layered over striped trousers"
   },
+  "velez-ss24": {
+    "materials: Cotton & Plant Fibres": "The canvas trousers are wide and much too long.",
+    "materials: Knit & Jersey": "Ribbed shorts fit as closely as a pair of socks.",
+    "theories: The Grotesque and Abject": "White plaster covered arms, hair and clothes.",
+    "anatomy: Deconstructed Assembly": "Many garments had their seams on the outside.",
+    "anatomy: Sartorial Restriction": "The beige corset is pulled tight and looks well used.",
+    "moment: Controversy": "Many people were angry and told her so online, and she answered them."
+  },
   "versace-aw91": {
     "materials: Technical & Stretch Fabrics": "catsuits were made in Lycra",
     "materials: Leather & Skins": "leather was studded",
@@ -2250,6 +2311,15 @@
     "theories: Institutional Critique": "not professional models",
     "anatomy: Monolithic Massing": "blown up and cut loose",
     "anatomy: Deconstructed Assembly": "hems left raw"
+  },
+  "vetements-ss20": {
+    "materials: Recycled & Found Materials": "The patchwork dresses were sewn from leftover Vetements fabrics",
+    "materials: Denim": "Jacket and trousers are cut close from washed denim.",
+    "materials: Leather & Skins": "Smooth black leather hides everything that is below it.",
+    "theories: Consumer Culture & Capitalism": "Is it possible to laugh about capitalism and send a bill afterwards?",
+    "anatomy: Monolithic Massing": "The thin black coat is several sizes too big.",
+    "anatomy: Deconstructed Assembly": "Two different blues are joined with open seams.",
+    "moment: Farewell": "It was his last show for the label."
   },
   "viktor-rolf-aw99": {
     "materials: Cotton & Plant Fibres": "coarse jute throughout",
@@ -2325,6 +2395,16 @@
     "theories: Globalisation and Diaspora": "a people scattered over many countries",
     "theories: Narrative Curation": "Her collections grow out of research into Black history",
     "anatomy: Linear Elongation": "The trousers run over the shoe and lengthen the leg"
+  },
+  "wales-bonner-ss17": {
+    "materials: Wool & Tweed": "White signs are embroidered on the white wool.",
+    "materials: Velvet": "Dark blue velvet catches the light in every fold.",
+    "materials: Plastics, Vinyl & Rubber": "The smooth black vinyl reflects the whole room.",
+    "theories: Globalisation and Diaspora": "The house describes a journey between the Caribbean and East Africa.",
+    "theories: Narrative Curation": "It was dedicated to the year 1930, when Haile Selassie became emperor of Ethiopia.",
+    "anatomy: Linear Elongation": "Everything is cut high and narrow",
+    "anatomy: Historical Pastiche": "The black jacket ends high like one for a ceremony.",
+    "moment: Debut": "On 12 June 2016 Grace Wales Bonner showed her first collection alone in London."
   },
   "wang-aw14": {
     "materials: Leather & Skins": "Their leather clothes had been treated to react to heat",

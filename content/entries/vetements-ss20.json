@@ -1,0 +1,466 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vetements-ss20",
+  "title": "Vetements SS 2020",
+  "subtitle": "Fashion with fries",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Vetements rented the big McDonald's on the Champs Élysées and sent guards, office workers and flowered dresses past the ordering machines. The jokes were about money, and the clothes still cost a lot of it. Three months later Demna Gvasalia left the label.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 80,
+          "y": 28,
+          "label": "Round Patch",
+          "description": "A round yellow patch sits where a police badge would be."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Guard Jacket",
+          "description": "The dark blue jacket is padded and much too wide."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Shin Guards",
+          "description": "Hard black protection covers the legs below the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 31,
+          "label": "Hello Sticker",
+          "description": "A sticker from a conference gives the wearer a name."
+        },
+        {
+          "x": 54,
+          "y": 39,
+          "label": "Striped Tie",
+          "description": "The tie is narrow and looks like it was borrowed."
+        },
+        {
+          "x": 47,
+          "y": 84,
+          "label": "Flip Flops",
+          "description": "Beach sandals stand under the serious black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Fake Badge",
+          "description": "A metal badge hangs around the neck on a cord."
+        },
+        {
+          "x": 61,
+          "y": 31,
+          "label": "Shirt Patch",
+          "description": "The light blue shirt carries the label like a police sign."
+        },
+        {
+          "x": 64,
+          "y": 71,
+          "label": "Red Stripe",
+          "description": "A thin red line runs down the side of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 31,
+          "label": "Paper Cup",
+          "description": "The drink in the hand comes from the restaurant."
+        },
+        {
+          "x": 64,
+          "y": 25,
+          "label": "Red Piping",
+          "description": "A thin red line follows the seams of the jacket."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Work Jacket",
+          "description": "The black jacket is cut like one for night guards."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 34,
+          "label": "Office Tie",
+          "description": "A striped tie hangs crooked over the light blue shirt."
+        },
+        {
+          "x": 36,
+          "y": 36,
+          "label": "Huge Raincoat",
+          "description": "The thin black coat is several sizes too big."
+        },
+        {
+          "x": 48,
+          "y": 51,
+          "label": "Loose Shirt",
+          "description": "The shirt falls out over the black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Grey Tracksuit",
+          "description": "The dark tracksuit is as plain as sleeping clothes."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Wide Trousers",
+          "description": "The cloth of the trousers makes folds above the feet."
+        },
+        {
+          "x": 52,
+          "y": 94,
+          "label": "Bare Feet",
+          "description": "Flip flops make the whole person look just awake."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 27,
+          "label": "Changed Logo",
+          "description": "The name of a loudspeaker brand gets a German meaning."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Knee Pads",
+          "description": "Padded knees are borrowed from the suits of motorcycle riders."
+        },
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Denim Suit",
+          "description": "Jacket and trousers are cut close from washed denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 19,
+          "label": "High Collar",
+          "description": "The collar of the flowered coat is turned up."
+        },
+        {
+          "x": 55,
+          "y": 51,
+          "label": "Flowered Coat",
+          "description": "Blue flowers on white remind us of old curtains."
+        },
+        {
+          "x": 50,
+          "y": 90,
+          "label": "Matching Boots",
+          "description": "The boots are covered with the same flowered cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 22,
+          "label": "Big Shoulders",
+          "description": "The jacket hangs from shoulders that are far too wide."
+        },
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Pink Shirt",
+          "description": "A pink shirt and a thin black tie remain polite."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Long Trousers",
+          "description": "The trousers fall in folds over a pair of sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 42,
+          "label": "Pink Sleeve",
+          "description": "One long sleeve is made from a pink flowered scarf."
+        },
+        {
+          "x": 56,
+          "y": 34,
+          "label": "Blue Flowers",
+          "description": "The middle of the dress has a small blue pattern."
+        },
+        {
+          "x": 56,
+          "y": 87,
+          "label": "Pink Boots",
+          "description": "Tight pink boots look like socks with a heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Checked Jacket",
+          "description": "The grey checked jacket is as wide as a coat."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Checked Trousers",
+          "description": "The same check continues down to the floor."
+        },
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Black Shirt",
+          "description": "A black shirt without a tie makes the suit cooler."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Leather Coat",
+          "description": "Smooth black leather hides everything that is below it."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Long Zip",
+          "description": "One zip closes the coat from the neck to the hem."
+        },
+        {
+          "x": 41,
+          "y": 79,
+          "label": "Cloth Strips",
+          "description": "Strips of flowered cloth hang out under the leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Blue Dress",
+          "description": "The dress is sewn together from leftover flowered cloth."
+        },
+        {
+          "x": 35,
+          "y": 71,
+          "label": "Yellow Sleeve",
+          "description": "A yellow sleeve reaches almost down to the floor."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Green Boots",
+          "description": "Poison green boots end the gentle dress with a shock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 26,
+          "label": "Drawn Lines",
+          "description": "White lines on the top look like a sewing pattern."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "Pieced Jeans",
+          "description": "Two different blues are joined with open seams."
+        },
+        {
+          "x": 64,
+          "y": 83,
+          "label": "Cut Hem",
+          "description": "The jeans end in an uneven edge with loose threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Sports Top",
+          "description": "Red, white and black meet in a strong point."
+        },
+        {
+          "x": 53,
+          "y": 53,
+          "label": "Shorts on Top",
+          "description": "Loose shorts are worn over the long trousers."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "Open Knees",
+          "description": "The trousers open at the knee and begin again below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vetements-ss20/vetements-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Borrowed Lettering",
+          "description": "Sign and letters look like those of a big company."
+        },
+        {
+          "x": 55,
+          "y": 59,
+          "label": "Red Layer",
+          "description": "A red layer hangs over the trousers like an apron."
+        },
+        {
+          "x": 45,
+          "y": 75,
+          "label": "White Side",
+          "description": "A broad white stripe runs down the leg."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Vetements",
+    "designer": "Demna Gvasalia",
+    "era": "2020s",
+    "politics": "Against the Fashion System | Labour & Industry",
+    "theories": "Consumer Culture & Capitalism",
+    "gender": "Menswear | Womenswear",
+    "materials": "Recycled & Found Materials | Denim | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Monolithic Massing | Deconstructed Assembly",
+    "format": "Site-Specific",
+    "moment": "Farewell"
+  },
+  "notes": {
+    "provenance": "On the evening of 20 June 2019 Vetements showed in a fast food restaurant. It was the large McDonald's on the Champs Élysées in Paris. The invitation was printed on the packet of a condom. Guests sat at the plastic tables with paper cups, and the explanation of the collection was printed on napkins.\n\nThe models came in through the front door, from a truck that stood on the street. First there were guards in dark uniforms with protection on the legs. Demna Gvasalia explained that they were based on the clothes of the Russian police. The place was not chosen without thought, because protesters and the police had often met on this avenue in the months before.\n\nAfter them came office shirts, tracksuits and suits that were much too big. One sticker introduced its wearer as Capitalism. A red cap said For Rent. The patchwork dresses were sewn from leftover Vetements fabrics, and the tattoos on the legs were printed tights.\n\nGvasalia comes from Georgia, and he said that McDonald's was the first thing from the West that arrived there.\n\nIt was his last show for the label. In September 2019 he left.\n\nOf 54 looks we show 16.",
+    "strategy": "A joke about money is only good if somebody pays for it. Vetements had lived from this rule since 2014.\n\nThe model was simple. Make ordinary clothes very large, print something rude on them, produce few pieces and ask for a high price. Jeans cost around a thousand pounds. The company belonged to Demna Gvasalia and his brother Guram, who ran the business, and it had no big group behind it. Its office was in Zurich.\n\nWas it still working? That was the open question before this evening. In March 2018 an article claimed that people were losing interest in the label. Guram Gvasalia answered angrily that sales had grown by more than fifty percent in one year. This is his own number, and nobody has checked it. But one shop owner in New York reported that he sold Vetements for 350,000 to 450,000 dollars a year, which is a lot for a label without handbags.\n\nThe restaurant was therefore a smart choice. It costs less than a palace, every person on earth knows the sign, and the pictures explained themselves.\n\nIn September Demna Gvasalia left and kept his other job at Balenciaga. His brother said that the company was a collective and would go on. That is brave, because customers had bought the jokes of one person.\n\nOur verdict is that this show closed the first life of Vetements at the right moment. A joke about being for rent is best told shortly before one moves out.",
+    "critique": "Is it possible to laugh about capitalism and send a bill afterwards? Vetements says yes, and for one evening we believe it.\n\nThe reason is the place. A palace would have turned these clothes into costumes. Under the yellow letter they look frighteningly normal. Look 2 is only a white shirt, a striped tie and a red cap, and one has met this person, at a bank or behind a counter. The flip flops under the trousers tell us that his day has gone wrong.\n\nThe guards at the beginning are stronger still. Look 1 is heavy and dark, and for a second it is not funny. We think this second is the best thing in the show.\n\nThen there are the dresses. Looks 10 and 13 are put together from old flowered cloth, with one pink sleeve, one white sleeve and boots in poison green. They are the only clothes here that one could call lovely, and they show that Gvasalia can sew and not only comment.\n\nWhat we do not like is the amount. There are too many slogans, and each of them wants to be the cleverest. Look 16 prints the name of the label on a red polo shirt as if it were an advertisement. We smiled once.\n\nAnd the price remains. Somebody who really works in this restaurant would have to work a long time for one of these jackets. The show knows that and says it with a grin. A grin is honest, but it is also comfortable.",
+    "theory": "In 1993 the American sociologist George Ritzer published The McDonaldization of Society. The title is funny, but the book is serious. Ritzer says that the fast food restaurant has become the model for our whole life. We use a university page that explains his argument with many quotations.\n\nHe finds four rules. Everything must be efficient. Everything must be counted, and much is thought to be good. Everything must be the same everywhere. And people are controlled, more and more by machines. Ritzer took the basis from Max Weber, who had seen the same cold order in offices a long time before. At the end stands a strange result. Systems that are completely reasonable begin to treat people without reason.\n\nEverybody has experienced this in a telephone queue. Press one, press two, and after twenty minutes one would like to speak to a human being.\n\nThe show fits because it walks straight into the model itself. The ordering machines stand behind every look. Looks 1, 3 and 4 are uniforms, because a uniform makes one person as good as another. In look 2 the worker carries the system on his chest and is called Capitalism.\n\nBut look 13 breaks the rules. Such a dress of leftover cloth is slow to sew, and no two are the same. It is the opposite of a hamburger.\n\nAnd where does fashion stand? Ritzer wrote about cheap things. Vetements shows that expensive things obey the same rules, with a fixed calendar, endless hoodies and a logo that guarantees the taste. The difference is only the price, and perhaps the size of the portion, which was always large in this house."
+  },
+  "vibes": [
+    "uniforms",
+    "logos",
+    "remade and reused",
+    "oversized shapes",
+    "everyday places recreated"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Vetements Spring 2020 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements",
+      "author": "Sarah Mower",
+      "date": "2019-06-20"
+    },
+    {
+      "title": "Vetements Spring 2020 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/vetements/slideshow/collection"
+    },
+    {
+      "title": "Vetements took over McDonald's for spring/summer 20",
+      "publication": "i-D",
+      "type": "review",
+      "url": "https://i-d.co/article/vetements-paris-fashion-week-menswear-spring-summer-20-mcdonalds",
+      "author": "Steve Salter",
+      "date": "2019-06-21"
+    },
+    {
+      "title": "Demna Gvasalia is leaving Vetements",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/46075/1/demna-gvasalia-leaving-vetements-opinion",
+      "author": "Emma Hope Allwood",
+      "date": "2019-09-17"
+    },
+    {
+      "title": "Vetements Spring 2020 Looks Were Served Up With Fries at a McDonald's",
+      "publication": "Footwear News",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/vetements-mixed-fast-food-fast-131131565.html",
+      "author": "Stephanie Hirschmiller",
+      "date": "2019-06-21"
+    },
+    {
+      "title": "Vetements' Guram Gvasalia, buyers say story is fake news",
+      "publication": "WWD",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/vetements-guram-gvasalia-buyers-highsnobiety-095933619.html",
+      "author": "Aria Hughes",
+      "date": "2018-03-30"
+    },
+    {
+      "title": "The McDonaldization of Society",
+      "publication": "University of Missouri St. Louis",
+      "type": "article",
+      "url": "https://umsl.edu/%7ekeelr/010/mcdonsoc.html",
+      "author": "Robert Keel"
+    }
+  ]
+}
