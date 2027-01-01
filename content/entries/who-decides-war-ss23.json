@@ -1,0 +1,467 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "who-decides-war-ss23",
+  "title": "Who Decides War SS 2023",
+  "subtitle": "Palm trees and rising water",
+  "year": 2023,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Everard Best and Téla D'Amore thought about the Caribbean islands of their families, where the sea is rising. They painted palms and waves on torn denim and cut church windows into knitwear. It was a bright show with a serious fear behind it.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Sprayed Shirt",
+          "description": "Blue, black, pink and yellow fields lie above each other."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Patched Jeans",
+          "description": "Pink and violet patches close the holes in the jeans."
+        },
+        {
+          "x": 46,
+          "y": 75,
+          "label": "Open Threads",
+          "description": "White threads remain visible where the denim is torn."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Painted Sky",
+          "description": "Yellow and orange paint makes an evening sky."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Garden on Denim",
+          "description": "Flowers and grass are embroidered over the whole leg."
+        },
+        {
+          "x": 46,
+          "y": 80,
+          "label": "Blue Water",
+          "description": "Blue pieces near the knee look like a small sea."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-03.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 33,
+          "label": "Change of Colour",
+          "description": "The long shirt turns from pink to orange and green."
+        },
+        {
+          "x": 68,
+          "y": 49,
+          "label": "Green Cuff",
+          "description": "The turned cuff has the colour of shallow water."
+        },
+        {
+          "x": 47,
+          "y": 73,
+          "label": "Painted Trousers",
+          "description": "The trousers continue the sunset down to the shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-04.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 33,
+          "label": "Church Window",
+          "description": "A coloured window is embroidered on the blue jacket."
+        },
+        {
+          "x": 41,
+          "y": 64,
+          "label": "Map on the Shorts",
+          "description": "Green continents are sewn onto the brown shorts."
+        },
+        {
+          "x": 35,
+          "y": 51,
+          "label": "Orange Bag",
+          "description": "The bag is made of cloth with many small patches."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-05.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Fringed Jacket",
+          "description": "Short yellow threads stand out from the blue denim."
+        },
+        {
+          "x": 46,
+          "y": 66,
+          "label": "Fringed Trousers",
+          "description": "The same rows of threads run down both legs."
+        },
+        {
+          "x": 29,
+          "y": 71,
+          "label": "Long Bag",
+          "description": "The yellow bag hangs down almost to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Denim Jacket",
+          "description": "The washed jacket has two large pockets in front."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Turned Cuff",
+          "description": "The dark side of the denim appears at the cuff."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Faded Jeans",
+          "description": "The jeans are washed light along the front of the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Window Holes",
+          "description": "Pointed holes are cut in rows into the green knit."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "White Collar",
+          "description": "A white collar above the jumper looks like a schoolboy."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Blue Wave",
+          "description": "A blue wave breaks over the hairy shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 39,
+          "label": "Dyed Shirt",
+          "description": "Blue ink seems to burst in the middle of the shirt."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Two Palms",
+          "description": "Two green palms are sprayed on the white trousers."
+        },
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Painted Hat",
+          "description": "The hat has the colours of sand and sky."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Palm Shirt",
+          "description": "A dark palm stands on a violet and blue polo shirt."
+        },
+        {
+          "x": 69,
+          "y": 32,
+          "label": "Pink Sleeve",
+          "description": "Pink stripes run over the sleeve like light on water."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Pink Trousers",
+          "description": "Pale pieces with open edges lie on the pink denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-10.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 14,
+          "label": "Large Hood Hat",
+          "description": "The dark hat falls deep over face and neck."
+        },
+        {
+          "x": 52,
+          "y": 31,
+          "label": "Loose Knit",
+          "description": "The cream jumper is knitted unevenly and hangs to one side."
+        },
+        {
+          "x": 50,
+          "y": 59,
+          "label": "Grey Shorts",
+          "description": "Light lines are drawn over the washed grey shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-11.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 41,
+          "label": "Window Panel",
+          "description": "Small embroidered pictures fill a window on black leather."
+        },
+        {
+          "x": 62,
+          "y": 30,
+          "label": "Coloured Sleeve",
+          "description": "Blue and orange scenes run over the sleeve."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Leather Trousers",
+          "description": "The black leather trousers are long and full of creases."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-12.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Open Windows",
+          "description": "Through the red knit one sees a printed white shirt."
+        },
+        {
+          "x": 67,
+          "y": 52,
+          "label": "Long Sleeve",
+          "description": "The sleeves are so long that they cover the hands."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Cloudy Denim",
+          "description": "Blue and white threads make the jeans look like clouds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-13.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 28,
+          "label": "Map in Leather",
+          "description": "Green continents lie on the quilted blue satin."
+        },
+        {
+          "x": 44,
+          "y": 72,
+          "label": "Palms with Fringe",
+          "description": "Green palms are painted on the rough white trousers."
+        },
+        {
+          "x": 45,
+          "y": 88,
+          "label": "Water at the Hem",
+          "description": "Blue paint climbs up from the hem like a flood."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 34,
+          "label": "Cream Jacket",
+          "description": "Loose coloured threads run over the cream jacket."
+        },
+        {
+          "x": 49,
+          "y": 25,
+          "label": "Blue Sun",
+          "description": "A blue wave with a yellow sun is on the shirt."
+        },
+        {
+          "x": 51,
+          "y": 64,
+          "label": "Torn Jeans",
+          "description": "Grey and white layers hang open on the jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-15.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 37,
+          "label": "Rows of Signs",
+          "description": "Black signs run over the jacket like lines of writing."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Written Trousers",
+          "description": "The signs continue on the trousers down to the shoe."
+        },
+        {
+          "x": 69,
+          "y": 50,
+          "label": "Open Edge",
+          "description": "The edges are not hemmed, and threads stick out."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/who-decides-war-ss23/who-decides-war-ss23-16.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Woven Top",
+          "description": "The black top has one shoulder and a woven surface."
+        },
+        {
+          "x": 55,
+          "y": 39,
+          "label": "Large Bow",
+          "description": "A large denim bow sits on the hip."
+        },
+        {
+          "x": 55,
+          "y": 60,
+          "label": "Denim Ruffles",
+          "description": "Ruffles of blue denim fall down in several steps."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Who Decides War",
+    "designer": "Everard Best | Téla D'Amore",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Race & Representation",
+    "theories": "Ecocriticism (The Anthropocene) | Craft and Technology",
+    "gender": "Menswear | Womenswear",
+    "materials": "Denim | Distressed & Coated Fabrics | Knit & Jersey",
+    "geography": "New York",
+    "anatomy": "Surface Erosion and Degradation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "On 11 September 2022 the label Who Decides War showed in New York. Its founders are Everard Best, who also works under the name Ev Bravado, and Téla D'Amore. Both have family in the Caribbean.\n\nThey spoke about climate change, and about what storms and rising water do to small islands. The artist Omi sprayed seas, sunsets and palm trees onto the clothes, and then they were embroidered, torn and sewn again. Denim was the most important material. Maps of the world lay on shorts and on a quilted jacket. Knitwear had holes in the shape of pointed church windows. There was also a greeting to Bob Marley.\n\nAbove the runway hung a figure of the Madonna, and blue paint ran down her robe.\n\nThe last look was made for Nike. A black woven top with one shoulder and a skirt of denim ruffles with a large bow remembered an outfit that Serena Williams had worn in 2004.\n\nThere are 38 photographs of the show. We chose 16.",
+    "strategy": "Torn jeans are a strange business. The more one destroys, the more one may ask for them.\n\nBest and D'Amore have understood this and made a craft out of it. One pair goes through many hands. It is washed, cut, painted, filled with other cloth and embroidered. They compare it to couture, and when one counts the hours the word is not quite wrong. The advantage is that nobody else has the same trousers. The disadvantage is that a factory cannot simply make two thousand pairs of them.\n\nThis is the real question for the label. The two have said that they want help in growing in the right way and with the right people. In 2023 they reached the final of an important American fund for designers, and they were also invited to the semi-final of a prize in Paris. Such competitions bring money and advice, and above all they bring somebody who reads the contracts.\n\nNike in the finale was a clever step. A large company gives attention and probably a fee, and the young label gives credibility in return. It has to be careful that it does not become a decoration for sports shoes.\n\nThe varsity jacket and the T-shirts are easier to sell than the heavy jeans, and they carry the same signs. They may finance the rest.\n\nWe found no sales figures.\n\nOur verdict is that the company stands on good ground, because it began with a skill and not with a logo. It should stay slow on purpose.",
+    "critique": "Climate change usually arrives in fashion as a beige cardigan with a leaflet. Here it comes with palm trees, orange skies and trousers that look as if they had survived the hurricane.\n\nLook 2 is a good beginning. A painted evening sky lies on the shirt, and below it the jeans are patched with flowers, grass and blue water. It looks like a postcard that was in the sea for a year. In look 13 the whole world sits on a turquoise quilted jacket, and the palms on the trousers are already standing in the water. That is a clear sentence, and nobody had to write it on a T-shirt.\n\nThe best invention are the windows. In look 7 a fluffy green jumper has rows of pointed holes, and the white shirt shines through them as if there were a service inside. It is funny, it is solemn, and it is new.\n\nLook 15 covers a suit with lines of black signs that almost look like writing. We could not read it, and we kept trying.\n\nThe collection has one problem, and that is its appetite. Maps, Marley, Madonna, church windows, palms and tennis are six shows. Sometimes one wishes that they had chosen two. Also the torn surface is used so often that it becomes wallpaper.\n\nAnd the finale with the sports brand is pretty, but it comes from another conversation.\n\nStill, hardly anybody in New York works on cloth with so much patience. These clothes are loud from far away and careful from near. We prefer that to the opposite.",
+    "theory": "Kathryn Yusoff teaches geography, and in 2018 she published A Billion Black Anthropocenes or None. We have read her preface, which the publisher puts online, and not the rest of the book.\n\nThe Anthropocene is a name for our age, in which human beings change the whole earth. Yusoff says that this name is blind when it comes to race. It sounds as if all of us had done it together. She points to the coal face, the sugar fields and the slave block, where Black and brown people paid with their bodies for what was taken out of the earth. Geology had the words for it, because it treated land and people as material. So the end of the world is not only a warning about the future. Empires have been ending worlds for centuries.\n\nThere is a simple comparison. After a long dinner the bill is divided equally, although two people drank the champagne and others had only water.\n\nThe show is close to this thought because it speaks about climate from an island and not from a laboratory. The Caribbean has produced little of the gas that warms the sea, and it gets the storms. In look 4 green land is sewn onto brown shorts with rough stitches, as if the map had been torn and repaired. In look 8 two palms grow on the legs, and below them everything turns blue.\n\nThe church windows belong here too. Faith came to the islands on the same ships as the chains, and it also became a comfort. The clothes do not decide between the two.\n\nOur reading has a clear limit. The designers spoke about family, home and climate, and not about geology. And denim itself needs a lot of water. A label that paints the rising sea on cotton stands in the middle of the problem, as all of us do."
+  },
+  "vibes": [
+    "remade and reused",
+    "hometown and heritage",
+    "handcraft",
+    "pictures on clothes",
+    "bold colour"
+  ],
+  "photo_credit": "Filippo Fior / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/who-decides-war/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Who Decides War Spring 2023 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/who-decides-war",
+      "author": "Laird Borrelli-Persson",
+      "date": "2022-09-11"
+    },
+    {
+      "title": "Who Decides War Spring 2023, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2023-ready-to-wear/who-decides-war/slideshow/collection"
+    },
+    {
+      "title": "Who Decides War's S/S 23 collection is multi-thematic",
+      "publication": "Essence",
+      "type": "review",
+      "url": "https://essence.com/fashion/who-decides-war-s-s-23-collection-is-multi-thematic",
+      "date": "2022-09"
+    },
+    {
+      "title": "In the studio: Who Decides War",
+      "publication": "Essence",
+      "type": "interview",
+      "url": "https://www.essence.com/fashion/in-the-studio-who-decides-war"
+    },
+    {
+      "title": "Your story told your way: Ev Bravado and Téla D'Amore",
+      "publication": "CFDA",
+      "type": "interview",
+      "url": "https://cfda.com/news/your-story-told-your-way-ev-bravado-and-tela-damore"
+    },
+    {
+      "title": "Who Decides War presents a new vision of Americana",
+      "publication": "CFDA",
+      "type": "interview",
+      "url": "https://cfda.com/news/who-decides-war-presents-a-new-vision-of-americana/",
+      "date": "2023"
+    },
+    {
+      "title": "Who Decides War Spring/Summer 2023 runway show",
+      "publication": "Hypebeast",
+      "type": "review",
+      "url": "https://hypebeast.com/2022/9/who-decides-war-spring-summer-2023-runway-show-ev-bravado-tela-damore-new-york-fashion-week",
+      "date": "2022-09"
+    },
+    {
+      "title": "A Billion Black Anthropocenes or None, preface",
+      "publication": "University of Minnesota Press",
+      "type": "book",
+      "url": "https://manifold.umn.edu/read/untitled-5f0c83c1-5748-4091-8d8e-72bebca5b94b/section/b17181bd-c615-4a1b-8cb1-5c0fa03afd74",
+      "author": "Kathryn Yusoff",
+      "date": "2018"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vuitton-ss14",
+  "title": "Louis Vuitton SS 2014",
+  "subtitle": "To the showgirls",
+  "year": 2014,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Marc Jacobs left Louis Vuitton after sixteen years and dressed his own farewell in black. The fountain, the carousel and the lifts of his earlier shows came back, all painted black, and every model wore tall ostrich feathers on the head.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 53,
+          "label": "Heart of Beads",
+          "description": "A big heart of black beads and fringe covers the chest."
+        },
+        {
+          "x": 42,
+          "y": 76,
+          "label": "Washed Jeans",
+          "description": "Pale blue jeans with turned hems break the black mood."
+        },
+        {
+          "x": 29,
+          "y": 80,
+          "label": "Small Bag",
+          "description": "A little black bag covered with beads hangs at the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 49,
+          "label": "Feather Shoulder",
+          "description": "Black feathers stand on the shoulders like two birds."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Flower Belt",
+          "description": "Beaded black flowers lie around the hips over the jeans."
+        },
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Ostrich Headdress",
+          "description": "Stephen Jones set tall ostrich feathers on every head."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-03.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 55,
+          "label": "Short Cape Jacket",
+          "description": "Rows of small beads make the short jacket stiff."
+        },
+        {
+          "x": 50,
+          "y": 81,
+          "label": "Black Jeans",
+          "description": "The dark jeans are turned up with a pale edge."
+        },
+        {
+          "x": 35,
+          "y": 81,
+          "label": "Feather Bag",
+          "description": "Even the bag has a skirt of black feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-04.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 59,
+          "label": "Inset Line",
+          "description": "A thin line runs across the plain black dress."
+        },
+        {
+          "x": 60,
+          "y": 54,
+          "label": "Long Sleeve",
+          "description": "The sleeve is dull black and has no ornament."
+        },
+        {
+          "x": 48,
+          "y": 83,
+          "label": "Slanting Hem",
+          "description": "The hem falls lower on one side than on the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-05.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 53,
+          "label": "Ruffled Sleeve",
+          "description": "Small black ruffles cover the sleeve of the biker jacket."
+        },
+        {
+          "x": 56,
+          "y": 54,
+          "label": "Black Leather",
+          "description": "The leather jacket is short and open in front."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Hanging Chains",
+          "description": "Black chains swing from the belt over the jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 55,
+          "label": "Flower Sleeve",
+          "description": "The whole sleeve is made of black cloth petals."
+        },
+        {
+          "x": 56,
+          "y": 55,
+          "label": "Biker Jacket",
+          "description": "Under the petals there is an ordinary biker jacket."
+        },
+        {
+          "x": 53,
+          "y": 90,
+          "label": "Turned Hem",
+          "description": "The jeans are turned up once and show the inside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Beaded Jacket",
+          "description": "The cropped jacket glitters with small dark stones."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Wide Trousers",
+          "description": "Wide trousers fall to the ground like a skirt."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Beaded Waist",
+          "description": "A row of beads hangs along the high waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Grey Leather",
+          "description": "The leather looks worn and has a grey shine."
+        },
+        {
+          "x": 63,
+          "y": 55,
+          "label": "Sequin Sleeve",
+          "description": "Dark sequins run down the sleeve to the wrist."
+        },
+        {
+          "x": 52,
+          "y": 77,
+          "label": "Plain Skirt",
+          "description": "A plain dark skirt calms the heavy jacket above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-09.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 47,
+          "label": "Feather Collar",
+          "description": "Feathers lie around the shoulders like a broad collar."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Laced Front",
+          "description": "The overall is closed with laces like a corset."
+        },
+        {
+          "x": 40,
+          "y": 80,
+          "label": "Beaded Knee",
+          "description": "Beads and fringe sit on the knees of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-10.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 46,
+          "label": "Feather Shoulder",
+          "description": "Two small feather pieces sit on the plain blue shoulders."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Row of Jet",
+          "description": "Long black beads close the front like buttons."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Dark Dress",
+          "description": "The dress falls straight and has no other decoration."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-11.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 49,
+          "label": "Cloth Petals",
+          "description": "Ruffles of dark cloth grow over the shoulder."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Utility Jacket",
+          "description": "The pockets come from the jacket of a uniform."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Long Skirt",
+          "description": "The long skirt has a seam down the middle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-12.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 53,
+          "label": "Feather Sleeve",
+          "description": "The short jacket has sleeves made only of feathers."
+        },
+        {
+          "x": 53,
+          "y": 73,
+          "label": "Satin Skirt",
+          "description": "The narrow satin skirt shines like dark water."
+        },
+        {
+          "x": 40,
+          "y": 87,
+          "label": "Feather Panel",
+          "description": "A long strip of feathers falls behind the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-13.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 50,
+          "label": "Feather Cape",
+          "description": "Feathers cover the shoulders and fall over the arms."
+        },
+        {
+          "x": 43,
+          "y": 63,
+          "label": "Beaded Edge",
+          "description": "The jacket ends with a border of beads."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Studded Jeans",
+          "description": "A shiny line follows the seam of the dark jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-14.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 47,
+          "label": "Feather Collar",
+          "description": "Two bunches of feathers stand beside the neck."
+        },
+        {
+          "x": 51,
+          "y": 75,
+          "label": "Little Bows",
+          "description": "Small shiny bows are spread over the whole skirt."
+        },
+        {
+          "x": 47,
+          "y": 84,
+          "label": "Feather Hem",
+          "description": "The skirt ends in a wild border of feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-15.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 50,
+          "label": "Shoulder Feathers",
+          "description": "The feathers sit on a correct tailored jacket."
+        },
+        {
+          "x": 46,
+          "y": 74,
+          "label": "Lettered Skirt",
+          "description": "Letters in black beads spell the name of the house."
+        },
+        {
+          "x": 31,
+          "y": 78,
+          "label": "Beaded Bag",
+          "description": "The small bag is as dark and shiny as the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vuitton-ss14/vuitton-ss14-16.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 49,
+          "label": "Feather Shoulder",
+          "description": "The suit has feathers where others have padding."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Beaded Belt",
+          "description": "Thick black beads lie around the waist like a wreath."
+        },
+        {
+          "x": 48,
+          "y": 85,
+          "label": "Creased Trousers",
+          "description": "The wide trousers are full of soft creases."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Louis Vuitton",
+    "designer": "Marc Jacobs",
+    "era": "2010s",
+    "politics": "Class & Taste",
+    "theories": "Narrative Curation | The Society of the Spectacle (Debord)",
+    "gender": "Womenswear",
+    "materials": "Feathers & Organic Matter | Denim | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering",
+    "format": "Immersive Set",
+    "moment": "Farewell"
+  },
+  "notes": {
+    "provenance": "On 2 October 2013 Marc Jacobs showed his last collection for Louis Vuitton in Paris. He had been there for sixteen years and had made the first clothes the trunk maker ever had. In the same days the house confirmed that he was leaving.\n\nThe set was a memory. Jacobs had built a carousel for one show, escalators for another, a fountain and hotel lifts for others. Now all of them stood together in one tent, and all of them were painted black.\n\nThere were 41 looks, and all were dark. Jet beads, sequins and feathers covered biker jackets, T-shirts and old jeans. Stephen Jones made the headpieces, tall fans of black ostrich feathers that stood above each head.\n\nJacobs dedicated the show to the women who had inspired him and to the showgirl in all of us. The music was slow and heavy, and the mood was that of a funeral.\n\nThe opening look was almost naked, with only painted letters and beads on the skin. We do not show it. We chose 16 of the other looks.",
+    "strategy": "Sixteen years is a very long time for a designer in a house that he does not own. Jacobs left because there was something else to earn.\n\nHis own label was selling close to a billion dollars a year, and the plan was to bring it to the stock market within three years. The example was easy to find. Michael Kors had gone public in 2011, and its shares had tripled. For such a plan investors want a founder who does one job. The group behind both brands seemed to agree, and so Jacobs was not pushed out. He was sent to a more profitable meeting.\n\nFor Louis Vuitton the loss was smaller than the sadness suggested. The house lives from bags, and it had lived from bags before him. What he gave it was a reason to talk about those bags every six months, with artists, trains and carousels. Such shows are advertising that people wish to see. That is expensive, but ordinary advertising is expensive too, and nobody cries when it ends.\n\nThe jeans with feathers in this collection were hardly made for the shop. They were a greeting.\n\nOur verdict is mixed. The goodbye was handled very well, because both names kept their dignity. The reason for it was weaker. We have read no source that shows the planned listing of his own label ever took place, so we can only say what was hoped for.",
+    "critique": "Black can be a cheap way to look serious. Here it is not, because Jacobs fills it with so much work that the eye needs time to find the way.\n\nLook 1 is the cleverest picture of the evening. A cropped jacket has a large heart of black beads on the chest, and under it come washed blue jeans with a low crotch. Half widow, half girl on the way to buy milk. It should be silly and it is touching, because the jeans are so honest.\n\nLook 9 goes the other way. Feathers on the shoulders, laces down the front and beads on the knees turn one overall into a circus costume for a very sad circus. Look 16 is the best tailoring. The suit has a belt of beads as thick as a wreath, and the trousers look slept in.\n\nWe do not love everything. After the tenth pair of feathered shoulders the idea is understood. The headpieces are magnificent, but they make all women into the same woman, and the clothes have to fight for attention under so much plant life.\n\nThere is also something a little vain in it. A man who leaves a job builds a cemetery with his own greatest works and walks his guests through it. Most of us get a cake.\n\nStill, one forgives him. The set says openly that fashion forgets everything after six months, and for a quarter of an hour it refuses to forget. Look 10, a plain dark dress with feathers on the shoulders, says the same with less noise. That one we would keep.",
+    "theory": "Lou Taylor is a historian of dress. In 1983 she published Mourning Dress, a history of what people in Europe and America wore after a death, from the Middle Ages to the present. We have read only the description by the publisher, and we took the details about the nineteenth century from a museum in Pennsylvania.\n\nThe subject sounds small, but it is not. The book shows that black clothes were never only a feeling. They followed rules, and the rules were different for rich and poor. In the nineteenth century a widow passed through stages. First she wore dull black without any shine, later some ornament was allowed, and at last came grey or violet. Queen Victoria stayed in mourning for forty years. Not everybody obeyed, and people argued about what was proper.\n\nWe still do a little of this. Many people stand in front of the wardrobe before a funeral and ask whether the dark blue coat is dark enough.\n\nThe show plays with these stages because it wears them all at once. The dull wool dress in look 4 would be correct for the first weeks. The jet beads in look 14 belong to a later stage, when a widow may glitter again. And the sequins in look 8 would have been a scandal.\n\nThe set obeys the same rule. Not only the women are in black. The carousel, the lifts and the fountain have to wear it too.\n\nThe comparison has its limits. Nobody had died. A well paid man changed his office. Taylor writes about widows who could lose their good name because of a wrong ribbon, and beside them this grief looks comfortable. But it shows how strong the old signs still are. Everybody in the tent understood them without a word."
+  },
+  "vibes": [
+    "farewell show",
+    "dark and gothic",
+    "statement hats and headpieces",
+    "fashion about fashion",
+    "jewellery and metal details"
+  ],
+  "photo_credit": "Fabio Iona / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Louis Vuitton Spring 2014 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+      "author": "Nicole Phelps",
+      "date": "2013-10-01"
+    },
+    {
+      "title": "Louis Vuitton Spring 2014, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton/slideshow/collection"
+    },
+    {
+      "title": "Fashion Designer Marc Jacobs To Leave Louis Vuitton",
+      "publication": "NPR",
+      "type": "interview",
+      "url": "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton",
+      "date": "2013-10-03"
+    },
+    {
+      "title": "A sombre departure for Marc Jacobs",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs",
+      "date": "2013-10"
+    },
+    {
+      "title": "Mourning Dress: A Costume and Social History, publisher page",
+      "publication": "Routledge",
+      "type": "book",
+      "url": "https://www.routledge.com/Mourning-Dress-Routledge-Revivals-A-Costume-and-Social-History/Taylor/p/book/9780415556545",
+      "author": "Lou Taylor",
+      "date": "1983"
+    },
+    {
+      "title": "Victorian Mourning Dress",
+      "publication": "LancasterHistory",
+      "type": "article",
+      "url": "https://www.lancasterhistory.org/victorian-mourning-dress/"
+    }
+  ]
+}

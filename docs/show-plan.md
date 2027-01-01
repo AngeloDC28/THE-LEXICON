@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (1 January 2027):** 278 on the site · 0 in progress · 62
-candidates · 340 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (1 January 2027):** 288 on the site · 0 in progress · 62
+candidates · 350 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (278)
+## On the site (288)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -189,11 +189,14 @@ Held, and why:
 | 2001 | SS | Imitation of Christ | A funeral parlour and remade old clothes | imitation-of-christ-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
 | 2001 | AW | Miguel Adrover | "Meeteast", robes, veils and colonial uniforms | adrover-aw01 |
+| 2002 | SS | Saint Laurent couture | Forty years in one evening, the last show | saint-laurent-couture-ss02 |
 | 2003 | SS | Undercover | Scab | undercover-ss03 |
 | 2003 | SS | Christian Dior couture | Galliano after a journey to China and Japan | dior-couture-ss03 |
 | 2003 | Couture AW | Elie Saab | | saab-aw03 |
+| 2004 | AW | Gucci | Tom Ford's last women's show | gucci-aw04 |
 | 2005 | Couture SS | Giorgio Armani | Armani Privé | armani-prive-ss05 |
 | 2005 | SS | Alexander McQueen | "It's Only a Game", a chess match | mcqueen-ss05 |
+| 2005 | AW | Comme des Garçons | "Broken Bride" | comme-aw05 |
 | 2006 | AW | Gareth Pugh | Solo Debut | pugh-aw06 |
 | 2006 | AW | Alexander McQueen | The Widows of Culloden | mcqueen-aw06 |
 | 2007 | SS | Balenciaga | | balenciaga-ss07 |
@@ -223,6 +226,7 @@ Held, and why:
 | 2013 | AW | JW Anderson menswear | Frilled shorts and riding boots | anderson-aw13 |
 | 2014 | SS | Rick Owens | Vicious | owens-ss14 |
 | 2014 | SS | Altuzarra | Boro patchwork, in the week of the Kering deal | altuzarra-ss14 |
+| 2014 | SS | Louis Vuitton | Marc Jacobs says goodbye in black | vuitton-ss14 |
 | 2014 | AW | Chanel | Chanel Shopping Center | chanel-aw14 |
 | 2014 | AW | Haider Ackermann | | ackermann-aw14 |
 | 2014 | AW | Hood By Air | | hood-by-air-aw14 |
@@ -242,10 +246,12 @@ Held, and why:
 | 2015 | AW | Yeezy | Season 1 | yeezy-aw15 |
 | 2015 | AW | Acne Studios | Menswear with feminist football scarves | acne-aw15 |
 | 2015 | AW | Rick Owens | "Sphinx", menswear | owens-aw15 |
+| 2015 | AW | Viktor & Rolf couture | "Wearable Art", dresses hung on the wall | viktor-rolf-couture-aw15 |
 | 2016 | SS | Lanvin | | lanvin-ss16 |
 | 2016 | SS | Rick Owens | Cyclops | owens-ss16 |
 | 2016 | SS | Valentino | The "wild, tribal Africa" collection | valentino-ss16 |
 | 2016 | SS | Toga | The first London season as a catwalk show | toga-ss16 |
+| 2016 | SS | Stella Jean | Migration sewn together at the Mudec | stella-jean-ss16 |
 | 2016 | AW | Balenciaga | | balenciaga-aw16 |
 | 2016 | AW | Fendi | Legends and Fairy Tales, haute fourrure over the Trevi Fountain | fendi-aw16 |
 | 2016 | AW | Walter Van Beirendonck | Woest | van-beirendonck-aw16 |
@@ -254,6 +260,7 @@ Held, and why:
 | 2017 | SS | Yeezy | Season 4, a long wait in the sun | yeezy-ss17 |
 | 2017 | SS | Hood By Air | Two-sided boots and a sponsor from the internet | hood-by-air-ss17 |
 | 2017 | SS | Wales Bonner | "Ezekiel", her first solo show | wales-bonner-ss17 |
+| 2017 | SS | Ashish | "Bollywood Bloodbath" and the Immigrant T-shirt | ashish-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
@@ -305,10 +312,12 @@ Held, and why:
 | 2020 | SS | Imane Ayissi couture | "Akouma", first designer from sub-Saharan Africa on the couture calendar | ayissi-ss20 |
 | 2020 | SS | Vetements | McDonald's on the Champs Élysées, Gvasalia's last show | vetements-ss20 |
 | 2020 | SS | Gabriela Hearst | A carbon neutral show | hearst-ss20 |
+| 2020 | SS | Bethany Williams | Clothes made with the Butterfly Cafe | williams-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
 | 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
 | 2020 | AW | Comme des Garçons Homme Plus | The cornrow wigs | garcons-homme-aw20 |
 | 2020 | AW | Yuhan Wang | The first show on her own | yuhan-wang-aw20 |
+| 2020 | AW | Botter menswear | First runway show, with plastic helmets | botter-aw20 |
 | 2021 | Couture AW | Pyer Moss | Wat U Iz, at Villa Lewaro | pyer-moss-aw21 |
 | 2021 | SS | Moschino | No Strings Attached, on marionettes | moschino-ss21 |
 | 2021 | SS | JW Anderson | The show in a box | anderson-ss21 |
@@ -341,6 +350,7 @@ Held, and why:
 | 2023 | SS | Etro | Marco De Vincenzo's first show | etro-ss23 |
 | 2023 | SS | Barragán | "After the chaos", in New York | barragan-ss23 |
 | 2023 | SS | Gucci | "Twinsburg", 68 pairs of twins | gucci-ss23 |
+| 2023 | SS | Who Decides War | Climate and the Caribbean in denim | who-decides-war-ss23 |
 | 2023 | AW | Simone Rocha | | rocha-aw23 |
 | 2023 | AW | Diesel | Glenn Martens and a mountain of 200,000 condom boxes | diesel-aw23 |
 | 2023 | AW | Wales Bonner | Twilight Reverie, menswear, the first show in Paris | wales-bonner-aw23 |
@@ -638,6 +648,13 @@ Elena Velez SS24, Wales Bonner SS17, Avavav AW24 and Batsheva AW24. They were
 chosen for race, labour, ecology, menswear, disputed shows and brands with one
 show or none. All photos come from Vogue Runway at full size. The goal set by
 the owner is 300 listed shows.
+
+Round 38 (1 January 2027): Gucci AW04, Saint Laurent couture SS02, Louis
+Vuitton SS14, Comme des Garçons AW05, Viktor & Rolf couture AW15, Ashish SS17,
+Bethany Williams SS20, Botter AW20, Stella Jean SS16 and Who Decides War SS23.
+Five are farewells or landmarks of large houses, five are labels that had no
+show here, chosen for migration, labour, ecology and race. All photos come
+from Vogue Runway at full size.
 Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
 digital lookbook and not a show).
 
@@ -655,8 +672,8 @@ Filipino show needs its own argument and not one shared heritage frame.
   AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
 - Issey Miyake SS99 "A-POC": no Vogue gallery.
 
-One of the 278 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 277 shows. galliano-dior-ss00 is listed again since 28
+One of the 288 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 287 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**

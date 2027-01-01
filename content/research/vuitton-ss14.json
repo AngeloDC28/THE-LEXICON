@@ -1,0 +1,216 @@
+{
+  "id": "vuitton-ss14",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton/slideshow/collection",
+    "credit": "Fabio Iona / Indigitalimages.com",
+    "ids": [
+      "55c6512708298d8be21c7659",
+      "55c6512708298d8be21c765a",
+      "55c6512708298d8be21c765b",
+      "55c6512708298d8be21c765c",
+      "55c6512708298d8be21c765d",
+      "55c6512708298d8be21c765e",
+      "55c6512708298d8be21c765f",
+      "55c6512708298d8be21c7660",
+      "55c6512708298d8be21c7661",
+      "55c6512708298d8be21c7662",
+      "55c6512708298d8be21c7663",
+      "55c6512708298d8be21c7664",
+      "55c6512708298d8be21c7665",
+      "55c6512708298d8be21c7666",
+      "55c6512708298d8be21c7667",
+      "55c6512708298d8be21c7668",
+      "55c6512708298d8be21c7669",
+      "55c6512708298d8be21c766a",
+      "55c6512708298d8be21c766b",
+      "55c6512708298d8be21c766c",
+      "55c6512708298d8be21c766d",
+      "55c6512708298d8be21c766e",
+      "55c6512708298d8be21c766f",
+      "55c6512708298d8be21c7670",
+      "55c6512708298d8be21c7671",
+      "55c6512708298d8be21c7672",
+      "55c6512708298d8be21c7673",
+      "55c6512708298d8be21c7674",
+      "55c6512708298d8be21c7675",
+      "55c6512708298d8be21c7676",
+      "55c6512708298d8be21c7677",
+      "55c6512708298d8be21c7678",
+      "55c6512708298d8be21c7679",
+      "55c6512708298d8be21c767a",
+      "55c6512708298d8be21c767b",
+      "55c6512708298d8be21c767c",
+      "55c6512708298d8be21c767d",
+      "55c6512708298d8be21c767e",
+      "55c6512708298d8be21c767f",
+      "55c6512708298d8be21c7680",
+      "55c6512708298d8be21c7681",
+      "55c6512708298d8be21c7682"
+    ]
+  },
+  "photos": [
+    {
+      "look": 5,
+      "h": "666ccceccde54c179c949e969e13bbd3f9dd6d172d242d2e1d3b392739241372"
+    },
+    {
+      "look": 6,
+      "h": "a983b99478295e3926483698a709c160f1623f608e00ae122e20bf20b624224e"
+    },
+    {
+      "look": 10,
+      "h": "9974f301a131591b7c095d18db2ac92060e07b0e5c805cc01a861a9b07281654"
+    },
+    {
+      "look": 12,
+      "h": "d4c6b730a9602d0a2c8373137333f433dc60821dc6d344d4ce90069bc281f804"
+    },
+    {
+      "look": 15,
+      "h": "4c6794619e84be3c6e862f23f33af33cb5682d1c589c189358bc363ca65dd653"
+    },
+    {
+      "look": 16,
+      "h": "5345b309f903d61f460b6751cf11c520f2309e21acc42cc8198039e1092ed919"
+    },
+    {
+      "look": 17,
+      "h": "b78955204f406f21ae2a9627d935f9398d3837387cd73cd028f880dbeca31eac"
+    },
+    {
+      "look": 18,
+      "h": "9a4db304f382f98a87a26e26cd27c920e6201b220e180c400c01093ee6bcd660"
+    },
+    {
+      "look": 19,
+      "h": "ecc8568c53d0b2812e2f362e332d7966f1738d4e2cde6cd106eed4aefdb88513"
+    },
+    {
+      "look": 21,
+      "h": "aee98661de609e269e668f227b3af93c9968369824d02cc02d380fb8c693cca4"
+    },
+    {
+      "look": 29,
+      "h": "d54796869bc90b686c9066527b32e333f33372bc0f8f2f1f5f349f3e473fe513"
+    },
+    {
+      "look": 30,
+      "h": "67916cc83c849e02be402b11f329f130f930273074d32cdf3f600b74cb76ad1e"
+    },
+    {
+      "look": 31,
+      "h": "9d891b9c531c931ec7262e266704e96479303f2f6d556cd70cbf1abffe201e21"
+    },
+    {
+      "look": 33,
+      "h": "dca3d28579007c26b425bf2d6728e160f9604d602ae03b207ac012e0f52cfd2c"
+    },
+    {
+      "look": 34,
+      "h": "3330d722df8a4f82ada0aee4dd33b938bab80718ad9808931bb09f38ed38dc4f"
+    },
+    {
+      "look": 37,
+      "h": "930e470af302b30baf072e574b238921e1302ce00d208c0836801483249de49a"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Marc Jacobs.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton"
+      ]
+    },
+    {
+      "claim": "It was his last show after sixteen years at the house, on 2 October 2013.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton"
+      ]
+    },
+    {
+      "claim": "The set brought back the carousel, the escalators, the fountain and the hotel lifts of earlier shows, all in black.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs"
+      ]
+    },
+    {
+      "claim": "All 41 looks were dark, with jet beads, feathers, denim and biker jackets, and the ostrich headpieces were by Stephen Jones.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs"
+      ]
+    },
+    {
+      "claim": "The show was dedicated to the women who inspired him and to the showgirl in all of us.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs"
+      ]
+    },
+    {
+      "claim": "The music was funereal and the mood sombre.",
+      "in": "provenance",
+      "sources": [
+        "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton",
+        "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs"
+      ]
+    },
+    {
+      "claim": "The opening look was nearly naked with body paint after Stephen Sprouse.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.dazeddigital.com/fashion/article/17434/1/opinion-a-sombre-departure-for-marc-jacobs"
+      ]
+    },
+    {
+      "claim": "The photographs are credited to Fabio Iona / Indigitalimages.com.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "His own label sold close to a billion dollars a year and a listing within three years was planned.",
+      "in": "strategy",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2014-ready-to-wear/louis-vuitton",
+        "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton"
+      ]
+    },
+    {
+      "claim": "Michael Kors went public in 2011 and its shares tripled.",
+      "in": "strategy",
+      "sources": [
+        "https://www.npr.org/2013/10/03/228705170/fashion-designer-mark-jacobs-to-leave-louis-vuitton"
+      ]
+    },
+    {
+      "claim": "Mourning Dress by Lou Taylor, first published in 1983, covers European and American mourning etiquette from the Middle Ages and the differences between social strata.",
+      "in": "theory",
+      "sources": [
+        "https://www.routledge.com/Mourning-Dress-Routledge-Revivals-A-Costume-and-Social-History/Taylor/p/book/9780415556545"
+      ]
+    },
+    {
+      "claim": "Victorian mourning had stages with their own fabrics, Queen Victoria wore mourning for 40 years, and opinions on the rules varied.",
+      "in": "theory",
+      "sources": [
+        "https://www.lancasterhistory.org/victorian-mourning-dress/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "sources_note": "Only the publisher description of the Taylor book was read. The page says so."
+}

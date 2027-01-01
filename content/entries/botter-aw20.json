@@ -1,0 +1,461 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "botter-aw20",
+  "title": "Botter AW 2020",
+  "subtitle": "The first runway show",
+  "year": 2020,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Rushemy Botter and Lisi Herrebrugh made a men's collection out of fine tailoring and things that look like rubbish. Plastic helmets, price tag threads and filling material became decoration. Around them stood tyres and toilets by an artist from Curaçao.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Birthday Wish",
+          "description": "Coloured letters wish the earth a happy birthday."
+        },
+        {
+          "x": 35,
+          "y": 32,
+          "label": "Painted Sleeve",
+          "description": "Black and white threads run into each other like paint."
+        },
+        {
+          "x": 55,
+          "y": 68,
+          "label": "Wide Trousers",
+          "description": "The trousers fall in soft folds over heavy shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 40,
+          "label": "Balloon Bag",
+          "description": "A small colourful balloon is worn as a shoulder bag."
+        },
+        {
+          "x": 60,
+          "y": 32,
+          "label": "Navy Jacket",
+          "description": "The jacket has wide sleeves and a narrow waist."
+        },
+        {
+          "x": 54,
+          "y": 93,
+          "label": "Heavy Shoes",
+          "description": "Thick shoes with orange laces end the quiet suit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 22,
+          "label": "Small Love",
+          "description": "The word love is stitched in red many times."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Cable Knit",
+          "description": "The thick white jumper is pulled together at the hem."
+        },
+        {
+          "x": 51,
+          "y": 62,
+          "label": "Black Trousers",
+          "description": "Black trousers keep the soft jumper on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 9,
+          "label": "Plastic Helmet",
+          "description": "A clear plastic bubble covers the whole head."
+        },
+        {
+          "x": 43,
+          "y": 26,
+          "label": "Painted Flowers",
+          "description": "Yellow flowers with black edges grow over the shirt."
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "label": "Checked Panel",
+          "description": "A green checked piece is tied around the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 27,
+          "label": "Peeled Front",
+          "description": "The front of the jacket falls open like a peel."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Clear Bag",
+          "description": "A small clear bag hangs across the chest."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Black Jacket",
+          "description": "The rest of the jacket is classic and correct."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 30,
+          "label": "Shiny Bands",
+          "description": "Silver bands shine on the yellow jacket like warning signs."
+        },
+        {
+          "x": 64,
+          "y": 48,
+          "label": "Yellow Lining",
+          "description": "The yellow cloth inside is quilted and looks warm."
+        },
+        {
+          "x": 36,
+          "y": 63,
+          "label": "Inflated Bag",
+          "description": "A small dark bag looks as if it were full of air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 28,
+          "label": "Silver Stripes",
+          "description": "Wide silver stripes cross a dark blue polo shirt."
+        },
+        {
+          "x": 56,
+          "y": 18,
+          "label": "White Collar",
+          "description": "The white collar comes from a sports shirt."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Plain Trousers",
+          "description": "The trousers are plain so that the shirt can shine."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Checked Suit",
+          "description": "The suit has green checks and two rows of buttons."
+        },
+        {
+          "x": 64,
+          "y": 74,
+          "label": "Plastic Threads",
+          "description": "Blue threads from price tags grow out of the leg."
+        },
+        {
+          "x": 50,
+          "y": 22,
+          "label": "Wide Lapel",
+          "description": "The broad lapel is cut with great care."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 5,
+          "label": "Cap with Threads",
+          "description": "Yellow plastic threads stand on the cap like grass."
+        },
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Love in Red",
+          "description": "The name of the label stands above a painted love."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Plastic Cuff",
+          "description": "Threads and clear plastic are fixed at the wrist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 38,
+          "label": "Soft Flowers",
+          "description": "White flowers made of filling material sit on the coat."
+        },
+        {
+          "x": 57,
+          "y": 27,
+          "label": "Yellow Piece",
+          "description": "A piece of yellow shines out from the grey checks."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Fringed Scarf",
+          "description": "A scarf of the same cloth hangs over the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Silver Shirt",
+          "description": "The large shirt looks as if it were poured from metal."
+        },
+        {
+          "x": 51,
+          "y": 70,
+          "label": "Silver Trousers",
+          "description": "The trousers take the same shine down to the shoes."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Round Bag",
+          "description": "A round dark bag is carried low at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-12.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 29,
+          "label": "Painted Love",
+          "description": "The word is red and thick like icing on a cake."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Small Crystals",
+          "description": "Small shiny dots are spread over the white shirt."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Blue Jeans",
+          "description": "Ordinary blue jeans are the calmest piece here."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 40,
+          "label": "Violet Strips",
+          "description": "The shirt is built from loose strips of violet satin."
+        },
+        {
+          "x": 74,
+          "y": 50,
+          "label": "Hanging Ribbons",
+          "description": "The ends of the strips hang down like ribbons."
+        },
+        {
+          "x": 53,
+          "y": 68,
+          "label": "Satin Trousers",
+          "description": "The wide trousers have the same strong violet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Foil Front",
+          "description": "Silver foil is worked into the front of the blue knit."
+        },
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Blue Cap",
+          "description": "Blue threads make the cap look like a sea animal."
+        },
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Small Clear Bag",
+          "description": "A small transparent bag hangs at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-15.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 31,
+          "label": "Quilted Lining",
+          "description": "A violet quilted lining is turned out at the front."
+        },
+        {
+          "x": 34,
+          "y": 66,
+          "label": "Balloon Bag",
+          "description": "The shiny violet bag is round like a balloon."
+        },
+        {
+          "x": 66,
+          "y": 44,
+          "label": "Dark Coat",
+          "description": "The green coat is short, wide and heavy."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/botter-aw20/botter-aw20-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 33,
+          "label": "Net of Pearls",
+          "description": "Small pearls sit where the knots of a net would be."
+        },
+        {
+          "x": 51,
+          "y": 5,
+          "label": "Clear Helmet",
+          "description": "The plastic helmet protects the head from nothing."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "Suit Trousers",
+          "description": "Navy trousers complete a suit that remains elegant."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Botter",
+    "designer": "Rushemy Botter | Lisi Herrebrugh",
+    "era": "2020s",
+    "politics": "Ecology & Resources | Colonialism & Diaspora",
+    "theories": "Ecocriticism (The Anthropocene) | Consumer Culture & Capitalism",
+    "gender": "Menswear",
+    "materials": "Recycled & Found Materials | Plastics, Vinyl & Rubber | Knit & Jersey",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "On 16 January 2020 Botter showed on a runway for the first time, during the men's shows in Paris. Rushemy Botter and Lisi Herrebrugh had founded the label in 2017 and had won the first prize of the festival in Hyères in 2018. Since the summer of 2018 they had also been designing for Nina Ricci. His family comes from Curaçao, hers has links to the Dominican Republic.\n\nThe set was made by Tirzo Martha, an artist from Curaçao. He tied chairs, toilets, tyres, fans and white tarpaulins to a scaffold.\n\nThe clothes began with good tailoring, and then something happened to them. The front of one jacket seemed to be peeled away. The thin plastic threads that hold price tags stood on suits and caps like fur. Flowers on a coat were made of filling material. A suit was covered with pearls in a net. There were bags that looked like balloons, made together with the artist Adam Parker Smith, and large clear plastic helmets.\n\nPart of the fabrics came from leftovers.\n\nThe designers spoke about arte povera, poor art, and wanted it to be something cheerful.\n\nThere are 30 photographs, and we show 16.",
+    "strategy": "Two designers had two jobs in these years. In the daytime they made women's clothes for Nina Ricci, a house with perfume and a history. In the evening they made their own label, where nobody told them what a lady wants.\n\nThis is a common arrangement in Paris, and it has a clear purpose. The large house pays, and the small one gives the designers their face. A first runway show costs more than a young label can earn with it. Here it came at the right moment, because the prize from Hyères and the new job were still fresh in everybody's memory.\n\nPoor materials are only cheap at first sight. A price tag thread costs nothing, but somebody has to shoot hundreds of them through a suit. Leftover cloth is less expensive than new cloth, and there is never enough of it. So this idea saves the planet a little and the wage bill not at all.\n\nThe designers had said one year before that their clothes must be wearable and must hang in shops. In the collection one can find this promise. Under the helmet there is a good navy suit, and under the foil there is a good knit.\n\nLater they gave a part of their profit to a nursery for corals. That is more than a slogan, though we do not know how large the sum was. We found no sales figures either.\n\nOur verdict is that this was a well built calling card. Everybody remembers the plastic on the head, and the buyer can order the trousers.",
+    "critique": "A plastic bag on the head is usually a warning. Here it is a hat, and we admit that it has style.\n\nLook 4 is the whole show in one person. A transparent helmet, a white shirt with painted yellow flowers, and around the waist a piece of green checked cloth that seems to belong to another garment. It should fall apart, and it stands there like a dandy. Look 8 is a severe checked suit, and on one leg blue plastic threads are growing like moss. It is the best joke, because the suit does not notice it.\n\nLook 16 is better than a joke. A navy jacket is covered with a net of pearls that seems to hold the last catch. Here the sea, the island and the tailor come together without any explanation.\n\nWe like that the two never beg for sympathy. Look 1 wishes the earth a happy birthday on a party shirt. That is funny and bitter at once, and it lasts longer than a speech about the climate.\n\nLess convincing are the words Love in look 9 and look 12. They are friendly, and they could hang in every shop. And the silver suit in look 11 wants to be from the future, but the future of 1966.\n\nThe set is a problem too. Toilets and tyres by an artist who knows poverty at home were lit for rich guests in Paris. It is fine work. But we would like to know who felt at home there.\n\nStill, this is a first show with its own voice, and it can sew. Both together are rare.",
+    "theory": "In November 1967 the Italian writer Germano Celant published a short text with a loud title, Notes on a Guerrilla War. In it he described young artists who worked with earth, stones and old clothes. He called their work arte povera, poor art. We have read the text in an English version and a short explanation by a museum.\n\nCelant was not interested in rubbish as such. He was angry about a society that wraps everything and also the people. The artist, he wrote, is expected to deliver goods, like a worker at a belt. Even someone who protests against the shop is soon sold in the shop. So an artist should step out of this system and do things that cannot be predicted. Poor material helps, because nobody has given it a price yet.\n\nChildren do this without any theory. They get an expensive toy and play with the box.\n\nBotter uses the idea and turns it around because the collection stays in the shop on purpose. In look 2 a small balloon made of foil becomes a bag. In look 9 the cheap plastic threads that carry a price tag become the decoration of a cap. That is a very precise joke. The thing that is thrown away after the purchase is now the thing one pays for.\n\nIn another way the two are closer to daily life than Celant was. They have told how people who have little make new things out of what others leave behind, on the islands and in the streets of Paris. For these people poor material is not a decision.\n\nThat is the limit of the word. Celant chose poverty as an attitude, and he could go home afterwards. And what he feared has happened. Poor art hangs in rich museums, and here it walks past the buyers."
+  },
+  "vibes": [
+    "unexpected materials",
+    "remade and reused",
+    "art and artists",
+    "hometown and heritage",
+    "relaxed tailoring"
+  ],
+  "photo_credit": "Armando Grillo / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/botter/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Botter Fall 2020 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/botter",
+      "author": "Amy Verner",
+      "date": "2020-01-16"
+    },
+    {
+      "title": "Botter Fall 2020 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/botter/slideshow/collection"
+    },
+    {
+      "title": "Botter Men's Fall 2020",
+      "publication": "WWD via Yahoo",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/botter-men-fall-2020-111642943.html",
+      "date": "2020-01"
+    },
+    {
+      "title": "Botter, the climate-conscious duo taking over Paris",
+      "publication": "AnOther",
+      "type": "interview",
+      "url": "https://anothermag.com/fashion-beauty/11680/botter-climate-conscious-duo-taking-over-paris-fashion-hyeres-2018-2019",
+      "date": "2019"
+    },
+    {
+      "title": "Botter designer interview",
+      "publication": "Wallpaper",
+      "type": "interview",
+      "url": "https://www.wallpaper.com/fashion-beauty/botter-designer-interview",
+      "date": "2023"
+    },
+    {
+      "title": "Arte Povera, glossary",
+      "publication": "National Galleries of Scotland",
+      "type": "article",
+      "url": "https://www.nationalgalleries.org/art-and-artists/glossary-terms/arte-povera"
+    },
+    {
+      "title": "Arte Povera: Notes on a Guerrilla War",
+      "publication": "Flash Art",
+      "type": "article",
+      "url": "https://flash---art.com/article/arte-povera/",
+      "author": "Germano Celant",
+      "date": "1967"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "saint-laurent-couture-ss02",
+  "title": "Saint Laurent Haute Couture SS 2002",
+  "subtitle": "Forty years in one evening",
+  "year": 2002,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Yves Saint Laurent ended his career with a show of old and new clothes from forty years. Two thousand guests saw the pea coat, the Mondrian dress and the dinner suit for women again. The couture house closed in the same year.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 39,
+          "label": "Gold Buttons",
+          "description": "Two rows of gold buttons close the navy pea coat."
+        },
+        {
+          "x": 54,
+          "y": 25,
+          "label": "Wide Lapel",
+          "description": "The broad collar comes from the jacket of a sailor."
+        },
+        {
+          "x": 60,
+          "y": 78,
+          "label": "White Trousers",
+          "description": "Wide white trousers make the heavy coat look like summer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-02.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 28,
+          "label": "Chest Pocket",
+          "description": "Four pockets with flaps come from clothes for hunting."
+        },
+        {
+          "x": 48,
+          "y": 39,
+          "label": "Leather Belt",
+          "description": "A brown belt turns the work jacket into a figure."
+        },
+        {
+          "x": 46,
+          "y": 71,
+          "label": "Khaki Trousers",
+          "description": "Jacket and trousers have the same dusty green colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Black Line",
+          "description": "The black line hides a seam in the middle."
+        },
+        {
+          "x": 58,
+          "y": 20,
+          "label": "Brown Block",
+          "description": "One small brown field stands alone in the upper corner."
+        },
+        {
+          "x": 52,
+          "y": 59,
+          "label": "White Field",
+          "description": "The skirt is one calm white field without decoration."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 26,
+          "label": "Pink Moon",
+          "description": "A pink crescent moon is set into the dark wool."
+        },
+        {
+          "x": 51,
+          "y": 46,
+          "label": "Violet Curve",
+          "description": "The violet piece swings across the hips like a hill."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Black Hem",
+          "description": "A third colour ends the dress in a slanting line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-05.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 28,
+          "label": "Frilled Shirt",
+          "description": "The white shirt has frills and a small black bow."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "White Cuff",
+          "description": "A frilled cuff shines out of the dark sleeve."
+        },
+        {
+          "x": 51,
+          "y": 68,
+          "label": "Straight Trousers",
+          "description": "The trousers of the dinner suit fall straight and plain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-06.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 18,
+          "label": "Knitted Hood",
+          "description": "The thick knitted bubbles go over the head as well."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Satin Bow",
+          "description": "A satin bow closes the wool under the chin."
+        },
+        {
+          "x": 49,
+          "y": 64,
+          "label": "Knitted Tube",
+          "description": "The whole body is wrapped and gets narrow at the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-07.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 22,
+          "label": "Beaded Band",
+          "description": "A band of black beads lies around the bare shoulders."
+        },
+        {
+          "x": 45,
+          "y": 43,
+          "label": "Beaded Fringe",
+          "description": "Short black fringe falls from the top onto the skirt."
+        },
+        {
+          "x": 42,
+          "y": 67,
+          "label": "Pink Taffeta",
+          "description": "The bright pink skirt stands out like a bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-08.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 31,
+          "label": "Fur Edge",
+          "description": "Brown fur runs around the edge of the small waistcoat."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Rope Belt",
+          "description": "A belt with a long tassel holds blouse and skirt."
+        },
+        {
+          "x": 39,
+          "y": 68,
+          "label": "Green Skirt",
+          "description": "The green silk skirt has a dark red border."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Gold Brocade",
+          "description": "The stiff golden cloth stands away from the body."
+        },
+        {
+          "x": 74,
+          "y": 40,
+          "label": "Fur Cuff",
+          "description": "Thick black fur ends the sleeves above metallic gloves."
+        },
+        {
+          "x": 33,
+          "y": 23,
+          "label": "Square Shoulder",
+          "description": "The shoulders are wide and sharp like a small roof."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 23,
+          "label": "Pink Frill",
+          "description": "A pink frilled blouse breaks out of the gold jacket."
+        },
+        {
+          "x": 47,
+          "y": 33,
+          "label": "Purple Sash",
+          "description": "The purple sash is tied high like that of a bullfighter."
+        },
+        {
+          "x": 47,
+          "y": 51,
+          "label": "Knee Breeches",
+          "description": "Gold brocade breeches end with pink bows at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 26,
+          "label": "Gold Embroidery",
+          "description": "Gold thread covers the front of the jacket densely."
+        },
+        {
+          "x": 34,
+          "y": 24,
+          "label": "Silver Waves",
+          "description": "The sleeves have silver lines like the grain of wood."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Draped Skirt",
+          "description": "The long white skirt falls in quiet folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Golden Ornament",
+          "description": "Thick golden scrolls frame two pale stones on the chest."
+        },
+        {
+          "x": 28,
+          "y": 41,
+          "label": "Embroidered Cuff",
+          "description": "The same gold returns at the end of the sleeves."
+        },
+        {
+          "x": 46,
+          "y": 64,
+          "label": "Black Trousers",
+          "description": "Plain black trousers leave all the noise to the jacket."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 29,
+          "label": "Velvet Top",
+          "description": "The black velvet top is cut in one point in front."
+        },
+        {
+          "x": 52,
+          "y": 77,
+          "label": "Coloured Shapes",
+          "description": "Coloured pieces with black lines climb up from the hem."
+        },
+        {
+          "x": 36,
+          "y": 54,
+          "label": "Ivory Skirt",
+          "description": "The ivory skirt is stiff and round like a barrel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-14.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 61,
+          "label": "Harlequin Diamonds",
+          "description": "Pink, green and red diamonds are sewn together with black lines."
+        },
+        {
+          "x": 67,
+          "y": 64,
+          "label": "Black Ruffle",
+          "description": "A ruffled edge runs down along the whole skirt."
+        },
+        {
+          "x": 20,
+          "y": 40,
+          "label": "Taffeta Wrap",
+          "description": "The black wrap slips from the shoulders in big folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Flower Embroidery",
+          "description": "Large flowers and leaves cover the short jacket."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "Green Gloves",
+          "description": "The long gloves have the same green as the skirt."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Wrapped Skirt",
+          "description": "The narrow silk skirt is draped towards one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/saint-laurent-couture-ss02/saint-laurent-couture-ss02-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 22,
+          "label": "Satin Lapel",
+          "description": "The lapel is cut wide and shines a little."
+        },
+        {
+          "x": 46,
+          "y": 29,
+          "label": "Beaded Top",
+          "description": "Small dark beads glitter under the open jacket."
+        },
+        {
+          "x": 44,
+          "y": 72,
+          "label": "Wide Trousers",
+          "description": "The wide black trousers move like a long skirt."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Saint Laurent",
+    "designer": "Yves Saint Laurent",
+    "era": "2000s",
+    "politics": "Feminism & The Gaze | Class & Taste",
+    "theories": "Narrative Curation",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Velvet | Wool & Tweed",
+    "geography": "Paris",
+    "anatomy": "Tailored Rigidity | Geometric Abstraction",
+    "format": "Runway",
+    "moment": "Farewell | Anniversary"
+  },
+  "notes": {
+    "provenance": "On 7 January 2002 Yves Saint Laurent gave the first press conference of his career, and it was also the last. He was 65 and said goodbye to his profession. Two weeks later, on 22 January, he showed for the last time, in the Pompidou Centre in Paris. About 2,000 guests sat inside. Outside, people watched on a giant screen.\n\nThe house had opened in 1961 with his partner Pierre Bergé, and the show looked back at forty years. It began with a navy pea coat and wide white trousers. Then came the Mondrian dress, the pop art dresses, the safari suit of 1968, the raffia dresses of the African collection, a dress from 1971 with a naked back and a long row of dinner suits for women. Famous models of earlier years walked again.\n\nOn 31 October 2002 the couture house closed. More than 150 people lost their work. The building in avenue Marceau became a foundation that looks after the clothes, and later it became a museum.\n\nThe gallery has 279 photographs. We show 16, and we left out the transparent looks and the very high slits.",
+    "strategy": "In 2002 there were two houses with the same famous name, and they had almost nothing to do with each other.\n\nIn 1999 the Gucci group had bought the brand with its perfume and its ready-to-wear. Tom Ford designed that part. Saint Laurent himself kept only the couture, which was paid for by the same rich owner. Couture costs a great deal of money and is bought by very few women. It makes sense when it lights up a perfume counter. Here the perfume counter belonged to somebody else.\n\nSo the couture house was a lamp in an empty room. It was beautiful, it employed more than 150 people, and nobody needed its light for business any more. People spoke about poor health and about a bad relationship with the owner. Both may be true. The sums alone would have been enough.\n\nBergé and Saint Laurent did something clever with the end. They did not sell the past to the highest bidder. They kept the clothes, the drawings and the building and made a foundation out of them. An archive needs no new collection every six months, and its value grows while everybody sleeps.\n\nWe found no figures for the last years of the couture house, and we do not guess them.\n\nOur verdict is that the closing was sad and correct. A house that lives from one pair of hands should close when the hands are tired. The dinner suit has survived better without a successor than many names have survived with five.",
+    "critique": "Most farewells are too long. This one had far more than two hundred looks, and we would not know what to cut.\n\nIt begins perfectly. Look 1 is a pea coat with gold buttons and white trousers, a sailor's jacket for a woman who owns the ship. There is no trick in it. Look 2, the safari suit, is the same kind of idea. Saint Laurent took clothes that men had worn for work and moved them by a few centimetres, and suddenly they belonged to somebody else.\n\nLook 3 still makes other clothes look nervous. Black lines, white fields and one small brown block lie on a straight dress, and the whole thing is as calm as a tiled kitchen. It hides the seams in the lines, and that is craft and not decoration.\n\nWe are less fond of the traveller's trunk. Looks 8 and 10 borrow from Russia and from the bullring. They are superb to look at, and they treat half the world as a costume cupboard. In his time nobody asked him about that. Today we have to.\n\nLook 6 is our favourite joke. A bride is packed into white knitting from head to foot like an egg in a warmer, with satin bows, so that nobody can doubt the occasion.\n\nThe weak spot is the light. In the photographs it is yellow and tired, and colours that were once sharp look as if they came from an old album. But perhaps that suits the evening. Look 16, a plain black suit, needs no light at all.",
+    "theory": "George Kubler studied the art of ancient America. Nobody knows the names of the people who made it, and so the usual story about great men and their genius was useless to him. In 1962 he published a small book with another idea, The Shape of Time. We know it from an essay by a historian of craft who explains it in detail.\n\nKubler looks at things as links in a chain. Somebody solves a problem, others see the solution and continue. A few things in this chain are special, and he calls them prime objects. Like a prime number, they cannot be explained by what came before them. Everything that follows is a replica, and he means this without contempt. Copies, variations and improvements are also part of the chain.\n\nThe paper clip is a good example from daily life. Someone bent a wire in a certain way, and since then the world has been bending the same wire.\n\nThis show is a parade of prime objects because it puts the first idea and its children on one runway. The dinner suit in look 5 has a white shirt and a bow, and it is close to the first one. Look 16 is a grandchild with wide trousers and no shirt at all. Both are true. The Mondrian dress in look 3 has been copied so often that the original looks like a quotation.\n\nKubler also helps against too much worship. The pea coat in look 1 was not invented by Saint Laurent. Sailors had it long before. His step was to put it on a woman for the city, and this step was new.\n\nThe idea has a limit. Kubler gives no rule for recognising a prime object in time. It is only visible afterwards, when the replicas are there. In January 2002 it was easy to clap. On the day when the first dinner suit for a woman appeared, nobody could know how long its chain would be."
+  },
+  "vibes": [
+    "farewell show",
+    "sharp tailoring",
+    "art and artists",
+    "historic and grand venues",
+    "fashion about fashion"
+  ],
+  "photo_credit": "Antoine de Parseval/Shoot Digital for Style.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Saint Laurent Spring 2002 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent",
+      "author": "Stephen Todd",
+      "date": "2002-01-21"
+    },
+    {
+      "title": "Saint Laurent Spring 2002 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent/slideshow/collection"
+    },
+    {
+      "title": "The Fondation Pierre Bergé Yves Saint Laurent",
+      "publication": "Musée Yves Saint Laurent Paris",
+      "type": "archive",
+      "url": "https://museeyslparis.com/en/biography/la-fondation-pierre-berge-yves-saint-laurent"
+    },
+    {
+      "title": "Yves Saint Laurent says goodbye to fashion",
+      "publication": "Dawn",
+      "type": "article",
+      "url": "https://www.dawn.com/news/13856",
+      "date": "2002-01-07"
+    },
+    {
+      "title": "Yves Saint Laurent closes its doors",
+      "publication": "Hello!",
+      "type": "article",
+      "url": "https://www.hellomagazine.com/fashion/457462/yvessaintlaurent/",
+      "date": "2002"
+    },
+    {
+      "title": "George Kubler and prime objects",
+      "publication": "Untapped",
+      "type": "article",
+      "url": "https://untappedjournal.com/stories/glenn-adamson-george-kubler-prime-objects",
+      "author": "Glenn Adamson"
+    }
+  ]
+}

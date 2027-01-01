@@ -1,0 +1,444 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "comme-aw05",
+  "title": "Comme des Garçons AW 2005",
+  "subtitle": "Broken Bride",
+  "year": 2005,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Rei Kawakubo sent out brides with white faces, old lace veils and crowns of paper flowers. Their dresses were sewn together from many pieces. The show looked sweet and sad at once, and it asked what a woman gives away when she marries.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 7,
+          "label": "Paper Flowers",
+          "description": "The big white crown is made of paper flowers."
+        },
+        {
+          "x": 45,
+          "y": 31,
+          "label": "Yellowed Satin",
+          "description": "The satin has the colour of a very old dress."
+        },
+        {
+          "x": 67,
+          "y": 83,
+          "label": "Loose Ribbon",
+          "description": "A ribbon falls down and trails on the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 31,
+          "label": "Pleated Panel",
+          "description": "A piece of pink pleats is set into the jacket."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Second Waistband",
+          "description": "A narrow second waistband lies above the trousers."
+        },
+        {
+          "x": 50,
+          "y": 70,
+          "label": "Wide Trousers",
+          "description": "This bride wears wide cream trousers and no skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-03.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Satin Jacket",
+          "description": "The short jacket is boxy like a pyjama top."
+        },
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Lace Waist",
+          "description": "White lace is wrapped around the waist like a bandage."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Skirt of Bows",
+          "description": "The skirt is made of soft bows in many rows."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-04.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "Round Collar",
+          "description": "A large round collar makes the jacket look childlike."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Lace Bands",
+          "description": "White lace bands run around the pale pink skirt."
+        },
+        {
+          "x": 26,
+          "y": 33,
+          "label": "Torn Veil",
+          "description": "The thin veil blows out to the side like smoke."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Bright Paper Crown",
+          "description": "Pink and red flowers sit loudly above the pale dress."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Strings of Beads",
+          "description": "Long strings of beads hang down in front."
+        },
+        {
+          "x": 38,
+          "y": 37,
+          "label": "Long Plait",
+          "description": "Two thin plaits fall down to the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Ruffled Front",
+          "description": "One long ruffle runs from the neck to the hem."
+        },
+        {
+          "x": 61,
+          "y": 34,
+          "label": "Printed Sleeve",
+          "description": "The pink sleeve is printed with folds that do not exist."
+        },
+        {
+          "x": 44,
+          "y": 8,
+          "label": "White Hat",
+          "description": "White cloth is piled up like whipped cream."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 10,
+          "label": "Flower Tower",
+          "description": "Coloured paper flowers are built up to a small tower."
+        },
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Printed Shirt",
+          "description": "The creases on the shirt are a photograph."
+        },
+        {
+          "x": 46,
+          "y": 61,
+          "label": "Printed Trousers",
+          "description": "The same printed folds continue on the long trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 28,
+          "label": "Half a Waistcoat",
+          "description": "White cloth breaks out of a black waistcoat."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Black Ruffles",
+          "description": "Black ruffles hang at both sides of the skirt."
+        },
+        {
+          "x": 52,
+          "y": 94,
+          "label": "White Boots",
+          "description": "Flat white boots belong to nearly every bride."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-09.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 20,
+          "label": "White Collar",
+          "description": "A loose white collar lies over the black jacket."
+        },
+        {
+          "x": 47,
+          "y": 52,
+          "label": "Black Cord",
+          "description": "A thick black cord falls down the pale dress."
+        },
+        {
+          "x": 46,
+          "y": 68,
+          "label": "Loop",
+          "description": "The cord makes a loop like a signature."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-10.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 48,
+          "label": "Half a Coat",
+          "description": "The black coat covers only one side of the body."
+        },
+        {
+          "x": 46,
+          "y": 32,
+          "label": "Black Patches",
+          "description": "Black pieces are sewn on the chest like a repair."
+        },
+        {
+          "x": 40,
+          "y": 62,
+          "label": "Pink Dress",
+          "description": "The pink dress under the coat is slipping away."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 8,
+          "label": "Tinsel Crown",
+          "description": "Silver tinsel stands up between red paper flowers."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "White Slip",
+          "description": "A simple white dress is hidden below the coat."
+        },
+        {
+          "x": 74,
+          "y": 82,
+          "label": "Printed Train",
+          "description": "The printed coat ends in a long open train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-12.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Blue Ribbons",
+          "description": "Blue ribbons hang from the crown down to the hip."
+        },
+        {
+          "x": 62,
+          "y": 62,
+          "label": "Ruffled Coat",
+          "description": "The coat has rows of ruffles on both sides."
+        },
+        {
+          "x": 46,
+          "y": 62,
+          "label": "White Trousers",
+          "description": "Soft white trousers are gathered below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-13.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 26,
+          "label": "Huge Collar",
+          "description": "The collar of the cream coat is as wide as the shoulders."
+        },
+        {
+          "x": 45,
+          "y": 48,
+          "label": "Marbled Dress",
+          "description": "The pink cloth looks like stone and like skin."
+        },
+        {
+          "x": 68,
+          "y": 80,
+          "label": "Dotted Veil",
+          "description": "The veil has small white spots and reaches the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Lace Jacket",
+          "description": "The short white jacket is made of thick lace."
+        },
+        {
+          "x": 30,
+          "y": 57,
+          "label": "Tulle Skirt",
+          "description": "White tulle stands out at the sides like foam."
+        },
+        {
+          "x": 49,
+          "y": 65,
+          "label": "Straight Panel",
+          "description": "A flat panel in front calms the tulle behind it."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-15.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 8,
+          "label": "White Flowers",
+          "description": "Big white flowers sit above the long lace veil."
+        },
+        {
+          "x": 47,
+          "y": 62,
+          "label": "Striped Skirt",
+          "description": "Sheer stripes alternate with black ones on the skirt."
+        },
+        {
+          "x": 57,
+          "y": 31,
+          "label": "Black Satin Jacket",
+          "description": "The black jacket shines softly and stands open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/comme-aw05/comme-aw05-16.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 52,
+          "label": "Black Dress",
+          "description": "The narrow dress is black from the neck to the calf."
+        },
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Ruffled Edge",
+          "description": "A small ruffle runs along the edge of the jacket."
+        },
+        {
+          "x": 38,
+          "y": 76,
+          "label": "Yellow Veil",
+          "description": "The veil is old yellow lace and falls to the floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Comme des Garçons",
+    "designer": "Rei Kawakubo",
+    "era": "2000s",
+    "politics": "Feminism & The Gaze",
+    "theories": "Deconstructionist Logic (Derrida) | Radical Romanticism",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly | Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Comme des Garçons showed this collection in Paris in March 2005. The brief that Rei Kawakubo gave to the hair stylist Julien d'Ys had two words, Broken Bride. He made tall crowns out of paper flowers. Pat McGrath painted the faces white and set sequins around the eyes.\n\nAntique lace veils hung down the back, and some reached the floor. Under them there were jackets and dresses made of satin, tulle, pleats and lace, all put together from separate parts. Some fabrics had photographs of ruffles and folds printed on them, and real ruffles were sewn on top.\n\nMost looks were white, cream or pale pink. Later in the show black came in, first as a ribbon and then as a whole dress. All the women wore flat white shoes.\n\nThe music mixed an organ with wedding songs of Roma, Jewish, Mexican and Caribbean families.\n\nKawakubo said that the collection was against conservatism. In the notes, marriage was described as something tied up, from which one could free oneself.\n\nWe show 16 photographs. All of them come from the same runway.",
+    "strategy": "A wedding dress is the most reliable garment in the world. People buy it once, they do not ask about the price, and they cry when they see it. Kawakubo filled a whole show with them, and hardly one could be worn to a wedding.\n\nThat sounds like bad business, and it is not. Comme des Garçons has always been two companies in one coat. On the runway it asks questions. In the shops it sells shirts, perfume, wallets and many smaller lines with calmer clothes. Adrian Joffe, who has been its commercial director since 1987 and is married to Kawakubo, built the second part so that the first could stay free. Around 2017 there were 18 lines, and together they sold for about 260 million dollars a year.\n\nJust in these months the shops were changing too. In 2004 the company had opened cheap temporary shops in unusual places, which sold old stock, and in the same year came Dover Street Market in London, a house with many small shops inside. Both ideas were copied everywhere.\n\nSo a collection like this one works as the beating heart of the firm. It gives the simple wallet its aura. Nobody at the till says so, but everybody knows it.\n\nWe found no figures for the sales of this single collection.\n\nOur verdict is that the brides paid for themselves, only in another currency. They have been remembered for twenty years, and no advertising for a wallet can say that.",
+    "critique": "One could laugh about these brides for a moment. The faces are white like flour, and the flowers look as if somebody had robbed a cemetery. Then one looks longer and the laugh gets stuck.\n\nLook 3 is wonderful. A yellowish satin jacket stands over a skirt made of tired bows, as if all the presents had been unpacked already. Look 5 has strings of pearls and two long plaits under a loud paper crown, and it could be a doll that somebody forgot in the rain. Kawakubo never explains whether we should feel pity. That is why the pictures stay alive.\n\nThe prints are the cleverest part. In look 11 the marbled cloth shows folds that are only photographed, and next to them lie real folds. The eye cannot decide which is which. It is a small lie about a day that is full of small lies.\n\nWhen black arrives the mood changes. Look 8 and look 16 are brides who have read the contract. Look 10 is half coat and half dress, and it seems to be leaving the room.\n\nNot everything works. The mixture of wedding songs from many peoples is meant to be generous, but it uses them like spices. And the white make-up is laid over every woman in the same way, which makes the faces less free than the clothes.\n\nEven so, this is one of the most human shows of Kawakubo. It does not hate weddings. It knows that the cake is good, and it asks who washes up afterwards.",
+    "theory": "Carole Pateman is a political theorist. In 1988 she wrote The Sexual Contract. We know her argument from a teaching page of a university press, where it is explained step by step.\n\nPolitical philosophers like to tell a story about the beginning of the state. Free people meet, make a contract and agree on rules. Pateman asks who these free people were. Her answer is that only men counted as free and equal. Before their contract there was another one, and nobody spoke about it. It gave men power over women. Marriage was the place where this hidden contract was signed again and again.\n\nShe does not say that every marriage is unhappy. She says that the contract has two sides with different strength, and that people sign it freely because the institution is already there when they arrive.\n\nIt is like a ticket for a train. One can choose the seat, but somebody laid the rails long before.\n\nThe collection thinks in a similar way because it takes the official dress of this contract apart. In look 2 a jacket for the office has a panel of bridal pleats sewn into the chest. Work and wedding are in the same garment, and the seam between them is visible. In look 9 a heavy black cord runs over the pale dress and makes a loop, like a signature or like a rope. And the veil in look 13 covers the whole figure and keeps nobody from looking.\n\nThe notes of the show said that one can get free of it. Pateman is less cheerful. For her it is not enough to cut up the dress, since the rails are still there.\n\nThat is also the limit of our reading. Her book is about law and power, mainly in the West, and not about clothes. Kawakubo has never said, as far as we know, that she read it."
+  },
+  "vibes": [
+    "bridal looks",
+    "covered or painted faces",
+    "flowers",
+    "romance",
+    "undone and unfinished"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2005-ready-to-wear/comme-des-garcons/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Comme des Garçons Fall 2005 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2005-ready-to-wear/comme-des-garcons",
+      "author": "Sarah Mower",
+      "date": "2005-03-04"
+    },
+    {
+      "title": "Comme des Garçons Fall 2005, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2005-ready-to-wear/comme-des-garcons/slideshow/collection"
+    },
+    {
+      "title": "Looking back at Comme des Garçons' anti-bridal tribute",
+      "publication": "Dazed",
+      "type": "article",
+      "url": "https://www.dazeddigital.com/beauty/article/43797/1/looking-back-comme-des-garcons-anti-bridal-tribute-aw-fall-05"
+    },
+    {
+      "title": "Adrian Joffe: how Comme des Garçons turned retail into an art form",
+      "publication": "The Week",
+      "type": "interview",
+      "url": "https://theweek.com/82267/adrian-joffe-how-comme-des-garcons-turned-retail-into-an-art-form"
+    },
+    {
+      "title": "Key thinker: Carole Pateman",
+      "publication": "Oxford University Press",
+      "type": "article",
+      "url": "https://learninglink.oup.com/access/content/ramgotra-choat1e-resources/ramgotra-choat1e-key-thinker-carole-pateman"
+    }
+  ]
+}

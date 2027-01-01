@@ -1,0 +1,455 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "ashish-ss17",
+  "title": "Ashish SS 2017",
+  "subtitle": "Bollywood Bloodbath",
+  "year": 2017,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Three months after the Brexit vote Ashish Gupta filled a London runway with saris, sequins and tracksuits. At the end he bowed in a T-shirt with one word on it, Immigrant. So many people asked for the shirt that it was sold.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Slogan Shirt",
+          "description": "Love and Devotion stands on the shirt like a team name."
+        },
+        {
+          "x": 44,
+          "y": 70,
+          "label": "Red Skirt",
+          "description": "The wide red skirt is embroidered with pale golden flowers."
+        },
+        {
+          "x": 27,
+          "y": 56,
+          "label": "Blue Bangles",
+          "description": "Blue and golden bangles sit one above the other."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 40,
+          "label": "Red Tunic",
+          "description": "The embroidered tunic has one long and one short side."
+        },
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Flowers in the Plait",
+          "description": "White flowers are wound around the long plait."
+        },
+        {
+          "x": 48,
+          "y": 76,
+          "label": "Flowered Jeans",
+          "description": "Under the tunic there are wide jeans with red flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Blue T-Shirt",
+          "description": "The simple T-shirt is covered with silver lines."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Silver Skirt",
+          "description": "The full silver skirt glitters like a wet road."
+        },
+        {
+          "x": 30,
+          "y": 60,
+          "label": "Red Veil",
+          "description": "A red veil with small dots falls down to the knees."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 40,
+          "label": "Blue Shirt",
+          "description": "Golden flowers grow over a large blue shirt."
+        },
+        {
+          "x": 53,
+          "y": 71,
+          "label": "Yellow Trousers",
+          "description": "The yellow trousers are embroidered down to the hem."
+        },
+        {
+          "x": 74,
+          "y": 49,
+          "label": "Jewelled Cuff",
+          "description": "The cuff closes with a small band of stones."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 38,
+          "label": "Yellow Dress",
+          "description": "The yellow shirt dress is gathered at the waist."
+        },
+        {
+          "x": 35,
+          "y": 62,
+          "label": "Green Veil",
+          "description": "A green veil with shiny dots falls behind the dress."
+        },
+        {
+          "x": 60,
+          "y": 36,
+          "label": "Long Plait",
+          "description": "The plait ends in a big black tassel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 36,
+          "label": "Denim Jacket",
+          "description": "An ordinary denim jacket is covered with small flowers."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Denim Trousers",
+          "description": "The flowers continue on the jeans down to the feet."
+        },
+        {
+          "x": 61,
+          "y": 38,
+          "label": "Flower Garland",
+          "description": "A garland of red and white flowers runs along the plait."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 34,
+          "label": "White Shirt",
+          "description": "The shirt begins in white with fine silver lines."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Change of Colour",
+          "description": "Further down the white turns slowly into gold."
+        },
+        {
+          "x": 31,
+          "y": 55,
+          "label": "Net Veil",
+          "description": "A white net hangs from the crown over the arms."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 38,
+          "label": "Loose White Shirt",
+          "description": "The large white shirt is covered with silver embroidery."
+        },
+        {
+          "x": 62,
+          "y": 46,
+          "label": "Plait with Tassel",
+          "description": "The plait falls over the shoulder down to the hand."
+        },
+        {
+          "x": 52,
+          "y": 75,
+          "label": "Flowered Trousers",
+          "description": "The black trousers carry many small pale flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 42,
+          "label": "Flowered Tunic",
+          "description": "The dark blue tunic has pink flowers and short sleeves."
+        },
+        {
+          "x": 55,
+          "y": 79,
+          "label": "Paisley Legs",
+          "description": "White paisley forms decorate the legs of the trousers."
+        },
+        {
+          "x": 71,
+          "y": 51,
+          "label": "Rows of Bangles",
+          "description": "Golden bangles cover the arm almost to the elbow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Pink Top",
+          "description": "The pink top is cut like an ordinary T-shirt."
+        },
+        {
+          "x": 58,
+          "y": 65,
+          "label": "Black Skirt",
+          "description": "Small roses cover the very wide black skirt."
+        },
+        {
+          "x": 30,
+          "y": 58,
+          "label": "Yellow Veil",
+          "description": "A thin yellow veil falls from the crown to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 39,
+          "label": "Paisley Shirt",
+          "description": "Grey paisley forms grow up from the hem of the shirt."
+        },
+        {
+          "x": 52,
+          "y": 70,
+          "label": "Pink Sequins",
+          "description": "The long pink skirt is full of tiny sequins."
+        },
+        {
+          "x": 53,
+          "y": 48,
+          "label": "Golden Border",
+          "description": "A golden border ends the white shirt like a wall tile."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 39,
+          "label": "Embroidered Sweatshirt",
+          "description": "A pink sweatshirt is decorated with golden roses."
+        },
+        {
+          "x": 52,
+          "y": 71,
+          "label": "Pink Trousers",
+          "description": "Trousers in the same cloth make a soft tracksuit."
+        },
+        {
+          "x": 36,
+          "y": 72,
+          "label": "Lilac Veil",
+          "description": "The lilac veil has a border of golden ornaments."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Striped T-Shirt",
+          "description": "Thin lines of sequins make the stripes of the shirt."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Matching Shorts",
+          "description": "The shorts repeat the stripes and close with a string."
+        },
+        {
+          "x": 36,
+          "y": 64,
+          "label": "Veil with Gold",
+          "description": "A violet veil has a wide golden edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 45,
+          "label": "T-Shirt Dress",
+          "description": "A long T-shirt with sequin stripes becomes a dress."
+        },
+        {
+          "x": 63,
+          "y": 35,
+          "label": "White Garland",
+          "description": "White flowers run down the plait over one shoulder."
+        },
+        {
+          "x": 52,
+          "y": 94,
+          "label": "Anklet",
+          "description": "Silver bells lie around the ankle instead of shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 66,
+          "y": 38,
+          "label": "Lattice Jacket",
+          "description": "The short jacket is an open net of shiny stones."
+        },
+        {
+          "x": 52,
+          "y": 68,
+          "label": "White Shirt Dress",
+          "description": "The white dress is simple and has small dots."
+        },
+        {
+          "x": 41,
+          "y": 38,
+          "label": "Red and White Flowers",
+          "description": "Roses and small white flowers hang in the plait."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/ashish-ss17/ashish-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 33,
+          "label": "Second Slogan",
+          "description": "The blue sequin shirt says Your Wish Is My Command."
+        },
+        {
+          "x": 48,
+          "y": 56,
+          "label": "Flowered Shorts",
+          "description": "The short trousers have flowers like an old sofa."
+        },
+        {
+          "x": 64,
+          "y": 61,
+          "label": "Side Stripes",
+          "description": "Dark stripes at the side come from sportswear."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Ashish",
+    "designer": "Ashish Gupta",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures | Activism & Crisis",
+    "theories": "Globalisation and Diaspora | Camp and Kitsch Subversion",
+    "gender": "Womenswear | Menswear",
+    "materials": "Sequins, Crystals & Shine | Denim",
+    "geography": "London",
+    "anatomy": "Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Ashish Gupta came from Delhi to London in 1996 and finished his studies there in 2000. On 19 September 2016 he showed his collection for the next summer. In June the British had voted to leave the European Union. After the vote the number of hate crimes had gone up.\n\nGupta put clothes from India and clothes from a London street on the same people. Saris, wide salwar trousers, a lungi and long coats came together with tracksuits, basketball shorts, denim jackets and T-shirts with slogans. Nearly everything was covered with sequins or embroidery, and it was made by hand in Delhi.\n\nThe models walked barefoot with red stained hands and feet, high crowns and long plaits with flowers. Some faces were painted blue or yellow, and some had painted tears. Many of them had been found in the street or online. Baluji Shrivastav played the sitar at the side of the runway.\n\nThe title was Bollywood Bloodbath.\n\nAt the end the designer came out in a T-shirt with the word Immigrant. It was not part of the collection, and he had made it only for the bow.",
+    "strategy": "A sequin has to be sewn on. A machine can do a part of it, but the clothes of Ashish are made by hand in India, and this is the centre of his business. He is a small London label with a workshop that many large houses would envy.\n\nIt had started with an accident. His portfolio was stolen at a station in Paris, and so his plans for a career there were over. Back in London a buyer from Browns saw one of his tops on a friend and placed an order. That was in 2001. Later he designed for Topshop for years, and such work pays for the glitter.\n\nWith this show he had luck that cannot be bought. Everybody talked about the T-shirt, and it was not for sale. He waited, then he made it, and in November 2016 it came into the shop as part of a small cheaper series. This was the right order. First the meaning came and afterwards the till. A shirt that is offered during the applause looks like a souvenir.\n\nThere is a danger in it as well. A slogan is easy to copy, and sequins by hand are not. If people only remember the word, they buy the word somewhere else.\n\nWe found no sales figures for the label.\n\nOur verdict is that this was good business because it was not planned as business. The brand has been alive for more than twenty years, and it has not become quieter. In London that is almost a miracle.",
+    "critique": "What a joyful way to be angry. Other designers put on black when they are worried about politics. Ashish puts on everything.\n\nLook 1 says it at once. A red T-shirt with the words Love and Devotion sits over a full red skirt with golden flowers. The shirt could come from a sports shop, and the skirt could come from a wedding, and together they look like somebody who has to be in two places on the same evening. Look 6 is a denim suit full of small flowers, with a blue painted face above it. Jeans have rarely looked so holy.\n\nThe best thing is that nothing is explained. In look 13 and look 14 striped sequins make a shorts suit and a T-shirt dress, and they are as easy as pyjamas. Next to them stands the long plait with flowers, and both are simply there, as in a family.\n\nWe have doubts about the crowns and the painted faces. For many people blue skin belongs to a god. On a runway it quickly becomes a costume, even if the designer grew up with it and may play with it more freely than we may.\n\nSometimes there is also too much of everything. After so much glitter the eye would like a glass of water. Look 15, a white dress with a small lattice jacket, is that glass.\n\nThe word on the last T-shirt is the plainest thing of all, without any decoration. He knew exactly when to stop.",
+    "theory": "Avtar Brah is a sociologist. Her book Cartographies of Diaspora came out in 1996. We have read only the description by the publisher, and so we use only the part that it states clearly.\n\nOne of her questions is how the word Asian became a category in Britain after the war. People came from different countries, with different languages and religions. In their new country they all received the same label. Brah studies how this label was made, in politics and in everyday talk, and also how the people behind it answered. She looks closely at women and men and at old and young, because they did not all live with the label in the same way.\n\nSmall versions of this happen every day. Someone is called the new one in the office for three years, until the new one makes a joke of it and prints it on a cup.\n\nThe show does the same on a large scale because it takes a label and wears it. In 2016 many people used the word immigrant as an insult. Gupta put it on his chest and bowed in it. In the collection itself the mixture is never solved. Look 9 has an embroidered tunic over jeans with paisley on the legs, and look 11 joins a white office shirt with a pink sequin skirt. Nobody could say where the Asian part ends and the British part begins.\n\nBrah would perhaps ask who is missing. That is also our limit. Sequins are beautiful, and many people who were insulted after the vote were cleaning offices or driving buses. They were not invited to a show. A T-shirt for the front row does not change their day.\n\nBut it changes the sound of a word a little. For one piece of cotton that is quite a lot."
+  },
+  "vibes": [
+    "hometown and heritage",
+    "bold colour",
+    "sportswear",
+    "live music and sound",
+    "protest"
+  ],
+  "photo_credit": "Umberto Fratini / indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/ashish/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Ashish Spring 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/ashish",
+      "author": "Luke Leitch",
+      "date": "2016-09-19"
+    },
+    {
+      "title": "Ashish Spring 2017, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/ashish/slideshow/collection"
+    },
+    {
+      "title": "Ashish Gupta, interview before his first retrospective",
+      "publication": "The Guardian via Yahoo",
+      "type": "interview",
+      "url": "https://uk.style.yahoo.com/designs-create-joy-m-grateful-140041879.html",
+      "date": "2023"
+    },
+    {
+      "title": "The Ashish Immigrant T-shirt at Browns",
+      "publication": "Refinery29",
+      "type": "article",
+      "url": "https://www.refinery29.com/en-gb/2016/11/128924/ashish-immigrant-t-shirt-browns",
+      "date": "2016-11"
+    },
+    {
+      "title": "Ashish, Bollywood Bloodbath at London Fashion Week",
+      "publication": "The FADER",
+      "type": "review",
+      "url": "https://thefader.com/2016/09/22/ashish-london-fashion-week-bollywood-bloodbath",
+      "date": "2016-09-22"
+    },
+    {
+      "title": "Cartographies of Diaspora, publisher page",
+      "publication": "Routledge",
+      "type": "book",
+      "url": "https://www.routledge.com/Cartographies-of-Diaspora-Contesting-Identities-1st-Edition/Brah/p/book/9780415121255",
+      "author": "Avtar Brah",
+      "date": "1996"
+    }
+  ]
+}

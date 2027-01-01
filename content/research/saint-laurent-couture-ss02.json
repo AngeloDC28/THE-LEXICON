@@ -1,0 +1,447 @@
+{
+  "id": "saint-laurent-couture-ss02",
+  "checked": "2027-01-01",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent/slideshow/collection",
+    "credit": "Antoine de Parseval/Shoot Digital for Style.com",
+    "ids": [
+      "61dc3ef97b3ab37c2143e051",
+      "61dc3ef97b3ab37c2143e054",
+      "61dc3ef9298d3f1ae243a1bb",
+      "61dc3efa298d3f1ae243a1c0",
+      "61dc3efbb6f9092a1c2337be",
+      "61dc3efc16c544cd51a7f93a",
+      "61dc3efc6c258f8b6e716a75",
+      "61dc3efd055e205e4cbd117b",
+      "61dc3efd9950201d4e83749d",
+      "61dc3efe0bdf26c26fc4bd65",
+      "61dc3eff1ec2173dd95254d7",
+      "61dc3effb6f9092a1c2337c1",
+      "61dc3eff80a1d6927441553a",
+      "61dc3f00298d3f1ae243a1c7",
+      "61dc3f02d1a6f917901604bb",
+      "61dc3f01055e205e4cbd117e",
+      "61dc3f02298d3f1ae243a1ca",
+      "61dc3f043d1cea83b9e3cfa6",
+      "61dc3f049950201d4e8374a2",
+      "61dc3f0407d219576cfb7f91",
+      "61dc3f06055e205e4cbd1184",
+      "61dc3f070bdf26c26fc4bd6c",
+      "61dc3f06055e205e4cbd1181",
+      "61dc3f083d1cea83b9e3cfab",
+      "61dc3f083d1cea83b9e3cfae",
+      "61dc3f09b6f9092a1c2337c6",
+      "61dc3f0a16c544cd51a7f944",
+      "61dc3f0a0bdf26c26fc4bd71",
+      "61dc3f0b16c544cd51a7f95f",
+      "61dc3f0b055e205e4cbd1187",
+      "61dc3f0c80a1d69274415542",
+      "61dc3f0d055e205e4cbd118a",
+      "61dc3f0e6c258f8b6e716a7c",
+      "61dc3f0ed1a6f917901604c3",
+      "61dc3f0f16c544cd51a7f964",
+      "61dc3f1007d219576cfb7f99",
+      "61dc3f10b6f9092a1c2337c9",
+      "61dc3f113d1cea83b9e3cfb2",
+      "61dc3f1216c544cd51a7f967",
+      "61dc3f123a133ac9baa888c9",
+      "61dc3f13055e205e4cbd118d",
+      "61dc3f133d1cea83b9e3cfb9",
+      "61dc3f143d1cea83b9e3cfbc",
+      "61dc3f15298d3f1ae243a1d2",
+      "61dc3f15d1a6f917901604c8",
+      "61dc3f15298d3f1ae243a1d5",
+      "61dc3f16055e205e4cbd1190",
+      "61dc3f1616c544cd51a7f96a",
+      "61dc3f183d1cea83b9e3cfc1",
+      "61dc3f196c258f8b6e716a80",
+      "61dc3f1a7b3ab37c2143e05d",
+      "61dc3f1a80a1d69274415547",
+      "61dc3f1b7b3ab37c2143e060",
+      "61dc3f1ce6220e01422e54c0",
+      "61dc3f1c3d1cea83b9e3cfc4",
+      "61dc3f1e055e205e4cbd1196",
+      "61dc3f1e298d3f1ae243a1dd",
+      "61dc3f1e6c258f8b6e716a87",
+      "61dc3f1f6c258f8b6e716a8a",
+      "61dc3f20298d3f1ae243a1e2",
+      "61dc3f203d1cea83b9e3cfca",
+      "61dc3f226c258f8b6e716a8e",
+      "61dc3f23b6f9092a1c2337d6",
+      "61dc3f2216c544cd51a7f96d",
+      "61dc3f2407d219576cfb7f9e",
+      "61dc3f243d1cea83b9e3cfcf",
+      "61dc3f25d1a6f917901604d0",
+      "61dc3f276c258f8b6e716a94",
+      "61dc3f27e6220e01422e54c4",
+      "61dc3f28b6f9092a1c2337db",
+      "61dc3f2a055e205e4cbd1199",
+      "61dc3f2a07d219576cfb7fa1",
+      "61dc3f2a16c544cd51a7f977",
+      "61dc3f2d055e205e4cbd119d",
+      "61dc3f2d0bdf26c26fc4bd87",
+      "61dc3f2d16c544cd51a7f97a",
+      "61dc3f306c258f8b6e716a98",
+      "61dc3f2f1ec2173dd95254f3",
+      "61dc3f3080a1d6927441554f",
+      "61dc3f33b6f9092a1c2337e2",
+      "61dc3f33298d3f1ae243a1e9",
+      "61dc3f32b6f9092a1c2337df",
+      "61dc3f343d1cea83b9e3cfd5",
+      "61dc3f351ec2173dd95254f8",
+      "61dc3f353a133ac9baa888d3",
+      "61dc3f380bdf26c26fc4bd8b",
+      "61dc3f38d1a6f917901604d3",
+      "61dc3f3716c544cd51a7f987",
+      "61dc3f391ec2173dd95254fb",
+      "61dc3f3b07d219576cfb7fa7",
+      "61dc3f3ae6220e01422e54cf",
+      "61dc3f3c055e205e4cbd11a6",
+      "61dc3f3d1ec2173dd95254fe",
+      "61dc3f3e80a1d69274415552",
+      "61dc3f3e6c258f8b6e716a9d",
+      "61dc3f3f298d3f1ae243a1ec",
+      "61dc3f41d1a6f917901604db",
+      "61dc3f4180a1d69274415555",
+      "61dc3f41d1a6f917901604dd",
+      "61dc3f42298d3f1ae243a1ef",
+      "61dc3f44d1a6f917901604e0",
+      "61dc3f446c258f8b6e716aa1",
+      "61dc3f4580a1d6927441555a",
+      "61dc3f473a133ac9baa888db",
+      "61dc3f4707d219576cfb7fac",
+      "61dc3f48b6f9092a1c2337ee",
+      "61dc3f4a6c258f8b6e716aa5",
+      "61dc3f4b3d1cea83b9e3cfe2",
+      "61dc3f4b055e205e4cbd11a9",
+      "61dc3f4d6c258f8b6e716aa8",
+      "61dc3f4e3d1cea83b9e3cfe7",
+      "61dc3f4dd1a6f917901604e4",
+      "61dc3f50055e205e4cbd11b0",
+      "61dc3f50d1a6f917901604e9",
+      "61dc3f5107d219576cfb7fb3",
+      "61dc3f53298d3f1ae243a1f5",
+      "61dc3f533d1cea83b9e3cfea",
+      "61dc3f5507d219576cfb7fb8",
+      "61dc3f56b6f9092a1c2337f2",
+      "61dc3f5707d219576cfb7fbb",
+      "61dc3f5816c544cd51a7f993",
+      "61dc3f589950201d4e8374af",
+      "61dc3f59d1a6f917901604ee",
+      "61dc3f5a7b3ab37c2143e06d",
+      "61dc3f5b1ec2173dd9525502",
+      "61dc3f5c16c544cd51a7f996",
+      "61dc3f5c80a1d6927441555f",
+      "61dc3f5e80a1d69274415562",
+      "61dc3f5e7b3ab37c2143e070",
+      "61dc3f5f3a133ac9baa888e5",
+      "61dc3f6207d219576cfb7fc1",
+      "61dc3f6107d219576cfb7fbe",
+      "61dc3f621ec2173dd9525509",
+      "61dc3f65e6220e01422e54d9",
+      "61dc3f649950201d4e8374b2",
+      "61dc3f6416c544cd51a7f99b",
+      "61dc3f6707d219576cfb7fc4",
+      "61dc3f68b6f9092a1c2337f9",
+      "61dc3f68298d3f1ae243a1fa",
+      "61dc3f6ab6f9092a1c2337fe",
+      "61dc3f6a3a133ac9baa888ec",
+      "61dc3f6c9950201d4e8374b7",
+      "61dc3f6de6220e01422e54dc",
+      "61dc3f6d3d1cea83b9e3cff0",
+      "61dc3f6e07d219576cfb7fc7",
+      "61dc3f6f07d219576cfb7fca",
+      "61dc3f6f80a1d6927441556c",
+      "61dc3f71055e205e4cbd11c0",
+      "61dc3f7207d219576cfb7fcf",
+      "61dc3f731ec2173dd952550d",
+      "61dc3f73298d3f1ae243a1fd",
+      "61dc3f75b6f9092a1c233801",
+      "61dc3f750bdf26c26fc4bd9a",
+      "61dc3f761ec2173dd9525512",
+      "61dc3f776c258f8b6e716ab1",
+      "61dc3f78d1a6f917901604f6",
+      "61dc3f79d1a6f917901604f9",
+      "61dc3f7b1ec2173dd9525517",
+      "61dc3f7b298d3f1ae243a202",
+      "61dc3f7c9950201d4e8374bc",
+      "61dc3f7de6220e01422e54e4",
+      "61dc3f7de6220e01422e54e7",
+      "61dc3f7f07d219576cfb7fd4",
+      "61dc3f8007d219576cfb7fd7",
+      "61dc3f8016c544cd51a7f9a0",
+      "61dc3f811ec2173dd952551a",
+      "61dc3f82b6f9092a1c233808",
+      "61dc3f823d1cea83b9e3cff5",
+      "61dc3f83d1a6f917901604fc",
+      "61dc3f84e6220e01422e54ea",
+      "61dc3f8407d219576cfb7fda",
+      "61dc3f8416c544cd51a7f9a7",
+      "61dc3f86e6220e01422e54f0",
+      "61dc3f8616c544cd51a7f9aa",
+      "61dc3f869950201d4e8374c1",
+      "61dc3f893d1cea83b9e3cff8",
+      "61dc3f893d1cea83b9e3cffb",
+      "61dc3f8916c544cd51a7f9af",
+      "61dc3f8b7b3ab37c2143e07b",
+      "61dc3f8c0bdf26c26fc4bda1",
+      "61dc3f8b80a1d69274415573",
+      "61dc3f8d298d3f1ae243a208",
+      "61dc3f8e6c258f8b6e716abb",
+      "61dc3f8e7b3ab37c2143e07e",
+      "61dc3f913a133ac9baa888f6",
+      "61dc3f919950201d4e8374c6",
+      "61dc3f92d1a6f91790160504",
+      "61dc3f936c258f8b6e716abe",
+      "61dc3f93055e205e4cbd11c7",
+      "61dc3f9480a1d69274415576",
+      "61dc3f966c258f8b6e716ac1",
+      "61dc3f976c258f8b6e716ac4",
+      "61dc3f97d1a6f91790160508",
+      "61dc3f99b6f9092a1c233814",
+      "61dc3f990bdf26c26fc4bda6",
+      "61dc3f9a0bdf26c26fc4bda9",
+      "61dc3f9c16c544cd51a7f9b6",
+      "61dc3f9c9950201d4e8374ca",
+      "61dc3f9dd1a6f9179016050b",
+      "61dc3f9f055e205e4cbd11cc",
+      "61dc3f9f055e205e4cbd11cf",
+      "61dc3f9f0bdf26c26fc4bdac",
+      "61dc3fa23a133ac9baa888f9",
+      "61dc3fa20bdf26c26fc4bdaf",
+      "61dc3fa13d1cea83b9e3d001",
+      "61dc3fa3055e205e4cbd11d4",
+      "61dc3fa43a133ac9baa888fd",
+      "61dc3fa5298d3f1ae243a216",
+      "61dc3fa680a1d6927441557c",
+      "61dc3fa73d1cea83b9e3d007",
+      "61dc3fa73a133ac9baa88900",
+      "61dc3faad1a6f91790160510",
+      "61dc3faa1ec2173dd952552a",
+      "61dc3fab07d219576cfb7fe4",
+      "61dc3fac7b3ab37c2143e081",
+      "61dc3fad16c544cd51a7f9c0",
+      "61dc3fae16c544cd51a7f9c3",
+      "61dc3fae298d3f1ae243a219",
+      "61dc3fb07b3ab37c2143e084",
+      "61dc3fb007d219576cfb7fe9",
+      "61dc3fb1d1a6f91790160515",
+      "61dc3fb2e6220e01422e54f7",
+      "61dc3fb3055e205e4cbd11da",
+      "61dc3fb307d219576cfb7fee",
+      "61dc3fb5298d3f1ae243a21c",
+      "61dc3fb56c258f8b6e716ad6",
+      "61dc3fb6055e205e4cbd11dd",
+      "61dc3fb73d1cea83b9e3d013",
+      "61dc3fb70bdf26c26fc4bdb6",
+      "61dc3fb83a133ac9baa88907",
+      "61dc3fba3d1cea83b9e3d018",
+      "61dc3fba7b3ab37c2143e08a",
+      "61dc3fba055e205e4cbd11e0",
+      "61dc3fbc0bdf26c26fc4bdba",
+      "61dc3fbce6220e01422e54fb",
+      "61dc3fbc9950201d4e8374d6",
+      "61dc3fbf6c258f8b6e716adc",
+      "61dc3fbf6c258f8b6e716ad9",
+      "61dc3fbf3a133ac9baa8890a",
+      "61dc3fc23a133ac9baa8890e",
+      "61dc3fc27b3ab37c2143e08f",
+      "61dc3fc20bdf26c26fc4bdbf",
+      "61dc3fc43d1cea83b9e3d020",
+      "61dc3fc5b6f9092a1c23381b",
+      "61dc3fc50bdf26c26fc4bdc2",
+      "61dc3fc66c258f8b6e716adf",
+      "61dc3fc780a1d69274415580",
+      "61dc3fc707d219576cfb7ff8",
+      "61dc3fc86c258f8b6e716ae2",
+      "61dc3fcad1a6f9179016051b",
+      "61dc3fca3d1cea83b9e3d025",
+      "61dc3fca0bdf26c26fc4bdc5",
+      "61dc3fcd1ec2173dd9525533",
+      "61dc3fcc298d3f1ae243a222",
+      "61dc3fcd9950201d4e8374db",
+      "61dc3fcf07d219576cfb7ffb",
+      "61dc3fcf6c258f8b6e716ae5",
+      "61dc3fd0055e205e4cbd11e7",
+      "61dc3fd1298d3f1ae243a227",
+      "61dc3fd26c258f8b6e716ae8",
+      "61dc3fd216c544cd51a7f9ce",
+      "61dc3fd49950201d4e8374e0",
+      "61dc3fd43d1cea83b9e3d029",
+      "61dc3fd5d1a6f91790160524",
+      "61dc3fd67b3ab37c2143e097",
+      "61dc3fd77b3ab37c2143e099",
+      "61dc3fd76c258f8b6e716aef",
+      "61dc3fd8d1a6f91790160527",
+      "61dc3fd9298d3f1ae243a22c",
+      "61dc3fd93a133ac9baa88913",
+      "61dc3fdad1a6f9179016052a",
+      "61dc3fdb1ec2173dd9525540",
+      "61dc3fdbb6f9092a1c233820",
+      "61dc3fdcd1a6f9179016052d",
+      "61dc3fdd07d219576cfb8000",
+      "61dc3fdd3a133ac9baa88916",
+      "61dc3fdfe6220e01422e5504",
+      "61dc3fdf6c258f8b6e716af6",
+      "61dc3fe09950201d4e8374e7"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "0300172016000340a76226ea076405a001e282e1cdc37d83dd86598c9988d98c"
+    },
+    {
+      "look": 7,
+      "h": "e326670e06422e000c0002300030223000b041e029e0017a09fd29eff9d7c0f3"
+    },
+    {
+      "look": 31,
+      "h": "5909b90107010e480e880e880ec86ec08f80c680f7813120190c07382260e9c0"
+    },
+    {
+      "look": 37,
+      "h": "3ec9fd0d7b0bf243f267b2a5f3b5f335f9e4c86dfe47fcd7f99d7b3f7266f3c0"
+    },
+    {
+      "look": 46,
+      "h": "018001800b200b200b90199204700890d960e160f8603c608c60e4e0f0c0c079"
+    },
+    {
+      "look": 64,
+      "h": "1f108c88ecc8dcc859401e001d485b409e08de086e009e90060007208340f9a0"
+    },
+    {
+      "look": 70,
+      "h": "028f62438e012660056001e012c000e304c686c382c31a9012701ab00b300070"
+    },
+    {
+      "look": 79,
+      "h": "f348bb4de32fe360e337a730e798e59eed97ef954f8d9f199f1933fe13fe87ff"
+    },
+    {
+      "look": 82,
+      "h": "ece37cf3fe11ad21ef80ff0ce716e616fe48f96478e874d01cc0c4e0e060b068"
+    },
+    {
+      "look": 97,
+      "h": "b9c027305f08bcc8e6c8e6c8be20cc30ee31e603f60ef69c6c80c480c4c0c2f0"
+    },
+    {
+      "look": 145,
+      "h": "e7423302fb04ee30b621f730cf10fe84ee80f781f717771e1f3cc330f330f978"
+    },
+    {
+      "look": 148,
+      "h": "8e01ce49c667e623e7260b26c66790c390c7d2c7f0c470dc19d809e0c1c0b1b4"
+    },
+    {
+      "look": 181,
+      "h": "8a424b4849860a31046c4c6405ec178001202568087c219b055b059a84dac1f8"
+    },
+    {
+      "look": 187,
+      "h": "e658c648e658ce1cceacc9cc999e9eb09db60db02f78266fe637a737037f00fb"
+    },
+    {
+      "look": 208,
+      "h": "fcd9f8e0e96ee335a332e330f39ad07a536890eb2ce7d06f046f546e40ff04f7"
+    },
+    {
+      "look": 262,
+      "h": "65a467c463705a7017301a301cb418701b684374a334033023312332a39b019a"
+    }
+  ],
+  "photos_verified": "2027-01-01",
+  "claims": [
+    {
+      "claim": "Designer of this show: Yves Saint Laurent.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent",
+        "https://museeyslparis.com/en/biography/la-fondation-pierre-berge-yves-saint-laurent"
+      ]
+    },
+    {
+      "claim": "On 7 January 2002 he announced his departure at his first press conference, aged 65.",
+      "in": "provenance",
+      "sources": [
+        "https://www.dawn.com/news/13856"
+      ]
+    },
+    {
+      "claim": "The show on 22 January 2002 at the Pompidou Centre had 2,000 guests and a giant screen outside.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent"
+      ]
+    },
+    {
+      "claim": "It covered forty years, opened with a pea coat and white trousers, and included Mondrian, pop art, the safari suit of 1968, the African raffia dresses and the naked back of 1971.",
+      "in": "provenance and critique",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent"
+      ]
+    },
+    {
+      "claim": "The house began in 1961 with Pierre Bergé.",
+      "in": "provenance",
+      "sources": [
+        "https://www.hellomagazine.com/fashion/457462/yvessaintlaurent/"
+      ]
+    },
+    {
+      "claim": "The couture house closed on 31 October 2002 and more than 150 employees lost their jobs.",
+      "in": "provenance and strategy",
+      "sources": [
+        "https://museeyslparis.com/en/biography/la-fondation-pierre-berge-yves-saint-laurent",
+        "https://www.hellomagazine.com/fashion/457462/yvessaintlaurent/"
+      ]
+    },
+    {
+      "claim": "The building at 5 avenue Marceau became a foundation that conserves over forty years of work.",
+      "in": "provenance and strategy",
+      "sources": [
+        "https://museeyslparis.com/en/biography/la-fondation-pierre-berge-yves-saint-laurent"
+      ]
+    },
+    {
+      "claim": "Gucci had bought the brand in 1999, Ford designed the ready-to-wear and the couture stayed with Saint Laurent.",
+      "in": "strategy",
+      "sources": [
+        "https://www.hellomagazine.com/fashion/457462/yvessaintlaurent/"
+      ]
+    },
+    {
+      "claim": "Poor health and a poor relationship with the owner were reported at the time.",
+      "in": "strategy",
+      "sources": [
+        "https://www.dawn.com/news/13856"
+      ]
+    },
+    {
+      "claim": "279 photographs are kept with a credit to Antoine de Parseval/Shoot Digital for Style.com.",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2002-couture/saint-laurent/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "Kubler, a scholar of ancient America, published The Shape of Time in 1962 and disliked the story of the heroic genius, since his objects were anonymous.",
+      "in": "theory",
+      "sources": [
+        "https://untappedjournal.com/stories/glenn-adamson-george-kubler-prime-objects"
+      ]
+    },
+    {
+      "claim": "Prime objects, like prime numbers, cannot be reduced to what came before, and later works are their replicas. There is no rule for when they appear.",
+      "in": "theory",
+      "sources": [
+        "https://untappedjournal.com/stories/glenn-adamson-george-kubler-prime-objects"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "sources_note": "We found no sales or cost figures for the couture house in its last years. Kubler is read through an essay by Glenn Adamson."
+}

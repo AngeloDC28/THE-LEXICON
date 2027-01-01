@@ -1,0 +1,447 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gucci-aw04",
+  "title": "Gucci AW 2004",
+  "subtitle": "Tom Ford's last women's show",
+  "year": 2004,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Tom Ford said goodbye to Gucci with his own greatest hits. Velvet jackets, fox collars and a green sequin gown came back one after another. He left because of an argument about control, and the house needed years to find a new voice.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-01.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 27,
+          "label": "Aubergine Satin Jacket",
+          "description": "The narrow satin jacket opened the show with a high collar."
+        },
+        {
+          "x": 50,
+          "y": 54,
+          "label": "Gathered Skirt",
+          "description": "The skirt is pulled together at the sides and shines."
+        },
+        {
+          "x": 28,
+          "y": 61,
+          "label": "Crocodile Clutch",
+          "description": "A small dark crocodile bag is carried in the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 27,
+          "label": "Dyed Fur Jacket",
+          "description": "Purple and green hairs are mixed like in a dark bird."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Wide Belt",
+          "description": "A flat purple belt holds the thick fur at the waist."
+        },
+        {
+          "x": 32,
+          "y": 63,
+          "label": "Chain Bag",
+          "description": "The pink and purple bag hangs on a golden chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-03.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 16,
+          "label": "Funnel Collar",
+          "description": "The fur collar stands up around the neck like a wall."
+        },
+        {
+          "x": 29,
+          "y": 34,
+          "label": "Padded Sleeve",
+          "description": "The sleeves are divided into soft rings of pale fur."
+        },
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Python Jacket",
+          "description": "Pale snake leather is held by a belt with a metal plate."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-04.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 23,
+          "label": "Fox Collar",
+          "description": "The white collar is wider than the shoulders under it."
+        },
+        {
+          "x": 43,
+          "y": 39,
+          "label": "Lilac Belt",
+          "description": "The broad belt has the same pale lilac as the jacket."
+        },
+        {
+          "x": 26,
+          "y": 64,
+          "label": "Green Crocodile Bag",
+          "description": "One small bag in poisonous green interrupts the quiet colours."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-05.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 20,
+          "label": "Dark Fox",
+          "description": "The dyed fox falls over both shoulders and down one arm."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Tied Waist",
+          "description": "The coat is closed with a tied velvet belt."
+        },
+        {
+          "x": 54,
+          "y": 57,
+          "label": "Straight Coat",
+          "description": "Below the belt the coat falls straight to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-06.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 22,
+          "label": "Collar in Two Reds",
+          "description": "Wine red and brown hairs make the collar look alive."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Satin Band",
+          "description": "A wide satin band ends the short plum jacket."
+        },
+        {
+          "x": 52,
+          "y": 61,
+          "label": "Velvet Trousers",
+          "description": "Very narrow velvet trousers fold softly at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 20,
+          "label": "White Shirt and Tie",
+          "description": "Under the coat there is a correct white shirt with tie."
+        },
+        {
+          "x": 57,
+          "y": 38,
+          "label": "Double Buttons",
+          "description": "Two rows of buttons close the long black coat."
+        },
+        {
+          "x": 52,
+          "y": 83,
+          "label": "Pinstripe Trousers",
+          "description": "Thin stripes on the trousers remember a banker."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-08.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 24,
+          "label": "White Lapel",
+          "description": "The wide lapel points upwards and looks like the seventies."
+        },
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Grey Shirt",
+          "description": "Shirt and tie are grey and shine a little."
+        },
+        {
+          "x": 50,
+          "y": 69,
+          "label": "Slim White Trousers",
+          "description": "The trousers are narrow above and open over the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 21,
+          "label": "Grey Fox",
+          "description": "The grey fox covers chest and shoulder like a cloud."
+        },
+        {
+          "x": 67,
+          "y": 33,
+          "label": "Fur Arm",
+          "description": "One sleeve is fur down to the elbow."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Black Cord",
+          "description": "A thin black cord is the only belt the coat needs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Navy Jacket",
+          "description": "The small dark jacket is closed up to the neck."
+        },
+        {
+          "x": 47,
+          "y": 52,
+          "label": "Patterned Lace",
+          "description": "The lace has large waves like the grain of wood."
+        },
+        {
+          "x": 38,
+          "y": 59,
+          "label": "Fur Bag",
+          "description": "A little bag of dark fur hangs at the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-11.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 23,
+          "label": "Velvet Shawl Collar",
+          "description": "The round collar of the velvet jacket catches the light."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Blue Velvet",
+          "description": "Ford repeats the blue velvet of his first success."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Lace Trousers",
+          "description": "The trousers are blue lace, and they open at the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Square Neckline",
+          "description": "The neckline is cut square with two small points."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Satin Waist",
+          "description": "A band of shiny satin lies tightly around the waist."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Ruched Skirt",
+          "description": "Hundreds of small folds run across the magenta skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-13.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Turquoise Satin",
+          "description": "The satin pieces meet in a point below the waist."
+        },
+        {
+          "x": 52,
+          "y": 57,
+          "label": "Long Fringe",
+          "description": "The skirt is made of fringe that swings at every step."
+        },
+        {
+          "x": 72,
+          "y": 65,
+          "label": "Fur Tail",
+          "description": "A dark tail hangs from the bag and moves too."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-14.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 20,
+          "label": "Fur on One Shoulder",
+          "description": "Green fur climbs over the shoulder and replaces the strap."
+        },
+        {
+          "x": 54,
+          "y": 37,
+          "label": "Fur Sleeve",
+          "description": "The stole is wound around the arm in thick rings."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Green Sequins",
+          "description": "Small sequins make the narrow gown look wet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 18,
+          "label": "Halter Collar",
+          "description": "The blue gown hangs from a strap around the neck."
+        },
+        {
+          "x": 59,
+          "y": 36,
+          "label": "Open Waist",
+          "description": "A cut-out at the side is framed with a fine edge."
+        },
+        {
+          "x": 49,
+          "y": 57,
+          "label": "Blue Sequins",
+          "description": "The light runs down the sequins like water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gucci-aw04/gucci-aw04-16.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 22,
+          "label": "Edged Lapel",
+          "description": "A light blue line follows the round velvet collar."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Frilled Shirt",
+          "description": "The white shirt has small frills and a bow tie."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "White Cuff",
+          "description": "The frills come out again at the end of the sleeve."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gucci",
+    "designer": "Tom Ford",
+    "era": "2000s",
+    "politics": "Class & Taste",
+    "theories": "Consumer Culture & Capitalism | Class Distinctions and Signalling",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Fur & Shearling | Velvet",
+    "geography": "Milan",
+    "anatomy": "Linear Elongation",
+    "format": "Runway",
+    "moment": "Farewell"
+  },
+  "notes": {
+    "provenance": "In February 2004 Tom Ford showed his last women's collection for Gucci in Milan. Everybody in the room knew it was the last one. His contract talks with the French owner had failed some months before, and he was leaving the house after about fourteen years. He had come in 1990, had become creative director in 1994 and had his first great success in the autumn of 1995.\n\nA thick carpet with a wavy edge lay on a shiny black runway. The first look was an aubergine skirt suit in satin. After it came fox collars, crocodile bags, jackets made of suede pieces and very wide belts.\n\nMany looks remembered older ones. The blue velvet jackets came from 1995. A white coat from 1999 returned with a fox collar. Near the end there was a green sequin gown, and the last dresses were white jersey with cut-outs, as in the autumn of 1996.\n\nFord spoke of the late 1970s, and of silk, fur and velvet.\n\nThere are 46 photographs of the show. We chose 16 and left out the most revealing looks. The white jersey dresses of the finale are therefore not on this page.",
+    "strategy": "When Ford became creative director, Gucci was a tired leather house with sales of about 200 million dollars a year. When he left, the group around it sold about 3.2 billion. Few designers can put such a sentence into their reference.\n\nThe trick was simple to describe and hard to copy. One person decided about clothes, bags, shops and advertising, and all of it told the same story of sex and money. Other owners later wanted to do a Gucci with their own sleeping brands. Most of them learned that the sleeping brand was the easy part.\n\nThat is why the quarrel of 2003 was about control. Ford said afterwards that money had not been the problem. The new majority owner from Paris wanted a group that could live without one star. From the point of view of a shareholder this was reasonable. Nobody likes to own a company that can resign.\n\nThe last collection was therefore also a catalogue. It showed what Ford had invented and what he would take with him, his own taste. About a year later he opened his own brand, first with glasses and beauty. Gucci kept the name, the shops and the archive, and it waited until 2015 for its next real craze.\n\nOur verdict is that both sides won and both paid. The owner proved that Gucci could survive without Ford. Ford proved that it would be less fun.",
+    "critique": "This is a farewell without a tear, and that is its strength. Ford does not apologise, and he does not become wise. He puts on the tinted glasses one more time and sells us the whole shop.\n\nLook 1 is the best example. An aubergine suit with a small peplum and a narrow skirt could be a secretary's dress. The satin is gathered at the sides until it shines at every step, and the secretary has bought the firm. Look 8, a white suit with a grey shirt, is pure nightclub, and it is cut so well that one forgives the nightclub.\n\nThe colours are better than people remember. Look 12 in magenta and look 13 in turquoise would be too loud on their own. After so much aubergine they arrive like a window that someone opens.\n\nLook 14 is the gown that everybody kept in mind. Green sequins run down the body, and green fur climbs over one shoulder like an expensive jungle animal. It is too much, and it is exactly the right amount of too much.\n\nWhat we like less is the fur. There is fox on collars, on sleeves, on bags and almost on the furniture. At some point it stops being luxury and becomes a habit.\n\nA weak point remains. A show made of greatest hits has no new song. Ford knew everything about desire here, and he told us nothing that we had not heard from him before. Still, we listened to the end.",
+    "theory": "The word glamour is younger than it sounds. Stephen Gundle, a historian, wrote a whole book about it, Glamour: A History, which came out in 2008. We know it through a long review in a journal for universities and not from the book itself.\n\nAccording to that account, the word became common in the early nineteenth century. At that time power was moving from the old aristocracy to people who had earned their money. A duke did not need glamour, because he had a title. A rich manufacturer had to be seen. So glamour grew in the big city, with its arcades and department stores, and it always needed three things, a stage, goods that can be bought, and sex appeal. It is a performance. Without an audience it is worth nothing.\n\nEverybody has seen this at a wedding. One guest arrives in an ordinary car and one in a rented white one, and only the second wants to be watched while getting out.\n\nFord's Gucci fits this description because it never pretended to be old nobility. The belt in look 3 is enormous, and the fox in look 4 is larger than the shoulders. No duchess would need that. These are clothes for somebody who enters a room and has to win it. The dinner suit in look 16 is cut from velvet, because velvet catches the light when people turn their heads.\n\nThe theory also explains the strange power of the last show. Glamour needs to be seen widely, and a farewell is seen by everyone.\n\nThere is a limit. Gundle describes how glamour works on a crowd. He cannot tell us, at least not in what we have read, why one green gown is remembered for twenty years and another one is forgotten in a week. For that we need scissors and not history."
+  },
+  "vibes": [
+    "farewell show",
+    "grand evening gowns",
+    "decade revival",
+    "bold colour",
+    "fashion about fashion"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2004-ready-to-wear/gucci/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gucci Fall 2004 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2004-ready-to-wear/gucci",
+      "author": "Sarah Mower",
+      "date": "2004-02-24"
+    },
+    {
+      "title": "Gucci Fall 2004, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2004-ready-to-wear/gucci/slideshow/collection"
+    },
+    {
+      "title": "When Tom Ford and Domenico De Sole left Gucci Group",
+      "publication": "WWD via Yahoo",
+      "type": "article",
+      "url": "https://www.yahoo.com/lifestyle/tom-dom-left-gucci-group-050129113.html"
+    },
+    {
+      "title": "Tom Ford’s last collection for Gucci",
+      "publication": "SSENSE",
+      "type": "article",
+      "url": "https://www.ssense.com/en-kr/editorial/fashion/tom-fords-last-collection-still-takes-all",
+      "date": "2024"
+    },
+    {
+      "title": "Glamour: A History, book review",
+      "publication": "Times Higher Education",
+      "type": "article",
+      "url": "https://www.timeshighereducation.com/books/glamour-a-history/402876.article",
+      "date": "2008"
+    }
+  ]
+}

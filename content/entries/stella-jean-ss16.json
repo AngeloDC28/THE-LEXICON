@@ -1,0 +1,461 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "stella-jean-ss16",
+  "title": "Stella Jean SS 2016",
+  "subtitle": "Italians were migrants too",
+  "year": 2016,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Stella Jean showed in a Milan museum for the cultures of the world. Her clothes followed the roads of migrants, with Andean stripes, Brazilian ruffles and African prints over Italian tailoring. In a year of arguments about refugees this was a friendly and clear answer.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-01.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 38,
+          "label": "Striped Jacket",
+          "description": "The striped jacket has round sleeves like a balloon."
+        },
+        {
+          "x": 44,
+          "y": 67,
+          "label": "Tiered Skirt",
+          "description": "Every step of the long skirt has another pattern."
+        },
+        {
+          "x": 50,
+          "y": 29,
+          "label": "White Shirt",
+          "description": "A plain white shirt gives the eye a rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Cactus",
+          "description": "A green cactus is sewn onto the striped jacket."
+        },
+        {
+          "x": 54,
+          "y": 26,
+          "label": "Pompoms",
+          "description": "Small coloured pompoms and beads hang around the neck."
+        },
+        {
+          "x": 55,
+          "y": 71,
+          "label": "Red Lace",
+          "description": "The very wide trousers are made of thick red lace."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 33,
+          "label": "Orange Raffia",
+          "description": "Long orange raffia fringe hangs down in several rows."
+        },
+        {
+          "x": 47,
+          "y": 66,
+          "label": "Checked Trousers",
+          "description": "Green and blue checks run down the narrow trousers."
+        },
+        {
+          "x": 57,
+          "y": 10,
+          "label": "Sun Visor",
+          "description": "The visor shades the eyes and has its own pattern."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-04.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 24,
+          "label": "Embroidered Panel",
+          "description": "Birds and flowers are embroidered on a white panel."
+        },
+        {
+          "x": 48,
+          "y": 52,
+          "label": "Ruffled Skirt",
+          "description": "The skirt has many small ruffles in African prints."
+        },
+        {
+          "x": 36,
+          "y": 30,
+          "label": "Checked Blouse",
+          "description": "Small violet checks come from an ordinary summer shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 25,
+          "label": "Checked Ruffle",
+          "description": "A checked ruffle decorates the front of the dress."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Grey Belt",
+          "description": "A grey cloth is tied around the waist like a sash."
+        },
+        {
+          "x": 53,
+          "y": 54,
+          "label": "Woven Pattern",
+          "description": "Brown and orange stripes cover dress and sleeves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Blouse with Birds",
+          "description": "Small birds sit between the checks of the blouse."
+        },
+        {
+          "x": 44,
+          "y": 53,
+          "label": "Large Discs",
+          "description": "Big round discs come from African printed cotton."
+        },
+        {
+          "x": 45,
+          "y": 72,
+          "label": "Striped Trousers",
+          "description": "The wide trousers have woven stripes in violet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Red Panel",
+          "description": "The red embroidered panel lies on the shoulders like a collar."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Striped Shirt",
+          "description": "A classic striped shirt is rolled up at the sleeves."
+        },
+        {
+          "x": 52,
+          "y": 56,
+          "label": "Blue Skirt",
+          "description": "The narrow blue skirt has short white dashes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 34,
+          "label": "Painted Figure",
+          "description": "A figure with hat and large cloak is painted on the dress."
+        },
+        {
+          "x": 53,
+          "y": 56,
+          "label": "Painted Sky",
+          "description": "Blue brush strokes lie between the two figures."
+        },
+        {
+          "x": 54,
+          "y": 79,
+          "label": "Second Figure",
+          "description": "The same picture appears again above the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-09.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 35,
+          "label": "Beads on the Sleeve",
+          "description": "Bundles of coloured beads hang from the sleeve of the parka."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Red Leaves",
+          "description": "Red leaves are sewn in rows over the white top."
+        },
+        {
+          "x": 49,
+          "y": 57,
+          "label": "Blue Tufts",
+          "description": "Small blue tufts cover the light blue skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Printed Jacket",
+          "description": "Little figures and flowers fill the wide red jacket."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Striped Trousers",
+          "description": "Dark blue lines make the white trousers look longer."
+        },
+        {
+          "x": 49,
+          "y": 94,
+          "label": "Raffia Sandals",
+          "description": "The flat sandals are covered with coloured raffia."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 29,
+          "label": "Printed Coat",
+          "description": "The short sleeve has the same print as the long coat."
+        },
+        {
+          "x": 49,
+          "y": 58,
+          "label": "Checked Trousers",
+          "description": "The narrow trousers have a small blue and white check."
+        },
+        {
+          "x": 32,
+          "y": 65,
+          "label": "Lining",
+          "description": "The open coat shows another pattern on the inside."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 31,
+          "label": "Painted Check",
+          "description": "Orange and violet lines look painted with a wet brush."
+        },
+        {
+          "x": 62,
+          "y": 36,
+          "label": "Big Knot",
+          "description": "Two patterns are tied together in front of the chest."
+        },
+        {
+          "x": 51,
+          "y": 57,
+          "label": "Red Skirt",
+          "description": "The red skirt is full of small figures and borders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-13.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Red Belt",
+          "description": "A narrow red belt holds the white summer dress."
+        },
+        {
+          "x": 38,
+          "y": 62,
+          "label": "Painted Fruit",
+          "description": "Fruit and leaves are painted on the wide skirt."
+        },
+        {
+          "x": 44,
+          "y": 29,
+          "label": "White Bodice",
+          "description": "The top is as plain as a shirt for summer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-14.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 31,
+          "label": "Wide Sleeve",
+          "description": "The wide sleeve is cut in one piece with the dress."
+        },
+        {
+          "x": 47,
+          "y": 43,
+          "label": "Woven Bag",
+          "description": "A small woven bag is worn like a belt bag."
+        },
+        {
+          "x": 52,
+          "y": 71,
+          "label": "Cactus Leaves",
+          "description": "Green cactus leaves climb over the coloured stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-15.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Puffed Sleeve",
+          "description": "The round sleeves make the short jacket strong."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Painted Vegetables",
+          "description": "Vegetables grow along the lower edge of the skirt."
+        },
+        {
+          "x": 62,
+          "y": 62,
+          "label": "Loose Check",
+          "description": "The check on the skirt is painted and not woven."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/stella-jean-ss16/stella-jean-ss16-16.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 32,
+          "label": "Red Birds",
+          "description": "Large red birds fly over the white blouse."
+        },
+        {
+          "x": 33,
+          "y": 41,
+          "label": "Ruffled Cuff",
+          "description": "The sleeve ends in a wide ruffle like a bell."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Long Ruffles",
+          "description": "Blue and white prints fall in three long steps."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Stella Jean",
+    "designer": "Stella Jean",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures | Race & Representation",
+    "theories": "Globalisation and Diaspora",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Cotton & Plant Fibres",
+    "geography": "Milan",
+    "anatomy": "Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "On 23 September 2015 Stella Jean showed in the Mudec in Milan, the city's museum of cultures. The subject was migration. In that year many people were arriving in Italy by sea, and the country was arguing about them. Jean also meant the Italians who had once left their own country to find work.\n\nThe notes to the show described a journey. It began in Italy with tailoring. From Brazil came ruffles with raffia, from the Andes painted figures, bowler hats and striped tunics, from America varsity jackets and cowboy shirts, and from London the cloth of Savile Row. Some of the fabrics were woven by hand in Burkina Faso.\n\nThe women had different skin colours, which was still not normal on a runway in Milan. They wore their hair in high buns, clear glasses like those of a laboratory, sun visors and sandals with raffia. At the end came beachwear and bare feet.\n\nJean grew up in Italy as the child of a white father and a black mother.\n\nThe gallery has 31 photographs, and we show 16.",
+    "strategy": "Stella Jean entered three times in an Italian competition for young designers, and she won at the third attempt. The first two times her clothes were correct. The third time they were her own, with an Italian man's shirt and a skirt in African cloth. It is a good lesson, and it costs two defeats.\n\nHer big push came from Giorgio Armani. He lent her his own show space for a show of the spring collection of 2014, and after that the buyers came. For a label without a rich owner such a gesture is worth more than a page of advertising.\n\nThe second pillar is the production. Jean works with a programme of the United Nations that connects workshops in poorer countries with fashion houses. So some of her cloth comes from people who weave by hand in Burkina Faso. That gives the clothes a real reason for their price. It also makes them difficult to deliver, because hand weaving does not become quicker when a shop in Tokyo is waiting.\n\nThe third point is easy to overlook. Under all the prints there are shapes that everyone can wear, such as a shirt, a pencil skirt and a narrow trouser. They can be bought one at a time and worn with something plain.\n\nWe found no sales figures.\n\nOur verdict is that the idea is stronger than the company could be at that time. She has a signature that one recognises from across the street. What she needed was a partner with patience and a warehouse.",
+    "critique": "On paper this is a terrible idea. Stripes from Mexico or Peru, wax prints, gingham, parrots, vegetables and raffia in one show. It sounds like the gift shop of an airport.\n\nIt works because Jean knows how to cut. In look 7 a shirt with fine blue stripes is tucked into a narrow blue skirt with white dashes, and a red embroidered panel lies on top like a large napkin. Every part is simple, and together they have the discipline of a uniform. Look 11 mixes a printed coat with checked trousers, and the trousers keep order.\n\nLook 3 is our favourite piece of nonsense. A cape of orange raffia over green and blue checks makes the wearer look like a very elegant broom. One has to be brave for it, and one will never be lost in a crowd.\n\nLook 13 is a white summer dress with painted cactus and fruit. It belongs to an Italian afternoon in the fifties, and it has been on a longer journey than the others.\n\nThere are two things we question. The glasses, the visors and the high hair are on almost everyone, and they turn grown women into cartoon aunts. And a list of countries is not yet a conversation between them. Brazil brings the ruffles, the Andes bring the stripes, and everybody is as cheerful as on a poster.\n\nBut in the autumn of 2015 cheerfulness was a position. Others made speeches about borders. She sewed them together with a good seam.",
+    "theory": "Fernando Ortiz lived from 1881 to 1969 and studied the culture of Cuba. In 1940, in a book about tobacco and sugar that is known in English as Cuban Counterpoint, he proposed a new word, transculturation. We have read what two university presses say about him and his book, and not his own text.\n\nThe word was meant as a correction. The usual theories came from Europe and North America, and Ortiz wrote from an island that they looked at from far away. When colonies and empires throw cultures together, they do not lie next to each other like suitcases. They change each other in a complicated way, and in the end there is something new that did not exist on either side. It is not a polite process, because an empire does not ask first.\n\nIn a kitchen it is easy to taste. Tomatoes came to Italy from America, and today nobody can imagine the country without them.\n\nJean's clothes are good examples because the mixture cannot be taken apart again. Look 6 has a blouse with birds, a cloth with large African discs around the hips and trousers with woven stripes. None of them is the main thing. In look 12 the knot on the chest joins a painted check and a flower print, and the shirt under it could come from a bank in Milan.\n\nJean said that she did not want the view of a tourist on safari. She is the child of such a mixture herself, and she was stared at for it when she was young.\n\nThe limit lies in the word itself. Ortiz wrote about the history of colonies, and that was never a friendly exchange. This show speaks of departure and arrival, and hardly of what was lost on the way. It is a runway and not a harbour. One should know that while enjoying the parrots."
+  },
+  "vibes": [
+    "clashing mixes",
+    "hometown and heritage",
+    "bold colour",
+    "handcraft",
+    "statement hats and headpieces"
+  ],
+  "photo_credit": "Gianni Pucci / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/stella-jean/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Stella Jean Spring 2016 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/stella-jean",
+      "author": "Kerry Olsen",
+      "date": "2015-09-23"
+    },
+    {
+      "title": "Stella Jean Spring 2016, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2016-ready-to-wear/stella-jean/slideshow/collection"
+    },
+    {
+      "title": "Show review: Stella Jean Spring 2016 Ready-to-Wear",
+      "publication": "Fashion Bomb Daily",
+      "type": "review",
+      "url": "https://fashionbombdaily.com/2015/09/23/show-review-stella-jean-spring-2016-ready-to-wear",
+      "date": "2015-09-23"
+    },
+    {
+      "title": "Stella Jean at the Mudec",
+      "publication": "Design and Culture by Ed",
+      "type": "article",
+      "url": "https://designandculturebyed.com/tag/burkina-faso",
+      "date": "2015"
+    },
+    {
+      "title": "Stella Jean on embracing multiculturalism",
+      "publication": "Yahoo Style",
+      "type": "interview",
+      "url": "https://www.yahoo.com/style/stella-jean-embracing-multiculturalism-without-154857331.html",
+      "date": "2016"
+    },
+    {
+      "title": "Fernando Ortiz, publisher page",
+      "publication": "University of Chicago Press",
+      "type": "book",
+      "url": "https://press.uchicago.edu/ucp/books/book/distributed/F/bo165271933.html"
+    },
+    {
+      "title": "Cuban Counterpoint, publisher page",
+      "publication": "Duke University Press",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/cuban-counterpoint",
+      "author": "Fernando Ortiz",
+      "date": "1995"
+    }
+  ]
+}

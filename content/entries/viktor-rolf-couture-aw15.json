@@ -1,0 +1,447 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "viktor-rolf-couture-aw15",
+  "title": "Viktor & Rolf Haute Couture AW 2015",
+  "subtitle": "Wearable Art",
+  "year": 2015,
+  "season": "AW",
+  "published": "2027-01-01",
+  "summary_plain": "Viktor & Rolf dressed their models in paintings with broken golden frames. Then the two designers took the dresses off and hung them on a white wall, where they became pictures again. One of the pieces was promised to a museum.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 32,
+          "label": "Wooden Batten",
+          "description": "The wooden edge of the canvas lies across the chest."
+        },
+        {
+          "x": 58,
+          "y": 60,
+          "label": "Empty Canvas",
+          "description": "The white canvas is folded around the body like a towel."
+        },
+        {
+          "x": 47,
+          "y": 20,
+          "label": "Denim Smock",
+          "description": "Under the canvas there is the smock of a painter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-02.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 23,
+          "label": "Blue Smock",
+          "description": "A small bow closes the blue denim at the neck."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Rolled Canvas",
+          "description": "The canvas is rolled up around the waist."
+        },
+        {
+          "x": 33,
+          "y": 64,
+          "label": "Wooden Corner",
+          "description": "The corner of the picture sticks out at the side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-03.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Open Frame",
+          "description": "The open wooden edge becomes the front of a cape."
+        },
+        {
+          "x": 35,
+          "y": 54,
+          "label": "White Cape",
+          "description": "The stiff white cloth falls down to the calf."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Rough Edge",
+          "description": "The canvas is cut off and shows its threads."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-04.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 23,
+          "label": "Folded Corner",
+          "description": "One corner of the picture stands up beside the face."
+        },
+        {
+          "x": 42,
+          "y": 58,
+          "label": "Canvas Skirt",
+          "description": "The white canvas swings like a skirt from the fifties."
+        },
+        {
+          "x": 53,
+          "y": 35,
+          "label": "Linen Belt",
+          "description": "A linen belt holds picture and body together."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 23,
+          "label": "Painter's Smock",
+          "description": "The denim has small splashes of paint on the sleeve."
+        },
+        {
+          "x": 44,
+          "y": 55,
+          "label": "Folded Skirt",
+          "description": "The canvas falls in hard folds like paper."
+        },
+        {
+          "x": 78,
+          "y": 83,
+          "label": "Dragging Corner",
+          "description": "One corner drags over the floor like a train."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-06.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 49,
+          "label": "Broken Frame",
+          "description": "The wooden edge runs in a zigzag over the arms."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Linen Back",
+          "description": "The grey linen is the back of the canvas."
+        },
+        {
+          "x": 24,
+          "y": 56,
+          "label": "White Wing",
+          "description": "The stiff cloth stands out like a wing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-07.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Golden Shoulders",
+          "description": "A golden frame lies across both bare shoulders."
+        },
+        {
+          "x": 26,
+          "y": 45,
+          "label": "Black Splashes",
+          "description": "Spots of black paint are spread over the cape."
+        },
+        {
+          "x": 59,
+          "y": 69,
+          "label": "White Cloth",
+          "description": "The portrait disappears slowly into the white cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-08.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 25,
+          "label": "Denim Smock",
+          "description": "The blue smock appears again with the first colours."
+        },
+        {
+          "x": 46,
+          "y": 64,
+          "label": "Broken Gold",
+          "description": "Two broken pieces of golden frame meet over the knees."
+        },
+        {
+          "x": 28,
+          "y": 72,
+          "label": "Hanging Frame",
+          "description": "A second frame hangs down and nearly touches the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Frame on the Body",
+          "description": "Half of a golden frame stands on the chest."
+        },
+        {
+          "x": 54,
+          "y": 59,
+          "label": "Running Paint",
+          "description": "The dark paint seems to run down the white skirt."
+        },
+        {
+          "x": 33,
+          "y": 74,
+          "label": "White Skirt",
+          "description": "The lower part of the picture is still empty."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-10.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 21,
+          "label": "Frame on the Shoulder",
+          "description": "A corner of the frame is higher than the shoulder."
+        },
+        {
+          "x": 36,
+          "y": 35,
+          "label": "Red Splashes",
+          "description": "Red and blue spots lie over a faded portrait."
+        },
+        {
+          "x": 42,
+          "y": 54,
+          "label": "Lower Corner",
+          "description": "The frame ends in a point in front of the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-11.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 26,
+          "label": "Frame as Collar",
+          "description": "The open frame stands around the neck like a collar."
+        },
+        {
+          "x": 43,
+          "y": 60,
+          "label": "Silver Frame",
+          "description": "A silver frame surrounds an old portrait on the skirt."
+        },
+        {
+          "x": 63,
+          "y": 38,
+          "label": "Splashed Sleeve",
+          "description": "Violet spots run over the wide white sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-12.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 68,
+          "label": "Dark Painting",
+          "description": "An old painting in red and brown becomes half a skirt."
+        },
+        {
+          "x": 56,
+          "y": 46,
+          "label": "Gold at the Hip",
+          "description": "The golden frame runs down from the hip like a belt."
+        },
+        {
+          "x": 76,
+          "y": 86,
+          "label": "White Train",
+          "description": "The empty part of the canvas follows behind."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-13.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 35,
+          "label": "White Swan",
+          "description": "The swan from a Dutch painting spreads its wings here."
+        },
+        {
+          "x": 57,
+          "y": 48,
+          "label": "Burst Frame",
+          "description": "The golden frame breaks into points below the bird."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Linen Skirt",
+          "description": "A plain linen skirt hangs under all the gold."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-14.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 27,
+          "label": "Linen Cape",
+          "description": "The cape is the back of a picture turned outwards."
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "label": "Dark Flowers",
+          "description": "Dark flowers from a still life lie on the skirt."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Silver Frame",
+          "description": "Two silver frames meet in the middle of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 27,
+          "label": "Open Neck",
+          "description": "The smock is open at the neck and has one knot."
+        },
+        {
+          "x": 36,
+          "y": 43,
+          "label": "Turned Frame",
+          "description": "A small frame is turned over on the hip."
+        },
+        {
+          "x": 32,
+          "y": 70,
+          "label": "Large Painting",
+          "description": "Half of a dark picture swings beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/viktor-rolf-couture-aw15/viktor-rolf-couture-aw15-16.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 54,
+          "label": "Painted Fruit",
+          "description": "Grapes and other fruit from a still life cover the body."
+        },
+        {
+          "x": 83,
+          "y": 58,
+          "label": "Golden Edge",
+          "description": "The edge of the frame runs along the wing like lightning."
+        },
+        {
+          "x": 70,
+          "y": 47,
+          "label": "Great Wing",
+          "description": "The picture is so wide that it fills the runway."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Viktor & Rolf",
+    "designer": "Viktor Horsting | Rolf Snoeren",
+    "era": "2010s",
+    "politics": "Against the Fashion System",
+    "theories": "Institutional Critique | Surrealism and the Uncanny",
+    "gender": "Womenswear",
+    "materials": "Wood & Rigid Structures | Denim | Cotton & Plant Fibres",
+    "geography": "Paris",
+    "anatomy": "Modular Componentry | Radical Asymmetry",
+    "format": "Live Performance"
+  },
+  "notes": {
+    "provenance": "On 8 July 2015 Viktor Horsting and Rolf Snoeren showed couture in the Palais de Tokyo in Paris, a museum for art of today. The collection was called Wearable Art.\n\nThe designers stood on the runway themselves, dressed in black. At the beginning a model came in with an empty canvas over a blue denim smock that was splashed with paint. The two men took the canvas off, opened the wooden frame and hung it on the wall as a picture. They took others from the wall and closed them around the next women as dresses, with hinges.\n\nStep by step the empty canvases received colour. Old Dutch paintings appeared, portraits, a famous swan that defends its nest and finally a large still life with fruit. The cloth was woven, embroidered, cut with a laser and sewn on in pieces. Golden frames lay broken around shoulders and hips.\n\nFive months earlier the designers had announced that they would stop making ready-to-wear. The collector Han Nefkens bought one piece and promised it to Museum Boijmans Van Beuningen in Rotterdam.\n\nThere are 21 photographs of the show, and 16 are on this page.",
+    "strategy": "In February 2015 Viktor & Rolf closed the part of the house that made clothes for shops. They had sold ready-to-wear since 2000. They kept the couture, which almost nobody buys, and the perfume, which a great many people buy.\n\nIt sounds upside down, and it is completely logical. Flowerbomb, made with L'Oréal, is one of those bottles that stand in every airport. It does not need a cardigan with the same name. It needs a picture, and couture makes pictures. A ready-to-wear line has to be produced every season, delivered to more than a hundred shops and sold off in January. The designers said that this pressure had limited their creativity. The majority owner, Renzo Rosso, called the change strategic and spoke of the highest segment of luxury.\n\nThis show was the first large proof of the new plan, and it was a brilliant one. Everybody sent the pictures around. A museum piece came out of it, and a dress that hangs on a wall never has to be reduced in price.\n\nBut a company that lives from perfume lives from a licence. The factory, the shops and the customers belong to somebody else. If the bottle goes out of fashion, the most beautiful frame will not help.\n\nOur verdict is that the decision was wise because it was honest. The two had always made ideas and only sometimes coats. We have not found figures for the house after the change, so we cannot say how well the wisdom is paid.",
+    "critique": "The joke is good, and for once it gets better when it is explained. A dress comes from the wall and goes back to the wall. Nobody has to ask any longer whether fashion is art, because we can see it being hung up.\n\nLook 2 is the charming beginning. A piece of empty canvas sits on the hips, the wooden corner sticks out to the side, and the whole thing looks like an accident in a studio. In look 6 the frame breaks into a zigzag around the shoulders, and it has the elegance of a folding ruler.\n\nThen the gold arrives and the show becomes braver. Look 13 is the best piece. The white swan spreads its wings across the chest, the frame bursts around it, and underneath hangs a plain linen skirt as if it knew nothing. Look 16 is a still life as big as a door. We would not like to sit next to it on a train.\n\nThere are objections. Whoever wears this cannot sit, cannot take a taxi and cannot embrace anybody. It is not wearable art, it is portable art, and only for twenty metres. The blue smocks are friendly, but they tell us a little too clearly that we are in a studio.\n\nIt is also safe to quote Dutch masters. Nobody is angry about a swan. A painting that could offend someone would have been more daring.\n\nAnd yet the two men with their serious faces make us happy. They take their work seriously and not themselves, and in couture that is rarer than gold thread.",
+    "theory": "When is a thing a work of art? George Dickie, an American philosopher, gave an answer in the 1970s that annoyed many people. We have read it in an encyclopedia of philosophy, where it is explained along with its rivals.\n\nBeauty is not decisive for him, and neither is skill. In the version of 1974, in his book Art and the Aesthetic, art is a made object to which somebody who acts for the art world has given a certain status. It may now be offered for appreciation. Ten years later he made it simpler. A work of art is an object that is made in order to be shown to a public of the art world. The word art world came from Arthur Danto.\n\nIt works a little like money. A piece of paper is worth fifty euros because a bank and all of us agree about it, and not because the paper is pretty.\n\nThe show fits this idea because it lets us watch the status being given. In look 1 the white canvas is a cape and keeps somebody warm. A minute later the same object hangs on a wall in a museum building, and the guests look at it with their heads tilted. Nothing about the cloth has changed. In look 10 the frame sits on a shoulder, and the frame is exactly what tells us that we should admire.\n\nAfterwards it became real. A collector paid for one piece and promised it to a museum. So somebody who can act for the art world did act.\n\nThe theory has a well known weakness. It runs in a circle. Art is what the art world shows, and the art world is the place that shows art. The show laughs about the circle and walks around in it twenty times. Whether the dresses are good, Dickie cannot tell us. He only explains how they got onto the wall."
+  },
+  "vibes": [
+    "art and artists",
+    "performance on the runway",
+    "unexpected materials",
+    "pictures on clothes",
+    "handcraft"
+  ],
+  "photo_credit": "Alessandro Garofalo / Indigitalimages.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2015-couture/viktor-rolf/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Viktor & Rolf Fall 2015 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-couture/viktor-rolf",
+      "author": "Amy Verner",
+      "date": "2015-07-08"
+    },
+    {
+      "title": "Viktor & Rolf Fall 2015 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2015-couture/viktor-rolf/slideshow/collection"
+    },
+    {
+      "title": "Viktor & Rolf to stop ready-to-wear",
+      "publication": "FashionUnited",
+      "type": "article",
+      "url": "https://fashionunited.uk/news/fashion/viktor-rolf-to-stop-ready-to-wear/2015020315374",
+      "date": "2015-02-03"
+    },
+    {
+      "title": "Viktor & Rolf transforms framed artworks into wearable garments",
+      "publication": "Dezeen",
+      "type": "article",
+      "url": "https://www.dezeen.com/2015/07/09/viktor-rolf-haute-couture-autumn-winter-2015-wearable-art-dresses-paintings-fashion-show-paris/",
+      "date": "2015-07-09"
+    },
+    {
+      "title": "The Definition of Art",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/art-definition/",
+      "date": "2024-07-30"
+    }
+  ]
+}

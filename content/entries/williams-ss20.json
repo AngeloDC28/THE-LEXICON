@@ -1,0 +1,445 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "williams-ss20",
+  "title": "Bethany Williams SS 2020",
+  "subtitle": "The Butterfly Cafe",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-01",
+  "summary_plain": "Bethany Williams made a men's collection out of old tents, waste yarn and the work of people who are usually not seen in fashion. She shared a part of the profit with a centre for vulnerable women, whose weekly cafe gave the show its name.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Tent Anorak",
+          "description": "The green and yellow cloth looks like a light raincoat."
+        },
+        {
+          "x": 68,
+          "y": 36,
+          "label": "Printed Sleeve",
+          "description": "Coloured waves run over the lower grey sleeve."
+        },
+        {
+          "x": 57,
+          "y": 66,
+          "label": "Mixed Trousers",
+          "description": "Every leg is made from several different pieces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 31,
+          "label": "Grey Top",
+          "description": "The sleeveless grey top is made of thin technical cloth."
+        },
+        {
+          "x": 60,
+          "y": 28,
+          "label": "Bright Stripe",
+          "description": "A yellow and green stripe runs down one side."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Checked Trousers",
+          "description": "The blue and pink trousers keep visible old seams."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 42,
+          "label": "Long Zip",
+          "description": "A yellow zip runs through the whole coat."
+        },
+        {
+          "x": 64,
+          "y": 46,
+          "label": "Joined Pieces",
+          "description": "Blue, pink and grey pieces show where they were sewn."
+        },
+        {
+          "x": 47,
+          "y": 24,
+          "label": "High Collar",
+          "description": "The collar can be closed up to the chin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 26,
+          "label": "Striped Lapel",
+          "description": "A broad striped lapel lies over the checked cloth."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Woven Coat",
+          "description": "Hundreds of coloured threads make the small checks."
+        },
+        {
+          "x": 38,
+          "y": 49,
+          "label": "Large Pocket",
+          "description": "A large pocket has loose threads at the corner."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 42,
+          "label": "Knitted Street",
+          "description": "Houses and a tower are knitted into the yellow vest."
+        },
+        {
+          "x": 32,
+          "y": 40,
+          "label": "Printed Sleeve",
+          "description": "A violet print covers the wide sleeve of the shirt."
+        },
+        {
+          "x": 48,
+          "y": 57,
+          "label": "White Hem",
+          "description": "A plain white cotton hem comes out below the vest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Crossed Straps",
+          "description": "Two woven straps cross over the printed shirt."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Orange Cord",
+          "description": "Wide orange trousers in thick cord end above the ankle."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Woven Belt",
+          "description": "A striped belt is pulled through the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 29,
+          "label": "Marbled Print",
+          "description": "Coloured forms flow into each other on the white shirt."
+        },
+        {
+          "x": 56,
+          "y": 44,
+          "label": "Name of the Cafe",
+          "description": "Small letters on the shirt name the Butterfly Cafe."
+        },
+        {
+          "x": 62,
+          "y": 66,
+          "label": "Printed Leg",
+          "description": "Only one leg of the white trousers is printed."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Checked Jacket",
+          "description": "Pale blue and pink fields look painted with a wide brush."
+        },
+        {
+          "x": 59,
+          "y": 32,
+          "label": "Plain Pocket",
+          "description": "A cream pocket stands alone in the coloured cloth."
+        },
+        {
+          "x": 51,
+          "y": 69,
+          "label": "Yellow Threads",
+          "description": "Yellow threads hang loose along the checked trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 17,
+          "label": "Yellow Collar",
+          "description": "The high yellow collar is closed with a zip."
+        },
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Marbled Jacket",
+          "description": "Pink and yellow waves cover the dark green jacket."
+        },
+        {
+          "x": 45,
+          "y": 74,
+          "label": "Green Trousers",
+          "description": "The same print runs in one field down the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 37,
+          "label": "Knitted Houses",
+          "description": "A town of yellow and blue blocks stands on the jumper."
+        },
+        {
+          "x": 48,
+          "y": 20,
+          "label": "Thick Collar",
+          "description": "The grey wool is thick and warm up to the neck."
+        },
+        {
+          "x": 57,
+          "y": 65,
+          "label": "Soft Trousers",
+          "description": "Grey jogging trousers carry a faint coloured drawing."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 37,
+          "label": "Knitted Stripes",
+          "description": "Blue and white yarn makes stripes of uneven width."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "White Edge",
+          "description": "A white line divides the jacket in the middle."
+        },
+        {
+          "x": 40,
+          "y": 54,
+          "label": "Grey Shorts",
+          "description": "The short trousers are knitted from grey yarn."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 42,
+          "label": "Dark Overall",
+          "description": "One half of the overall is plain dark cloth."
+        },
+        {
+          "x": 53,
+          "y": 58,
+          "label": "Printed Half",
+          "description": "The other half has yellow and violet forms."
+        },
+        {
+          "x": 52,
+          "y": 78,
+          "label": "Wide Leg",
+          "description": "The wide leg shows seams in a light thread."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 31,
+          "label": "Denim Jacket",
+          "description": "Checked and plain denim are joined with white edges."
+        },
+        {
+          "x": 58,
+          "y": 68,
+          "label": "Painted Leg",
+          "description": "Red and blue fields look like a brick wall."
+        },
+        {
+          "x": 42,
+          "y": 62,
+          "label": "Old Denim",
+          "description": "The other leg is made of washed blue jeans."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-14.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 38,
+          "label": "Printed Half",
+          "description": "Half of the jacket carries the marbled print."
+        },
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Plain Half",
+          "description": "The other half is a plain dark blue jacket."
+        },
+        {
+          "x": 55,
+          "y": 67,
+          "label": "Printed Panel",
+          "description": "A printed piece runs down one leg of the trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Crossed Bands",
+          "description": "Two striped bands cross over the cream shirt."
+        },
+        {
+          "x": 29,
+          "y": 38,
+          "label": "Woven Edge",
+          "description": "A woven band runs along the sleeve down to the hand."
+        },
+        {
+          "x": 53,
+          "y": 70,
+          "label": "Cream Trousers",
+          "description": "The wide trousers are plain and made from firm cloth."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/williams-ss20/williams-ss20-16.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 34,
+          "label": "Striped Pocket",
+          "description": "Yellow and orange stripes mark every pocket of the jacket."
+        },
+        {
+          "x": 47,
+          "y": 70,
+          "label": "Woven Stripes",
+          "description": "Woven bands run down the front of both legs."
+        },
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Striped Collar",
+          "description": "The small collar repeats the same woven stripes."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Bethany Williams",
+    "designer": "Bethany Williams",
+    "era": "2020s",
+    "politics": "Labour & Industry | Ecology & Resources",
+    "theories": "Craft and Technology | Ecocriticism (The Anthropocene)",
+    "gender": "Menswear",
+    "materials": "Recycled & Found Materials | Knit & Jersey | Denim",
+    "geography": "London",
+    "anatomy": "Modular Componentry",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Bethany Williams showed this collection in London in June 2019, during the days for menswear. She had studied menswear until 2016 and had started her label in 2017. A few months before this show she had received the Queen Elizabeth II Award for British Design.\n\nEach of her collections is made together with a charity. This time it was Spires, a centre in London that helps vulnerable people. Once a week it runs a meeting for women, and it is called the Butterfly Cafe, because of the change that it can bring.\n\nMany hands worked on the clothes. A training workshop that began in a women's prison made the jersey pieces. A workshop for disabled people on the Isle of Man made the buttons. In Italy people at San Patrignano, a community for recovery from addiction, wove cloth from old tents. The knitwear was made by Williams, her mother and a friend, with yarn from ocean plastic and from old denim. The prints came from drawings that the illustrator Giorgia Chiarion made with the theme of the cafe.\n\nTwenty per cent of the profit from the season went to Spires.\n\nWe know 19 photographs of the show and use 16 of them.",
+    "strategy": "Most brands that want to do good write a cheque at Christmas. Williams built the good deed into the product, and that is much harder to cancel.\n\nThe idea is simple on paper. The material costs little, because other people have thrown it away. The work is done by organisations that teach people a trade. In return they get orders, practice and a share, here a fifth of the season's profit. The customer pays a high price and knows for what.\n\nIn practice each step is slow. Old tents do not come in rolls of a hundred metres, and every piece of cloth looks different. A knitted jumper by the designer, her mother and a friend cannot be ordered five hundred times, or only if the mother agrees. Such a label stays small, or it has to change.\n\nThe award from the Queen helped, because it opened doors that advertising does not open. Another strength is that she changed the partner each season. So there is always a new story, and it is a true one. But it also means that a charity which has just got used to the income must learn to live without it again.\n\nWe found no sales figures, and so we cannot say how much money the twenty per cent really were. A share of a small profit is a small sum. The page should be honest about that.\n\nOur verdict is that as a company this is fragile, and as a model it is strong. It shows exactly where the money in a jacket goes. Larger houses could do that tomorrow, and they know why they do not.",
+    "critique": "Good intentions have ruined many clothes. We expected beige, and we got a fruit market.\n\nLook 3 is a long coat in blue, grey and pink, made from material that once kept campers dry. The zips and seams of its earlier life are still there. It does not apologise for being second hand. It looks fast. Look 1 in green and yellow is so loud that no driver will overlook it.\n\nThe knitwear is the heart of the collection. In look 5 a whole street stands on a mustard vest, with houses and a tower, a little crooked as if a child had drawn them. In look 10 the houses return on a thick grey jumper. One can see that the hands which made it had a good afternoon.\n\nLook 4 is the quiet star. A checked coat with a striped lapel is woven in such a cheerful mixture of threads that it could be a carpet, and it still falls like a coat.\n\nSome things are less good. The marbled print in looks 7, 9 and 14 is used too often and looks like wrapping paper after the third time. The trousers are sometimes simply big. And the straps across the chest in look 6 and look 15 have no work to do, which is strange in a collection about work.\n\nBut we like the tone. Nobody in this show asks for pity, neither the women of the cafe nor the clothes. The colours say that somebody survived something and now goes dancing.",
+    "theory": "Joan Tronto is a political scientist. In 1993 she published Moral Boundaries, a book about care. We have read about her in an encyclopedia of philosophy, which explains her ideas next to those of other thinkers.\n\nHer starting point is easy to check. Every person was once fed, washed and comforted by someone. Still, we speak about care as if it were private, a thing for mothers and nurses, while politics deals with serious matters. Tronto says that this border was drawn by people who profited from it. Care is work, and it belongs in politics.\n\nShe divides it into four steps. First somebody notices a need. Then somebody takes responsibility. Then the work itself is done, and in the end the person who received it answers. She also has a sharp name for another habit, privileged irresponsibility. People with money buy care and do not have to think about those who give it.\n\nEveryone knows it from a shared flat. One person sees that the rubbish is full, one says that something should be done, and a third one carries it down.\n\nThe collection can be read along these steps because the steps are visible in the clothes. The buttons, the jersey and the weaving each come from a place where somebody is looked after and also works. The coat in look 4 and the jumper in look 10 are not about care. They are the work itself. And the fifth of the profit is the responsibility, written down as a number.\n\nThe last step is the weak one. Tronto wants to hear the answer of those who receive. We know what the designer said and what was written about her. What the women in the Butterfly Cafe thought about the jackets, we have not found anywhere. That silence is a limit of our page, and a little also of the project."
+  },
+  "vibes": [
+    "remade and reused",
+    "handcraft",
+    "workwear and utility",
+    "clashing mixes",
+    "collaborations"
+  ],
+  "photo_credit": "Isidore Montag / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bethany-williams/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Bethany Williams Spring 2020 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bethany-williams",
+      "date": "2019-06-10"
+    },
+    {
+      "title": "Bethany Williams Spring 2020 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-menswear/bethany-williams/slideshow/collection"
+    },
+    {
+      "title": "LFWM SS20: Bethany Williams",
+      "publication": "Glass Magazine",
+      "type": "review",
+      "url": "https://www.theglassmagazine.com/lfwm-ss20-bethany-williams/",
+      "date": "2019-06"
+    },
+    {
+      "title": "Bethany Williams debuts colourful, socially minded collection",
+      "publication": "Yahoo Finance Australia",
+      "type": "article",
+      "url": "https://au.finance.yahoo.com/news/bethany-williams-debuts-colourful-socially-151119999.html",
+      "date": "2020"
+    },
+    {
+      "title": "Care Ethics",
+      "publication": "Internet Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://iep.utm.edu/care-ethics/"
+    }
+  ]
+}
