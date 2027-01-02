@@ -1,0 +1,191 @@
+{
+  "id": "rodarte-ss10",
+  "checked": "2027-01-02",
+  "gallery": {
+    "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte/slideshow/collection",
+    "credit": "Marcio Madeira",
+    "ids": [
+      "55c651a808298d8be225b0e7",
+      "55c651a808298d8be225b0e8",
+      "55c651a808298d8be225b0e9",
+      "55c651a808298d8be225b0ea",
+      "55c651a808298d8be225b0eb",
+      "55c651a808298d8be225b0ec",
+      "55c651a808298d8be225b0ed",
+      "55c651a808298d8be225b0ee",
+      "55c651a808298d8be225b0ef",
+      "55c651a808298d8be225b0f0",
+      "55c651a808298d8be225b0f1",
+      "55c651a808298d8be225b0f2",
+      "55c651a808298d8be225b0f3",
+      "55c651a808298d8be225b0f4",
+      "55c651a808298d8be225b0f5",
+      "55c651a808298d8be225b0f6",
+      "55c651a808298d8be225b0f7",
+      "55c651a808298d8be225b0f8",
+      "55c651a808298d8be225b0f9",
+      "55c651a808298d8be225b0fa",
+      "55c651a808298d8be225b0fb",
+      "55c651a808298d8be225b0fc",
+      "55c651a808298d8be225b0fd",
+      "55c651a808298d8be225b0fe",
+      "55c651a808298d8be225b0ff",
+      "55c651a808298d8be225b100",
+      "55c651a808298d8be225b101",
+      "55c651a808298d8be225b102",
+      "55c651a808298d8be225b103",
+      "55c651a808298d8be225b104",
+      "55c651a808298d8be225b105",
+      "55c651a808298d8be225b106",
+      "55c651a808298d8be225b107",
+      "55c651a808298d8be225b108",
+      "55c651a808298d8be225b109"
+    ]
+  },
+  "photos": [
+    {
+      "look": 1,
+      "h": "f220f6a0e960d370f130d53484fc91bee8de92dcb0cef8e6e060c078a076a07c"
+    },
+    {
+      "look": 3,
+      "h": "f1c0f5c0d1e0d1b0d170d170f398e7a8a5aecebf862f266702d63263a2636492"
+    },
+    {
+      "look": 4,
+      "h": "d0c0a5c0a9a0f3f071b0f170d270d4f041f1963f8e3bce6f02d6624742674cf3"
+    },
+    {
+      "look": 5,
+      "h": "b9c0b8c03060e660f2e0f270e2f0a070e26cf06bc9fdd89ee69266db59a531f1"
+    },
+    {
+      "look": 7,
+      "h": "f4c2f941f8f0f170f0f0f131f130e1f1e170f962e8e668f199e180e401db0993"
+    },
+    {
+      "look": 8,
+      "h": "b144b550b060b1f030f070f1e133a970c970e860bce068f610c730f3a3732590"
+    },
+    {
+      "look": 14,
+      "h": "f0c1ed40e8f0f0f0f330f370f276f274f2b0f0b3f97bf9e3996fa13d15deb4ef"
+    },
+    {
+      "look": 15,
+      "h": "e0c0e8c0f0e0f3f0b270f272f276e67fe67be47e788f548f00b646d949cc69ac"
+    },
+    {
+      "look": 17,
+      "h": "f460cca09860b070d070f0f0d430e418a4389cf444e7c69fe29f368944e518f0"
+    },
+    {
+      "look": 19,
+      "h": "b4e0b460687079703070b8f8b8789278127812b5cebf8624ae13124b326160f1"
+    },
+    {
+      "look": 20,
+      "h": "cc60ce60c93089388938c8b8f0b8f098f23cf238fc78bc607c707c706ae4e2cc"
+    },
+    {
+      "look": 25,
+      "h": "9c60a4e0f938f9b8f8b8f8b8e938f8b8f8bc7cf1f4e34467986bd0f3933844d6"
+    },
+    {
+      "look": 26,
+      "h": "f4e3fc41f173d133f067f063f1b1f131f8f1ec60e46000eb0cf54879499992ce"
+    },
+    {
+      "look": 30,
+      "h": "fa60f260fc70c830f8b0f4b0e4b0e9b0e97878947687c786219a92a5c868b07e"
+    },
+    {
+      "look": 33,
+      "h": "e060e460e1b0a970e930d878f178f1b871b4897fcc7fa0668877206b20f10471"
+    },
+    {
+      "look": 35,
+      "h": "f630fe20f978f898f878e838e8b8d4dbfcdfb45b045b04591459485e447ce078"
+    }
+  ],
+  "photos_verified": "2027-01-02",
+  "claims": [
+    {
+      "claim": "Designer of this show: Kate Mulleavy and Laura Mulleavy",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte"
+      ]
+    },
+    {
+      "claim": "The collection was shown in New York in September 2009 and told of burned land in Death Valley and a burned woman who becomes a California condor and makes clothes from rags",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte"
+      ]
+    },
+    {
+      "claim": "The fabrics were burned, sandpapered and shredded, and the shoes were made with Nicholas Kirkwood",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte"
+      ]
+    },
+    {
+      "claim": "A museum owns an evening dress of the collection made of net, wool, leather, beads, cheesecloth, feathers and metal gauze, and quotes the sisters on the condor as ugly and beautiful",
+      "in": "provenance",
+      "sources": [
+        "https://fashionmuseum.fitnyc.edu/objects/133408/evening-dress"
+      ]
+    },
+    {
+      "claim": "The sisters founded the label in 2005 at the house of their parents and did not go to design school",
+      "in": "provenance",
+      "sources": [
+        "https://vnews.com/2016/06/04/does-rodarte-actually-exist-the-vaporous-business-plan-of-a-fashion-industry-darling-2541866/"
+      ]
+    },
+    {
+      "claim": "The photographs are credited to Marcio Madeira",
+      "in": "provenance",
+      "sources": [
+        "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte/slideshow/collection"
+      ]
+    },
+    {
+      "claim": "The company was private, had no chief executive, turned investors away and sold at trunk shows",
+      "in": "strategy",
+      "sources": [
+        "https://vnews.com/2016/06/04/does-rodarte-actually-exist-the-vaporous-business-plan-of-a-fashion-industry-darling-2541866/"
+      ]
+    },
+    {
+      "claim": "A line for a discount chain began on 20 December 2009 with a dress for 49.99 and a blouse for 24.99 dollars, while the main line cost about 3,000 to 12,000",
+      "in": "strategy",
+      "sources": [
+        "https://slate.com/human-interest/2009/12/rodarte-for-target-is-a-colossal-sell-out.html"
+      ]
+    },
+    {
+      "claim": "Van Dooren describes species as intergenerational lineages that are entangled with others, and shows the violence inside captive breeding",
+      "in": "theory",
+      "sources": [
+        "https://www.publishersweekly.com/978-0-231-16618-8"
+      ]
+    },
+    {
+      "claim": "A scientist who works with endangered Hawaiian birds describes the book as an attempt to reconnect people with vanishing species",
+      "in": "theory",
+      "sources": [
+        "https://www.usgs.gov/publications/book-review-flight-ways-life-and-loss-edge-extinction"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "unread": [],
+  "photo_limits": {
+    "min_long_side": 1024,
+    "min_short_side": 683,
+    "why": "Vogue Runway only holds this show at 683 by 1024 pixels, and no larger credited set was found."
+  }
+}

@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (1 January 2027):** 288 on the site · 0 in progress · 62
-candidates · 350 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (1 January 2027):** 301 on the site · 0 in progress · 62
+candidates · 363 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (288)
+## On the site (301)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -185,6 +185,7 @@ Held, and why:
 | 2000 | AW | Maison Margiela | Oversized | margiela-aw00 |
 | 2000 | AW | Miguel Adrover | Midtown | adrover-aw00 |
 | 2000 | AW | Christian Dior | Couture, the wedding that turned into a masked ball | dior-couture-aw00 |
+| 2000 | AW | Junya Watanabe | "Techno Couture", honeycomb ruffs | watanabe-aw00 |
 | 2001 | SS | Alexander McQueen | VOSS | mcqueen-ss01 |
 | 2001 | SS | Imitation of Christ | A funeral parlour and remade old clothes | imitation-of-christ-ss01 |
 | 2001 | AW | Raf Simons | Riot, Riot, Riot! | simons-aw01 |
@@ -202,6 +203,7 @@ Held, and why:
 | 2007 | SS | Balenciaga | | balenciaga-ss07 |
 | 2007 | SS | Christopher Kane | | kane-ss07 |
 | 2007 | SS | Hussein Chalayan | One Hundred and Eleven | chalayan-ss07 |
+| 2007 | SS | Dior couture | Galliano's Madame Butterfly | dior-couture-ss07 |
 | 2008 | SS | Louis Vuitton | | vuitton-ss08 |
 | 2008 | SS | Marc Jacobs | | marc-jacobs-ss08 |
 | 2008 | SS | Prada | The fairies of James Jean | prada-ss08 |
@@ -213,9 +215,11 @@ Held, and why:
 | 2010 | SS | Alexander McQueen | Plato's Atlantis | mcqueen-ss10 |
 | 2010 | SS | Celine | | celine-ss10 |
 | 2010 | SS | Mark Fast | Three models in sizes 12 and 14 | fast-ss10 |
+| 2010 | SS | Rodarte | Burned cloth and the condor | rodarte-ss10 |
 | 2010 | AW | Pedro Lourenço | His Paris debut at 19, backstage photos | lourenco-aw10 |
 | 2011 | Couture AW | Iris van Herpen | Capriole | van-herpen-aw11 |
 | 2011 | SS | Jil Sander | | sander-ss11 |
+| 2012 | SS | Manish Arora | Indian handwork in a Paris café | arora-ss12 |
 | 2012 | AW | Thom Browne | | browne-aw12 |
 | 2012 | AW | Comme des Garçons | "2 Dimensions", flat felt | garcons-aw12 |
 | 2013 | AW | Proenza Schouler | | proenza-aw13 |
@@ -261,6 +265,7 @@ Held, and why:
 | 2017 | SS | Hood By Air | Two-sided boots and a sponsor from the internet | hood-by-air-ss17 |
 | 2017 | SS | Wales Bonner | "Ezekiel", her first solo show | wales-bonner-ss17 |
 | 2017 | SS | Ashish | "Bollywood Bloodbath" and the Immigrant T-shirt | ashish-ss17 |
+| 2017 | SS | Christian Siriano | Five larger sizes on an ordinary runway | siriano-ss17 |
 | 2017 | AW | Calvin Klein | | klein-aw17 |
 | 2017 | AW | Louis Vuitton | Friends and Heroes | vuitton-aw17 |
 | 2017 | AW | Gosha Rubchinskiy | | rubchinskiy-aw17 |
@@ -269,6 +274,7 @@ Held, and why:
 | 2017 | AW | Missoni | Pink hats with cat ears on every seat | missoni-aw17 |
 | 2017 | AW | Max Mara | Halima Aden in the camel coat | max-mara-aw17 |
 | 2017 | AW | Oscar de la Renta | Laura Kim and Fernando Garcia's first show | oscar-aw17 |
+| 2017 | AW | Prabal Gurung | The finale in printed T-shirts | gurung-aw17 |
 | 2018 | AW | Gucci | Cyborg | gucci-aw18 |
 | 2018 | AW | Richard Quinn | The Queen in the front row, with the first award in her name | quinn-aw18 |
 | 2018 | AW | Ralph Lauren | The 50th anniversary in Central Park, shown in September 2018 | ralph-lauren-aw18 |
@@ -278,6 +284,8 @@ Held, and why:
 | 2018 | SS | Y/Project | Menswear by Glenn Martens | y-project-ss18 |
 | 2018 | SS | Thom Browne | Skirts and dresses for men | browne-ss18 |
 | 2018 | SS | Eckhaus Latta | Openings in knitwear, a warehouse in Bushwick | eckhaus-latta-ss18 |
+| 2018 | SS | Gypsy Sport | Show on the Place de la République | gypsy-sport-ss18 |
+| 2018 | SS | Versace | Twenty years after Gianni | versace-ss18 |
 | 2019 | AW | Bottega Veneta | | bottega-veneta-aw19 |
 | 2019 | AW | Fendi | Karl Lagerfeld's last Fendi collection | fendi-aw19 |
 | 2019 | AW | Chanel | Karl Lagerfeld's last collection | chanel-aw19 |
@@ -290,6 +298,7 @@ Held, and why:
 | 2019 | SS | Celine | Hedi Slimane's first collection | celine-ss19 |
 | 2019 | SS | Kiko Kostadinov | "Interviews by the River", menswear | kostadinov-ss19 |
 | 2019 | SS | Valentino couture | The 1948 ballroom photograph recast | valentino-couture-ss19 |
+| 2019 | SS | Dior Homme | The first show by Kim Jones | dior-homme-ss19 |
 | 2019 | AW | Fashion East | Menswear by Robyn Lynch, Mowalola and Stefan Cooke | fashion-east-aw19 |
 | 2019 | AW | Burberry | Tempest, and the noose hoodie | burberry-aw19 |
 | 2019 | AW | Tomo Koizumi | The New York debut | koizumi-aw19 |
@@ -313,11 +322,13 @@ Held, and why:
 | 2020 | SS | Vetements | McDonald's on the Champs Élysées, Gvasalia's last show | vetements-ss20 |
 | 2020 | SS | Gabriela Hearst | A carbon neutral show | hearst-ss20 |
 | 2020 | SS | Bethany Williams | Clothes made with the Butterfly Cafe | williams-ss20 |
+| 2020 | SS | Iris van Herpen couture | Nerve cells and sea animals | van-herpen-couture-ss20 |
 | 2020 | AW | Kenneth Ize | Handwoven aso oke, the first show in Paris | ize-aw20 |
 | 2020 | AW | Thebe Magugu | Anthro 1, Ipopeng Ext., the first presentation in Paris | magugu-aw20 |
 | 2020 | AW | Comme des Garçons Homme Plus | The cornrow wigs | garcons-homme-aw20 |
 | 2020 | AW | Yuhan Wang | The first show on her own | yuhan-wang-aw20 |
 | 2020 | AW | Botter menswear | First runway show, with plastic helmets | botter-aw20 |
+| 2020 | AW | Doublet | A family restaurant in Paris | doublet-aw20 |
 | 2021 | Couture AW | Pyer Moss | Wat U Iz, at Villa Lewaro | pyer-moss-aw21 |
 | 2021 | SS | Moschino | No Strings Attached, on marionettes | moschino-ss21 |
 | 2021 | SS | JW Anderson | The show in a box | anderson-ss21 |
@@ -341,6 +352,7 @@ Held, and why:
 | 2022 | AW | Kenzo | Nigo's first collection, in the Galerie Vivienne | kenzo-aw22 |
 | 2022 | AW | Trussardi | The first show by Serhat Işık and Benjamin A. Huseby | trussardi-aw22 |
 | 2022 | AW | Bottega Veneta | Matthieu Blazy's first show, the leather jeans | bottega-aw22 |
+| 2022 | AW | Vaquera | Fashion fan fiction comes to Paris | vaquera-aw22 |
 | 2023 | SS | Coperni | | coperni-ss23 |
 | 2023 | SS | Loewe | | loewe-ss23 |
 | 2023 | SS | Chopova Lowena | Rose Is a Rose, the first runway show, mixed cast | chopova-ss23 |
@@ -360,6 +372,7 @@ Held, and why:
 | 2023 | AW | Wooyoungmi | Menswear with smoke and fire prints | wooyoungmi-aw23 |
 | 2023 | AW | Khaite | | khaite-aw23 |
 | 2023 | AW | Talia Byre | "Sadie, Sadie", in a wine bar | byre-aw23 |
+| 2023 | AW | Sunnei | The staff falls into the crowd | sunnei-aw23 |
 | 2024 | SS | Labrum London | Nomoli Odyssey, menswear and womenswear built on stone figures from Sierra Leone | labrum-ss24 |
 | 2024 | SS | Undercover | The glowing dresses with live butterflies | undercover-ss24 |
 | 2024 | SS | Robert Wun | "For Love", couture | wun-ss24 |
@@ -655,6 +668,13 @@ Bethany Williams SS20, Botter AW20, Stella Jean SS16 and Who Decides War SS23.
 Five are farewells or landmarks of large houses, five are labels that had no
 show here, chosen for migration, labour, ecology and race. All photos come
 from Vogue Runway at full size.
+
+Round 39 (2 January 2027): Junya Watanabe AW00, Dior couture SS07, Rodarte
+SS10, Manish Arora SS12, Christian Siriano SS17, Prabal Gurung AW17, Gypsy
+Sport SS18, Versace SS18, Dior Homme SS19, Iris van Herpen couture SS20,
+Doublet AW20, Vaquera AW22 and Sunnei AW23. With them the site lists 300
+shows. All photos come from Vogue Runway. Rodarte and Manish Arora only exist
+there at 683 by 1024 pixels, and their research files say so.
 Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
 digital lookbook and not a show).
 
@@ -672,8 +692,8 @@ Filipino show needs its own argument and not one shared heritage frame.
   AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
 - Issey Miyake SS99 "A-POC": no Vogue gallery.
 
-One of the 288 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 287 shows. galliano-dior-ss00 is listed again since 28
+One of the 301 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 300 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**

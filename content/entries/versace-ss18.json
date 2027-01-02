@@ -1,0 +1,454 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "versace-ss18",
+  "title": "Versace SS 2018",
+  "subtitle": "Twenty years after Gianni",
+  "year": 2018,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Twenty years after the murder of Gianni Versace, his sister Donatella opened his archive and sent his loudest prints out again. At the end five famous models of his time stood on the runway in gold mesh. It was a birthday and a memorial.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 30,
+          "label": "Yellow Fur Print",
+          "description": "Black spots on bright yellow cover the jacket and its cape."
+        },
+        {
+          "x": 56,
+          "y": 36,
+          "label": "Gold Buckles",
+          "description": "A black belt with gold divides the loud print."
+        },
+        {
+          "x": 32,
+          "y": 70,
+          "label": "Small Black Bag",
+          "description": "The black bag hangs on a heavy golden chain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 15,
+          "label": "Silk Scarf",
+          "description": "The scarf is tied under the chin in the same print."
+        },
+        {
+          "x": 45,
+          "y": 36,
+          "label": "Golden Leaves",
+          "description": "Curled golden leaves fill the black silk of the shirt."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Print Below Print",
+          "description": "The narrow trousers repeat the pattern down to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 16,
+          "label": "Yellow Knot",
+          "description": "Only the scarf brings colour to the black outfit."
+        },
+        {
+          "x": 44,
+          "y": 28,
+          "label": "Black Trench Coat",
+          "description": "The coat has wide shoulders and a flap on the chest."
+        },
+        {
+          "x": 54,
+          "y": 39,
+          "label": "Chain over Belt",
+          "description": "A thin gold chain hangs over the leather belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 4,
+          "label": "Leather Cap",
+          "description": "Gold studs run around the black leather cap."
+        },
+        {
+          "x": 41,
+          "y": 25,
+          "label": "Studded Pockets",
+          "description": "Small gold studs draw the edges of the pockets."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Leather Trousers",
+          "description": "The leather trousers sit high and run close to the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "White and Gold",
+          "description": "Golden ornaments stand on a white and black ground."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "Short Skirt",
+          "description": "A short swinging skirt is worn over the leggings."
+        },
+        {
+          "x": 69,
+          "y": 63,
+          "label": "White Bag",
+          "description": "A plain white bag is the only quiet place."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 26,
+          "label": "Denim Shirt",
+          "description": "A simple dark denim shirt with rolled sleeves stays modest."
+        },
+        {
+          "x": 54,
+          "y": 38,
+          "label": "Large Buckle",
+          "description": "A large golden buckle holds shirt and skirt together."
+        },
+        {
+          "x": 36,
+          "y": 70,
+          "label": "Cream Lace",
+          "description": "Cream lace shows where the wide printed skirt opens."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Cropped Jacket",
+          "description": "A short black jacket makes a straight frame for the print."
+        },
+        {
+          "x": 52,
+          "y": 60,
+          "label": "Pleated Silk",
+          "description": "Fine pleats break the print of chains and ropes."
+        },
+        {
+          "x": 33,
+          "y": 62,
+          "label": "Fringed Bag",
+          "description": "White leather fringes hang down from the small bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 20,
+          "label": "Tied Scarf",
+          "description": "A blue scarf is knotted in front like a tie."
+        },
+        {
+          "x": 56,
+          "y": 37,
+          "label": "White Belt",
+          "description": "A white belt with two gold buckles marks the waist."
+        },
+        {
+          "x": 51,
+          "y": 72,
+          "label": "Blue Leggings",
+          "description": "Golden ornaments climb up the bright blue leggings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 24,
+          "label": "Painted Shoulder",
+          "description": "Feathers and ropes are printed on the white silk."
+        },
+        {
+          "x": 48,
+          "y": 46,
+          "label": "Cotton Fringe",
+          "description": "Thousands of black and white cords make the skirt."
+        },
+        {
+          "x": 51,
+          "y": 87,
+          "label": "Buckled Boots",
+          "description": "Large golden buckles cover the short black boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 8,
+          "label": "Cowboy Hat",
+          "description": "Golden coins sit around the wide black hat."
+        },
+        {
+          "x": 53,
+          "y": 43,
+          "label": "Chains on the Hip",
+          "description": "Gold chains and a belt hang over the leather."
+        },
+        {
+          "x": 55,
+          "y": 66,
+          "label": "Black Leather",
+          "description": "Straight black leather trousers end above the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 18,
+          "label": "Big Silk Bow",
+          "description": "The silk scarf makes a bow over the jacket."
+        },
+        {
+          "x": 41,
+          "y": 30,
+          "label": "Baroque Sleeve",
+          "description": "The narrow sleeves carry black and gold leaves."
+        },
+        {
+          "x": 52,
+          "y": 61,
+          "label": "Sea Stars",
+          "description": "Golden stars and shells swim on light blue denim."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 29,
+          "label": "Old Logo",
+          "description": "The name of the house stands in white on pink."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Tied Belt",
+          "description": "The long belt falls down over one leg."
+        },
+        {
+          "x": 36,
+          "y": 62,
+          "label": "Pink Little Bag",
+          "description": "Even the small bag has the same pink."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 27,
+          "label": "Printed Covers",
+          "description": "Magazine covers and letters are mixed on the bright coat."
+        },
+        {
+          "x": 53,
+          "y": 38,
+          "label": "Knotted Belt",
+          "description": "A belt in the same print closes the coat."
+        },
+        {
+          "x": 54,
+          "y": 72,
+          "label": "Printed Leggings",
+          "description": "The leggings continue the wild picture to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 35,
+          "label": "Coloured Faces",
+          "description": "Faces in pop art colours cover the small dress."
+        },
+        {
+          "x": 33,
+          "y": 74,
+          "label": "Bag to Match",
+          "description": "A little bag with flowers repeats the faces."
+        },
+        {
+          "x": 51,
+          "y": 78,
+          "label": "High Boots",
+          "description": "The boots carry the print up over the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Large Portrait",
+          "description": "One large green portrait fills the front of the dress."
+        },
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Purple Belt",
+          "description": "A purple belt separates the picture and the skirt."
+        },
+        {
+          "x": 30,
+          "y": 72,
+          "label": "Blue Bag",
+          "description": "Colourful round handles sit on the printed blue bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/versace-ss18/versace-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 14,
+          "y": 51,
+          "label": "Golden Mesh",
+          "description": "The gown is made of fine metal mesh that flows."
+        },
+        {
+          "x": 68,
+          "y": 49,
+          "label": "Draped Hip",
+          "description": "The metal is light enough to fall in folds."
+        },
+        {
+          "x": 86,
+          "y": 44,
+          "label": "Soft Neckline",
+          "description": "At the neck the mesh hangs in a loose wave."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Versace",
+    "designer": "Donatella Versace",
+    "era": "2010s",
+    "politics": "Class & Taste",
+    "theories": "Narrative Curation | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Prints, Checks & Patchwork | Leather & Skins | Metal & Hardware",
+    "geography": "Milan",
+    "anatomy": "Historical Pastiche",
+    "format": "Runway",
+    "moment": "Anniversary"
+  },
+  "notes": {
+    "provenance": "Versace showed this collection on 22 September 2017 at the Triennale in Milan. Gianni Versace, who founded the house, had been murdered in Miami twenty years before. His sister Donatella has led the design since then.\n\nFor this show she went back to his work from 1991 to 1995. The prints came out in groups, one after another. There was yellow and black animal fur, gold baroque leaves, sea stars and shells, covers of a magazine, and the faces that Andy Warhol made famous. There were also black leather with gold studs, cowboy hats and a pale pink group with the old logo on a T-shirt.\n\nAt the end the curtain opened on five women in gold metal mesh. They were Carla Bruni, Naomi Campbell, Cindy Crawford, Claudia Schiffer and Helena Christensen, who had walked for Gianni in the nineties. The song was Freedom! '90 by George Michael. Donatella Versace walked with them.\n\nShe said that she had not had the courage for such a collection before. The pieces were not exact copies. The cuts are softer than the old ones.\n\nThere are 66 photographs of the show. We chose 16, and the last one is the finale.",
+    "strategy": "An archive is a warehouse full of money that has already been spent. The drawings are paid, the prints are famous, and nobody has to explain them. To open it is the cheapest way for an old house to have a strong season.\n\nVersace needed one. In 2016 its sales had grown by a little less than four percent, to about 669 million euros, but it had opened many shops and ended the year with a loss of 7.4 million. The year before there had been a profit. So the company was growing and losing money at the same time.\n\nThis show gave it the most valuable thing of that autumn, a picture that everybody sent to everybody. Women who remembered the nineties looked at the finale. Their daughters looked at the prints. Both found something to buy, from a silk shirt to a small bag.\n\nOne year later the house was sold. Michael Kors paid about 2.12 billion dollars for it. The new owner wanted to go from 200 shops to 300, to raise bags and shoes from 35 to 60 percent of sales, and to reach two billion dollars a year. We do not claim that five gold dresses made this price. But whoever buys a name wants to see that people still know it, and here was the proof on film.\n\nOur verdict is that it was excellent business with a real feeling behind it. The risk is clear as well. An archive can be opened with this effect once. After that it is just a cupboard.",
+    "critique": "This show is too much, and it is right to be too much. Gianni Versace never owned a quiet shirt.\n\nLook 2 is a silk shirt and narrow trousers in black and gold, with a scarf of the same print around the head. Every surface shouts, and because all of it shouts the same word, the result is almost calm. Look 6 mixes a plain denim shirt with a wide baroque skirt and lace, and this is the cleverest outfit of the day. It shows how one would really wear such a skirt, namely with something from the kitchen chair.\n\nLook 14 with the coloured faces is a small dress with long boots in the same print. It has been copied so often in cheap shops that we had forgotten how good the original is. Look 10 in black leather, with a hat and golden chains, could still clear a bar.\n\nThere is less to say about the pink group. Look 12 is a T-shirt with a name on it. It is pretty, and it is a souvenir.\n\nWhat is missing is today. Almost nothing here tells us what Donatella Versace herself thinks in 2017, and she has thought a lot in twenty years. She stands in black beside the gold, smaller than everybody, like the person who has organised the party. Perhaps this is the truth of the evening. It is a sister's show, and she gives him all the light. We would have liked to see her in some of it.",
+    "theory": "What do we do with the dead? For a long time there was a common answer. Sigmund Freud wrote that the work of grief is to let go. One has to loosen the tie step by step and become free for other people. Whoever could not do this was thought to be ill.\n\nIn 1996 the American psychologist Dennis Klass and two colleagues published Continuing Bonds and disagreed. We know the book from an encyclopedia article on the subject. They had seen that many healthy people never let go. They talk to the dead, keep their things, ask what they would have said. The bond does not end. It changes, as a bond with a living person changes, and it can give comfort.\n\nSomebody cooks a grandmother's soup every Sunday and adds a little more salt each year. That is a continuing bond with carrots in it.\n\nThis show is such a soup for 66 outfits. Donatella Versace waited twenty years before she could open the boxes. And she did not copy. In look 1 the yellow fur pattern of the nineties has an easier cut, and in look 12 the old logo sits on a simple T-shirt. The print belongs to him and the cut to her, because a bond that lives has to change.\n\nThe finale shows the other side. The five women are not a memory. They are older, they smile, and they stand there on their own feet. The past has come in person.\n\nThere is a limit. Klass writes about people who mourn in private. A company also remembers because it sells. Here both are true at once, and nobody can weigh them, perhaps not even the sister."
+  },
+  "vibes": [
+    "famous finale",
+    "family and memory",
+    "decade revival",
+    "bold colour",
+    "pop culture"
+  ],
+  "photo_credit": "Carlo Scarpato and Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/versace/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Versace Spring 2018 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/versace",
+      "date": "2017-09-22",
+      "author": "Sally Singer"
+    },
+    {
+      "title": "Versace Spring 2018, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/versace/slideshow/collection"
+    },
+    {
+      "title": "Versace RTW Spring 2018",
+      "publication": "WWD via Yahoo",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/versace-rtw-spring-2018-102912706.html",
+      "date": "2017-09"
+    },
+    {
+      "title": "Michael Kors Buys Italy's Versace Fashion House For $2.12 Billion",
+      "publication": "NPR",
+      "type": "article",
+      "url": "https://www.npr.org/2018/09/25/650769246/michael-kors-buys-italys-versace-fashion-house-for-2-12-billion",
+      "date": "2018-09-25"
+    },
+    {
+      "title": "Versace ends fiscal year with a loss",
+      "publication": "RetailDetail",
+      "type": "article",
+      "url": "https://www.retaildetail.eu/news/fashion/versace-ends-fiscal-year-loss",
+      "date": "2017"
+    },
+    {
+      "title": "Continuing Bonds",
+      "publication": "Encyclopedia.com",
+      "type": "article",
+      "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/continuing-bonds"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "vaquera-aw22",
+  "title": "Vaquera AW 2022",
+  "subtitle": "The fans arrive in Paris",
+  "year": 2022,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Two fans of fashion from New York finally showed in Paris, the city they had always copied. Patric DiCaprio and Bryn Taubensee brought puffer coats like ball gowns, giant rosettes and fake leopard. Their clothes are love letters with a few spelling mistakes.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Denim Hood",
+          "description": "A tight denim cap covers the head like a helmet."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Short Denim Jacket",
+          "description": "The jacket stops high and has very round sleeves."
+        },
+        {
+          "x": 46,
+          "y": 52,
+          "label": "Swinging Skirt",
+          "description": "A short black skirt stands out like a small bell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-02.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Tied Cap",
+          "description": "The satin cap is tied under the chin with a bow."
+        },
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Padded Belt",
+          "description": "The belt is padded like the coat and tied in front."
+        },
+        {
+          "x": 48,
+          "y": 68,
+          "label": "Red Duvet Coat",
+          "description": "Red satin with filling falls in heavy folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-03.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 35,
+          "label": "Vinyl Top",
+          "description": "Black shining vinyl is worn under a small laced top."
+        },
+        {
+          "x": 33,
+          "y": 46,
+          "label": "Red Arms",
+          "description": "Long red knitted sleeves cover the arms like gloves."
+        },
+        {
+          "x": 49,
+          "y": 63,
+          "label": "Washed Jeans",
+          "description": "Wide pale jeans hang low and are turned up."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Padded Biker Jacket",
+          "description": "The biker jacket swells like a cushion in red satin."
+        },
+        {
+          "x": 47,
+          "y": 57,
+          "label": "Printed Shorts",
+          "description": "A beige skirt with drawings looks out below the jacket."
+        },
+        {
+          "x": 51,
+          "y": 79,
+          "label": "Padded Legs",
+          "description": "Red padded tubes cover the legs from knee to foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-05.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 31,
+          "label": "Huge Straps",
+          "description": "Two wide denim straps climb over the black sweater."
+        },
+        {
+          "x": 52,
+          "y": 49,
+          "label": "Row of Studs",
+          "description": "Metal studs run in two rows around the waist."
+        },
+        {
+          "x": 73,
+          "y": 70,
+          "label": "Endless Sleeve",
+          "description": "The black sleeve ends far below the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-06.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 25,
+          "label": "Giant Rosette",
+          "description": "A red satin rosette with long ribbons sits on the chest."
+        },
+        {
+          "x": 41,
+          "y": 40,
+          "label": "Dark Suit Jacket",
+          "description": "The double breasted jacket is as serious as an office."
+        },
+        {
+          "x": 51,
+          "y": 88,
+          "label": "White Platform Shoes",
+          "description": "Heavy white shoes lift the black trousers from the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-07.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 62,
+          "label": "Striped Scarf",
+          "description": "The lilac scarf with black stripes is as long as a person."
+        },
+        {
+          "x": 53,
+          "y": 33,
+          "label": "Vinyl Top",
+          "description": "The black top shines and ends in a small frill."
+        },
+        {
+          "x": 28,
+          "y": 61,
+          "label": "Silver Bag",
+          "description": "A small silver bag reflects the whole room."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-08.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 46,
+          "label": "Leopard Arms",
+          "description": "Loose sleeves of fake leopard fur cover only the arms."
+        },
+        {
+          "x": 51,
+          "y": 57,
+          "label": "Studded Edge",
+          "description": "A row of studs divides the plain black dress."
+        },
+        {
+          "x": 51,
+          "y": 79,
+          "label": "Red Leg Warmers",
+          "description": "Red wool falls in folds over white shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 6,
+          "label": "Leopard Cap",
+          "description": "A tight cap in leopard fur frames the face."
+        },
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Vinyl Sweater",
+          "description": "The black top fits like water on skin."
+        },
+        {
+          "x": 49,
+          "y": 62,
+          "label": "Tartan Trousers",
+          "description": "Grey and red checks cover wide heavy trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-10.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Falling Collar",
+          "description": "The large neck slides down from one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 52,
+          "label": "Lilac Angora",
+          "description": "A fluffy sweater with holes reaches below the knee."
+        },
+        {
+          "x": 33,
+          "y": 88,
+          "label": "Long Sleeve",
+          "description": "One sleeve touches nearly the floor and hides the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-11.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Leopard Wreath",
+          "description": "A huge wreath of fake fur lies around the neck."
+        },
+        {
+          "x": 50,
+          "y": 43,
+          "label": "Studded Waist",
+          "description": "Studs shine at the waist above the checks."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Tartan Skirt",
+          "description": "The long straight skirt calms the wild collar down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 24,
+          "label": "Wide Lapels",
+          "description": "The coat closes like a classic trench coat."
+        },
+        {
+          "x": 47,
+          "y": 50,
+          "label": "Vinyl Belt",
+          "description": "A belt with a buckle holds the thick coat."
+        },
+        {
+          "x": 47,
+          "y": 75,
+          "label": "Shining Padding",
+          "description": "The dark coat shines like a wet street at night."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Knitted Skull",
+          "description": "A yellow skull with bones is knitted into the sweater."
+        },
+        {
+          "x": 67,
+          "y": 56,
+          "label": "Lost Sleeve",
+          "description": "One sleeve hangs empty and is tied in a knot."
+        },
+        {
+          "x": 47,
+          "y": 71,
+          "label": "Golden Trousers",
+          "description": "Golden trousers with a mirror shine fall in folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-14.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Black Flower Collar",
+          "description": "Stiff black fabric stands around the head like petals."
+        },
+        {
+          "x": 57,
+          "y": 42,
+          "label": "Fabric Rose",
+          "description": "A flat black rose is placed in the middle."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "label": "Tinsel Dress",
+          "description": "Thin shining threads cover the long narrow dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-15.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Short Cape",
+          "description": "Black sequins like small leaves hang over the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 61,
+          "label": "Long Sequins",
+          "description": "The same sequins fall in lines down to the shoes."
+        },
+        {
+          "x": 33,
+          "y": 69,
+          "label": "Small Bag",
+          "description": "A black bag with studs hangs from the hand."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/vaquera-aw22/vaquera-aw22-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Wide Shoulders",
+          "description": "The frilled cape makes the shoulders twice as wide."
+        },
+        {
+          "x": 47,
+          "y": 37,
+          "label": "Little Rose",
+          "description": "A small black rose with ribbons marks the waist."
+        },
+        {
+          "x": 48,
+          "y": 58,
+          "label": "Bell Dress",
+          "description": "The cotton dress stands out like a bell."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Vaquera",
+    "designer": "Patric DiCaprio | Bryn Taubensee",
+    "era": "2020s",
+    "politics": "Against the Fashion System",
+    "theories": "Postmodern Pastiche | Camp and Kitsch Subversion",
+    "gender": "Womenswear | Unisex & Non-Binary",
+    "materials": "Padding & Quilting | Plastics, Vinyl & Rubber | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Monolithic Massing",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Vaquera comes from New York. The name is the Spanish word for a cowgirl. At the end of February 2022 Patric DiCaprio and Bryn Taubensee brought their show to Paris. It took place in the space of Dover Street Market called 35-37. One of our sources says that the label came to Paris only later, in the autumn of that year. The report and the photographs of this show name Paris, and we follow them.\n\nThe two designers call their work fashion fan fiction. Fans write new stories about heroes they love, and Vaquera makes new clothes about clothes it loves. Taubensee said that they were now becoming the people they had once admired.\n\nSince early 2020 the Paris branch of Dover Street Market has helped with production and sales. This could be seen. There were padded biker jackets, long coats like quilts, dresses with sequins as thin as tinsel, and airy sweaters of angora. Love was a theme of the season, with red satin and large rosettes. Flat shoes came from a partner, a well known maker of sneakers.\n\nThere are 37 photographs of the show. We chose 16 and left out underwear looks and transparent ones.",
+    "strategy": "Vaquera began in 2013 as a project of friends and was nearly finished in 2019. The clothes were funny, the bills were not.\n\nHelp came from the people behind Comme des Garçons. Their Paris office develops young labels. It takes over production, sales and delivery, and the designers go on designing. That is the whole secret of this show. The jokes are the same as before, but now there are zips that work and sizes that exist.\n\nComing to Paris was part of the plan. Buyers from all over the world visit the city, and in New York a small label has to shout to be heard. The offer became clearer too. Jeans, sweaters, puffer jackets and bags can be sold in any season, and the wild looks around them make the ordinary ones interesting. Two years later the designers said openly that the clothes should become more commercial, and the whole team prepared its move to France.\n\nThere is a price. A label that laughs about big brands now lives in the house of a big company. So far the landlord seems to like the noise.\n\nWe found no sales figures, and without them nobody can prove that the plan works. Our verdict is that it is the most sensible thing these two ever did. Being a rebel is easier when somebody else packs the boxes.",
+    "critique": "This is the show of two people who have spent too much time with old magazines, and we mean it as praise.\n\nLook 2 is the heart. A long coat in red satin is padded like a duvet, belted and worn with a cap that is tied under the chin. It remembers every grand coat of the great couture houses, and it is also simply a bed that goes out. Look 4 makes a biker jacket in the same way, with big soft legs to match. Danger has never looked so comfortable.\n\nLook 11 is the best joke. A wreath of leopard fur as wide as the shoulders sits on black vinyl and a tartan skirt. Three things that quarrel in every shop window live here in one outfit, and somehow the loudest one keeps the peace.\n\nLook 5 is smarter than it seems. A denim skirt with huge straps and studs is pulled over a sweater with sleeves that are far too long. It is the school uniform of a school that we would have liked to visit.\n\nThe black looks near the end are less sure. Look 14 has a collar like a burnt flower and a body of tinsel, and it is a little too happy with its own sadness.\n\nOur doubt is about the distance. Fan clothes need to stand a bit outside the window. In Paris the designers are inside, with good zips. They still love fashion as much as before. We hope that they also keep being a little rude to it.",
+    "theory": "What is a fan? For a long time the answer was not polite. A fan was somebody who screamed, collected and bought everything. Henry Jenkins changed this picture with his book Textual Poachers, first published in 1992. We read an interview with him from a national library and the page of his publisher.\n\nJenkins says that fans are active. They do not only receive a story. They take it apart, write new endings, sew costumes and pass their work on to each other. He calls this participatory culture. It is much older than the internet, because people already printed their own little papers in the nineteenth century. He also remarks that we learn to look at great art like stained glass in a church, from below and without touching it. Fans touch it.\n\nA child does the same with a recipe from grandmother. First it is copied, then there is more chocolate in it, and after some years it is a different cake.\n\nVaquera fits this idea because its designers give it the same name. They call the work fan fiction. The red coat in look 2 is not a copy of a famous gown. It is the gown as somebody remembers it who never owned one. The rosette in look 6 is so big because love exaggerates. And the skull on the sweater in look 13 comes from the world of concert T-shirts, where fans feel at home.\n\nThe theory helps with the question of respect. Changing a thing can be a stronger sign of love than keeping it under glass.\n\nThere is a limit. Jenkins's fans usually work for free and share with friends. Vaquera sells its fan fiction in a shop in Paris, with a price on it. At that moment the fan becomes an author, and somewhere a younger fan has to begin with the scissors."
+  },
+  "vibes": [
+    "fashion about fashion",
+    "oversized shapes",
+    "punk, grunge and club culture",
+    "tartan and checks",
+    "clashing mixes"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/vaquera/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Vaquera Fall 2022 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/vaquera",
+      "date": "2022-02-28",
+      "author": "Steff Yotka"
+    },
+    {
+      "title": "Vaquera Fall 2022, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2022-ready-to-wear/vaquera/slideshow/collection"
+    },
+    {
+      "title": "Vaquera Brought All of The Cowgirls To The Yard For Its 10th Anniversary Show in Paris",
+      "publication": "Hypebeast",
+      "type": "interview",
+      "url": "https://hypebeast.com/2024/9/vaquera-paris-fashion-week-cowgirl-boots-spring-summer-2025-interview",
+      "date": "2024-09"
+    },
+    {
+      "title": "A Decade On, Vaquera Grows Up and Goes Easy for Spring 2025",
+      "publication": "WWD via Yahoo",
+      "type": "article",
+      "url": "https://ca.style.yahoo.com/decade-vaquera-grows-goes-easy-190802187.html",
+      "date": "2024-09"
+    },
+    {
+      "title": "The 4 underground brands shaking up Paris Fashion Week",
+      "publication": "Istituto Marangoni",
+      "type": "article",
+      "url": "https://www.istitutomarangoni.com/en/maze35/fashion/the-4-underground-brands-shaking-up-paris-fashion-week"
+    },
+    {
+      "title": "Understanding the Participatory Culture of the Web: An Interview with Henry Jenkins",
+      "publication": "Library of Congress",
+      "type": "interview",
+      "url": "https://blogs.loc.gov/thesignal/2014/07/understanding-the-participatory-culture-of-the-web-an-interview-with-henry-jenkins/",
+      "date": "2014-07"
+    },
+    {
+      "title": "Textual Poachers, second edition, publisher page",
+      "publication": "Routledge",
+      "type": "book",
+      "url": "https://www.routledge.com/Textual-Poachers-Television-Fans-and-Participatory-Culture-2nd-Edition/Jenkins/p/book/9780203114339",
+      "author": "Henry Jenkins",
+      "date": "2013"
+    }
+  ]
+}

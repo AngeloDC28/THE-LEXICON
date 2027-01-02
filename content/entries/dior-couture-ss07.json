@@ -1,0 +1,448 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-couture-ss07",
+  "title": "Christian Dior Couture SS 2007",
+  "subtitle": "Madame Butterfly, folded in silk",
+  "year": 2007,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "John Galliano folded the New Look suit of 1947 like paper and mixed it with kimono sleeves, straw hats and a giant wave. His story was the opera Madama Butterfly. It is one of his most beautiful collections, and it needs a second look.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-01.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 25,
+          "label": "Folded Collar",
+          "description": "The wide pink collar is folded like a sheet of paper."
+        },
+        {
+          "x": 45,
+          "y": 43,
+          "label": "Folded Hips",
+          "description": "Stiff silk stands away from the hips in layers."
+        },
+        {
+          "x": 44,
+          "y": 58,
+          "label": "Thread Blossoms",
+          "description": "Large blossoms are drawn with fine thread on the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-02.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 18,
+          "label": "Standing Bow",
+          "description": "The collar ends in a stiff bow beside the neck."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Folded Waist",
+          "description": "Small folds and points are gathered at the waist."
+        },
+        {
+          "x": 33,
+          "y": 57,
+          "label": "Painted Branch",
+          "description": "A branch with white flowers grows up the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 26,
+          "label": "Green Leaves",
+          "description": "Leaves in shining green cover the narrow jacket."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Straight Hips",
+          "description": "The jacket ends in a stiff straight edge."
+        },
+        {
+          "x": 45,
+          "y": 51,
+          "label": "Falling Leaves",
+          "description": "Single leaves fall down over the white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-04.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 11,
+          "label": "Green Straw Hat",
+          "description": "The flat hat is woven from thin green straw."
+        },
+        {
+          "x": 25,
+          "y": 37,
+          "label": "Huge Sleeve",
+          "description": "The green silk sleeve is as wide as a balloon."
+        },
+        {
+          "x": 76,
+          "y": 55,
+          "label": "Orange Blossoms",
+          "description": "Large orange flowers are embroidered on the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-05.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 6,
+          "label": "Round Hat",
+          "description": "A round hat in pale green carries a flower."
+        },
+        {
+          "x": 29,
+          "y": 42,
+          "label": "Yellow Glove",
+          "description": "Long yellow gloves cover the arms above the elbow."
+        },
+        {
+          "x": 53,
+          "y": 62,
+          "label": "Ribbon Skirt",
+          "description": "Many ribbons run around the skirt from blue to green."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-06.jpg",
+      "hotspots": [
+        {
+          "x": 79,
+          "y": 23,
+          "label": "Silk Wing",
+          "description": "A large folded piece of silk stands behind the shoulder."
+        },
+        {
+          "x": 35,
+          "y": 31,
+          "label": "Golden Flower",
+          "description": "A golden flower closes the jacket at the waist."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Wine Red Skirt",
+          "description": "The white silk becomes dark red towards the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Twigs in Hair",
+          "description": "Thin brown twigs are laid across the hair."
+        },
+        {
+          "x": 48,
+          "y": 29,
+          "label": "Folded Bodice",
+          "description": "The bodice is folded flat like a paper boat."
+        },
+        {
+          "x": 44,
+          "y": 76,
+          "label": "Embroidered Carp",
+          "description": "A large green carp swims up the plain dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 8,
+          "label": "Straw Hat",
+          "description": "A woven straw hat hides the eyes completely."
+        },
+        {
+          "x": 35,
+          "y": 27,
+          "label": "Tied Shoulder",
+          "description": "Blue bands are tied into a loose bow at the shoulder."
+        },
+        {
+          "x": 58,
+          "y": 74,
+          "label": "Thick Rope",
+          "description": "A thick white rope is sewn onto the green silk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-09.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 30,
+          "label": "Drawn Checks",
+          "description": "Dark lines cross the grey jacket like a loose net."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "Paper Folds",
+          "description": "Large stiff folds are piled up around the hips."
+        },
+        {
+          "x": 51,
+          "y": 79,
+          "label": "Grey Panel",
+          "description": "A plain grey panel opens between the patterned sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-10.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 21,
+          "label": "Pleated Collar",
+          "description": "The pleated collar stands around the head like a shell."
+        },
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Wide Sleeve",
+          "description": "The wide cream sleeve hangs open like a bell."
+        },
+        {
+          "x": 62,
+          "y": 65,
+          "label": "Blue Wave",
+          "description": "A blue wave with white foam rolls around the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-11.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 8,
+          "label": "Woven Yellow Hat",
+          "description": "Broad yellow bands are woven into a flat hat."
+        },
+        {
+          "x": 42,
+          "y": 28,
+          "label": "Blue Jacket",
+          "description": "Round white signs are embroidered on the bright blue."
+        },
+        {
+          "x": 57,
+          "y": 58,
+          "label": "White Skirt",
+          "description": "Blue twigs are drawn on the straight white skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-12.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 29,
+          "label": "Crossed Bands",
+          "description": "Black and yellow bands cross over the white jacket."
+        },
+        {
+          "x": 32,
+          "y": 45,
+          "label": "Green Silk Bag",
+          "description": "A large piece of green silk hangs behind like a sail."
+        },
+        {
+          "x": 50,
+          "y": 64,
+          "label": "Pink Pattern",
+          "description": "Fine white stars cover the long pink skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Green Sash",
+          "description": "A sash with green leaves lies under the chest."
+        },
+        {
+          "x": 74,
+          "y": 47,
+          "label": "Red Silk",
+          "description": "Heavy red silk falls from the arm like a flag."
+        },
+        {
+          "x": 46,
+          "y": 70,
+          "label": "Large Leaf",
+          "description": "A large green leaf lies on the gathered red skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-14.jpg",
+      "hotspots": [
+        {
+          "x": 75,
+          "y": 20,
+          "label": "Pointed Shoulder",
+          "description": "The black shoulder rises like the corner of a roof."
+        },
+        {
+          "x": 57,
+          "y": 40,
+          "label": "Golden Leaves",
+          "description": "Golden leaves run down the middle of the black gown."
+        },
+        {
+          "x": 32,
+          "y": 62,
+          "label": "Folded Hips",
+          "description": "The black silk is folded into large stiff wings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-15.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 20,
+          "label": "Pink Collar",
+          "description": "The pink collar opens like two hands around the neck."
+        },
+        {
+          "x": 44,
+          "y": 36,
+          "label": "Gathered Waist",
+          "description": "Tiny folds hold the silk close to the body."
+        },
+        {
+          "x": 64,
+          "y": 60,
+          "label": "Woven Shape",
+          "description": "Pink bands are woven into a round shape."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-couture-ss07/dior-couture-ss07-16.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 24,
+          "label": "Sharp Points",
+          "description": "The white silk ends in points like folded paper."
+        },
+        {
+          "x": 49,
+          "y": 52,
+          "label": "White Folds",
+          "description": "Large folds open from the waist to the floor."
+        },
+        {
+          "x": 65,
+          "y": 73,
+          "label": "Sewn Silver",
+          "description": "Fine silver embroidery shines on the long panels."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "John Galliano",
+    "era": "2000s",
+    "politics": "Globalisation & Mixed Cultures",
+    "theories": "Post-Colonial Critique | Postmodern Pastiche",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Feathers & Organic Matter",
+    "geography": "Paris",
+    "anatomy": "Pleat and Fold Architecture | Historical Pastiche",
+    "format": "Theatrical Show"
+  },
+  "notes": {
+    "provenance": "John Galliano showed this couture collection for Christian Dior in Paris in January 2007. He said that he had been thinking of Madama Butterfly, the opera by Puccini. In it a young Japanese woman marries an American officer, who leaves her.\n\nThe room was filled with very large grey chairs, as in the salon of the house, and with white branches and flowers. The models had painted white faces like geisha. In their hair they wore orchids, twigs and arrangements like those of Japanese flower art.\n\nThe first look was a jacket in bright pink with the narrow waist of the New Look, the line that made Christian Dior famous in 1947. From there Galliano mixed the two worlds. Collars, hips and sleeves were folded like origami. There were wide sashes, sleeves like those of a kimono, flowers painted by hand, woven straw and embroidery. One white coat shows a large wave, as on the famous Japanese print.\n\nShalom Harlow came last as the bride, in white silk folded to sharp points.\n\nMany people said that Galliano had found his old strength again.\n\nThere are 47 photographs of the show. We chose 16.",
+    "strategy": "One of these dresses could cost as much as a flat. A few hundred women in the world buy such things. So why would a large company pay for white trees and giant chairs?\n\nBecause the dress is not the product. It is the reason to believe in the product. Somebody sees the pink jacket in a magazine and buys a lipstick, a perfume or a pair of sunglasses with the same four letters. In 2007 the whole group around Christian Dior, with its many other houses, had sales of 17.2 billion euros, almost eight percent more than the year before, and a profit of 880 million. We could not read a separate figure for couture, and we would not trust it to tell the story anyway.\n\nThere was some pressure. In the years before, the fashion shows of the house had become more careful and closer to the shops. Here Galliano did the opposite. A report from that week says that such a show would have little influence on cheaper clothes, and that is probably true. Nobody copies a hip made of folded silk for a department store.\n\nBut the pictures are still shown almost twenty years later. No advertisement of 2007 can say that.\n\nOur verdict is that this was money well spent, precisely because nobody tried to make it useful. A house like this sells a dream by the millilitre. From time to time it has to prove that somebody there is still dreaming.",
+    "critique": "One has to begin with the folding. Look 1 takes the strict pink suit that Dior made famous and bends its collar and its hips like a sheet of paper. It is a perfect sentence about the whole collection, and it is the first one.\n\nLook 10 is a white coat with a high pleated collar, and a blue wave rolls around its hem. It should be a postcard. On this huge soft shape it is a sea. Look 5 climbs from light blue to green in dozens of ribbons and ends in yellow gloves. Look 7 has one embroidered carp on a plain straight dress, and it is the quietest and maybe the best.\n\nThe workshops of the house can do anything, and for once the designer asks for the right things. Nothing looks stuck on. The folds carry the dress.\n\nAnd yet we feel uneasy. The white faces, the small red mouths and the twigs in the hair turn a whole country into a costume. This Japan has no trains, no offices and no Japanese designer. It is the Japan of an Italian opera. Galliano knew that, since he named the opera. He does not seem to have asked what it does to people to be somebody's fairy tale.\n\nSo we have two sentences, and both are true. This is one of the finest things that were sewn in Paris in that decade. And today one could not show it in this way, and that is no loss.",
+    "theory": "Mari Yoshihara studies American culture. Her book Embracing the East from 2003 is about white American women and their love for Asia. We have only read the description by the publisher, so we keep to what it says.\n\nMany people have explained the story of Madame Butterfly in the same way. The West is a man, the East is a woman, and he takes what he wants. Yoshihara does not say that this is wrong. She says that somebody is missing in the picture. Around 1900 many white women in America were drawn to Japan and China. It was a mixture of curiosity, admiration, a wish for power and real love. Through it they found a way to express themselves, and sometimes freedom and power that they did not have in the rest of their lives.\n\nA costume can do that. Many a shy person is suddenly loud at carnival, because for one evening it is somebody else who speaks.\n\nThis helps with look 4 and look 12. A great robe with wide sleeves and a painted face gives the wearer size and space. She is not a small victim as in the opera. She fills the door. The clients of couture were mostly rich women from Western countries, and the dress offered them this freedom.\n\nBut the same idea shows the price. The freedom of one woman is made from the image of another one, and that other woman is not asked. In the opera she dies. On the runway she is a hat.\n\nThere are limits. Yoshihara writes about America a hundred years ago and not about Paris in 2007. Galliano is a man, and the models did not choose their roles. And we have read a summary only. It gives us a good question and not a judgement."
+  },
+  "vibes": [
+    "covered or painted faces",
+    "grand evening gowns",
+    "handcraft",
+    "statement hats and headpieces",
+    "flowers"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2007-couture/christian-dior/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Dior Spring 2007 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-couture/christian-dior",
+      "date": "2007-01-21",
+      "author": "Sarah Mower"
+    },
+    {
+      "title": "Christian Dior Spring 2007 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2007-couture/christian-dior/slideshow/collection"
+    },
+    {
+      "title": "Fashion: Dreaming of Cherry Blossoms",
+      "publication": "Time",
+      "type": "article",
+      "url": "https://time.com/archive/6679761/fashion-dreaming-of-cherry-blossoms/",
+      "date": "2007"
+    },
+    {
+      "title": "Christian Dior reports a healthy 2007",
+      "publication": "Cosmetics Business",
+      "type": "article",
+      "url": "https://cosmeticsbusiness.com/christian-dior-reports-a-healthy-2007-48240",
+      "date": "2008"
+    },
+    {
+      "title": "Embracing the East: White Women and American Orientalism, publisher description",
+      "publication": "Oxford University Press, on Booktopia",
+      "type": "book",
+      "url": "https://www.booktopia.com.au/embracing-the-east-mari-yoshihara/book/9780195145342.html",
+      "author": "Mari Yoshihara",
+      "date": "2003"
+    }
+  ]
+}

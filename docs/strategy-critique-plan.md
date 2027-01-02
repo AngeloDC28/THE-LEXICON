@@ -262,3 +262,8 @@ outcome is reasoned from what can be seen, and move on.
   (gucci-aw04, saint-laurent-couture-ss02, vuitton-ss14, comme-aw05,
   viktor-rolf-couture-aw15, ashish-ss17, williams-ss20, botter-aw20,
   stella-jean-ss16, who-decides-war-ss23). 288 shows on the new format.
+- 2027-01-02: round 39, thirteen new shows written in this format from the
+  start (watanabe-aw00, dior-couture-ss07, rodarte-ss10, arora-ss12,
+  siriano-ss17, gurung-aw17, gypsy-sport-ss18, versace-ss18, dior-homme-ss19,
+  van-herpen-couture-ss20, doublet-aw20, vaquera-aw22, sunnei-aw23). 301
+  shows on the new format.

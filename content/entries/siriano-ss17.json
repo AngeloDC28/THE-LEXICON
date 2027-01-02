@@ -1,0 +1,455 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "siriano-ss17",
+  "title": "Christian Siriano SS 2017",
+  "subtitle": "Five larger sizes on an ordinary runway",
+  "year": 2017,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Christian Siriano sent five larger models down his New York runway among the others and did not make a speech about it. The clothes came from a summer on Capri, with stripes, orange and turquoise. The quiet decision mattered more than the stripes.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Torn Straw Hat",
+          "description": "The edge of the wide straw hat is left rough."
+        },
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Striped Jacket",
+          "description": "Grey and white stripes meet neatly at the double buttons."
+        },
+        {
+          "x": 52,
+          "y": 93,
+          "label": "Ribbon Shoes",
+          "description": "White ribbons are tied around the heels like small flags."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-02.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 6,
+          "label": "Top Hat Crown",
+          "description": "A striped band turns the beach hat into a top hat."
+        },
+        {
+          "x": 53,
+          "y": 26,
+          "label": "White Knit Top",
+          "description": "A fine ribbed top with a high neck stays calm."
+        },
+        {
+          "x": 43,
+          "y": 58,
+          "label": "Turning Stripes",
+          "description": "The stripes change direction in every panel of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 26,
+          "label": "Short Sleeve",
+          "description": "Stripes run around the arm and end in a clear cuff."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "See-Through Bands",
+          "description": "Soft bands of thin fabric cover the front of the dress."
+        },
+        {
+          "x": 55,
+          "y": 65,
+          "label": "Flared Hem",
+          "description": "The hem opens wide, and its stripes point down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-04.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 18,
+          "label": "Striped Ruffle",
+          "description": "A striped ruffle crosses the shoulder over the printed blouse."
+        },
+        {
+          "x": 62,
+          "y": 48,
+          "label": "Large Bow",
+          "description": "A striped bow hangs down from the waist to the knee."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Splashed Print",
+          "description": "Orange, grey and turquoise look like paint thrown on white."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-05.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 13,
+          "label": "Shoulder Bow",
+          "description": "The bow on the shoulder is almost as high as the head."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Orange Circles",
+          "description": "Small white lines make the orange satin look like scales."
+        },
+        {
+          "x": 72,
+          "y": 57,
+          "label": "Loose Sash",
+          "description": "The ends of the sash swing beside the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-06.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 20,
+          "label": "Tied Straps",
+          "description": "Both straps are tied into bows with pointed ends."
+        },
+        {
+          "x": 51,
+          "y": 41,
+          "label": "Folded Peplum",
+          "description": "Stiff fabric stands around the waist like folded paper."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Wide Trousers",
+          "description": "The long trousers fall straight and cover the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-07.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 38,
+          "label": "Printed Wrap",
+          "description": "The thin dress is wrapped and slips from one shoulder."
+        },
+        {
+          "x": 77,
+          "y": 51,
+          "label": "Long Ends",
+          "description": "The sleeve and the sash move like one scarf."
+        },
+        {
+          "x": 54,
+          "y": 87,
+          "label": "Orange Trousers",
+          "description": "Bright orange trousers look out below the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-08.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 4,
+          "label": "Little Hat",
+          "description": "A small hat with a light band holds the veil."
+        },
+        {
+          "x": 31,
+          "y": 25,
+          "label": "Hanging Veil",
+          "description": "The same orange cloth hangs down and covers one arm."
+        },
+        {
+          "x": 50,
+          "y": 50,
+          "label": "One Shoulder Jumpsuit",
+          "description": "The jumpsuit falls from one shoulder to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-09.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Deep Neckline",
+          "description": "The neck opens in a simple pointed line."
+        },
+        {
+          "x": 61,
+          "y": 33,
+          "label": "Cut at the Waist",
+          "description": "A small opening in the side shows the waist."
+        },
+        {
+          "x": 48,
+          "y": 94,
+          "label": "Bow Shoes",
+          "description": "Large shining bows sit on the turquoise shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-10.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 45,
+          "label": "Draped Satin",
+          "description": "Soft folds run across the front of the short dress."
+        },
+        {
+          "x": 36,
+          "y": 57,
+          "label": "Open Coat",
+          "description": "The coat in the same colour hangs from one shoulder."
+        },
+        {
+          "x": 35,
+          "y": 79,
+          "label": "Long Belt",
+          "description": "The belt of the coat hangs down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-11.jpg",
+      "hotspots": [
+        {
+          "x": 26,
+          "y": 45,
+          "label": "Bell Sleeves",
+          "description": "The sleeves open below the elbow like two bells."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Waved Edge",
+          "description": "The short top ends in a wave above the trousers."
+        },
+        {
+          "x": 24,
+          "y": 69,
+          "label": "Painted Bag",
+          "description": "Black lines are drawn on the white bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 28,
+          "label": "Striped Bodice",
+          "description": "Fine white lines run up the strapless bodice."
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "label": "Dotted Hips",
+          "description": "At the hips the lines break into small white dots."
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "label": "Crossways Stripes",
+          "description": "On the wide skirt the stripes run around the body."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-13.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Square in Square",
+          "description": "Black and white squares grow out of one small point."
+        },
+        {
+          "x": 41,
+          "y": 31,
+          "label": "Wide Sleeve",
+          "description": "The pattern continues over the short wide sleeve."
+        },
+        {
+          "x": 53,
+          "y": 76,
+          "label": "Long Trousers",
+          "description": "The squares follow the leg down to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-14.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Long Ribbon",
+          "description": "A black ribbon falls from the neck over the white dress."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "White Dress",
+          "description": "The narrow dress follows the body without any decoration."
+        },
+        {
+          "x": 20,
+          "y": 68,
+          "label": "Black Coat",
+          "description": "The light coat fills with air like a sail."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 24,
+          "label": "Coat Collar",
+          "description": "A large collar makes the gown look like a coat."
+        },
+        {
+          "x": 50,
+          "y": 37,
+          "label": "Tied Waist",
+          "description": "The belt is tied in front with a simple knot."
+        },
+        {
+          "x": 62,
+          "y": 77,
+          "label": "Wide Train",
+          "description": "Stiff turquoise taffeta spreads far over the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/siriano-ss17/siriano-ss17-16.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 29,
+          "label": "Ruffled Arm",
+          "description": "Thick orange ruffles run along the whole arm."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Plain Front",
+          "description": "Between the ruffles the dress stays narrow and smooth."
+        },
+        {
+          "x": 48,
+          "y": 72,
+          "label": "Ruffles Going Down",
+          "description": "A line of ruffles winds around the legs."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Siriano",
+    "designer": "Christian Siriano",
+    "era": "2010s",
+    "politics": "The Body",
+    "theories": "Identity and Subjectivity",
+    "gender": "Womenswear",
+    "materials": "Silk & Satin | Prints, Checks & Patchwork",
+    "geography": "New York",
+    "anatomy": "Linear Elongation",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Christian Siriano showed this collection in New York on 10 September 2016. He was thinking of Capri, the Italian island. So there were large straw hats, grey and white stripes, a print like splashed paint, and then whole looks in turquoise and orange. Long evening dresses came at the end.\n\nFive of the models were what the trade calls plus size. They walked among the others and wore the same kinds of clothes. The guests applauded.\n\nSiriano was 31 years old and was known for dressing women whom other designers sent away. In the summer before the show he had made a dress for the actress Leslie Jones, after she wrote in public that nobody wanted to dress her for a premiere. In July Michelle Obama wore a blue dress of his when she spoke at a large party convention. He said that his own family had taught him. His mother wears a size 16 and his sister a size zero.\n\nThere are 52 photographs of the show. We chose 16. They include several of the five models, and we do not point out who they are.",
+    "strategy": "This is the rare case in which the kind decision is also the profitable one, and there is a number for it. In 2018 Siriano said that adding larger sizes had tripled his business, and that about half of his sales came from them. He does not charge more for the larger dress.\n\nThe arithmetic is simple. In the United States the market for larger sizes was put at about 21 billion dollars. Most designers left it alone. Siriano did not have to invent a new customer. She was already standing at the door with her credit card, and the door was locked from the inside.\n\nHis first work in this field was for a large chain that sells bigger sizes. He learned there how to cut for these bodies, and the chain learned that a designer's name helps. Then he put both parts of his job on one runway. Some shops had to follow. One online shop changed its range of sizes because of him.\n\nThere is another effect. Actresses who cannot find a dress elsewhere call him, and he says yes. At the Oscars in 2018 he dressed seventeen women. That is a lot of free advertising for answering the telephone.\n\nOur verdict is clear. He found the largest empty place in his own trade and filled it with politeness. What remains strange is how long he had it almost for himself.",
+    "critique": "The best thing about this show is how ordinary it wants to be. No banner, no special finale. A turquoise dress walks by, then an orange one, and the sizes change as if that were the weather.\n\nLook 9 is a long turquoise dress with sleeves and a small cut at the waist. It sits well, and it moves. Look 14 is better still. A plain white dress, a black coat as wide as a sail and a black ribbon down the front. It has more drama than all the ruffles together, and nobody would dare to ask about a number on the label.\n\nSiriano loves a large gesture, and it does not always love him back. Look 4 mixes stripes, a splashed print, ruffles and a bow on one body, and it is tired before it arrives. In look 5 the orange circles and two bows on one shoulder talk at the same time.\n\nWhen he trusts one colour he is excellent. Look 15 is a coat dress in turquoise taffeta with pockets and a train. It is a ball gown for somebody who still wants to carry her keys. Look 8, an orange jumpsuit with a hat and a long veil from the same cloth, is pure holiday and very funny.\n\nThe clothes themselves did not change fashion. They are pleasant, bright and a little old fashioned. What changed something was the sentence between them. Everybody may come in, and nobody has to be grateful.",
+    "theory": "When a dress does not close, who is wrong, the body or the dress? Most people blame the body, and they do it in a small room with bad light. Rosemarie Garland-Thomson would disagree. She is an American scholar who writes about disability and feminism. Her essay Misfits came out in 2011. We read long excerpts from it, not the complete text.\n\nHer idea starts with a square peg and a round hole. They do not fit. But nothing is wrong with the peg, and nothing is wrong with the hole. The problem exists only where the two meet. She calls this a misfit. Her own example is a person in a wheelchair. In front of stairs this person stays outside. In front of a lift that works the same person goes in. The body is the same, and only the building has changed.\n\nShe adds something that is easy to overlook. Whoever always fits forgets that the world was built for them. It feels like nature, but it is carpentry.\n\nThe same thing happens in clothes, because sizes are built too. Siriano changes the building and not the visitor. The turquoise dress in look 9 and the white dress in look 14 do not ask anybody to become smaller first. Since the large and the small sizes walk in the same show, nobody has to use a side entrance.\n\nThe essay also explains why the show is so cheerful. She wants the range of things that fit to become wider for everyone. Any of us can fit today and misfit tomorrow. A body changes with age, with children, with a good summer on Capri.\n\nThere is a limit, and it is important. Garland-Thomson writes about disability, and a stair that locks somebody out is more serious than a zip. We borrow her idea for a smaller problem. Five models are also only a small lift in a very large house, and it was running for one evening."
+  },
+  "vibes": [
+    "unexpected casting",
+    "bold colour",
+    "grand evening gowns",
+    "statement hats and headpieces",
+    "romance"
+  ],
+  "photo_credit": "Marcus Tondo / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-siriano/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Christian Siriano Spring 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-siriano",
+      "date": "2016-09-10",
+      "author": "Steff Yotka"
+    },
+    {
+      "title": "Christian Siriano Spring 2017, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2017-ready-to-wear/christian-siriano/slideshow/collection"
+    },
+    {
+      "title": "For Fashion Designer Christian Siriano, No Size Is Out Of Style",
+      "publication": "NPR",
+      "type": "interview",
+      "url": "https://www.npr.org/2016/10/11/496859538/for-fashion-designer-christian-siriano-no-size-is-out-of-style",
+      "date": "2016-10-11"
+    },
+    {
+      "title": "Designer Christian Siriano Says He Literally Tripled His Business by Adding Plus Sizes",
+      "publication": "Glamour via Yahoo",
+      "type": "article",
+      "url": "https://www.yahoo.com/news/designer-christian-siriano-says-literally-143608754.html",
+      "date": "2018"
+    },
+    {
+      "title": "Christian Siriano on plus sizes and business",
+      "publication": "The Mary Sue",
+      "type": "article",
+      "url": "https://www.themarysue.com/christian-siriano-plus-size-business/",
+      "date": "2018"
+    },
+    {
+      "title": "Misfits: A Feminist Materialist Disability Concept (excerpts)",
+      "publication": "Palais de Tokyo",
+      "type": "article",
+      "url": "https://palaisdetokyo.com/en/pls40_p24-32_rgt_en/",
+      "date": "2011",
+      "author": "Rosemarie Garland-Thomson"
+    }
+  ]
+}

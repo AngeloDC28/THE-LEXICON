@@ -1,0 +1,460 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "rodarte-ss10",
+  "title": "Rodarte SS 2010",
+  "subtitle": "Dresses for a condor",
+  "year": 2010,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Kate and Laura Mulleavy burned, sanded and tore their fabrics and then sewed the remains together by hand. Their story was about a burned woman who comes back as a California condor. The dresses look like ruins and are made like jewellery.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-01.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 20,
+          "label": "Checked Shoulder",
+          "description": "A grey check is wrapped around the shoulder like a bandage."
+        },
+        {
+          "x": 54,
+          "y": 34,
+          "label": "Carved Belt",
+          "description": "A dark belt with metal ornaments holds the layers."
+        },
+        {
+          "x": 54,
+          "y": 47,
+          "label": "Brown Gauze",
+          "description": "Thin brown gauze is gathered and tied at the front."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-02.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 23,
+          "label": "Crossed Checks",
+          "description": "The checked cloth crosses the body and is knotted behind."
+        },
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Yellow Strips",
+          "description": "Torn acid yellow strips hang down between the folds."
+        },
+        {
+          "x": 42,
+          "y": 48,
+          "label": "Ragged Skirt",
+          "description": "The brown gauze skirt ends in a ragged edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-03.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 20,
+          "label": "Yellow Shoulder",
+          "description": "A piece of yellow net lies over one shoulder."
+        },
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Many Patches",
+          "description": "Small pieces of different cloth cover the front."
+        },
+        {
+          "x": 47,
+          "y": 47,
+          "label": "Smoky Print",
+          "description": "The print looks like smoke on pale silk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-04.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 21,
+          "label": "Pale Shoulder",
+          "description": "Cream cloth with small beads covers one shoulder."
+        },
+        {
+          "x": 47,
+          "y": 29,
+          "label": "Dark Braid",
+          "description": "A thick dark braid runs across the chest."
+        },
+        {
+          "x": 48,
+          "y": 47,
+          "label": "Torn Edge",
+          "description": "The smoky skirt ends in short torn points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 21,
+          "label": "Wrapped Cloth",
+          "description": "Checked cloth is wrapped around neck and shoulders."
+        },
+        {
+          "x": 47,
+          "y": 31,
+          "label": "Black Bands",
+          "description": "Thick black bands hold the patches like lead in glass."
+        },
+        {
+          "x": 49,
+          "y": 77,
+          "label": "Eaten Holes",
+          "description": "The legs of the trousers are full of small holes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-06.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 25,
+          "label": "Open Pattern",
+          "description": "Black bands draw large open shapes over the front."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Metal Belt",
+          "description": "A belt of dark metal leaves lies on the hip."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Cut Trousers",
+          "description": "Cut holes run up from the ankle to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-07.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Brown Band",
+          "description": "A dark brown band crosses the patterned cloth."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Light Blue Piece",
+          "description": "A piece of light blue gauze shines between the darker ones."
+        },
+        {
+          "x": 44,
+          "y": 46,
+          "label": "Red Print",
+          "description": "Red and blue patterns cover one part of the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-08.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Dark Cape",
+          "description": "Dark cloth covers one arm like a folded wing."
+        },
+        {
+          "x": 53,
+          "y": 26,
+          "label": "Burned Flowers",
+          "description": "Flowers in orange and green look half burned."
+        },
+        {
+          "x": 42,
+          "y": 49,
+          "label": "Pale Strip",
+          "description": "A pale strip runs down through the dark skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-09.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 24,
+          "label": "Red Stripe",
+          "description": "A red stripe fades into the violet cloth."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Dark Wrap",
+          "description": "Shining dark bands are wound around the waist."
+        },
+        {
+          "x": 61,
+          "y": 48,
+          "label": "Violet Gauze",
+          "description": "The side of the skirt is thin violet gauze."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-10.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 24,
+          "label": "Black Knots",
+          "description": "Black yarn is knotted into a rough open net."
+        },
+        {
+          "x": 47,
+          "y": 42,
+          "label": "Dark Red Cloth",
+          "description": "The dark red cloth looks faded by smoke."
+        },
+        {
+          "x": 42,
+          "y": 55,
+          "label": "Torn Points",
+          "description": "The hem is torn into many long points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-11.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 20,
+          "label": "Feather Shoulder",
+          "description": "Black feathers stand up stiffly on one shoulder."
+        },
+        {
+          "x": 53,
+          "y": 36,
+          "label": "Buckled Belt",
+          "description": "A belt with a dark buckle holds the net."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Red Folds",
+          "description": "Faded red cloth is laid in folds around the hip."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-12.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 21,
+          "label": "Stone Shoulders",
+          "description": "Dark knotted yarn makes shoulders that look like stone."
+        },
+        {
+          "x": 54,
+          "y": 29,
+          "label": "Black Gauze",
+          "description": "Layers of thin black gauze cross over the chest."
+        },
+        {
+          "x": 47,
+          "y": 49,
+          "label": "Silver Zips",
+          "description": "Silver zips sit along the sides of the leather."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-13.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 21,
+          "label": "Knotted Sleeve",
+          "description": "The short sleeve is a ball of knotted black yarn."
+        },
+        {
+          "x": 50,
+          "y": 28,
+          "label": "Thin Black Top",
+          "description": "Thin black cloth is twisted over the front."
+        },
+        {
+          "x": 51,
+          "y": 74,
+          "label": "Pricked Leather",
+          "description": "Small holes are cut into the black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-14.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 26,
+          "label": "Black Strips",
+          "description": "Loose black strips stand away like wet feathers."
+        },
+        {
+          "x": 54,
+          "y": 33,
+          "label": "Large Knot",
+          "description": "A large knot gathers the cloth at the waist."
+        },
+        {
+          "x": 66,
+          "y": 54,
+          "label": "Hanging End",
+          "description": "One end of the cloth hangs lower than the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-15.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 20,
+          "label": "Black Wing",
+          "description": "Stiff black pieces stand on the shoulder like a wing."
+        },
+        {
+          "x": 51,
+          "y": 38,
+          "label": "Wrapped Waist",
+          "description": "Black cloth is wound around the waist and tied."
+        },
+        {
+          "x": 61,
+          "y": 56,
+          "label": "Glittering Panel",
+          "description": "A narrow panel of small beads shines like wet coal."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/rodarte-ss10/rodarte-ss10-16.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 19,
+          "label": "Crossed Neck",
+          "description": "Two bands of cloth cross high over the chest."
+        },
+        {
+          "x": 52,
+          "y": 37,
+          "label": "Beaded Band",
+          "description": "Dark beads glitter on a band above the hip."
+        },
+        {
+          "x": 58,
+          "y": 66,
+          "label": "Long Black Skirt",
+          "description": "The long skirt falls straight and ends in threads."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Rodarte",
+    "designer": "Kate Mulleavy | Laura Mulleavy",
+    "era": "2010s",
+    "politics": "Ecology & Resources",
+    "theories": "Ecocriticism (The Anthropocene) | The Grotesque and Abject",
+    "gender": "Womenswear",
+    "materials": "Distressed & Coated Fabrics | Wool & Tweed | Feathers & Organic Matter",
+    "geography": "New York",
+    "anatomy": "Surface Erosion and Degradation | Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Rodarte showed this collection in New York in the middle of September 2009. The label belongs to the sisters Kate and Laura Mulleavy from California. They founded it in 2005 at the house of their parents in Pasadena. Neither of them went to a fashion school.\n\nThe idea came from a trip to Death Valley, where they saw burned land. They made up a story for it. A woman is burned alive and turns into a California condor. In a land after a war she makes herself clothes from the rags that she finds. The condor is a very large vulture that had almost died out. The sisters called it ugly and yet beautiful.\n\nThey treated the fabrics in the same spirit. Cloth was burned, rubbed with sandpaper and torn. Then wool, net, leather, cheesecloth, beads, feathers and metal gauze were put together again by hand. Small holes were pricked into the leather. The arms of the models were covered with black patterns, and yellow smoke lay on the floor. The shoes with straps were made with Nicholas Kirkwood.\n\nA museum of fashion in New York owns one of the evening dresses.\n\nThere are 35 photographs of the show. We chose 16. They exist only in a smaller size, so they look a little softer than others on this site.",
+    "strategy": "How does one earn money with a dress that takes weeks and looks as if it had been in a fire? For a long time the honest answer was that nobody outside knew.\n\nRodarte was a private company without a manager and without investors. The sisters had turned some of them away. They sold to a few shops and directly to clients at small private viewings. Their clothes cost between about 3,000 and 12,000 dollars. We found no sales figures, and later reports found none either.\n\nThree months after this show they did something else. On 20 December 2009 a large American discount chain began to sell a line by Rodarte. There was a dress for 49.99 dollars and a blouse for 24.99. Some people called it a betrayal. We think it was the most sensible thing they could do. One fee from a chain can pay for many hours of sewing, and no woman who buys the dress for fifty dollars would have bought the one for ten thousand.\n\nThe expensive line makes the name, and the name can be lent. Museums play a part as well, because a dress in a museum cannot be worn out and keeps talking for decades.\n\nOur verdict is that this is not a growing business, and it does not pretend to be one. It is a workshop that finances itself with its own reputation. That works as long as people speak about the show. With this one they did.",
+    "critique": "Most clothes that are torn on purpose look like a good dress that had an accident. These look as if the accident had learned to sew.\n\nLook 1 wraps brown gauze, a grey check and a small piece of acid yellow around the body, and every edge is loose. One expects it to fall apart at the second step. It does not, and that is where the work is hidden. Look 5 and look 6 set patches of cloth between thick black bands, like the lead in a church window. Below are black trousers with holes that look as though they had been eaten.\n\nLook 15 is the best of the long ones. A black wing on one shoulder, a wrapped waist and a narrow panel that glitters like wet coal. Here the vulture becomes quite elegant.\n\nWe have two worries. The first is the sameness. After twelve short wrapped dresses in the same smoke, one starts to confuse them. The second is heavier. The black patterns painted on the arms remind us of tattoos that mean something to living peoples. In what we could read, nobody says where these came from. A story about a burned land should know who lived there.\n\nStill, the collection stays in the mind when many prettier ones have gone. It takes waste, smoke and a bird that nobody loves, and it treats them with more care than others treat silk.",
+    "theory": "The Australian philosopher Thom van Dooren writes about birds that are about to disappear. His book Flight Ways was published in 2014. We know it from two reviews, one of them by a scientist who works with endangered birds in Hawaii.\n\nFor van Dooren a species is not a name on a list. It is a long line of generations, and it is tied to many other lives, to plants, to other animals and to people. When it dies out, no single moment ends it. The knots become loose one after another. That is why he speaks about entanglement. He also looks at the people who breed rare birds in cages to save them. This care is real, and it often hurts the animals it wants to help.\n\nOne knows it from an old village. It does not end when the last person leaves. It has been ending since the school closed.\n\nHe writes about vultures and cranes, among others, and not about the California condor as far as we know. But the condor is a close case. It had almost gone, and people brought it back with much effort. The dresses tell it in their own way. In look 9 and look 11 nothing is new and nothing is whole. Strips of many cloths hold each other, and if you pull out one, the next one falls. This is entanglement with a needle.\n\nThe torn hems matter too, because they show damage as something that continues.\n\nThere is a limit. The book asks us to care for real birds. A dress with feathers asks us to care for a dress. Nobody saved a condor by buying one, and we should not pretend that beauty does that work."
+  },
+  "vibes": [
+    "undone and unfinished",
+    "handcraft",
+    "dark and gothic",
+    "animals and nature",
+    "myth and folklore"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Rodarte Spring 2010 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte",
+      "date": "2009-09-14",
+      "author": "Laird Borrelli-Persson"
+    },
+    {
+      "title": "Rodarte Spring 2010, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2010-ready-to-wear/rodarte/slideshow/collection"
+    },
+    {
+      "title": "Evening dress by Rodarte, Spring 2010",
+      "publication": "The Museum at FIT",
+      "type": "catalogue",
+      "url": "https://fashionmuseum.fitnyc.edu/objects/133408/evening-dress"
+    },
+    {
+      "title": "Does Rodarte Actually Exist?",
+      "publication": "Valley News",
+      "type": "article",
+      "url": "https://vnews.com/2016/06/04/does-rodarte-actually-exist-the-vaporous-business-plan-of-a-fashion-industry-darling-2541866/",
+      "date": "2016-06-04"
+    },
+    {
+      "title": "Rodarte for Target",
+      "publication": "Slate",
+      "type": "article",
+      "url": "https://slate.com/human-interest/2009/12/rodarte-for-target-is-a-colossal-sell-out.html",
+      "date": "2009-12"
+    },
+    {
+      "title": "Flight Ways: Life and Loss at the Edge of Extinction, review",
+      "publication": "Publishers Weekly",
+      "type": "review",
+      "url": "https://www.publishersweekly.com/978-0-231-16618-8",
+      "date": "2014"
+    },
+    {
+      "title": "Book review: Flight ways",
+      "publication": "U.S. Geological Survey",
+      "type": "review",
+      "url": "https://www.usgs.gov/publications/book-review-flight-ways-life-and-loss-edge-extinction",
+      "date": "2015-05-25"
+    }
+  ]
+}

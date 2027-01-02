@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "doublet-aw20",
+  "title": "Doublet AW 2020",
+  "subtitle": "Everybody eats at the family restaurant",
+  "year": 2020,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Masayuki Ino turned a gallery in Paris into the family restaurant of his childhood. People of many sizes, ages and colours walked between the tables. Croissants, sushi and pandas sat on their clothes, and one coat looked like a cardboard box.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-01.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 46,
+          "label": "Wrapped Jacket",
+          "description": "The pale jacket closes at the side like a kimono."
+        },
+        {
+          "x": 46,
+          "y": 54,
+          "label": "Tied Belt",
+          "description": "A soft belt of the same fabric is tied in front."
+        },
+        {
+          "x": 53,
+          "y": 72,
+          "label": "Red Patterned Trousers",
+          "description": "Shining red trousers with a pattern end above flat shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-02.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 47,
+          "label": "Bread on the Arm",
+          "description": "A long loaf of bread is printed along the sleeve."
+        },
+        {
+          "x": 55,
+          "y": 47,
+          "label": "Croissant Jacket",
+          "description": "Golden pastries decorate the short black denim jacket."
+        },
+        {
+          "x": 54,
+          "y": 68,
+          "label": "Dark Trousers",
+          "description": "The neat dark trousers stay serious under the breakfast."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-03.jpg",
+      "hotspots": [
+        {
+          "x": 69,
+          "y": 38,
+          "label": "Little Tower",
+          "description": "A small golden Eiffel Tower is pinned to the sweater."
+        },
+        {
+          "x": 50,
+          "y": 63,
+          "label": "Dragon Belt",
+          "description": "Green dragons run around the pale leather belt."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "Empty Second Bag",
+          "description": "A frame of leather hangs there like the skeleton of a bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Melting Letters",
+          "description": "The green letters on the yellow hoodie seem to drip."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Embroidered Trousers",
+          "description": "Tiny figures are embroidered on the wide brown corduroy."
+        },
+        {
+          "x": 53,
+          "y": 84,
+          "label": "Furry Red Shoes",
+          "description": "The shoes look like slippers from a children’s room."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-05.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 44,
+          "label": "Denim Jacket",
+          "description": "Orange seams draw clear lines on the dark denim."
+        },
+        {
+          "x": 53,
+          "y": 53,
+          "label": "Printed T-Shirt",
+          "description": "A bright picture fills the front of the white shirt."
+        },
+        {
+          "x": 52,
+          "y": 74,
+          "label": "Rust Trousers",
+          "description": "Trousers in burnt orange fall loosely over dark shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-06.jpg",
+      "hotspots": [
+        {
+          "x": 69,
+          "y": 50,
+          "label": "Woolly Lining",
+          "description": "Thick brown fur lines the white coat from top to bottom."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Yellow T-Shirt",
+          "description": "The dripping letters return on a yellow T-shirt."
+        },
+        {
+          "x": 51,
+          "y": 58,
+          "label": "Chain Print",
+          "description": "Blue leggings show a large print of picture frames."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-07.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 50,
+          "label": "Long Dark Coat",
+          "description": "The straight coat hangs open and reaches the calf."
+        },
+        {
+          "x": 55,
+          "y": 48,
+          "label": "Cloudy Shirt",
+          "description": "Blue and white run together as if the shirt were washed out."
+        },
+        {
+          "x": 45,
+          "y": 94,
+          "label": "Checked Shoes",
+          "description": "Flat shoes with small checks finish the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-08.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 5,
+          "label": "Pink Hat",
+          "description": "The pink fur hat looks like a very cheerful wig."
+        },
+        {
+          "x": 52,
+          "y": 44,
+          "label": "Inside Out Jacket",
+          "description": "White stitches show on the outside of the brown jacket."
+        },
+        {
+          "x": 37,
+          "y": 75,
+          "label": "Loose Threads",
+          "description": "Long threads hang down as if nobody had cut them."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-09.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 44,
+          "label": "Toy Bear Coat",
+          "description": "The coat has the short pink fur of a soft toy."
+        },
+        {
+          "x": 51,
+          "y": 48,
+          "label": "Pink Print",
+          "description": "A pink shirt with pictures hangs out below the coat."
+        },
+        {
+          "x": 50,
+          "y": 80,
+          "label": "Ink Trousers",
+          "description": "Dark trousers with white clouds fall in heavy folds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 39,
+          "label": "Pink T-Shirt",
+          "description": "Letters in another alphabet melt down the pink shirt."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Sushi Jeans",
+          "description": "Sushi, rolls and prawns are embroidered all over the jeans."
+        },
+        {
+          "x": 28,
+          "y": 60,
+          "label": "Plastic Bag",
+          "description": "An ordinary shopping bag becomes part of the outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-11.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 42,
+          "label": "Wine Red Suit",
+          "description": "The large jacket is cut like a proper business suit."
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "label": "Panda Shirt",
+          "description": "A panda eats its lunch on the bright red T-shirt."
+        },
+        {
+          "x": 53,
+          "y": 82,
+          "label": "Panda Shoes",
+          "description": "Small panda heads look up from the red shoes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-12.jpg",
+      "hotspots": [
+        {
+          "x": 34,
+          "y": 52,
+          "label": "Long Red Scarf",
+          "description": "Knitted pieces and cords hang from the shoulders."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Sailor Stripes",
+          "description": "Red stripes turn the French sailor top into a joke."
+        },
+        {
+          "x": 52,
+          "y": 69,
+          "label": "Holiday Trousers",
+          "description": "Small surfing figures cover the light blue trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-13.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 50,
+          "label": "Red Fur Coat",
+          "description": "The thick red coat hangs open down to the knee."
+        },
+        {
+          "x": 55,
+          "y": 43,
+          "label": "Ochre T-Shirt",
+          "description": "A dark print with letters covers the yellow brown shirt."
+        },
+        {
+          "x": 50,
+          "y": 72,
+          "label": "Golden Trousers",
+          "description": "Crushed golden velvet shines at every single step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-14.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 45,
+          "label": "Mustard Coat",
+          "description": "A soft coat in mustard with pink lining opens wide."
+        },
+        {
+          "x": 57,
+          "y": 46,
+          "label": "Tie-Dye Dress",
+          "description": "Bright colours run over the short dress like spilled juice."
+        },
+        {
+          "x": 56,
+          "y": 76,
+          "label": "Striped Socks",
+          "description": "Thick socks with stripes reach up to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-15.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Painted Leather",
+          "description": "White and red words are written on the black leather."
+        },
+        {
+          "x": 58,
+          "y": 42,
+          "label": "Patched Denim",
+          "description": "Small food patches sit on a denim jacket without sleeves."
+        },
+        {
+          "x": 48,
+          "y": 66,
+          "label": "Hanging Cloth",
+          "description": "A white cloth with letters hangs down like a napkin."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/doublet-aw20/doublet-aw20-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 45,
+          "label": "Cardboard Coat",
+          "description": "The coat imitates brown packing paper with folds and words."
+        },
+        {
+          "x": 36,
+          "y": 31,
+          "label": "Bar Code Labels",
+          "description": "White labels with bar codes stick to the sleeve."
+        },
+        {
+          "x": 81,
+          "y": 83,
+          "label": "Parcel Bag",
+          "description": "The bag continues the joke and looks like a box."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Doublet",
+    "designer": "Masayuki Ino",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures",
+    "theories": "Camp and Kitsch Subversion | Globalisation and Diaspora",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Denim | Prints, Checks & Patchwork | Fur & Shearling",
+    "geography": "Paris",
+    "anatomy": "Trompe l'Oeil (Body Illusion)",
+    "format": "Immersive Set"
+  },
+  "notes": {
+    "provenance": "Doublet showed this collection in Paris in January 2020, during the week for menswear. The place was a gallery in the third district. The designer Masayuki Ino had it rebuilt as a casual Japanese restaurant, the kind where families go on Sunday. There were tables with menus, lit pictures of dishes and sculptures of food in plastic. Some models carried trays.\n\nIno was born in Gunma in 1981. He worked for a shoe and clothing designer and then began Doublet together with a pattern maker. The first collection was for the summer of 2013. In 2018 the label won the LVMH Prize, the largest prize for young designers.\n\nHe said that as a child he could eat whatever he liked in such a place, and that no later meal has tasted as good. The cast was as mixed as the menu. It included different body sizes, skin colours and ages.\n\nThe clothes joined many countries. There were French sailor tops, tailored jackets, painted leather, coats with the fur of a toy bear and jeans with sushi.\n\nThere are 26 photographs of the show. We chose 16.",
+    "strategy": "The LVMH Prize is worth 300,000 euros and a year of advice. For a small Japanese label that is a great deal of money and an even greater business card. This show was the moment to use it.\n\nWhat does Doublet sell? Mostly jokes, and that sounds worse than it is. Earlier T-shirts were packed like a cup of instant noodles. Such a product needs no explanation in any language. It is photographed, posted and sold, and the shops know it. By 2020 the label was in some of the best known fashion shops in the world, online and on the street.\n\nThe danger of a joke is that it works only once. Ino's answer in this collection is craft. The red suit, the long coat and the pleated trousers are real tailoring, and a client can wear them when the laughter is over. So the funny pieces bring people into the shop, and the serious pieces keep them there.\n\nThe restaurant was clever for the budget too. One room, some chairs and a menu cost less than a palace, and nobody forgets them. Casting people of many sizes cost nothing extra and showed how many people can wear the brand.\n\nWe found no sales figures, so we cannot say how large the business is. Our verdict is that Ino understood his prize correctly. He spent the attention on making the label warmer and not on making it bigger.",
+    "critique": "Most fashion shows treat food as an enemy. Here it is the host, and the mood improves at once.\n\nLook 2 has croissants and a long bread printed on a black denim jacket. It is silly, and it is placed very carefully, one pastry on the shoulder, one on the heart and the baguette exactly along the arm. Somebody thought about that for a long time. Look 10 spreads sushi over blue jeans like stickers on a school bag.\n\nThe best piece is the last one. In look 16 a coat imitates a cardboard box, with bar codes, printed words and blue tape, and there is a bag to match. Brown paper is the cheapest thing in the world, and here it has lapels and two rows of buttons. Above it sits a knitted mask with a painted stage face. It is the customer as a parcel, and we felt recognised.\n\nWe also like the bag in look 3. A tan leather bag carries the empty outline of another bag at its side, as if it had lost some weight.\n\nNot everything needs a second helping. The T-shirts with melting city names come more than once, and by the third one we had understood.\n\nThe strongest idea is the room. People who do not fit the usual picture do not have to explain themselves here. They walk past the tables, somebody brings a tray, and nobody makes a speech. It is the friendliest argument we have seen on a runway for a long time.",
+    "theory": "Why does eating together matter so much? Claude Fischler is a French sociologist who has asked this question for many years. We read about his work in a scientific article that reviews the research on shared meals. In 2011 he published a well known text with the title Commensality, Society and Culture.\n\nCommensality means sitting at the same table. Fischler puts it in the centre of human culture, because a meal makes a group. Those who eat the same thing become a little bit the same. Already in the late 1970s he described a modern problem. When old rules about meals disappear, people can eat anything at any time, and they no longer know what or with whom. They gain freedom and lose company.\n\nEverybody knows the small version. Five friends order five different things, and then all the forks go into one plate of chips.\n\nIno's restaurant is exactly this place. The menu is huge, and everyone may choose alone, but the table is shared. The clothes do the same, because each look mixes dishes that do not belong together. A striped French sweater wears a belt with Chinese dragons in look 3. Look 12 puts sailor stripes over trousers with a holiday print. Nobody at this table has to agree about taste. They only have to sit down.\n\nThe casting belongs to the same thought. A group is made by who gets a chair.\n\nThe article also names a limit. Shared meals can divide people too. In schools, armies and palaces the seats show who is important. A fashion show is such a meal. Some guests sit in the first row, and many more stand outside. One evening as a family restaurant does not change that, but it shows what is missing."
+  },
+  "vibes": [
+    "everyday places recreated",
+    "unexpected casting",
+    "pop culture",
+    "trompe l'oeil",
+    "family and memory"
+  ],
+  "photo_credit": "Courtesy of Doublet",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/doublet/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Doublet Fall 2020 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/doublet",
+      "date": "2020-01-17",
+      "author": "Tina Isaac-Goizé"
+    },
+    {
+      "title": "Doublet Fall 2020 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2020-menswear/doublet/slideshow/collection"
+    },
+    {
+      "title": "Doublet Men’s Fall 2020",
+      "publication": "WWD via Yahoo",
+      "type": "review",
+      "url": "https://www.yahoo.com/lifestyle/doublet-men-fall-2020-162236149.html",
+      "date": "2020-01"
+    },
+    {
+      "title": "Doublet fashion show: Masayuki Ino's runway raises questions of inclusivity",
+      "publication": "Scoop Empire",
+      "type": "article",
+      "url": "https://scoopempire.com/doublet-fashion-show-masayuki-inos-runway-raises-questions-of-inclusivity/"
+    },
+    {
+      "title": "Masayuki Ino, one of the HB100 for 2020",
+      "publication": "Hypebeast",
+      "type": "article",
+      "url": "https://hypebeast.com/hb100/2020/masayuki-ino",
+      "date": "2020"
+    },
+    {
+      "title": "Research on shared meals, with the work of Claude Fischler",
+      "publication": "PubMed Central",
+      "type": "article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8295993",
+      "date": "2021"
+    }
+  ]
+}

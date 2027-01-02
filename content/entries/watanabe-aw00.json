@@ -1,0 +1,466 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "watanabe-aw00",
+  "title": "Junya Watanabe AW 2000",
+  "subtitle": "The ruff that fits into an envelope",
+  "year": 2000,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Junya Watanabe built enormous ruffs from thin polyester, sewn by hand like a honeycomb. On the body they look like coral. Off the body they fold flat and fit into an envelope. Old collars meet new fabric here.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-01.jpg",
+      "hotspots": [
+        {
+          "x": 61,
+          "y": 25,
+          "label": "Honeycomb Ruff",
+          "description": "Blue cells of chiffon stand up around neck and shoulders."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Torn Ruffles",
+          "description": "The skirt ends in pointed blue pieces like rough water."
+        },
+        {
+          "x": 50,
+          "y": 94,
+          "label": "Glitter Shoes",
+          "description": "Flat pale shoes with a small heel keep everything simple."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-02.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 20,
+          "label": "High Collar",
+          "description": "The collar climbs up to the chin and stays there."
+        },
+        {
+          "x": 50,
+          "y": 46,
+          "label": "Coat of Cells",
+          "description": "Rows of small royal blue cells cover the whole coat."
+        },
+        {
+          "x": 44,
+          "y": 94,
+          "label": "Blue Glitter Heels",
+          "description": "The shoes repeat the blue and add some glitter."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Magenta Ball",
+          "description": "The ruff is wider than the body under it."
+        },
+        {
+          "x": 42,
+          "y": 40,
+          "label": "Open Cells",
+          "description": "At the lower edge one can count every single cell."
+        },
+        {
+          "x": 42,
+          "y": 60,
+          "label": "Frilled Skirt",
+          "description": "A thin magenta skirt ends in one soft frill."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-04.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 27,
+          "label": "Pink Ruff",
+          "description": "Pale pink layers curl up to the mouth."
+        },
+        {
+          "x": 40,
+          "y": 44,
+          "label": "Lower Edge",
+          "description": "The cells open evenly like the inside of a beehive."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Small Skirt",
+          "description": "A narrow pink skirt with a frill stays modest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-05.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 27,
+          "label": "Yellow Ruff",
+          "description": "A round yellow ruff hides the shoulders and both arms."
+        },
+        {
+          "x": 54,
+          "y": 48,
+          "label": "High Waist",
+          "description": "The pink skirt begins directly under the yellow ball."
+        },
+        {
+          "x": 62,
+          "y": 66,
+          "label": "Full Tulle Skirt",
+          "description": "Several layers of pink tulle fall almost to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-06.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 23,
+          "label": "Red Jacket",
+          "description": "The red jacket is small, creased and closed by two hands."
+        },
+        {
+          "x": 63,
+          "y": 42,
+          "label": "Short Tail",
+          "description": "The back of the jacket falls over the yellow skirt."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Honeycomb Skirt",
+          "description": "The cells are wrapped around the body like a shawl."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-07.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 19,
+          "label": "Wrapped Neck",
+          "description": "The collar folds over once and warms the throat."
+        },
+        {
+          "x": 47,
+          "y": 46,
+          "label": "Golden Cocoon",
+          "description": "A mix of yellow and brown covers arms and hips."
+        },
+        {
+          "x": 35,
+          "y": 81,
+          "label": "White Shoes",
+          "description": "Plain white shoes walk under the heavy looking wrap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-08.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Leaf Pleats",
+          "description": "Pointed folds lie over each other like leaves."
+        },
+        {
+          "x": 62,
+          "y": 44,
+          "label": "Loose Side",
+          "description": "At the side the khaki fabric falls in soft waves."
+        },
+        {
+          "x": 44,
+          "y": 62,
+          "label": "Printed Skirt",
+          "description": "A flowered skirt with a frill shows below."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-09.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 26,
+          "label": "Sleeve Frill",
+          "description": "A small frill replaces the sleeve at the shoulder."
+        },
+        {
+          "x": 42,
+          "y": 44,
+          "label": "Gathered Checks",
+          "description": "Dark checked fabric is gathered in many narrow rows."
+        },
+        {
+          "x": 34,
+          "y": 81,
+          "label": "Large Flower",
+          "description": "One big pale flower sits low on the dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-10.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 23,
+          "label": "Dark Ruff",
+          "description": "The ruff in dark petrol stands like a wild collar."
+        },
+        {
+          "x": 39,
+          "y": 47,
+          "label": "Flower Print",
+          "description": "Coloured flowers shine through the dark thin skirt."
+        },
+        {
+          "x": 38,
+          "y": 63,
+          "label": "Frilled Hem",
+          "description": "Two frills finish the skirt just below the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-11.jpg",
+      "hotspots": [
+        {
+          "x": 63,
+          "y": 28,
+          "label": "Shoulder Frills",
+          "description": "Stacked frills run from the shoulder down the back."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Gathered Body",
+          "description": "Fine gathers hold the dress close to the body."
+        },
+        {
+          "x": 54,
+          "y": 85,
+          "label": "Wave of Frills",
+          "description": "The hem opens into many rows of small frills."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-12.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 29,
+          "label": "Purple Folds",
+          "description": "Velvet folds hang around the neck like a deep scarf."
+        },
+        {
+          "x": 44,
+          "y": 46,
+          "label": "Thin Tie",
+          "description": "A narrow ribbon is tied at the high waist."
+        },
+        {
+          "x": 45,
+          "y": 68,
+          "label": "Little Rosettes",
+          "description": "The long narrow dress is covered with tiny ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-13.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 24,
+          "label": "Beige Ruff",
+          "description": "The upper ruff ends above the waist and leaves a gap."
+        },
+        {
+          "x": 41,
+          "y": 54,
+          "label": "Ball Skirt",
+          "description": "The skirt is a second ruff and as round as the first."
+        },
+        {
+          "x": 36,
+          "y": 86,
+          "label": "White Heels",
+          "description": "White shoes make the beige look even more like a shell."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-14.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 21,
+          "label": "Ice Blue Ruff",
+          "description": "Long pale cells stand around the head like frost."
+        },
+        {
+          "x": 48,
+          "y": 39,
+          "label": "Crossed Front",
+          "description": "The layers cross over the chest and hide the arms."
+        },
+        {
+          "x": 25,
+          "y": 67,
+          "label": "Hanging Fringe",
+          "description": "At the hips the pale layers fall down like feathers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-15.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 28,
+          "label": "Mint Petals",
+          "description": "Rolled petals lie in circles around the neck."
+        },
+        {
+          "x": 40,
+          "y": 47,
+          "label": "Long Points",
+          "description": "The last row ends in long soft points."
+        },
+        {
+          "x": 61,
+          "y": 64,
+          "label": "Metallic Skirt",
+          "description": "A short skirt with a metal shine reflects the light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/watanabe-aw00/watanabe-aw00-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 21,
+          "label": "Red Coils",
+          "description": "Padded red fabric is rolled up like thick roses."
+        },
+        {
+          "x": 65,
+          "y": 36,
+          "label": "Wired Edge",
+          "description": "A firm edge keeps every coil in its round shape."
+        },
+        {
+          "x": 53,
+          "y": 56,
+          "label": "Pocket Skirt",
+          "description": "The woolly red skirt has two useful pockets in front."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Junya Watanabe",
+    "designer": "Junya Watanabe",
+    "era": "2000s",
+    "politics": "Technology & Surveillance",
+    "theories": "Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Technical & Stretch Fabrics | Lace, Tulle & Sheers",
+    "geography": "Paris",
+    "anatomy": "Topographic Layering | Pleat and Fold Architecture",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Junya Watanabe showed this collection in Paris at the end of February 2000. He called it Techno Couture. One season earlier his theme had been function, and it had rained on his runway to prove that the clothes were waterproof. Now he did the opposite and made clothes that nobody needs for the weather.\n\nThe main idea was a ruff. Many layers of thin polyester chiffon were sewn together by hand, so that they open like the cells of a honeycomb. Some ruffs cover the neck and the shoulders. Others grow into a cape, a coat or a skirt. The historical model is the white collar that people wear in Dutch portraits of the seventeenth century.\n\nA museum in New York bought one outfit in 2001. Its notes explain the trick. The ruff is a separate piece and not part of the dress. When it is taken off, it collapses into a small flat rectangle with loops and can be kept in an envelope. The dress under it is twisted on purpose and is made of silver velvet with a shine.\n\nThere are 31 photographs of the show. We chose 16.",
+    "strategy": "Who buys a collar of this size? The honest answer is a museum, and one did, the year after. For a shop this is a difficult piece, because its owner needs a wide door and no dinner plans.\n\nWatanabe could still afford it, and the reason is the company behind him. His label belongs to Comme des Garçons, which is private and has no impatient shareholders. We found no sales figure for the year 2000. Later figures show the pattern. In 2012 the group had yearly sales of about 200 million dollars, and a later profile speaks of 260 million and of about eighteen sister brands.\n\nThe head of the business said that the main line would never sell to more and more people. So the company grew sideways, with cheaper lines, perfume and many small labels. Each of them tries a different part of the market. In such a family one brother may spend half a year on a honeycomb.\n\nThere is a second point that a banker would like. The ruff folds flat. It needs almost no space in a case or in a stock room, and sending it costs little. Very few spectacular garments can say that.\n\nOur verdict is that the collection was advertising for a way of thinking. It earned respect first and money later, through the quieter clothes that people buy from a man who can do this.",
+    "critique": "Most big clothes are heavy. These are big like foam on milk. One breath, and they might leave.\n\nLook 4 is the one we would take home. A pale pink ball sits on the shoulders, and the cells at the lower edge open so evenly that they seem to have grown there. Below it there is only a small frilled skirt. The joke works because the skirt does not notice what is happening above.\n\nLook 16 uses the same idea in another way. Here the fabric is rolled into thick red coils, like roses made by somebody very strong. The short skirt has two pockets, and the hands go into them as if this were an ordinary Tuesday.\n\nThe colours are brave. Look 5 puts a yellow ball on a pink tulle skirt, and look 6 puts a red jacket on a yellow honeycomb. They should fight. They behave like good neighbours.\n\nThe weaker looks are the printed ones. In look 9 and look 10 the flowers and the gathered fabric do the same job twice, and we begin to miss the calm of one single colour.\n\nNobody can hug a person in these clothes, and eating soup is a project. We do not mind. What stays is the surprise that a machine fabric and a patient needle can make something that looks alive. Many designers promise the future. This one sewed it by hand.",
+    "theory": "Buckminster Fuller was an American designer and inventor of the twentieth century. He is known for the geodesic dome, a round roof of many small triangles. We read two texts about his ideas, one from the institute that keeps his work and one by a writer who teaches sustainable design. We did not read his own books for this page.\n\nHis best word is ephemeralization. It first appears in Nine Chains to the Moon from 1938. It means doing more and more with less and less, until one day you can do everything with almost nothing. For Fuller this was a rule that could be seen in nature and in technology. The dome is his own proof, because it covers the largest space with the least material.\n\nA telephone is the everyday example. It has swallowed the camera, the map, the alarm clock and the torch, and it still fits into a pocket.\n\nWatanabe's ruff follows the same rule, because its size does not come from weight. In look 3 and look 4 a few metres of very thin polyester fill more space than a winter coat. The strength sits in the structure, in hundreds of small stitches that hold the cells open. When the show is over, the whole thing disappears into an envelope. Fuller would have asked for one in his size.\n\nThe theory also shows where the clothes are old fashioned. Fuller hoped that better design would save work and help everybody. These cells are sewn by hand, slowly, for very few people. Less material here means more labour.\n\nThere is another limit. The teacher we read warns that light things can hide heavy costs, for example in the energy used to make them. Polyester comes from oil, even when it floats."
+  },
+  "vibes": [
+    "handcraft",
+    "unexpected materials",
+    "oversized shapes",
+    "bold colour",
+    "historical dress"
+  ],
+  "photo_credit": "Condé Nast Archive",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/junya-watanabe/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Junya Watanabe Fall 2000 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/junya-watanabe",
+      "date": "2000-02-29",
+      "author": "Laird Borrelli-Persson"
+    },
+    {
+      "title": "Junya Watanabe Fall 2000, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/junya-watanabe/slideshow/collection"
+    },
+    {
+      "title": "blog.mode: addressing fashion, ensemble by Junya Watanabe",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "article",
+      "url": "https://blog.metmuseum.org/blogmode/2008/02/05/78/",
+      "date": "2008-02-05"
+    },
+    {
+      "title": "Ensemble, Junya Watanabe, fall/winter 2000–2001",
+      "publication": "The Metropolitan Museum of Art",
+      "type": "archive",
+      "url": "https://www.metmuseum.org/art/collection/search/82981"
+    },
+    {
+      "title": "Fashion's Sphinx: honoring Rei Kawakubo",
+      "publication": "Newsweek",
+      "type": "article",
+      "url": "https://www.newsweek.com/fashions-sphinx-honoring-rei-kawakubo-cfda-64919",
+      "date": "2012"
+    },
+    {
+      "title": "Adrian Joffe: How Comme des Garçons turned retail into an art form",
+      "publication": "The Week",
+      "type": "article",
+      "url": "https://theweek.com/uk/82267/adrian-joffe-how-comme-des-garcons-turned-retail-into-an-art-form"
+    },
+    {
+      "title": "Design Science",
+      "publication": "Buckminster Fuller Institute",
+      "type": "article",
+      "url": "https://www.bfi.org/about-fuller/big-ideas/design-science/"
+    },
+    {
+      "title": "Ephemerality: Another radical design concept for the climate revolution",
+      "publication": "Lloyd Alter",
+      "type": "article",
+      "url": "https://buttondown.com/lloydalter/archive/ephemerality-another-radical-design-concept-for",
+      "author": "Lloyd Alter",
+      "date": "2023-09-01"
+    }
+  ]
+}

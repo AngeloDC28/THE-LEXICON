@@ -1,0 +1,454 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "sunnei-aw23",
+  "title": "Sunnei AW 2023",
+  "subtitle": "The staff falls into the crowd",
+  "year": 2023,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "At Sunnei the office walked the runway. The people who work for the label came to the edge of the stage, turned around and let themselves fall into the audience. Hundreds of hands carried them away, with coats, boots and all.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-01.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Red Block",
+          "description": "The red top is cut wide and straight like a box."
+        },
+        {
+          "x": 47,
+          "y": 45,
+          "label": "Pink Edge",
+          "description": "A pink band at the hem repeats the pink sleeves."
+        },
+        {
+          "x": 43,
+          "y": 54,
+          "label": "White Stitches",
+          "description": "White stitches draw the pockets on the black trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-02.jpg",
+      "hotspots": [
+        {
+          "x": 60,
+          "y": 34,
+          "label": "Velour Jacket",
+          "description": "The raspberry velour jacket has soft lighter marks."
+        },
+        {
+          "x": 44,
+          "y": 37,
+          "label": "Rose Sweater",
+          "description": "A thin sweater in a quieter rose sits below."
+        },
+        {
+          "x": 53,
+          "y": 65,
+          "label": "Matching Trousers",
+          "description": "The trousers continue the same loud colour to the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-03.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 35,
+          "label": "Shining Coat",
+          "description": "A dark blue coat shines like wet plastic."
+        },
+        {
+          "x": 57,
+          "y": 26,
+          "label": "White Collar",
+          "description": "A little white fur stands up around the neck."
+        },
+        {
+          "x": 51,
+          "y": 90,
+          "label": "White Boots",
+          "description": "Heavy white boots with laces point at the camera."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-04.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 33,
+          "label": "Woolly Stripes",
+          "description": "White stripes of loose wool run along the jacket."
+        },
+        {
+          "x": 45,
+          "y": 31,
+          "label": "Cable Knit",
+          "description": "A black knit with thick cables covers the middle."
+        },
+        {
+          "x": 48,
+          "y": 65,
+          "label": "Blue Trousers",
+          "description": "Wide dark blue trousers keep the rest quiet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-05.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 40,
+          "label": "White Fluff",
+          "description": "The short white jumper is as soft as a cloud."
+        },
+        {
+          "x": 80,
+          "y": 32,
+          "label": "Open Arms",
+          "description": "Long hairs make the arms look like wings."
+        },
+        {
+          "x": 43,
+          "y": 72,
+          "label": "Black Trousers",
+          "description": "Wide black trousers almost disappear in the dark crowd."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-06.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 46,
+          "label": "Twisted Waist",
+          "description": "The pale dress is twisted and tied at the waist."
+        },
+        {
+          "x": 79,
+          "y": 51,
+          "label": "Small White Bag",
+          "description": "Two small white boxes make one shoulder bag."
+        },
+        {
+          "x": 36,
+          "y": 82,
+          "label": "Yellow Boots",
+          "description": "Boots in honey yellow have thick soles and laces."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-07.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 26,
+          "label": "Yellow Top",
+          "description": "A stiff yellow top stands away from the body."
+        },
+        {
+          "x": 39,
+          "y": 38,
+          "label": "Orange Edge",
+          "description": "Orange comes back at the hem and at the cuffs."
+        },
+        {
+          "x": 25,
+          "y": 87,
+          "label": "Spiky Shoes",
+          "description": "Neon green shoes are covered with small rubber points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-08.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 35,
+          "label": "Long Loops",
+          "description": "Loops of peach wool cover the back like feathers."
+        },
+        {
+          "x": 74,
+          "y": 16,
+          "label": "Woolly Cuff",
+          "description": "Even the cuffs end in thick peach loops."
+        },
+        {
+          "x": 44,
+          "y": 77,
+          "label": "Laced Boots",
+          "description": "White boots with laces reach almost to the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-09.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 46,
+          "label": "Striped Half",
+          "description": "Blue and white stripes cover one side like a shirt."
+        },
+        {
+          "x": 53,
+          "y": 31,
+          "label": "Dark Half",
+          "description": "The other side is a plain black jacket."
+        },
+        {
+          "x": 52,
+          "y": 77,
+          "label": "Dark Jeans",
+          "description": "The jeans are turned up over heavy boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 22,
+          "label": "White Fur Collar",
+          "description": "A large white collar frames the face and the glasses."
+        },
+        {
+          "x": 48,
+          "y": 43,
+          "label": "Rough Squares",
+          "description": "Denim squares are joined with open fringed seams."
+        },
+        {
+          "x": 67,
+          "y": 81,
+          "label": "White Boot",
+          "description": "Narrow white boots end the dark blue outfit."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-11.jpg",
+      "hotspots": [
+        {
+          "x": 43,
+          "y": 45,
+          "label": "Purple Coat",
+          "description": "The long purple coat is closed on one side only."
+        },
+        {
+          "x": 24,
+          "y": 51,
+          "label": "White Shirt",
+          "description": "A long white shirt opens like a sail beside it."
+        },
+        {
+          "x": 77,
+          "y": 23,
+          "label": "Striped Gloves",
+          "description": "Long gloves with blue stripes reach over the cuffs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-12.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Striped Top",
+          "description": "Dark and light stripes run around the small top."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Bleached Skirt",
+          "description": "The long denim skirt is bleached to a pale grey."
+        },
+        {
+          "x": 46,
+          "y": 76,
+          "label": "Yellow Flash",
+          "description": "Through the slit one sees a leg in yellow."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-13.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 33,
+          "label": "Grey Jacket",
+          "description": "A short grey jacket has a clean line of buttons."
+        },
+        {
+          "x": 49,
+          "y": 64,
+          "label": "Leather Trousers",
+          "description": "The brown leather trousers have some rubbed light places."
+        },
+        {
+          "x": 43,
+          "y": 93,
+          "label": "Striped Socks",
+          "description": "Orange and purple socks bring some fun to the feet."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-14.jpg",
+      "hotspots": [
+        {
+          "x": 35,
+          "y": 42,
+          "label": "Green Fringe",
+          "description": "Fluorescent green loops run along the whole vest."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Black Dress",
+          "description": "A simple black dress lies between the two green sides."
+        },
+        {
+          "x": 43,
+          "y": 74,
+          "label": "Tall Boots",
+          "description": "Yellow boots with laces climb up the leg."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-15.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 41,
+          "label": "Rainbow Checks",
+          "description": "Large squares in many colours cover the woollen coat."
+        },
+        {
+          "x": 47,
+          "y": 30,
+          "label": "White Buttons",
+          "description": "Two rows of white buttons close the coat."
+        },
+        {
+          "x": 83,
+          "y": 84,
+          "label": "Woolly Slippers",
+          "description": "Light blue socks are worn with green slippers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/sunnei-aw23/sunnei-aw23-16.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 18,
+          "label": "Green Arms",
+          "description": "Separate sleeves of green loops cover only the arms."
+        },
+        {
+          "x": 47,
+          "y": 34,
+          "label": "Short Green Top",
+          "description": "The same green wool makes a very short top."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Checked Trousers",
+          "description": "The rainbow checks return on a wide long shape."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Sunnei",
+    "designer": "Loris Messina | Simone Rizzo",
+    "era": "2020s",
+    "politics": "Labour & Industry | Against the Fashion System",
+    "theories": "Institutional Critique",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Denim | Knit & Jersey | Prints, Checks & Patchwork",
+    "geography": "Milan",
+    "anatomy": "Surface Erosion and Degradation",
+    "format": "Live Performance"
+  },
+  "notes": {
+    "provenance": "Sunnei showed this collection in Milan at the end of February 2023, in its own building, the Palazzina Sunnei. There were no seats. The guests stood close together in front of a raised runway, as at a concert.\n\nThe models were not models. They were assistants, designers and managers of the label. One after another they walked to the end of the runway, turned and let themselves fall backwards. The audience caught them and passed them on over their heads. Cameras in the ceiling took the pictures. That is why everybody in the photographs seems to be flying.\n\nLoris Messina and Simone Rizzo lead the label together. Their earlier shows had other rules. Once the models ran, and once every look had a twin.\n\nThe clothes are wide and colourful. There were coats with rainbow checks, suits in velour, bleached jeans, denim sewn from patches with rough edges, and knits with long loops like fur. Much of it was in fluorescent colours.\n\nOne of our sources gives the day as the 25th of February and another one the 24th.\n\nThere are 29 photographs of the show. We chose 16.",
+    "strategy": "A show with the staff saves the money for models. This is not why Sunnei did it, but no accountant will have complained.\n\nThe label belongs since 2020 to a small group of brands with an investor from Hungary. The investor put about six million euros into Sunnei. The same people had taken another label from under one million euros in sales to about thirty million within four years. So there was a plan, and there was pressure. We found no sales figures for Sunnei itself.\n\nA young label in Milan has a special problem. The week belongs to big houses with big budgets, and their front rows are full of famous faces. Sunnei answers with ideas that film themselves. People who carry somebody over their heads will not keep it secret. The pictures went around the world in an evening, and the clothes were in every one of them, seen from above and from all sides.\n\nThere is a cost that is not in the books. Each show has to surprise more than the one before, and one day somebody will only walk, and everyone will be disappointed. A good coat can be sold again next year. A good trick cannot.\n\nOur verdict is that the evening was worth its risk. It sold the label as a group of people and not as a logo. For customers who are tired of logos this is a reason to buy.",
+    "critique": "There is a moment in these pictures that no normal show can produce. Somebody in a beautiful coat has given up all control, and looks happy.\n\nSeen from above, the clothes have to work like a poster. Look 15 does. A coat with large rainbow checks lies on the dark crowd like a tablecloth that has decided to leave. Look 8 in peach is all long loops of wool and looks like a soft lamp. Look 16 puts fluorescent green arms on the same checks, and one could find this person in any fog.\n\nThe quieter pieces are better than they first seem. Look 10 is a suit of denim squares with rough edges, and every seam is a small white fringe. Look 11 seems cut in two, one half a purple coat and the other a white shirt. Worn on the street it would be a good joke, told once and quietly.\n\nWe have two complaints. Black trousers disappear in a dark audience, and several outfits lose their lower half in this way. And in look 2, head to foot in raspberry velour, the clothes are so loud that the fall becomes almost a detail.\n\nIs it still a fashion show? We think so, and a very exact one. Everybody knows that the people in the office carry a brand. Here for once the brand was asked to carry them. The idea is simple enough to explain on the phone, and it makes you like the coats.",
+    "theory": "Letting yourself fall needs trust. The philosopher Annette Baier wrote one of the best known texts about this, Trust and Antitrust, from 1986. We know her argument from a large encyclopedia of philosophy.\n\nBaier separates two things that we often mix. We rely on an alarm clock, and we trust a friend. If the clock fails, we are annoyed. If the friend fails, we feel betrayed. Trust means that we give somebody power over something we care about, and that we count on their good will. We become vulnerable on purpose. Nobody can trust without a small risk, because where there is no risk, trust is not needed.\n\nParents know this from the first time a child goes to school alone.\n\nThe fall at Sunnei is the plainest picture of it, because the body itself is the thing that is handed over. In look 5 and look 6 the arms are wide open, and the back cannot see who is waiting. The guests know these people only as staff of a brand. For a minute they have to be more than customers.\n\nIt is also a picture of work. Employees trust a company every day with their time and their rent, and the company trusts them with its name. Usually nobody sees this. Here the office jumps, and everyone understands who really carries a label.\n\nThere are limits. The encyclopedia says that we also trust strangers without thinking about their good will at all. Perhaps the guests caught the staff only because it would have been embarrassing not to. And there is an unpleasant question. Can an assistant say no when the boss has such an idea? Trust that is ordered is not trust. We do not know how it was decided, so we only ask."
+  },
+  "vibes": [
+    "performance on the runway",
+    "unexpected casting",
+    "bold colour",
+    "fashion about fashion",
+    "punk, grunge and club culture"
+  ],
+  "photo_credit": "Courtesy of Sunnei",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/sunnei/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Sunnei Fall 2023 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/sunnei",
+      "date": "2023-02-24",
+      "author": "Tiziana Cardini"
+    },
+    {
+      "title": "Sunnei Fall 2023, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2023-ready-to-wear/sunnei/slideshow/collection"
+    },
+    {
+      "title": "Sunnei sent its staff crowdsurfing",
+      "publication": "Highsnobiety",
+      "type": "article",
+      "url": "https://www.highsnobiety.com/p/sunnei-crowdsurfing",
+      "date": "2023-02"
+    },
+    {
+      "title": "The SUNNEI FW23 Runway Was a Crowd Surfing Rock n Roll Concert",
+      "publication": "Hypebeast",
+      "type": "review",
+      "url": "https://hypebeast.com/2023/2/sunnei-fall-winter-2023-milan-fashion-week-menswear-womenswear-runway",
+      "date": "2023-02"
+    },
+    {
+      "title": "An ambitious Italian brand joins Vanguards, funded by a private equity fund",
+      "publication": "European Association of Public Banks",
+      "type": "article",
+      "url": "https://eapb.eu/media-corner/news/298:an-ambitious-italian-brand-joins-vanguards,-funded-by-exim%E2%80%99s-private-equity-fund.html",
+      "date": "2020"
+    },
+    {
+      "title": "Trust",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "article",
+      "url": "https://plato.stanford.edu/entries/trust/",
+      "date": "2020"
+    }
+  ]
+}

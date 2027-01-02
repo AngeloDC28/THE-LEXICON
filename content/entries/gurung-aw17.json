@@ -1,0 +1,455 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gurung-aw17",
+  "title": "Prabal Gurung AW 2017",
+  "subtitle": "The finale in printed T-shirts",
+  "year": 2017,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Prabal Gurung showed fur, silk and crystals, and then the lights turned blue. All models came back in plain T-shirts with political sentences. The show asks an honest question. Can a T-shirt be brave when it is for sale?",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-01.jpg",
+      "hotspots": [
+        {
+          "x": 31,
+          "y": 22,
+          "label": "Fur Shoulder",
+          "description": "A ball of pale fur sits on each shoulder."
+        },
+        {
+          "x": 57,
+          "y": 34,
+          "label": "Knitted Braids",
+          "description": "Thick knitted braids run down the front of the coat."
+        },
+        {
+          "x": 33,
+          "y": 50,
+          "label": "Plain Sleeve",
+          "description": "The sleeve is smooth wool and ends in a knitted cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-02.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 21,
+          "label": "Grey Fur",
+          "description": "Grey fur lies on the shoulder like a small animal."
+        },
+        {
+          "x": 56,
+          "y": 35,
+          "label": "Rope Belt",
+          "description": "A black rope with a metal ring closes the cape."
+        },
+        {
+          "x": 29,
+          "y": 68,
+          "label": "Long Cape",
+          "description": "The back of the cape hangs almost to the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-03.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 24,
+          "label": "Ruffled Front",
+          "description": "Narrow ruffles run from the shoulders to the chest."
+        },
+        {
+          "x": 52,
+          "y": 41,
+          "label": "Long Zip",
+          "description": "A zip closes the heavy black jacket in the middle."
+        },
+        {
+          "x": 45,
+          "y": 65,
+          "label": "Uneven Skirt",
+          "description": "The thin black skirt ends in soft uneven points."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-04.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 35,
+          "label": "Woolly Sleeve",
+          "description": "Thick loops of wool cover the sleeves like a fleece."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Cream Knit",
+          "description": "The body is knitted simply and has a rolled collar."
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "label": "Wool Fringe",
+          "description": "A fringe of loose wool hangs from the lower edge."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-05.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 25,
+          "label": "Keyhole",
+          "description": "The yellow silk opens in front like a drop."
+        },
+        {
+          "x": 52,
+          "y": 36,
+          "label": "Yellow Belt",
+          "description": "A narrow belt with a knot holds the waist."
+        },
+        {
+          "x": 47,
+          "y": 59,
+          "label": "Swinging Skirt",
+          "description": "The skirt is cut on the bias and swings."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-06.jpg",
+      "hotspots": [
+        {
+          "x": 32,
+          "y": 44,
+          "label": "Yellow Fur Arm",
+          "description": "Bright yellow fur covers the arm below the elbow."
+        },
+        {
+          "x": 48,
+          "y": 32,
+          "label": "Brown Patches",
+          "description": "The patches look like a soldier’s pattern in soft colours."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Straight Coat",
+          "description": "The pale coat falls straight and ends at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Yellow Collar",
+          "description": "A yellow collar lights up the dark colours below."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Small Print",
+          "description": "Small blue and green marks cover the silk dress."
+        },
+        {
+          "x": 68,
+          "y": 42,
+          "label": "Green Fur",
+          "description": "Deep green fur runs along the edges of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-08.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 33,
+          "label": "Green Silk",
+          "description": "The green silk is gathered softly above the waist."
+        },
+        {
+          "x": 36,
+          "y": 42,
+          "label": "Dark Velvet Coat",
+          "description": "Ruffles run along the edge of the dark blue coat."
+        },
+        {
+          "x": 50,
+          "y": 86,
+          "label": "Blue Boots",
+          "description": "Petrol blue boots close the gap below the skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Little Cape",
+          "description": "A small cape of silk covers shoulders and arms."
+        },
+        {
+          "x": 60,
+          "y": 64,
+          "label": "Silk Buttons",
+          "description": "A row of tiny covered buttons runs down the skirt."
+        },
+        {
+          "x": 70,
+          "y": 48,
+          "label": "Pleated Cuff",
+          "description": "The sleeve ends in many fine yellow pleats."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-10.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 26,
+          "label": "Blue Ruffle",
+          "description": "A soft ruffle runs over the shoulder to the waist."
+        },
+        {
+          "x": 52,
+          "y": 38,
+          "label": "Yellow Rope",
+          "description": "A yellow rope makes a belt with a simple knot."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Loose Trousers",
+          "description": "The trousers are made of the same flowing blue silk."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-11.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 30,
+          "label": "Fur Flowers",
+          "description": "Coloured flowers are set into the black fur."
+        },
+        {
+          "x": 29,
+          "y": 44,
+          "label": "Striped Cuff",
+          "description": "Red, blue and white fur makes a thick cuff."
+        },
+        {
+          "x": 40,
+          "y": 57,
+          "label": "Large Blossom",
+          "description": "A big blue blossom covers the lower part of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-12.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 35,
+          "label": "Printed Jacket",
+          "description": "Blue and green flowers climb over the black jacket."
+        },
+        {
+          "x": 50,
+          "y": 26,
+          "label": "Thin Blouse",
+          "description": "A thin printed blouse closes high at the neck."
+        },
+        {
+          "x": 48,
+          "y": 69,
+          "label": "Same Print Below",
+          "description": "The trousers continue the flowers down to the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-13.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 25,
+          "label": "Silver Leaves",
+          "description": "Silver sequins form leaves on a thin skin coloured ground."
+        },
+        {
+          "x": 50,
+          "y": 35,
+          "label": "Black Belt",
+          "description": "A narrow black belt gives the long dress a waist."
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "label": "Long Shine",
+          "description": "The sequins lie flat and move like water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-14.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Row of Openings",
+          "description": "Small openings run down the front like a ladder."
+        },
+        {
+          "x": 45,
+          "y": 37,
+          "label": "Dark Belt",
+          "description": "A thin belt divides the red velvet in two halves."
+        },
+        {
+          "x": 26,
+          "y": 49,
+          "label": "Wide Cuff",
+          "description": "The sleeve opens into a wide thin cuff."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 27,
+          "label": "Pearl Buttons",
+          "description": "Small round buttons run down the white front."
+        },
+        {
+          "x": 46,
+          "y": 35,
+          "label": "Black Knot",
+          "description": "A black belt is knotted at the waist."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Pleated Steps",
+          "description": "Three wide pleated steps make the long skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gurung-aw17/gurung-aw17-16.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 22,
+          "label": "The Sentence",
+          "description": "Four short words are printed on the plain white shirt."
+        },
+        {
+          "x": 36,
+          "y": 26,
+          "label": "Simple Sleeve",
+          "description": "The shirt is cut like any T-shirt from a drawer."
+        },
+        {
+          "x": 48,
+          "y": 62,
+          "label": "Grey Trousers",
+          "description": "Well cut trousers show that this is still a fashion show."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Prabal Gurung",
+    "designer": "Prabal Gurung",
+    "era": "2010s",
+    "politics": "Feminism & The Gaze | Activism & Crisis",
+    "theories": "Feminist Theory & the Gaze | Consumer Culture & Capitalism",
+    "gender": "Womenswear",
+    "materials": "Knit & Jersey | Fur & Shearling | Silk & Satin",
+    "geography": "New York",
+    "anatomy": "Suspended Drape",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Prabal Gurung showed this collection in New York on 12 February 2017. Most of it was rich and soft. There were coats with fur at the shoulders, thick cable knits, silk dresses in yellow and green, rows of small silk covered buttons, and a velvet dress in dark red. One gown carried about 300,000 crystals.\n\nThen the finale came. The room turned blue, and the models returned in T-shirts with printed sentences about women, immigrants and resistance. The designer took his bow in one as well. On ours one can read The Future Is Female.\n\nAmong the models were Candice Huffine and Marquita Pring, who wear larger sizes.\n\nGurung grew up in Nepal and came to New York to study at Parsons. He worked for Cynthia Rowley and Bill Blass and began his own label in 2009, in the middle of an economic crisis. He has said that he likes femininity with a bite. Some people in the trade advised him to keep quiet about politics. He did not listen.\n\nThere are 39 photographs of the show. We chose 16 and left out the transparent looks and the designer's bow.",
+    "strategy": "The gown with the crystals is the picture. The T-shirt is the product. This is how a luxury label reaches people who will never own one of its gowns.\n\nThe shirts came into the shops quickly and cost 130 dollars each. That is much money for a T-shirt and very little for a piece from a runway. A part of the income went to groups that defend civil rights and health care for women, and to the foundation that Gurung runs for children in Nepal. So the buyer paid for three things at once, a garment, an opinion and a donation.\n\nOther designers in New York did the same in that season. Shops were more careful, because every slogan that wins one customer can lose another one. A sentence on a chest is not as easy to sell as a stripe.\n\nFor Gurung the risk was small. His clients are women who decide for themselves, and he had talked about equality for a long time. He also has other ways to grow. He has designed for a chain with larger sizes, and a part of his knitwear is made in Nepal, in a workshop where more than half of the workers are women.\n\nWe found no sales figures for the label. Our verdict is that the shirts were good business and honest business. They brought attention that money cannot buy, and some of it was given away again.",
+    "critique": "Two shows happened on this evening, and they hardly know each other.\n\nThe first is about comfort for the rich. Look 1 puts two balls of fur on the shoulders of a beige coat, as if a pair of quiet animals had taken a seat. Look 4 is a cream sweater with sleeves like a sheep after a long winter, and it is lovely. Look 9 in soft yellow has a small cape and a row of tiny buttons down the side of the skirt. Somebody covered every one of them with silk. We notice such things, and we are grateful.\n\nThe second show lasts some minutes. It is blue, it is fast, and it has words on it. Look 16 combines a white T-shirt with good grey trousers. It is the most modern outfit in the whole collection, because it needs no explanation and no help with the zip.\n\nHere is our doubt. If the sentences are so important, why do they come only at the end, like the bill? The dresses before them have no opinion. A coat like look 6, with yellow fur at the arms, would have looked just as happy in any other year.\n\nStill, we prefer a designer who says something a little late to one who says nothing. The larger models walk in the normal clothes and not in special ones, and that is an argument without letters. Look 13 in silver sequins makes it best of all.",
+    "theory": "Sarah Banet-Weiser teaches media and communication. Her book Empowered appeared in 2018. We read a long interview with her about it and not the book.\n\nShe describes a feminism that has become popular. It is visible everywhere, on T-shirts, in songs and in speeches at prize evenings. She does not laugh at it, because it lets people imagine a world in which feminism needs no excuse. But she asks what the visibility does. Often being seen becomes the goal, and the slower work on the structures behind it is forgotten. A company can print the word and change nothing. She also sees a second movement that answers the first one. Whenever feminism becomes popular, hatred against women becomes popular too.\n\nA small comparison helps. A sticker on the fridge that says drink more water is useful. It does not pour the water.\n\nThe finale of this show is a perfect case, because the clothes before it and the shirts after it speak so differently. Look 16 makes the sentence visible to the whole world within an hour. That is exactly what Banet-Weiser means. And yet there is more behind it than usual. Money from the shirts went to groups that do the slow work, and the workshop in Nepal employs many women. Here some water is poured.\n\nThe theory also explains why shops were nervous. A popular idea brings its opponents with it, and both of them go shopping.\n\nThere is a limit. Banet-Weiser looks at media and campaigns as a whole. She cannot tell us what one shirt does for one person who wears it on a bad day. Perhaps quite a lot."
+  },
+  "vibes": [
+    "protest",
+    "famous finale",
+    "unexpected casting",
+    "bold colour",
+    "flowers"
+  ],
+  "photo_credit": "Umberto Fratini and Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/prabal-gurung/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Prabal Gurung Fall 2017 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/prabal-gurung",
+      "date": "2017-02-12",
+      "author": "Nicole Phelps"
+    },
+    {
+      "title": "Prabal Gurung Fall 2017, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2017-ready-to-wear/prabal-gurung/slideshow/collection"
+    },
+    {
+      "title": "Designer Prabal Gurung Is On a Quest to Build a 'Luxury Brand with a Soul'",
+      "publication": "NBC News",
+      "type": "article",
+      "url": "https://www.nbcnews.com/news/asian-america/designer-prabal-gurung-quest-build-luxury-brand-soul-n740256",
+      "date": "2017"
+    },
+    {
+      "title": "Politics on the move from runway to retail",
+      "publication": "Billboard",
+      "type": "article",
+      "url": "https://www.billboard.com/music/music-news/politics-move-runway-to-retail-7701380",
+      "date": "2017"
+    },
+    {
+      "title": "Author Interview: Q and A with Sarah Banet-Weiser on Empowered",
+      "publication": "LSE Review of Books",
+      "type": "interview",
+      "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2019/03/08/author-interview-qa-with-sarah-banet-weiser-on-empowered-popular-feminism-and-popular-misogyny",
+      "date": "2019-03-08"
+    },
+    {
+      "title": "Empowered: Popular Feminism and Popular Misogyny, publisher page",
+      "publication": "Duke University Press",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/empowered",
+      "author": "Sarah Banet-Weiser",
+      "date": "2018"
+    }
+  ]
+}

@@ -126,6 +126,13 @@
     "anatomy: Sartorial Restriction": "skirts cut to hug the leg",
     "moment: Debut": "first haute couture collection"
   },
+  "arora-ss12": {
+    "materials: Sequins, Crystals & Shine": "Sequins lay like the scales on a butterfly wing.",
+    "materials: Prints, Checks & Patchwork": "it was printed on stiff coats, tops and narrow trousers",
+    "theories: Globalisation and Diaspora": "Arora has explained that he works with embroidery because he comes from India.",
+    "theories: Post-Colonial Critique": "It says that modern life began in Europe and then arrived elsewhere, always a bit late.",
+    "anatomy: Geometric Abstraction": "A bright pink triangle points down from the neck."
+  },
   "ashish-ss17": {
     "materials: Sequins, Crystals & Shine": "Nearly everything was covered with sequins or embroidery",
     "materials: Denim": "An ordinary denim jacket is covered with small flowers.",
@@ -622,6 +629,14 @@
     "anatomy: Monolithic Massing": "The gowns were as large as tents",
     "anatomy: Topographic Layering": "piled around the body until only the face and the feet could be seen"
   },
+  "dior-couture-ss07": {
+    "materials: Silk & Satin": "Heavy red silk falls from the arm like a flag.",
+    "materials: Feathers & Organic Matter": "A woven straw hat hides the eyes completely.",
+    "theories: Post-Colonial Critique": "The West is a man, the East is a woman, and he takes what he wants.",
+    "theories: Postmodern Pastiche": "From there Galliano mixed the two worlds.",
+    "anatomy: Pleat and Fold Architecture": "Collars, hips and sleeves were folded like origami.",
+    "anatomy: Historical Pastiche": "The first look was a jacket in bright pink with the narrow waist of the New Look"
+  },
   "dior-couture-ss98": {
     "materials: Silk & Satin": "Tiny stones shine on dark blue silk like stars.",
     "materials: Lace, Tulle & Sheers": "A wide collar of white lace lies around the shoulders.",
@@ -630,6 +645,14 @@
     "theories: The Society of the Spectacle (Debord)": "A staircase full of roses tells the world that Dior is not a pair of stockings.",
     "anatomy: Historical Pastiche": "velvet gowns with an open back and patterns from the time of Art Nouveau",
     "anatomy: Suspended Drape": "the skirt below suddenly loses its discipline and falls in heavy folds to one side"
+  },
+  "dior-homme-ss19": {
+    "materials: Silk & Satin": "A wide striped silk shirt is worn without a jacket.",
+    "materials: Wool & Tweed": "The wide trousers use the same quiet brown wool.",
+    "materials: Plastics, Vinyl & Rubber": "Small feather flowers lie under a clear plastic skin.",
+    "theories: Narrative Curation": "Jones had looked at the private life of Christian Dior, at his houses, his garden and his dishes.",
+    "anatomy: Membrane and Transparency": "One sees the shirt through the thin pale blue fabric.",
+    "moment: New Creative Director": "Kim Jones showed his first collection for Dior Homme"
   },
   "dior-ss17": {
     "materials: Leather & Skins": "quilted black leather",
@@ -668,6 +691,14 @@
     "theories: Postmodern Pastiche": "Prints came from the painted carts and from the puppet theatre",
     "anatomy: Compressed Proportions": "In look 9 a sack has become a short dress",
     "moment: Controversy": "there was an international protest"
+  },
+  "doublet-aw20": {
+    "materials: Denim": "Golden pastries decorate the short black denim jacket.",
+    "materials: Prints, Checks & Patchwork": "Look 2 has croissants and a long bread printed on a black denim jacket.",
+    "materials: Fur & Shearling": "The coat has the short pink fur of a soft toy.",
+    "theories: Camp and Kitsch Subversion": "Red stripes turn the French sailor top into a joke.",
+    "theories: Globalisation and Diaspora": "The clothes joined many countries. There were French sailor tops,",
+    "anatomy: Trompe l'Oeil (Body Illusion)": "In look 16 a coat imitates a cardboard box, with bar codes, printed words and blue tape"
   },
   "dsquared2-aw15": {
     "materials: Fur & Shearling": "fur coats and hooded jackets",
@@ -1039,6 +1070,21 @@
     "theories: Craft and Technology": "The high waves of cloth are held by thin wires like those in a corset",
     "anatomy: Pleat and Fold Architecture": "Narrow blue folds rise from the shoulder to the hood",
     "anatomy: Architectural Shielding and Armour": "The black collar opens around the head like a dark shell"
+  },
+  "gurung-aw17": {
+    "materials: Knit & Jersey": "Thick knitted braids run down the front of the coat.",
+    "materials: Fur & Shearling": "There were coats with fur at the shoulders",
+    "materials: Silk & Satin": "silk dresses in yellow and green",
+    "theories: Feminist Theory & the Gaze": "She describes a feminism that has become popular.",
+    "theories: Consumer Culture & Capitalism": "A company can print the word and change nothing.",
+    "anatomy: Suspended Drape": "The back of the cape hangs almost to the ankle."
+  },
+  "gypsy-sport-ss18": {
+    "materials: Recycled & Found Materials": "About 99 percent of the clothes were made from used things.",
+    "materials: Denim": "Many small holes make the old denim look like lace.",
+    "materials: Prints, Checks & Patchwork": "Printed scraps of many origins form one large shirt.",
+    "theories: Subcultural Resistance Theory": "The jersey is a political sentence, and the lace says it politely.",
+    "anatomy: Deconstructed Assembly": "Parts of several T-shirts are sewn together over the chest."
   },
   "hearst-ss20": {
     "materials: Cotton & Plant Fibres": "A smock dress was sewn from pieces of linen",
@@ -1941,6 +1987,15 @@
     "anatomy: Monolithic Massing": "blown up to great volume",
     "anatomy: Topographic Layering": "Hand-furled roses"
   },
+  "rodarte-ss10": {
+    "materials: Distressed & Coated Fabrics": "Cloth was burned, rubbed with sandpaper and torn.",
+    "materials: Wool & Tweed": "Then wool, net, leather, cheesecloth, beads, feathers and metal gauze were put together again by hand.",
+    "materials: Feathers & Organic Matter": "Black feathers stand up stiffly on one shoulder.",
+    "theories: Ecocriticism (The Anthropocene)": "He also looks at the people who breed rare birds in cages to save them.",
+    "theories: The Grotesque and Abject": "The sisters called it ugly and yet beautiful.",
+    "anatomy: Surface Erosion and Degradation": "The hem is torn into many long points.",
+    "anatomy: Deconstructed Assembly": "Small pieces of different cloth cover the front."
+  },
   "rogers-ss20": {
     "materials: Silk & Satin": "there are silk shirts with small crystals",
     "materials: Sequins, Crystals & Shine": "More than 150,000 crystals were used",
@@ -2113,6 +2168,12 @@
     "anatomy: Linear Elongation": "A brown sweater hangs down to the thigh",
     "anatomy: Tailored Rigidity": "the grey jacket has a clean line and a strong shoulder"
   },
+  "siriano-ss17": {
+    "materials: Silk & Satin": "Small white lines make the orange satin look like scales.",
+    "materials: Prints, Checks & Patchwork": "Look 4 mixes stripes, a splashed print, ruffles and a bow on one body",
+    "theories: Identity and Subjectivity": "Whoever always fits forgets that the world was built for them.",
+    "anatomy: Linear Elongation": "The jumpsuit falls from one shoulder to the floor."
+  },
   "sitbon-aw97": {
     "materials: Velvet": "The soft velvet follows the body without being tight",
     "materials: Fur & Shearling": "The fur is cut in rows like a ploughed field",
@@ -2136,6 +2197,13 @@
     "materials: Silk & Satin": "sequined silk organza",
     "theories: Subcultural Resistance Theory": "Young women in the punk movement Riot Grrrl",
     "anatomy: Compressed Proportions": "a short, loose dress with a high waist and small sleeves"
+  },
+  "sunnei-aw23": {
+    "materials: Denim": "Denim squares are joined with open fringed seams.",
+    "materials: Knit & Jersey": "Loops of peach wool cover the back like feathers.",
+    "materials: Prints, Checks & Patchwork": "Large squares in many colours cover the woollen coat.",
+    "theories: Institutional Critique": "Here the office jumps, and everyone understands who really carries a label.",
+    "anatomy: Surface Erosion and Degradation": "denim sewn from patches with rough edges"
   },
   "telfar-aw19": {
     "materials: Denim": "denim, fringe and chaps",
@@ -2314,6 +2382,14 @@
     "anatomy: Prosthetic Extension": "a 3D-printed dress shaped like a skeleton",
     "anatomy: Architectural Shielding and Armour": "Radiating Halo Collar"
   },
+  "van-herpen-couture-ss20": {
+    "materials: Lace, Tulle & Sheers": "Later came spheres of organza.",
+    "materials: Leather & Skins": "The black leather is cut into thin lines over the waist.",
+    "theories: Post-Humanism": "Body and cloth make each other, and it is hard to say which one leads.",
+    "theories: Craft and Technology": "The first model wore a black gown with a laser cut leather corset and moved her arms slowly",
+    "anatomy: Kinetic Movement": "Fine pleats hang down and open when the arm moves.",
+    "anatomy: Topographic Layering": "Thin discs lie over each other in blue and green."
+  },
   "van-noten-ss15": {
     "materials: Silk & Satin": "shimmering silks",
     "materials: Sequins, Crystals & Shine": "metallic batik prints",
@@ -2322,6 +2398,14 @@
     "theories: Identity and Subjectivity": "carnival as a second life",
     "anatomy: Suspended Drape": "sarong skirts",
     "anatomy: Topographic Layering": "layered over striped trousers"
+  },
+  "vaquera-aw22": {
+    "materials: Padding & Quilting": "Red satin with filling falls in heavy folds.",
+    "materials: Plastics, Vinyl & Rubber": "Black shining vinyl is worn under a small laced top.",
+    "materials: Sequins, Crystals & Shine": "dresses with sequins as thin as tinsel",
+    "theories: Postmodern Pastiche": "Vaquera makes new clothes about clothes it loves",
+    "theories: Camp and Kitsch Subversion": "The rosette in look 6 is so big because love exaggerates.",
+    "anatomy: Monolithic Massing": "The biker jacket swells like a cushion in red satin."
   },
   "velez-ss24": {
     "materials: Cotton & Plant Fibres": "The canvas trousers are wide and much too long.",
@@ -2350,6 +2434,15 @@
     "anatomy: Sartorial Restriction": "up to eight hands were needed until the wearer was closed in",
     "anatomy: Architectural Shielding and Armour": "Gold studs form a line across the black waistcoat",
     "moment: Controversy": "Half of the public was angry"
+  },
+  "versace-ss18": {
+    "materials: Prints, Checks & Patchwork": "The prints came out in groups, one after another.",
+    "materials: Leather & Skins": "There were also black leather with gold studs",
+    "materials: Metal & Hardware": "The gown is made of fine metal mesh that flows.",
+    "theories: Narrative Curation": "For this show she went back to his work from 1991 to 1995.",
+    "theories: Consumer Culture & Capitalism": "Women who remembered the nineties looked at the finale. Their daughters looked at the prints. Both found something to buy",
+    "anatomy: Historical Pastiche": "In look 1 the yellow fur pattern of the nineties has an easier cut",
+    "moment: Anniversary": "had been murdered in Miami twenty years before"
   },
   "vetements-aw15": {
     "materials: Denim": "acid-wash jeans",
@@ -2480,6 +2573,13 @@
     "theories: Craft and Technology": "The coat becomes an instrument that reads its surroundings",
     "anatomy: Utilitarian Hardware": "small pockets that closed with snaps",
     "anatomy: Architectural Shielding and Armour": "The boots had stiff front plates"
+  },
+  "watanabe-aw00": {
+    "materials: Technical & Stretch Fabrics": "Many layers of thin polyester chiffon were sewn together by hand, so that they open like the cells of a honeycomb.",
+    "materials: Lace, Tulle & Sheers": "Several layers of pink tulle fall almost to the floor.",
+    "theories: Craft and Technology": "The strength sits in the structure, in hundreds of small stitches that hold the cells open.",
+    "anatomy: Topographic Layering": "A pale pink ball sits on the shoulders, and the cells at the lower edge open so evenly that they seem to have grown there.",
+    "anatomy: Pleat and Fold Architecture": "Pointed folds lie over each other like leaves."
   },
   "watanabe-aw15": {
     "materials: Wool & Tweed": "stiff black wool felt",

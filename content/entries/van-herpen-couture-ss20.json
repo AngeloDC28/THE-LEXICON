@@ -1,0 +1,379 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "van-herpen-couture-ss20",
+  "title": "Iris van Herpen Haute Couture SS 2020",
+  "subtitle": "Nerve cells and animals of the deep sea",
+  "year": 2020,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Iris van Herpen looked at nerve cells and at tiny animals of the deep sea, and found the same branches in both. Her couture dresses tremble, open and close with every step. They look less like gowns than like living things.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Laser Cut Corset",
+          "description": "The black leather is cut into thin lines over the waist."
+        },
+        {
+          "x": 36,
+          "y": 53,
+          "label": "Pleated Sleeve",
+          "description": "Fine pleats hang down and open when the arm moves."
+        },
+        {
+          "x": 50,
+          "y": 76,
+          "label": "Long Black Skirt",
+          "description": "The skirt falls in the same narrow pleats to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-02.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Drawn Lines",
+          "description": "White lines run over the black fabric like a map."
+        },
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Narrow Body",
+          "description": "The lines follow the waist and make it look drawn."
+        },
+        {
+          "x": 63,
+          "y": 78,
+          "label": "Waving Hem",
+          "description": "The hem opens in one wide wave at the knee."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 39,
+          "label": "White Folds",
+          "description": "Stiff white folds open to one side like a fan."
+        },
+        {
+          "x": 46,
+          "y": 20,
+          "label": "Black Bands",
+          "description": "Black bands cross the shoulder and hold the white part."
+        },
+        {
+          "x": 78,
+          "y": 62,
+          "label": "Chiffon Veil",
+          "description": "A thin black veil hangs from the arm to the floor."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-04.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "High Neck",
+          "description": "The bodice closes around the neck and leaves the arms free."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Large Curves",
+          "description": "White lines form two big curves over the hips."
+        },
+        {
+          "x": 76,
+          "y": 86,
+          "label": "Black Chiffon",
+          "description": "Soft black chiffon follows below the stiff upper layer."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-05.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Crossed Front",
+          "description": "Two bands cross over the chest in pale colours."
+        },
+        {
+          "x": 22,
+          "y": 54,
+          "label": "Cell Pattern",
+          "description": "The cape shows a net of cells like a leaf."
+        },
+        {
+          "x": 52,
+          "y": 79,
+          "label": "Flowing Colours",
+          "description": "Blue and violet run together like paint in water."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-06.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 25,
+          "label": "Round Shoulder",
+          "description": "One disc stands on the shoulder like a large shell."
+        },
+        {
+          "x": 54,
+          "y": 43,
+          "label": "Layered Discs",
+          "description": "Thin discs lie over each other in blue and green."
+        },
+        {
+          "x": 47,
+          "y": 58,
+          "label": "Fine Rings",
+          "description": "Every disc carries fine rings like a wave seen from above."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 33,
+          "label": "Black Drape",
+          "description": "Black cloth is pulled across the chest to one shoulder."
+        },
+        {
+          "x": 50,
+          "y": 48,
+          "label": "Fan of Folds",
+          "description": "Firm folds spread over the hip and lead the eye."
+        },
+        {
+          "x": 33,
+          "y": 68,
+          "label": "Red Chiffon",
+          "description": "Under the black a thin red and orange fabric escapes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-08.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 29,
+          "label": "Rolled Shoulders",
+          "description": "Large folds turn around the shoulders in red and black."
+        },
+        {
+          "x": 52,
+          "y": 47,
+          "label": "Flame Panel",
+          "description": "Red and orange rise in the middle like a fire."
+        },
+        {
+          "x": 33,
+          "y": 63,
+          "label": "Loose Panels",
+          "description": "Blue and violet panels swing at both sides."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-09.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 23,
+          "label": "Curled Shoulder",
+          "description": "The edge of the shoulder is rolled like a shell."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Shining Panel",
+          "description": "A panel with a pearl shine covers the waist."
+        },
+        {
+          "x": 53,
+          "y": 79,
+          "label": "Ruffles in Motion",
+          "description": "The printed skirt breaks into many soft ruffles."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-10.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 33,
+          "label": "Cape Sleeve",
+          "description": "The wide sleeve opens like the fin of a ray."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Net of Cells",
+          "description": "Dark cells grow smaller and larger over the long skirt."
+        },
+        {
+          "x": 18,
+          "y": 91,
+          "label": "Long Train",
+          "description": "The blue hem spreads over the floor in all directions."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-11.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 19,
+          "label": "White Gills",
+          "description": "Hundreds of thin white folds stand at the shoulder."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Meeting Folds",
+          "description": "All folds run together in the middle of the body."
+        },
+        {
+          "x": 64,
+          "y": 56,
+          "label": "Soft Petals",
+          "description": "At the hem the folds hang like heavy petals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-12.jpg",
+      "hotspots": [
+        {
+          "x": 68,
+          "y": 19,
+          "label": "Shoulder Shells",
+          "description": "Two round shells stand at the height of the chin."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Blue Centre",
+          "description": "The darkest blue sits in the middle like an eye."
+        },
+        {
+          "x": 68,
+          "y": 62,
+          "label": "Wide Hips",
+          "description": "Large discs make the hips as wide as the shoulders."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/van-herpen-couture-ss20/van-herpen-couture-ss20-13.jpg",
+      "hotspots": [
+        {
+          "x": 22,
+          "y": 27,
+          "label": "Pointed Spikes",
+          "description": "Long blue points stand out around the shoulders."
+        },
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Red Centre",
+          "description": "All points begin at one dark red line in front."
+        },
+        {
+          "x": 27,
+          "y": 69,
+          "label": "Hanging Petals",
+          "description": "Thin petals with white spots hang down at the sides."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Iris van Herpen",
+    "designer": "Iris van Herpen",
+    "era": "2020s",
+    "politics": "Technology & Surveillance",
+    "theories": "Post-Humanism | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Leather & Skins",
+    "geography": "Paris",
+    "anatomy": "Kinetic Movement | Topographic Layering",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Iris van Herpen showed this couture collection in Paris in January 2020. The Dutch designer had two models in nature. The first were dendrites, the fine branches of nerve cells, as the Spanish scientist Ramón y Cajal drew them more than a hundred years ago. The second were hydrozoa, small animals of the deep sea that often live in colonies.\n\nThe room was dark. The first model wore a black gown with a laser cut leather corset and moved her arms slowly, so that the pleated sleeves spread like roots. Later came spheres of organza. Images of sound waves were painted and printed on them, and they were set on top of each other in layers. Other fabrics carried pictures of oil paint moving in water, made by the artist Shelee Carruthers.\n\nVan Herpen once trained as a dancer. She said that she wants the cloth to live with the person who wears it.\n\nThere are 22 photographs of the show. We chose 13 and left out the most transparent looks and the designer's bow.",
+    "strategy": "Iris van Herpen does something that every adviser would forbid. She sells only couture. There are no handbags, no sneakers and no shop at the airport.\n\nShe tried the normal way first. After winning a French fashion prize in 2014 she had money for ready to wear, and she gave it up again after a short time. Since then the house makes about 40 to 50 looks a year in Amsterdam. It is independent. The designer says that it is growing, and that there are more requests than the team can handle. Many clients live in the United States and in Asia. Museums bought early, and they are patient customers who never ask for a discount.\n\nThe model has a clear logic. A company without cheap products needs no cheap customers, no warehouse and no sale in January. Every show is advertising for the next orders, and the dresses on famous people do the rest for free.\n\nThe risk is just as clear. The house depends on one head and on a few dozen pairs of hands. It does not publish sales, so nobody outside can say how healthy it is. And a business that refuses clients because it is full cannot grow very much.\n\nOur verdict is that this is a small business in the shape of a great house, and that it is small on purpose. In a year when many large brands drowned in unsold clothes, that began to look rather wise.",
+    "critique": "The danger of van Herpen's work is that it can look like a very good screen saver. This collection escapes, because the clothes need the body. When the models stood still, nothing would have happened.\n\nLook 6 shows it best. Thin discs in blue and green lie around the body like a wave that has changed its mind. The model walks, the discs swing one after another, and for some seconds you forget that there is a dress. Look 12 takes the same discs and builds a whole figure from them, with shoulders, chest and hips. It is the grandest piece in the show, and no chair in the world will ever receive it.\n\nLook 11 is white and quiet. Hundreds of thin folds run together in the middle like the gills of a mushroom. After so much blue it is a glass of milk, and we needed it.\n\nWe are less sure about the long printed gowns. Look 10 has a wonderful pattern of cells, but the pattern lies on a shape that we know from many red carpets. There the science is only decoration, as if somebody had put a microscope on a mermaid.\n\nThe shoes deserve one complaint. Tall laced boots on white blocks walk under everything, and they walk like boots. Everything above them floats, and below somebody is moving furniture.\n\nStill, few people can make technology tender. Here it is.",
+    "theory": "Karen Barad studied physics and became a philosopher. Her main book is Meeting the Universe Halfway from 2007. We know it only through the page of its publisher, which explains the argument in short form, so we will keep to that.\n\nBarad starts with the physicist Niels Bohr. He said that in an experiment you cannot cleanly separate the thing you measure from the instrument you measure with. Barad makes a whole view of the world out of this. Usually we think that two finished things meet and then influence each other. She calls her own idea intra-action. The two things become what they are only in the meeting. Matter takes part in this. It is no dead stuff that waits for orders.\n\nDancing is a good example. Before the music there is no leader and no follower. There are two people in a room with their shoes.\n\nThe dresses work in the same way, because none of them is finished on a hanger. The sleeves in look 1 turn into roots only when the arms rise. The discs in look 6 become a wave only when somebody walks. Body and cloth make each other, and it is hard to say which one leads. The designer wants a fabric that lives, and this theory takes such a wish seriously.\n\nIt also explains why she mixes nerves with sea animals. Her point is not that the human being is the crown of nature. The same branches grow in the brain and on the sea floor.\n\nThere are limits. Barad writes about reality itself, and a couture show is a small and expensive part of it. And a dress does not decide anything, however alive it looks. Somebody in Amsterdam sewed it for many weeks."
+  },
+  "vibes": [
+    "animals and nature",
+    "new technology",
+    "handcraft",
+    "grand evening gowns",
+    "unexpected materials"
+  ],
+  "photo_credit": "Alessandro Lucioni / Gorunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/iris-van-herpen/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Iris van Herpen Spring 2020 Couture Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/iris-van-herpen",
+      "date": "2020-01-20",
+      "author": "Amy Verner"
+    },
+    {
+      "title": "Iris van Herpen Spring 2020 Couture, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2020-couture/iris-van-herpen/slideshow/collection"
+    },
+    {
+      "title": "Iris van Herpen on Couture, the Metaverse and Making Dresses From Algae",
+      "publication": "WWD via Yahoo",
+      "type": "interview",
+      "url": "https://www.yahoo.com/now/iris-van-herpen-couture-metaverse-040135594.html",
+      "date": "2022"
+    },
+    {
+      "title": "Iris van Herpen on her fall 2022 couture show in Paris",
+      "publication": "W Magazine",
+      "type": "interview",
+      "url": "https://www.wmagazine.com/fashion/iris-van-herpen-couture-fall-2022-paris-interview",
+      "date": "2022"
+    },
+    {
+      "title": "Meeting the Universe Halfway, publisher page",
+      "publication": "Duke University Press",
+      "type": "book",
+      "url": "https://www.dukeupress.edu/meeting-the-universe-halfway",
+      "author": "Karen Barad",
+      "date": "2007"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-homme-ss19",
+  "title": "Dior Homme SS 2019",
+  "subtitle": "The first show by Kim Jones",
+  "year": 2019,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Kim Jones began at Dior with a giant bear made of 70,000 flowers and with suits as light as shirts. He took flowers, toile and the saddle bag from the women's side of the house and gave them to men.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-01.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 37,
+          "label": "Cream Front",
+          "description": "A wide cream panel wraps over and closes at the side."
+        },
+        {
+          "x": 33,
+          "y": 34,
+          "label": "Striped Sleeve",
+          "description": "The sleeves have fine stripes like a summer shirt."
+        },
+        {
+          "x": 48,
+          "y": 70,
+          "label": "Loose Trousers",
+          "description": "The cream trousers fall softly and break on the shoe."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-02.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 28,
+          "label": "Thin Overshirt",
+          "description": "One sees the shirt through the thin pale blue fabric."
+        },
+        {
+          "x": 57,
+          "y": 40,
+          "label": "Metal Buckle",
+          "description": "A metal buckle with the two letters closes the belt."
+        },
+        {
+          "x": 49,
+          "y": 90,
+          "label": "Light Boots",
+          "description": "Sand coloured boots keep the blue on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-03.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Chain Necklace",
+          "description": "A heavy chain with the letters lies around the neck."
+        },
+        {
+          "x": 44,
+          "y": 35,
+          "label": "Thin Jacket",
+          "description": "The striped jacket is as light as a shirt."
+        },
+        {
+          "x": 31,
+          "y": 62,
+          "label": "Flying Coat",
+          "description": "The long thin coat opens and moves with the air."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 25,
+          "label": "Crossed Lapel",
+          "description": "The lapel runs in one line over the chest."
+        },
+        {
+          "x": 45,
+          "y": 38,
+          "label": "One Button",
+          "description": "A single button at the side holds the whole jacket."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Brown Wool",
+          "description": "The wide trousers use the same quiet brown wool."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-05.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 30,
+          "label": "Worn Leather",
+          "description": "The brown leather looks as if somebody had inherited it."
+        },
+        {
+          "x": 52,
+          "y": 42,
+          "label": "Black Belt",
+          "description": "A black belt with the metal letters marks the waist."
+        },
+        {
+          "x": 53,
+          "y": 55,
+          "label": "Striped Shorts",
+          "description": "Wide shorts have the same stripes as the shirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Silk Shirt",
+          "description": "A wide striped silk shirt is worn without a jacket."
+        },
+        {
+          "x": 54,
+          "y": 42,
+          "label": "Thin Dark Belt",
+          "description": "A thin dark belt divides the two light colours."
+        },
+        {
+          "x": 32,
+          "y": 69,
+          "label": "Large Travel Bag",
+          "description": "The soft dark bag hangs on a broad strap."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-07.jpg",
+      "hotspots": [
+        {
+          "x": 42,
+          "y": 20,
+          "label": "Bag Straps",
+          "description": "Two straps show that a bag is worn behind."
+        },
+        {
+          "x": 56,
+          "y": 33,
+          "label": "Drawn Landscape",
+          "description": "Small grey trees and figures cover the short jacket."
+        },
+        {
+          "x": 51,
+          "y": 63,
+          "label": "White Trousers",
+          "description": "The simple white trousers are turned up at the boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 7,
+          "label": "Cap with Buckle",
+          "description": "The metal letters sit on the front of the cap."
+        },
+        {
+          "x": 51,
+          "y": 30,
+          "label": "Sleeveless Shirt",
+          "description": "The printed shirt has no sleeves and an open collar."
+        },
+        {
+          "x": 35,
+          "y": 72,
+          "label": "Punched Bag",
+          "description": "Small round holes make a pattern in the black bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-09.jpg",
+      "hotspots": [
+        {
+          "x": 56,
+          "y": 29,
+          "label": "Pink Jacket",
+          "description": "The pale pink jacket is long, loose and double buttoned."
+        },
+        {
+          "x": 50,
+          "y": 67,
+          "label": "Pink Trousers",
+          "description": "The trousers fall wide in exactly the same pink."
+        },
+        {
+          "x": 44,
+          "y": 87,
+          "label": "Pink Sneakers",
+          "description": "Even the thick sneakers keep to the one colour."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-10.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 35,
+          "label": "Trench Coat",
+          "description": "The beige coat has large collars and hangs open."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Spotted Shirt",
+          "description": "Soft violet spots cover the thin knitted top."
+        },
+        {
+          "x": 29,
+          "y": 72,
+          "label": "Two Coloured Bag",
+          "description": "Broad dark straps frame the round white bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-11.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 30,
+          "label": "Feather Pattern",
+          "description": "The pattern on the yellow top runs like wet feathers."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Saddle Bag",
+          "description": "The small grey saddle bag sits on the belt."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Yellow Trousers",
+          "description": "Bright yellow trousers have a sharp ironed line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-12.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 7,
+          "label": "White Cap",
+          "description": "A white cap carries the same metal letters in front."
+        },
+        {
+          "x": 51,
+          "y": 31,
+          "label": "Flowered Silk",
+          "description": "Red and violet flowers are spread over the white shirt."
+        },
+        {
+          "x": 52,
+          "y": 66,
+          "label": "Cream Trousers",
+          "description": "Plain cream trousers give the flowers some rest."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-13.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 20,
+          "label": "Flowered Collar",
+          "description": "A printed shirt looks out above the clear jacket."
+        },
+        {
+          "x": 52,
+          "y": 39,
+          "label": "Flowers under Plastic",
+          "description": "Small feather flowers lie under a clear plastic skin."
+        },
+        {
+          "x": 57,
+          "y": 65,
+          "label": "Zipped Trousers",
+          "description": "Zips run around the knees of the grey trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-14.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 30,
+          "label": "Dark Flowers",
+          "description": "Red and yellow flowers glow on the black shirt."
+        },
+        {
+          "x": 66,
+          "y": 31,
+          "label": "White Bands",
+          "description": "Broad white bands cross the sleeve like tape."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Cropped Trousers",
+          "description": "The black trousers stop above the heavy boots."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-15.jpg",
+      "hotspots": [
+        {
+          "x": 62,
+          "y": 23,
+          "label": "Embroidered Bee",
+          "description": "Yellow bees are sewn onto the black jacket."
+        },
+        {
+          "x": 58,
+          "y": 33,
+          "label": "Strap Across",
+          "description": "A black strap runs over the chest to a small bag."
+        },
+        {
+          "x": 50,
+          "y": 66,
+          "label": "Bees on Trousers",
+          "description": "The bees fly on down to the turned up hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-ss19/dior-homme-ss19-16.jpg",
+      "hotspots": [
+        {
+          "x": 58,
+          "y": 27,
+          "label": "Wide Lapel",
+          "description": "The dark lapel crosses deep over the chest."
+        },
+        {
+          "x": 46,
+          "y": 38,
+          "label": "Side Button",
+          "description": "One button sits far on the side of the jacket."
+        },
+        {
+          "x": 53,
+          "y": 69,
+          "label": "Straight Trousers",
+          "description": "Wide black trousers fall over very chunky sneakers."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "Kim Jones",
+    "era": "2010s",
+    "politics": "Gender & Fluidity",
+    "theories": "Narrative Curation",
+    "gender": "Menswear",
+    "materials": "Silk & Satin | Wool & Tweed | Plastics, Vinyl & Rubber",
+    "geography": "Paris",
+    "anatomy": "Membrane and Transparency",
+    "format": "Immersive Set",
+    "moment": "New Creative Director"
+  },
+  "notes": {
+    "provenance": "Kim Jones showed his first collection for Dior Homme in Paris on 23 June 2018, in the barracks of the Republican Guard. In the middle stood a figure ten metres high, made by the American artist KAWS. It was a cartoon bear dressed as Christian Dior, with his dog Bobby in his arm, and it was covered with about 70,000 roses and peonies. In the photographs one sees only its pink feet.\n\nPrince Nikolai of Denmark walked first.\n\nJones had looked at the private life of Christian Dior, at his houses, his garden and his dishes. The flowers on some clothes come from a dinner service. They were made of feathers and lay under a clear plastic skin. There was toile de Jouy, the French fabric with small drawn scenes, and a bee that the house had used in 1955. The suits were light and closed at the side with a single button.\n\nJones also brought friends. Yoon Ahn made the jewellery and Matthew Williams the metal buckles with the letters C and D. The saddle bag, until then a bag for women, came as a belt bag and on the back.\n\nLater the line was called Dior Men. Jones stayed seven years.\n\nThere are 49 photographs. We chose 16.",
+    "strategy": "Dior owned one of the best known names in fashion, and half of mankind could hardly buy anything from it except a black suit and a perfume. This was the gap.\n\nThe plan had three parts. First, take the signs that women already pay for and give them to men. The saddle bag is the clearest case. It needed no new idea, only a longer strap. Second, offer a small way in. A cap, a pair of sneakers, a ring or a belt with a buckle costs less than a jacket and is worn every day. Third, make friends with an artist whose figures people queue for. The bear was on every phone before the last model had left.\n\nThe results are hard to read, because the owner does not publish them for this line. Dior Couture had a very good first year inside the group in 2018, and the whole division for fashion and leather goods sold for 18.5 billion euros, 15 percent more than before on its own count. In the following year the company said that the change in men's fashion was paying off, and it named the bag for men.\n\nSo we have no number for the line, but we have a signal. A group of this size does not praise something small by accident.\n\nOur verdict is that this was one of the best planned first shows of its decade. It sold softness to men by attaching a metal buckle to it. And the house kept Jones for seven years, which in this job is a small eternity.",
+    "critique": "The jacket in look 1 explains the whole idea. It is half suit and half summer. Pale blue panels, sleeves with fine stripes and a broad cream front that wraps to one side like a dressing gown. It is serious enough for a wedding and soft enough for the sofa.\n\nJones is at his best when he is light. Look 3 is a striped coat so thin that the wind carries it off. Look 13 puts small feather flowers under clear plastic, like something one found in an old book. We could look at this jacket for a long time. Look 9, a pink suit with pink sneakers, is charming because nobody makes a joke about the colour.\n\nOther things are there to be sold, and they know it. In look 11 a grey saddle bag sits on the belt of bright yellow trousers. It is a very good bag and a very odd hip. The caps with the large buckle in look 8 and look 12 say mainly what they cost.\n\nThe set worries us a little. A pink bear of ten metres is hard to compete with, and a few plain outfits do not even try. One has the feeling of guests who stand next to a loud uncle.\n\nStill, this is a first show with a clear voice. Dior for men had been thin, black and rather sad for years. Here somebody opened a window to the garden. That flowers on a man still counted as news in 2018 says more about men than about flowers.",
+    "theory": "Why do we give flowers? The British anthropologist Jack Goody wrote a big book about this, The Culture of Flowers, from 1993. We have not read it. We read a long review in a British weekly, and the writer of it was not convinced by everything.\n\nGoody compares many countries and centuries. In his view flowers are never just nature. People need gardens, time and money to grow something that one cannot eat. So flowers go together with wealth. Rome loved them. In the early Middle Ages much of this culture in Europe disappeared, and later it came back. In the nineteenth century there were even little books with a language of flowers. A certain rose was supposed to mean a certain feeling. But the books did not agree with each other, and a lover who trusted the wrong one had a problem.\n\nWe still do this. A red rose on a first date is a sentence, and a cactus is another one.\n\nAt Dior the flower is exactly this mix of money and message. The bear has 70,000 of them, which will be dead in a week. Only a rich house can waste so much in such a friendly way. In look 12 and look 13 the same roses move to a shirt and a jacket, and there they say something new. For a long time the flower was written into the women's half of the wardrobe. Goody's history helps us to see that no flower ever decided that.\n\nThere is a limit. The review doubts some of his evidence and finds his big lines too simple. We share the caution. A man in a flowered shirt may not be a sign of a changing culture. Perhaps it was just hot in Paris."
+  },
+  "vibes": [
+    "first show at a house",
+    "flowers",
+    "relaxed tailoring",
+    "collaborations",
+    "art and artists"
+  ],
+  "photo_credit": "Yannis Vlamos / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/dior-homme/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Dior Homme Spring 2019 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/dior-homme",
+      "date": "2018-06-23",
+      "author": "Sarah Mower"
+    },
+    {
+      "title": "Dior Homme Spring 2019, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2019-menswear/dior-homme/slideshow/collection"
+    },
+    {
+      "title": "Kim Jones lightens up Dior with star-studded debut",
+      "publication": "FashionUnited",
+      "type": "review",
+      "url": "https://fashionunited.com/news/fashion/kim-jones-lightens-up-dior-with-star-studded-debut/2018062421929",
+      "date": "2018-06-24"
+    },
+    {
+      "title": "How Kim Jones made menswear couture at Dior Men",
+      "publication": "Hypebeast",
+      "type": "article",
+      "url": "https://hypebeast.com/2025/2/dior-men-how-kim-jones-made-menswear-couture-feature",
+      "date": "2025-02"
+    },
+    {
+      "title": "Record results for LVMH in 2018",
+      "publication": "LVMH",
+      "type": "press-release",
+      "url": "https://www.lvmh.com/en/publications/record-results-for-lvmh-in-2018",
+      "date": "2019-01"
+    },
+    {
+      "title": "LVMH's creative reshuffles pay off",
+      "publication": "The Business of Fashion",
+      "type": "article",
+      "url": "https://www.businessoffashion.com/news/finance/lvmhs-creative-reshuffles-pay-off/",
+      "date": "2019"
+    },
+    {
+      "title": "The primrose path, review of The Culture of Flowers by Jack Goody",
+      "publication": "The Spectator",
+      "type": "review",
+      "url": "https://archive.spectator.co.uk/article/1st-may-1993/32/the-primrose-path",
+      "date": "1993-05-01"
+    }
+  ]
+}

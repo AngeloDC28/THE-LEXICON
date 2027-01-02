@@ -1,0 +1,465 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "arora-ss12",
+  "title": "Manish Arora SS 2012",
+  "subtitle": "Parrots, neon and a festival",
+  "year": 2012,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Manish Arora filled a Paris runway with golden café tables, green birds, shining silver and neon pink. Much of the handwork was done in India. The clothes are cheerful, and they ask who decides where the centre of fashion is.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-01.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 16,
+          "label": "High Collar",
+          "description": "Stiff rings stand around the neck like a cage."
+        },
+        {
+          "x": 53,
+          "y": 30,
+          "label": "Lungs Outside",
+          "description": "Cut bands draw lungs and ribs over the body."
+        },
+        {
+          "x": 51,
+          "y": 55,
+          "label": "Sand Trousers",
+          "description": "Simple sand coloured trousers leave all attention to the top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-02.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 23,
+          "label": "Golden Net",
+          "description": "A golden net lies over the plain top."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Metal Belt",
+          "description": "A wide shining belt marks the high waist."
+        },
+        {
+          "x": 51,
+          "y": 60,
+          "label": "Copper Skirt",
+          "description": "Copper lines wind over the long gathered skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-03.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 16,
+          "label": "Green Birds",
+          "description": "Small green birds with open wings sit on the shoulder."
+        },
+        {
+          "x": 51,
+          "y": 33,
+          "label": "Ribbed Top",
+          "description": "Thin black bands make a top like a cage."
+        },
+        {
+          "x": 50,
+          "y": 57,
+          "label": "Green Trousers",
+          "description": "Bright green trousers pick up the colour of the birds."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-04.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 24,
+          "label": "Shining Silver",
+          "description": "The silver surface turns pink, green and blue."
+        },
+        {
+          "x": 53,
+          "y": 52,
+          "label": "Winding Lines",
+          "description": "Fine lines wind around the narrow skirt like paths."
+        },
+        {
+          "x": 49,
+          "y": 87,
+          "label": "Silver Cuffs",
+          "description": "Wide silver cuffs are fastened above the sandals."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-05.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 18,
+          "label": "Raised Collar",
+          "description": "The wide collar stands away from the neck."
+        },
+        {
+          "x": 49,
+          "y": 48,
+          "label": "Silver Coat Dress",
+          "description": "The stiff dress opens below the waist like a bell."
+        },
+        {
+          "x": 46,
+          "y": 81,
+          "label": "Glitter Trousers",
+          "description": "Narrow silver trousers glitter below the stiff dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-06.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 26,
+          "label": "Green Panel",
+          "description": "A green panel runs straight down from the shoulder."
+        },
+        {
+          "x": 57,
+          "y": 46,
+          "label": "Black Panel",
+          "description": "Beside it a black panel makes the dress narrow."
+        },
+        {
+          "x": 35,
+          "y": 57,
+          "label": "Flared Side",
+          "description": "The sides open into green corners at the hem."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Golden Top",
+          "description": "The top is covered with fine golden lines."
+        },
+        {
+          "x": 50,
+          "y": 36,
+          "label": "Gathered Waist",
+          "description": "The long skirt is gathered at the waist by hand."
+        },
+        {
+          "x": 50,
+          "y": 62,
+          "label": "Green Sequins",
+          "description": "Green and golden sequins run down like rain."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 17,
+          "label": "Small Collar",
+          "description": "A round pink collar closes the dress at the neck."
+        },
+        {
+          "x": 48,
+          "y": 28,
+          "label": "Pink Band",
+          "description": "A plain pink band crosses the patterned chest."
+        },
+        {
+          "x": 48,
+          "y": 45,
+          "label": "Mirrored Pattern",
+          "description": "The embroidery is the same on the left and the right."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-09.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 40,
+          "label": "Printed Sleeve",
+          "description": "The pink sleeve slowly fills with small pictures."
+        },
+        {
+          "x": 51,
+          "y": 29,
+          "label": "Picture Shirt",
+          "description": "Faces and flowers are mixed on the silk shirt."
+        },
+        {
+          "x": 48,
+          "y": 60,
+          "label": "Picture Trousers",
+          "description": "The narrow trousers carry even more small scenes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-10.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 19,
+          "label": "Pointed Shoulder",
+          "description": "The shoulders end in sharp points like a roof."
+        },
+        {
+          "x": 39,
+          "y": 33,
+          "label": "Pink Point",
+          "description": "A pink triangle stands out from the waist."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Pink Trousers",
+          "description": "The neon pink becomes paler towards the foot."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-11.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 19,
+          "label": "Red Feathers",
+          "description": "Red feathers make a collar around the shoulders."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "Folded Peplum",
+          "description": "Stiff bands stand out around the hips like a shelf."
+        },
+        {
+          "x": 51,
+          "y": 65,
+          "label": "Patterned Trousers",
+          "description": "The trousers repeat the pattern of the small top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-12.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 16,
+          "label": "White Collar",
+          "description": "A clean white collar stands up around the neck."
+        },
+        {
+          "x": 41,
+          "y": 29,
+          "label": "Large Blossoms",
+          "description": "Red and black blossoms are embroidered on the white jacket."
+        },
+        {
+          "x": 50,
+          "y": 55,
+          "label": "Waved Lines",
+          "description": "Black and yellow waves run around the narrow skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-13.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 23,
+          "label": "White Top",
+          "description": "The top of the blouse stays almost empty."
+        },
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Coloured Edge",
+          "description": "At the waist the embroidery becomes dense and wild."
+        },
+        {
+          "x": 51,
+          "y": 66,
+          "label": "Neon and Flowers",
+          "description": "Dark flowers grow up the neon yellow trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-14.jpg",
+      "hotspots": [
+        {
+          "x": 59,
+          "y": 20,
+          "label": "Large Brooch",
+          "description": "A bright embroidered flower sits at the shoulder."
+        },
+        {
+          "x": 51,
+          "y": 37,
+          "label": "Laughing Faces",
+          "description": "A photograph of laughing people covers the wide top."
+        },
+        {
+          "x": 47,
+          "y": 64,
+          "label": "Photo Trousers",
+          "description": "The short trousers show the same crowd again."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-15.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 21,
+          "label": "Pointed Collar",
+          "description": "The wide collar lies flat and ends in a point."
+        },
+        {
+          "x": 57,
+          "y": 34,
+          "label": "Violet Photo",
+          "description": "A violet panel colours one half of the photograph."
+        },
+        {
+          "x": 50,
+          "y": 58,
+          "label": "Neon Yellow",
+          "description": "Plain neon yellow trousers stand against the grey picture."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/arora-ss12/arora-ss12-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Pink Triangle",
+          "description": "A bright pink triangle points down from the neck."
+        },
+        {
+          "x": 56,
+          "y": 55,
+          "label": "Green Face",
+          "description": "A face in neon green fills the lower part."
+        },
+        {
+          "x": 54,
+          "y": 87,
+          "label": "Golden Boots",
+          "description": "Golden open boots glitter below the long dress."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Manish Arora",
+    "designer": "Manish Arora",
+    "era": "2010s",
+    "politics": "Globalisation & Mixed Cultures",
+    "theories": "Globalisation and Diaspora | Post-Colonial Critique",
+    "gender": "Womenswear",
+    "materials": "Sequins, Crystals & Shine | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Geometric Abstraction",
+    "format": "Immersive Set"
+  },
+  "notes": {
+    "provenance": "Manish Arora comes from India. He started his label there in 1997, showed in London from 2005 and in Paris from 2007, and became a member of the French fashion federation in 2009. This collection was shown in Paris on 28 September 2011. A few days later he was going to show his first collection as designer of Paco Rabanne, so he had two shows in one week.\n\nThe runway looked like a café. There were small golden tables with plates and cups, and the actress Rossy de Palma opened the show.\n\nThe clothes began in copper and gold and then went to silver, green, pink and neon yellow. There were simple shapes that remind one of couture from the sixties, with shining pieces sewn on top. Sequins lay like the scales on a butterfly wing. One print came from a photograph by Robert Altman of a festival in 1970. It shows people who laugh and clap, and it was printed on stiff coats, tops and narrow trousers.\n\nArora has explained that he works with embroidery because he comes from India. Parts of his clothes were cut with a laser there and sent to Paris.\n\nThere are 48 photographs of the show. We chose 16. They exist only in a smaller size.",
+    "strategy": "Arora had an advantage that no house in Paris could copy quickly. He had his own hands in India. Embroidery that costs a fortune in France can be made there for less, by people who have learned it from their parents. So he could offer very rich clothes at a price that was high and not impossible.\n\nAround 2011 the plan was to grow in all directions. He talked about many new shops around the world. He took the job at Paco Rabanne, which made his name known to people who had never bought an Indian label. He opened a shop in Paris in 2014 and three in China a few years later.\n\nThe weak point is in the clothes themselves. A dress with a hundred colours is a party, and most people have few parties. The simple trousers in neon pink and yellow in this show look like an answer to that. They are easy, cheap to make and easy to sell beside a magnificent top.\n\nIt did not last. The company was in liquidation in 2020, after former employees and partners had gone to court about unpaid wages and bills. We know this from a later report, and it also gives another year for the beginning of the label than the fashion council does.\n\nOur verdict is mixed. The idea of bringing Indian handwork to Paris under its own name was right and important. The growth was faster than the money. And the people who had sewn the glitter should have been the first to be paid.",
+    "critique": "Some designers add a little colour. Arora adds it until there is no room left, and then he adds a parrot.\n\nLook 3 is the one everybody remembers. Green birds sit on the shoulders and around the neck of a black top made of thin ribs, as if the wearer were a friendly tree. It is absurd, and it is built with great care. Look 1 is stranger. A top of finely cut bands shows lungs and ribs on the outside. We had to look twice, and we were a little proud when we found the heart of it.\n\nThe calm pieces surprise us more. Look 6 is a simple flared dress of green, black and silver panels that a neat lady could have worn to lunch in 1965. Look 4 and look 5 in shining silver change their colour with each step, like oil on water.\n\nIn look 14 to look 16 laughing faces from a festival cover coats and tops. The photograph is full of joy, and the cut is strict. This is a good argument, because without the strict cut the joy would be a poster.\n\nNot everything needs to be there. Look 9 has so many pictures that none of them can speak. The neon trousers in look 10 and look 15 are fun for one summer and may be hard to explain in the next one.\n\nBut we left these pictures in a better mood than we came. In fashion this is not as common as one might think.",
+    "theory": "Dipesh Chakrabarty is a historian of modern India. In 2000 he published Provincializing Europe. We read an academic review of the book and the description by its publisher, not the book itself.\n\nChakrabarty is annoyed by a certain way of telling history. It says that modern life began in Europe and then arrived elsewhere, always a bit late. He calls it first in Europe and then elsewhere. In this story India sits in a waiting room. It can only become what Europe already is. He does not want to throw European ideas away. He uses them himself. He wants to show that they also come from one place, from a province, and that they can be renewed from the edges.\n\nIt is like a cook who says that there is food, and that there is also foreign food. To everybody else in the world his own soup is the foreign one.\n\nFashion tells exactly this story. Paris is fashion, and the rest is called ethnic or exotic. Arora answers it without a speech. In look 12 and look 13 a French shape from the sixties carries embroidery in full colour, and it is hard to say which of the two is the guest. The handwork is not a souvenir here. It holds the dress together, because without it there would only be a plain white jacket.\n\nThe café on the runway helps. Paris is turned into a stage set, as others have so often done with India.\n\nThere is a limit. Arora still had to come to Paris to be seen, and the federation that accepted him is French. One can show that the centre is a province and still need its address. Chakrabarty would probably not be surprised."
+  },
+  "vibes": [
+    "bold colour",
+    "handcraft",
+    "clashing mixes",
+    "pictures on clothes",
+    "animals and nature"
+  ],
+  "photo_credit": "Yannis Vlamos / GoRunway.com",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2012-ready-to-wear/manish-arora/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Manish Arora Spring 2012 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2012-ready-to-wear/manish-arora",
+      "date": "2011-09-28",
+      "author": "Meenal Mistry"
+    },
+    {
+      "title": "Manish Arora Spring 2012, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2012-ready-to-wear/manish-arora/slideshow/collection"
+    },
+    {
+      "title": "Paris Fall 2011: Manish Arora",
+      "publication": "Interview Magazine",
+      "type": "interview",
+      "url": "https://interviewmagazine.com/fashion/paris-fall-2011-manish-arora",
+      "date": "2011"
+    },
+    {
+      "title": "Manish Arora",
+      "publication": "Fashion Design Council of India",
+      "type": "article",
+      "url": "https://fdci.org/member/manish-arora/"
+    },
+    {
+      "title": "Manish Arora targets aggressive global expansion",
+      "publication": "Retail4Growth",
+      "type": "article",
+      "url": "https://www.retail4growth.com/news/manish-arora-targets-aggressive-global-expansion-3970"
+    },
+    {
+      "title": "For fashion designer Manish Arora, all that glitters is not gold",
+      "publication": "Deccan Herald",
+      "type": "article",
+      "url": "https://www.deccanherald.com/india/for-fashion-designer-manish-arora-all-that-glitters-is-not-gold-916500.html",
+      "date": "2020"
+    },
+    {
+      "title": "Dipesh Chakrabarty's Provincializing of Europe",
+      "publication": "Not Even Past, University of Texas at Austin",
+      "type": "review",
+      "url": "https://notevenpast.org/dipesh-chakrabartys-provincializing-of-europe/"
+    },
+    {
+      "title": "Provincializing Europe: Postcolonial Thought and Historical Difference",
+      "publication": "Princeton University Press",
+      "type": "book",
+      "url": "https://press.princeton.edu/books/paperback/9780691299358/provincializing-europe",
+      "author": "Dipesh Chakrabarty"
+    }
+  ]
+}

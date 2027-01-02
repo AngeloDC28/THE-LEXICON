@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "gypsy-sport-ss18",
+  "title": "Gypsy Sport SS 2018",
+  "subtitle": "A show on the square, without asking",
+  "year": 2018,
+  "season": "SS",
+  "published": "2027-01-02",
+  "summary_plain": "Rio Uribe held this show on a public square in Paris, for everybody who happened to be there. Almost all the clothes came from old things, such as jeans, jerseys, blankets and number plates. Young people from the city wore them.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-01.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 20,
+          "label": "Silver Necklace",
+          "description": "A wide silver necklace sits inside the open collar."
+        },
+        {
+          "x": 48,
+          "y": 37,
+          "label": "Orange Belt",
+          "description": "A bright belt like a strap hangs down to the knee."
+        },
+        {
+          "x": 74,
+          "y": 58,
+          "label": "Long Cuffs",
+          "description": "The cuffs are far too long and hang open."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-02.jpg",
+      "hotspots": [
+        {
+          "x": 39,
+          "y": 24,
+          "label": "Printed Sleeve",
+          "description": "Short round sleeves come from a black and white fabric."
+        },
+        {
+          "x": 52,
+          "y": 46,
+          "label": "Holes in Denim",
+          "description": "Many small holes make the old denim look like lace."
+        },
+        {
+          "x": 71,
+          "y": 55,
+          "label": "Bread in Hand",
+          "description": "The model carries pastry as others carry a small bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-03.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 37,
+          "label": "Gathered Waist",
+          "description": "Small folds pull the printed fabric together at the waist."
+        },
+        {
+          "x": 58,
+          "y": 58,
+          "label": "Written Characters",
+          "description": "Black characters and red stamps cover the pale cloth."
+        },
+        {
+          "x": 54,
+          "y": 94,
+          "label": "Pink Sneakers",
+          "description": "Thick pink sneakers belong to the street and not the stage."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-04.jpg",
+      "hotspots": [
+        {
+          "x": 55,
+          "y": 31,
+          "label": "Joined T-Shirts",
+          "description": "Parts of several T-shirts are sewn together over the chest."
+        },
+        {
+          "x": 69,
+          "y": 42,
+          "label": "Green Half",
+          "description": "One side of the top is a wide green jersey."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Purple Shorts",
+          "description": "Small purple shorts show under the long top."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-05.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 16,
+          "label": "Neon Ruffle",
+          "description": "Thin neon fabric is folded around the neck like a flower."
+        },
+        {
+          "x": 36,
+          "y": 36,
+          "label": "Sports Sleeve",
+          "description": "The sleeve of a sports shirt ends in a ruffle."
+        },
+        {
+          "x": 56,
+          "y": 71,
+          "label": "Denim Frill",
+          "description": "A frill of old denim finishes the long shorts."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-06.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 38,
+          "label": "Shirt in Strips",
+          "description": "A printed T-shirt is cut in strips and joined again."
+        },
+        {
+          "x": 34,
+          "y": 43,
+          "label": "Thin Sleeves",
+          "description": "Long lilac sleeves of thin fabric hang over the hands."
+        },
+        {
+          "x": 49,
+          "y": 70,
+          "label": "Black Jeans",
+          "description": "Wide black jeans keep the picture on the ground."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-07.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 38,
+          "label": "Crochet Squares",
+          "description": "Many coloured squares of wool make the coat with its hood."
+        },
+        {
+          "x": 44,
+          "y": 66,
+          "label": "Woolly Fringe",
+          "description": "Black fringes hang from the edge like on a sofa blanket."
+        },
+        {
+          "x": 72,
+          "y": 70,
+          "label": "Shopping Bag",
+          "description": "Bread and green celery look out of a plastic bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-08.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Collage Shirt",
+          "description": "Printed scraps of many origins form one large shirt."
+        },
+        {
+          "x": 51,
+          "y": 49,
+          "label": "Red Bands",
+          "description": "Red bands cross each other like tape on a parcel."
+        },
+        {
+          "x": 31,
+          "y": 50,
+          "label": "Patched Cuff",
+          "description": "The cuff shows another print than the sleeve."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-09.jpg",
+      "hotspots": [
+        {
+          "x": 64,
+          "y": 25,
+          "label": "Joined Shirts",
+          "description": "Old black and purple T-shirts make one short top."
+        },
+        {
+          "x": 32,
+          "y": 70,
+          "label": "Flying Scarf",
+          "description": "A large silk scarf follows the model like a flag."
+        },
+        {
+          "x": 66,
+          "y": 46,
+          "label": "Knotted Scarves",
+          "description": "More old silk scarves are knotted into a skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-10.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 30,
+          "label": "Tied Shirt",
+          "description": "A blue checked shirt is knotted over the chest."
+        },
+        {
+          "x": 55,
+          "y": 42,
+          "label": "White Shirt Front",
+          "description": "Below it the front of a striped shirt hangs down."
+        },
+        {
+          "x": 51,
+          "y": 64,
+          "label": "Rust Net",
+          "description": "Thin rust coloured fabric falls over green net."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-11.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 8,
+          "label": "Pink Woolly Hat",
+          "description": "The tall pink hat stands up like a candle."
+        },
+        {
+          "x": 51,
+          "y": 36,
+          "label": "Denim Top",
+          "description": "Old jeans become a short top without one shoulder."
+        },
+        {
+          "x": 36,
+          "y": 73,
+          "label": "Number Plate Bag",
+          "description": "A blue car plate makes one side of the bag."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-12.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Blue Logo",
+          "description": "Three letters stand in a blue square on the shirt."
+        },
+        {
+          "x": 55,
+          "y": 39,
+          "label": "Lace Seam",
+          "description": "Torn white lace joins the T-shirt and the checks."
+        },
+        {
+          "x": 47,
+          "y": 60,
+          "label": "Open Skirt",
+          "description": "The checked skirt opens high and shows a sports sock."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-13.jpg",
+      "hotspots": [
+        {
+          "x": 54,
+          "y": 30,
+          "label": "Shirt without Sleeves",
+          "description": "Dark checks cover a shirt that lost its sleeves."
+        },
+        {
+          "x": 41,
+          "y": 44,
+          "label": "Loose Sleeve",
+          "description": "The sleeve is worn separately below the elbow."
+        },
+        {
+          "x": 56,
+          "y": 62,
+          "label": "Green Checks",
+          "description": "Trousers in green checks are loose and end early."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-14.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 7,
+          "label": "Wire Crown",
+          "description": "Small objects hang on wires around the hair."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "label": "Red Seven",
+          "description": "A large red number stands on the football jersey."
+        },
+        {
+          "x": 32,
+          "y": 53,
+          "label": "Lace Cuffs",
+          "description": "White lace frills turn the jersey into a dress."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-15.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 31,
+          "label": "Net Jersey",
+          "description": "Large letters shine through the net and white lace."
+        },
+        {
+          "x": 47,
+          "y": 54,
+          "label": "Pieces of Lace",
+          "description": "Torn lace hangs over the skirt in long strips."
+        },
+        {
+          "x": 41,
+          "y": 68,
+          "label": "Checked Strips",
+          "description": "Short strips of many shirts make the open skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/gypsy-sport-ss18/gypsy-sport-ss18-16.jpg",
+      "hotspots": [
+        {
+          "x": 52,
+          "y": 22,
+          "label": "Denim Collar",
+          "description": "A blue collar with beads closes around the neck."
+        },
+        {
+          "x": 52,
+          "y": 43,
+          "label": "Number Plates",
+          "description": "Coloured car plates are joined in straight rows."
+        },
+        {
+          "x": 52,
+          "y": 62,
+          "label": "Metal Hem",
+          "description": "The lowest row moves freely and must be loud."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Gypsy Sport",
+    "designer": "Rio Uribe",
+    "era": "2010s",
+    "politics": "Queer & Subculture | Ecology & Resources",
+    "theories": "Subcultural Resistance Theory",
+    "gender": "Unisex & Non-Binary",
+    "materials": "Recycled & Found Materials | Denim | Prints, Checks & Patchwork",
+    "geography": "Paris",
+    "anatomy": "Deconstructed Assembly",
+    "format": "Street Show"
+  },
+  "notes": {
+    "provenance": "Gypsy Sport is a label from New York. At the end of September 2017 its designer Rio Uribe came to Paris and held a show on the Place de la République. The large square is a place for skaters, demonstrations and people with time. There was no tent and no invitation that mattered. Who stood there was a guest. The label had begun in the same way some years before, in Washington Square Park in New York.\n\nUribe found many of his models in Paris, among young people who meet near the river. About 99 percent of the clothes were made from used things. There were old jeans, sports jerseys, scarves, posters from the underground and car number plates. One white dress was a football jersey with the name of Colin Kaepernick, the player who knelt during the national anthem. Crochet pieces came from Uribe's grandmother.\n\nSome of the same clothes were later photographed in Los Angeles with his friends.\n\nThe word in the name is used as an insult against Roma and Sinti in many countries. In 2023, for its tenth anniversary, the label said that it would give the name up. We write the name here because it was the name of the show.\n\nThere are 38 photographs. We chose 16 and left out bare chests and transparent looks.",
+    "strategy": "What does a show cost if the hall is a public square, the fabric is old and the audience is walking by? Very little, and that is the first point. Uribe did not have the money for a palace, so he took the best address in the city that is free.\n\nThe second point is attention. In the week of the great French houses a small American label usually disappears. A parade between skateboards and policemen does not.\n\nThe third point is the difficult one. Clothes from old things are single pieces. The number plates of one dress cannot be ordered in six sizes. A shop wants the same jacket forty times, and a grandmother has only so many blankets. Such a collection is therefore a picture of the label and not a list of products. The income probably has to come from simpler things, such as T-shirts and caps.\n\nWe found no sales figures, so we cannot say if it worked. We can say that the label was still there in 2023 and could celebrate ten years, which many richer houses never reach.\n\nChanging the name after ten years was brave as a business step. A name is often the most expensive thing that a small label owns. Our verdict is that Uribe built a community first and a company second. It is the slower way, and on a square with good music it may be the better one.",
+    "critique": "Clean clothes made from old ones often look sorry for themselves. These do not. They look as if they had been waiting for this evening.\n\nLook 16 is the hit. Number plates from many cars are joined into a short dress, and with every step they must have sounded like a kitchen drawer. It is funny, and it is also very well built. The plates lie in neat rows like the scales of an expensive handbag.\n\nLook 7 is our favourite. A crochet blanket of many small squares is folded into a coat with a hood. Bread and a bunch of celery look out of a plastic bag. This is a person coming home from the market in the best coat of the city. No great house showed a better picture of Paris in that week.\n\nLook 11 makes a whole suit out of light jeans, off one shoulder, with a number plate as a bag. Look 14 turns a football jersey into a dress with lace at the sleeves. The jersey is a political sentence, and the lace says it politely.\n\nNot everything survives the walk. Look 12 and look 13 are good shirts that were cut once too often. One sees the scissors before one sees the idea.\n\nWhat convinces us is the mood. Nobody here plays poor and nobody plays rich. The models look like the people behind them, and at some point we no longer knew on which side the show was.",
+    "theory": "Elijah Anderson is an American sociologist who has spent many years watching how people behave in the street. In 2011 he published The Cosmopolitan Canopy. We know it from a radio talk with him about the book.\n\nAnderson says that in a big city people of different origin usually pass each other with care. They look away, they hold their bags, they keep their distance. But there are some places where this tension goes down. He calls them canopies, like the roof of leaves in a park. His examples are an old market hall and a small square in Philadelphia. People eat next to strangers there, listen to them and even start to talk. It is a time out from the usual mistrust.\n\nEvery city has such a place. Often it is the bench in front of the best ice cream shop.\n\nThe Place de la République works like this, because nobody owns it and everybody has a reason to be there. Uribe used this. The cast in the photographs is as mixed as the crowd behind it, and the clothes are mixed in the same way. In look 4 three old T-shirts share one body. In look 3 Asian writing meets pink sneakers. Nothing was made to match, and it gets along.\n\nThe theory also shows why a hall would have been wrong. A canopy needs people who did not plan to come.\n\nAnderson names a limit himself. Such a place is no cure. The civil mood can end in a second, when somebody is insulted or stopped because of the colour of their skin. Then the old lines are back. The show knew this, and it put a Kaepernick jersey in the middle of its party."
+  },
+  "vibes": [
+    "remade and reused",
+    "gyms, halls and streets",
+    "unexpected casting",
+    "unexpected materials",
+    "handcraft"
+  ],
+  "photo_credit": "Kim Weston Arnold / Indigital.tv",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/gypsy-sport/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Gypsy Sport Spring 2018 Ready-to-Wear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/gypsy-sport",
+      "date": "2017-09-29",
+      "author": "Chioma Nnadi"
+    },
+    {
+      "title": "Gypsy Sport Spring 2018, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/spring-2018-ready-to-wear/gypsy-sport/slideshow/collection"
+    },
+    {
+      "title": "Gypsy Sport champions coexistence and DIY culture in Paris",
+      "publication": "Out",
+      "type": "article",
+      "url": "https://out.com/fashion/2017/10/05/gypsy-sport-champions-coexistence-diy-culture-paris",
+      "date": "2017-10-05"
+    },
+    {
+      "title": "Portraits of Gypsy Sport's Latinx muses in LA",
+      "publication": "i-D",
+      "type": "article",
+      "url": "https://i-d.co/article/fierce-portraits-of-gypsy-sports-latinx-muses-in-la/"
+    },
+    {
+      "title": "Gypsy Sport will no longer be Gypsy Sport",
+      "publication": "Highxtar",
+      "type": "article",
+      "url": "https://highxtar.com/en/gypsy-sport-will-no-longer-be-gypsy-sport/",
+      "date": "2023"
+    },
+    {
+      "title": "Bridging Racial Divides in Cosmopolitan Canopies",
+      "publication": "WUSF Public Media",
+      "type": "interview",
+      "url": "https://www.wusf.org/2011-04-04/bridging-racial-divides-in-cosmopolitan-canopies",
+      "date": "2011-04-04"
+    }
+  ]
+}
