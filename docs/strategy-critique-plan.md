@@ -267,3 +267,5 @@ outcome is reasoned from what can be seen, and move on.
   siriano-ss17, gurung-aw17, gypsy-sport-ss18, versace-ss18, dior-homme-ss19,
   van-herpen-couture-ss20, doublet-aw20, vaquera-aw22, sunnei-aw23). 301
   shows on the new format.
+- 2027-01-02: round 40, two new shows written in this format from the start
+  (dior-homme-aw05, filipinxt-aw25).

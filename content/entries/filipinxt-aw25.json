@@ -1,0 +1,479 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "filipinxt-aw25",
+  "title": "FILIPINXT AW 2025",
+  "subtitle": "Five labels share one place on the calendar",
+  "year": 2025,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Four clothing labels and one bag maker from the Philippines shared a single show in New York. It was the first all-Filipino show on the official calendar of the city's fashion week. The question behind it is who opens that door.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-01.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 27,
+          "label": "Sheer Beaded Top",
+          "description": "Fine lines of beads run down the clear cloth at the shoulders."
+        },
+        {
+          "x": 42,
+          "y": 36,
+          "label": "Feather Edge",
+          "description": "Long pale feathers hang from the short cape and move with every step."
+        },
+        {
+          "x": 45,
+          "y": 58,
+          "label": "White Trousers",
+          "description": "Straight white trousers take the place of the usual bridal skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-02.jpg",
+      "hotspots": [
+        {
+          "x": 46,
+          "y": 33,
+          "label": "Lace Bodice",
+          "description": "White lace is laid over clear tulle and shaped close to the body."
+        },
+        {
+          "x": 52,
+          "y": 48,
+          "label": "First of Three Layers",
+          "description": "The tulle starts at the waist and stands away like a cloud."
+        },
+        {
+          "x": 49,
+          "y": 85,
+          "label": "Wide Last Layer",
+          "description": "The lowest layer is the widest and hides the feet completely."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 30,
+          "label": "Folded Neckline",
+          "description": "A band of satin is folded across the chest and over one arm."
+        },
+        {
+          "x": 25,
+          "y": 73,
+          "label": "Satin Train",
+          "description": "The heavy satin is pulled to one side and falls behind as a train."
+        },
+        {
+          "x": 57,
+          "y": 63,
+          "label": "Lace Branches",
+          "description": "Small white leaves of lace climb over the lighter skirt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-04.jpg",
+      "hotspots": [
+        {
+          "x": 40,
+          "y": 50,
+          "label": "Green Scraps",
+          "description": "Loose strips of blue and green cover one half of the coat."
+        },
+        {
+          "x": 57,
+          "y": 43,
+          "label": "Plain Blue Half",
+          "description": "The other half stays a smooth, correct coat with a wide lapel."
+        },
+        {
+          "x": 50,
+          "y": 77,
+          "label": "Petrol Trousers",
+          "description": "Wide trousers in a softer blue continue the colour of the coat."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-05.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 40,
+          "label": "Pompom Vest",
+          "description": "Thick blue pompoms sit so close together that they form a shell."
+        },
+        {
+          "x": 42,
+          "y": 72,
+          "label": "Strings of Beads",
+          "description": "Blue beads hang in loose curves over the gathered white skirt."
+        },
+        {
+          "x": 49,
+          "y": 91,
+          "label": "Silver Shoes",
+          "description": "Flat silver shoes keep the large shapes above them light."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-06.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 40,
+          "label": "Dark Blue Sash",
+          "description": "A wide sash ties the loose tunic firmly at the waist."
+        },
+        {
+          "x": 50,
+          "y": 56,
+          "label": "Woven Scraps",
+          "description": "Scraps of leather are worked into the cloth and stick out like leaves."
+        },
+        {
+          "x": 47,
+          "y": 82,
+          "label": "Beaded Trousers",
+          "description": "Small round beads are scattered over the dark blue trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-07.jpg",
+      "hotspots": [
+        {
+          "x": 38,
+          "y": 40,
+          "label": "Huge Pompom Sweater",
+          "description": "The sweater is built from many blue pompoms and doubles the width of the body."
+        },
+        {
+          "x": 70,
+          "y": 49,
+          "label": "White Dots",
+          "description": "Single white pompoms shine out of the blue like foam on water."
+        },
+        {
+          "x": 47,
+          "y": 68,
+          "label": "Beads on the Leg",
+          "description": "Dark strings of beads curl over the pale blue trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-08.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 28,
+          "label": "Many Necklaces",
+          "description": "Strings of shell beads lie over each other down to the chest."
+        },
+        {
+          "x": 64,
+          "y": 30,
+          "label": "Pearl Dots",
+          "description": "Small bright discs are sewn on the dark shirt at equal distances."
+        },
+        {
+          "x": 50,
+          "y": 68,
+          "label": "Chains down the Legs",
+          "description": "The strings continue over the trousers in low, swinging curves."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-09.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 25,
+          "label": "Woven Yoke",
+          "description": "A striped hand-woven cloth in red, black and yellow crosses the shoulders."
+        },
+        {
+          "x": 46,
+          "y": 42,
+          "label": "White Shirt",
+          "description": "The plain white shirt below gives the woven piece a quiet ground."
+        },
+        {
+          "x": 47,
+          "y": 67,
+          "label": "Crinkled Black",
+          "description": "The long black lower part has a soft, uneven surface."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-10.jpg",
+      "hotspots": [
+        {
+          "x": 47,
+          "y": 39,
+          "label": "Woven Blocks",
+          "description": "Small blocks in red, green, yellow and white stand in rows on black."
+        },
+        {
+          "x": 44,
+          "y": 70,
+          "label": "White Trousers",
+          "description": "White trousers let the colours of the tunic speak alone."
+        },
+        {
+          "x": 47,
+          "y": 87,
+          "label": "Woven Hem",
+          "description": "A strip of woven cloth closes the trouser leg at the ankle."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-11.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 26,
+          "label": "Turquoise Collar",
+          "description": "Striped turquoise cloth rises to a high collar and ends in a point."
+        },
+        {
+          "x": 50,
+          "y": 42,
+          "label": "Black Trapeze Dress",
+          "description": "The black dress falls loose from the chest without a waist."
+        },
+        {
+          "x": 57,
+          "y": 53,
+          "label": "Slanting Band",
+          "description": "A turquoise band crosses the hem at an angle and lifts one side."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-12.jpg",
+      "hotspots": [
+        {
+          "x": 57,
+          "y": 37,
+          "label": "Field of Patches",
+          "description": "Woven pieces in orange, pink and red climb up one side of the shirt."
+        },
+        {
+          "x": 42,
+          "y": 34,
+          "label": "Green Pocket",
+          "description": "A single striped pocket answers the patches from the other side."
+        },
+        {
+          "x": 50,
+          "y": 87,
+          "label": "Woven Cuffs",
+          "description": "The dark trousers end in turned cuffs with the same woven stripes."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-13.jpg",
+      "hotspots": [
+        {
+          "x": 51,
+          "y": 34,
+          "label": "Red Flowers",
+          "description": "Red cloth flowers cover the front of the denim jacket completely."
+        },
+        {
+          "x": 46,
+          "y": 62,
+          "label": "Striped Narrow Skirt",
+          "description": "Blue and grey stripes run straight down the long skirt."
+        },
+        {
+          "x": 32,
+          "y": 68,
+          "label": "Red Shaggy Bag",
+          "description": "The long-haired bag repeats the red of the flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-14.jpg",
+      "hotspots": [
+        {
+          "x": 41,
+          "y": 38,
+          "label": "Blue Patches",
+          "description": "Old and new blues are sewn together with visible white stitches."
+        },
+        {
+          "x": 57,
+          "y": 42,
+          "label": "White Motifs",
+          "description": "Patches with small white figures sit among the plain pieces."
+        },
+        {
+          "x": 68,
+          "y": 51,
+          "label": "Gathered Bag",
+          "description": "The soft striped bag is carried under the arm like a parcel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-15.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 32,
+          "label": "Denim Corset",
+          "description": "Strips of different denim form a close top with a pointed edge."
+        },
+        {
+          "x": 64,
+          "y": 62,
+          "label": "Light Side Panel",
+          "description": "A thin checked cloth flies out from the hip beside the heavy denim."
+        },
+        {
+          "x": 35,
+          "y": 50,
+          "label": "Dark Flower Bag",
+          "description": "A small dark bag in the hand looks like a bunch of flowers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/filipinxt-aw25/filipinxt-aw25-16.jpg",
+      "hotspots": [
+        {
+          "x": 37,
+          "y": 37,
+          "label": "White Running Stitch",
+          "description": "Lines of white stitches run over the black cape like pencil marks."
+        },
+        {
+          "x": 29,
+          "y": 62,
+          "label": "Pointed End",
+          "description": "The cape ends in long points that swing beside the legs."
+        },
+        {
+          "x": 49,
+          "y": 68,
+          "label": "Wide Short Trousers",
+          "description": "The black trousers stop below the knee above dark socks."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "FILIPINXT",
+    "designer": "Bessie Besana | Gabby Garcia | Jasmine Baac | Leo Bartolome | Adante Leyesa",
+    "era": "2020s",
+    "politics": "Globalisation & Mixed Cultures | Labour & Industry",
+    "theories": "Globalisation and Diaspora | Craft and Technology",
+    "gender": "Womenswear",
+    "materials": "Lace, Tulle & Sheers | Prints, Checks & Patchwork | Recycled & Found Materials",
+    "geography": "New York",
+    "anatomy": "Topographic Layering | Deconstructed Assembly",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "FILIPINXT is a platform that brings Filipino designers to New York. The designer Bessie Besana and the lawyer and entrepreneur Rob Mallari-D'Auria founded it. Its first show was in May 2024 and the second in September of that year.\n\nThis third show took place on 8 February 2025 at 4W43, a building on West 43rd Street. The Philippine Consulate in New York called it the first all-Filipino show on the official calendar of New York Fashion Week.\n\nBesana showed white evening and bridal clothes with lace, silk and tulle. Gabby Garcia of Tagpi, who had given up his studies for a medical career, showed 15 pieces called \"Tahak\", a word for a journey. Jasmine Baac of Bagoyan, who has a law degree and no training in fashion, used cloth woven by hand in Kalinga, a mountain province in the north of the Philippines. Leo Bartolome of Edited Limited works with unsold cloth and old garments. Adante Leyesa made the bags and accessories that went with his looks.\n\nMany hands stand behind the Tagpi pieces. The cloth came from Abra, the beads of banana fibre from Pagadian City, the knitting from Baguio and the mother-of-pearl from Cebu.\n\nThe consulate speaks of six designers but names five, and we count five. We show 16 looks. Looks 1 to 3 are by Besana, 4 to 8 by Tagpi, 9 to 12 by Bagoyan and 13 to 16 by Edited Limited with Leyesa.",
+    "strategy": "A show in New York is expensive, and a small label in Manila or Tabuk cannot carry the cost alone. FILIPINXT turns five small bills into one. The labels share the room, the date and the guests.\n\nThe money does not come from clothes alone. The consulate and the New York firm Kalye NYC were partners. A make-up school, a beach resort and a travel agency were among the sponsors, and tickets were on sale to the public. That is unusual for a fashion week, where guests are normally invited. Here it makes sense, because the show can also count on people who come out of pride and not to place an order.\n\nThere was also something to buy. The partner Hwangs Inc. held a sale where guests could order pieces from the designers. By the next season, in September 2025, this had become a marketplace of its own beside the runway. So the platform learned quickly that applause does not pay weavers.\n\nWe found no published figures for sales, costs or orders, neither for the platform nor for the five labels. Nobody outside can say whether the trip paid off for them.\n\nOur verdict is that the model is clever and still unproven. Sharing one place on the calendar is the cheapest way in. But a shared show also shares the attention, and a buyer may remember the word Filipino and forget the name Bagoyan. The next step has to be orders that come back to one label at a time.",
+    "critique": "Five tastes in one evening is a lot, and the show does not pretend otherwise. It works best when the clothes are so particular that they need no flag.\n\nLook 7 is the best of them. A huge blue sweater made of pompoms sits on the body like a friendly animal, and the pale trousers below it carry strings of beads. It is funny, warm and completely sure of itself. Look 4 is as good in a quieter way. One half is a correct blue coat, the other half has burst into green scraps, and both halves are right.\n\nLook 12 by Bagoyan solves a hard problem. A hand-woven cloth can easily turn a garment into a souvenir. Here the patches climb over one side of a plain blue shirt, so it stays a shirt that one could wear on a Tuesday. Look 10 is less free, because the cloth does all the work and the cut does very little.\n\nLook 14 is a beautiful patched jacket, even if many labels have made its cousins. Look 13 is braver, with its red flowers over a denim jacket that has slipped from one shoulder.\n\nThe weak part is the beginning. The white gowns are well made, and look 2 floats nicely on its three layers. But they could open a bridal show in any city, and nothing in them answers the clothes that follow. We would have let the blue sweater walk first. A guest who arrives late would then know at once why this evening had to happen.",
+    "theory": "Who decides that a book is world literature? We like to think that good books travel by themselves. The French scholar Pascale Casanova did not believe it. Her study The World Republic of Letters came out in French in 1999 and in English in 2004. We know it from reviews.\n\nCasanova describes the world of books as one large system with a centre and edges. A few countries have collected literary fame for centuries, and they can hand it out. For a long time the most important place was Paris. A writer from the edge could be excellent at home and still be unknown, until the centre said yes. Casanova calls this being made legitimate.\n\nA singer knows the same thing. In the village everybody says that she is good. Then she sings once in the capital, and now the village says it too, but louder.\n\nFashion has such centres, and New York is one of them. The cloth in look 10 was not better on 8 February than on the day it left the loom in Kalinga. But on that day it stood on an official list, and so a consulate spoke of history. The list changed the clothes without touching them.\n\nCasanova also sees a trap. The centre wants something new, but not too strange, and the newcomer has to guess how much is allowed. One can see both answers here. Look 3 speaks the language of the centre, because a white gown with a satin train is understood everywhere. Look 7 speaks its own, because its pompoms come from a scarf of the Bagobo people and a guest in New York has to ask about that.\n\nThe theory has a gap, and this show stands in it. Casanova tells of single heroes who fight their way in, and says little about people who help each other. Here five labels came through one door together, with a consulate holding it open. That is less heroic, and it may last longer."
+  },
+  "vibes": [
+    "handcraft",
+    "hometown and heritage",
+    "bridal looks",
+    "statement bags",
+    "unexpected materials"
+  ],
+  "photo_credit": "Linn Images / VRAI Magazine",
+  "image_source": {
+    "name": "VRAI Magazine",
+    "url": "https://www.vraimagazine.com/flipinxt-fw25-group-runway-show-new-york-fashion-week/"
+  },
+  "sources": [
+    {
+      "title": "A Celebration of Filipino Craftsmanship and Artistry: FILIPINXT FW25 Group Runway Show at New York Fashion Week",
+      "publication": "VRAI Magazine",
+      "type": "review",
+      "url": "https://www.vraimagazine.com/flipinxt-fw25-group-runway-show-new-york-fashion-week/",
+      "date": "2025-02-13",
+      "author": "Danny de la Cruz"
+    },
+    {
+      "title": "PH Consulate Supports FILIPINXT's Historic New York Fashion Week Showcase",
+      "publication": "Philippine Consulate General in New York",
+      "type": "other",
+      "url": "https://newyorkpcg.org/pcgny/2025/02/11/ph-consulate-supports-filipinxts-historic-new-york-fashion-week-showcase/",
+      "date": "2025-02-11"
+    },
+    {
+      "title": "FILIPINXT makes its official third bow at NYFW Fall/Winter 2025 calendar",
+      "publication": "BusinessWorld, sponsored section",
+      "type": "press-release",
+      "url": "https://bworldonline.com/spotlight/2025/02/07/651904/filipinxt-makes-its-official-third-bow-at-nyfw-fall-winter-2025-calendar/",
+      "date": "2025-02-07"
+    },
+    {
+      "title": "Crafting the Filipino story, 'one stitch at a time'",
+      "publication": "Inquirer Plus",
+      "type": "interview",
+      "url": "https://plus.inquirer.net/lifestyle/crafting-the-filipino-story-one-stitch-at-a-time/",
+      "date": "2025-03-07",
+      "author": "Nastasha Verayo de Villa"
+    },
+    {
+      "title": "Bringing the artistry of Kalinga culture to New York",
+      "publication": "PhilSTAR Life",
+      "type": "article",
+      "url": "https://philstarlife.com/style/948775-bringing-artistry-kalinga-culture-new-york",
+      "date": "2025-02-26",
+      "author": "Jasmine Baac"
+    },
+    {
+      "title": "From tradition to modernity, Filipino designers reshape the New York runway",
+      "publication": "Asian Journal",
+      "type": "article",
+      "url": "https://asianjournal.com/usa/newyork-newjersey/from-tradition-to-modernity-filipino-designers-reshape-the-new-york-runway/",
+      "date": "2025-09-20"
+    },
+    {
+      "title": "The Literary World System",
+      "publication": "The Nation",
+      "type": "article",
+      "url": "https://www.thenation.com/article/archive/literary-world-system",
+      "date": "2004-12-16",
+      "author": "William Deresiewicz"
+    },
+    {
+      "title": "Book Review: The World Republic of Letters, A Literary Demolition Derby",
+      "publication": "The Arts Fuse",
+      "type": "article",
+      "url": "https://artsfuse.org/140/fuse-book-review-the-world-republic-of-letters-a-literary-demolition-derby/",
+      "date": "2005-08-12",
+      "author": "Bill Marx"
+    },
+    {
+      "title": "The World Republic of Letters, Pascale Casanova",
+      "publication": "The Complete Review",
+      "type": "review",
+      "url": "https://www.complete-review.com/reviews/publish/casanop.htm"
+    }
+  ]
+}

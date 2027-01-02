@@ -1,0 +1,453 @@
+{
+  "$schema": "../entry.schema.json",
+  "id": "dior-homme-aw05",
+  "title": "Dior Homme AW 2005",
+  "subtitle": "Glam for thin boys",
+  "year": 2005,
+  "season": "AW",
+  "published": "2027-01-02",
+  "summary_plain": "Hedi Slimane dressed his models like the singers of a band. They wore narrow trousers, leather jackets, endless scarves and golden shoes. He had changed the shape of men's fashion before, and now he added the glitter of 1970s rock.",
+  "images": [
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-01.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 40,
+          "label": "Long Dark Coat",
+          "description": "The dark coat hangs open and is cut without a belt."
+        },
+        {
+          "x": 61,
+          "y": 42,
+          "label": "White Scarf",
+          "description": "The knitted white scarf almost reaches the knees."
+        },
+        {
+          "x": 52,
+          "y": 95,
+          "label": "Golden Shoe",
+          "description": "A shining golden shoe looks out under the dark trousers."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-02.jpg",
+      "hotspots": [
+        {
+          "x": 49,
+          "y": 6,
+          "label": "Small Black Hat",
+          "description": "The narrow hat is pulled down over the eyes."
+        },
+        {
+          "x": 47,
+          "y": 32,
+          "label": "Leather Jacket",
+          "description": "The leather jacket is short and ends in a soft band."
+        },
+        {
+          "x": 48,
+          "y": 69,
+          "label": "Narrow Trousers",
+          "description": "The black trousers are narrow all the way down."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-03.jpg",
+      "hotspots": [
+        {
+          "x": 50,
+          "y": 8,
+          "label": "Knitted Cap",
+          "description": "The cream cap looks as if somebody knitted it at home."
+        },
+        {
+          "x": 35,
+          "y": 38,
+          "label": "Worn Brown Leather",
+          "description": "The brown leather has folds as if it were old."
+        },
+        {
+          "x": 54,
+          "y": 94,
+          "label": "Shoes Like Gold",
+          "description": "The golden shoes are the only loud part of the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-04.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 6,
+          "label": "Dark Hat",
+          "description": "A soft dark hat sits on the long hair."
+        },
+        {
+          "x": 70,
+          "y": 36,
+          "label": "Creased Sleeve",
+          "description": "The leather sleeve is so narrow that it creases."
+        },
+        {
+          "x": 48,
+          "y": 50,
+          "label": "Leather Trench Coat",
+          "description": "The long leather coat shines and is tied at the waist."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-05.jpg",
+      "hotspots": [
+        {
+          "x": 30,
+          "y": 32,
+          "label": "Blue Padded Jacket",
+          "description": "The shiny blue jacket could come from a ski holiday."
+        },
+        {
+          "x": 52,
+          "y": 51,
+          "label": "Long Striped Scarf",
+          "description": "The golden brown scarf hangs down in front with fringe."
+        },
+        {
+          "x": 48,
+          "y": 95,
+          "label": "Golden Heel",
+          "description": "The golden shoes stand on a small but clear heel."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-06.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 34,
+          "label": "Pink Shirt",
+          "description": "A bright pink shirt with letters glows under the jacket."
+        },
+        {
+          "x": 64,
+          "y": 42,
+          "label": "Thick Scarf",
+          "description": "The loosely knitted scarf is thrown over the shoulder."
+        },
+        {
+          "x": 45,
+          "y": 71,
+          "label": "Grey Trousers",
+          "description": "The light grey trousers are narrow and a little creased."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-07.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 32,
+          "label": "Striped Jacket",
+          "description": "The narrow dark jacket has very thin light stripes."
+        },
+        {
+          "x": 48,
+          "y": 34,
+          "label": "Ruffled Front",
+          "description": "Grey ruffles lie flat on the front of the shirt."
+        },
+        {
+          "x": 76,
+          "y": 51,
+          "label": "Flying Scarf",
+          "description": "The long scarf flies to the side with every step."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-08.jpg",
+      "hotspots": [
+        {
+          "x": 33,
+          "y": 32,
+          "label": "Short Cape",
+          "description": "The black cape covers the arms and ends at the waist."
+        },
+        {
+          "x": 26,
+          "y": 47,
+          "label": "White Edge",
+          "description": "White lines follow the edge of the cape."
+        },
+        {
+          "x": 61,
+          "y": 51,
+          "label": "Red Scarf",
+          "description": "The thin red scarf is the brightest line in the look."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-09.jpg",
+      "hotspots": [
+        {
+          "x": 53,
+          "y": 34,
+          "label": "Row of Buttons",
+          "description": "Dark buttons run down one side of the coat."
+        },
+        {
+          "x": 39,
+          "y": 46,
+          "label": "Magenta Wool",
+          "description": "The short coat has a strong colour between pink and violet."
+        },
+        {
+          "x": 42,
+          "y": 77,
+          "label": "Black Trousers",
+          "description": "The trousers are so dark that the coat seems to float."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-10.jpg",
+      "hotspots": [
+        {
+          "x": 45,
+          "y": 25,
+          "label": "Poet Bow",
+          "description": "A large loose bow is tied at the neck."
+        },
+        {
+          "x": 47,
+          "y": 36,
+          "label": "Letters on the Vest",
+          "description": "Printed letters cover the front under the black jacket."
+        },
+        {
+          "x": 48,
+          "y": 67,
+          "label": "Worn Jeans",
+          "description": "The dark jeans are rubbed lighter on the legs."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-11.jpg",
+      "hotspots": [
+        {
+          "x": 48,
+          "y": 26,
+          "label": "Golden Bow",
+          "description": "The bow is made of the same cloth as the blouse."
+        },
+        {
+          "x": 48,
+          "y": 40,
+          "label": "Golden Blouse",
+          "description": "The thin golden blouse shines as if it were liquid metal."
+        },
+        {
+          "x": 52,
+          "y": 67,
+          "label": "Shiny Trousers",
+          "description": "Even the narrow brown trousers reflect the light of the hall."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-12.jpg",
+      "hotspots": [
+        {
+          "x": 44,
+          "y": 32,
+          "label": "Ruffled Shirt",
+          "description": "Skin coloured ruffles cover the front of the shirt."
+        },
+        {
+          "x": 27,
+          "y": 61,
+          "label": "Knitted Cape",
+          "description": "The heavy knitted cape is as big as a blanket."
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "label": "White Fringe",
+          "description": "Long white fringe swings at the end of the scarf."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-13.jpg",
+      "hotspots": [
+        {
+          "x": 72,
+          "y": 27,
+          "label": "Yellow Leather",
+          "description": "The pale yellow leather jacket is short and open."
+        },
+        {
+          "x": 55,
+          "y": 36,
+          "label": "Dark Sequins",
+          "description": "Small dark sequins sparkle on the vest under the jacket."
+        },
+        {
+          "x": 70,
+          "y": 44,
+          "label": "White Scarf",
+          "description": "The scarf hangs down on one side only."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-14.jpg",
+      "hotspots": [
+        {
+          "x": 65,
+          "y": 36,
+          "label": "Black Leather Sleeve",
+          "description": "The smooth black sleeve fits closely around the arm."
+        },
+        {
+          "x": 48,
+          "y": 69,
+          "label": "Orange Trousers",
+          "description": "The soft orange trousers are narrow and catch the light."
+        },
+        {
+          "x": 32,
+          "y": 71,
+          "label": "Golden Tassel",
+          "description": "A thick golden tassel hangs from the belt."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-15.jpg",
+      "hotspots": [
+        {
+          "x": 29,
+          "y": 36,
+          "label": "Leather With a Collar",
+          "description": "The black leather jacket has a lighter brown collar."
+        },
+        {
+          "x": 55,
+          "y": 50,
+          "label": "Two-coloured Scarf",
+          "description": "The flat scarf is half black and half white."
+        },
+        {
+          "x": 48,
+          "y": 77,
+          "label": "Black Line",
+          "description": "Trousers and boots make one long black line."
+        }
+      ]
+    },
+    {
+      "src": "THE-LEXICON-ASSETS/dior-homme-aw05/dior-homme-aw05-16.jpg",
+      "hotspots": [
+        {
+          "x": 36,
+          "y": 30,
+          "label": "Padded Vest",
+          "description": "The golden brown vest is padded like for the mountains."
+        },
+        {
+          "x": 59,
+          "y": 66,
+          "label": "Pink Tassels",
+          "description": "Bright pink tassels hang at the side of the belt."
+        },
+        {
+          "x": 48,
+          "y": 71,
+          "label": "Orange Trousers",
+          "description": "The orange trousers stand out against the dark floor."
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "brand": "Christian Dior",
+    "designer": "Hedi Slimane",
+    "era": "2000s",
+    "politics": "Gender & Fluidity | The Body",
+    "theories": "Subcultural Resistance Theory | Identity and Subjectivity",
+    "gender": "Menswear",
+    "materials": "Leather & Skins | Knit & Jersey | Sequins, Crystals & Shine",
+    "geography": "Paris",
+    "anatomy": "Linear Elongation | Compressed Proportions",
+    "format": "Runway"
+  },
+  "notes": {
+    "provenance": "Hedi Slimane showed this collection for Dior Homme in Paris at the end of January 2005. Dior Homme is the menswear line of Christian Dior, and Slimane had built it up since the beginning of the 2000s.\n\nHis subject was rock music. The clothes made people think of David Bowie in the middle of the 1970s, of Bobby Gillespie and of Pete Doherty. Gillespie sat in the front row, and so did Kate Moss.\n\nOne season earlier the look had been rough and worn. Now there was glamour on top of it. Slimane showed jackets and jeans with sequins, leather jackets with little roses of leather or beads, a cropped satin jacket with a golden firework on the back, a leather trench coat and a black cape with ruffles. Thin blouses had big bows like those of a poet. Around the neck hung scarves that almost touched the floor, and there were large knitted capes with fringe. Many models wore golden shoes with a heel.\n\nAlmost everything was very narrow. This slim line was copied all over the world. Karl Lagerfeld even lost about 40 kilos because he wanted to fit into Slimane's suits.\n\nThere are 48 photographs in the archive, and this page shows 16.",
+    "strategy": "Slimane sold a body, and the clothes came with it. This was a very strong business idea and also a hard one.\n\nThe numbers for the years around the show are good. The fashion company Christian Dior Couture made an operating profit of 50 million euros in 2004, which was 25 percent more than in the year before. It had 184 shops of its own. The company said that Dior Homme had grown significantly under Slimane. It did not name a figure, so we do not know how big the line really was.\n\nA show like this one works on two levels. The sequins, the capes and the golden shoes make the pictures. Almost no man buys them. But everybody who sees them understands the message, and then he buys the narrow black jeans or the plain jacket. They are the real product. Look 2 is such an outfit. Take away the hat, and you have a leather jacket and dark trousers that sell for years.\n\nThe music was important for the shop too. Young musicians wore the clothes because they liked them, and this is worth more than an advertisement.\n\nThe price for the sharp picture was a small circle of customers. Many men with enough money could not close these jackets.\n\nOur verdict is that it was excellent for the name and limited for the turnover. Other companies copied the narrow trousers in normal sizes and earned the big money with them.",
+    "critique": "This is a wonderful collection to look at and not a friendly one.\n\nSlimane's eye for proportion is the best of his time. Look at the scarf in look 1. It is white, far too long and quite ordinary, and it turns a dark coat into a whole person. In look 7 the scarf flies out to one side, and you can almost hear the music. He needs very few things. A hat, a scarf and the right trousers are enough.\n\nWe also like how freely he uses pieces which belonged to women's wardrobes at the time. In look 11 a golden blouse with a bow goes with shiny brown trousers. In look 12 a ruffled shirt lies under a huge knitted cape. Nobody makes a joke of it. The boys look proud and slightly tired, as if they had slept in these clothes.\n\nBut there is a problem in every one of the 16 pictures, and it is the same one. Everybody is extremely thin. Here the cut is only possible on such a body. So the freedom of the blouse comes together with a new rule that was harder than the old one. A man was now allowed to wear a bow, but only if he was thin enough.\n\nRock music was once a place for everybody who did not fit in. Slimane turned it into a door with a very narrow opening.\n\nThe clothes have aged well. The idea behind them has not.",
+    "theory": "Why do we believe a singer? The British sociologist Simon Frith wrote about such questions in Performing Rites, which came out in 1996. We know the book from a review in a newspaper for universities.\n\nFrith says that we do not judge pop music only by its notes. We judge the performance. The voice, the body, the clothes and the reaction of the crowd all belong to it. And the people who listen perform too. They choose a band and show others with it who they are. So taste is a part of our identity. No sound can simply guarantee that something is true.\n\nEveryone knows this from school. The boy with the black band shirt is telling you something before he has said a word.\n\nAnother writer, David Pattie, looks at rock music in particular. It always promises that it is real, and it has to play this realness on the stage every night. Torn jeans and messy hair are also a costume.\n\nSlimane's show fits these ideas because he leaves out the music and keeps the performance. Nobody here has to sing. Look 5 has the long scarf, look 14 has the tassels, and look 3 has the worn leather, and we hear the song by ourselves. He proves that the attitude can be sewn.\n\nFor some people this is a disappointment. If a jacket can make a rebel, then the rebel was perhaps never so wild. But you can also see it in a friendlier way. A shy person puts on this coat and walks differently. Something false on the outside can become true on the inside.\n\nOnly the crowd is missing. At a concert it can shout and sing and throw somebody off the stage. At a fashion show it sits and takes notes."
+  },
+  "vibes": [
+    "punk, grunge and club culture",
+    "pop culture",
+    "short and tight",
+    "gold and silver",
+    "decade revival"
+  ],
+  "photo_credit": "Marcio Madeira",
+  "image_source": {
+    "name": "Vogue Runway",
+    "url": "https://www.vogue.com/fashion-shows/fall-2005-menswear/dior-homme/slideshow/collection"
+  },
+  "sources": [
+    {
+      "title": "Dior Homme Fall 2005 Menswear Collection",
+      "publication": "Vogue Runway",
+      "type": "review",
+      "url": "https://www.vogue.com/fashion-shows/fall-2005-menswear/dior-homme",
+      "date": "2005-01-30"
+    },
+    {
+      "title": "Dior Homme Fall 2005 Menswear, photographs of the show",
+      "publication": "Vogue Runway",
+      "type": "archive",
+      "url": "https://www.vogue.com/fashion-shows/fall-2005-menswear/dior-homme/slideshow/collection"
+    },
+    {
+      "title": "2004 an excellent year for Christian Dior, net profit up 53%",
+      "publication": "Pambianco News",
+      "type": "article",
+      "url": "https://www.pambianconews.com/2005/03/10/2004-an-excellent-year-for-christian-dior-net-profit-up-53-11992/",
+      "date": "2005-03-10"
+    },
+    {
+      "title": "Dior Homme: new wave tailoring",
+      "publication": "The Week",
+      "type": "article",
+      "url": "https://theweek.com/uk/77104/dior-homme-new-wave-tailoring"
+    },
+    {
+      "title": "Performing Rites by Simon Frith, review",
+      "publication": "Times Higher Education",
+      "type": "review",
+      "url": "https://www.timeshighereducation.com/node/89510",
+      "date": "1997"
+    },
+    {
+      "title": "4 Real: Authenticity, Performance, and Rock Music",
+      "publication": "Enculturation",
+      "type": "article",
+      "url": "https://www.enculturation.net/2_2/pattie.html",
+      "author": "David Pattie",
+      "date": "1999"
+    }
+  ]
+}

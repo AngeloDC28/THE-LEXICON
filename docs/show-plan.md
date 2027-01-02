@@ -8,8 +8,8 @@ makes it a strong candidate, not a finished entry: the full
 source-by-source research still happens when the show is added. If it
 doesn't hold up, drop it and take another.
 
-**Status (1 January 2027):** 301 on the site · 0 in progress · 62
-candidates · 363 in all. 14 candidates have a Vogue Runway gallery (1 of
+**Status (2 January 2027):** 303 on the site · 0 in progress · 62
+candidates · 365 in all. 14 candidates have a Vogue Runway gallery (1 of
 them from London Fashion Week, added with priority); the other 48 are in
 the reserve and need photos from somewhere else. The first
 goal of 150 shows was passed in round 24.
@@ -129,7 +129,7 @@ Held, and why:
   are only 683 by 1024 pixels, below the site's minimum.
 - Yeezy Season 4 (#102): the Vogue Runway gallery page is gone.
 
-## On the site (301)
+## On the site (303)
 
 | Year | Season | Brand | Show | id |
 |---|---|---|---|---|
@@ -198,6 +198,7 @@ Held, and why:
 | 2005 | Couture SS | Giorgio Armani | Armani Privé | armani-prive-ss05 |
 | 2005 | SS | Alexander McQueen | "It's Only a Game", a chess match | mcqueen-ss05 |
 | 2005 | AW | Comme des Garçons | "Broken Bride" | comme-aw05 |
+| 2005 | AW | Dior Homme | Hedi Slimane, London rock bands and gold shoes | dior-homme-aw05 |
 | 2006 | AW | Gareth Pugh | Solo Debut | pugh-aw06 |
 | 2006 | AW | Alexander McQueen | The Widows of Culloden | mcqueen-aw06 |
 | 2007 | SS | Balenciaga | | balenciaga-ss07 |
@@ -399,6 +400,7 @@ Held, and why:
 | 2025 | SS | Valentino | Alessandro Michele's first show | valentino-ss25 |
 | 2025 | SS | Roberto Cavalli | Fausto Puglisi, the season after the founder died | cavalli-ss25 |
 | 2025 | SS | Ganni | The first show in Paris | ganni-ss25 |
+| 2025 | AW | FILIPINXT | Five Filipino labels share one place on the calendar | filipinxt-aw25 |
 | 2026 | SS | Willy Chavarria | Huron, menswear and womenswear in Paris with a protest for migrants | chavarria-ss26 |
 | 2026 | SS | Patrick McDowell | The Lancashire Rose, the first ready-to-wear, in a former power station | mcdowell-ss26 |
 | 2026 | SS | Chanel | Matthieu Blazy's first collection | chanel-ss26 |
@@ -645,7 +647,8 @@ Adrover). Givenchy leaves out the look with the necklace, McQueen SS05 and
 Rykiel leave out see-through looks and a bare chest.
 Three galleries exist only at 683 by 1024 (McQueen AW09, Comme des Garçons,
 Rykiel), with the reason in their research files.
-Written but on hold: Dior Homme AW05, because Vogue has it only at 320 by 480.
+Dior Homme AW05 was held, because Vogue has it only at 320 by 480. The owner
+approved these small photos on 2 January 2027, see round 40.
 
 Round 36, second half (1 January 2027): Hood By Air SS17, Imitation of Christ
 SS01, Christian Dior couture SS98 and SS03, Telfar SS20, Collina Strada SS20,
@@ -675,6 +678,11 @@ Sport SS18, Versace SS18, Dior Homme SS19, Iris van Herpen couture SS20,
 Doublet AW20, Vaquera AW22 and Sunnei AW23. With them the site lists 300
 shows. All photos come from Vogue Runway. Rodarte and Manish Arora only exist
 there at 683 by 1024 pixels, and their research files say so.
+
+Round 40 (2 January 2027): Dior Homme AW05 and FILIPINXT AW25. The owner
+approved both photo sets that day. Dior Homme comes from Vogue Runway at 320 by
+480. FILIPINXT has 16 photos by Linn Images from VRAI Magazine, which carry the
+magazine's small mark in the corner. The site lists 302 shows.
 Not possible: Raf Simons SS02 (no photo credit) and Bianca Saunders SS22 (a
 digital lookbook and not a show).
 
@@ -685,15 +693,15 @@ Filipino show needs its own argument and not one shared heritage frame.
 - Michael Cinco, first couture show in Paris, July 2016: no Vogue gallery.
   It is not "The Impalpable Dream of Versailles", which is AW17.
 - TernoCon, Manila 2018: no Vogue gallery.
-- FILIPINXT, New York, February 2025: no Vogue gallery.
+- FILIPINXT, New York, February 2025: done in round 40.
 - Nicomede Talavera AW26: no Vogue gallery, and no proof yet of a runway show.
 - Anna Bayle and Roy Gonzales: leads for research, not shows.
 - Vivienne Westwood AW87 "Harris Tweed", Chanel's comeback of 1954, Balenciaga
   AW67 and Yves Saint Laurent AW77: look for openly licensed museum photos.
 - Issey Miyake SS99 "A-POC": no Vogue gallery.
 
-One of the 301 entries, undercover-ss03, is unlisted since 27 December 2026,
-so the site lists 300 shows. galliano-dior-ss00 is listed again since 28
+One of the 303 entries, undercover-ss03, is unlisted since 27 December 2026,
+so the site lists 302 shows. galliano-dior-ss00 is listed again since 28
 December 2026, without photos and with links to pages that show the looks.
 
 **Showed in September 2026, not on the February 2027 line-up**
