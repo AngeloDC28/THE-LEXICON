@@ -35,13 +35,13 @@ the `theories` tag: 73 of the first 81 shows named no thinker in their text.
   (the usual house style, docs/adding-a-show.md).
 - The `theories` tag lists the frameworks the section actually uses.
 
-## Different for every house
+## Sharing a thinker
 
-Two shows by different designers or brands must not rest on the same
-thinking. The audit fails a show whose set of theorists matches a show by
-another house. Beyond the check, the angle must differ too: if Butler fits
-two shows, each section uses a different part of her work, on what that
-particular show did. The same designer or brand may return to the same
+Shows by different houses may share a thinker when the idea really fits both
+(decided by the owner on 2 January 2027). The audit prints a note when a set
+of theorists matches a show by another house, and it does not fail the show.
+The angle must still differ: if Butler fits two shows, each section uses a
+different part of her work, on what that particular show did. The same designer or brand may return to the same
 thinkers, and the section can say so ("as in his 1999 show…").
 
 Starting points by theme (a prompt, not a rule; many shows need someone
@@ -78,7 +78,8 @@ Theory needs the same care as facts:
 `npm run audit` checks: the word count, a theorist from the list
 (`THEORISTS` in `.github/scripts/audit-shows.mjs`; add a name there when a
 show genuinely needs someone new), a cited work with its year, the two
-theory claims, press names, and that no two houses share the same thinkers.
+theory claims and press names. When two houses share the same thinkers it
+prints a note, which does not fail the show.
 
 ## Before you publish a section: the sense check
 
@@ -93,8 +94,8 @@ Read the section back against the photos and ask:
    finished.
 4. **Is every link argued?** Each connection has its "because", grounded in
    what the show actually did (cut, material, casting, staging, timing).
-5. **Is it different** from the other houses' sections, in thinkers and in
-   angle?
+5. **Is it different** from the other houses' sections? Thinkers may be
+   shared, the angle may not.
 6. **Would a first-year student follow it?** Read it as someone who has
    never heard of the thinker. Every term is defined, the everyday example
    makes the idea click, and nothing relies on knowing the theory already.

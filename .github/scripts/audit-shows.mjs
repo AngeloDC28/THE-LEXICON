@@ -249,7 +249,8 @@ function auditShow(e) {
     if (!/\b(1[5-9]\d\d|20[0-2]\d)\b/.test(theory)) add('theory cites no work: give the title and year of the book or essay');
     const twin = [...theoryKey].find(([id, key]) => id !== e.id && key && key === who.join(' + ')
       && entries.find((x) => x.id === id)?.tags?.brand !== e.tags?.brand);
-    if (twin) add(`theory rests on the same thinkers as ${twin[0]} (${twin[1]}), a different house: find the ideas specific to this show`);
+    // Sharing is allowed since 2 January 2027, so this is a note, not a failure.
+    if (twin) note(`theory shares its thinkers with ${twin[0]} (${twin[1]}): fine if the angle is this show's own`);
   }
 
   // ── Voice: the show text is the site's own analysis. It never names the
